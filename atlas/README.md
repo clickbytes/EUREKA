@@ -331,6 +331,30 @@ graph TD
     P042_A05 --> P042_F05
     P042_F03 --> P042_F05
     P035_F05 --> P042_F05
+    P043_A01 --> P043_F01
+    P042_F05 --> P043_F01
+    P043_A01 --> P043_F02
+    P033_F01 --> P043_F02
+    P043_A02 --> P043_F03
+    P043_F02 --> P043_F03
+    P043_A03 --> P043_F04
+    P043_F02 --> P043_F04
+    P017_F01 --> P043_F04
+    P043_A04 --> P043_F05
+    P043_F02 --> P043_F05
+    P016_F01 --> P043_F05
+    P044_A01 --> P044_F01
+    P024_F03 --> P044_F01
+    P044_A01 --> P044_F02
+    P044_F01 --> P044_F02
+    P043_F02 --> P044_F02
+    P044_A02 --> P044_F03
+    P044_F01 --> P044_F03
+    P044_A03 --> P044_F04
+    P026_F03 --> P044_F04
+    P044_A04 --> P044_F05
+    P044_F04 --> P044_F05
+    P026_F02 --> P044_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -764,3 +788,33 @@ graph TD
 | F03 | Universal scaling | DERIVED | m_E=A m_J; nu_i^E/nu_j^E=nu_i^J/nu_j^J | fixed Jordan parameters, local ratio | R89 |
 | F04 | Scalar traction | DERIVED | [psi_prime]=-alpha S0/(4pi a²); delta sigma=-a[T_rr]/2 | fixed pressure difference, leading order alpha² | R89 |
 | F05 | Transition slope | CONDITIONAL | psi0 d_psi ln Ebar=s; psi0 d_psi ln Delta=K | diagonal Hamiltonian, mean and gap separately defined | R89 |
+
+## [P043](../papers/P043/paper.pdf) · revision 1
+
+- **A01** Ideal two-level diagonal Hamiltonian and calibrated Ramsey readout
+- **A02** Externally rotating two-level Hamiltonian, coherent evolution
+- **A03** Prescribed lapse-weighted proper-time histories and universal response
+- **A04** Calibrated constant frequencies and finite chord error
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Mean and gap slope | CONDITIONAL | psi0 d ln Ebar/dpsi=s; psi0 d ln Delta/dpsi=K | specified response Hamiltonian | R90 |
+| F02 | Commuting phase | DERIVED | Phi=integral Delta dtau/hbar; N=Phi/(2pi) | diagonal Hamiltonian and ideal phase readout | R90 |
+| F03 | Rotating gap witness | COUNTEREXAMPLE | P_plus_to_minus=sin²(pi sqrt(1+delta²))/(1+delta²) | externally rotating axis, delta=Delta/(hbar omega) | R90 |
+| F04 | History phase | CONDITIONAL | Phi_i=Delta_i0/hbar integral A_i N_i sqrt(1-v_i²/c²)dt | prescribed trajectory and diagonal response | R90 |
+| F05 | Alias interval | DERIVED | tau lies in intersection of periodic phase intervals | finite duration, known frequencies, chord error | R90 |
+
+## [P044](../papers/P044/paper.pdf) · revision 1
+
+- **A01** Affine-share continuum carrier with positive endpoint energies
+- **A02** Coherent two-branch common Gaussian momentum density, diagonal unitary
+- **A03** Native central-zone positive lattice dispersion and calibrated speed
+- **A04** Stipulated affine offset and known coin interval
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Fixed momentum secant | DERIVED | Delta H/d=b+(1-b)(M_prime+M)/(E_prime+E) | positive endpoints | R91 |
+| F02 | Matched-speed phase | DERIVED | Delta(H-pv)/d=b+(1-b)/gamma | common coordinate speed and specified path | R91 |
+| F03 | Packet visibility | CONDITIONAL | C=integral rho exp(-i DeltaH t/hbar) dp; linear visibility=exp(-(sigma_p Delta_v t/hbar)²/2) | Gaussian and Taylor bound | R91 |
+| F04 | Native lattice secant | DERIVED | Dbar=(theta2-theta1)^-1 integral sqrt(1-v²/cos²theta) dtheta | strict central branch, matched speed | R91 |
+| F05 | Share calibration | CONDITIONAL | b=(R-Dbar)/(1-Dbar); b_hat=b+(1-b)(Dbar-h)/(1-h) | nonzero speed, calibrated finite gap | R91 |

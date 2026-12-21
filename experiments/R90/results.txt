@@ -1,0 +1,12 @@
+PASS eigenenergy/gap sensitivities and identity-shift cancellation
+PASS exact x/y Ramsey quadratures and angular/full-cycle conversion
+50-digit midpoint matrix-product errors x,y = 9.684413032e-11 9.955570239e-11
+theta, cycles = 2.37 0.37719721512779194577
+PASS Pell near-alias; q= 2744210
+PASS equal endpoint distinct histories; single-channel aliases 10 joint interval 3.2498874604557912137 3.2501125395442087863
+PASS exact rotating-frame occupation and fixed-axis equal-gap contrast
+adiabatic and fast-drive transition probabilities both tend to zero
+delta= 0.5 P_ODE= 0.10505244876867203939 P_exact= 0.10505244876867203939 abs_error= 1.5558e-61 50/70d convergence= 3.7394e-63
+delta= 1 P_ODE= 0.46455404641720442292 P_exact= 0.46455404641720442292 abs_error= 2.2169e-60 50/70d convergence= 3.3699e-62
+delta= 2 P_ODE= 0.091257427528303960036 P_exact= 0.091257427528303960036 abs_error= 1.3127e-60 50/70d convergence= 3.4096e-63
+PASS spinor sign: R(2pi)=-I and U_rot(T)=-I combine to lab U(T)=I at Delta=0

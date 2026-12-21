@@ -1,0 +1,75 @@
+{
+  "paper": "P044",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Affine-share continuum carrier with positive endpoint energies",
+    "A02": "Coherent two-branch common Gaussian momentum density, diagonal unitary",
+    "A03": "Native central-zone positive lattice dispersion and calibrated speed",
+    "A04": "Stipulated affine offset and known coin interval"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Fixed momentum secant",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P024/F03"
+      ],
+      "expression": "Delta H/d=b+(1-b)(M_prime+M)/(E_prime+E)",
+      "domain": "positive endpoints",
+      "check": "R91"
+    },
+    {
+      "id": "F02",
+      "model": "Matched-speed phase",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "F01",
+        "P043/F02"
+      ],
+      "expression": "Delta(H-pv)/d=b+(1-b)/gamma",
+      "domain": "common coordinate speed and specified path",
+      "check": "R91"
+    },
+    {
+      "id": "F03",
+      "model": "Packet visibility",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02",
+        "F01"
+      ],
+      "expression": "C=integral rho exp(-i DeltaH t/hbar) dp; linear visibility=exp(-(sigma_p Delta_v t/hbar)²/2)",
+      "domain": "Gaussian and Taylor bound",
+      "check": "R91"
+    },
+    {
+      "id": "F04",
+      "model": "Native lattice secant",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "P026/F03"
+      ],
+      "expression": "Dbar=(theta2-theta1)^-1 integral sqrt(1-v²/cos²theta) dtheta",
+      "domain": "strict central branch, matched speed",
+      "check": "R91"
+    },
+    {
+      "id": "F05",
+      "model": "Share calibration",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F04",
+        "P026/F02"
+      ],
+      "expression": "b=(R-Dbar)/(1-Dbar); b_hat=b+(1-b)(Dbar-h)/(1-h)",
+      "domain": "nonzero speed, calibrated finite gap",
+      "check": "R91"
+    }
+  ]
+}

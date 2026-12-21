@@ -1,0 +1,38 @@
+\titleline{Operational two-level records}
+$\Delta,\bar E$ in J, $\Phi$ in radians, full cycles $\Phi/(2\pi)$.
+\heading{F01 \quad Distinct derivatives}
+For $H=\bar E I+\Delta\sigma_z/2$ with exponential response,
+\[
+ \psi_0\partial_\psi\ln\bar E=s,\qquad
+ \psi_0\partial_\psi\ln\Delta=K.
+\]
+Reference spectrum alone leaves $s,K$ free in this model.
+\heading{F02 \quad Commuting phase}
+\[
+ \boxed{U=e^{-i\int\bar E d\tau/\hbar}e^{-i\sigma_z\Phi/2},
+ \quad\Phi=\int\Delta\,d\tau/\hbar}.
+\]
+\heading{F03 \quad Rotating axis}
+$H(t)=\Delta(\cos\omega t\,\sigma_z+\sin\omega t\,\sigma_x)/2$,
+$T=2\pi/\omega$, $\delta=\Delta/(\hbar\omega)$:
+\[
+ \boxed{P_{+z\to-z}(T)=
+ \sin^2(\pi\sqrt{1+\delta^2})/(1+\delta^2)}.
+\]
+Fixed-axis control gives zero; exact frame $R(T)=-I$.
+\heading{F04 \quad History phase}
+\[
+ \Phi_i=\frac{\Delta_{i0}}{\hbar}\int A_i N_i
+             \sqrt{1-v_i^2/c^2}\,dt .
+\]
+Prescribed static-lapse convention, diagonal clock, proper-time histories.
+\heading{F05 \quad Ideal alias test}
+For unit-circle readings angle $\theta_i$, calibrated $f_i>0$,
+chord error $\epsilon<2$, angular bound $\delta=2\arcsin(\epsilon/2)$:
+\[
+ \boxed{\tau\in [0,T_{\max}]\cap
+ \bigcap_i\bigcup_{n\in\mathbb Z}
+ [(\theta_i+2\pi n-\delta)/(2\pi f_i),
+  (\theta_i+2\pi n+\delta)/(2\pi f_i)]}.
+\]
+Exact irrational ratio gives uniqueness without uniform global stability.

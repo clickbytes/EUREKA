@@ -269,3 +269,11 @@ P040/F05 and P039/F05 yield conditional exterior readout; P016/F01 supplies iden
 ## R89 — Variational source and response
 
 STO E2/E8/E9/E10 and TC1–TC2, Objectivity S1/S3, time-matters D3-001/D3-008; P039/F01 and P040/F01 support the prescribed-source/force comparison. Universal conformal ratio cancellation and separate transition slope motivate P043. [Plan](../experiments/R89/PLAN.md) · [run](../experiments/R89/RUN-001.md).
+
+## R90 — Operational phase and gap
+
+STO E3 and P033 phase conversion; Objectivity S1–S3, time-matters D3-001/D3-008 and P042/F05 motivate diagonal transition sensitivity, explicit noncommuting witness and calibration. [Plan](../experiments/R90/PLAN.md) · [run](../experiments/R90/RUN-001.md).
+
+## R91 — Carrier phase and coherence
+
+time-matters D1-065 and native D1-043/060/069/084, SEED dispersion, P024/F03 and P026/F03 yield fixed-p secants and matched-speed phase. P043 operational history extends to reduced momentum coherence and native lattice finite matched-speed rate. [Plan](../experiments/R91/PLAN.md) · [run](../experiments/R91/RUN-001.md).

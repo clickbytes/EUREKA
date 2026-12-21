@@ -1,0 +1,7 @@
+# E-030 and E-031 · Clock gaps, phase histories and moving carriers
+
+Two externally controlled quantum Hamiltonians with the same constant instantaneous gap can give different transition occupation. Rotate its axis at angular rate omega over one turn. For delta=Delta/(hbar omega) the prepared eigenstate flips with probability sin²(pi sqrt(1+delta²))/(1+delta²). At delta=1 this is .464554, whereas the fixed-axis control remains in its initial state. Exact matrix evolution and independent lab ODE agree. The history/eigenvectors are additional information. A commuting clock depending only on the gap integral is a special case.
+
+For time-matters' conditional affine-share carrier, matched-speed path phase includes momentum exchange. Its rate b+(1−b)/gamma is distinct from fixed-momentum finite energy secant. In the native lattice branch, the finite matched-speed coin-phase rate averages sqrt(1−v² sec²theta), lower than the continuum factor. A synthetic calibrated b=.25 appears as .19653 or .19067 at speeds .3 and .6 under a continuum fit; this is a calibration discrepancy, not an observed new effect. Gaussian momentum averaging additionally changes visibility, and phase readout has alias ambiguity.
+
+[P043](../papers/P043/paper.pdf) · [P044](../papers/P044/paper.pdf) · [R90](../experiments/R90/RUN-001.md) · [R91](../experiments/R91/RUN-001.md). Reproduce with .venv/bin/python experiments/R90/check.py and .venv/bin/python experiments/R91/check.py.

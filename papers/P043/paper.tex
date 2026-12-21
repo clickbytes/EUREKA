@@ -1,0 +1,66 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P043 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Transition phase and operational clock records}
+\heading{01 \quad Independent slopes}
+A diagonal two-level Hamiltonian $H=\bar E I+\Delta\sigma_z/2$
+has mean energy $\bar E$ and gap $\Delta$. Their parameter
+derivatives can differ at fixed reference spectrum, extending
+P042. A common identity shift contributes a global phase;
+individual energy shifts and transfer laws need distinct controls.
+\heading{02 \quad Commuting phase}
+For prescribed diagonal $H(t)$, the ordered evolution reduces
+to a common phase times $\exp(-i\sigma_z\Phi/2)$,
+$\Phi=\int\Delta\,d\tau/\hbar$. Ramsey x and y quadratures
+record the relative cosine and sine with the declared sign
+convention. One full cycle corresponds to $2\pi$ angular phase
+as in STO E3 and P033. A shared integrated gap determines the
+commuting relative evolution modulo complete cycles. Numerical
+matrix evolution independently checks the diagonal integral.
+\heading{03 \quad Equal gaps, different occupation}
+For the rotating-axis Hamiltonian
+$\Delta(\cos\omega t\,\sigma_z+\sin\omega t\,\sigma_x)/2$,
+the rotating frame has generator
+$(\Delta\sigma_z-\hbar\omega\sigma_y)/2$.
+Over one complete turn its spinor frame contributes $-I$.
+For a prepared $+z$ state the probability of finding $-z$
+at $T=2\pi/\omega$ is
+$\sin^2(\pi\sqrt{1+\delta^2})/(1+\delta^2)$
+with $\delta=\Delta/(\hbar\omega)$. At $\delta=1$ it is about
+$0.46455$; a fixed-axis clock with identical instantaneous
+gap gives zero. Slow and fast drive limits suppress the transition.
+A separate lab-frame ODE integration confirms the exact result.
+\newpage
+\banner{HISTORIES AND READOUT}
+\heading{04 \quad Local and accumulated ratios}
+For universal local scaling $A$ and prescribed lapse $N$,
+a diagonal phase along a history integrates
+$A N\sqrt{1-v^2/c^2}$. Co-located equal-velocity frequency
+ratios cancel the common scale. Different histories need not
+have equal integrated factors. A flat rest example with duration
+two and $A_1=1$, $A_2=1+\sin^2(\pi t/2)$ has matching
+endpoints and integrals two and three. An additional
+transition-dependent exponent can be confounded with the
+scale history. D3-008's local ratio comparison is kept distinct.
+\heading{05 \quad Alias and stability}
+Ideal two-quadrature Ramsey readings give phase modulo $2\pi$.
+Two constant frequencies with irrational ratio have injective
+joint ideal records over duration. Yet for $(1,\sqrt2)$,
+Pell approximants give arbitrarily distant durations with
+arbitrarily close records. On a calibrated finite duration interval,
+enumerate phase aliases for each channel and intersect their
+error arcs. A synthetic duration 3.25 with two calibrated
+frequencies and chord error .001 has one feasible interval
+approximately $[3.24988746,3.25011254]$ within $[0,10]$.
+This is an ideal readout model.
+\heading{References and audit}
+{\small R90 frozen plan \texttt{cd1325b}; EUREKA P001,
+P033, P042. STO \texttt{27f8d868} E3/E6,
+time-matters \texttt{4ba43553} D1-065/D3-001/D3-008,
+Objectivity \texttt{fa10bc3c}, SEED \texttt{04680c8}.
+R90 exact and independent numerical matrix/ODE checks.
+Externally prescribed Hamiltonians and calibrated ideal readouts.}
+\finalpage
+\end{document}

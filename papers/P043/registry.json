@@ -1,0 +1,75 @@
+{
+  "paper": "P043",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Ideal two-level diagonal Hamiltonian and calibrated Ramsey readout",
+    "A02": "Externally rotating two-level Hamiltonian, coherent evolution",
+    "A03": "Prescribed lapse-weighted proper-time histories and universal response",
+    "A04": "Calibrated constant frequencies and finite chord error"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Mean and gap slope",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "P042/F05"
+      ],
+      "expression": "psi0 d ln Ebar/dpsi=s; psi0 d ln Delta/dpsi=K",
+      "domain": "specified response Hamiltonian",
+      "check": "R90"
+    },
+    {
+      "id": "F02",
+      "model": "Commuting phase",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P033/F01"
+      ],
+      "expression": "Phi=integral Delta dtau/hbar; N=Phi/(2pi)",
+      "domain": "diagonal Hamiltonian and ideal phase readout",
+      "check": "R90"
+    },
+    {
+      "id": "F03",
+      "model": "Rotating gap witness",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A02",
+        "F02"
+      ],
+      "expression": "P_plus_to_minus=sin²(pi sqrt(1+delta²))/(1+delta²)",
+      "domain": "externally rotating axis, delta=Delta/(hbar omega)",
+      "check": "R90"
+    },
+    {
+      "id": "F04",
+      "model": "History phase",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "F02",
+        "P017/F01"
+      ],
+      "expression": "Phi_i=Delta_i0/hbar integral A_i N_i sqrt(1-v_i²/c²)dt",
+      "domain": "prescribed trajectory and diagonal response",
+      "check": "R90"
+    },
+    {
+      "id": "F05",
+      "model": "Alias interval",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "F02",
+        "P016/F01"
+      ],
+      "expression": "tau lies in intersection of periodic phase intervals",
+      "domain": "finite duration, known frequencies, chord error",
+      "check": "R90"
+    }
+  ]
+}

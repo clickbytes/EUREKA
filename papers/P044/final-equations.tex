@@ -1,0 +1,35 @@
+\titleline{Energy gap and phase comparisons}
+SI $U_0,x,M,d$ in J, $p$ in kg m/s, $M=U_0+(1-b)x>0$.
+\heading{F01 \quad Fixed momentum}
+$M'=M+(1-b)d$, $E'=\sqrt{(pc)^2+M'^2}$:
+\[
+ \boxed{\Delta H/d=b+(1-b)(M'+M)/(E'+E)}.
+\]
+\heading{F02 \quad Matched coordinate speed}
+\[
+ \boxed{\Delta(H-pv)/d=b+(1-b)/\gamma},\quad
+ \Delta p=\gamma(1-b)dv/c^2,\quad |v|<c.
+\]
+\heading{F03 \quad Conditional packet visibility}
+For Gaussian momentum density $\rho$, common branch preparation:
+\[
+ C=\int\rho(p)e^{-i\Delta H(p)t/\hbar}dp,\qquad
+ |C_{\rm lin}|=e^{-(\sigma_p\Delta v\,t/\hbar)^2/2}.
+\]
+Complex error $\le tB\sigma_p^2/(2\hbar)+2\operatorname{erfc}(6/\sqrt2)$;
+$B$ bounds absolute gap curvature within $6\sigma_p$.
+\heading{F04 \quad Lattice matched-speed phase}
+Dimensionless $v,k,\theta,\omega$; $0<\theta_1<\theta_2<\pi/2$,
+$|v|<\cos\theta_2$:
+\[
+ \boxed{\overline D=\frac1{\theta_2-\theta_1}
+ \int_{\theta_1}^{\theta_2}\sqrt{1-v^2/\cos^2\theta}\,d\theta}.
+\]
+\heading{F05 \quad Conditional share calibration}
+$R=b+(1-b)\overline D$, $h=\sqrt{1-v^2}$:
+\[
+ \boxed{b=\frac{R-\overline D}{1-\overline D},\quad
+ \widehat b=b+(1-b)\frac{\overline D-h}{1-h}}.
+\]
+At nonzero speed and positive angles, $\widehat b<b$ for $b<1$.
+Rest is degenerate; pure independent share has zero coin increment.

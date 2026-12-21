@@ -1,0 +1,73 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P044 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Moving-carrier phase and coherence}
+\heading{01 \quad Finite gap at fixed momentum}
+In the affine-share carrier model, $H=bx+E$,
+$E=\sqrt{(pc)^2+M^2}$ and $M=U_0+(1-b)x>0$.
+For finite $d>0$, rationalizing the energy difference
+gives the exact secant of the final sheet.
+Its value is between the endpoint rates. The midpoint
+correction starts at $-(1-b)^3d^2M(pc)^2/(8E^5)$.
+At fixed nonzero $p$, the states have different speeds
+$v=pc^2/E$. The finite gap thus compares branches rather
+than an assumed common trajectory.
+\heading{02 \quad Matched-speed path phase}
+At common speed $v$, $p_i=\gamma M_i v/c^2$,
+$H_i=bx_i+\gamma M_i$. Along $x_{\rm path}=vt$, the
+energy parameter of the plane phase is $H_i-p_i v$.
+Its difference divided by $d$ is
+$b+(1-b)/\gamma$, whereas the coordinate energy
+difference divided by $d$ is $b+(1-b)\gamma$.
+The shared-speed preparation needs momentum exchange
+$\Delta p=\gamma(1-b)dv/c^2$. No transfer budget follows
+from the phase formula.
+\heading{03 \quad Visibility of a momentum packet}
+For a coherent internal pair with common Gaussian
+momentum distribution of mean $p_0$ and variance
+$\sigma_p^2$, tracing momentum gives a complex
+characteristic integral of $\Delta H(p)$.
+Linearizing the gap gives the visibility on the final sheet.
+Taylor's theorem bounds the complex error by
+$t B\sigma_p^2/(2\hbar)+2\Pr(|p-p_0|>6\sigma_p)$,
+where $B$ bounds the gap's curvature on the core.
+Exact high-precision quadrature confirms this bound.
+At $p_0=0$ the linear slope vanishes but the quadratic
+gap can still reduce coherence; $b=1$ gives constant gap.
+\newpage
+\banner{NATIVE LATTICE COMPARISON}
+\heading{04 \quad Finite matched-speed phase}
+For $\omega=\arccos(\cos k\cos\theta)$ on the positive central
+branch and fixed admissible speed $v$ in sites per step,
+the group velocity inversion gives
+$\sin k=v\tan\theta/\sqrt{1-v^2}$.
+The derivative of the comoving path phase $\omega-vk$
+with respect to $\theta$ equals $\partial_\theta\omega$.
+Its exact finite-gap secant is the average of
+$\sqrt{1-v^2/\cos^2\theta}$. For nonzero speed and
+positive coin angles the rate is strictly below the
+continuum factor $\sqrt{1-v^2}$. The allowed interval
+excludes the branch edge; physical unit calibration is additional.
+\heading{05 \quad Finite rate calibration}
+With stipulated independent offset share $b$ and calibrated
+moving coin-angle increment, the total rate is
+$R=b+(1-b)\overline D$. At nonzero admissible speed
+this inverts to $b=(R-\overline D)/(1-\overline D)$.
+Fitting the continuum factor $h=\sqrt{1-v^2}$ instead
+biases the inferred share downward. Synthetic $\theta_1=.15$,
+$\theta_2=.35$, $b=.25$ gives continuum estimates about
+$.19653$ and $.19067$ at lattice speeds $.3$ and $.6$.
+Rest cannot identify the share; $b=1$ has no moving
+coin increment in this decomposition. Finite phase wrapping
+requires calibrated unwrapping or the alias test of P043.
+\heading{References and audit}
+{\small R91 frozen plan \texttt{693beec}; P024/F03, P026/F01--F05,
+P043. time-matters \texttt{4ba43553} D1-043/060/065/069/084,
+STO \texttt{27f8d868} E3/E6,
+SEED \texttt{04680c8}, Objectivity \texttt{fa10bc3c}.
+Exact and independent high-precision evidence in R91.
+Conditional carrier, packet and phase models.}
+\finalpage
+\end{document}

@@ -1,0 +1,19 @@
+speed 0.3 Dbar 0.950655427613137231 rate 0.962991570709852923 continuum b estimate 0.196530880301272445
+speed 0.6 Dbar 0.784179998722793689 rate 0.838134999042095267 continuum b estimate 0.190674995210476335
+PASS finite-gap calibrated share and biased continuum fit, intersection and degeneracy controls
+PASS exact finite secant, midpoint second-order term, endpoint bounds
+PASS b=0/b=1/rest and group-velocity derivative controls
+PASS matched-speed phase, transfer momentum, angular/cycle conversion
+50-digit direct-vs-matched rate residual = 9.069829e-42 rate = 0.86
+finite secant= 0.935827146105100156120241 quad= 0.935827146105100156120241 abs err= 5.3455294e-51 norm err= 5.3455294e-51
+small-gap secant= 0.839820821835632783980635 quad= 0.839820821835632783980635 abs err= 7.070799e-48 norm err= 7.070799e-48
+near-boundary secant= 0.124709588186786419001279 quad= 0.124709588186786419001279 abs err= 7.7510177e-50 norm err= 7.7510177e-50
+rest secant= 1.0 quad= 1.0 abs err= 2.6727647e-51 norm err= 2.6727647e-51
+PASS exact fixed-speed inverse, group derivative, D^2 identity and P026 continuum comparison
+sigma= 0.01 t= 1 C= (0.6474333358862785325566 - 0.7621213291094855294047j) visibility= 0.999999422350054917 linear= 0.999999422331700077 remainder_abs= 6.563371e-7 certified_bound= 1.8977712e-5 50/75d_convergence= 7.5478886e-62 B= 0.37947532 tail= 1.9731753e-9
+sigma= 0.01 t= 10 C= (-0.7255255123785706755733 - 0.6881113336798344364501j) visibility= 0.99994223665711209 linear= 0.999942234821794791 remainder_abs= 6.5622452e-6 certified_bound= 0.0001897416 50/75d_convergence= 4.2210132e-62 B= 0.37947532 tail= 1.9731753e-9
+sigma= 0.1 t= 1 C= (0.647446164280389097288 - 0.7620356314005916510724j) visibility= 0.999942417924895799 linear= 0.999942234821794791 remainder_abs= 6.5916932e-5 certified_bound= 0.0022912853 50/75d_convergence= 6.2411503e-62 B= 0.45825627 tail= 1.9731753e-9
+sigma= 0.1 t= 10 C= (-0.7209597595376822541526 - 0.6846650437448573941327j) visibility= 0.994258113871232185 linear= 0.994239968293406069 remainder_abs= 0.00064818516 certified_bound= 0.022912818 50/75d_convergence= 7.8349565e-62 B= 0.45825627 tail= 1.9731753e-9
+p0=0 quadratic control: visibility= 0.999982772377672941 linear visibility= 1.0 difference= 0.0041585685 bound= 0.029166671 B= 0.58333333
+PASS b=1 constant-gap coherence has unit visibility
+PASS Gaussian coherence quadrature, linear visibility, curvature/tail bounds, and p0=0 control
