@@ -1,0 +1,110 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P031 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Mass-scale force, optical geometry and differential clock consistency}
+\heading{01 \quad Covariant action and universal correspondence}
+For prescribed smooth scalar mass $m(x)>0$ on a common metric,
+the action is $S=-c^2\int m(x)d\tau$. Use signature $(-,+,+,+)$
+and $U^\mu U_\mu=-c^2$. Variation of the path gives a projected
+mass gradient:
+\[
+ A^\mu=U^\nu\nabla_\nu U^\mu=-c^2\Pi^{\mu\nu}\nabla_\nu\ln m,
+ \qquad \Pi^{\mu\nu}=g^{\mu\nu}+U^\mu U^\nu/c^2.
+\]
+Orthogonality $U_\mu A^\mu=0$ follows directly.
+If $m=m_0\Omega(x)$, $\tilde g=\Omega^2g$ has
+$d\tilde\tau=\Omega d\tau$, so the variable-mass and constant-mass
+actions coincide on each path. This reproduces the exact STO E2
+conformal equivalence. Species with distinct nonproportional
+mass factors generally lack a single such metric.
+In flat static 1D, the spatial four-acceleration is $\gamma^4 a$,
+giving $a=-c^2\gamma^{-2}\partial_s\ln m$ as in P028.
+
+\heading{02 \quad Composition comparison}
+Let $m_i=a_i\Lambda+b_iH$, $\delta=\ln(H/\Lambda)$ and
+$f_i=b_iH/m_i$. Then $\nabla\ln m_i=\nabla\ln\Lambda+
+f_i\nabla\delta$. At the same event and four-velocity, the
+common projector gives
+\[
+ A_A^\mu-A_B^\mu=-c^2(f_A-f_B)\Pi^{\mu\nu}\nabla_\nu\delta.
+\]
+The shared scale-gradient term cancels, connecting S2 and S3.
+Different velocities generally give different projectors.
+The expression requires the prescribed mass action and no
+additional force. If clock frequencies track the same masses,
+their log-ratio gradient has the same differential sensitivity.
+
+\heading{03 \quad Optical scale split}
+STO E8 uses positive $U=GM/(rc^2)$ and a factor
+$(1-2fU)$ multiplying a GR-form weak metric with potential
+$(1-f)U$. At first order
+$g_{00}=-(1-2U)$, $g_{ij}=[1+2(1-2f)U]\delta_{ij}$.
+The optical index is $1+2(1-f)U$, so
+\[
+ \alpha=\frac{4(1-f)GM}{b_{\rm imp}c^2},\qquad
+ f=1-\frac{\alpha b_{\rm imp}c^2}{4GM}.
+\]
+Slow acceleration is $c^2\nabla U$ (inward in this convention).
+The inverse requires independent $M,b_{\rm imp}$.
+For independent small measurement errors,
+$\sigma_f^2=(1-f)^2[(\sigma_\alpha/\alpha)^2+
+(\sigma_b/b_{\rm imp})^2+(\sigma_M/M)^2]$ away from
+zero deflection. Historical E8b input $\gamma-1=(2.1\pm2.3)10^{-5}$
+gives a two-sigma $f\in[-3.35,1.25]10^{-5}$.
+Imposing $f\ge0$ recovers the source bound $1.25\times10^{-5}$.
+This checks historical source arithmetic, without updating measurements.
+
+\newpage
+\banner{OBSERVABLE RANK AND CONSISTENCY}
+\heading{04 \quad Two potentials and measurement rank}
+For independently varying weak potentials $U_m,U_s$,
+$g_{00}=-(1-2(U_m+U_s))$ and
+$g_{ij}=(1+2(U_m-U_s))\delta_{ij}$ to first order.
+The optical spatial metric is $h=(1+4U_m)\delta$.
+For known common spatial shape and calibrated geometry,
+dynamical amplitude $A_d=A_m+A_s$ and optical amplitude
+$A_l=A_m$ define an invertible linear map. A single observation
+has a null direction. If distance factors or source shape are
+unknown, the two scalars may be insufficient.
+For the constant-$f$ specialization with source scale $S$,
+$y_d=DS$, $y_l=LS(1-f)$, where $D,L$ are known geometry factors.
+The Jacobian determinant is $-DLS$, so $S=y_d/D$ and
+$f=1-y_lD/(Ly_d)$. Both calibrations are required. This is a
+specified physical weak-field split, distinct from D3-001's universal
+change of description with all cycle counts invariant.
+
+\heading{05 \quad What clock comparison can test}
+At rest, under the same-event mass action and a
+mass-proportional transition-frequency premise,
+\[
+ a_A-a_B=-c^2(f_A-f_B)\nabla\delta
+ =-c^2\nabla\ln(\nu_A/\nu_B).
+\]
+At matched nonzero speed use the flat 1D factor $\gamma^{-2}$;
+on a curved background use the common spatial rest projector.
+If transition sensitivities $\kappa_i$ differ from total-body
+$f_i$, the clock gradient is
+$(\kappa_A-\kappa_B)\nabla\delta$, and the relation need not hold.
+A D3-008 phenomenological exponent difference additionally
+contributes $(\beta_A-\beta_B)\nabla\ln N$ to the coordinate-rate
+contrast. These are separate calibration premises.
+For $f_A=f_B=.4$, $\kappa_A=.8,\kappa_B=.2$ and
+$\nabla\delta=10^{-30}$ m$^{-1}$, the scalar differential acceleration
+vanishes, yet the clock gradient is $6\times10^{-31}$ m$^{-1}$.
+Its naive acceleration-equivalent magnitude is
+$5.39253\times10^{-14}$ m/s$^2$. This synthetic confound shows
+why an optical constraint on $f$ in E8 cannot determine
+a species' transition response.
+
+\heading{References and audit}
+{\small\raggedright Frozen R78 plan \texttt{2234a5b}.
+objectivity \texttt{fa10bc3c}, S2/S3; STO \texttt{27f8d868},
+E2, E8, E8b/E8c; time-matters \texttt{4ba43553}, D3-001 and
+D3-008. P023/F04 and P028/F02--03. Historical Cassini values
+as quoted in E8b. Exact symbolic and SI controls in R78 logs.
+No data fit or new empirical limit. Source claims retain their
+native assumptions.\par}
+\finalpage
+\end{document}

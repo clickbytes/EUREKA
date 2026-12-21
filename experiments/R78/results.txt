@@ -1,0 +1,9 @@
+PASS covariant projected force, orthogonality and conformal action
+PASS S2/S3 same-event species-difference transformation
+PASS R75 SI rest and finite-velocity match
+fractions A,B = 0.102564102564102564 0.400000000000000000
+a_diff_rest, a_diff_beta_.6 [m/s^2] = 0.000534644106325491519 0.000342172228048314572
+PASS R78/T03–T04 weak-field signs, f inverse, E8b uncertainty and rank controls
+PASS exact S2/S3 local gradient identity and D3-008 correction
+PASS SI confound: free-fall difference=0, clock-equivalent= 5.39253107242e-14 m/s^2
+PASS matched-sensitivity, universal and zero-gradient controls

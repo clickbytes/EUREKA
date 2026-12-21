@@ -1,0 +1,78 @@
+{
+  "paper": "P031",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "STO E2 covariant positive scalar mass action, common metric, no other force",
+    "A02": "objectivity S2 two-origin mass and same four-velocity at event",
+    "A03": "STO E8 specified weak static conformal scalar and metric potential split",
+    "A04": "Known common spatial shape and geometry for both amplitude measurements",
+    "A05": "Mass-proportional frequencies as conditional source model; separate D3-008 exponents"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Projected force",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "P028/F02"
+      ],
+      "expression": "A^mu=-c² Pi^{mu nu} nabla_nu ln m; universal m=m0 Omega maps to conformal geodesic",
+      "domain": "positive m and smooth metric",
+      "check": "R78"
+    },
+    {
+      "id": "F02",
+      "model": "Species force",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A02",
+        "P028/F01"
+      ],
+      "expression": "delta A=-c²(f_A-f_B) Pi grad delta",
+      "domain": "same event and four-velocity",
+      "check": "R78"
+    },
+    {
+      "id": "F03",
+      "model": "Optical split",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "P023/F04"
+      ],
+      "expression": "gamma_PPN=1-2f; alpha=4(1-f)GM/(b_imp c²)",
+      "domain": "weak constant-share point-source model",
+      "check": "R78"
+    },
+    {
+      "id": "F04",
+      "model": "Two potential rank",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F03",
+        "A04",
+        "P016/F01"
+      ],
+      "expression": "(A_d,A_l)=(A_m+A_s,A_m)",
+      "domain": "known calibration shapes",
+      "check": "R78"
+    },
+    {
+      "id": "F05",
+      "model": "Clock acceleration",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F02",
+        "F04",
+        "A05",
+        "P028/F03"
+      ],
+      "expression": "delta a=-c² grad ln(nu_A/nu_B)",
+      "domain": "rest and mass-proportional rates; transition sensitivity confound",
+      "check": "R78"
+    }
+  ]
+}

@@ -181,6 +181,20 @@ graph TD
     P030_A01 --> P030_F05
     P030_A04 --> P030_F05
     P016_F01 --> P030_F05
+    P031_A01 --> P031_F01
+    P028_F02 --> P031_F01
+    P031_F01 --> P031_F02
+    P031_A02 --> P031_F02
+    P028_F01 --> P031_F02
+    P031_A03 --> P031_F03
+    P023_F04 --> P031_F03
+    P031_F03 --> P031_F04
+    P031_A04 --> P031_F04
+    P016_F01 --> P031_F04
+    P031_F02 --> P031_F05
+    P031_F04 --> P031_F05
+    P031_A05 --> P031_F05
+    P028_F03 --> P031_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -428,3 +442,19 @@ graph TD
 | F03 | Single physical bit | DERIVED | C(z_i)={0,i} | generic D5 reference classes | R77 |
 | F04 | Two physical bits | DERIVED | C(z_i,z_j)={0}, i!=j | generic; modulo remaining cube symmetries | R77 |
 | F05 | Coefficient recovery | DERIVED | d=1+n+n(n-1)/2; J=E_i+E_j-E_ij-E_0 | unrestricted coefficients and known labels | R77 |
+
+## [P031](../papers/P031/paper.pdf) · revision 1
+
+- **A01** STO E2 covariant positive scalar mass action, common metric, no other force
+- **A02** objectivity S2 two-origin mass and same four-velocity at event
+- **A03** STO E8 specified weak static conformal scalar and metric potential split
+- **A04** Known common spatial shape and geometry for both amplitude measurements
+- **A05** Mass-proportional frequencies as conditional source model; separate D3-008 exponents
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Projected force | CONDITIONAL | A^mu=-c² Pi^{mu nu} nabla_nu ln m; universal m=m0 Omega maps to conformal geodesic | positive m and smooth metric | R78 |
+| F02 | Species force | CONDITIONAL | delta A=-c²(f_A-f_B) Pi grad delta | same event and four-velocity | R78 |
+| F03 | Optical split | CONDITIONAL | gamma_PPN=1-2f; alpha=4(1-f)GM/(b_imp c²) | weak constant-share point-source model | R78 |
+| F04 | Two potential rank | CONDITIONAL | (A_d,A_l)=(A_m+A_s,A_m) | known calibration shapes | R78 |
+| F05 | Clock acceleration | CONDITIONAL | delta a=-c² grad ln(nu_A/nu_B) | rest and mass-proportional rates; transition sensitivity confound | R78 |

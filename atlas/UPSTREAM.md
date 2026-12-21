@@ -200,3 +200,23 @@ exact graph moments exhibit loss of full spectral information, and
 two distinct identified physical bits select the original generic
 reference class. Coefficient recovery in an already identified
 labeling needs d=1+n+n(n-1)/2 scalar probes. [R77 evidence](../experiments/R77/RUN-001.md).
+
+## R78 continuation — force and optical consistency
+
+~~~mermaid
+flowchart TD
+    STO_E2["STO E2 universal conformal action"] --> P031_F01["P031/F01 covariant mass force"]
+    OBJ_S3["objectivity S2/S3"] --> P031_F02["P031/F02 species contrast"]
+    P031_F01 --> P031_F02
+    STO_E8["STO E8/E8b"] --> P031_F03["P031/F03 optical split"]
+    P031_F03 --> P031_F04["P031/F04 measurement rank"]
+    P031_F02 --> P031_F05["P031/F05 clock-gradient consistency"]
+    TM_D3008["time-matters D3-008 exponent model"] -->|compare| P031_F05
+~~~
+
+Exact source action equivalence requires a common mass factor.
+The differential clock/force relation needs mass-proportional
+transition frequencies; counter-controls show distinct transition
+sensitivities can mimic a disagreement. Optical E8 potential share
+is not the same parameter as body composition sensitivity.
+[R78 evidence](../experiments/R78/RUN-001.md).
