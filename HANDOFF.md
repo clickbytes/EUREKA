@@ -1,6 +1,8 @@
 # Current checkpoint · 2026-12-21
 
-Current work runs through R121 and P074. Start with [the fourth session](FINDINGS/session-04.md), [its validation record](experiments/R120/audit/RUN-001.md) and [the next five questions](docs/NEXT-FIVE.md). Earlier session notes below are retained as history. The last section gives the current handoff.
+Start with [the analytical framework](docs/ANALYTICAL.md), [session 05](FINDINGS/session-05.md) and the final handoff below. A01–A12 take priority over reconstruction.
+
+Historical work through R121 and P074 follows. Start with [the fourth session](FINDINGS/session-04.md), [its validation record](experiments/R120/audit/RUN-001.md) and [the next five questions](docs/NEXT-FIVE.md). Earlier session notes below are retained as history. The last section gives the current handoff.
 
 ## Historical start · R00 to R01
 
@@ -8,7 +10,7 @@ Current work runs through R121 and P074. Start with [the fourth session](FINDING
 
 ## Session start
 
-Read [AGENTS.md](AGENTS.md), check git status, record HEAD and follow the [setup](README.md#reproduce-the-pilot). Run the following in the configured environment.
+Read [AGENTS.md](AGENTS.md), check git status, record HEAD and follow the [setup](README.md#reproduce-the-integrated-checks). Run the following in the configured environment.
 
 ~~~sh
 git rev-parse HEAD
@@ -370,3 +372,30 @@ Post-merge verification at 7c30741 used [a separate local clone](experiments/R12
 ~~~
 
 Next engineering action is to freeze a paired review-throughput experiment with equivalent task difficulty, explicit second operands and adjudication time. The separate scientific question about P074/F05 and exact gamma remains open. The B03 test harness is a local example and does not expand the production runner.
+
+## Current handoff · analytical research · 21 December 2026
+
+Branch research/B04-transforms, base 524b1b8. Preserve the signed clock scope separately from the positive registry. The owner's mode change paused the former 45-minute program. R122/P075 (d606a1f, E-062) completed under abb1354, independently checked and visually inspected on all three pages. R123–R126 have no trials. Their plans are 0f2edf7 and the pre-execution R126 correction df3bd91. B04 controls and review are at 821b062. The paired median replay ratios span 3.735–3.773. No discovery-throughput estimate. [Full baseline and review](experiments/B04/RUN-001.md).
+
+B05 plans 18ff9c6, 1ce8fc3 and b66f7bf. Registry and c atlas 1ce8fc3, inference 106f4fb, pinned sources and campaigns cb8864b, CLI and review 634df67, clock a0cfbc1 and final calibration review 8a14868. See [all upstream commit IDs](experiments/B05/sources.md), including SEED 04680c8c23ed664c83dd51f4ec4219f6e90e0322, time-matters 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 and SPECIAL-THEORY-OF-OBJECTIVITY 27f8d868ed16cc121bd908dd641cb5859611d6a4. Earlier handoff instructions remain historical. The [analytical check](experiments/B05/checks.txt) is the default research path.
+
+~~~sh
+.venv/bin/python -u tools/check.py --analytical --pins
+.venv/bin/python tools/analytical.py show P001/F09
+.venv/bin/python tools/analytical.py clock
+.venv/bin/python tools/analytical.py connect
+.venv/bin/python tools/analytical.py atlas c
+.venv/bin/python tools/analytical.py show DER.MASS.002
+~~~
+
+Earlier commands included `.venv/bin/python experiments/R122/check.py`, `.venv/bin/python experiments/B04/benchmark.py`, `.venv/bin/python experiments/B04/check.py`, `.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md` and `.venv/bin/python experiments/B02/check.py`. The unfiltered baseline ran before the mode switch. The analytical suite checks source metadata, symbolic assertions and the atlas. It omits legacy numerical studies.
+
+~~~mermaid
+flowchart LR
+ A[A01 Rest energy genealogy] --> B[A02 Origins of c squared]
+ B --> C[A03 Shared relativistic factors]
+ C --> D[A04 Eliminate time]
+ D --> E[A05 Eliminate mass]
+~~~
+
+Next action is to freeze A01 on P001/F08 and F09. Separate energy differences from the absolute normalization and classify which derivations share premises. Leave scientific acceptance to the author. Manual source mapping, calibration, novelty review and formal verification remain open. No upstream writes or live SEED-G synchronization.

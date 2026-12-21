@@ -78,3 +78,9 @@ Working-paper results under explicit assumptions. All examples are development c
 ## B03 · Engineering evidence
 
 [Formula throughput analysis](formula-throughput.md) · [Raw timings, failures and protocol](../experiments/B03/RUN-001.md). One shared process or three concurrent checks reduced the measured time for four known workloads by factors of 2.49–3.77. This measures setup and checking costs. No new physical evidence ID or scientific acceptance rate is assigned.
+
+- E-062 · [P075](../papers/P075/paper.pdf), [R122](../experiments/R122/RUN-001.md), plan abb1354, result d606a1f. The sharp two-fifths rate persists under exact mean gamma above the minimum at fixed interior moments. At the minimum the speed law is unique.
+
+## B04 and B05 · Engineering and known controls
+
+[Replay timings](../experiments/B04/RUN-001.md) · [Analytical framework](../experiments/B05/RUN-001.md). The clock and mass examples were supplied before testing. No new physical evidence ID or novelty claim.

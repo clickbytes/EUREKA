@@ -1,5 +1,10 @@
 # Comparative derivation protocol
 
+## Current analytical mode
+
+Follow [the analytical workflow](docs/ANALYTICAL.md). No simulations enter new research. Use a committed protocol, explicit equations and units, branch conditions, proofs, symbolic counterexamples and existing measurements with declared uncertainty. Record negative results and dependency graphs. Prior numerical protocols below document historical studies. The [campaign program](docs/ANALYTICAL-PROGRAM.md) precedes further reconstruction work.
+
+
 ## 1. Freeze a question
 
 Create experiments/Rnn/PLAN.md before collecting evaluation evidence. Identify the observable, competing models, assumptions allowed per arm, forbidden targets, input revisions, unit convention, budget, controls, tolerances and stop rule. Commit the plan separately. Preserve deviations in a dated amendment. Anything inspected during design is development evidence.

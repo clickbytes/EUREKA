@@ -104,3 +104,9 @@ R107–R110 produced [P060](papers/P060/paper.pdf), [P061](papers/P061/paper.pdf
 - [R121](experiments/R121/RUN-001.md) produced [P074 · Speed caps and mean Lorentz budgets](papers/P074/paper.pdf).
 
 [Session synthesis](FINDINGS/session-04.md) · [Next five and reserves](docs/NEXT-FIVE.md). The new questions await frozen protocols.
+
+## Analytical program · current priority
+
+- [R122](experiments/R122/RUN-001.md) completed [P075](papers/P075/paper.pdf) on exact common mean Lorentz factor before the workflow change.
+- [B04](experiments/B04/RUN-001.md) archived the known transformation controls. R123–R126 and P076–P079 remain reserved, with no trials or publications.
+- [B05](docs/ANALYTICAL.md) introduces an analytical workflow shared across the pinned laboratories. [A01–A12](docs/ANALYTICAL-PROGRAM.md) precede further reconstruction work. Each campaign will require a publication or documented negative conclusion. The supplied examples remain development controls.
