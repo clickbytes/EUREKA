@@ -1,0 +1,60 @@
+{
+  "campaigns": [
+    {"id":"A01","title":"Genealogy of E=mc^2","labs":["SEED-G","SEED"],"question":"Which declared ancestors and boundaries lead to the P001 mass-energy relation?","status":"proposed"},
+    {"id":"A02","title":"c^2 across physics","labs":["SEED","objectivity"],"question":"How does the same speed conversion enter distinct formula families, and where do their premises differ?","status":"proposed"},
+    {"id":"A03","title":"Shared relativistic factors","labs":["time-matters","SEED"],"question":"When the same relativistic factor appears in multiple models, which frames, rates and held-fixed quantities are shared?","status":"proposed"},
+    {"id":"A04","title":"Eliminate time","labs":["SIRA","time-matters"],"question":"What parameter combinations remain after eliminating the common time variables from stated process-rate relations?","status":"proposed"},
+    {"id":"A05","title":"Eliminate mass","labs":["mass-confusion","SEED"],"question":"Which receiver response relations permit elimination of a rest-mass variable, and under what boundary assumptions?","status":"proposed"},
+    {"id":"A06","title":"Pressure","labs":["SIRA","MATTER"],"question":"Which pressure and geometry records identify a static source, and which degeneracies remain?","status":"proposed"},
+    {"id":"A07","title":"Electromagnetism and inertia","labs":["objectivity","SEED"],"question":"Which electromagnetic energy terms enter the stated inertial relations, and what is assumed about the boundary?","status":"proposed"},
+    {"id":"A08","title":"Process rates","labs":["time-matters","ASAP"],"question":"Which process-rate claims are identities, calibrated models, or open observational questions?","status":"proposed"},
+    {"id":"A09","title":"Internal energy and mass","labs":["MATTER","objectivity"],"question":"How do internal energy and mass enter the selected material models and their units?","status":"proposed"},
+    {"id":"A10","title":"Fundamental constants","labs":["SEED","AVED"],"question":"Which constants are inputs to each model, and which combinations are actually identifiable?","status":"proposed"},
+    {"id":"A11","title":"Redshift and time matter","labs":["ASAP","DFID"],"question":"What observation history, light-cone and calibration inputs are needed for a future redshift comparison?","status":"proposed"},
+    {"id":"A12","title":"Minimal shared premises","labs":["SEED-G","SEED","SPECIAL-THEORY-OF-OBJECTIVITY","objectivity","time-matters","mass-confusion","MATTER","SIRA","AVED","ASAP","DFID","research-boilerplate"],"question":"What is the smallest explicit premise set shared across the reviewed questions?","status":"proposed"}
+  ],
+  "operations": {
+    "OP01":"Rearrangement",
+    "OP02":"Substitution",
+    "OP03":"Elimination",
+    "OP04":"Factorization",
+    "OP05":"Differentiation",
+    "OP06":"Integration",
+    "OP07":"Series expansion",
+    "OP08":"Dimensional reduction",
+    "OP09":"Inversion",
+    "OP10":"Generalization",
+    "OP11":"Limit analysis",
+    "OP12":"Symmetry analysis",
+    "OP13":"Assumption removal",
+    "OP14":"Structural matching",
+    "OP15":"Cross-domain derivation",
+    "OP16":"Counterexample generation"
+  },
+  "levels": {
+    "L0":"notation",
+    "L1":"algebra",
+    "L2":"equivalent representation",
+    "L3":"variable elimination",
+    "L4":"families linked",
+    "L5":"known result different premises",
+    "L6":"redundant assumption",
+    "L7":"nonidentifiability",
+    "L8":"possibly new math",
+    "L9":"testable prediction",
+    "L10":"independent confirmation"
+  },
+  "roles": {
+    "Archivist":"Records exact pins, hashes, plans, commands, results, errors and retained revisions.",
+    "Historian":"Traces genealogy and dated context while keeping provenance and prior-work claims separate.",
+    "Algebraist":"Hand-derives and translates bounded symbolic relations under declared assumptions.",
+    "Analyst":"Checks variables, dimensions, frames, data boundaries, branches and uncertainty.",
+    "Connector":"Maps shared and differing premises across named labs without merging their identities.",
+    "Theorist":"States conditional models, derives consequences and identifies missing premises.",
+    "Skeptic":"Builds counterexamples and tests premise removal, limiting cases and alternative explanations.",
+    "Verifier":"Independently reproduces a result and records corrections without reviewing its own work.",
+    "Librarian":"Maintains the pinned-source index, references and precise lab-name mapping.",
+    "Editor":"Keeps the reader-facing explanation, status vocabulary and handoff clear and accurate.",
+    "Governor":"Acts as the coordinator: freezes scope, assigns three worker slots, integrates and arbitrates; scientific acceptance remains the author's decision."
+  }
+}
