@@ -314,3 +314,7 @@ Next action — freeze a mixed five-operation protocol for small workers with in
 Engineering protocol cf08daf, implementation 650766a. [Run record with exact commands, source pins, controls and corrections](experiments/B02/RUN-001.md). All 49 existing groups and B01/B02 checks passed. No evidence IDs changed. [The next five](docs/NEXT-FIVE.md) rank ten curated questions. The graph covers all 199 equations. Symbolic comparisons cover four translations. Source comparison covers four anchors.
 
 Next action — freeze a dedicated experiment on P050/F05. Can a calibrated smooth angular acceptance have a stable interval under finite noisy scans when flux and stress are fixed? Preserve R101 as a separate proposal. Reassess scheduling scores after review.
+
+## Third session · R101–R110
+
+[Summary](FINDINGS/session-03.md). Base 4f765ad, results 1689fb8, 18f08a3, fb028c4. P054–P063, E-041–050. Eight initialized labs at docs/pins.json. Python 3.12.16. Ran .venv/bin/python tools/check.py --pins on baseline and through R106 (55 passes on eac7ad2 after linking pinned source inputs into the temporary checkout, first attempt lacked R76 scales.csv). Ran .venv/bin/python experiments/R107/check.py through R110 individually and R64, B01, B02 checks. B02 required committing registries first and passed on retry. Updated atlas via tools/atlas.py render. All FINDINGS file links resolve. Full combined validation through R110 pending. Next action is the R111 subset-order graph. R112 also proposed. See run records for source pins, corrections and limits.
