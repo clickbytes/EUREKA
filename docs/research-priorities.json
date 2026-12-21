@@ -1,18 +1,17 @@
 {
-  "P093/F03": {
-    "question": "Can paired dial and gap readings isolate a common nonlinear gain without fitting two separate shape curves?",
-    "rationale": "R145 §§1,5 give a scale ratio for separate summaries. Paired events also require row-by-row shell consistency.",
-    "lost": "A common nonlinear gap map can change the inferred transfer slope.",
-    "recovered": "The ratio of independent root shapes fixes the distortion in the stated class.",
-    "failure": "Reusing inertia to manufacture momentum or work is circular.",
-    "units": "J, inverse J and dimensionless dial settings",
+  "P094/F02": {
+    "question": "What sharp tolerance on a shared rest reference preserves separation of two admissible calibrations?",
+    "rationale": "The exact alias predicts distinct rest readings.",
+    "lost": "Common rest uncertainty couples all paired losses.",
+    "recovered": "Monotonicity removes the ambiguity for exact triples.",
+    "failure": "Disjoint nominal ratios may overlap after a shared error.",
+    "units": "J and detector units",
     "labs": [
       "SEED",
-      "time-matters",
-      "SPECIAL-THEORY-OF-OBJECTIVITY"
+      "time-matters"
     ],
     "codes": [
-      "INV",
+      "DER",
       "OBS"
     ],
     "scores": {
@@ -21,24 +20,24 @@
       "C": 1,
       "N": 0,
       "R": 1,
-      "F": 1
+      "F": 1.0
     }
   },
-  "P070/F03": {
-    "question": "Which rest-energy offsets can coexist with two-frame balance across a connected reaction network?",
-    "rationale": "Combine the R145 boost defect with P080 conserved directions and an explicit source.",
-    "lost": "One transition cannot fix a state-independent offset.",
-    "recovered": "An ordinary complement forces a unit slope on the tested velocity-preserving transition.",
-    "failure": "Separate covariance of every constituent could assume the conclusion.",
-    "units": "J and momentum times c in J",
+  "P094/F05": {
+    "question": "Can a coherent finite-gap phase reject a contact that changes with internal energy?",
+    "rationale": "Compare the moving calorimeter derivative with a finite two-level phase.",
+    "lost": "A common tangent contact may fail across levels.",
+    "recovered": "Two distinct positive settings on a shared tail give equal beats.",
+    "failure": "Reference drift or a moving contact can change the beat.",
+    "units": "J and radians",
     "labs": [
-      "SEED",
       "SPECIAL-THEORY-OF-OBJECTIVITY",
-      "mass-confusion"
+      "time-matters",
+      "SEED"
     ],
     "codes": [
       "DER",
-      "ASM"
+      "OBS"
     ],
     "scores": {
       "I": 1,
@@ -49,21 +48,20 @@
       "F": 0.98
     }
   },
-  "P088/F05": {
-    "question": "Which exchange references distinguish a charge-linear offset from a measurable mixing contribution?",
-    "rationale": "Include reservoir energy in R145 §4 and compare closed exchanges across two totals.",
-    "lost": "A reference convention can mask linear terms in the exchange potentials.",
-    "recovered": "Complete exact gradients fix a homogeneous composition law up to C times total.",
-    "failure": "Unknown composition-dependent reservoir work cannot be absorbed by a constant offset.",
+  "P095/F01": {
+    "question": "Which complementary-reservoir swaps separate a conservative reference bias from true mixing energy?",
+    "rationale": "Compare complementary charge paths with fixed target endpoints.",
+    "lost": "Loop closure cancels both unknown gradients.",
+    "recovered": "Independent work and reservoir differences fix Q.",
+    "failure": "Changing reservoir calibration at each swap restores the ambiguity.",
     "units": "J and J/mol",
     "labs": [
       "MATTER",
-      "objectivity",
-      "mass-confusion"
+      "SPECIAL-THEORY-OF-OBJECTIVITY"
     ],
     "codes": [
-      "OBS",
-      "DER"
+      "DER",
+      "OBS"
     ],
     "scores": {
       "I": 1,
@@ -74,20 +72,20 @@
       "F": 0.96
     }
   },
-  "P086/F05": {
-    "question": "Can the traceless endpoint ambiguity occur in a realizable electromagnetic field with a specified boundary?",
-    "rationale": "R145 §3 gives balance fields only. Impose Maxwell equations and wall conditions explicitly.",
-    "lost": "Scalar pressure discards shear.",
-    "recovered": "Measured endpoint moments and outer and body force moments suffice for the integrated tensor.",
-    "failure": "Static boost formulas need not apply to a transient field.",
-    "units": "SI stress in Pa and integrated stress in J s",
+  "P095/F04": {
+    "question": "Can pointwise scalar pressure and boundary traction still hide directional Maxwell stress?",
+    "rationale": "Replace spatial averaging with resolved scalar data on the identical slab.",
+    "lost": "The demonstrated rotation changes local energy density.",
+    "recovered": "A compact curl gives equal means before wall arrival.",
+    "failure": "Known full initial fields force identical evolutions.",
+    "units": "Pa and J s",
     "labs": [
-      "SPECIAL-THEORY-OF-OBJECTIVITY",
-      "SIRA"
+      "SIRA",
+      "SPECIAL-THEORY-OF-OBJECTIVITY"
     ],
     "codes": [
-      "BND",
-      "ASM"
+      "DER",
+      "OBS"
     ],
     "scores": {
       "I": 1,
@@ -98,20 +96,21 @@
       "F": 0.94
     }
   },
-  "P071/F03": {
-    "question": "Can a process phase measured independently of the gap map reject a tangent continuation on an accessible domain?",
-    "rationale": "Compare the R143 norm with P044, P046 and the R145 calibration assumptions.",
-    "lost": "Every finite root record allows a later change of branch.",
-    "recovered": "A common dial imposes a scale constraint on a root segment.",
-    "failure": "One detector used twice cannot certify an independent phase law.",
-    "units": "Dimensionless rates, phase in radians, energy in J",
+  "P095/F05": {
+    "question": "Can measured side fluxes bound a complementary boost defect tightly enough to reject an offset?",
+    "rationale": "Combine finite-slab momentum balance and the reaction kernel.",
+    "lost": "A wall cut can omit changing field momentum.",
+    "recovered": "Zero defect forces every tested offset increment to vanish.",
+    "failure": "Unobserved stress can offset the inferred violation.",
+    "units": "J and kg m/s",
     "labs": [
       "SEED",
-      "time-matters"
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "MATTER"
     ],
     "codes": [
-      "OBS",
-      "ASM"
+      "DER",
+      "OBS"
     ],
     "scores": {
       "I": 1,

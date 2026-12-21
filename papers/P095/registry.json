@@ -20,7 +20,7 @@
         "P088/F05"
       ],
       "expression": "Q=n∫(p_tilde−b)·dz; p_tilde=p_T+b",
-      "domain": "n in mol; gradients and beta in J/mol; Q in J; specified exchange path and target boundary",
+      "domain": "n in mol; gradients and b in J/mol; Q in J; specified exchange path and target boundary",
       "check": "R148"
     },
     {

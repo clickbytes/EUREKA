@@ -4,43 +4,43 @@ Generated from [research priorities](research-priorities.json). Scores schedule 
 
 ~~~mermaid
 flowchart TD
-    P093_F03["P093/F03"] --> review["Independent review"]
-    P070_F03["P070/F03"] --> review["Independent review"]
-    P088_F05["P088/F05"] --> review["Independent review"]
-    P086_F05["P086/F05"] --> review["Independent review"]
-    P071_F03["P071/F03"] --> review["Independent review"]
+    P094_F02["P094/F02"] --> review["Independent review"]
+    P094_F05["P094/F05"] --> review["Independent review"]
+    P095_F01["P095/F01"] --> review["Independent review"]
+    P095_F04["P095/F04"] --> review["Independent review"]
+    P095_F05["P095/F05"] --> review["Independent review"]
     review --> next[Select next five]
 ~~~
 
-### [P093/F03](../papers/P093/registry.json) · 0.850
+### [P094/F02](../papers/P094/registry.json) · 0.850
 
-Can paired dial and gap readings isolate a common nonlinear gain without fitting two separate shape curves?
+What sharp tolerance on a shared rest reference preserves separation of two admissible calibrations?
 
-R145 §§1,5 give a scale ratio for separate summaries. Paired events also require row-by-row shell consistency.
+The exact alias predicts distinct rest readings.
 
-### [P070/F03](../papers/P070/registry.json) · 0.848
+### [P094/F05](../papers/P094/registry.json) · 0.848
 
-Which rest-energy offsets can coexist with two-frame balance across a connected reaction network?
+Can a coherent finite-gap phase reject a contact that changes with internal energy?
 
-Combine the R145 boost defect with P080 conserved directions and an explicit source.
+Compare the moving calorimeter derivative with a finite two-level phase.
 
-### [P088/F05](../papers/P088/registry.json) · 0.846
+### [P095/F01](../papers/P095/registry.json) · 0.846
 
-Which exchange references distinguish a charge-linear offset from a measurable mixing contribution?
+Which complementary-reservoir swaps separate a conservative reference bias from true mixing energy?
 
-Include reservoir energy in R145 §4 and compare closed exchanges across two totals.
+Compare complementary charge paths with fixed target endpoints.
 
-### [P086/F05](../papers/P086/registry.json) · 0.844
+### [P095/F04](../papers/P095/registry.json) · 0.844
 
-Can the traceless endpoint ambiguity occur in a realizable electromagnetic field with a specified boundary?
+Can pointwise scalar pressure and boundary traction still hide directional Maxwell stress?
 
-R145 §3 gives balance fields only. Impose Maxwell equations and wall conditions explicitly.
+Replace spatial averaging with resolved scalar data on the identical slab.
 
-### [P071/F03](../papers/P071/registry.json) · 0.842
+### [P095/F05](../papers/P095/registry.json) · 0.842
 
-Can a process phase measured independently of the gap map reject a tangent continuation on an accessible domain?
+Can measured side fluxes bound a complementary boost defect tightly enough to reject an offset?
 
-Compare the R143 norm with P044, P046 and the R145 calibration assumptions.
+Combine finite-slab momentum balance and the reaction kernel.
 
 ## Reserve questions
 

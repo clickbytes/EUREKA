@@ -2187,7 +2187,7 @@ graph TD
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Exchange input | CONDITIONAL | Q=n∫(p_tilde−b)·dz; p_tilde=p_T+b | n in mol; gradients and beta in J/mol; Q in J; specified exchange path and target boundary | R148 |
+| F01 | Exchange input | CONDITIONAL | Q=n∫(p_tilde−b)·dz; p_tilde=p_T+b | n in mol; gradients and b in J/mol; Q in J; specified exchange path and target boundary | R148 |
 | F02 | Two-frame network closure | DERIVED | q_e=alpha^T(n_w−n_v); DN alpha=0; alpha unique iff rank(DN)=k or independently anchored on the kernel | Finite tested edges under zero complement defect, nonzero boost. J per count. | R147 |
 | F03 | Composite-reaction kernel and anchor | COUNTEREXAMPLE | nu=[[-1,1,0],[-1,-1,1]]; ker(nu)=span{(1,1,2)}; U=M+s(1,1,2); anchor U_A fixes s | Three-state reaction offsets in J; M=(3,2,4) J and s=1 J are positive witness values; anchor is independent input | R147 |
 | F04 | Maxwell directional stress witness | COUNTEREXAMPLE | initial integral Pi_z dV=epsilon_0 A diag(0,0,1); initial integral Pi_x dV=epsilon_0 A diag(1,0,0), A>0 | Initial integrated stress in J. Equal mean scalar pressure and wall traction until first possible arrival. Distinct directional time integrals for short positive times. | R149 |
