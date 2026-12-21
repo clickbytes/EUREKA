@@ -1,0 +1,102 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P025 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{A regular-center stress test of the empirical pressure correction}
+\heading{01 \quad Exact constant-ratio control}
+The pinned SIRA pressure route implements a Newtonian
+$m_N^2=(8\pi/G)\int r^4(-dP)$ and a fitted empirical widening
+factor $1/(1+2.6\,w_{\max})$ for its pressure lower endpoint.
+P023/F05 derived the exact TOV correction. We test the guard
+outside its original validation corpus on synthetic GR profiles,
+using $G=c=1$ here.
+For $P=w\epsilon$ with $w>0$, set $\epsilon=A/r^2$.
+The mass equation gives $m=4\pi Ar$ and TOV yields
+\[
+ 2m/r=\chi=\frac{4w}{1+6w+w^2},\qquad
+ A=\frac{w}{2\pi(1+6w+w^2)}.
+\]
+Direct integration of the pressure gives
+\[
+ \frac{m_N^2}{m^2}=1+6w+w^2.
+\]
+Hence $m_N/m>1+2.6w$ iff $0<w<5/36$. This profile has a
+singular centre and supplies an analytic control, rather than
+a regular-star witness. At any positive radius its pressure
+is nonzero, including a finite truncation boundary.
+The same linear EOS in the E9 fluid relation gives
+$N_2/N_1=(P_1/P_2)^{w/(1+w)}$. For the singular second-power
+profile, $N(r)\propto r^{2w/(1+w)}$ and the centre limit is zero.
+An absolute rate needs matching data. A finite cutoff with
+nonzero pressure cannot be directly matched to a vacuum surface.
+
+\heading{02 \quad Regular-centre numerical test}
+Integrate instead from a regular centre with $\epsilon_c=1$,
+$P_c=w\epsilon_c$, $m(r)\sim4\pi\epsilon_c r^3/3$ and
+$P(r)=P_c-2\pi(\epsilon_c+P_c)(\epsilon_c/3+P_c)r^2+O(r^4)$.
+Integrate in $\ln r$ from $-8$ to $4$, with RK4 refinement.
+The Newtonian integral accumulator and a second accumulator
+weighted with the exact P023/F05 correction were integrated
+alongside TOV. At the positive-pressure prefix $R=e^4$, the
+regular profiles give the following values:
+\[
+\begin{array}{c|ccc}
+ w & 2m(R)/R & m_N/m & 1+2.6w\\\hline
+ .01&.038241801&1.029922526&1.026\\
+ .05&.156263221&1.143006087&1.130\\
+ .10&.251948285&1.271769327&1.260
+\end{array}
+\]
+Each corrected lower endpoint exceeds the TOV mass. Identity
+residuals are below $9\times10^{-14}$, and the final two step
+sizes change the ratios by less than $4\times10^{-14}$.
+The pressure remains positive and no horizon was encountered.
+These are finite interior profiles, with nonzero edge pressure.
+They test an extrapolation of the guard, which the source
+already labels empirical. No assertion is made about original
+polytrope validation results or whole-star vacuum matching.
+
+\newpage
+\banner{SCALE AND TRACE}
+\includegraphics[width=\linewidth]{guard.png}
+
+\heading{03 \quad Physical scaling and mass routes}
+With fixed physical $G,c$ and positive dimensionless $\lambda$,
+the TOV transformation is
+$\tilde r=r/\sqrt{\lambda}$,
+$\tilde m=m/\sqrt{\lambda}$,
+$\tilde\epsilon=\lambda\epsilon$, $\tilde P=\lambda P$.
+Compactness, $w$ and normalization-relative lapse are invariant.
+Both the Newtonian pressure inversion and density mass integral
+scale as $\lambda^{-1/2}$ in mass. The EOS must preserve the
+scaled form and boundary conditions must be scaled with it.
+This maps homologous fluid profiles at the same physical
+constants, whereas STO E1 considers a common change of units
+and all appropriate scale-dependent quantities. Neither route
+justifies assuming that arbitrary matter realizes a homologous EOS.
+
+\heading{04 \quad Trace bound from pressure ratio}
+STO E10 gives $Mc^2=\int(\epsilon+3P)N\,dV$ and the global trace
+$\mathcal L=\int(\epsilon-3P)N\,dV$. For $\epsilon>0,P\ge0$
+define the normalized positive weight
+$d\mu=(\epsilon+3P)N\,dV/(Mc^2)$.
+Then $\mathcal L/(Mc^2)=\int(1-3w)/(1+3w)\,d\mu$.
+Since the integrand decreases with $w$, a bound $w\le w_{\max}$
+gives a sharp algebraic weighted-average enclosure. Nonnegative
+trace follows if $w_{\max}\le1/3$. Equality of the lower (upper)
+bound needs constant maximal $w$ (zero $w$) almost everywhere
+in the weight. It need not occur in a globally regular star
+with a vacuum surface. This comparison concerns the global
+trace, with distinct premises from individual clock dynamics.
+
+\heading{References and audit}
+{\small\raggedright Frozen R72 plan \texttt{1ecf525}.
+STO \texttt{27f8d868} E1/E9/E10; SIRA \texttt{c3aba9c3}
+models.py and N32-regime.md; MATTER interval context.
+P023/F05 exact TOV correction. R72 independent exact identities,
+50-digit controls, and RK4 refinement are recorded in the run
+directory. Finite-sensor audit and centre-radius convergence in
+R74. Scientific priority remains unresolved. No observations.\par}
+\finalpage
+\end{document}

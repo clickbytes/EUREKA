@@ -1,0 +1,74 @@
+{
+  "paper": "P025",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Static spherical TOV, normalized G=c=1, constant pressure ratio w>0; singular control",
+    "A02": "Regular-center TOV constant ratio, central density one, nonzero-pressure finite prefix",
+    "A03": "Fixed G,c TOV homologous scale and scaled EOS conditions",
+    "A04": "STO E10 static positive weighted Tolman integrals"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Singular TOV control",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P023/F05"
+      ],
+      "expression": "chi=4w/(1+6w+w²); m_N/m=sqrt(1+6w+w²)",
+      "domain": "singular centre; guard fails 0<w<5/36",
+      "check": "R72"
+    },
+    {
+      "id": "F02",
+      "model": "Regular prefix",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A02",
+        "F01",
+        "P023/F05"
+      ],
+      "expression": "m_N/m>1+2.6w at w=.01,.05,.10",
+      "domain": "positive edge pressure; numerical control",
+      "check": "R72"
+    },
+    {
+      "id": "F03",
+      "model": "Constant-w lapse",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P023/F01"
+      ],
+      "expression": "N2/N1=(P1/P2)^(w/(1+w))",
+      "domain": "positive pressure endpoints",
+      "check": "R72"
+    },
+    {
+      "id": "F04",
+      "model": "TOV scaling",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "P023/F05"
+      ],
+      "expression": "r,m scale lambda^-1/2; eps,P scale lambda; chi invariant",
+      "domain": "same scaled EOS and boundary",
+      "check": "R72"
+    },
+    {
+      "id": "F05",
+      "model": "Trace weighted bound",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "P023/F03"
+      ],
+      "expression": "(1-3wmax)/(1+3wmax)<=trace/(Mc²)<=1",
+      "domain": "weighted average; w nonnegative",
+      "check": "R72"
+    }
+  ]
+}

@@ -79,3 +79,22 @@ obstruction. It is not a failure of either native Hamiltonian.
 The source finite transfer proposal only determines differences
 between shares at full zero-sum rank; the common share needs another
 calibration. See [R71 evidence](../experiments/R71/RUN-001.md).
+
+## R72 continuation — empirical guard stress test
+
+~~~mermaid
+flowchart TD
+    P023_F05["P023/F05 TOV exact correction"] --> P025_F01["P025/F01 singular analytic ratio"]
+    SIRA_26["SIRA N32 empirical 2.6 guard"] -->|compare| P025_F01
+    P025_F01 --> P025_F02["P025/F02 regular numerical counter-controls"]
+    STO_E9["STO E9 lapse"] --> P025_F03["P025/F03 constant-w lapse"]
+    STO_E1["STO E1 units"] -->|compare fixed constants| P025_F04["P025/F04 homologous TOV scaling"]
+    STO_E10["STO E10 Tolman trace"] --> P025_F05["P025/F05 weighted trace bound"]
+~~~
+
+The source guard is explicitly empirical. P025 demonstrates failure
+when extrapolated to specified constant-w TOV prefixes; its singular
+analytic limit is not a regular-center witness, and the regular
+numerical prefixes have nonzero edge pressure. See [R72 evidence](../experiments/R72/RUN-001.md).
+R74 independently refines the regular profiles and finite sample
+pressure integration, and derives a conditional rigorous correction.

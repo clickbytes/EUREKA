@@ -1,0 +1,46 @@
+\titleline{Constant-ratio fluid and empirical guard}
+Static spherical isotropic perfect fluid in GR, normalized $G=c=1$
+for F01--F03; $m,r$ in length units, $\epsilon,P$ in inverse
+length squared, $w=P/\epsilon>0$.
+\heading{F01 \quad Singular control}
+\[
+ \boxed{\chi=\frac{4w}{1+6w+w^2},\quad
+ \epsilon=\frac{w}{2\pi(1+6w+w^2)r^2},\quad
+ m_N/m=\sqrt{1+6w+w^2}}
+\]
+The guard $m_N/(1+2.6w)\le m$ fails for $0<w<5/36$.
+Singular centre, nonzero-pressure finite boundary.
+\heading{F02 \quad Regular-centre prefix counter-control}
+$\epsilon(0)=1$, $m(0)=0$, $R=e^4$, $P(R)>0$, no horizon.
+\[
+ \begin{array}{c|cc}
+ w&m_N/m&1+2.6w\\\hline
+ 0.01&1.029922526&1.026\\
+ 0.05&1.143006087&1.130\\
+ 0.10&1.271769327&1.260
+ \end{array}
+\]
+Numerical controls leave a positive failure margin in all rows.
+These are finite prefixes, not vacuum-matched whole stars.
+\heading{F03 \quad Lapse from constant pressure ratio}
+For positive pressures in the hydrostatic region,
+\[
+ \boxed{N_2/N_1=(P_1/P_2)^{w/(1+w)}}
+\]
+Absolute scale requires matching. Singular case gives
+$N(r)\propto r^{2w/(1+w)}$.
+\heading{F04 \quad Fixed-G,c homologous scaling}
+SI quantities $r,m,\epsilon,P$ transform as
+\[
+ \boxed{(\tilde r,\tilde m,\tilde\epsilon,\tilde P)=
+ (r/\sqrt\lambda,m/\sqrt\lambda,\lambda\epsilon,\lambda P)}
+\]
+Dimensionless compactness and normalized lapse are invariant.
+Both pressure and density mass routes scale by $1/\sqrt\lambda$.
+\heading{F05 \quad Tolman-weighted trace ratio}
+With $d\mu=(\epsilon+3P)N\,dV/(Mc^2)$ and $0\le w\le w_{\max}$,
+\[
+ \boxed{\frac{1-3w_{\max}}{1+3w_{\max}}\le
+ \frac{\mathcal L}{Mc^2}=\int\frac{1-3w}{1+3w}\,d\mu\le1.}
+\]
+Equality in weighted class requires constant endpoint ratio.

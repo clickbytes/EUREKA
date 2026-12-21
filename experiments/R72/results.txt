@@ -1,0 +1,15 @@
+PASS exact TOV, compactness and pressure-route ratio identities
+PASS guard threshold w=5/36 and both sides; w=.1 true= 0.788110406239 guard= 0.793650793651
+PASS E9 annular lapse ratio and singular-centre limit
+normalized tolerance=1e-8; high-precision residuals <1e-45
+w=0.01 P_R=4.99863428402e-09 chi_R=0.038241800635 m=1.0439657843 mN=1.07520387735 mN/m=1.02992252573 guard=1.026 excess=0.0039225257286 residual=8.54e-14 refinement=3.29e-14 guard_fails=True
+w=0.05 P_R=1.02665252457e-07 chi_R=0.156263221372 m=4.26584140257 mN=4.8758826907 mN/m=1.14300608733 guard=1.13 excess=0.0130060873263 residual=8.36e-14 refinement=4.66e-15 guard_fails=True
+w=0.10 P_R=3.30806438998e-07 chi_R=0.251948284789 m=6.87795512675 mN=8.74717236052 mN/m=1.27176932669 guard=1.26 excess=0.0117693266853 residual=8.62e-14 refinement=1.87e-14 guard_fails=True
+PASS R72/T02 regular-center TOV, nonzero-pressure prefix, no horizon, Q accumulator and 2.6-guard counterexample
+PASS TOV scaling and invariant compactness
+PASS SIRA pressure/density mass scaling
+PASS E10 pressure-weighted trace identity and bounds
+lambda,r,m,eps,P = 7.3 12000.0 2.0e+30 2.4e+34 7.2e+33
+compactness = 0.24753867563728885 scaled compactness = 0.24753867563728885
+trace ratio sample = 0.0539018503620273532 bound = [ -0.0909090909090909091 , 1 ]
+constant w=.3 trace ratio = 0.0526315789473684211

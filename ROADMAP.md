@@ -42,3 +42,4 @@ R68 produced [P021 · Cumulative mechanical work and finite pressure measurement
 R69 produced [P022 · Comparing objectivity, dispersion and carried-clock equations](papers/P022/paper.pdf) as a direct cross-project derivation. The [upstream graph](atlas/UPSTREAM.md) links the pinned formula families and local transformations.
 R70 produced [P023 · Objectivity lapse, trace and relativistic pressure inversion](papers/P023/paper.pdf), connecting STO and time-matters to the SIRA pressure route.
 R71 produced [P024 · Homogeneity, clock calibration and transfer networks](papers/P024/paper.pdf), a direct comparison of the actual D1-065 and SEED model premises.
+R72 produced [P025 · A regular-center stress test of the empirical pressure correction](papers/P025/paper.pdf), connecting STO and SIRA with a numerical counter-control.

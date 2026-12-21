@@ -117,6 +117,17 @@ graph TD
     P022_F03 --> P024_F04
     P024_A03 --> P024_F05
     P022_F05 --> P024_F05
+    P025_A01 --> P025_F01
+    P023_F05 --> P025_F01
+    P025_A02 --> P025_F02
+    P025_F01 --> P025_F02
+    P023_F05 --> P025_F02
+    P025_A01 --> P025_F03
+    P023_F01 --> P025_F03
+    P025_A03 --> P025_F04
+    P023_F05 --> P025_F04
+    P025_A04 --> P025_F05
+    P023_F03 --> P025_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -275,3 +286,18 @@ graph TD
 | F03 | Finite gap | DERIVED | Rbar_p=b+(1-b)(Mprime+M)/(Eprime+E); Rbar_v=b+gamma(1-b) | both gap endpoints positive | R71 |
 | F04 | Mixed partial compatibility | DERIVED | R_p=v_x; hybrid residual=b c² p U/E³ | candidate mixed model with U=U0+x | R71 |
 | F05 | Transfer network | CONDITIONAL | &#124;&#124;Pi b&#124;&#124;<=&#124;&#124;delta&#124;&#124;/sigma_plus; delta=S^T b | rank n-1 and p nonzero for inverse | R71 |
+
+## [P025](../papers/P025/paper.pdf) · revision 1
+
+- **A01** Static spherical TOV, normalized G=c=1, constant pressure ratio w>0; singular control
+- **A02** Regular-center TOV constant ratio, central density one, nonzero-pressure finite prefix
+- **A03** Fixed G,c TOV homologous scale and scaled EOS conditions
+- **A04** STO E10 static positive weighted Tolman integrals
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Singular TOV control | DERIVED | chi=4w/(1+6w+w²); m_N/m=sqrt(1+6w+w²) | singular centre; guard fails 0<w<5/36 | R72 |
+| F02 | Regular prefix | COUNTEREXAMPLE | m_N/m>1+2.6w at w=.01,.05,.10 | positive edge pressure; numerical control | R72 |
+| F03 | Constant-w lapse | DERIVED | N2/N1=(P1/P2)^(w/(1+w)) | positive pressure endpoints | R72 |
+| F04 | TOV scaling | DERIVED | r,m scale lambda^-1/2; eps,P scale lambda; chi invariant | same scaled EOS and boundary | R72 |
+| F05 | Trace weighted bound | DERIVED | (1-3wmax)/(1+3wmax)<=trace/(Mc²)<=1 | weighted average; w nonnegative | R72 |
