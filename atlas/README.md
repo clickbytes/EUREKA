@@ -650,6 +650,24 @@ graph TD
     P066_A05 --> P066_F05
     P066_F01 --> P066_F05
     P066_F03 --> P066_F05
+    P067_A01 --> P067_F01
+    P067_A02 --> P067_F01
+    P046_F01 --> P067_F01
+    P046_F03 --> P067_F01
+    P067_A03 --> P067_F02
+    P001_F02 --> P067_F02
+    P001_F03 --> P067_F02
+    P046_F03 --> P067_F02
+    P067_A04 --> P067_F03
+    P067_F01 --> P067_F03
+    P046_F03 --> P067_F03
+    P067_A01 --> P067_F04
+    P067_A02 --> P067_F04
+    P067_F01 --> P067_F04
+    P046_F01 --> P067_F04
+    P067_A05 --> P067_F05
+    P022_F03 --> P067_F05
+    P022_F04 --> P067_F05
     P070_A01 --> P070_F01
     P070_A02 --> P070_F01
     P022_F03 --> P070_F01
@@ -1479,6 +1497,22 @@ graph TD
 | F03 | History-conditioned complex fringe | CONDITIONAL | C=zeta eta exp(i[Delta S_T/hbar+phi_cal]); P(chi)=1/2[1+Re(exp(i chi) C)] | balanced coherent preparation; common readout event; declared radiation and spatial mode overlaps | R113 |
 | F04 | Gaussian spatial closure overlap | CONDITIONAL | &#124;zeta&#124;=exp(-dx^2/(8 sigma_x^2)); witness dx=13T/36 before recombination | equal-width Gaussian target packets with common output momentum and position variance sigma_x^2 | R113 |
 | F05 | Timing controls and phase alias | DERIVED | opposite equal-energy photons give identical -80/9 action rates; closed witness timing gives x=1/14 and Delta S=19/14; equal-slot witness aliases when 25T/(18 hbar) is in 2 pi Z | prescribed free-coasting segments; closed witness uses unequal emission times; phase measured modulo 2 pi with calibrated reference | R113 |
+
+## [P067](../papers/P067/paper.pdf) · revision 1
+
+- **A01** H=U f(pc/U), U,c>0, f(0)=1, f'(0)=0, differentiable strictly convex dispersion and invertible slope on the declared interval
+- **A02** Conditional affine response R=b+(1-b)g, g=f-z f', one constant share 0<=b<1, with common rest normalization
+- **A03** Root and logcosh are post hoc development controls at one dimensionless normalized momentum, not empirical or blind observations
+- **A04** Error bounds apply to an independent nonzero momentum and local response-slope anchor, with the stated denominator margin
+- **A05** Each added species has the same underlying g and an unknown constant share; any extra curvature or share calibration is separately stated
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Exact share ambiguity | DERIVED | g_b=(R-b)/(1-b); z_b=-R'/(1-b); f_b(z_b)=g_b+beta*z_b; f_b''=-(1-b)/R'' | R(0)=1, R'(0)=0, R''<0 on the covered dual interval; b in [0,1) | R114 |
+| F02 | Single-point counterexample and anchor | COUNTEREXAMPLE | g_root(1)=1/sqrt(2)=b_L+(1-b_L)g_logcosh(1), b_L=(g_root(1)-g_logcosh(1))/(1-g_logcosh(1)) ~= 0.1065; b=(R-g_anchor)/(1-g_anchor) | same z=1 response only; root/logcosh controls; anchor inversion requires g_anchor != 1 | R114 |
+| F03 | Slope-momentum calibration error | CONDITIONAL | b=1+R'/z; &#124;delta b&#124;<=eps_s/(z_min-eps_z)+S*eps_z/[z_min*(z_min-eps_z)]; central-difference eps_s=e/h+M*h^2/6 | &#124;z&#124;>=z_min>eps_z, &#124;R'&#124;<=S; endpoint response errors <=e and &#124;R'''&#124;<=M on central-difference cell | R114 |
+| F04 | Covered-slope energy reconstruction | DERIVED | f_b(z_b(beta))=[R(beta)-b-beta*R'(beta)]/(1-b), z_b(beta)=-R'(beta)/(1-b) | only beta in the calibrated interval with an invertible slope map; no extrapolation implied | R114 |
+| F05 | Multispecies affine gauge | CONDITIONAL | g_s=1+s*(g-1); 1-b_i,s=(1-b_i)/s preserves R_i=b_i+(1-b_i)g for every species | s>0 restricted to admissible transformed shares and declared curvature constraints | R114 |
 
 ## [P070](../papers/P070/paper.pdf) · revision 1
 

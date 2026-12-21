@@ -1,0 +1,59 @@
+{
+  "paper": "P067",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "H=U f(pc/U), U,c>0, f(0)=1, f'(0)=0, differentiable strictly convex dispersion and invertible slope on the declared interval",
+    "A02": "Conditional affine response R=b+(1-b)g, g=f-z f', one constant share 0<=b<1, with common rest normalization",
+    "A03": "Root and logcosh are post hoc development controls at one dimensionless normalized momentum, not empirical or blind observations",
+    "A04": "Error bounds apply to an independent nonzero momentum and local response-slope anchor, with the stated denominator margin",
+    "A05": "Each added species has the same underlying g and an unknown constant share; any extra curvature or share calibration is separately stated"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Exact share ambiguity",
+      "status": "DERIVED",
+      "parents": ["A01", "A02", "P046/F01", "P046/F03"],
+      "expression": "g_b=(R-b)/(1-b); z_b=-R'/(1-b); f_b(z_b)=g_b+beta*z_b; f_b''=-(1-b)/R''",
+      "domain": "R(0)=1, R'(0)=0, R''<0 on the covered dual interval; b in [0,1)",
+      "check": "R114"
+    },
+    {
+      "id": "F02",
+      "model": "Single-point counterexample and anchor",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A03", "P001/F02", "P001/F03", "P046/F03"],
+      "expression": "g_root(1)=1/sqrt(2)=b_L+(1-b_L)g_logcosh(1), b_L=(g_root(1)-g_logcosh(1))/(1-g_logcosh(1)) ~= 0.1065; b=(R-g_anchor)/(1-g_anchor)",
+      "domain": "same z=1 response only; root/logcosh controls; anchor inversion requires g_anchor != 1",
+      "check": "R114"
+    },
+    {
+      "id": "F03",
+      "model": "Slope-momentum calibration error",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F01", "P046/F03"],
+      "expression": "b=1+R'/z; |delta b|<=eps_s/(z_min-eps_z)+S*eps_z/[z_min*(z_min-eps_z)]; central-difference eps_s=e/h+M*h^2/6",
+      "domain": "|z|>=z_min>eps_z, |R'|<=S; endpoint response errors <=e and |R'''|<=M on central-difference cell",
+      "check": "R114"
+    },
+    {
+      "id": "F04",
+      "model": "Covered-slope energy reconstruction",
+      "status": "DERIVED",
+      "parents": ["A01", "A02", "F01", "P046/F01"],
+      "expression": "f_b(z_b(beta))=[R(beta)-b-beta*R'(beta)]/(1-b), z_b(beta)=-R'(beta)/(1-b)",
+      "domain": "only beta in the calibrated interval with an invertible slope map; no extrapolation implied",
+      "check": "R114"
+    },
+    {
+      "id": "F05",
+      "model": "Multispecies affine gauge",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "P022/F03", "P022/F04"],
+      "expression": "g_s=1+s*(g-1); 1-b_i,s=(1-b_i)/s preserves R_i=b_i+(1-b_i)g for every species",
+      "domain": "s>0 restricted to admissible transformed shares and declared curvature constraints",
+      "check": "R114"
+    }
+  ]
+}

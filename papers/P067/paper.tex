@@ -1,0 +1,95 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P067 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{What a momentum reading says about an affine clock share}
+\heading{01 \quad Question and model}
+Does one nonzero normalized-momentum response determine an unknown share
+$b$ in $R=b+(1-b)g$? Assume the one-dimensional homogeneous Hamiltonian
+$H=Uf(z)$, $z=pc/U$, with $U,c>0$, $f(0)=1$, $f'(0)=0$, strict convexity,
+and an invertible differentiable slope $\beta=f'(z)$. The matched-speed
+response is $g=f-zf'$. The affine-share relation is stipulated and
+conditional; no operational universal clock law or known relativistic
+dispersion is assumed. The dimensionless $z,\beta,g,R,b$ leave $H,U$ in
+energy units and $p$ in momentum units.
+\heading{02 \quad Exact-curve ambiguity}
+Legendre differentiation gives $g'(\beta)=-z$ and
+$f(z(\beta))=g+\beta z$. For every candidate $\tilde b<1$, an exact
+observed curve $R(\beta)$ therefore gives
+\[
+g_{\tilde b}=\frac{R-\tilde b}{1-\tilde b},\qquad
+z_{\tilde b}=-\frac{R'}{1-\tilde b},\qquad
+f_{\tilde b}(z_{\tilde b})=g_{\tilde b}+\beta z_{\tilde b}.
+\]
+If $R(0)=1$, $R'(0)=0$, and $R''<0$ on the measured interval, then
+$f_{\tilde b}''=-(1-\tilde b)/R''>0$ and all candidates have the same
+rest normalization. The share rescales the inferred momentum and
+curvature. A separately known rest curvature would fix it by
+$R''(0)=-(1-b)/f''(0)$; a rest-rate reading alone cannot.
+\heading{03 \quad One-point collision}
+The post hoc root and logcosh controls are $f_R=\sqrt{1+z^2}$ and
+$f_L=1+\ln\cosh z$. Both are even, strictly convex, rest-normalized,
+have $f''(0)=1$, and have limiting positive slope one. At $z=1$,
+$g_R=1/\sqrt2$ and $g_L=1+\ln\cosh(1)-\tanh(1)$. Choose $b_R=0$ and
+$b_L=(g_R-g_L)/(1-g_L)\simeq0.1065$. Both measured rates are exactly
+$1/\sqrt2$ at the same normalized momentum. Thus one response sample
+does not identify the share despite common rest normalization, rest
+curvature, and limiting speed. Their local slopes differ,
+$\beta_R=1/\sqrt2$ and $\beta_L=\tanh(1)$, so this is a rate reading
+indexed by momentum alone, not a collision in the full $R(\beta)$ record.
+The exact full-curve ambiguity follows from the dual rescaling above.
+These are development controls, not observations or blind predictions.
+\heading{04 \quad What suffices}
+An independent value $g_*$ at the same state gives
+$b=(R_*-g_*)/(1-g_*)$ if $g_*\ne1$. Rest is singular because $g_*=R_*=1$
+for every share. A calibrated nonzero pair of normalized momentum and
+local response derivative also suffices: $R'=-(1-b)z$, hence
+$b=1+R'/z$. A rate value without a slope does not supply this anchor.
+If slope and momentum errors are $\epsilon_s,\epsilon_z$, with
+$|z|\ge z_{\min}>\epsilon_z$ and $|R'|\le S$, then
+\[
+|\widehat b-b|\le\frac{\epsilon_s}{z_{\min}-\epsilon_z}
++\frac{S\epsilon_z}{z_{\min}(z_{\min}-\epsilon_z)}.
+\]
+This estimate becomes uninformative near rest. $b=1$ hides $g$ and is
+the excluded singular limit. For exact data, an inferred share outside
+$[0,1)$, failed rest normalization, or nonconcave records are incompatible
+with the stipulated model.
+If values at $\beta\pm h$ each have error at most $e$ and
+$|R'''|\le M$ on the cell, a centered derivative has error
+$\epsilon_s\le e/h+Mh^2/6$. A noisy point estimate outside $[0,1)$ is not
+by itself an incompatibility: the error bars must contain no admissible
+share and dispersion.
+\newpage
+\heading{05 \quad Coverage and more species}
+For a selected share the energy reconstruction is only
+\[
+z_b(\beta)=-\frac{R'(\beta)}{1-b},\qquad
+f_b(z_b(\beta))=\frac{R(\beta)-b-\beta R'(\beta)}{1-b},
+\quad \beta\in I_{\rm covered}.
+\]
+It covers only $z_b(I_{\rm covered})$. Finite samples require additional
+smoothness and interpolation bounds; missing endpoints do not establish
+an asymptote or a global energy law.
+
+For several species with common $g$ but unknown $b_i$, the transformation
+$g_s=1+s(g-1)$ and $1-b_{i,s}=(1-b_i)/s$ leaves every
+$R_i=b_i+(1-b_i)g$ unchanged, whenever transformed shares remain
+admissible. More species alone do not set the common absolute scale. The
+time-matters D1-068 first-order rank/minor result characterizes when
+process rates factor through a common time under its assumptions; it does
+not determine the numerical value of a common share. An independent
+non-rest ordinate, curvature, or share calibration is still needed.
+
+\heading{References and audit}
+P046 rev. 1/F01 and F03 (dual inversion and curvature calibration), P056
+rev. 1 (finite samples), P044 rev. 1/F05 (conditional share calibration),
+P022 rev. 1/F03--F04 (conditional response and integration). Development
+controls P001 rev. 2/F02--F03. Pinned SEED
+\texttt{04680c8c} and time-matters \texttt{4ba43553} D1-068 are context,
+not empirical validation. Parent pins and exact reproduction commands are
+listed in R114/RUN-001.md. No universal clock claim is made.
+\newpage
+\input{final-equations.tex}
+\end{document}

@@ -1,0 +1,45 @@
+\titleline{Final equations · P067}
+Dimensionless $z=pc/U$, $\beta=f'(z)$, $g=f-zf'$, with
+$H=Uf(z)$ and stipulated $R=b+(1-b)g$.
+\heading{F01 \quad Exact ambiguity family}
+For any $b\in[0,1)$ and exact $R(\beta)$,
+\[
+\boxed{g_b=\frac{R-b}{1-b}},\qquad
+\boxed{z_b=-\frac{R'}{1-b}},\qquad
+\boxed{f_b(z_b)=g_b+\beta z_b},\qquad
+\boxed{f_b''=-\frac{1-b}{R''}}.
+\]
+All shares are admissible on a covered interval where $R(0)=1$,
+$R'(0)=0$, and $R''<0$.
+\heading{F02 \quad One-point counterexample and anchor}
+At $z=1$, $g_R=1/\sqrt2$ while
+$g_L=1+\ln\cosh(1)-\tanh(1)$. With
+$b_L=(g_R-g_L)/(1-g_L)\simeq0.1065$,
+\[
+\boxed{0+(1-0)g_R=b_L+(1-b_L)g_L=1/\sqrt2}.
+\]
+The local slopes differ ($\beta_R=1/\sqrt2$, $\beta_L=\tanh 1$); this is
+a momentum-indexed scalar collision, not a full $R(\beta)$ collision.
+An independent $g_*$ fixes $b=(R_*-g_*)/(1-g_*)$ only for $g_*\ne1$.
+\heading{F03 \quad Momentum/slope error}
+If $b=1+R'/z$, $|z|\ge z_{\min}>\epsilon_z$, and $|R'|\le S$,
+\[
+\boxed{|\widehat b-b|\le\frac{\epsilon_s}{z_{\min}-\epsilon_z}
++\frac{S\epsilon_z}{z_{\min}(z_{\min}-\epsilon_z)}}.
+\]
+For centered differences, $\epsilon_s=e/h+Mh^2/6$ if each endpoint
+response error is at most $e$ and $|R'''|\le M$.
+\heading{F04 \quad Covered energy}
+\[
+\boxed{f_b(z_b(\beta))=\frac{R(\beta)-b-\beta R'(\beta)}{1-b}},
+\quad \beta\in I_{\rm covered}.
+\]
+No global extrapolation follows from finite or truncated slope coverage.
+\heading{F05 \quad Species gauge}
+For common $g$ and unknown species shares,
+\[
+\boxed{g_s=1+s(g-1),\qquad 1-b_{i,s}=\frac{1-b_i}{s}}
+\]
+preserves each $R_i=b_i+(1-b_i)g$ whenever the transformed shares stay
+in $[0,1)$. Additional unanchored species do not identify the absolute
+share scale.
