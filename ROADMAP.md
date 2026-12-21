@@ -114,3 +114,7 @@ R107–R110 produced [P060](papers/P060/paper.pdf), [P061](papers/P061/paper.pdf
 ### 2026-12-21 · First analytical pass
 
 [A01–A12](FINDINGS/session-06.md) each have one checked subproblem. P092 joins A03 and A05. Broader claims remain open. See [the next five](docs/NEXT-FIVE.md).
+
+### 2026-12-21 · Joint derivations
+
+[P093](papers/P093/paper.pdf) combines R140 and R141. [R142–144](FINDINGS/session-07.md) are standalone analytical notes. [Next five](docs/NEXT-FIVE.md) begin with the role of the native rest-energy zero.

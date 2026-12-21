@@ -1,17 +1,18 @@
 {
-  "P092/F04": {
-    "question": "Which energy scales survive interval errors in both gaps and readings?",
-    "rationale": "The same rest reading enters every loss.",
-    "lost": "Independent error boxes discard the shared rest constraint.",
-    "recovered": "Exact points must lie on one increasing line with positive intercept.",
-    "failure": "A small loss can make the quotient unbounded.",
-    "units": "J and detector units",
+  "P093/F03": {
+    "question": "Can the two-state transfer and the process norm jointly calibrate momentum without a known native energy zero?",
+    "rationale": "The homogeneous route predicts a momentum multiplier from two independent ratios.",
+    "lost": "A shift of U changes the horizontal coordinate.",
+    "recovered": "R143 gives t=κλ with calibrated native U.",
+    "failure": "An additive response or an unknown native offset can break the map.",
+    "units": "J, kg m/s and dimensionless ratios",
     "labs": [
       "SEED",
-      "time-matters"
+      "time-matters",
+      "SPECIAL-THEORY-OF-OBJECTIVITY"
     ],
     "codes": [
-      "INV",
+      "DER",
       "OBS"
     ],
     "scores": {
@@ -23,19 +24,19 @@
       "F": 1.0
     }
   },
-  "P084/F04": {
-    "question": "Can two states with independent gains identify a transfer coefficient using paired readings?",
-    "rationale": "Apply P092 separately in each state.",
-    "lost": "A common momentum gain may fail across states.",
-    "recovered": "Two gaps within each state fix one conditional scale.",
-    "failure": "Changing state within a trace breaks the inversion.",
-    "units": "J and dimensionless transfer",
+  "P093/F05": {
+    "question": "Which nonunit slopes survive an explicit source, wall and recoil law in two frames?",
+    "rationale": "Test covariance of the whole apparatus using the radiation boundary.",
+    "lost": "Incoming rays alone omit support impulse.",
+    "recovered": "The fixed-speed demand determines two pulse energies.",
+    "failure": "One negative pulse excludes radiation alone. A support must also supply a consistent work term.",
+    "units": "J and kg m/s",
     "labs": [
-      "mass-confusion",
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
       "SEED"
     ],
     "codes": [
-      "INV",
+      "DER",
       "OBS"
     ],
     "scores": {
@@ -45,6 +46,78 @@
       "N": 0,
       "R": 1,
       "F": 0.99
+    }
+  },
+  "P086/F05": {
+    "question": "Can a measured surface traction and a changing pressure moment determine the missing wall contribution?",
+    "rationale": "Extend R144 to time-dependent moment balances.",
+    "lost": "Scalar pressure omits shear and flux.",
+    "recovered": "Stationary closure fixes the integrated total stress.",
+    "failure": "Unmeasured moment derivatives may mimic traction.",
+    "units": "Pa, J and N",
+    "labs": [
+      "SIRA",
+      "SPECIAL-THEORY-OF-OBJECTIVITY"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.98
+    }
+  },
+  "P088/F05": {
+    "question": "Which exchange potentials determine an energy change under several independent conserved charges?",
+    "rationale": "Link the reaction rank criterion to a measured separation path.",
+    "lost": "A single composition leaves transverse directions free.",
+    "recovered": "R142 gives an integrated repair for one ratio.",
+    "failure": "A nonintegrable measured potential field would defeat a state function.",
+    "units": "J/mol and mol",
+    "labs": [
+      "MATTER",
+      "mass-confusion"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.97
+    }
+  },
+  "P093/F02": {
+    "question": "What exact slope set survives a common nonlinear energy calibration across both traces?",
+    "rationale": "Common scaling cancels, nonlinear calibration need not.",
+    "lost": "Projecting states separately loses shared constraints.",
+    "recovered": "R140 solves independent closed boxes.",
+    "failure": "An arbitrary monotone remapping may leave only ordering.",
+    "units": "J and detector units",
+    "labs": [
+      "SEED",
+      "time-matters"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.96
     }
   },
   "P082/F02": {
@@ -68,7 +141,7 @@
       "C": 1,
       "N": 0,
       "R": 1,
-      "F": 0.98
+      "F": 0.88
     }
   },
   "P088/F04": {
@@ -92,7 +165,7 @@
       "C": 1,
       "N": 0,
       "R": 1,
-      "F": 0.97
+      "F": 0.88
     }
   },
   "P091/F03": {
@@ -116,7 +189,7 @@
       "C": 1,
       "N": 0,
       "R": 1,
-      "F": 0.96
+      "F": 0.88
     }
   },
   "P073/F04": {
@@ -143,31 +216,6 @@
       "OBS"
     ]
   },
-  "P070/F04": {
-    "question": "Can a complete source and receiver realize the proposed transfer without unrecorded work?",
-    "rationale": "At some speeds the alternative ledger requires spacelike net input. Include source recoil and the support that maintains speed.",
-    "units": "Energy in joules and momentum in kg m/s in one calibrated lab.",
-    "lost": "Receiver motion alone loses the transfer mechanism and the energy zero.",
-    "recovered": "Two nonnegative incident null energies require a future-causal input.",
-    "failure": "A kinematically valid ledger alone supplies no emission or absorption dynamics.",
-    "labs": [
-      "SPECIAL-THEORY-OF-OBJECTIVITY",
-      "SEED",
-      "time-matters"
-    ],
-    "scores": {
-      "I": 1,
-      "T": 0.9,
-      "C": 1,
-      "N": 0,
-      "R": 0.9,
-      "F": 0.9
-    },
-    "codes": [
-      "ASM",
-      "OBS"
-    ]
-  },
   "P072/F03": {
     "question": "What share interval survives if every momentum sample also has an error bar?",
     "rationale": "The exact chain uses fixed momentum knots. Let the same unknown knot enter both neighboring cells.",
@@ -190,52 +238,6 @@
     },
     "codes": [
       "INV"
-    ]
-  },
-  "P065/F01": {
-    "question": "How accurately must the two spectral channels be calibrated relative to one another?",
-    "rationale": "Test whether one shared gain and one reference line can separate real directional contrast from gain mismatch.",
-    "units": "Pressure and flux divided by c in J per cubic metre, frequency relative to threshold.",
-    "lost": "A signed channel alone mixes two directional tails.",
-    "recovered": "Ideal signed and unsigned channels recover both tails on the scanned window.",
-    "failure": "Unknown relative gain and out-of-window lines can defeat the inversion.",
-    "labs": [
-      "MATTER",
-      "SIRA"
-    ],
-    "scores": {
-      "I": 0.95,
-      "T": 0.9,
-      "C": 0.95,
-      "N": 0,
-      "R": 0.9,
-      "F": 0.85
-    },
-    "codes": [
-      "INV"
-    ]
-  },
-  "P069/F04": {
-    "question": "How many speed thresholds preserve the quarter-power error guarantee?",
-    "rationale": "The proof uses the entire scan. Quantify discretization under moment matching.",
-    "units": "Normalized scan distance and target contrast.",
-    "lost": "Interpolation between sample points is absent from the finite data.",
-    "recovered": "The full scan gives a sharp quarter-power modulus for the square-root target.",
-    "failure": "Incomplete endpoint coverage changes the question.",
-    "labs": [
-      "SIRA",
-      "MATTER"
-    ],
-    "scores": {
-      "I": 0.9,
-      "T": 0.85,
-      "C": 0.85,
-      "N": 0,
-      "R": 0.9,
-      "F": 0.9
-    },
-    "codes": [
-      "BND"
     ]
   }
 }

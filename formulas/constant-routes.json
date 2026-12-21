@@ -1,0 +1,22 @@
+{
+  "c": [
+    "Vacuum light speed, m/s",
+    "The SI fixes c. Maxwell in vacuum yields $c_{\\rm wave}^2=1/(\\mu_0\\epsilon_0)$ in [R144](../experiments/R144/proof.md). Identifying wave and invariant speed is an additional physical statement. Inserting $\\epsilon_0=1/(\\mu_0c^2)$ returns the input. Setting c=1 only links units."
+  ],
+  "G": [
+    "Newtonian gravitational constant, m³ kg⁻¹ s⁻²",
+    "Under SIRA's matter-only spherical assumptions [R144](../experiments/R144/proof.md), $G=8\\pi\\int_a^b r^4(-P')\\,dr/[m(b)^2-m(a)^2]$ needs independent masses, a nonzero increment and calibrated pressure. Using shell masses recovered with that same G is circular. G is measured. Planck units set its numerical value to one by convention."
+  ],
+  "hbar": [
+    "Reduced Planck constant, J s",
+    "SI fixes h. A full cycle spans $2\\pi$ radians so $E=h\\nu=\\hbar\\omega$ gives $\\hbar=h/(2\\pi)$ for nonzero frequency under the quantum relation. Inverting the mass-confusion count $C=mc^2t/\\hbar$ with a C computed from the same constant is circular. [R142](../experiments/R142/proof.md) gives the boundary restriction. Setting $\\hbar=1$ converts frequency into energy."
+  ],
+  "alpha": [
+    "Fine-structure constant, dimensionless",
+    "For the low-energy coupling, $\\alpha=e^2/(4\\pi\\epsilon_0\\hbar c)=\\mu_0ce^2/(2h)$ by the vacuum relation. SI fixes e, c and h. A tabulated $\\mu_0=2h\\alpha/(ce^2)$ feeds the same input back. Recoil interferometry with independent mass and spectroscopic inputs offers a measurement. Unit choices alone cannot fix this dimensionless number. A theory would need an independent prediction."
+  ],
+  "k_B": [
+    "Boltzmann constant, J/K",
+    "P088/F01 gives $T=\\partial E/\\partial S$ at fixed V and N. Add an equilibrium microcanonical postulate $S=k_B\\ln\\Omega+$ constant with differentiable state count convention. Then $1/T=k_B\\partial_E\\ln\\Omega$, so $k_B=1/(T\\partial_E\\ln\\Omega)$ on an invertible positive-temperature branch. Reconstructing $\\Omega$ from that same entropy convention is circular. P088 alone has no state count. SI fixes the conversion. Using $k_B=1$ expresses temperature in energy units."
+  ]
+}

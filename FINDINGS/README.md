@@ -1,6 +1,8 @@
 # Research findings
 
-[Current checkpoint · A01–A12 and the kinetic-gap test](session-06.md)
+[Current checkpoint · Joint derivations and the two-state transfer test](session-07.md)
+
+[Session 06 · A01–A12 and the kinetic-gap test](session-06.md)
 
 [Previous checkpoint · Analytical framework, E-062 and the paused queue](session-05.md) · [Parameter atlas](../atlas/parameter-c.md)
 

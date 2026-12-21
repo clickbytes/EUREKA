@@ -1,0 +1,138 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P093 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{A transfer test with two uncalibrated detectors}
+\heading{01 \quad What would distinguish the slopes?}
+Two receivers with identical free motion can respond differently to
+the same retained energy. We show how to test the change of inertia
+using a rest reading and two positive kinetic gaps per state. Detector
+calibrations may differ between states. We give an exact interval
+version and a separate test of whether incoming light can supply
+the required transfer. The method assumes a response law.
+
+\heading{02 \quad The receiver and the source}
+Work in one inertial lab. The receiver includes its container. Prepare
+two reproducible states with independently determined rest energy
+difference $Q=U_2-U_1>0$. Account for lost energy, expansion work and
+external forces in a rest preparation. Determine each kinetic gap $K$
+by reversible acceleration work at unchanged internal state. Recoil
+and work on the apparatus must be separated. Computing $Q$ from mass
+change or $K$ from a trial mass defeats the comparison.
+
+In joules set $M=m_i c^2>0$ with inertial mass $m_i$ in kg,
+$p$ in kg m/s and invariant speed $c$ in m/s. Adopt the P070 family
+\[
+ F=\sqrt{M^2+p^2c^2},\qquad H=U-M+F,\qquad K=F-M.
+\]
+Then $H_{pp}(0)=c^2/M$ and $H_p=v=pc^2/F$. In the native homogeneous
+model $M=U/k_H$. In the additive model $U=U_0+x$ and
+$M=U_0+k_A x$. For constant $0<k_H,k_A\le1$ the slopes are respectively
+$1/k_H$ and $k_A$. More generally $M=\lambda U+C_0$.
+A fixed shift of the displayed energy changes the intercept only.
+
+\heading{03 \quad What the detector must measure}
+The SEED homogeneous scale derivative applied to $F$ gives
+$D=F_M=M/(M+K)$. The complete derivative at fixed momentum is
+\[
+ H_U=1-\lambda+\lambda D,\qquad
+ dH=v\,dp+(1-\lambda+\lambda D)dU.
+\]
+Here the slope assumes a path through internal states. A detector
+affine in $H_U$ with positive gain $G$ gives
+$Y=C+G H_U=A+SD$ where $A=C+G(1-\lambda)$ and $S=G\lambda$.
+This coupling is additional physics. For $\lambda>1$ a positive
+rate interpretation needs $D>1-1/\lambda$. We need only an affine
+reading of $D$, stable within each state.
+\newpage
+\banner{WORKING PAPER}
+\titleline{An exact projection of bounded errors}
+\heading{04 \quad One shared rest reading}
+Write $(u,v_r,w)$ for readings at gaps $(0,a,b)$, $0<a<b$.
+Then $u-Y(K)=SK/(M+K)$, so for $u>v_r>w$,
+\[
+ r=\frac{u-v_r}{u-w}=\frac{a(M+b)}{b(M+a)},\quad
+ \frac ab<r<1,\quad M=\frac{ab(1-r)}{br-a}.
+\]
+Conversely $S=(u-v_r)(M+a)/a$ and $A=u-S$ recover all readings.
+Every additional positive gap must lie on the same line
+$K/(u-Y(K))=(M+K)/S$. Flat traces cannot identify this model.
+
+\heading{05 \quad Readings first, energies second}
+Use independent finite closed intervals on the three readings and
+positive gaps. Clip the reading box by $u\ge v_r\ge w$. Compute
+$l,h$ as the extreme ratios at its vertices with $u>w$. Reject
+if none exist. Every convex combination has ratio weighted by
+the vertex coefficients times $u-w$. Diagonal vertices carry zero
+weight. The segment between extrema covers all intermediate ratios.
+Strict order therefore gives precisely $[l,h]\cap(0,1)$, possibly
+empty. This construction keeps one common $u$.
+
+Write gap intervals $[a_-,a_+]$, $[b_-,b_+]$. Require $a_-<b_+$.
+At each fixed $M>0$ the ratio increases in $a$ and decreases in $b$.
+The ordered gap domain is convex, hence the image runs from
+$r(M,a_-,b_+)$ to $r(M,a_+,b_-)$ for separated boxes, or up to
+but excluding one when the boxes touch or overlap. Intersection
+with the nonempty reading image is equivalent to
+\begin{align*}
+ M(hb_+-a_-)&\ge a_-b_+(1-h),\\
+ M(lb_--a_+)&\le a_+b_-(1-l) &&\text{only if }a_+<b_- .
+\end{align*}
+A nonpositive first coefficient makes the set empty. Otherwise
+divide for the lower bound. Only a positive second coefficient
+gives an upper bound. Reject reversed bounds. All positive finite
+endpoints are attained. Zero and infinity are excluded.
+
+\heading{06 \quad A false unbounded result}
+For $a=1,b=3$ J and $u\in[9,11],v_r=7,w=5$, we get
+$M=3/(u-8)$ J, hence $[1,3]$ J. Splitting $u$ falsely allows
+$r$ to approach $2/6$ from above. At $u=9$, $M=3$ J and the
+reading at 9 J must be 3. A reading of 4 rejects that trace.
+\newpage
+\banner{WORKING PAPER}
+\titleline{From detector traces to transfer}
+\heading{07 \quad A directly observed residual}
+For each state form $N=ab(v_r-w)$ and $B=b(u-v_r)-a(u-w)>0$.
+Substitution gives $M=N/B$. Thus for trial slope $t$,
+\[
+ Z_t=N_2B_1-N_1B_2-tQB_1B_2=QB_1B_2(\lambda-t).
+\]
+Separate positive instrument gains multiply $Z_t$ by their product.
+Changing the common energy scale multiplies it by the cube of that
+scale. The sign survives both. Independent energy multipliers
+$s_1,s_2,q$ give $(s_2M_2-s_1M_1)/(qQ)$ instead. For $(4,6,2)$ J,
+doubling only the reported $Q$ imitates slope $1/2$. For independent
+interval images $J_i$ and positive input interval $C$, a candidate
+$t>0$ survives exactly when $J_2\cap(J_1+tC)$ is nonempty.
+Shared calibration errors must remain common before projection.
+
+\heading{08 \quad An independent mechanical comparison}
+At fixed $p$ integrate $1-\lambda+\lambda M/F$ using $dM=\lambda dU$.
+Direct subtraction gives the same secant after rationalization.
+At fixed $v$ write $\beta=v/c$, $\gamma=(1-\beta^2)^{-1/2}$.
+Then $p=\gamma vM/c^2$, $v\Delta p=\lambda Q(\gamma-1/\gamma)$.
+Adding this term to the partial derivative integrated along that
+path gives $\Delta H_v=Q[1+\lambda(\gamma-1)]$, also obtained from
+$H=U+(\gamma-1)M$. At nonzero speed compare $c\Delta p/(\gamma\beta Q)$
+with $Z_0/(QB_1B_2)$. Both energy transfers reduce to $Q$ at rest.
+
+For radiation alone the two directional energies must be
+$(\Delta H\pm c\Delta p)/2$. At $\beta=4/5,\lambda=2$ one is
+$-Q/6$. A single ray is null. A net difference need not be.
+For the standard shell use lab-equal pulses at fixed momentum or
+receiver-frame equal pulses at fixed speed. The source loses the
+transferred four-momentum. Include recoil, fields and supports in
+the conserved whole. Subtract support work and impulse before testing
+radiation. No source dynamics for the offset alternatives is implied.
+
+\heading{References and scope}
+Einstein (1905), September note, two-ray balance, English translation.
+Rainville et al., Nature 438 (2005), 1096, independent mass and
+energy comparison. Neither validates this detector law.
+SEED dispersion control 04680c8 and moving calorimeter 27f8d86
+(the latter defines $Q$ through mass). EUREKA P070, P092,
+R140 and R141, exact symbolic controls and proofs. No empirical
+fit or novelty assessment.
+\finalpage
+\end{document}

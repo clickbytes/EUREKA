@@ -67,3 +67,11 @@ $\displaystyle c = \frac{lp}{tp}$
 positive Planck length, positive Planck time.
 
 Recorded definition reuse via tp → c and tp → lp → c and lp → c.
+
+## Vacuum light speed, m/s
+
+The SI fixes c. Maxwell in vacuum yields $c_{\rm wave}^2=1/(\mu_0\epsilon_0)$ in [R144](../experiments/R144/proof.md). Identifying wave and invariant speed is an additional physical statement. Inserting $\epsilon_0=1/(\mu_0c^2)$ returns the input. Setting c=1 only links units.
+
+[c](parameter-c.md) · [G](parameter-G.md) · [hbar](parameter-hbar.md) · [alpha](parameter-alpha.md) · [k_B](parameter-k_B.md)
+
+[Sources and scope](../FINDINGS/session-07-sources.md)

@@ -1,0 +1,442 @@
+{
+  "schema_version": "seed-g.graph/1",
+  "id": "eureka.transfer",
+  "title": "P093 transfer residual",
+  "purpose": "research_case",
+  "description": "Local extension. Provenance cites inputs. New statements are in R141.",
+  "contexts": [
+    {
+      "id": "context.transfer",
+      "description": "One lab. M,U,K,Q in J. SR is the comparator only."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "law.root",
+      "kind": "law",
+      "label": "Homogeneous scale derivative",
+      "meaning": "Homogeneous scale derivative",
+      "expression": "F=sqrt(M²+p²c²), F_M=M/F",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.transfer",
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Homogeneous scale derivative"
+        }
+      ]
+    },
+    {
+      "id": "law.shell",
+      "kind": "law",
+      "label": "Shifted receiver",
+      "meaning": "Shifted receiver",
+      "expression": "H=U-M+F, K=F-M",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.transfer",
+      "provenance": [
+        {
+          "source": "source.arm",
+          "locator": "Shifted receiver"
+        }
+      ]
+    },
+    {
+      "id": "law.sr",
+      "kind": "law",
+      "label": "Calorimeter benchmark",
+      "meaning": "Calorimeter benchmark",
+      "expression": "dE=v dp+dU/gamma, M=U",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.transfer",
+      "provenance": [
+        {
+          "source": "source.sto",
+          "locator": "Calorimeter benchmark"
+        }
+      ]
+    },
+    {
+      "id": "condition.slope",
+      "kind": "condition",
+      "label": "Additional fixed slope",
+      "meaning": "Additional fixed slope",
+      "expression": "dM=lambda dU, lambda>0",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.transfer",
+      "provenance": [
+        {
+          "source": "source.arm",
+          "locator": "Additional fixed slope"
+        }
+      ]
+    },
+    {
+      "id": "condition.meter",
+      "kind": "condition",
+      "label": "Additional coupling per state",
+      "meaning": "Additional coupling per state",
+      "expression": "Y=C+G H_U, stable G>0",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.transfer",
+      "provenance": [
+        {
+          "source": "source.read",
+          "locator": "Additional coupling per state"
+        }
+      ]
+    },
+    {
+      "id": "condition.inputs",
+      "kind": "condition",
+      "label": "Independent preparations",
+      "meaning": "Independent preparations",
+      "expression": "Q=U2-U1>0, same energy scale for a,b,Q",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.transfer",
+      "provenance": [
+        {
+          "source": "source.arm",
+          "locator": "Independent preparations"
+        }
+      ]
+    },
+    {
+      "id": "condition.domain",
+      "kind": "condition",
+      "label": "Ordered trace and positive branch",
+      "meaning": "Ordered trace and positive branch",
+      "expression": "0<a<b, u>v>w, B=b(u-v)-a(u-w)>0",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.transfer",
+      "provenance": [
+        {
+          "source": "source.read",
+          "locator": "Ordered trace and positive branch"
+        }
+      ]
+    },
+    {
+      "id": "law.partial",
+      "kind": "law",
+      "label": "Derivative at fixed p",
+      "meaning": "Derivative at fixed p",
+      "expression": "H_U=1-lambda+lambda M/(M+K)",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.transfer",
+      "provenance": [
+        {
+          "source": "source.arm",
+          "locator": "Derivative at fixed p"
+        }
+      ]
+    },
+    {
+      "id": "law.loss",
+      "kind": "law",
+      "label": "Rest loss",
+      "meaning": "Rest loss",
+      "expression": "u-Y(K)=G lambda K/(M+K)",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.transfer",
+      "provenance": [
+        {
+          "source": "source.read",
+          "locator": "Rest loss"
+        }
+      ]
+    },
+    {
+      "id": "law.inverse",
+      "kind": "law",
+      "label": "Paired inversion",
+      "meaning": "Paired inversion",
+      "expression": "M=N/B, N=ab(v-w)",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.transfer",
+      "provenance": [
+        {
+          "source": "source.read",
+          "locator": "Paired inversion"
+        }
+      ]
+    },
+    {
+      "id": "law.test",
+      "kind": "law",
+      "label": "Test agreement with standard transfer",
+      "meaning": "Test agreement with standard transfer",
+      "expression": "Z=N2 B1-N1 B2-Q B1 B2=Q B1 B2(lambda-1)",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.transfer",
+      "provenance": [
+        {
+          "source": "source.arm",
+          "locator": "Test agreement with standard transfer"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation.partial",
+      "kind": "derivation",
+      "label": "Differentiate and retain the additive term",
+      "context": "context.transfer",
+      "inputs": [
+        "law.root",
+        "law.shell"
+      ],
+      "outputs": [
+        "law.partial"
+      ],
+      "conditions": [
+        "condition.slope"
+      ],
+      "statement": "Differentiate and retain the additive term",
+      "scope": "Conditional receiver test in R141",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R141 proof and exact controls",
+        "evidence": [
+          "experiments/R141/proof.md",
+          "experiments/R141/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Input to R141 partial"
+        },
+        {
+          "source": "source.arm",
+          "locator": "Input to R141 partial"
+        },
+        {
+          "source": "source.sto",
+          "locator": "Input to R141 partial"
+        },
+        {
+          "source": "source.read",
+          "locator": "Input to R141 partial"
+        }
+      ]
+    },
+    {
+      "id": "relation.loss",
+      "kind": "derivation",
+      "label": "Subtract the same rest reading within each trace",
+      "context": "context.transfer",
+      "inputs": [
+        "law.partial"
+      ],
+      "outputs": [
+        "law.loss"
+      ],
+      "conditions": [
+        "condition.meter"
+      ],
+      "statement": "Subtract the same rest reading within each trace",
+      "scope": "Conditional receiver test in R141",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R141 proof and exact controls",
+        "evidence": [
+          "experiments/R141/proof.md",
+          "experiments/R141/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Input to R141 loss"
+        },
+        {
+          "source": "source.arm",
+          "locator": "Input to R141 loss"
+        },
+        {
+          "source": "source.sto",
+          "locator": "Input to R141 loss"
+        },
+        {
+          "source": "source.read",
+          "locator": "Input to R141 loss"
+        }
+      ]
+    },
+    {
+      "id": "relation.inverse",
+      "kind": "derivation",
+      "label": "Divide the two positive losses and solve for M",
+      "context": "context.transfer",
+      "inputs": [
+        "law.loss"
+      ],
+      "outputs": [
+        "law.inverse"
+      ],
+      "conditions": [
+        "condition.domain"
+      ],
+      "statement": "Divide the two positive losses and solve for M",
+      "scope": "Conditional receiver test in R141",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R141 proof and exact controls",
+        "evidence": [
+          "experiments/R141/proof.md",
+          "experiments/R141/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Input to R141 inverse"
+        },
+        {
+          "source": "source.arm",
+          "locator": "Input to R141 inverse"
+        },
+        {
+          "source": "source.sto",
+          "locator": "Input to R141 inverse"
+        },
+        {
+          "source": "source.read",
+          "locator": "Input to R141 inverse"
+        }
+      ]
+    },
+    {
+      "id": "relation.test",
+      "kind": "derivation",
+      "label": "Compare the independently recovered slope to the SR benchmark",
+      "context": "context.transfer",
+      "inputs": [
+        "law.inverse",
+        "law.sr"
+      ],
+      "outputs": [
+        "law.test"
+      ],
+      "conditions": [
+        "condition.inputs",
+        "condition.slope"
+      ],
+      "statement": "Compare the independently recovered slope to the SR benchmark",
+      "scope": "Conditional receiver test in R141",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R141 proof and exact controls",
+        "evidence": [
+          "experiments/R141/proof.md",
+          "experiments/R141/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Input to R141 test"
+        },
+        {
+          "source": "source.arm",
+          "locator": "Input to R141 test"
+        },
+        {
+          "source": "source.sto",
+          "locator": "Input to R141 test"
+        },
+        {
+          "source": "source.read",
+          "locator": "Input to R141 test"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "source.seed",
+      "title": "SEED",
+      "locator": "Scale derivative",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/SEED/blob/04680c8c23ed664c83dd51f4ec4219f6e90e0322/docs/dispersion-control.md"
+    },
+    {
+      "id": "source.sto",
+      "title": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "locator": "Receiver differential",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/moving-calorimeter.md"
+    },
+    {
+      "id": "source.arm",
+      "title": "EUREKA",
+      "locator": "F01 and F03",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/EUREKA/blob/639f62d1fdd44cf8b1db9395e2ee8a09959996c7/papers/P070/registry.json"
+    },
+    {
+      "id": "source.read",
+      "title": "EUREKA",
+      "locator": "F01 through F03",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/EUREKA/blob/639f62d1fdd44cf8b1db9395e2ee8a09959996c7/papers/P092/registry.json"
+    }
+  ]
+}

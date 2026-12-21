@@ -1,0 +1,7 @@
+# R141 · Transfer from independent kinetic gaps
+
+Coordinator, 2026-12-21. Frozen development protocol. EUREKA inputs at 639f62d1fdd44cf8b1db9395e2ee8a09959996c7 unless specified. Exact upstream revisions recorded by path in ../R140/baseline.txt. Session graph in ../R140/PLAN.md.
+
+P093. P070/F01–05, P092 and R140 at 6382ab6. SPECIAL-THEORY-OF-OBJECTIVITY 27f8d86 docs/moving-calorimeter.md and SEED 04680c8 docs/dispersion-control.md. SEED-G 82e2617 schemas/graph.schema.json via B06. Compare H, A and SR in one lab for a stable receiver in each of two states. Positive M,K,Q in J (K positive off rest), p in kg m/s, c,v in m/s, dimensionless slope. No Q or K from mass conversion. Assume calibrated net retained Q, independently measured gaps, state-specific stable affine response. Expect cancellation of one common scale. Attempt falsification with independent scales and a spacelike demand. Compare direct detector elimination with finite Hamiltonian differences and integrated derivatives at fixed momentum and velocity. Account separately for opposite pulses, supports and whole apparatus. Export the conditional two-lab test locally, check pinned schema and missing-premise control.
+
+Budget one analytical comparison with explicit countercontrols, exact identities only. Stop on proof or a specific missing premise. Run .venv/bin/python experiments/R141/check.py with SymPy. Preserve failures, exclude simulations and fitted values. The supplied examples are known controls. A second derivation is a self-check.

@@ -1,0 +1,43 @@
+PASS newton
+PASS root
+PASS norm
+PASS offset
+PASS log
+PASS series
+B05 sources: 8 exact anchors; statuses={'available': 8}; bounded untrusted discovery PASS
+PASS A01-A12 queue order, first-pass registry links, exact pinned labs and separate lab identities
+PASS OP01-OP16, L0-L10 and eleven role mappings
+PASS independent P018 receiver identity, SI dimensions, P022 zero-share root and limit/invalid branch
+PASS check_trace_contract
+PASS check_homogeneous_differentials
+PASS check_conditional_inverse_and_source_match
+PASS check_distinct_p022_p071_norm
+PASS check_branch_diagnostics_and_loss
+PASS B05 clock trace: source conditions retained, exact identities, distinct P022/P071 model, branches, negative control, and conditioning
+PASS exact inverse, omission, sensitivities, scaling witnesses, inconsistent equations and status
+PASS policy, dimensions, parameter atlas, factor search, replay, premise inheritance and review gate
+PASS analytical workflow (legacy scripts skipped)
+PASS R127
+PASS R131
+PASS R128
+PASS R129
+PASS R130
+PASS R135
+PASS R136
+PASS R132
+PASS R133
+PASS R134
+PASS R137
+PASS R138
+PASS R139
+PASS R140
+PASS R141
+PASS Hessian, exchange, axes, replication, nonadditivity and charge rank
+PASS R142
+PASS norm, tangencies, shape elasticity, simultaneous norms, time recovery, gain alias and non-root
+PASS time-free inverse, curvature jump and calibrated rate map
+PASS R143
+PASS local energy and all momentum components, stress trace, opposite shear, shell boundary and radiation
+PASS longitudinal and transverse boosted stress and isotropic factor
+PASS R144
+PASS gitlinks

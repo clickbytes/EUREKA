@@ -121,12 +121,14 @@ scripts = {
     "R137": "R137",
     "R138": "R138",
     "R139": "R139",
+    "R140": "R140",
+    "R141": "R141",
 }
 checks = {row["check"] for paper in papers.values() for row in paper["equations"]}
 pilot = {row["check"] for row in papers["P001"]["equations"]}
 if not set(tests) <= pilot or checks - tests.keys() - scripts.keys():
     raise ValueError("Check coverage mismatch")
-analytical_checks = {"R127", "R128", "R129", "R130", "R131", "R132", "R133", "R134", "R135", "R136", "R137", "R138", "R139"}
+analytical_checks = {"R127", "R128", "R129", "R130", "R131", "R132", "R133", "R134", "R135", "R136", "R137", "R138", "R139", "R140", "R141"}
 if analytical:
     subprocess.run([sys.executable, ROOT/"experiments/B05/check.py"], check=True, cwd=ROOT)
     print("PASS analytical workflow (legacy scripts skipped)")
@@ -135,6 +137,11 @@ for name, folder in scripts.items():
         script = ROOT / "experiments" / folder / "check.py"
         subprocess.run([sys.executable, script], check=True, stdout=subprocess.DEVNULL)
         print("PASS", name)
+if analytical:
+    # These studies have proofs and tests but no separate paper registry.
+    for study in ("R142", "R143", "R144"):
+        subprocess.run([sys.executable, ROOT/"experiments"/study/"check.py"], check=True, cwd=ROOT)
+        print("PASS", study)
 path = ROOT / "atlas/README.md"
 if "--write" in sys.argv:
     path.write_text(atlas, encoding="utf-8")

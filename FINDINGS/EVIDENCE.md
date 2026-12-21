@@ -100,3 +100,11 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-073 · [P090](../papers/P090/paper.pdf), [R137](../experiments/R137/RUN-001.md), plan 5d0c55c, result 6c4cc1b. Two ordered lines absorb affine calibration. A third gives a shape test while common evolution remains confounded with propagation.
 - E-074 · [P091](../papers/P091/paper.pdf), [R138](../experiments/R138/RUN-001.md), plan 5d0c55c, result 6c4cc1b. Across 1,024 subsets of ten leaves the local proof graph has three minimal supports and twenty minimal cuts. These depend on the graph.
 - E-075 · [P092](../papers/P092/paper.pdf), [R139](../experiments/R139/RUN-001.md), plan 10bb022, result 005a76e. Two kinetic gaps and a rest reference remove momentum and detector gains under the stipulated response. A third gap tests the line.
+
+## Session 07 · Joint derivations
+
+- E-076 · [R140](../experiments/R140/RUN-001.md) e54de80 → 6382ab6. Exact feasible inertia interval with one shared reference.
+- E-077 · [R141](../experiments/R141/RUN-001.md) 4bd2db4 → 202815d. [P093](../papers/P093/paper.pdf) 78127f4 joins both inversions to a conditional transfer test.
+- E-078 · [R142](../experiments/R142/RUN-001.md) 7acbc31 → 5d496ef. Mixing and separation test the charge residual.
+- E-079 · [R143](../experiments/R143/RUN-001.md) 241026e → 9a78f68. Process norm selection, momentum calibration and two time eliminations.
+- E-080 · [R144](../experiments/R144/RUN-001.md) 107e708 → ae809f8. Maxwell stress, pressure boundary and closure obstruction.
