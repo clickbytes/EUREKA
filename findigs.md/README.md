@@ -17,3 +17,5 @@ Can a transition respond differently to the two equal-energy, equal-momentum sta
 
 - [E-025 · Boundary cancellation and spatial trace response](trace-boundary.md)
 - [E-026/E-027 · Matched pressure geometry and finite-range charge](finite-range.md)
+- [E-028 · Range inference and nuisance ambiguity](range-inverse.md)
+- [E-029 · Conformal source and transition response](conformal-response.md)

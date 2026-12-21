@@ -306,6 +306,31 @@ graph TD
     P039_F05 --> P040_F04
     P040_A04 --> P040_F05
     P040_F04 --> P040_F05
+    P041_A01 --> P041_F01
+    P040_F05 --> P041_F01
+    P041_A02 --> P041_F02
+    P041_F01 --> P041_F02
+    P041_A03 --> P041_F03
+    P040_F04 --> P041_F03
+    P041_A01 --> P041_F04
+    P041_F01 --> P041_F04
+    P016_F01 --> P041_F04
+    P041_A04 --> P041_F05
+    P041_F02 --> P041_F05
+    P040_F03 --> P041_F05
+    P042_A01 --> P042_F01
+    P039_F01 --> P042_F01
+    P042_A02 --> P042_F02
+    P042_F01 --> P042_F02
+    P042_A03 --> P042_F03
+    P042_F01 --> P042_F03
+    P038_F05 --> P042_F03
+    P042_A04 --> P042_F04
+    P042_F01 --> P042_F04
+    P040_F01 --> P042_F04
+    P042_A05 --> P042_F05
+    P042_F03 --> P042_F05
+    P035_F05 --> P042_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -708,3 +733,34 @@ graph TD
 | F03 | Pressure cap | DERIVED | p<=min(Ei/V,2Es/(3V)); abs(Delta Q)<=6E(h-f)/5 | fixed E,a, endpoint split 2/5,3/5 | R87 |
 | F04 | Probe response | CONDITIONAL | A=c²(Delta s/Delta K)(mu+1/r)y | matched metric, nonzero Delta K | R87 |
 | F05 | Two-radius inverse | CONDITIONAL | mu=ln(r1 d1/(r2 d2))/(r2-r1) | nonzero same-sign reversed signals, common gain | R87 |
+
+## [P041](../papers/P041/paper.pdf) · revision 1
+
+- **A01** Static exterior signed readout y=(A exp(-mu r)+B)/r+b with fixed nuisance coefficients
+- **A02** Calibrated radii, bounded absolute readout errors
+- **A03** Calibrated force as negative radial derivative plus fixed offset
+- **A04** Pressure-modulated amplitude from P040 and finite grid budget
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Difference inverse | DERIVED | q=d_(j+1)/d_j=c_(j+1)/c_j=exp(-mu h); mu=-ln q/h | nonzero A, mu>0, equally spaced radii; known vs unknown offset | R88 |
+| F02 | Error intervals | DERIVED | e_j=eps(r_j+r_j+1); f_j=eps(r_j+2r_j+1+r_j+2) | deterministic conservative ratio interval | R88 |
+| F03 | Force transform | CONDITIONAL | rJ-y=mu A exp(-mu r)+dr-b | known relative derivative calibration | R88 |
+| F04 | Distinct radii | DERIVED | four distinct radii identify nonzero exponential plus affine record | mu>0, A!=0 | R88 |
+| F05 | Small-range design | DERIVED | A=O(mu²) implies first difference O(mu³), second O(mu⁴) | fixed spacings, pressure source; declared finite grid | R88 |
+
+## [P042](../papers/P042/paper.pdf) · revision 1
+
+- **A01** Classical canonical scalar and matter S_m[A²g,chi], matter on shell for conservation
+- **A02** Static flat decaying Green model, prescribed source T0 and constant alpha
+- **A03** Universal conformal factor, fixed Jordan matter parameters
+- **A04** Spherical thin shell, continuous scalar, prescribed pressure difference
+- **A05** Stipulated diagonal two-level material Hamiltonian
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Conformal variation | DERIVED | T_E=A^4 T_J; Box psi-mu²psi=-alpha T_E; div T_E=alpha T_E grad psi | classical action, Ward identity on matter equations | R89 |
+| F02 | Prescribed source energy | DERIVED | E_on=-alpha²<T0,K^-1 T0>/2; shell=-alpha² S²(1-exp(-2mu a))/(16pi mu a²) | static decaying, a>0, fixed source | R89 |
+| F03 | Universal scaling | DERIVED | m_E=A m_J; nu_i^E/nu_j^E=nu_i^J/nu_j^J | fixed Jordan parameters, local ratio | R89 |
+| F04 | Scalar traction | DERIVED | [psi_prime]=-alpha S0/(4pi a²); delta sigma=-a[T_rr]/2 | fixed pressure difference, leading order alpha² | R89 |
+| F05 | Transition slope | CONDITIONAL | psi0 d_psi ln Ebar=s; psi0 d_psi ln Delta=K | diagonal Hamiltonian, mean and gap separately defined | R89 |

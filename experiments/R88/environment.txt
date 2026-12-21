@@ -1,0 +1,20 @@
+693beecb15a463d0f7c298229ccb64a6f4c19f0b
+Python 3.12.16
+1.14.0
+-fb888a556e69a1855760a2a24c5664bac6628328 related/ASAP
+-d0c3abf0d28dc68f0f5ee1108fb281f089aaf7ba related/AVED
+-77cd3e758222e66d3e1054685f5a5da842d38fd9 related/DFID
+ bd4b4f2ed3e8a3b8c352ec05f1108e9a30c46323 related/MATTER (v0.33.0-14-gbd4b4f2)
+ 04680c8c23ed664c83dd51f4ec4219f6e90e0322 related/SEED (v0.26-117-g04680c8)
+ 82e26171e497316cfe1476108a5b18db5456cf46 related/SEED-G (heads/main)
+ c3aba9c3d5674c2bb3574b4199a6ba1ce8501b3f related/SIRA (heads/main)
+ 27f8d868ed16cc121bd908dd641cb5859611d6a4 related/SPECIAL-THEORY-OF-OBJECTIVITY (v0.2.0-808-g27f8d868ed)
+ 81f9c6d0a154d31adfbe349c9c9fe3fd56e9613f related/mass-confusion (heads/main)
+ fa10bc3c638e98bb2607ba72ccc7e8e1f99a477d related/objectivity (heads/main)
+-a657f62f5a3dab6330f0fcdb10c5bbfc7311594f related/research-boilerplate
+ 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 related/time-matters (hrcm-0.10.66-22-g4ba4355)
+4c9bca2a7b63b38210cee5b367d4c600613c293aa8e9b270ee013b24526b6ab0  related/SPECIAL-THEORY-OF-OBJECTIVITY/proofs/trace.py
+fd52523ab6efea7e2cb7a7e1eaab53430623fb0a3d239d82f1ce5f9722beee8d  related/SPECIAL-THEORY-OF-OBJECTIVITY/proofs/correspondence.py
+58528449ff81143724c50c35e05a9871864dd653901b418e0a22433b06f63c55  related/SPECIAL-THEORY-OF-OBJECTIVITY/proofs/trace_coupling.py
+614ab4b34ca582ca8e8568a666cbe857af677047b0f437ab89ad8f53ca34226a  related/objectivity/proofs/scale.py
+e5324d4dcff4fa03a633a13a74d8e5c26f843a0e096e0afa0ef3de91d80d355a  related/time-matters/registry/d3.toml

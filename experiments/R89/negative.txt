@@ -1,0 +1,4 @@
+PASS rejected P016/F01
+PASS rejected P016/F01: missing {'P999/F01'}
+PASS rejected ('nodes are in a cycle', ['P016/F01', 'P017/F02', 'P016/F01'])
+PASS rejected Stale atlas. Run python tools/check.py --write

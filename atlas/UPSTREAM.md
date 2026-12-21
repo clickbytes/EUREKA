@@ -261,3 +261,11 @@ STO E6/E6c and P038/F04–F05 motivate a stipulated Helmholtz response, with kno
 ## R87 — Matched geometry pressure modulation
 
 P039/F01 and P038/F04 give the finite-range charge contrast at fixed radius and energies. STO E10 motivates the weak complete active-energy control; STO E8 and P039/F05 motivate optical and local probe comparisons. [Plan](../experiments/R87/PLAN.md) · [run](../experiments/R87/RUN-001.md).
+
+## R88 — Range inversion with nuisance coefficients
+
+P040/F05 and P039/F05 yield conditional exterior readout; P016/F01 supplies identifiability criterion and P027 finite measurement context. STO TC1–TC2 and Objectivity S2/S3 constrain derivative comparisons; D3-008 supplies possible lapse nuisance. [Plan](../experiments/R88/PLAN.md) · [run](../experiments/R88/RUN-001.md).
+
+## R89 — Variational source and response
+
+STO E2/E8/E9/E10 and TC1–TC2, Objectivity S1/S3, time-matters D3-001/D3-008; P039/F01 and P040/F01 support the prescribed-source/force comparison. Universal conformal ratio cancellation and separate transition slope motivate P043. [Plan](../experiments/R89/PLAN.md) · [run](../experiments/R89/RUN-001.md).

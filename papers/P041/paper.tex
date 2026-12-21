@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P041 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Range inference with residual mass and gain}
+\heading{01 \quad Difference inversion}
+For the conditional exterior readout
+$y(r)=(A e^{-\mu r}+B)/r+b$, let $L(r)=ry(r)$.
+The constant $B$ represents a residual mass/lapse coefficient;
+$b$ is a fixed offset. For equal radius gaps $h>0$, set
+$q=e^{-\mu h}$ and $L_j=L(r_0+jh)$. First differences after
+subtracting the known $b r_j$ have ratio $q$. If $b$ is unknown,
+second differences have ratio $q$. For finite positive $\mu$
+and nonzero $A$, three positions with known $b$ or four with
+unknown $b$ identify the range and the remaining coefficients.
+At zero range or zero amplitude the exponential record is
+affine and range inference fails.
+\heading{02 \quad Error intervals}
+If $|\delta y_j|\le\epsilon$, the error of $L_j$ is at most
+$r_j\epsilon$. The first-difference radii are
+$\epsilon(r_j+r_{j+1})$, and second-difference radii are
+$\epsilon(r_j+2r_{j+1}+r_{j+2})$.
+When the denominator interval excludes zero, interval division
+and intersection with $0<q\le1$ enclose the possible range.
+Shared observations correlate adjacent differences, so the
+independent quotient enclosure can overestimate width.
+At small $\mu$, the R87 pressure-induced amplitude is $O(\mu^2)$
+and the difference signals scale as $\mu^3$ and $\mu^4$.
+\heading{03 \quad Force and clock comparison}
+A separately calibrated force proxy $J=-y_{\rm physical}'+d$
+has the same residual mass term with another radial factor.
+The combination $rJ-y$ eliminates $B$ and yields
+$\mu A e^{-\mu r}+dr-b$. If both offsets are known or removed
+by reversal, two radii suffice. Unknown relative gain restores
+the mass term. An explicit two-radius alternative record with
+different $\mu$ and altered gain gives identical clock and force
+readings under the declared nuisance model.
+\newpage
+\banner{IDENTIFIABILITY AND DESIGN}
+\heading{04 \quad Distinct radii}
+Suppose two different positive ranges and amplitudes yield the
+same four distinct-radius records. Their difference in $L$ is
+a sum of two exponentials and an affine function, with four zeros.
+Its second derivative is a difference of two exponentials and
+has at most one zero unless degenerate. Rolle's theorem would
+require at least two zeros, excluding this case. With $\mu$
+known and nonzero, the exponential and affine coefficients are
+unique at three distinct positions. At three positions with
+unknown offset, distinct ranges can be fitted exactly.
+\heading{05 \quad Finite sampling budget}
+For nominal $\mu=1/2$, $A=1$, radius interval $[2,6]$ and
+$\epsilon=10^{-8}$, scan all equally spaced subgrids whose
+starts and steps are multiples of $1/6$ in the chosen units.
+The conservative interval widths are smallest at the full
+span. The three-position known-offset width is about
+$1.42695\,10^{-6}$; the four-position unknown-offset width
+is about $8.55756\,10^{-6}$. At $\mu=0.001,A=\mu^2$
+the declared error overwhelms both difference signals.
+These are finite-grid design controls, with no universal
+optimality claim.
+\heading{References and audit}
+{\small R88 frozen plan \texttt{6597930}; P040/F05, P039/F05,
+P016 and P027. STO \texttt{27f8d868} E8/TC1--TC2,
+objectivity \texttt{fa10bc3c}, time-matters \texttt{4ba43553}
+D3-008. Evidence inverse.md, uncertainty.md and force.md;
+exact and 50-digit development checks. Conditional source
+and transition model. No empirical range estimate.}
+\finalpage
+\end{document}

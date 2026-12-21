@@ -1,0 +1,77 @@
+{
+  "paper": "P042",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Classical canonical scalar and matter S_m[A²g,chi], matter on shell for conservation",
+    "A02": "Static flat decaying Green model, prescribed source T0 and constant alpha",
+    "A03": "Universal conformal factor, fixed Jordan matter parameters",
+    "A04": "Spherical thin shell, continuous scalar, prescribed pressure difference",
+    "A05": "Stipulated diagonal two-level material Hamiltonian"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Conformal variation",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P039/F01"
+      ],
+      "expression": "T_E=A^4 T_J; Box psi-mu²psi=-alpha T_E; div T_E=alpha T_E grad psi",
+      "domain": "classical action, Ward identity on matter equations",
+      "check": "R89"
+    },
+    {
+      "id": "F02",
+      "model": "Prescribed source energy",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "F01"
+      ],
+      "expression": "E_on=-alpha²<T0,K^-1 T0>/2; shell=-alpha² S²(1-exp(-2mu a))/(16pi mu a²)",
+      "domain": "static decaying, a>0, fixed source",
+      "check": "R89"
+    },
+    {
+      "id": "F03",
+      "model": "Universal scaling",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "F01",
+        "P038/F05"
+      ],
+      "expression": "m_E=A m_J; nu_i^E/nu_j^E=nu_i^J/nu_j^J",
+      "domain": "fixed Jordan parameters, local ratio",
+      "check": "R89"
+    },
+    {
+      "id": "F04",
+      "model": "Scalar traction",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "F01",
+        "P040/F01"
+      ],
+      "expression": "[psi_prime]=-alpha S0/(4pi a²); delta sigma=-a[T_rr]/2",
+      "domain": "fixed pressure difference, leading order alpha²",
+      "check": "R89"
+    },
+    {
+      "id": "F05",
+      "model": "Transition slope",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A05",
+        "F03",
+        "P035/F05"
+      ],
+      "expression": "psi0 d_psi ln Ebar=s; psi0 d_psi ln Delta=K",
+      "domain": "diagonal Hamiltonian, mean and gap separately defined",
+      "check": "R89"
+    }
+  ]
+}

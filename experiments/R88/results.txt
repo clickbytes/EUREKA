@@ -1,0 +1,14 @@
+PASS derivative cancellation, offset and unknown gain identities
+alternative mu, A, B, b, h 0.55 1.8732049893253 1.1636463761346 0.074288365711477 0.99937173733308 max abs residual 1.3363824e-51
+PASS known-offset first differences and unknown-offset second differences
+PASS exact q=1/2 reconstruction and three-radius ambiguity
+PASS distinct-radius zero-count/rank ingredients; zero-signal degeneracy
+small-mu curvature, quadratic asymptotic, relative difference = 9.9999998e-17 1.0e-16 2.0e-8
+PASS exact first/second difference identities and deterministic error radii
+PASS interval quotient/domain and sign controls
+known b grid [2,4,6]: mu interval = 0.499999286526837184 0.50000071347381273 width= 1.42694697555e-6
+unknown b grid [2,10/3,14/3,6]: mu interval = 0.499995721223845774 0.500004278787464905 width= 8.55756361913e-6
+grid scan /6 increments optimal (known b): start, step, width = 2.0 2.0 1.42694697555e-6
+grid scan /6 increments optimal (unknown b): start, step, width = 2.0 1.3333333 8.55756361913e-6
+PASS small-range A=mu^2 signal rejected as unbounded under 1e-8 noise
+50-digit nominal residuals: 1.3363824e-51 1.3363824e-51

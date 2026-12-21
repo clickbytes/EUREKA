@@ -1,0 +1,75 @@
+{
+  "paper": "P041",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Static exterior signed readout y=(A exp(-mu r)+B)/r+b with fixed nuisance coefficients",
+    "A02": "Calibrated radii, bounded absolute readout errors",
+    "A03": "Calibrated force as negative radial derivative plus fixed offset",
+    "A04": "Pressure-modulated amplitude from P040 and finite grid budget"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Difference inverse",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P040/F05"
+      ],
+      "expression": "q=d_(j+1)/d_j=c_(j+1)/c_j=exp(-mu h); mu=-ln q/h",
+      "domain": "nonzero A, mu>0, equally spaced radii; known vs unknown offset",
+      "check": "R88"
+    },
+    {
+      "id": "F02",
+      "model": "Error intervals",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "F01"
+      ],
+      "expression": "e_j=eps(r_j+r_j+1); f_j=eps(r_j+2r_j+1+r_j+2)",
+      "domain": "deterministic conservative ratio interval",
+      "check": "R88"
+    },
+    {
+      "id": "F03",
+      "model": "Force transform",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "P040/F04"
+      ],
+      "expression": "rJ-y=mu A exp(-mu r)+dr-b",
+      "domain": "known relative derivative calibration",
+      "check": "R88"
+    },
+    {
+      "id": "F04",
+      "model": "Distinct radii",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "F01",
+        "P016/F01"
+      ],
+      "expression": "four distinct radii identify nonzero exponential plus affine record",
+      "domain": "mu>0, A!=0",
+      "check": "R88"
+    },
+    {
+      "id": "F05",
+      "model": "Small-range design",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "F02",
+        "P040/F03"
+      ],
+      "expression": "A=O(mu²) implies first difference O(mu³), second O(mu⁴)",
+      "domain": "fixed spacings, pressure source; declared finite grid",
+      "check": "R88"
+    }
+  ]
+}

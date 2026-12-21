@@ -65,3 +65,5 @@ then test identifiability under alternative response assumptions. Execution pend
 R85 produced [P038 · From field trace to a clock response](papers/P038/paper.pdf), connecting P037, STO E6 and time-matters D3-008.
 R86 produced [P039 · Finite-range transfer of hidden stress information](papers/P039/paper.pdf), connecting P038 to a conditional trace mediator.
 R87 produced [P040 · Matched geometry pressure modulation](papers/P040/paper.pdf), comparing complete pressure-supported sources with the weak metric and finite-range probe.
+R88 produced [P041 · Range inference with residual mass and gain](papers/P041/paper.pdf), connecting P040 to identifiable finite measurements and deterministic error.
+R89 produced [P042 · Trace-mediated response from a matter action](papers/P042/paper.pdf), connecting P039/P040 to conservation and universal versus differential response.

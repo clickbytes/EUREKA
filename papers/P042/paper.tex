@@ -1,0 +1,79 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P042 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Trace-mediated response from a matter action}
+\heading{01 \quad One source convention}
+Take canonical scalar $\psi$ of mass parameter $\mu$ and
+matter action $S_m[A^2(\psi)g,\chi]$, with $A>0$.
+Let $\alpha=d\ln A/d\psi$. Metric variation gives
+$T^E_{\mu\nu}=A^2T^J_{\mu\nu}$ and $T_E=A^4T_J$.
+Scalar variation yields $\Box\psi-\mu^2\psi=-\alpha T_E$.
+The on-shell matter divergence is $\alpha T_E\nabla^\nu\psi$;
+the canonical scalar stress has the opposite divergence.
+Consequently the combined tensor is conserved. Constant $A$
+or vanishing matter trace removes the source at the classical
+level. A positive point rest mass has negative trace.
+\heading{02 \quad Prescribed-source energy}
+For constant $\alpha$ and static trace $T_0$, take the
+decaying solution of $K\psi=\alpha T_0$, $K=-\nabla^2+\mu^2$.
+The stationary value of
+$\frac12\langle\psi,K\psi\rangle-\alpha\langle T_0,\psi\rangle$
+is $-\alpha^2\langle T_0,K^{-1}T_0\rangle/2$.
+The field contribution alone is positive.
+A finite thin shell has the self-energy on the final sheet.
+Its $\mu\to0$ limit is $-\alpha^2 S^2/(8\pi a)$ and
+the point limit is singular. Reciprocity of the symmetric
+Green function fixes cross terms without double counting.
+A prescribed-source functional does not determine the full
+material support energy. Force and field energy corrections
+are of order $\alpha^2$ for a fixed source, while the
+mediator profile is order $\alpha$.
+\heading{03 \quad Universal response}
+Point mass action $-m_J\int A(\psi)ds$ gives $m_E=A m_J$.
+With fixed Jordan matter parameters, dimensional frequencies
+scale by the same factor locally. Their ratios are unchanged.
+Universal scaling also gives identical logarithmic mass
+gradients for different probes at the same event and velocity.
+Null curves are conformally preserved as unparameterized paths.
+A relative clock response requires an additional
+transition-dependent coupling.
+\newpage
+\banner{BACKREACTION AND CALIBRATION}
+\heading{04 \quad Shell force and pressure correction}
+For finite shell radius $a$ and fixed integrated source $S_0$,
+the regular and decaying scalar solutions are continuous.
+The derivative jump is $[\psi']=-\alpha S_0/(4\pi a^2)$.
+The jump of radial canonical scalar stress is
+the derivative jump times the mean limiting derivative.
+For prescribed fluid pressure difference, this changes
+the shell tension by $-a[T^\psi_{rr}]/2$.
+For nonzero matter trace, hydrostatic force balance in the
+flat scalar model includes $p'=\alpha T_m\psi'$.
+Radiation trace vanishes at the classical ideal-fluid level.
+Thus source profiles held fixed to compute the leading field
+require mechanical and energy recalibration at order $\alpha^2$.
+\heading{05 \quad Why a transition law is needed}
+If species have independent logarithmic mass and transition
+derivatives $s_i,K_i$, differential force/clock readings
+measure products of the scalar scale with differences of these
+sensitivities. The common product scaling leaves all such
+readings unchanged. Independent amplitude or calibrated
+sensitivity can remove the algebraic ambiguity.
+A two-level Hamiltonian
+$M_0e^{s\psi/\psi_0}I+\Delta_0 e^{K\psi/\psi_0}\sigma_z/2$
+has fixed reference eigenenergies independent of $s,K$.
+The arithmetic mean energy slope and transition gap slope
+differ if $s\ne K$. A definite occupied state includes the
+gap derivative in its own energy response; the example
+therefore requires a specified state or ensemble.
+\heading{References and audit}
+{\small R89 plan \texttt{f7cfdbd}; P039, P040, P041.
+STO \texttt{27f8d868} E2/E8/E9/E10, TC1--TC2;
+objectivity \texttt{fa10bc3c} S1--S3; time-matters
+\texttt{4ba43553} D3-001/D3-008. R89 conformal, energy,
+traction and response checks. Classical conditional action
+and prescribed-source limits; no measured clock signal.}
+\finalpage
+\end{document}

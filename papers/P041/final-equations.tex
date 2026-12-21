@@ -1,0 +1,37 @@
+\titleline{Calibrated range inference}
+$r>a$, $h>0$, $\mu>0$, $A\ne0$, $L_j=r_jy_j$,
+$r_j=r_0+jh$. $y,b$ dimensionless; $A,B$ length.
+\heading{F01 \quad Difference ratio}
+$L_j=Ae^{-\mu r_j}+B+b r_j$.
+For known $b$, $d_j=L_{j+1}-L_j-bh$; otherwise
+$c_j=L_{j+2}-2L_{j+1}+L_j$.
+\[
+ \boxed{q=d_{j+1}/d_j=c_{j+1}/c_j=e^{-\mu h}},
+ \qquad \mu=-\ln(q)/h.
+\]
+Use either ratio with its own settings; finite positive range gives $0<q<1$.
+\heading{F02 \quad Error enclosure}
+\[
+ e_j=\epsilon(r_j+r_{j+1}),\quad
+ f_j=\epsilon(r_j+2r_{j+1}+r_{j+2}).
+\]
+Interval division when denominator excludes zero, followed by
+$-\ln(q)/h$ on the positive feasible ratio interval.
+\heading{F03 \quad Paired derivative proxy}
+$J=-y_{\rm physical}'+d$ and $y=y_{\rm physical}+b$:
+\[
+ \boxed{rJ-y=\mu A e^{-\mu r}+dr-b}.
+\]
+Known relative calibration required.
+\heading{F04 \quad Exact recovery}
+Four distinct radii identify the nonzero exponential and affine
+record with $\mu>0$. Three points with unknown offset allow
+different ranges. At $\mu=0$ only $A+B,b$ remain.
+\heading{F05 \quad Suppression and finite grid}
+For $A=O(\mu^2)$ as in P040 pressure control:
+\[
+ \boxed{d_j=O(\mu^3),\qquad c_j=O(\mu^4)}.
+\]
+Nominal grid optima: $(2,4,6)$ with known offset and
+$(2,10/3,14/3,6)$ with unknown offset, for declared $[2,6]$,
+step/start grid $1/6$, $\mu=1/2$, $A=1$, $\epsilon=10^{-8}$.

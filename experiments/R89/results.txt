@@ -1,0 +1,13 @@
+PASS A² covariant tensor and A⁴ trace conversion
+PASS scalar source/Ward exchange cancellation and scalar divergence
+PASS point mass sign, universal ratio cancellation, nonuniversal control
+PASS alpha=0 and traceless-source zero controls
+PASS exact self-energy, massless limit, reciprocity, coincidence, and alpha=0
+50-digit two-shell angular integral and closed kernel: 0.009774192026255251615338247 0.009774192026255251615338247
+absolute, normalized residual: 1.2154327e-63 1.2154327e-63
+PASS direct thin-shell angular quadrature against R86 Green field
+PASS universal ratio cancellation, product null family and independent two-level gap slopes
+PASS shell field continuity and derivative jump [psi'] = -alpha*S0/(4pi*a^2)
+PASS averaged-derivative traction identity and massless limit: S0**2*alpha**2/(32*pi**2*a**4)
+PASS corrected tension sign; radiation/alpha-zero exchange controls are algebraic
+50-digit sample Trr jump = 0.000831335866538945729276096 relative factorization residual = 0.0
