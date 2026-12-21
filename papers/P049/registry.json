@@ -1,6 +1,6 @@
 {
   "paper": "P049",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "Normalized nonnegative direction-cosine probability measure on [-1,1] with known incident energy density E>0",
@@ -13,7 +13,10 @@
       "id": "F01",
       "model": "First-moment force envelope",
       "status": "DERIVED",
-      "parents": ["A01", "A02"],
+      "parents": [
+        "A01",
+        "A02"
+      ],
       "expression": "h=E_w[mu|mu|]; h in [L(m),U(m)], U(m)=-m^2 for m<=1-sqrt(2), else c_*m+e_*, L(m)=-U(-m)",
       "domain": "m=E_w[mu] in [-1,1], c_*=2(sqrt(2)-1), e_*=3-2sqrt(2)",
       "check": "R96"
@@ -22,7 +25,11 @@
       "id": "F02",
       "model": "Zero-flux second-moment envelope",
       "status": "DERIVED",
-      "parents": ["A01", "A02", "F01"],
+      "parents": [
+        "A01",
+        "A02",
+        "F01"
+      ],
       "expression": "m_1=0, m_2=s implies -s(1-s)/(1+s)<=h<=s(1-s)/(1+s)",
       "domain": "0<=s=E_w[mu^2]<=1; endpoints attained by two atoms and mirrors",
       "check": "R96"
@@ -31,16 +38,24 @@
       "id": "F03",
       "model": "Feasible first-second-directional moment interval",
       "status": "DERIVED",
-      "parents": ["A01", "F02"],
-      "expression": "m^2<=s<=1; a_-=(|m|+s)^2/(1+2|m|+s), a_+ as split feasibility upper endpoint, h=sgn(m)(2a-s)",
-      "domain": "-1<=m<=1; m=0 uses signed positive-side split; at most three atoms attain endpoints",
+      "parents": [
+        "A01",
+        "F02"
+      ],
+      "expression": "M=|m|<1; a in [a_-,a_+]; a_-=(M+s)^2/(1+2M+s), t=(M+s)/2, a1=(s-M²)/(1+s-2M); a_+=min(s,a1) if a1>=t else min(s,t); h=e(2a-s), e=1 for m>=0 else -1; |m|=s=1 implies h=m",
+      "domain": "-1<=m<=1, m²<=s<=1; endpoint case handled separately; at most three atoms attain endpoints",
       "check": "R96"
     },
     {
       "id": "F04",
       "model": "Full-tensor force degeneracy",
       "status": "COUNTEREXAMPLE",
-      "parents": ["A01", "A02", "A03", "F02"],
+      "parents": [
+        "A01",
+        "A02",
+        "A03",
+        "F02"
+      ],
       "expression": "T/E=diag(1,(1-s)/2,(1-s)/2,s), T^{0z}=0, while absorber force/E=h can be +/-s(1-s)/(1+s)",
       "domain": "axial 3D massless radiation with uniform azimuth and the declared stationary absorber boundary",
       "check": "R96"
@@ -49,7 +64,14 @@
       "id": "F05",
       "model": "Higher-moment collision and sensor",
       "status": "CONDITIONAL",
-      "parents": ["A01", "A02", "F01", "F02", "F03", "F04"],
+      "parents": [
+        "A01",
+        "A02",
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ],
       "expression": "h_hat=m_1/3+2m_3/3 with error<=sqrt(3)/54; P_+-P_-=E h exactly",
       "domain": "normalized nonnegative angular measure; stated direct hemisphere sensor assumes ideal absorption",
       "check": "R96"

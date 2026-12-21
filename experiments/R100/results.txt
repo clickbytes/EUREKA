@@ -1,0 +1,8 @@
+PASS complete isolated four-momentum and distinct target-only phase intervals; rate difference 25/18
+PASS invariant phase integrand and Jensen/speed-cap bounds
+PASS feasibility and endpoint equality witnesses: A=10, B=2, V=.6, u=.2
+50-digit sharp interval I = [ 6.4 ,  9.6 ] J s
+PASS rest, zero-momentum collapse and independent integral sensor identity
+PASS order-swapped target intermediates timelike and final four-momentum equal
+PASS exact proper-time and mass-integral order differences; symmetric control
+50-digit delta tau, delta I, delta cycles = 0.02556215344805231044259 1.388888888888888888889 0.2210485320720768552346

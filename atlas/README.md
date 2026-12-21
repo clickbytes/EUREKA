@@ -445,6 +445,29 @@ graph TD
     P051_F01 --> P051_F04
     P051_A05 --> P051_F05
     P001_F01 --> P051_F05
+    P052_A01 --> P052_F01
+    P051_F05 --> P052_F01
+    P052_A02 --> P052_F02
+    P051_F05 --> P052_F02
+    P052_A03 --> P052_F03
+    P051_F03 --> P052_F03
+    P052_A04 --> P052_F04
+    P001_F01 --> P052_F04
+    P052_A05 --> P052_F05
+    P033_F01 --> P052_F05
+    P053_A01 --> P053_F01
+    P052_F04 --> P053_F01
+    P053_A02 --> P053_F02
+    P053_F01 --> P053_F02
+    P052_F05 --> P053_F02
+    P053_A03 --> P053_F03
+    P044_F02 --> P053_F03
+    P053_A03 --> P053_F04
+    P053_F03 --> P053_F04
+    P017_F01 --> P053_F04
+    P053_A04 --> P053_F05
+    P053_F01 --> P053_F05
+    P038_F04 --> P053_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -940,7 +963,7 @@ graph TD
 | F04 | Mixture | CONDITIONAL | g_lambda=(1-lambda)g_root+lambda g_logcosh; endpoint lambda(1-ln2) | lambda in [0,1]; strict interior; norm residual positive for lambda>0 | R93 |
 | F05 | Finite secant check | DERIVED | z1<=-(g2-g1)/(beta2-beta1)<=z2 | monotone z, exact speed calibration | R93 |
 
-## [P047](../papers/P047/paper.pdf) · revision 1
+## [P047](../papers/P047/paper.pdf) · revision 2
 
 - **A01** Cold one-species reversible fluid at fixed composition and particle number; n>0
 - **A02** Static hydrostatic perfect-fluid equilibrium, positive enthalpy, calibrated lapse and density
@@ -951,15 +974,15 @@ graph TD
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | Cold pressure-energy reconstruction | DERIVED | P=n epsilon_prime-epsilon; epsilon/n=C+integral(P/n^2)dn | n>0, fixed composition, cold reversible fluid | R94 |
-| F02 | Klein lapse recovery of pressure null constant | CONDITIONAL | N mu_ch=constant; C=(lambda q2-q1)/(1-lambda) | lambda=N2/N1 != 1, positive mu_ch, calibrated density and lapse ratio | R94 |
+| F02 | Klein lapse recovery of pressure null constant | CONDITIONAL | N mu_ch=constant; C=(lambda q2-q1)/(1-lambda) | lambda=N2/N1 != 1 and q1!=q2, positive mu_ch, calibrated density and lapse ratio; equal q with unequal lapse incompatible, equal lapse and equal q leaves C free | R94 |
 | F03 | Polytrope DEC and causal sound bound | DERIVED | C lower bound: DEC endpoint for Gamma<2; C>=0 at Gamma=2; causal endpoint for Gamma>2 | K>0, Gamma>1, n in [n_min,n_max] with n_min>0 | R94 |
 | F04 | Local TOV energy-density inversion | CONDITIONAL | epsilon=-P' r(r-2m)/(m+4 pi r^3 P)-P | r>2m, active coefficient nonzero; calibrated local m,r,P' | R94 |
 | F05 | Composition-dependent pressure null family | CONDITIONAL | epsilon(n,x)=n[C(x)+integral(P(s,x)/s^2)ds] | n>0, differentiable composition domain; fixed-composition volume variation | R94 |
 
-## [P048](../papers/P048/paper.pdf) · revision 1
+## [P048](../papers/P048/paper.pdf) · revision 2
 
 - **A01** Warm differentiable Helmholtz free density, fixed-T compression
-- **A02** Static equilibrium with thermodynamic sensors
+- **A02** Static isotropic perfect fluid in local reversible thermal and chemical equilibrium, calibrated thermodynamic sensors, Tolman and Klein equilibrium premises
 - **A03** Static spherical anisotropic conservation with positive enthalpy
 - **A04** Warm composition ray and calibrated residual derivatives
 
@@ -971,7 +994,7 @@ graph TD
 | F04 | Anisotropic lapse | DERIVED | (ln N)_prime=-p_r_prime/w+2Delta/(r w) | static spherical conservation, positive enthalpy | R95 |
 | F05 | Composition loop | DERIVED | A=C_T; B=C_x; loop(A dT+B dx)=0 | compatible smooth potential on simply connected domain | R95 |
 
-## [P049](../papers/P049/paper.pdf) · revision 1
+## [P049](../papers/P049/paper.pdf) · revision 2
 
 - **A01** Normalized nonnegative direction-cosine probability measure on [-1,1] with known incident energy density E>0
 - **A02** Ideal stationary two-sided absorber with perfect absorption, no re-emission, and signed incident momentum transfer
@@ -982,7 +1005,7 @@ graph TD
 |---|---|---|---|---|---|
 | F01 | First-moment force envelope | DERIVED | h=E_w[mu&#124;mu&#124;]; h in [L(m),U(m)], U(m)=-m^2 for m<=1-sqrt(2), else c_*m+e_*, L(m)=-U(-m) | m=E_w[mu] in [-1,1], c_*=2(sqrt(2)-1), e_*=3-2sqrt(2) | R96 |
 | F02 | Zero-flux second-moment envelope | DERIVED | m_1=0, m_2=s implies -s(1-s)/(1+s)<=h<=s(1-s)/(1+s) | 0<=s=E_w[mu^2]<=1; endpoints attained by two atoms and mirrors | R96 |
-| F03 | Feasible first-second-directional moment interval | DERIVED | m^2<=s<=1; a_-=(&#124;m&#124;+s)^2/(1+2&#124;m&#124;+s), a_+ as split feasibility upper endpoint, h=sgn(m)(2a-s) | -1<=m<=1; m=0 uses signed positive-side split; at most three atoms attain endpoints | R96 |
+| F03 | Feasible first-second-directional moment interval | DERIVED | M=&#124;m&#124;<1; a in [a_-,a_+]; a_-=(M+s)^2/(1+2M+s), t=(M+s)/2, a1=(s-M²)/(1+s-2M); a_+=min(s,a1) if a1>=t else min(s,t); h=e(2a-s), e=1 for m>=0 else -1; &#124;m&#124;=s=1 implies h=m | -1<=m<=1, m²<=s<=1; endpoint case handled separately; at most three atoms attain endpoints | R96 |
 | F04 | Full-tensor force degeneracy | COUNTEREXAMPLE | T/E=diag(1,(1-s)/2,(1-s)/2,s), T^{0z}=0, while absorber force/E=h can be +/-s(1-s)/(1+s) | axial 3D massless radiation with uniform azimuth and the declared stationary absorber boundary | R96 |
 | F05 | Higher-moment collision and sensor | CONDITIONAL | h_hat=m_1/3+2m_3/3 with error<=sqrt(3)/54; P_+-P_-=E h exactly | normalized nonnegative angular measure; stated direct hemisphere sensor assumes ideal absorption | R96 |
 
@@ -1016,3 +1039,34 @@ graph TD
 | F03 | Joint rank | DERIVED | marginal null dimension (n-1)(m-1); response invariant iff R_ij=r_i+c_j | full finite grid, positive marginals | R98 |
 | F04 | Doppler spectral scan | DERIVED | F=exp(-2eta) U_plus(nuc exp eta)-exp(2eta) U_minus(nuc exp(-eta)) | collinear threshold; combined scan nonunique | R98 |
 | F05 | Recoil | DERIVED | M_prime c²=sqrt((Mc²)²+2Mc² e); K=Mc²+e-M_prime c² | initial resting target; one fully absorbed photon | R98 |
+
+## [P052](../papers/P052/paper.pdf) · revision 1
+
+- **A01** Relativistic recoil at fixed mass restored by external reset before each event
+- **A02** Isolated absorption, known total incoming energy and axial moment when specified
+- **A03** Two-direction, two-frequency fixed equal marginals and stipulated absorption
+- **A04** Initial resting object emitting two opposite photons
+- **A05** Stipulated mass phase and recoil-free monotone mass loss
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Reset recoil bounds | DERIVED | n K(L/n)<=sum K(e_j)<=K(L) | nonnegative energies with sum L; fixed reset mass | R99 |
+| F02 | Isolated absorption | DERIVED | sqrt((Mc²+L)²-L²s)<=M_prime c²<=Mc²+L | axial known second moment s; unrestricted s=1 | R99 |
+| F03 | Selective transfer | DERIVED | W=[t,1/2-t;1/2-t,t]; linear response extrema at endpoints | fixed equal marginals, t in [0,1/2] | R99 |
+| F04 | Asymmetric emission | DERIVED | M_f c²=sqrt((M0-L)²-J²) | M0>L+abs(J), modern four-momentum | R99 |
+| F05 | Mass-history phase | CONDITIONAL | Mf T+Delta²/(2a)<=integral M dtau<=Mi T-Delta²/(2a) | rate cap a>0, aT>=Delta, recoil-free mass histories | R99 |
+
+## [P053](../papers/P053/paper.pdf) · revision 1
+
+- **A01** Prescribed isolated two-photon lab momenta, piecewise coasting target during open emission
+- **A02** Conditional Compton phase functional
+- **A03** Positive-energy timelike history, relaxed speed cap and integrated records
+- **A04** Closed coasting full stress tensor and finite moment assumptions
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Order witness | COUNTEREXAMPLE | initial (10,0), final (7,1), intermediate (9,-1) vs (8,2) | normalized c=1, prescribed emission energies | R100 |
+| F02 | History difference | CONDITIONAL | mass phase energy rates 80/9 vs 15/2; proper time rates sqrt80/9 vs sqrt60/8 | intermediate common lab duration | R100 |
+| F03 | Lab integrand | DERIVED | M c² dtau=(E-c² p²/E)dt | timelike kinematic identity | R100 |
+| F04 | Sharp interval | DERIVED | (1-V²/c²)A<=integral M c² dtau<=A-c²&#124;B&#124;²/A | relaxed profiles, &#124;v&#124;<=V<c, A>0, B feasible | R100 |
+| F05 | Boundary distinction | CONDITIONAL | integral L dt+Delta G=M c² Delta tau for closed coasting system | complete finite-moment support, not emission impulse | R100 |

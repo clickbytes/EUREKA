@@ -1,6 +1,6 @@
 {
   "paper": "P047",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "Cold one-species reversible fluid at fixed composition and particle number; n>0",
@@ -32,7 +32,7 @@
         "F01"
       ],
       "expression": "N mu_ch=constant; C=(lambda q2-q1)/(1-lambda)",
-      "domain": "lambda=N2/N1 != 1, positive mu_ch, calibrated density and lapse ratio",
+      "domain": "lambda=N2/N1 != 1 and q1!=q2, positive mu_ch, calibrated density and lapse ratio; equal q with unequal lapse incompatible, equal lapse and equal q leaves C free",
       "check": "R94"
     },
     {

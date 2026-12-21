@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P052 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Energy-transfer histories and phase records}
+\heading{01 \quad Reset recoil partition}
+For an initially resting target with mass $M$, each isolated
+absorption of energy $e$ gives recoil kinetic energy
+$K(e)=Mc^2+e-\sqrt{M^2c^4+2Mc^2e}$. It is strictly convex,
+$K(0)=0$. Under an external reset restoring $M$ and rest
+before each event, fixed total energy $L$ and count $n$
+give minimum recoil sum $nK(L/n)$ and maximum $K(L)$
+when zero-energy endpoints are allowed. With cap $B$,
+fill $\lfloor L/B\rfloor$ slots then one remainder, subject
+to $L\le nB$. Reset energy and momentum require an
+external budget; an isolated multievent final composite
+has a different calculation.
+\heading{02 \quad Isolated invariant interval}
+The total incoming photon energy $L$ and net momentum $P$
+give final invariant energy
+$\sqrt{(Mc^2+L)^2-c^2|P|^2}$. The causal bound
+$c|P|\le L$ gives the sharp interval between collinear
+and balanced arrivals. If the radiation is axial with
+known squared cosine mean $s$, then $c|P|\le L\sqrt{s}$,
+tight for a directional cone with constant cosine.
+Scalar average radiation pressure supplies no such
+independent directional second moment.
+\heading{03 \quad Selective energy and momentum transfer}
+On the two-direction/two-frequency equal-marginal grid of
+P051, a single joint fraction $t\in[0,1/2]$ determines
+every cell. Each spectral/angular detector response is
+affine in $t$, so its sharp range is obtained at the two
+endpoints. Grey, spectral-only, angular-only and joint
+selectors give different combinations of absorbed energy,
+momentum and photon count. Spectral-only high-frequency
+absorption preserves energy and count while signed force
+spans both signs.
+\newpage
+\banner{EMISSION AND HISTORY}
+\heading{04 \quad Asymmetric emitted light}
+Let initial rest energy be $M_0$ and emitted photon
+energies in opposite directions be $L_1,L_2$. Put
+$L=L_1+L_2$, $J=L_1-L_2$. Final invariant rest energy
+is $\sqrt{(M_0-L)^2-J^2}$ if $M_0>L+|J|$.
+The mass-energy loss is $L$ plus positive recoil kinetic
+energy when $J\ne0$. Symmetric emission returns exactly
+$L$ as in R01's no-recoil comparison. Photon boosts
+transform the sum as $\gamma(L-\beta J)$ and imbalance
+as $\gamma(J-\beta L)$; the final object also has
+transformed momentum. The modern four-momentum control
+makes the rest frame and system boundary explicit.
+\heading{05 \quad Equal endpoints, unequal phase}
+For a recoil-free target with monotone decreasing mass
+from $M_i$ to $M_f$ over proper duration $T$, the conditional
+Compton phase integral lies between the endpoint mass-time
+products. At allowed rate cap $a$, the interval tightens
+by $\Delta^2/(2a)$ at each end, $\Delta=M_i-M_f$.
+Early and late maximal-rate loss schedules attain it.
+The time moment of emitted mass restores the model phase
+exactly by integration by parts. The complete isolated
+system including emitted radiation is distinct from the
+target, and an operational transition needs a separate model.
+\heading{References and audit}
+{\small R99 plan \texttt{dba1437}; P051, R01/P001, P017, P033.
+STO \texttt{27f8d868} E3/E6; MATTER \texttt{bd4b4f2} PSS;
+SIRA \texttt{c3aba9c3}; time-matters \texttt{4ba43553}.
+Exact and 50-digit development checks. No empirical
+emission or clock model claimed.}
+\finalpage
+\end{document}

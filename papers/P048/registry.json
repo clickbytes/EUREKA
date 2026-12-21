@@ -1,10 +1,10 @@
 {
   "paper": "P048",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "Warm differentiable Helmholtz free density, fixed-T compression",
-    "A02": "Static equilibrium with thermodynamic sensors",
+    "A02": "Static isotropic perfect fluid in local reversible thermal and chemical equilibrium, calibrated thermodynamic sensors, Tolman and Klein equilibrium premises",
     "A03": "Static spherical anisotropic conservation with positive enthalpy",
     "A04": "Warm composition ray and calibrated residual derivatives"
   },

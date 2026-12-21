@@ -293,3 +293,7 @@ STO E9b/E10 and SIRA R74, MATTER thermodynamic composition context; P046 inverse
 ## R96–R98 — Directional and spectral radiation records
 
 SIRA N13 and MATTER PSS motivate sharp force envelope and identical full stress tensor collision. Lorentz boost yields moving absorber kernel, ideal velocity-continuous scan and finite measurement fibres. Joint spectral-directional response and recoil controls link to P001/R01 and P033. [R96](../experiments/R96/PLAN.md) · [R97](../experiments/R97/PLAN.md) · [R98](../experiments/R98/PLAN.md).
+
+## R99–R100 — Recoil and phase history
+
+R01/P001 symmetric emission, MATTER PSS energy-momentum accounting, P051 selective absorption, STO E3/E6, P033 phase conversion, P017 sharp speed records and time-matters D1-065/P044. Fixed-mass reset partition and isolated invariant intervals, asymmetric emission, first temporal loss moment and recoil-order counterexample. Sharp relaxed lab energy/momentum phase enclosure, system boundary control. [R99](../experiments/R99/PLAN.md) · [R100](../experiments/R100/PLAN.md).

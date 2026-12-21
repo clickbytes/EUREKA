@@ -1,0 +1,76 @@
+{
+  "paper": "P053",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Prescribed isolated two-photon lab momenta, piecewise coasting target during open emission",
+    "A02": "Conditional Compton phase functional",
+    "A03": "Positive-energy timelike history, relaxed speed cap and integrated records",
+    "A04": "Closed coasting full stress tensor and finite moment assumptions"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Order witness",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A01",
+        "P052/F04"
+      ],
+      "expression": "initial (10,0), final (7,1), intermediate (9,-1) vs (8,2)",
+      "domain": "normalized c=1, prescribed emission energies",
+      "check": "R100"
+    },
+    {
+      "id": "F02",
+      "model": "History difference",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02",
+        "F01",
+        "P052/F05"
+      ],
+      "expression": "mass phase energy rates 80/9 vs 15/2; proper time rates sqrt80/9 vs sqrt60/8",
+      "domain": "intermediate common lab duration",
+      "check": "R100"
+    },
+    {
+      "id": "F03",
+      "model": "Lab integrand",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "P044/F02"
+      ],
+      "expression": "M c² dtau=(E-c² p²/E)dt",
+      "domain": "timelike kinematic identity",
+      "check": "R100"
+    },
+    {
+      "id": "F04",
+      "model": "Sharp interval",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "F03",
+        "P017/F01"
+      ],
+      "expression": "(1-V²/c²)A<=integral M c² dtau<=A-c²|B|²/A",
+      "domain": "relaxed profiles, |v|<=V<c, A>0, B feasible",
+      "check": "R100"
+    },
+    {
+      "id": "F05",
+      "model": "Boundary distinction",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F01",
+        "P038/F04"
+      ],
+      "expression": "integral L dt+Delta G=M c² Delta tau for closed coasting system",
+      "domain": "complete finite-moment support, not emission impulse",
+      "check": "R100"
+    }
+  ]
+}

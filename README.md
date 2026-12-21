@@ -12,7 +12,7 @@ EUREKA compares physical models one assumption at a time. Every paper ends with 
 
 ## Next research graph
 
-[Can a clock distinguish equal-energy states?](experiments/R85/PLAN.md) R85 follows the R84 trace contrast through confinement, sensor limits and transition calibration. Protocol frozen, execution pending.
+[Emission reachability and operational phase](experiments/R101/PLAN.md) continues R100’s recoil-order witness and reduced-history bounds. Five proposed targets, execution pending.
 
 ## First working paper
 
@@ -71,3 +71,5 @@ flowchart TD
 ## Formula research sessions
 
 - [21 December 2026 coordinated research session](RESEARCH-SESSION-2026-12-21.md) — formula transformations, source comparisons, dependency graph and reproducible discrepancies.
+
+- [21 December 2026 second coordinated session](RESEARCH-SESSION-2026-12-21-02.md) — R85–R100, cross-project formula transformations, checked bounds and next graph.

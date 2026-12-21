@@ -1,0 +1,13 @@
+Gamma= 1.3333 Cmin= -1.58740105196819947 min DEC gap= 0.0 max cs2= 0.666666666666666667
+Gamma= 1.6667 Cmin= -0.314980262473718291 min DEC gap= 0.0 max cs2= 0.833333333333333333
+Gamma= 2.0 Cmin= 0.0 min DEC gap= 0.0 max cs2= 1.0
+Gamma= 3.0 Cmin= 6.0 min DEC gap= 4.0 max cs2= 1.0
+TOV algebraic control Pprime= -9.48477796076937971538793 epsilon rec= 0.8 abs residual= 0.0
+near horizon D/A= 1.26518513239e-10 A/D= 7903981594.45
+PASS exact TOV inverse, pressure/gradient sign and sound-speed inversion
+PASS fixed-N pressure identity, null Cn shift, polytrope and Gamma=1
+PASS exact Klein/R74 inverse, degeneracies and ratio-error conditioning
+50-digit q1,q2,lambda,C recovered = 2.0 4.07936839915898532 0.706277695704321576 3.0
+dC/dlambda at lambda=.999 = 2079368.39916
+PASS multi-species homogeneous null family, equal-pressure distinct equilibria and finite calibration obstruction
+PASS P047 registry parent order and required rendered artifacts

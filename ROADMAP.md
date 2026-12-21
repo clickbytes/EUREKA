@@ -76,3 +76,6 @@ R95 produced [P048 · Warm pressure, caloric information and lapse](papers/P048/
 R96 produced [P049 · Directional radiation moments and absorber force](papers/P049/paper.pdf), extending SIRA N13 and MATTER PSS.
 R97 produced [P050 · Moving absorbers and directional recovery](papers/P050/paper.pdf), connecting radiation moments with Lorentz detector-frame observables.
 R98 produced [P051 · Spectral correlation, selective force and recoil](papers/P051/paper.pdf), connecting MATTER's spectral reduction test to R01 energy-momentum accounting.
+R99 produced [P052 · Energy-transfer histories and phase records](papers/P052/paper.pdf), connecting P051 to R01/P001 and P033.
+R100 produced [P053 · Recoil histories and proper-time phase bounds](papers/P053/paper.pdf), connecting P052/P017/P044 and STO E3/E6.
+R101 is a [proposed five-target graph](experiments/R101/PLAN.md) extending recoil history reachability and operational phase inference. Unexecuted.

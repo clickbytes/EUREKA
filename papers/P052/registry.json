@@ -1,0 +1,74 @@
+{
+  "paper": "P052",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Relativistic recoil at fixed mass restored by external reset before each event",
+    "A02": "Isolated absorption, known total incoming energy and axial moment when specified",
+    "A03": "Two-direction, two-frequency fixed equal marginals and stipulated absorption",
+    "A04": "Initial resting object emitting two opposite photons",
+    "A05": "Stipulated mass phase and recoil-free monotone mass loss"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Reset recoil bounds",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P051/F05"
+      ],
+      "expression": "n K(L/n)<=sum K(e_j)<=K(L)",
+      "domain": "nonnegative energies with sum L; fixed reset mass",
+      "check": "R99"
+    },
+    {
+      "id": "F02",
+      "model": "Isolated absorption",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "P051/F05"
+      ],
+      "expression": "sqrt((Mc²+L)²-L²s)<=M_prime c²<=Mc²+L",
+      "domain": "axial known second moment s; unrestricted s=1",
+      "check": "R99"
+    },
+    {
+      "id": "F03",
+      "model": "Selective transfer",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "P051/F03"
+      ],
+      "expression": "W=[t,1/2-t;1/2-t,t]; linear response extrema at endpoints",
+      "domain": "fixed equal marginals, t in [0,1/2]",
+      "check": "R99"
+    },
+    {
+      "id": "F04",
+      "model": "Asymmetric emission",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "P001/F01"
+      ],
+      "expression": "M_f c²=sqrt((M0-L)²-J²)",
+      "domain": "M0>L+abs(J), modern four-momentum",
+      "check": "R99"
+    },
+    {
+      "id": "F05",
+      "model": "Mass-history phase",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A05",
+        "P033/F01"
+      ],
+      "expression": "Mf T+Delta²/(2a)<=integral M dtau<=Mi T-Delta²/(2a)",
+      "domain": "rate cap a>0, aT>=Delta, recoil-free mass histories",
+      "check": "R99"
+    }
+  ]
+}

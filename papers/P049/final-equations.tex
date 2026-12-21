@@ -6,11 +6,13 @@
 \text{F02 zero flux:}\quad
 &m_1=0,\ m_2=s\ \Longrightarrow\ |h|\le\frac{s(1-s)}{1+s}.\\[2mm]
 \text{F03 general moments:}\quad
-&m^2\le s\le1,\quad M=|m|,\quad
+&m^2\le s\le1,\quad M=|m|<1,\quad
 a_- =\frac{(M+s)^2}{1+2M+s},\\
 &t=\frac{M+s}{2},\quad a_1=\frac{s-M^2}{1+s-2M},\\
 &a_+=\begin{cases}\min(s,a_1),&a_1\ge t,\\\min(s,t),&a_1<t,\end{cases}
-\quad h=\operatorname{sgn}(m)(2a-s).\\[2mm]
+\\
+&a\in[a_-,a_+],\quad h=e(2a-s),\quad e=1\ (m\ge0),\ e=-1\ (m<0).\\
+&|m|=s=1:\quad h=m.\\[2mm]
 \text{F04 axial stress:}\quad
 &T^{00}=E,\quad T^{0z}=Em_1,\quad T^{zz}=Em_2,\\
 &T^{xx}=T^{yy}=\frac E2(1-m_2),\quad \operatorname{tr}T=0,\quad F_{abs}=Eh.\\[2mm]

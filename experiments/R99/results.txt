@@ -1,0 +1,16 @@
+PASS invariant mass, massive-domain, symmetric/collinear and recoil controls
+example M0,L,J,Efinal,pfinal*c,Mf*c^2,loss,Krecoil = 10.0 4.0 2.0 6.0 -2.0 5.6568542494923801952 4.3431457505076198048 0.34314575050761980479
+50-digit invariant and boost residuals = 4.2764235e-50 5.3455294e-51
+PASS sharp monotone and rate-capped mass-time interval 22.0 26.0 kg s
+PASS first temporal moment of loss reconstructs mass-history integral; cycles = c²/h times integral
+PASS strict recoil convexity, equal-partition minimum and capped extreme maximum
+PASS isolated invariant interval, L=0 and fixed-s angular endpoint attainability
+50-digit reset Ksum equal/capped/uncapped = 0.668195750830100015 0.747327568549643075 1.50806661517033246
+50-digit M_final collinear/fixed-s upper bound/zero-flux = 11.8321595661992321 11.916375287812985 12.0
+PASS fixed-marginal transport interval and affine response coefficients
+grey: absorbed-energy fraction=1, force/E=0; spectral-only: energy fraction=1/2, force/E in [-1/2,1/2]
+angular-only: energy fraction=1/2, force/E=1/2, photon rate varies with t; joint positive/high selector: fraction t in [0,1/2]
+spectral-only absorbed photons = E/(2 h nu_H); mean photon energy = h nu_H
+grey photon rate = cE/(2h nu_H)+cE/(2h nu_L); mean energy= 1.76695204e-19 J
+bounded |delta t|<=eps gives spectral force error <=2 E eps; energy/count error follows respective slopes
+PASS 50-digit energy and photon-count controls
