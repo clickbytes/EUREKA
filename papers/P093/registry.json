@@ -1,0 +1,81 @@
+{
+  "paper": "P093",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Same receiver, lab and independent acceleration work. M=m_i c²>0 J. P070 offset root.",
+    "A02": "Y=A+SD with stable positive gain per state. One rest reference per trace. D=M/(M+K).",
+    "A03": "Independent closed finite boxes for readings and positive gaps, intersect strict order.",
+    "A04": "Net Q>0 J from independent rest balance. Constant slope along path. Common energy unit. Same endpoints.",
+    "A05": "Collinear light and explicitly accounted supports, work and recoil."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Reading",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A04",
+        "P070/F01",
+        "P092/F02"
+      ],
+      "expression": "H_U=1−λ+λD, N=ab(v_r−w), B=b(u−v_r)−a(u−w), M=N/B",
+      "domain": "Readings u>v_r>w at 0<a<b and rest, B>0",
+      "check": "R141"
+    },
+    {
+      "id": "F02",
+      "model": "Projection",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "A03",
+        "P092/F03"
+      ],
+      "expression": "M(h b+ − a−) ≥ a− b+(1−h), and only for a+<b−, M(l b− − a+) ≤ a+ b−(1−l)",
+      "domain": "M>0, a−<b+, [l,h] ordered vertex ratio hull intersecting (0,1)",
+      "check": "R140"
+    },
+    {
+      "id": "F03",
+      "model": "Transfer",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A04",
+        "P070/F03"
+      ],
+      "expression": "(N₂B₁−N₁B₂)/(QB₁B₂)=λ in {1/k_H,1,k_A} for H, SR, A respectively",
+      "domain": "0<k_H,k_A≤1. Common energy scale.",
+      "check": "R141"
+    },
+    {
+      "id": "F04",
+      "model": "Independent routes",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A04",
+        "P070/F04"
+      ],
+      "expression": "ΔH_p=Q[1−λ+λ(M₁+M₂)/(F₁+F₂)], ΔH_v=Q[1+λ(γ−1)], cΔp_v=γβλQ",
+      "domain": "F_i positive roots at same p for first path. Second holds v fixed below c in magnitude.",
+      "check": "R141"
+    },
+    {
+      "id": "F05",
+      "model": "Pulse obstruction",
+      "status": "DERIVED",
+      "parents": [
+        "F04",
+        "A05"
+      ],
+      "expression": "ΔH≥c abs(Δp) for net incoming light. At fixed β=4/5, λ=2 requires −Q/6 backward.",
+      "domain": "Support-corrected energy and impulse. Necessary for incoming rays alone.",
+      "check": "R141"
+    }
+  ]
+}

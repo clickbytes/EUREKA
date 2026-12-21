@@ -967,6 +967,23 @@ graph TD
     P092_F01 --> P092_F04
     P092_A04 --> P092_F05
     P092_F01 --> P092_F05
+    P093_A01 --> P093_F01
+    P093_A02 --> P093_F01
+    P093_A04 --> P093_F01
+    P070_F01 --> P093_F01
+    P092_F02 --> P093_F01
+    P093_A01 --> P093_F02
+    P093_A02 --> P093_F02
+    P093_A03 --> P093_F02
+    P092_F03 --> P093_F02
+    P093_F01 --> P093_F03
+    P093_A04 --> P093_F03
+    P070_F03 --> P093_F03
+    P093_A01 --> P093_F04
+    P093_A04 --> P093_F04
+    P070_F04 --> P093_F04
+    P093_F04 --> P093_F05
+    P093_A05 --> P093_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2103,3 +2120,19 @@ graph TD
 | F03 | Inverse | DERIVED | M=ab(1-I)/(bI-a), S=L_a(M+a)/a, A=Y(0)-S | a/b<I<1, M in J | R139 |
 | F04 | Line test | DERIVED | K/L_K=M/S+K/S | All K>0, positive slope and intercept | R139 |
 | F05 | Hidden share | DERIVED | A+S[b0+(1-b0)D]=(A+S b0)+S(1-b0)D | b0=1 gives constant readings | R139 |
+
+## [P093](../papers/P093/paper.pdf) · revision 1
+
+- **A01** Same receiver, lab and independent acceleration work. M=m_i c²>0 J. P070 offset root.
+- **A02** Y=A+SD with stable positive gain per state. One rest reference per trace. D=M/(M+K).
+- **A03** Independent closed finite boxes for readings and positive gaps, intersect strict order.
+- **A04** Net Q>0 J from independent rest balance. Constant slope along path. Common energy unit. Same endpoints.
+- **A05** Collinear light and explicitly accounted supports, work and recoil.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Reading | CONDITIONAL | H_U=1−λ+λD, N=ab(v_r−w), B=b(u−v_r)−a(u−w), M=N/B | Readings u>v_r>w at 0<a<b and rest, B>0 | R141 |
+| F02 | Projection | DERIVED | M(h b+ − a−) ≥ a− b+(1−h), and only for a+<b−, M(l b− − a+) ≤ a+ b−(1−l) | M>0, a−<b+, [l,h] ordered vertex ratio hull intersecting (0,1) | R140 |
+| F03 | Transfer | CONDITIONAL | (N₂B₁−N₁B₂)/(QB₁B₂)=λ in {1/k_H,1,k_A} for H, SR, A respectively | 0<k_H,k_A≤1. Common energy scale. | R141 |
+| F04 | Independent routes | DERIVED | ΔH_p=Q[1−λ+λ(M₁+M₂)/(F₁+F₂)], ΔH_v=Q[1+λ(γ−1)], cΔp_v=γβλQ | F_i positive roots at same p for first path. Second holds v fixed below c in magnitude. | R141 |
+| F05 | Pulse obstruction | DERIVED | ΔH≥c abs(Δp) for net incoming light. At fixed β=4/5, λ=2 requires −Q/6 backward. | Support-corrected energy and impulse. Necessary for incoming rays alone. | R141 |
