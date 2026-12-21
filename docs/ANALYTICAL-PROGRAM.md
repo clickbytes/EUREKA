@@ -2,7 +2,7 @@
 
 ## Purpose and status
 
-The A01–A12 queue puts algebraic genealogy, shared factors, and assumption reduction ahead of further time reconstruction. Every campaign is proposed. The queue names sources and questions; it does not claim that a general analytic engine or any cross-lab workflow already exists. B05 checks catalogue structure and two known identities only.
+All twelve campaigns have a [bounded first result](../FINDINGS/session-06.md). Checked means that the named subproblem has an analytical check. The original broad questions remain open beyond those domains.
 
 ## First five formula targets
 
@@ -30,7 +30,7 @@ The five listed relation groups expose $c$ in distinct forms: $pc$ in the P001/F
 
 ## Queue A01–A12
 
-Lab names below match the exact keys in `docs/pins.json`. Each question is proposed and any lab listed is prospective context.
+Lab names below match the exact keys in `docs/pins.json`. These are prospective contexts. Each run log specifies the inputs actually used.
 
 | ID | Campaign | Labs | Question |
 |---|---|---|---|
@@ -71,7 +71,7 @@ Use a 1+3 schedule. One coordinator freezes the question and integrates the resu
 
 ## Levels and statuses
 
-Levels describe mathematical or scientific maturity. Workflow status is separate and may be proposed, queued, in progress, blocked, checked, reviewed, accepted, rejected or superseded. No campaign is advanced beyond `proposed` here.
+Campaign status tracks workflow separately from mathematical level, novelty and scientific acceptance.
 
 | Level | Name | Meaning |
 |---|---|---|

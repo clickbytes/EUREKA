@@ -50,11 +50,15 @@ campaigns = PROGRAM["campaigns"]
 assert len(campaigns) == 12
 assert [item["id"] for item in campaigns] == [f"A{i:02}" for i in range(1, 13)]
 for index, campaign in enumerate(campaigns):
-    assert set(campaign) == {"id", "title", "labs", "question", "status"}
+    assert set(campaign) == {"id", "title", "labs", "question", "status", "paper", "experiment"}
     assert campaign["labs"] == EXPECTED_LABS[index]
     assert all(lab in PINS for lab in campaign["labs"])
     assert campaign["question"].strip() and campaign["title"].strip()
-    assert campaign["status"] == "proposed"
+    assert campaign["status"] == "checked"
+    assert campaign["paper"] == f"P{80+index:03}"
+    assert campaign["experiment"] == f"R{127+index}"
+    registry = json.loads((ROOT / "papers" / campaign["paper"] / "registry.json").read_text())
+    assert {row["check"] for row in registry["equations"]} == {campaign["experiment"]}
 assert "objectivity" in PINS and "SPECIAL-THEORY-OF-OBJECTIVITY" in PINS
 assert "objectivity" != "SPECIAL-THEORY-OF-OBJECTIVITY"
 
@@ -100,6 +104,6 @@ for marker in ("```mermaid", "A01–A12", "1+3 schedule", *PROGRAM["roles"],
 for campaign in PROGRAM["campaigns"]:
     assert campaign["id"] in doc and campaign["question"] in doc
 
-print("PASS A01-A12 queue order, proposed statuses, exact pinned labs and separate lab identities")
+print("PASS A01-A12 queue order, first-pass registry links, exact pinned labs and separate lab identities")
 print("PASS OP01-OP16, L0-L10 and eleven role mappings")
 print("PASS independent P018 receiver identity, SI dimensions, P022 zero-share root and limit/invalid branch")
