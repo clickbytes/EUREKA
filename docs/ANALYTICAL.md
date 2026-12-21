@@ -67,3 +67,15 @@ Source attachments resolve lab, Git path, pin, publication and excerpt through [
 ~~~
 
 Review checks required fields only. Its output never authorizes publication. A novelty candidate additionally needs a literature record and independent review. This workflow has no automatic discovery approval, formal proof assistant or automated experimental validation. Feedback emits a local JSON draft addressed to a pinned lab. No repository write, message or submission occurs. The [role and campaign catalog](../integrations/campaigns.json) governs scheduling. Existing [batch tools](BATCHES.md) and [B04 replay](TRANSFORMS.md) stay separate.
+
+## Session 07 · Parameter views
+
+Run `.venv/bin/python tools/analytical.py atlas NAME` for c, G, hbar, alpha or k_B. [Curated discussions](../formulas/constant-routes.json) supplement generated monomial routes. Alpha and k_B are explanatory views only. They are outside the monomial solver. To refresh the checked files use
+
+~~~sh
+for key in c G hbar alpha k_B; do
+  .venv/bin/python tools/analytical.py atlas "$key" >"atlas/parameter-$key.md"
+done
+~~~
+
+For both local graph checks install jsonschema 4.25.1 as described in [the handoff](../HANDOFF.md). See the [five decisions](../FINDINGS/session-07.md).

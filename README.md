@@ -2,6 +2,8 @@
 
 **Derive what is unknown from what is already known.**
 
+[Session 07 · Two-state transfer and four related results](FINDINGS/session-07.md) · [P093](papers/P093/paper.pdf) · [Next five](docs/NEXT-FIVE.md)
+
 [Session 06 · Thirteen analytical results and their assumptions](FINDINGS/session-06.md)
 
 [Analytical research framework](docs/ANALYTICAL.md) · [A01–A12 program](docs/ANALYTICAL-PROGRAM.md) · [Parameter atlas for c](atlas/parameter-c.md)
@@ -24,7 +26,7 @@ EUREKA compares physical models one assumption at a time. Every paper ends with 
 
 ## Analytical checkpoint
 
-[Current findings](FINDINGS/session-05.md) · [Clock response](derivations/cross-project/clock.md) · [Eliminate mass](derivations/cross-project/mass.md) · [Five connected targets](docs/ANALYTICAL-PROGRAM.md#first-five-formula-targets)
+[Framework checkpoint](FINDINGS/session-05.md) · [Clock response](derivations/cross-project/clock.md) · [Eliminate mass](derivations/cross-project/mass.md) · [Five connected targets](docs/ANALYTICAL-PROGRAM.md#first-five-formula-targets)
 
 ## Previous research
 

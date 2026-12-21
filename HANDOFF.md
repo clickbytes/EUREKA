@@ -1,6 +1,6 @@
 # Current checkpoint · 2026-12-21
 
-Start with [session 06](FINDINGS/session-06.md), [the next five](docs/NEXT-FIVE.md) and the last section below.
+Start with [Session 07](FINDINGS/session-07.md), [P093](papers/P093/paper.pdf) and the last section below. The earlier checkpoints are historical.
 
 Historical work through R121 and P074 follows. Start with [the fourth session](FINDINGS/session-04.md), [its validation record](experiments/R120/audit/RUN-001.md) and [the next five questions](docs/NEXT-FIVE.md). Earlier session notes below are retained as history. The last section gives the current handoff.
 
@@ -416,3 +416,41 @@ PYTHONPATH=/tmp/a01-jsonschema .venv/bin/python experiments/B06/check.py
 All passed. [B06](experiments/B06/RUN-001.md) gives the temporary dependency install. The analytical switch excludes legacy simulation paths. Reviewed 36 rendered pages across 13 working papers with 65 equation records. For each paper run Tectonic on paper.tex from its directory, then use Poppler to render the last page as PNG and SVG. Registry and TeX correspondence still requires review. Earlier proposed statuses are historical. The five displaced questions remain in docs/deferred-priorities.json.
 
 Next freeze a new protocol for P092/F04. Keep one shared uncertain rest reading across all losses and derive the feasible inertia interval with bounded energy and detector errors. Whether a finite upper bound survives near the lower ratio endpoint is open here.
+
+## Session 07 · 2026-12-21 · research/session-07
+
+Local branch from 639f62d1fdd44cf8b1db9395e2ee8a09959996c7. No push, merge, PR or upstream writes. [Session report](FINDINGS/session-07.md), [sources](FINDINGS/session-07-sources.md), [plan/result hashes for E-076–080](FINDINGS/EVIDENCE.md) and [full input SHAs](experiments/R140/baseline.txt). Python 3.12.16 and SymPy 1.14.0. All physics checkouts already present. research-boilerplate remains optional. P093 combines R140–141, with graph and extra tests at 1cfac07. R142–144 are notes with proofs and exact checks. Constant atlas b0a7ca0, priorities 67cc35e, analytical inclusion and ranking correction 9aca579. Incoming questions preserved in docs/session-06-priorities.json.
+
+Run from repository root in analytical mode. The first analytical check and board comparison also ran before edits. For the fresh graph dependency use the configured environment.
+
+~~~sh
+git status --short --branch
+git rev-parse HEAD
+git branch -a
+git submodule status
+.venv/bin/python -V
+.venv/bin/python -m pip list
+.venv/bin/python -u tools/check.py --analytical --pins
+.venv/bin/python tools/research.py board | diff - docs/NEXT-FIVE.md
+for id in 127 135 139 140 141 142 143 144; do .venv/bin/python "experiments/R$id/check.py"; done
+.venv/bin/python -m pip install 'jsonschema==4.25.1'
+.venv/bin/python experiments/B06/check.py
+.venv/bin/python experiments/R141/graph.py
+.venv/bin/python experiments/B02/check.py
+git diff --check 639f62d HEAD
+~~~
+
+[Audit outputs](experiments/R141/audit) cover the integrated replay, two graph checks and B02. For regeneration run `.venv/bin/python experiments/R141/graph.py --write`, the [constant commands](docs/ANALYTICAL.md#session-07--parameter-views), `.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md` and `.venv/bin/python tools/check.py --analytical --write --pins`. P093 used the following single-directory equivalent of tools/render.sh with Tectonic from the local runtime and Poppler.
+
+~~~sh
+(
+  cd papers/P093
+  tectonic paper.tex
+  n=$(pdfinfo paper.pdf | awk '/^Pages:/ {print $2}')
+  pdftocairo -f "$n" -l "$n" -singlefile -png -r 180 paper.pdf final-equations
+  pdftocairo -f "$n" -l "$n" -svg paper.pdf final-equations.svg
+)
+pdftoppm -scale-to 860 -png papers/P093/paper.pdf /tmp/review
+~~~
+
+Open issues include calibration of Q, a transfer dynamics for nonunit slopes, regularity beyond finite observations and a consistent gravitational boundary. No priority claim or external scientific review. Next freeze a protocol for [the first question](docs/NEXT-FIVE.md). Allow an unknown common additive offset in native U and derive which momentum calibrations remain distinguishable across two states. Do not infer the gaps from the mass being tested.
