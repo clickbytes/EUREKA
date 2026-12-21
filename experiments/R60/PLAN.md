@@ -1,0 +1,4 @@
+# R60 · P016
+Frozen by local researcher 2026-12-21. Does constancy on fibres suffice? Compare an exact factor, a discontinuous or ill-conditioned inverse and a two-bin history in [0,1] with fixed mean. Bound second moment and noise envelope. Dimensionless equal durations, no assumed equality of the bins. One proof and one pair, exact rational endpoint checks.
+
+Baseline EUREKA 1e3822096204fd69810eeb9e099c53e5a6904ec5, user brief and R00 known. All supplied examples, predictions and bounds are development controls. Cutoff today. No sampled data. Run python experiments/R60/check.py with Python 3.12 and SymPy 1.14. Stop per arm at proof, admissible counterexample or stated budget. Mark unresolved on exhaustion and record deviations separately with plan SHA. Algebra requires zero residual. No novelty or empirical inference.
