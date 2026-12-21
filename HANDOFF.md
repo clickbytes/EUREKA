@@ -1,4 +1,8 @@
-# Start here · R00 to R01
+# Current checkpoint · 2026-12-21
+
+R00-R, R01 and R60–64 executed on research/R01-premises. Read the [findings](FINDINGS.md) and current run record below. The earlier instructions are retained as history.
+
+## Historical start · R00 to R01
 
 **Next task:** independently reproduce the P001 pilot, then freeze [R01](experiments/R01/PLAN.md) before deriving the two-pulse result. No past chat is required.
 
@@ -25,3 +29,110 @@ For the pilot expect six PASS lines for newton, root, norm, offset, log and seri
 ## First deliverable for the next agent
 
 On research/R01-premises write an independent reproduction log, a per-arm premise table and a plan commit with the stopping rule and tolerance. Record that SHA in the subsequent run log. Then execute A–D and prepare P001 revision 2 with explicit derivations and a final comparison sheet. If B lacks a transfer law, say so. Preserve negative results and update this handoff. Leave unrelated labs untouched.
+
+## Session note · 2026-12-21 · repository orientation
+
+Inspected the repository at `1e3822096204fd69810eeb9e099c53e5a6904ec5` on `main` for an overview. The working tree was clean at session start. Commands for the environment and pilot check:
+
+~~~sh
+python -V
+python -c 'import sympy; print(sympy.__version__)'
+python tools/check.py --pins
+~~~
+
+Full output:
+
+~~~text
+Python 3.13.5
+1.13.3
+PASS newton
+PASS root
+PASS norm
+PASS offset
+PASS log
+PASS series
+z=2: R, L, L norm 2.23606797749979 2.3250027473578645 1.0869165621356836
+PASS gitlinks
+~~~
+
+Exit code 0. No check failures. The available environment differs from the documented Python 3.11/3.12 and pinned SymPy 1.14.0. All 12 optional submodule checkouts are uninitialized, with their gitlinks matching `docs/pins.json`. No scientific IDs changed. R01 remains a draft and no independent reproduction or experiment was executed in this orientation session. Next action: independently reproduce P001 in the documented environment before freezing R01.
+
+## 2026-12-21 · P001 source review
+
+At EUREKA 1e3822096204fd69810eeb9e099c53e5a6904ec5, ran:
+
+~~~sh
+git submodule status
+git -c submodule.recurse=false submodule update --init -- related/SEED related/SEED-G
+git submodule status
+rg -n 'norm|negative control|Negative control|postulate' related/SEED/docs/dispersion-control.md
+rg -n 'SEED|graph' related/SEED-G/README.md | head -5
+python tools/check.py --pins
+~~~
+
+Initially 0/12 checkouts. Now SEED 04680c8c23ed664c83dd51f4ec4219f6e90e0322 and SEED-G 82e26171e497316cfe1476108a5b18db5456cf46 match their pins. Ten remain uninitialized. Python 3.13.5 and SymPy 1.13.3, exit 0, no failures.
+
+~~~text
+PASS newton
+PASS root
+PASS norm
+PASS offset
+PASS log
+PASS series
+z=2: R, L, L norm 2.23606797749979 2.3250027473578645 1.0869165621356836
+PASS gitlinks
+~~~
+
+SEED already supplies the norm argument and the logarithmic counterexample. SEED-G provides methodological context. No IDs changed. The independent physical motivation for A06 remains open. Next action: reproduce P001 from the velocity expansions in the documented environment before freezing R01.
+## Current run · 2026-12-21
+
+Starting main 1e3822096204fd69810eeb9e099c53e5a6904ec5. Preserved the two prior local session notes. Publication checkpoint 0b62cae114fac8aea5e7f0e09a8c8654f92d3628. Working papers P001@2 (D02, F06–09, A08–11), P016@1 (F01–03), P017@1 (F01–05), P018@1 (D01, F01–04). The author requested standard speed, so P017 uses ds/dt and retains the path integral as a check. See [FINDINGS](FINDINGS.md) for E-001–005, failures, open questions and evidence paths. See [source log](docs/SOURCES.md) for all six pinned input SHAs. No remote publication. No nested initialization.
+
+~~~sh
+git status --short --branch
+git rev-parse HEAD
+git submodule status
+python -V
+python tools/check.py --pins
+git switch -c research/R01-premises
+~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3.12 -m venv .venv
+. .venv/bin/activate
+export PATH="$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:$PATH"
+python -m pip install -q -r requirements.txt matplotlib
+git submodule update --init -- related/SPECIAL-THEORY-OF-OBJECTIVITY related/time-matters related/MATTER related/SIRA
+python experiments/R00/reproduction/check.py
+python experiments/R01/check.py
+python experiments/R60/check.py
+python experiments/R61/check.py
+python experiments/R61/extension/check.py
+python experiments/R61/plot.py
+python experiments/R62/check.py
+python experiments/R63/check.py
+sh tools/render.sh
+python tools/check.py --write
+git diff -- atlas/README.md
+python experiments/R64/check.py
+python tools/check.py --pins
+~~~
+
+Initial system Python 3.13.5 / SymPy 1.13.3 passed the original suite as recorded above. Research environment Python 3.12.16, SymPy 1.14.0, mpmath 1.3.0, Matplotlib 3.11.2, Tectonic 0.17.0, Poppler 25.03.0. Full final check output:
+
+~~~text
+PASS newton
+PASS root
+PASS norm
+PASS offset
+PASS log
+PASS series
+z=2: R, L, L norm 2.23606797749979 2.3250027473578645 1.0869165621356836
+PASS reproduction
+PASS R01
+PASS R60
+PASS R61
+PASS R61E
+PASS R62
+PASS R63
+PASS gitlinks
+~~~
+
+R64 rejected all four negative fixtures. Visually inspected 4+3+5+5 pages via pdftoppm and contact sheets plus changed pages. Final render had no TeX warnings. Verified SVG parsing, PNG signatures, final page labels and eight run-log plan hashes. Scientific acceptance and literature priority remain open. Next action: freeze an independent protocol for sharp proper-time bounds with both endpoint speeds zero and bounded proper acceleration. R65 is a separate proposed method benchmark, unexecuted.

@@ -64,4 +64,3 @@ def render(papers):
 def verify(path, expected):
     if path.read_text(encoding="utf-8") != expected:
         raise ValueError("Stale atlas. Run python tools/check.py --write")
-
