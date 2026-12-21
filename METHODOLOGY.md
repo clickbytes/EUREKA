@@ -41,3 +41,15 @@ These labels summarize a result. Keep separate records for mathematical correctn
 ## 5. Tool boundaries
 
 Today Python and SymPy check explicit identities. Tectonic and Poppler publish them. The atlas renders a Mermaid dependency graph. Local parents precede children. Cross-paper parents use Pnnn/ID at the current repository revision. Validate the combined graph before adding P002. Add numerical libraries for measured needs, Lean for selected proofs, Z3 for bounded consistency and C++ or CUDA only after profiling. Symbolic simplification is neither a formal proof of every premise nor a test of nature.
+
+## 6. Five-target research turns
+
+Begin each research turn with a graph of five formula targets, including
+their hypotheses, parent equation IDs and pinned source references.
+Edges distinguish derivation, equivalence, approximation and analogy.
+Freeze the plan in a separate commit before executing its tests.
+A target may be a consequence of an earlier turn. Record a proof,
+counterexample or explicit unresolved obstruction for every target.
+Update the atlas, findings, manuscripts, equation sheets, tests and
+handoff after execution. End with five proposed targets for the next
+turn. Preserve prior IDs and failed attempts.

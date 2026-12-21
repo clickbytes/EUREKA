@@ -136,3 +136,20 @@ PASS gitlinks
 ~~~
 
 R64 rejected all four negative fixtures. Visually inspected 4+3+5+5 pages via pdftoppm and contact sheets plus changed pages. Final render had no TeX warnings. Verified SVG parsing, PNG signatures, final page labels and eight run-log plan hashes. Scientific acceptance and literature priority remain open. Next action: freeze an independent protocol for sharp proper-time bounds with both endpoint speeds zero and bounded proper acceleration. R65 is a separate proposed method benchmark, unexecuted.
+
+## Next-turn graph · 2026-12-21
+
+[R66 five-target plan](experiments/R66/PLAN.md) is prepared at the
+6272712ba954c89f4e0382c1f8d0868c37df7fd3 research checkpoint.
+It links proper acceleration, reachable distance, extremal proper times,
+and a transfer to gradient-constrained peak pressure. Next action:
+freeze detailed protocols and execute R66/T01–T05 in dependency order.
+The recurring five-target workflow is recorded in METHODOLOGY.md.
+No scientific equation IDs changed in this planning session.
+
+Commands: git status --short --branch, git log -3 --oneline,
+git submodule status, .venv/bin/python -V,
+.venv/bin/python -c 'import sympy;print(sympy.__version__)',
+.venv/bin/python tools/check.py --pins. Python 3.12.16 and SymPy 1.14.0.
+All 14 check groups passed, including gitlinks. Six source submodules
+remain checked out at their recorded pins. No test failures.
