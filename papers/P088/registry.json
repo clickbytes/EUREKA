@@ -1,0 +1,73 @@
+{
+  "paper": "P088",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Differentiable extensive material energy E(S,V,N) in J on the positive orthant, S in J/K, V in m³ and N in mol.",
+    "A02": "Compare complete T,P and fixed reaction derivatives in constrained states, not just equilibrium.",
+    "A03": "Closed total energy only for the optional mass translation."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Field data",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "P029/F01"
+      ],
+      "expression": "T=E_S, P=-E_V, a_R=R grad_N E",
+      "domain": "R fixed reaction directions",
+      "check": "R135"
+    },
+    {
+      "id": "F02",
+      "model": "Residual class",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "P016/F01"
+      ],
+      "expression": "F=Phi(LN), Phi(tq)=t Phi(q), ker L=row R",
+      "domain": "Full row rank L, t>0, differentiable Phi",
+      "check": "R135"
+    },
+    {
+      "id": "F03",
+      "model": "Two charges",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F02",
+        "P080/F03"
+      ],
+      "expression": "F=-kappa XY/n is invisible on pure axes, equals -kappa n/4 at equal charges",
+      "domain": "X=N1+N2, Y=N3, n=X+Y, R=(1,-1,0), positive convex base as in R135",
+      "check": "R135"
+    },
+    {
+      "id": "F04",
+      "model": "Finite anchors",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F03"
+      ],
+      "expression": "f1-f0=epsilon product (x-xi)², x=X/n",
+      "domain": "Finite set of fractions xi, small positive epsilon, f0=Kx² with K>0",
+      "check": "R135"
+    },
+    {
+      "id": "F05",
+      "model": "Repair",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F02",
+        "F04",
+        "A03"
+      ],
+      "expression": "F=n f(X/n), partial_X F at fixed n=f'(X/n), plus one reference fixes f",
+      "domain": "Calibrated exchange derivative on interval. Mass difference F/c² only for complete closed energy.",
+      "check": "R135"
+    }
+  ]
+}

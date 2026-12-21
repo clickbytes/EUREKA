@@ -1,0 +1,25 @@
+{
+  "variables": {
+    "p": ["signed lab momentum", "kg m/s"],
+    "U": ["positive rest energy", "J"],
+    "H": ["lab Hamiltonian", "J"],
+    "c": ["vacuum light speed", "m/s"],
+    "v": ["Hamiltonian velocity", "m/s"],
+    "z": ["pc/U", "1"],
+    "beta": ["v/c", "1"],
+    "gamma": ["massive Lorentz factor", "1"],
+    "f": ["scaled energy function", "1"],
+    "g": ["fixed momentum derivative with respect to U", "1"],
+    "D": ["calibrated process factor", "1"],
+    "R": ["normalized process rate", "1"],
+    "a": ["process slope in D", "1"],
+    "b": ["process intercept", "1"]
+  },
+  "context": "One receiver in a fixed inertial lab. The signed momentum here differs from the massless momentum magnitude in the positive registry.",
+  "unresolved": ["Physical coupling D=g", "Independent calibration of the process", "Applicability of the affine response outside its source model"],
+  "bridges": ["D=g", "a+b=1", "0<=b<=1", "positive root"],
+  "related": ["P001/F03", "P018/F03", "P022/F03", "P071/F03"],
+  "mathematical": "conditional",
+  "experimental": "unverified coupling",
+  "novelty": "known control"
+}

@@ -1,6 +1,8 @@
 # Current checkpoint · 2026-12-21
 
-Current work runs through R121 and P074. Start with [the fourth session](FINDINGS/session-04.md), [its validation record](experiments/R120/audit/RUN-001.md) and [the next five questions](docs/NEXT-FIVE.md). Earlier session notes below are retained as history. The last section gives the current handoff.
+Start with [session 06](FINDINGS/session-06.md), [the next five](docs/NEXT-FIVE.md) and the last section below.
+
+Historical work through R121 and P074 follows. Start with [the fourth session](FINDINGS/session-04.md), [its validation record](experiments/R120/audit/RUN-001.md) and [the next five questions](docs/NEXT-FIVE.md). Earlier session notes below are retained as history. The last section gives the current handoff.
 
 ## Historical start · R00 to R01
 
@@ -8,7 +10,7 @@ Current work runs through R121 and P074. Start with [the fourth session](FINDING
 
 ## Session start
 
-Read [AGENTS.md](AGENTS.md), check git status, record HEAD and follow the [setup](README.md#reproduce-the-pilot). Run the following in the configured environment.
+Read [AGENTS.md](AGENTS.md), check git status, record HEAD and follow the [setup](README.md#reproduce-the-integrated-checks). Run the following in the configured environment.
 
 ~~~sh
 git rev-parse HEAD
@@ -355,3 +357,62 @@ The eight initialized labs stayed pinned. SEED 04680c8c, SEED-G 82e26171, SPECIA
 **Next action.** Check free IDs and freeze one test of P074/F05 with a common exact value of the mean Lorentz factor above the feasibility threshold. Can a modified four-atom pair preserve that value, the two speed moments and a two-fifths lower bound simultaneously? The equal-budget construction alone does not settle it. Other open questions include a realizable coherent reference, finite sensor gains and a complete source plus receiver transfer. Keep the angular-to-speed mapping conditional.
 
 Post-merge verification at 7c30741 used [a separate local clone](experiments/R120/audit/RUN-001.md#replication-from-the-merged-revision). All 70 integrated groups and the independent publication checks reproduced the archived outputs byte for byte with the same environment and eight verified pinned inputs. The follow-up commit changes documentation only. The exact mean gamma question remains the next action.
+
+## B03 · Transformation throughput analysis
+
+[Analysis, example and next graph](FINDINGS/formula-throughput.md) and [full run record](experiments/B03/RUN-001.md). Source 1f878a0, plan 413fb6a, supplement d92a589, domain correction 6cf92bf, measured results 965f355. STO 27f8d868 and time-matters 4ba43553 are pinned context. No source labs, scientific registry, rankings, production adapter or checker changed. The 70-group baseline passed in 167.366 s. Paired medians showed 2.87× for five P001 controls, 3.77× for six normalized comparisons, 2.49× for the eleven recent scripts and 3.31× for the five-step energy family. These are known computation workloads. New reviewed results per hour remain unmeasured.
+
+~~~sh
+.venv/bin/python -u tools/check.py --pins
+.venv/bin/python experiments/B03/history.py
+.venv/bin/python -u experiments/B03/benchmark.py
+.venv/bin/python -u experiments/B03/chain.py
+.venv/bin/python experiments/B01/check.py
+.venv/bin/python experiments/B02/check.py
+~~~
+
+Next engineering action is to freeze a paired review-throughput experiment with equivalent task difficulty, explicit second operands and adjudication time. The separate scientific question about P074/F05 and exact gamma remains open. The B03 test harness is a local example and does not expand the production runner.
+
+## Current handoff · analytical research · 21 December 2026
+
+Branch research/B04-transforms, base 524b1b8. Preserve the signed clock scope separately from the positive registry. The owner's mode change paused the former 45-minute program. R122/P075 (d606a1f, E-062) completed under abb1354, independently checked and visually inspected on all three pages. R123–R126 have no trials. Their plans are 0f2edf7 and the pre-execution R126 correction df3bd91. B04 controls and review are at 821b062. The paired median replay ratios span 3.735–3.773. No discovery-throughput estimate. [Full baseline and review](experiments/B04/RUN-001.md).
+
+B05 plans 18ff9c6, 1ce8fc3 and b66f7bf. Registry and c atlas 1ce8fc3, inference 106f4fb, pinned sources and campaigns cb8864b, CLI and review 634df67, clock a0cfbc1 and final calibration review 8a14868. See [all upstream commit IDs](experiments/B05/sources.md), including SEED 04680c8c23ed664c83dd51f4ec4219f6e90e0322, time-matters 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 and SPECIAL-THEORY-OF-OBJECTIVITY 27f8d868ed16cc121bd908dd641cb5859611d6a4. Earlier handoff instructions remain historical. The [analytical check](experiments/B05/checks.txt) is the default research path.
+
+~~~sh
+.venv/bin/python -u tools/check.py --analytical --pins
+.venv/bin/python tools/analytical.py show P001/F09
+.venv/bin/python tools/analytical.py clock
+.venv/bin/python tools/analytical.py connect
+.venv/bin/python tools/analytical.py atlas c
+.venv/bin/python tools/analytical.py show DER.MASS.002
+~~~
+
+Earlier commands included `.venv/bin/python experiments/R122/check.py`, `.venv/bin/python experiments/B04/benchmark.py`, `.venv/bin/python experiments/B04/check.py`, `.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md` and `.venv/bin/python experiments/B02/check.py`. The unfiltered baseline ran before the mode switch. The analytical suite checks source metadata, symbolic assertions and the atlas. It omits legacy numerical studies.
+
+~~~mermaid
+flowchart LR
+ A[A01 Rest energy genealogy] --> B[A02 Origins of c squared]
+ B --> C[A03 Shared relativistic factors]
+ C --> D[A04 Eliminate time]
+ D --> E[A05 Eliminate mass]
+~~~
+
+Next action is to freeze A01 on P001/F08 and F09. Separate energy differences from the absolute normalization and classify which derivations share premises. Leave scientific acceptance to the author. Manual source mapping, calibration, novelty review and formal verification remain open. No upstream writes or live SEED-G synchronization.
+
+## Session 06 · 2026-12-21 · research/A01-analytical
+
+Baseline b74aa41. Python 3.12.16 and SymPy 1.14.0. [E-063–075](FINDINGS/EVIDENCE.md) list plan and result commits for R127–139 and P080–092. B06 plan 38b7ce0 and export dd03646. Campaign links c30cd57 and board 4acb25a. The [session report](FINDINGS/session-06.md) links individual logs, corrections and source boundaries. See [pins](docs/pins.json) for full SHAs. Initialized ASAP fb888a5, AVED d0c3abf and DFID 77cd3e7 at gitlinks. Eleven physics checkouts available. Optional research-boilerplate absent.
+
+~~~sh
+git status --short --branch
+git submodule status
+.venv/bin/python -u tools/check.py --analytical --pins
+PYTHONPATH=/tmp/a01-jsonschema .venv/bin/python experiments/B06/check.py
+.venv/bin/python tools/research.py board
+.venv/bin/python experiments/B02/check.py
+~~~
+
+All passed. [B06](experiments/B06/RUN-001.md) gives the temporary dependency install. The analytical switch excludes legacy simulation paths. Reviewed 36 rendered pages across 13 working papers with 65 equation records. For each paper run Tectonic on paper.tex from its directory, then use Poppler to render the last page as PNG and SVG. Registry and TeX correspondence still requires review. Earlier proposed statuses are historical. The five displaced questions remain in docs/deferred-priorities.json.
+
+Next freeze a new protocol for P092/F04. Keep one shared uncertain rest reading across all losses and derive the feasible inertia interval with bounded energy and detector errors. Whether a finite upper bound survives near the lower ratio endpoint is open here.

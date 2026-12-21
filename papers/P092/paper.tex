@@ -1,0 +1,79 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P092 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Can kinetic gaps replace a momentum calibration?}
+\heading{01 \quad Combine two observation models}
+P082 loses its shape scale if the momentum coordinate has an
+unknown gain. P084 uses two settings with a known ratio.
+Here we discard even that ratio and add a different measurement:
+a stable affine readout of the root factor at each measured gap.
+
+For one fixed state in an inertial lab let $M=m_i c^2>0$ denote
+inertia energy. Independently measure $K=H(p)-H(0)$ in joules.
+Stipulate $K=\sqrt{M^2+(pc)^2}-M$ and response
+$D=M/\sqrt{M^2+(pc)^2}$. Then
+\[
+ D=\frac{M}{M+K},\quad Y=A+S D,\quad
+ L_K=Y(0)-Y(K)=\frac{S K}{M+K},\quad S>0 .
+\]
+Each setting may have its own unknown momentum since
+$(pc)^2=K(2M+K)$. Reversal supplies the same gap. The response
+premise is additional physics, not a consequence of measuring $K$.
+\heading{02 \quad The sharp inverse}
+For two gaps $0<a<b$ and strictly decreasing readings form
+\[
+ I=\frac{L_a}{L_b}=\frac{a(M+b)}{b(M+a)},\qquad
+ \frac{dI}{dM}=\frac{a(a-b)}{b(M+a)^2}<0.
+\]
+At $M\downarrow0$ the ratio tends to one, and at $M\to\infty$ it
+tends to $a/b$. Every interior value yields
+\[
+ \boxed{M=\frac{ab(1-I)}{bI-a}},\quad
+ S=L_a(M+a)/a,\quad A=Y(0)-S .
+\]
+These values reproduce both losses, proving sufficiency. A single
+positive gap leaves every $M>0$ possible by the same formulas for
+$S,A$. Repeated gaps add no information. A flat trace from zero
+gain cannot be inverted. Scaling every measured energy scales M
+by the same factor. Its absolute unit must come from outside.
+\newpage
+\banner{WORKING PAPER}
+\titleline{A straight-line test without refitting}
+\heading{03 \quad A second route}
+For positive gaps the directly observable quotient satisfies
+\[
+ \frac{K}{L_K}=\frac{M}{S}+\frac{K}{S}.
+\]
+Thus two distinct points fix slope and intercept. Their intercept
+divided by their slope gives the same $M$. A third positive gap
+$h$ must satisfy
+\[
+ (b-a)\left(\frac{h}{L_h}-\frac{a}{L_a}\right)=
+ (h-a)\left(\frac{b}{L_b}-\frac{a}{L_a}\right).
+\]
+Positive slope and intercept plus this identity give an exact
+consistency test. Every additional gap must lie on that line.
+Failure does not locate the cause among gain drift, state changes,
+energy calibration, or the dispersion and response assumptions.
+\heading{04 \quad Exact example}
+For kinetic gaps $0,2,6,12$ J take readings $13,9,29/5,4$ in one
+instrument unit. The first three give $I=5/9$ and $M=4$ J. The
+calibration is $A=1$, $S=12$. The last loss is 9, so the fourth
+point has $K/L_K=4/3$, as predicted. A change of that reading
+alone violates the line condition.
+\heading{05 \quad What remains unobserved}
+If the internal readout is actually $b_0+(1-b_0)D$ with
+$0\le b_0<1$, the instrument replaces its intercept and slope by
+$A+Sb_0$ and $S(1-b_0)$. Thus the reconstructed inertia is unchanged
+and the share remains unidentified. At $b_0=1$ the response is flat.
+Neither a successful line test nor a recovered $M$ fixes the rest
+energy $U$ of an offset Hamiltonian. An independently supplied
+gap must not be computed from the very inertia being tested.
+\heading{References and audit}
+P070/F01, P080/F05, P082/F02--05, P084/F01--04 and B05 clock trace.
+R139, plan 10bb022, symbolic derivative, inversion, scale and rational
+controls. No empirical clock coupling or priority claim.
+\finalpage
+\end{document}

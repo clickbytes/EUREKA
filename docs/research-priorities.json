@@ -1,14 +1,18 @@
 {
-  "P074/F05": {
-    "question": "Does measuring the exact mean Lorentz factor improve the two-fifths rate?",
-    "rationale": "The diluted endpoint pair obeys a common upper budget. Its two mean values need not agree. Test exact equality with an extra compensating atom.",
-    "units": "Normalized speeds, Lorentz factor and proper time divided by lab time.",
-    "lost": "A bound allows different mean Lorentz factors in the two histories.",
-    "recovered": "With budget slack the sharp exponent is two fifths for the stipulated full scan.",
-    "failure": "The law is already unique at the least feasible budget.",
+  "P092/F04": {
+    "question": "Which energy scales survive interval errors in both gaps and readings?",
+    "rationale": "The same rest reading enters every loss.",
+    "lost": "Independent error boxes discard the shared rest constraint.",
+    "recovered": "Exact points must lie on one increasing line with positive intercept.",
+    "failure": "A small loss can make the quotient unbounded.",
+    "units": "J and detector units",
     "labs": [
-      "SIRA",
+      "SEED",
       "time-matters"
+    ],
+    "codes": [
+      "INV",
+      "OBS"
     ],
     "scores": {
       "I": 1,
@@ -16,12 +20,104 @@
       "C": 1,
       "N": 0,
       "R": 1,
-      "F": 1
-    },
+      "F": 1.0
+    }
+  },
+  "P084/F04": {
+    "question": "Can two states with independent gains identify a transfer coefficient using paired readings?",
+    "rationale": "Apply P092 separately in each state.",
+    "lost": "A common momentum gain may fail across states.",
+    "recovered": "Two gaps within each state fix one conditional scale.",
+    "failure": "Changing state within a trace breaks the inversion.",
+    "units": "J and dimensionless transfer",
+    "labs": [
+      "mass-confusion",
+      "SEED"
+    ],
     "codes": [
-      "BND",
-      "INV"
-    ]
+      "INV",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.99
+    }
+  },
+  "P082/F02": {
+    "question": "Which repeated references cancel linear detector drift?",
+    "rationale": "A drift can imitate a shape change.",
+    "lost": "A single rest reading cannot monitor drift.",
+    "recovered": "A stable affine calibration cancels in loss ratios.",
+    "failure": "A variable gain may survive offset subtraction.",
+    "units": "s and detector units",
+    "labs": [
+      "time-matters",
+      "SEED"
+    ],
+    "codes": [
+      "INV",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.98
+    }
+  },
+  "P088/F04": {
+    "question": "What mixture energies survive a curvature bound with pure references fixed?",
+    "rationale": "Turn a nonunique lift into sharp bounds.",
+    "lost": "Pure references omit interior curvature.",
+    "recovered": "Conserved charge terms leave the measured gradients unchanged.",
+    "failure": "Without a scale the ambiguity can grow.",
+    "units": "J and amount in mol",
+    "labs": [
+      "MATTER",
+      "objectivity"
+    ],
+    "codes": [
+      "INV",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.97
+    }
+  },
+  "P091/F03": {
+    "question": "Which premise cuts survive adding an independent calibration route?",
+    "rationale": "Check graph dependence explicitly.",
+    "lost": "A route outside the graph can evade a cut.",
+    "recovered": "The existing minimal cuts are enumerated.",
+    "failure": "Duplicating an assumption can fake independence.",
+    "units": "Boolean premises",
+    "labs": [
+      "SEED-G",
+      "SEED"
+    ],
+    "codes": [
+      "INV",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.96
+    }
   },
   "P073/F04": {
     "question": "Can three calibrated phase settings identify more than two closed histories when visibility varies?",
@@ -140,98 +236,6 @@
     },
     "codes": [
       "BND"
-    ]
-  },
-  "P071/F05": {
-    "question": "Is the factor two in the signed-response bound sharp?",
-    "rationale": "Optimize the intercept error after a sign crossing under convexity and limiting slope one.",
-    "units": "Dimensionless energy and squared-norm residual.",
-    "lost": "Finite speeds leave the asymptote unobserved.",
-    "recovered": "The global signed bound is twice the square root of the residual tolerance.",
-    "failure": "Without a limiting slope constraint the global discrepancy can diverge.",
-    "labs": [
-      "SEED",
-      "time-matters"
-    ],
-    "scores": {
-      "I": 0.8,
-      "T": 0.85,
-      "C": 0.95,
-      "N": 0,
-      "R": 0.85,
-      "F": 0.9
-    },
-    "codes": [
-      "BND"
-    ]
-  },
-  "P068/F03": {
-    "question": "Which two radial probes are best if radii and pressures are both uncertain?",
-    "rationale": "Replace exact geometry with calibrated radius intervals and test the approach to the shell.",
-    "units": "Radii in m, pressure in Pa, dimensionless logarithmic clock ratios.",
-    "lost": "An exterior record loses the pressure contrast at fixed total source energy.",
-    "recovered": "Two interior clocks recover pressure under the weak static model and calibrated geometry.",
-    "failure": "Coincident radii or probe backreaction invalidate the ideal inverse.",
-    "labs": [
-      "SPECIAL-THEORY-OF-OBJECTIVITY",
-      "SIRA"
-    ],
-    "scores": {
-      "I": 0.8,
-      "T": 0.8,
-      "C": 0.9,
-      "N": 0,
-      "R": 0.85,
-      "F": 0.85
-    },
-    "codes": [
-      "INV"
-    ]
-  },
-  "P064/F01": {
-    "question": "Can the subset recursion enforce arrival position without storing all paths?",
-    "rationale": "Coasting costs depend on the emitted subset. Arrival constraints also depend on accumulated displacement.",
-    "units": "Energy times time for action, distance in c=1 units.",
-    "lost": "The emitted subset forgets how each intermediate state was reached.",
-    "recovered": "The existing recursion solves unconstrained order extrema.",
-    "failure": "Equal final momentum need not guarantee spatial closure.",
-    "labs": [
-      "SPECIAL-THEORY-OF-OBJECTIVITY",
-      "mass-confusion"
-    ],
-    "scores": {
-      "I": 0.85,
-      "T": 0.75,
-      "C": 0.85,
-      "N": 0,
-      "R": 0.8,
-      "F": 0.85
-    },
-    "codes": [
-      "OBS"
-    ]
-  },
-  "P067/F05": {
-    "question": "Can one known transition calibrate several unknown clock shares if offsets drift?",
-    "rationale": "Test shared versus separate nuisance offsets with more than one condition.",
-    "units": "Dimensionless response and clock shares.",
-    "lost": "Unknown normalization leaves a common scaling freedom.",
-    "recovered": "A known nonzero momentum and calibrated response derivative fix one share.",
-    "failure": "Multiple unanchored species need not identify the absolute scale.",
-    "labs": [
-      "time-matters",
-      "SEED"
-    ],
-    "scores": {
-      "I": 0.8,
-      "T": 0.75,
-      "C": 0.8,
-      "N": 0,
-      "R": 0.8,
-      "F": 0.8
-    },
-    "codes": [
-      "INV"
     ]
   }
 }

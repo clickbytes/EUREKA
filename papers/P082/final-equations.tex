@@ -1,0 +1,40 @@
+\titleline{The shape of a calibrated root}
+\heading{F01--02 \quad Shape and invariant}
+In one lab, let $z=pc/U\ge0$ be calibrated and let $k>0$.
+For instrument $i$, $Y_{ij}=A_i+S_iD_k(z_j)$, where
+$D_k(z)=(1+k^2z^2)^{-1/2}$, $A_i$ is a stable additive offset and
+$S_i>0$ is a stable gain. For $0=z_0<z_1<z_2$,
+\[
+\boxed{Q_i=\frac{Y_{i0}-Y_{i1}}{Y_{i0}-Y_{i2}}
+=\frac{1-D_k(z_1)}{1-D_k(z_2)},\qquad
+\left(\frac{z_1}{z_2}\right)^2<Q_i<1.}
+\]
+The invariant is strictly increasing in $k$, so one admissible exact
+$Q_i$ identifies one $k$. Near the endpoints,
+\[
+Q_i=\left(\frac{z_1}{z_2}\right)^2
+\left[1+\frac34(z_2^2-z_1^2)k^2+O(k^4)\right]\quad(k\to0^+),
+\]
+\[
+Q_i=1-\frac{1/z_1-1/z_2}{k}+O(k^{-2})\quad(k\to\infty).
+\]
+Thus exact identifiability becomes ill-conditioned as $k$ approaches
+zero or grows without bound.
+
+\heading{F03--04 \quad Calibration and drift}
+If $z_j=\lambda\widehat z_j$ with unknown common $\lambda>0$, only
+$k\lambda$ is determined. At controlled
+$\beta=kzD_k(z)$, $D_k=\sqrt{1-\beta^2}$ has no $k$ dependence.
+Three distinct nonzero calibrated settings also identify $k$ by the
+corresponding adjacent-loss/full-loss ratio; two moving settings do
+not. For $S=0$ there is no shape information. Reversal and repetition
+check stability; paired symmetric times cancel linear additive drift,
+not arbitrary drift.
+
+\heading{F05 \quad What the affine share can hide}
+The B05 affine root is $R_b=b+(1-b)D_1(z)$. Under an unknown affine
+instrument it becomes $(A+Sb)+S(1-b)D_1(z)$, so $0\le b<1$ is confounded with
+instrument offset and gain. The case $b=1$ is constant. This differs from P022/F03's conditional
+observed-rate norm and its shape family $D_k$. No equation here
+identifies $D_k$ as a physical clock without an independent coupling
+bridge.

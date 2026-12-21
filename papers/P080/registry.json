@@ -1,0 +1,78 @@
+{
+  "paper": "P080",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One lab, positive rest energies U and measured inertial coefficients m. Define M=m c², d=U-M in J.",
+    "A02": "Exact recoil-free transitions with matched speeds, external light only, same additive reference and kinetic coefficient.",
+    "A03": "Finite additive endpoints. Include reaction rows S only with independent balances implying SU=SM.",
+    "A04": "Feasible positive state vector. Optional exact linear readings AU=y.",
+    "A05": "Separate additional premise for each route. Assigned energy transforms as four-vector component, or use a specified homogeneous dispersion."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Two pulses",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "P001/F08"
+      ],
+      "expression": "K_i-K_f=(gamma-1)L, m_i-m_f=L/c²",
+      "domain": "Positive rest loss and low-speed limit",
+      "check": "R127"
+    },
+    {
+      "id": "F02",
+      "model": "Network",
+      "status": "DERIVED",
+      "parents": [
+        "F01"
+      ],
+      "expression": "Dd=0 iff d=Bz, rank D=n-k",
+      "domain": "D incidence, B component indicators, k components, consistent losses",
+      "check": "R127"
+    },
+    {
+      "id": "F03",
+      "model": "Composite reactions",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F02",
+        "A03"
+      ],
+      "expression": "SBz=0. For M=(5,4,3,6) J, d=t(1,1,1,2) survives count changes.",
+      "domain": "Rows (1,-1,0,0), (0,1,1,-1), (0,2,0,-1). t>-3 J",
+      "check": "R127"
+    },
+    {
+      "id": "F04",
+      "model": "Anchor criterion",
+      "status": "DERIVED",
+      "parents": [
+        "F03",
+        "A04",
+        "P016/F01"
+      ],
+      "expression": "ellᵀU fixed iff ell in row([D;S;A]). Minimum coordinate anchors k-rank(SB).",
+      "domain": "Exact, positive and feasible. Equality to M also requires y=AM.",
+      "check": "R127"
+    },
+    {
+      "id": "F05",
+      "model": "Alternative premises",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A05",
+        "P070/F01",
+        "P001/F09",
+        "P001/D01"
+      ],
+      "expression": "H=d+sqrt(M²+(pc)²) and H=gamma U at v!=0 imply d=0. Separately U/(mc²)=f''(0).",
+      "domain": "Second formula for H=Uf(pc/U), f(0)=1, positive curvature.",
+      "check": "R127"
+    }
+  ]
+}

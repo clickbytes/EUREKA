@@ -1,0 +1,78 @@
+{
+  "paper": "P081",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Use coherent SI units and positive branches. The energy-conversion speed s and light speed c are distinct symbols until a stated model identifies them; no equality follows from naming.",
+    "A02": "For a complete rest system U=m_s*s^2 with U>0 and m_s>0 independently measured in compatible units. The conversion mass m_s is not silently identified with a gravitational mass.",
+    "A03": "A positive massless branch in one inertial frame obeys E=p*c, with independently measured E>0 and p>0. Source PHY.SR.PHOTON.001 in formulas/registry.json.",
+    "A04": "P001/F08-F09 emission relations are conditional on their stated balances and symmetric emission. P018/F03 uses an equilibrated receiver, retained gain Q>0, and distinct fixed-momentum and fixed-velocity protocols; its fixed-velocity inversion also needs an independent v>0 and Gamma>1.",
+    "A05": "The radius route assumes the uncharged, nonrotating Schwarzschild convention with asymptotic gravitational mass M_g>0. G, M_g, and r_s must be independent inputs for a unique c_gr. Source PHY.GR.RADIUS.001 in formulas/registry.json."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Rest conversion scale",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "s=sqrt(U/m_s); if the same-system P001/F09 normalization U=m_s*c^2 is imposed, then s=c by that premise",
+      "domain": "U>0, m_s>0, complete rest system, independent U and m_s",
+      "check": "R128"
+    },
+    {
+      "id": "F02",
+      "model": "Positive massless propagation route",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A03"
+      ],
+      "expression": "c_ph=E/p",
+      "domain": "E>0, p>0; zero invariant mass; same inertial frame; independent E and p",
+      "check": "R128"
+    },
+    {
+      "id": "F03",
+      "model": "Conditional transfer routes",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "P001/F08",
+        "P001/F09",
+        "P018/F03"
+      ],
+      "expression": "c_em=sqrt(L/Delta_m); Gamma=Delta_E_v/Q; c_rx=v*Gamma/sqrt(Gamma^2-1)",
+      "domain": "L,Delta_m,Q,v>0; P001 emission premises; P018 fixed-v receiver; Gamma>1; v independent of c",
+      "check": "R128"
+    },
+    {
+      "id": "F04",
+      "model": "Schwarzschild radius route",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A05"
+      ],
+      "expression": "c_gr=sqrt(2*G*M_g/r_s); c->a*c, G->a^2*G preserves r_s when M_g is fixed",
+      "domain": "G>0, M_g>0, r_s>0; uncharged nonrotating Schwarzschild model; all three inputs independent for unique c_gr",
+      "check": "R128"
+    },
+    {
+      "id": "F05",
+      "model": "Dimensionless agreement and missing-input obstruction",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "expression": "rho=c_ph/s=(E/p)*sqrt(m_s/U); rho^2=m_s*E^2/(p^2*U); rho=1 iff m_s*E^2=p^2*U",
+      "domain": "U,m_s,E,p>0 in fixed coherent units; independent routes; common multiplicative speed-unit scale cancels",
+      "check": "R128"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "paper": "P091",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Finite B06 graph as exported, rule inputs and conditions conjunctive, alternative rules disjunctive.",
+    "A02": "Declared leaf granularity only. Exact Boolean reachability.",
+    "A03": "Independent mathematical checks beyond the declared routes."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Support recursion",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "Pool unions of one support per prerequisite, discard strict supersets",
+      "domain": "Finite directed acyclic hypergraph",
+      "check": "R138"
+    },
+    {
+      "id": "F02",
+      "model": "Minimal supports",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "P080/F04",
+        "P080/F05"
+      ],
+      "expression": "A={r,b,i,n,a}, B={m*,s}, C={m*,v,h,q}",
+      "domain": "B06 absolute rest energy target",
+      "check": "R138"
+    },
+    {
+      "id": "F03",
+      "model": "Blocking sets",
+      "status": "DERIVED",
+      "parents": [
+        "F02"
+      ],
+      "expression": "{x,m*} or {x,s,y}, x in A, y in {v,h,q}, total 5 pairs and 15 triples",
+      "domain": "All inclusion-minimal hitting sets",
+      "check": "R138"
+    },
+    {
+      "id": "F04",
+      "model": "Curvature counterexample",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A03",
+        "P001/F03",
+        "P080/F05"
+      ],
+      "expression": "f''(0)=1 without full norm. Log-cosh norm residual z^4/12+O(z^6)",
+      "domain": "Homogeneous H=Uf(pc/U) near rest",
+      "check": "R138"
+    },
+    {
+      "id": "F05",
+      "model": "Calibration",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "P082/F02",
+        "P082/F03"
+      ],
+      "expression": "D_k(tz)=D_(kt)(z). Stable gain cancellation does not calibrate momentum.",
+      "domain": "t,k>0, stable offset and gain, distinct magnitudes",
+      "check": "R138"
+    }
+  ]
+}

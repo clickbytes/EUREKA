@@ -1,0 +1,59 @@
+{
+  "paper": "P082",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One lab, calibrated z=pc/U>=0 and conditional positive family D_k(z)=1/sqrt(1+k^2 z^2), k>0.",
+    "A02": "Each instrument has stable additive offset A_i and positive stable slope S_i during its setting sequence.",
+    "A03": "Exact readings at three distinct calibrated settings; the primary design includes rest z0=0<z1<z2.",
+    "A04": "A possible unknown common scale z=lambda*z_hat or a controlled-speed relation beta=k*z*D_k is treated as a separate observation model.",
+    "A05": "Repeated and reversed settings may diagnose drift; arbitrary time-varying offsets or zero instrument gain are outside the stable positive-gain identification result."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Affine instrument response",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02"],
+      "expression": "Y_ij=A_i+S_i D_k(z_j), D_k=(1+k^2 z^2)^(-1/2), S_i>0",
+      "domain": "One lab; stable instrument offset and gain across the selected settings; k>0.",
+      "check": "R129"
+    },
+    {
+      "id": "F02",
+      "model": "Three-setting scale invariant",
+      "status": "DERIVED",
+      "parents": ["A03", "F01"],
+      "expression": "Q=(Y_0-Y_1)/(Y_0-Y_2)=(1-D_k(z_1))/(1-D_k(z_2)); (z_1/z_2)^2<Q<1 and Q is strictly increasing in k",
+      "domain": "0=z_0<z_1<z_2, exact responses and stable positive gain.",
+      "check": "R129"
+    },
+    {
+      "id": "F03",
+      "model": "Scale and velocity aliases",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A04", "F01"],
+      "expression": "D_k(lambda*z_hat)=D_(k*lambda)(z_hat); at beta=k*z*D_k, D_k=sqrt(1-beta^2)",
+      "domain": "Common unknown lambda>0 or controlled beta without calibrated momentum.",
+      "check": "R129"
+    },
+    {
+      "id": "F04",
+      "model": "Missing-rest and sequence controls",
+      "status": "DERIVED",
+      "parents": ["A02", "A03", "F02"],
+      "expression": "Three distinct nonzero z settings retain the monotone loss ratio; two moving readings admit every k by re-solving A,S. Repeats and reversal check drift; symmetric pairs cancel linear additive drift.",
+      "domain": "Three nonzero settings for identification; S>0. Arbitrary per-reading drift is unrestricted and non-identifying.",
+      "check": "R129"
+    },
+    {
+      "id": "F05",
+      "model": "B05 affine-root confounding",
+      "status": "DERIVED",
+      "parents": ["F01", "P001/D01", "P022/F03", "P067/F01"],
+      "expression": "A+S[b+(1-b)D_1]=(A+Sb)+S(1-b)D_1; unknown affine instrument calibration absorbs b, unlike the conditional P022 D_k shape parameter.",
+      "domain": "B05 root-plus-share with unknown A,S; 0<=b<1 and stable instrument; b=1 is constant response.",
+      "check": "R129"
+    }
+  ]
+}

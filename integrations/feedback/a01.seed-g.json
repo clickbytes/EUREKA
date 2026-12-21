@@ -1,0 +1,559 @@
+{
+  "schema_version": "seed-g.graph/1",
+  "id": "eureka.a01",
+  "title": "What fixes the energy zero?",
+  "purpose": "research_case",
+  "description": "Three alternative derivations of absolute normalization, with a shared difference obstruction.",
+  "sources": [
+    {
+      "id": "source.translation",
+      "title": "Einstein, September 1905, English translation",
+      "uri": "https://www.fourmilab.ch/etexts/einstein/E_mc2/www/index.html",
+      "locator": "1923 translation, balances to mass loss",
+      "reading_level": "extract"
+    },
+    {
+      "id": "source.pilot",
+      "title": "P001 rev 2",
+      "uri": "https://github.com/clickbytes/EUREKA/blob/b74aa41f18d7c8542afb976dcbc59ba8ee30040d/papers/P001/registry.json",
+      "locator": "A01 curvature, A03 shell, A08 inertia, F08 and F09",
+      "reading_level": "extract"
+    },
+    {
+      "id": "source.seed",
+      "title": "SEED dispersion control",
+      "uri": "https://github.com/clickbytes/SEED/blob/04680c8c23ed664c83dd51f4ec4219f6e90e0322/docs/dispersion-control.md",
+      "locator": "Separate inputs from consequences",
+      "reading_level": "extract"
+    },
+    {
+      "id": "source.extension",
+      "title": "R127 transition network",
+      "uri": "https://github.com/clickbytes/EUREKA/blob/18bc6d1f028c2cf21e8397bad7dbd3399efe0bcf/experiments/R127/proof.md",
+      "locator": "F01 through F05",
+      "reading_level": "extract"
+    }
+  ],
+  "contexts": [
+    {
+      "id": "context.rest_energy",
+      "description": "One inertial lab. Energies in J, mass kg, speed m/s. Distinct assumptions label alternative derivations."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "law.rays",
+      "kind": "law",
+      "label": "Energy of the two boosted pulses",
+      "context": "context.rest_energy",
+      "meaning": "Energy of the two boosted pulses",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "L± = gamma L (1 ± beta cos(phi))/2",
+      "provenance": [
+        {
+          "source": "source.translation",
+          "locator": "1923 translation, balances to mass loss"
+        }
+      ]
+    },
+    {
+      "id": "condition.balance",
+      "kind": "condition",
+      "label": "No recoil, two balances, same additive convention",
+      "context": "context.rest_energy",
+      "meaning": "No recoil, two balances, same additive convention",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "U_i-U_f=L, H_j-U_j=K_j+C",
+      "provenance": [
+        {
+          "source": "source.translation",
+          "locator": "1923 translation, balances to mass loss"
+        }
+      ]
+    },
+    {
+      "id": "law.kinetic",
+      "kind": "law",
+      "label": "Matched speed kinetic difference",
+      "context": "context.rest_energy",
+      "meaning": "Matched speed kinetic difference",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "K_i-K_f=(gamma-1)L",
+      "provenance": [
+        {
+          "source": "source.translation",
+          "locator": "1923 translation, balances to mass loss"
+        }
+      ]
+    },
+    {
+      "id": "condition.inertia",
+      "kind": "condition",
+      "label": "Low-speed definition of inertial mass",
+      "context": "context.rest_energy",
+      "meaning": "Low-speed definition of inertial mass",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "K_j=m_j v²/2+o(v²)",
+      "provenance": [
+        {
+          "source": "source.pilot",
+          "locator": "A01 curvature, A03 shell, A08 inertia, F08 and F09"
+        }
+      ]
+    },
+    {
+      "id": "law.loss",
+      "kind": "law",
+      "label": "Positive mass loss",
+      "context": "context.rest_energy",
+      "meaning": "Positive mass loss",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "m_i-m_f=L/c²",
+      "provenance": [
+        {
+          "source": "source.pilot",
+          "locator": "A01 curvature, A03 shell, A08 inertia, F08 and F09"
+        }
+      ]
+    },
+    {
+      "id": "condition.network",
+      "kind": "condition",
+      "label": "Finite additive endpoint network",
+      "context": "context.rest_energy",
+      "meaning": "Finite additive endpoint network",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "D incidence, SU=SM after all external corrections, additive endpoints",
+      "provenance": [
+        {
+          "source": "source.extension",
+          "locator": "F01 through F05"
+        }
+      ]
+    },
+    {
+      "id": "law.nullspace",
+      "kind": "law",
+      "label": "Admissible differences from inertial energies",
+      "context": "context.rest_energy",
+      "meaning": "Admissible differences from inertial energies",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "d=U-mc², Dd=Sd=0",
+      "provenance": [
+        {
+          "source": "source.extension",
+          "locator": "F01 through F05"
+        }
+      ]
+    },
+    {
+      "id": "condition.anchor",
+      "kind": "condition",
+      "label": "Independent absolute anchors agreeing with zero defect",
+      "context": "context.rest_energy",
+      "meaning": "Independent absolute anchors agreeing with zero defect",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "Ad=0 and rank([D;S;A])=n",
+      "provenance": [
+        {
+          "source": "source.extension",
+          "locator": "F01 through F05"
+        }
+      ]
+    },
+    {
+      "id": "law.absolute",
+      "kind": "law",
+      "label": "Absolute rest-energy normalization",
+      "context": "context.rest_energy",
+      "meaning": "Absolute rest-energy normalization",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "U=mc²",
+      "provenance": [
+        {
+          "source": "source.extension",
+          "locator": "F01 through F05"
+        }
+      ]
+    },
+    {
+      "id": "law.motion",
+      "kind": "law",
+      "label": "Hamiltonian inertial curvature",
+      "context": "context.rest_energy",
+      "meaning": "Hamiltonian inertial curvature",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "1/m=Hpp(0)",
+      "provenance": [
+        {
+          "source": "source.pilot",
+          "locator": "A01 curvature, A03 shell, A08 inertia, F08 and F09"
+        }
+      ]
+    },
+    {
+      "id": "law.velocity",
+      "kind": "law",
+      "label": "Hamiltonian velocity",
+      "context": "context.rest_energy",
+      "meaning": "Hamiltonian velocity",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "v=dH/dp",
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Separate inputs from consequences"
+        }
+      ]
+    },
+    {
+      "id": "condition.shell",
+      "kind": "condition",
+      "label": "Positive four-vector shell for the assigned energy",
+      "context": "context.rest_energy",
+      "meaning": "Positive four-vector shell for the assigned energy",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "H²=(pc)²+U², H>0",
+      "provenance": [
+        {
+          "source": "source.pilot",
+          "locator": "A01 curvature, A03 shell, A08 inertia, F08 and F09"
+        }
+      ]
+    },
+    {
+      "id": "condition.homogeneous",
+      "kind": "condition",
+      "label": "One common homogeneous family",
+      "context": "context.rest_energy",
+      "meaning": "One common homogeneous family",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "H=U f(pc/U), f(0)=1, f″>0",
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Separate inputs from consequences"
+        }
+      ]
+    },
+    {
+      "id": "condition.norm",
+      "kind": "condition",
+      "label": "Additional SEED response norm",
+      "context": "context.rest_energy",
+      "meaning": "Additional SEED response norm",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "(f′)²+(f-zf′)²=1",
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Separate inputs from consequences"
+        }
+      ]
+    },
+    {
+      "id": "law.root",
+      "kind": "law",
+      "label": "Selected homogeneous function",
+      "context": "context.rest_energy",
+      "meaning": "Selected homogeneous function",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "expression": "f=sqrt(1+z²)",
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Separate inputs from consequences"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation.subtract",
+      "kind": "derivation",
+      "label": "Sum the two rays and subtract the rest balance.",
+      "context": "context.rest_energy",
+      "inputs": [
+        "law.rays"
+      ],
+      "conditions": [
+        "condition.balance"
+      ],
+      "outputs": [
+        "law.kinetic"
+      ],
+      "statement": "Sum the two rays and subtract the rest balance.",
+      "scope": "Same emitter speed on both sides, no external work.",
+      "verification": {
+        "status": "symbolic_checked",
+        "method": "Exact controls with scoped proof",
+        "evidence": [
+          "R127/check.py and proof.md"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.extension",
+          "locator": "F01 through F05"
+        }
+      ]
+    },
+    {
+      "id": "relation.limit",
+      "kind": "derivation",
+      "label": "Compare coefficients at zero speed.",
+      "context": "context.rest_energy",
+      "inputs": [
+        "law.kinetic"
+      ],
+      "conditions": [
+        "condition.inertia"
+      ],
+      "outputs": [
+        "law.loss"
+      ],
+      "statement": "Compare coefficients at zero speed.",
+      "scope": "Mass differences only.",
+      "verification": {
+        "status": "symbolic_checked",
+        "method": "Exact controls with scoped proof",
+        "evidence": [
+          "R127/check.py and proof.md"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.extension",
+          "locator": "F01 through F05"
+        }
+      ]
+    },
+    {
+      "id": "relation.network",
+      "kind": "derivation",
+      "label": "Stack the transition and reaction rows.",
+      "context": "context.rest_energy",
+      "inputs": [
+        "law.loss"
+      ],
+      "conditions": [
+        "condition.network"
+      ],
+      "outputs": [
+        "law.nullspace"
+      ],
+      "statement": "Stack the transition and reaction rows.",
+      "scope": "Only include reactions with independently justified balances.",
+      "verification": {
+        "status": "manual_checked",
+        "method": "Read against stated premises",
+        "evidence": [
+          "F01 through F05"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.extension",
+          "locator": "F01 through F05"
+        }
+      ]
+    },
+    {
+      "id": "relation.anchored",
+      "kind": "derivation",
+      "label": "Trivial nullspace removes all offsets.",
+      "context": "context.rest_energy",
+      "inputs": [
+        "law.nullspace"
+      ],
+      "conditions": [
+        "condition.anchor"
+      ],
+      "outputs": [
+        "law.absolute"
+      ],
+      "statement": "Trivial nullspace removes all offsets.",
+      "scope": "Positive feasible states and zero-compatible absolute anchors.",
+      "verification": {
+        "status": "manual_checked",
+        "method": "Read against stated premises",
+        "evidence": [
+          "F01 through F05"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.extension",
+          "locator": "F01 through F05"
+        }
+      ]
+    },
+    {
+      "id": "relation.shell_curvature",
+      "kind": "derivation",
+      "label": "Differentiate the positive energy shell twice.",
+      "context": "context.rest_energy",
+      "inputs": [
+        "law.motion"
+      ],
+      "conditions": [
+        "condition.shell"
+      ],
+      "outputs": [
+        "law.absolute"
+      ],
+      "statement": "Differentiate the positive energy shell twice.",
+      "scope": "Positive shell as an added premise. This step does not derive four-vector covariance.",
+      "verification": {
+        "status": "symbolic_checked",
+        "method": "Exact controls with scoped proof",
+        "evidence": [
+          "R127/check.py and proof.md"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.extension",
+          "locator": "F01 through F05"
+        }
+      ]
+    },
+    {
+      "id": "relation.norm",
+      "kind": "derivation",
+      "label": "Differentiate the norm and apply the rest value.",
+      "context": "context.rest_energy",
+      "inputs": [
+        "law.velocity"
+      ],
+      "conditions": [
+        "condition.homogeneous",
+        "condition.norm"
+      ],
+      "outputs": [
+        "law.root"
+      ],
+      "statement": "Differentiate the norm and apply the rest value.",
+      "scope": "Hamiltonian branch with strict convexity.",
+      "verification": {
+        "status": "manual_checked",
+        "method": "Read against stated premises",
+        "evidence": [
+          "Separate inputs from consequences"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Separate inputs from consequences"
+        }
+      ]
+    },
+    {
+      "id": "relation.curvature",
+      "kind": "derivation",
+      "label": "Compute f″(0)=1 and invert curvature.",
+      "context": "context.rest_energy",
+      "inputs": [
+        "law.root",
+        "law.motion"
+      ],
+      "conditions": [
+        "condition.homogeneous"
+      ],
+      "outputs": [
+        "law.absolute"
+      ],
+      "statement": "Compute f″(0)=1 and invert curvature.",
+      "scope": "A sufficient normalization route. Full norm is stronger than needed.",
+      "verification": {
+        "status": "symbolic_checked",
+        "method": "Exact controls with scoped proof",
+        "evidence": [
+          "R127/check.py and proof.md"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.extension",
+          "locator": "F01 through F05"
+        }
+      ]
+    }
+  ]
+}

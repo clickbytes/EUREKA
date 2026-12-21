@@ -1,0 +1,117 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P086 / REV 1}
+\input{../style.tex}
+\begin{document}
+\setlength{\emergencystretch}{2em}
+\banner{WORKING PAPER}
+\titleline{Electromagnetic inertia and the missing wall}
+\heading{01 \quad A field component is not the whole apparatus}
+Can directional momentum checks establish that a localized field has
+the inertia of a four-vector? The answer depends on the integrated
+spatial stress and on whether the boundaries belong to the system.
+We compare a field subsystem with a closed stationary device. All
+integrated energies and stresses are in joules; momentum is reported
+as $c\mathbf P$ in joules.
+
+Use flat spacetime, signature $(-,+,+,+)$ and $x^0=ct$. In a selected
+rest frame assume a symmetric stationary tensor with no rest energy
+flux, $T^{0i}=0$, and finite integrals. Define
+\[
+ E_0=\int T^{00}d^3x,\qquad \Sigma_{ij}=\int T^{ij}d^3x.
+\]
+For a uniform boost of speed $\beta c$ in unit direction $n$, the
+constant-time volume contracts by $1/\gamma$, with
+$\gamma=(1-\beta^2)^{-1/2}$. Tensor transformation gives
+\[
+ E'=\gamma(E_0+\beta^2\Sigma_{nn}),\quad
+ cP'_\parallel=\gamma\beta(E_0+\Sigma_{nn}),\quad
+ c\mathbf P'_\perp=\beta(\Sigma n-\Sigma_{nn}n).
+\]
+At zero speed this returns $E_0$ and zero momentum, even when
+$\Sigma\ne0$. Nonzero integrated stress is what separates the
+boosted components from the four-vector result based on $E_0$.
+
+\heading{02 \quad Isotropic radiation}
+For an isotropic rest-frame radiation distribution,
+$\Sigma=(E_0/3)I$. The field subsystem therefore has
+\[
+ E'=\gamma E_0(1+\beta^2/3),\qquad
+ c\mathbf P'=(4/3)\gamma\beta E_0n.
+\]
+This is the field-only $4/3$ momentum factor. A confining wall is
+outside this subsystem. The result is not a failure of four-momentum
+for a closed apparatus.
+
+\heading{03 \quad An anisotropic electric field}
+For an idealized bounded field region with a static electric field
+of integrated energy $W>0$ and uniform orientation at 45 degrees in
+the $x$-$y$ plane, the Maxwell spatial stress in this convention is
+\[
+ \Sigma_{\rm EM}=W\begin{pmatrix}0&-1&0\\-1&0&0\\0&0&1\end{pmatrix}.
+\]
+Its trace is $W=E_0$, consistent with zero four-dimensional Maxwell
+trace. This field is specified only within the finite subsystem; its
+boundary charges, supporting material, and external field are omitted.
+It is not a globally localized source-free electrostatic solution.
+Boost along $x$: $E'=\gamma W$ and
+$c\mathbf P'=(\gamma\beta W,-\beta W,0)$. The longitudinal $x$
+momentum alone matches $\gamma\beta E_0$, while the transverse
+component exposes the omitted stress. The same occurs with $x,y$
+interchanged.
+
+\newpage
+\banner{WORKING PAPER}
+\titleline{Directional data and stress closure}
+\heading{04 \quad What finite directions can identify}
+The longitudinal residual is $\gamma\beta\Sigma_{nn}$. Three
+coordinate-axis longitudinal checks see only the diagonal. The
+symmetric matrix with $\Sigma_{xy}=\Sigma_{yx}=S\ne0$ and all
+diagonal entries zero passes all three, yet an off-axis boost detects
+it. This is a linear-algebra limitation for a general symmetric
+stress, not a Maxwell-field realization.
+
+An arbitrary symmetric $3\times3$ matrix has six independent
+components. Fewer than six longitudinal projections leave a nonzero
+matrix in the nullspace; six suitable directions suffice: the three
+axes and the three pairwise normalized sums. If the full vector
+momentum is measured, three independent boost directions suffice to
+recover all columns of $\Sigma$; two directions cannot exclude a
+nonzero $ww^T$ perpendicular to both. Directional tests can identify
+stress if chosen and measured completely, but do not by themselves
+establish that the total stress vanishes.
+
+\heading{05 \quad Closure for the complete device}
+Now include field, walls, supports, and interacting material in the
+same stationary total. For a symmetric conserved tensor with finite
+first moments, multiply $\partial_\mu T^{\mu i}=0$ by $x^j$ and
+integrate over the common rest-frame slice:
+\[
+ \partial_0\int x^jT^{0i}d^3x+
+ \oint x^jT^{ki}n_kdS-\int T^{ji}d^3x=0.
+\]
+Stationarity and vanishing weighted boundary traction give
+$\Sigma_{\rm total}=0$. The total then transforms as
+$E'=\gamma E_{0,\rm total}$ and
+$c\mathbf P'=\gamma\beta E_{0,\rm total}n$. The electromagnetic
+field alone is not generally conserved at its interface with the
+walls, so its stress need not vanish. This is a total-system closure
+statement, not a rule to assign the field sector an independent
+invariant mass.
+
+\heading{Verification and scope}
+R133 checks exact tensor boosts, the zero-speed limit, isotropic
+radiation, an anisotropic static electric-field stress, and the rank
+of directional projections. P036/F03 supplies the classical
+four-dimensional Maxwell trace identity; it does not set the spatial
+stress to zero. P070 keeps an open receiver distinct from an isolated
+total. Objectivity's pinned physical-sector note motivates comparing
+frame-dependent components while preserving conservation and system
+boundaries. SEED's pinned dispersion control does not infer a physical
+sector law from a speed limit. These are mathematical checks, not
+measurements, simulations, or new physical evidence.
+
+\heading{References and checks}
+P036, P070, R127. Objectivity fa10bc3c (sector proposal) and SEED
+04680c8c (dispersion control). R133 verifies the tensor algebra.
+\finalpage
+\end{document}

@@ -1,0 +1,8 @@
+{
+  "claim":"known",
+  "derivation":"derivations/cross-project/mass.md",
+  "assumptions":"One positive asymptotic mass, neutral static Schwarzschild geometry, fixed G and c",
+  "model_comparison":"Compare a unit definition with the quotient of total rest energy and areal radius",
+  "final_equations":"E0/rs=FP/2 for rs>0",
+  "dependency_graph":"derivations/steps.json"
+}

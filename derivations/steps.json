@@ -1,0 +1,18 @@
+{
+  "DER.MASS.001": {
+    "name": "Rest energy and Schwarzschild radius",
+    "operation": "OP03",
+    "inputs": ["PHY.SR.ENERGY.001", "PHY.GR.RADIUS.001"],
+    "variable": "m",
+    "bridge": "The complete system rest energy uses the same asymptotic mass as the radius.",
+    "guard": "positive"
+  },
+  "DER.MASS.002": {
+    "name": "Force scale comparison",
+    "operation": "OP03",
+    "inputs": ["DER.MASS.001", "PHY.UNITS.FORCE.001"],
+    "variable": "G",
+    "bridge": "Use the same G and c in the force unit and radius law. No force on a horizon is inferred.",
+    "guard": "positive"
+  }
+}

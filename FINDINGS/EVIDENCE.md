@@ -74,3 +74,29 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-059 · [P072](../papers/P072/paper.pdf), [R119](../experiments/R119/RUN-001.md), 61417d0. Finite rate boxes need shared interior readings. All contiguous block constraints give the sharp share interval under exact momentum calibration.
 - E-060 · [P073](../papers/P073/paper.pdf), [R120](../experiments/R120/RUN-001.md), 61417d0 and 10e3eb3. A [three-emission family](fixed-slot-closure.md) reaches one terminal event on a fixed schedule with different actions. Two equal-visibility phase settings have ambiguity threshold V sin(d/4). Closure plans aa2fae7 and 60ab9c8.
 - E-061 · [P074](../papers/P074/paper.pdf), [R121](../experiments/R121/RUN-001.md), 05e58ac. The sharp scan exponent rises to two fifths under a finite upper bound on mean Lorentz factor with slack, or one under a fixed subluminal cap. At the minimum feasible budget the speed law is unique.
+
+## B03 · Engineering evidence
+
+[Formula throughput analysis](formula-throughput.md) · [Raw timings, failures and protocol](../experiments/B03/RUN-001.md). One shared process or three concurrent checks reduced the measured time for four known workloads by factors of 2.49–3.77. This measures setup and checking costs. No new physical evidence ID or scientific acceptance rate is assigned.
+
+- E-062 · [P075](../papers/P075/paper.pdf), [R122](../experiments/R122/RUN-001.md), plan abb1354, result d606a1f. The sharp two-fifths rate persists under exact mean gamma above the minimum at fixed interior moments. At the minimum the speed law is unique.
+
+## B04 and B05 · Engineering and known controls
+
+[Replay timings](../experiments/B04/RUN-001.md) · [Analytical framework](../experiments/B05/RUN-001.md). The clock and mass examples were supplied before testing. No new physical evidence ID or novelty claim.
+
+## Session 06 · Analytical results under stated assumptions
+
+- E-063 · [P080](../papers/P080/paper.pdf), [R127](../experiments/R127/RUN-001.md), plan 3aa10da, result 7fbf134. Two count-changing balances can leave a free offset proportional to (1,1,1,2). Rank counts the remaining anchors.
+- E-064 · [P081](../papers/P081/paper.pdf), [R128](../experiments/R128/RUN-001.md), plan 3aa10da, result f621c40. The speed comparison cancels a shared scale. Separate calibration gains can still imitate disagreement.
+- E-065 · [P082](../papers/P082/paper.pdf), [R129](../experiments/R129/RUN-001.md), plan 3aa10da, result f621c40. Three distinct momentum magnitudes identify a root shape with calibrated momentum. An unknown horizontal scale aliases the shape.
+- E-066 · [P083](../papers/P083/paper.pdf), [R130](../experiments/R130/RUN-001.md), plan 3aa10da, result f621c40. Clock differences must lie on a common nonnegative ray. In the generic case two independent anchors fix absolute shares.
+- E-067 · [P084](../papers/P084/paper.pdf), [R131](../experiments/R131/RUN-001.md), plan 3571aca, result aba4b1e. Matched gaps admit transfer coefficients 1 and 7/13 for the same record. An additional setting with known ratio resolves the ambiguity under shared gain.
+- E-068 · [P085](../papers/P085/paper.pdf), [R132](../experiments/R132/RUN-001.md), plan 3dccc68, result 0150c77. A pressure shell fixes a difference of squared masses. One density anchor at a nonflat gradient fixes the core under the stated shell equations.
+- E-069 · [P086](../papers/P086/paper.pdf), [R133](../experiments/R133/RUN-001.md), plan 3dccc68, result 6c4cc1b. Field stress changes the boost response. Six scalar directions or three independent vector boosts recover an arbitrary symmetric stress under the model.
+- E-070 · [P087](../papers/P087/paper.pdf), [R134](../experiments/R134/RUN-001.md), plan 3dccc68, result 0150c77. One line ratio mixes population and process response. A second tracer needs distinct endpoint ratios and shared weights.
+- E-071 · [P088](../papers/P088/paper.pdf), [R135](../experiments/R135/RUN-001.md), plan 3dccc68, result ea716cf. Extensivity allows a nonlinear homogeneous residual in conserved amounts even after fixing every pure reference.
+- E-072 · [P089](../papers/P089/paper.pdf), [R136](../experiments/R136/RUN-001.md), plan 3dccc68, result ea716cf. Minimizing over a hidden field leaves two free functions in the quartic lift. The negative portal is an assumption.
+- E-073 · [P090](../papers/P090/paper.pdf), [R137](../experiments/R137/RUN-001.md), plan 5d0c55c, result 6c4cc1b. Two ordered lines absorb affine calibration. A third gives a shape test while common evolution remains confounded with propagation.
+- E-074 · [P091](../papers/P091/paper.pdf), [R138](../experiments/R138/RUN-001.md), plan 5d0c55c, result 6c4cc1b. Across 1,024 subsets of ten leaves the local proof graph has three minimal supports and twenty minimal cuts. These depend on the graph.
+- E-075 · [P092](../papers/P092/paper.pdf), [R139](../experiments/R139/RUN-001.md), plan 10bb022, result 005a76e. Two kinetic gaps and a rest reference remove momentum and detector gains under the stipulated response. A third gap tests the line.

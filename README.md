@@ -1,8 +1,16 @@
 # EUREKA
 
+**Derive what is unknown from what is already known.**
+
+[Session 06 · Thirteen analytical results and their assumptions](FINDINGS/session-06.md)
+
+[Analytical research framework](docs/ANALYTICAL.md) · [A01–A12 program](docs/ANALYTICAL-PROGRAM.md) · [Parameter atlas for c](atlas/parameter-c.md)
+
+New research uses exact derivations and comparisons with existing evidence. Simulations are disabled in the analytical workflow. Start with `.venv/bin/python tools/check.py --analytical --pins` after the [three source inputs](docs/ANALYTICAL.md#first-run) are available.
+
 [Research findings and reproducible examples](FINDINGS/README.md)
 
-[Compare formulas](docs/RESEARCH.md) · [Next five research questions](docs/NEXT-FIVE.md)
+[Compare formulas](docs/RESEARCH.md) · [Next five analytical questions](docs/NEXT-FIVE.md)
 
 [Run formula batches](docs/BATCHES.md) · [Original candidate pool](docs/FORMULA-BOARD.md) · [Pilot results](experiments/B01/RUN-001.md)
 
@@ -14,9 +22,13 @@ EUREKA compares physical models one assumption at a time. Every paper ends with 
 
 [Start the next session](HANDOFF.md) · [Research protocol](METHODOLOGY.md) · [Paper queue](ROADMAP.md) · [Mathematical atlas](atlas/README.md) · [Related labs](docs/INTEGRATIONS.md)
 
-## Current research and next graph
+## Analytical checkpoint
 
-[Latest findings](FINDINGS/session-04.md) · [Two paths, one arrival](FINDINGS/fixed-slot-closure.md) · [Sharp scan error rates](papers/P074/paper.pdf) · [Next five](docs/NEXT-FIVE.md)
+[Current findings](FINDINGS/session-05.md) · [Clock response](derivations/cross-project/clock.md) · [Eliminate mass](derivations/cross-project/mass.md) · [Five connected targets](docs/ANALYTICAL-PROGRAM.md#first-five-formula-targets)
+
+## Previous research
+
+[Previous findings](FINDINGS/session-04.md) · [Two paths, one arrival](FINDINGS/fixed-slot-closure.md) · [Sharp scan error rates](papers/P074/paper.pdf) · [Next five](docs/NEXT-FIVE.md)
 
 Two targets can emit the same three photon momenta at the same times and reach the same event with the same final momentum. The order can still change their accumulated action. [The worked example](FINDINGS/fixed-slot-closure.md) shows exactly which extra bit separates the two histories.
 
@@ -45,6 +57,8 @@ That difference disproves uniqueness under these premises. It says nothing again
 See the [findings](FINDINGS/EVIDENCE.md), [source log](docs/SOURCES.md) and [atlas](atlas/README.md). Each paper directory contains LaTeX, a PDF, a registry and final sheets in PNG and SVG.
 
 ## Reproduce the integrated checks
+
+This is the historical regression suite, including numerical studies. For new analytical work use the workflow at the top of this page.
 
 Use Python 3.11 or 3.12 with a clean environment. Run from the repository root.
 

@@ -1,0 +1,74 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P082 / REV 1}
+\input{../style.tex}
+\begin{document}
+\setlength{\emergencystretch}{2em}
+\banner{WORKING PAPER}
+\titleline{What unknown affine instruments can identify}
+\heading{01 \quad Model and scope}
+In one lab use the calibrated dimensionless momentum $z=pc/U\ge0$
+and the positive factor $D_k(z)=(1+k^2z^2)^{-1/2}$, $k>0$.
+Instrument $i$ reports $Y_i(z)=A_i+S_iD_k(z)$ with unknown stable
+offset $A_i$ and positive gain $S_i$. This is a conditional observation
+model, not a claim that $D_k$ is an operational clock rate.
+\heading{02 \quad Three settings remove offset and gain}
+At $0=z_0<z_1<z_2$, form
+\[
+Q_i=\frac{Y_i(z_0)-Y_i(z_1)}{Y_i(z_0)-Y_i(z_2)}
+=\frac{1-D_k(z_1)}{1-D_k(z_2)}.
+\]
+Writing $x=k^2$ and $u=z^2$, each loss is $x/2$ times the integral
+of $(1+xu)^{-3/2}$. Since the logarithmic derivative in $x$ is $-3u/[2(1+xu)]$, strictly decreasing in $u$, the normalized weight shifts strictly toward
+smaller $u$ as $x$ grows, so $Q_i$ increases strictly from
+$(z_1/z_2)^2$ to one. Each exact interior value identifies one $k$;
+several stable instruments must return the same invariant. Endpoint
+sensitivity vanishes as $k\to0$ and $k\to\infty$.
+\heading{03 \quad What calibration changes}
+If $z=\lambda\widehat z$ with unknown common $\lambda>0$, only
+$k\lambda$ occurs. Rest does not break this product alias. In the
+scaled-root velocity relation $\beta=kzD_k(z)$, controlling $\beta$
+gives $D_k=\sqrt{1-\beta^2}$ independent of $k$; momentum calibration
+is needed to determine the scale.
+\newpage
+\banner{WORKING PAPER}
+\titleline{Separating shape from gain}
+\heading{04 \quad Missing rest and sequence controls}
+Three distinct calibrated nonzero settings also identify $k$: the ratio
+of the first adjacent loss to the full loss is the same positive-kernel
+fraction on the intervals in $z^2$. Two nonrest readings do not: any
+$k>0$ can be absorbed into a candidate gain and offset. A zero gain
+removes the shape entirely. Under stable calibration, repeated and
+reversed settings add drift checks but no new scale invariant. A
+palindromic sequence cancels linear additive drift in symmetric pair
+means; arbitrary time drift can fit any candidate and requires a
+separate model.
+\heading{05 \quad The affine root is a different model}
+The B05 root-plus-share response is
+$R_b=b+(1-b)D_1(z)$. An uncalibrated instrument gives
+$A+SR_b=(A+Sb)+S(1-b)D_1(z)$. Thus its unknown offset and gain absorb $b$ for $0\le b<1$. At $b=1$ the response is constant. P022/F03
+instead imposes a norm directly on the observed rate and obtains the
+shape family $D_k$. The latter $k$ can be identified under the
+calibrated-$z$ observation model above, but this does not establish a
+physical clock bridge.
+\heading{06 \quad Why the ratio is one-to-one}
+Let $w_x(u)=(1+xu)^{-3/2}$ and set $a=z_1^2$, $b_*=z_2^2$.
+Write $I=\int_0^a w_x(u)\,du$ and $J=\int_a^{b_*} w_x(u)\,du$.
+For $Q=I/(I+J)$ one has
+\[
+ (I+J)^2\frac{dQ}{dx}
+ =\int_0^a\!\!\int_a^{b_*} w_x(u)w_x(v)
+ \frac{3(v-u)}{2(1+xu)(1+xv)}\,dv\,du>0.
+\]
+At fixed $k$ a decreasing triple with the required ratio has a
+positive gain $S=(Y_0-Y_2)/(1-D_k(z_2))$ and offset $A=Y_0-S$.
+Thus the test is sufficient as well as necessary for three readings.
+For any additional setting the same $A,S,k$ must predict its reading.
+\heading{References and audit}
+P001/F02--F03, P022/F03--F04, P067/F01, P071/F03 and the B05 clock trace.
+SEED pin \texttt{04680c8c}, time-matters \texttt{4ba43553}, and STO
+\texttt{27f8d868} are listed in \texttt{docs/pins.json}; read-only
+formula context only. R129 exact symbolic checks are in the run log.
+No fitting, simulation, physical test or novelty claim is made.
+
+\finalpage
+\end{document}

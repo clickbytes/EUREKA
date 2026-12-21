@@ -1,0 +1,105 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P085 / REV 1}
+\input{../style.tex}
+\begin{document}
+\setlength{\emergencystretch}{2em}
+\banner{WORKING PAPER}
+\titleline{What pressure on a shell says about mass}
+\heading{01 \quad The question}
+Pressure profiles can determine spherical mass under Newtonian
+hydrostatic equilibrium. If observations begin at a positive radius,
+does the pressure still determine the mass outside the shell?
+
+Take an isotropic, static spherical body on $a\le r\le b$, $a>0$,
+with fixed $G$, continuous nonnegative density, no rotation and no
+external body force. Let $m(r)$ be enclosed mass and $P(r)$ a
+continuously differentiable nonincreasing pressure. The equations are
+\[
+m'=4\pi r^2\rho,\qquad P'=-Gm\rho/r^2.
+\]
+Eliminating $\rho$ gives
+\[
+\frac{d m^2}{dr}=-\frac{8\pi}{G}r^4P'(r).
+\]
+Writing $D(r)=8\pi G^{-1}\int_a^r s^4[-P'(s)]ds$, integration yields
+$m(r)^2=m(a)^2+D(r)$. The shell pressure determines the squared-mass
+increment, not the inner enclosed mass. No value at the centre is
+available to set $m(a)=0$.
+
+\heading{02 \quad The full shell family}
+For each positive core mass $M_a$, the solution is
+\[
+m(r)=\sqrt{M_a^2+D(r)},\qquad
+\rho(r)=\frac{-r^2P'(r)}{G\sqrt{M_a^2+D(r)}}.
+\]
+These expressions satisfy both equations and are continuous. Distinct
+positive $M_a$ give the same pressure and different outer masses
+$m(b)=\sqrt{M_a^2+D(b)}$. Hence there is no upper mass bound from the
+shell pressure alone. If the core mass is measured, the outer mass is
+fixed by the shell increment.
+
+At an interior point with a strictly negative pressure gradient, the
+local density decreases with $M_a$: its largest value is approached at
+zero core and its infimum is zero as $M_a$ grows without bound. Whether
+the zero-core value is attained depends on the inner boundary, not on
+the integral identity alone.
+
+\newpage
+\banner{WORKING PAPER}
+\titleline{The endpoint and the missing core}
+\heading{03 \quad A zero core can be singular}
+If $D$ first becomes positive after a flat segment $[a,d]$, a zero
+core forces $m=\rho=0$ on that segment. The ratio below must tend
+to zero just to the right of $d$ for continuity. Otherwise, when
+$D(r)>0$ for all $r>a$, the zero-core formula assigns
+$\rho(r)=-r^2P'(r)/(G\sqrt{D(r)})$ for $r>a$. The model belongs
+to the continuous-density class only if this ratio has a finite limit
+at $a$. If $P'(a)<0$, then
+$D(r)\sim8\pi a^4[-P'(a)](r-a)/G$, and the density diverges as
+$(r-a)^{-1/2}$. The formal mass lower bound $\sqrt{D(b)}$ is then an
+infimum, not an attained mass.
+
+If the edge gradient vanishes, zero core may be regular, but it is not
+automatic. For $P=P_0-\kappa(r-a)^2/2$, the density tends to
+$\sqrt{\kappa}/(2\sqrt{\pi G})$, a finite limit. A flat pressure
+profile has $D=0$, constant enclosed mass and zero density throughout
+the shell; it supplies no core information. The endpoint distinction
+is therefore exact: the outer-mass range is $[\sqrt{D(b)},\infty)$ if
+the zero-core boundary is regular and $(\sqrt{D(b)},\infty)$ if it is
+singular.
+
+\heading{04 \quad One local reading}
+At $r_0>a$ with $P'(r_0)<0$, a calibrated density reading $\rho_0$
+gives
+\[
+m(r_0)=\frac{-r_0^2P'(r_0)}{G\rho_0},\qquad
+m(a)^2=m(r_0)^2-D(r_0).
+\]
+The reading is possible only when the last expression is nonnegative;
+the zero case also needs a regular boundary limit. A local enclosed-mass
+reading gives the same core mass directly. Where $P'=0$, a density
+reading cannot recover the mass.
+
+\heading{05 \quad The shell is not the core}
+For $P=P_0-\kappa(r-a)$ with $P_0>\kappa(b-a)>0$,
+$D(b)=8\pi\kappa(b^5-a^5)/(5G)$. Two positive choices of $m(a)$ add
+different constants to the same $m(b)^2$. If the core is required to
+be a regular physical fluid joined to the shell, its equation of state
+and matching conditions can further restrict those choices. They are
+not specified here, so no whole-body realizability is claimed.
+
+The pinned SIRA pressure inverse integrates from a regular centre and
+uses matter-only Newtonian equilibrium; it cannot be applied to this
+shell by deleting the unknown inner mass. P025/P027 are relativistic
+TOV comparisons with distinct assumptions. MATTER I-0005 is context
+only for distinguishing an unknown core from an absent or zero core.
+No equation of state, relativistic correction, simulation, fitted body
+or novelty claim is used.
+
+\heading{References and audit}
+R132 contains the exact shell identity, boundary limits, rational
+controls, plan and scope. Development comparisons: P025/F01--F05,
+P027/F01--F05. Pinned SIRA c3aba9c3;
+MATTER bd4b4f2e (I-0005 context).
+\finalpage
+\end{document}

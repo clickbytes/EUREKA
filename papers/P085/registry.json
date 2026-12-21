@@ -1,0 +1,76 @@
+{
+  "paper": "P085",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Newtonian isotropic hydrostatic equilibrium on a<=r<=b with a>0, fixed G, P in C1, P'<=0, continuous rho>=0, no rotation and no external body force",
+    "A02": "Complete pressure record only on the observed shell; core mass is either independently known or finite and nonnegative",
+    "A03": "Optional local density or enclosed-mass reading is exact, calibrated and in the same shell",
+    "A04": "No equation of state, relativistic correction, centre extrapolation or global core-realizability condition is imposed"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Shell mass-square increment",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "S(r)=(8*pi/G)*integral_a^r s^4*(-P'(s)) ds; m(r)^2=m_a^2+S(r)",
+      "domain": "a>0; fixed G>0; continuous nonnegative density; isotropic Newtonian hydrostatic shell",
+      "check": "R132"
+    },
+    {
+      "id": "F02",
+      "model": "Core-parametrized mass and density image",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "F01"
+      ],
+      "expression": "m(r)=sqrt(m_a^2+S(r)); rho(r)=-r^2 P'(r)/(G*sqrt(m_a^2+S(r))) for m_a>0; outer mass ranges from sqrt(S(b)) to infinity with lower endpoint controlled by F03",
+      "domain": "P'<=0; finite m_a>=0; endpoint regularity required if m_a=0",
+      "check": "R132"
+    },
+    {
+      "id": "F03",
+      "model": "Zero-core endpoint regularity",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "F01"
+      ],
+      "expression": "Zero core requires finite right density limit at a if S>0 beyond a. After a nontrivial initial flat segment require zero right limit at onset. Fully flat gives rho=0.",
+      "domain": "a>0; continuous pressure derivative and nonnegative shell density",
+      "check": "R132"
+    },
+    {
+      "id": "F04",
+      "model": "Single local density reconstruction",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "F01",
+        "F03"
+      ],
+      "expression": "For P'(r0)<0, m(r0)=-r0^2 P'(r0)/(G*rho0); m_a^2=m(r0)^2-S(r0)>=0, subject to F03 at the inner edge",
+      "domain": "a<r0<=b; positive calibrated rho0; pressure gradient strictly negative at r0",
+      "check": "R132"
+    },
+    {
+      "id": "F05",
+      "model": "Pressure-only shell degeneracy",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A01",
+        "A02",
+        "F01"
+      ],
+      "expression": "For P=P0-kappa*(r-a), S(b)=8*pi*kappa*(b^5-a^5)/(5G); distinct positive core masses have the same shell pressure and different outer masses",
+      "domain": "kappa>0 and P0>kappa*(b-a)>0 on a<=r<=b",
+      "check": "R132"
+    }
+  ]
+}

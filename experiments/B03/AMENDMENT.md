@@ -1,0 +1,3 @@
+# B03 · Sign information in the transfer mapping
+
+21 December 2026 after the first chain run. The affine phase simplification stopped at the square root of the squared new inertial scale. Declaring b nonnegative did not encode b<1, so a direct substitution of 1−b lost positivity. Use b=t/(1+t) with t nonnegative and lambda=1/(1+t)>0 in the additive branch. This covers the full intended range 0≤b<1. Preserve the failure. No assumption of the target identity and no forced branch simplification. Repeat all three paired trials unchanged after fixing the parameter domain. Control timings exclude the failed attempt.

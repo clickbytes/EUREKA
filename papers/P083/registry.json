@@ -1,0 +1,58 @@
+{
+  "paper": "P083",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "P022/F04 conditional integrated-share model C_ij=b_i T_j+(1-b_i) tau_j with stable shares",
+    "A02": "Complete finite network in one lab; readings and times in seconds; T_j>=tau_j>0",
+    "A03": "Exact compatible readings and shares 0<=b_i<=1; no noise or missing cells",
+    "A04": "Any calibrated share or trip-time anchor is independent, in the same lab, and has stated uncertainty zero in this exact model"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Differenced feasibility and share geometry",
+      "status": "DERIVED",
+      "parents": ["A01", "A02", "A03", "P022/F04", "P016/F01"],
+      "expression": "X_ij=C_ij-C_1j=(b_i-b_1)D_j, D_j=T_j-tau_j>=0; rank(X)<=1 and nonzero columns share a nonnegative ray iff the complete positive record is feasible",
+      "domain": "Complete positive C; stable 0<=b_i<=1; one inertial lab; D_j>=0",
+      "check": "R130"
+    },
+    {
+      "id": "F02",
+      "model": "Admissible affine gauge",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A03", "F01", "P067/F05"],
+      "expression": "b'_i=alpha*b_i+beta; D'_j=D_j/alpha; tau'_j=tau_j-beta*D_j/alpha; T'_j=tau_j+(1-beta)*D_j/alpha",
+      "domain": "alpha>0; every transformed share in [0,1]; transformed tau_j>0 and D'_j>=0",
+      "check": "R130"
+    },
+    {
+      "id": "F03",
+      "model": "Two calibrated share reconstruction",
+      "status": "DERIVED",
+      "parents": ["A04", "F01", "F02"],
+      "expression": "For normalized positions u_r!=u_s, alpha=(b_s*-b_r*)/(u_s-u_r), beta=b_r*-alpha*u_r; D_j and tau_j follow from the observed differences and anchored share",
+      "domain": "Nonzero rank-one differences; two distinct normalized positions; alpha>0 and all endpoint constraints hold",
+      "check": "R130"
+    },
+    {
+      "id": "F04",
+      "model": "Degenerate and infeasible branches",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A02", "A03", "F01", "P022/F04"],
+      "expression": "D_j=0 for every trip hides all shares; rank-two differences or rank-one differences with changing sign across columns are infeasible",
+      "domain": "Complete finite exact network with nonnegative trip gaps",
+      "check": "R130"
+    },
+    {
+      "id": "F05",
+      "model": "Minimal independent anchors",
+      "status": "DERIVED",
+      "parents": ["A04", "F02", "F03", "P016/F01"],
+      "expression": "One calibrated share leaves one affine gauge degree generically; two distinct calibrated shares, or one complete calibrated trip pair with D_j>0, fix alpha and beta",
+      "domain": "Feasible nonzero-gap network; anchors compatible with 0<=b_i<=1 and T_j>=tau_j>0",
+      "check": "R130"
+    }
+  ]
+}

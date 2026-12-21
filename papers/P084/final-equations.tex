@@ -1,0 +1,38 @@
+\titleline{An inertia diagnostic without a momentum gain}
+One inertial lab, two stable states. All energies in J, $q=pc=sx$
+with dimensionless setting $x>0$ and common unknown $s>0$.
+$M_j=m_jc^2>0$, $Q=U_2-U_1>0$ independently measured.
+\heading{F01 \quad Offset root}
+\[
+ K_j(x)=H_j(x)-U_j=\sqrt{M_j^2+s^2x^2}-M_j,\quad U_j=H_j(0).
+\]
+Let $A=K_1(x)>0$, $C=K_2(x)>0$, $W=s^2x^2$ in square joules.
+\heading{F02 \quad Sharp one-setting ambiguity}
+\[
+ \boxed{2Q\lambda=(A-C)(1+W/(AC)),\quad W>\max(A^2,C^2).}
+\]
+Here $\lambda=(M_2-M_1)/Q$. Equal gaps force zero. Otherwise the
+sign is that of $A-C$ and $|\lambda|>|A^2-C^2|/(2Q\min(A,C))$.
+\heading{F03 \quad Add $B=K_1(rx)$, known $r>1$}
+\[
+ D=r^2A-B,\quad W=AB(B-A)/D,\qquad
+ \boxed{rA<B<r^2A,\quad W>C^2.}
+\]
+These conditions are necessary and sufficient. Then $s=\sqrt W/x$,
+$2M_1=W/A-A$, $2M_2=W/C-C$.
+\heading{F04 \quad Transfer and fourth-reading test}
+\[
+ \boxed{\lambda=\frac{(A-C)[CD+B(B-A)]}{2QCD}.}
+\]
+A fourth gap $F=K_2(rx)$ requires $rC<F<r^2C$ and
+\[
+ AB(B-A)(r^2C-F)=CF(F-C)D.
+\]
+Together with F03 these suffice. A state-dependent gain invalidates
+the three-gap reconstruction.
+\heading{F05 \quad Scale sensitivity}
+For $y=B/A$, $w=W/A^2=y(y-1)/(r^2-y)$,
+\[
+ \frac{d\log w}{dy}=\frac1y+\frac1{y-1}+\frac1{r^2-y}.
+\]
+A common energy unit cancels. Independent calibration of $Q$ matters.

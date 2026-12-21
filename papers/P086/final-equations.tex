@@ -1,0 +1,37 @@
+\titleline{Stress components under boost}
+Use $(-,+,+,+)$ and $x^0=ct$. In a stationary rest frame with
+$T^{0i}=0$, set $E_0=\int T^{00}d^3x$ and
+$\Sigma_{ij}=\int T^{ij}d^3x$.
+\heading{F01 \quad Uniform boost}
+For $|\beta|<1$, $\gamma=(1-\beta^2)^{-1/2}$, unit direction $n$:
+\[
+ E'=\gamma(E_0+\beta^2\Sigma_{nn}),\quad
+ cP'_\parallel=\gamma\beta(E_0+\Sigma_{nn}),\quad
+ c\mathbf P'_\perp=\beta(\Sigma n-\Sigma_{nn}n).
+\]
+\heading{F02 \quad Isotropic radiation subsystem}
+\[
+ \Sigma=(E_0/3)I\quad\Longrightarrow\quad
+ E'=\gamma E_0(1+\beta^2/3),\quad
+ c\mathbf P'=(4/3)\gamma\beta E_0n.
+\]
+\heading{F03 \quad Anisotropic electric field}
+For energy $W>0$ and electric field along $(e_x+e_y)/\sqrt2$:
+\[
+ \Sigma=W\begin{pmatrix}0&-1&0\\-1&0&0\\0&0&1\end{pmatrix},\quad
+ n=e_x:\quad E'=\gamma W,\quad c\mathbf P'=(\gamma\beta W,-\beta W,0).
+\]
+The transverse component survives although the longitudinal $x$
+component matches the four-vector value.
+\heading{F04 \quad Directional completeness}
+Longitudinal residual: $cP'_\parallel-\gamma\beta E_0=\gamma\beta\Sigma_{nn}$.
+Six unisolvent directions determine arbitrary symmetric $\Sigma$;
+three independent full-vector boosts determine its columns.
+\heading{F05 \quad Closed stationary total}
+For conserved symmetric $T^{\mu\nu}$, finite first moments and zero
+weighted boundary traction, stationarity implies
+\[
+ \Sigma_{\rm total}^{ij}=\int T^{ij}d^3x=0,
+ \qquad E'=\gamma E_{0,\rm total},\quad
+ c\mathbf P'=\gamma\beta E_{0,\rm total}n.
+\]

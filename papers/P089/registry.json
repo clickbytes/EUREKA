@@ -1,0 +1,71 @@
+{
+  "paper": "P089",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One smooth regime in dimensionless t=log(mu/mu0). Dimensionless h,p,s. Fixed squared amplitude X>0, Y>=0 and r=Y/X.",
+    "A02": "V4=hX²+2pXY+sY². AVED C-0006 reduced formula and C-0007 negative branch are conditional inputs.",
+    "A03": "No imposed running equations. Spectator s>0 except explicit singular cases."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Constrained minimum",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "A03"
+      ],
+      "expression": "r*=max(0,-p/s), F=h-min(p,0)²/s",
+      "domain": "s>0, fixed X",
+      "check": "R136"
+    },
+    {
+      "id": "F02",
+      "model": "Contact",
+      "status": "DERIVED",
+      "parents": [
+        "F01"
+      ],
+      "expression": "h=sr², h'+2rp'+r²s'=0, F''=h''+2rp''+r²s''-2(p'+rs')²/s>=0",
+      "domain": "Necessary at smooth interior zero minimum, p<0",
+      "check": "R136"
+    },
+    {
+      "id": "F03",
+      "model": "Inverse family",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F01",
+        "P016/F01"
+      ],
+      "expression": "p=-sr, h=F+sr²",
+      "domain": "Any positive r,s profiles in negative portal branch",
+      "check": "R136"
+    },
+    {
+      "id": "F04",
+      "model": "Ray plus scale",
+      "status": "DERIVED",
+      "parents": [
+        "F02",
+        "F03"
+      ],
+      "expression": "s=e/(1+r²), e the nonzero quartic matrix eigenvalue",
+      "domain": "Negative portal, zero contact, fixed basis",
+      "check": "R136"
+    },
+    {
+      "id": "F05",
+      "model": "Local obstruction",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F02"
+      ],
+      "expression": "F=t²(1-t) touches zero locally but F(2)<0",
+      "domain": "[-1,2], no global conclusion",
+      "check": "R136"
+    }
+  ]
+}

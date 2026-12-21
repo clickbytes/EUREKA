@@ -1,0 +1,5 @@
+# Foundation records
+
+[One registry](../formulas/registry.json) holds positive monomial relations for relativity, electromagnetism, gravitation and Planck units. The basis is kg, m, s, A. Pressure, frequency and energy require their own physical meanings even when a dimension coincides. Classical, thermodynamic and further quantum records remain candidates. Use the existing paper atlas for other topics.
+
+The author supplied the radius, massless-energy and unit examples. The positive rest branch is linked to P001/F09. On 2026-12-21 the coordinator checked the [NIST SP 961, May 2024 table of 2022 CODATA recommendations](https://physics.nist.gov/cuu/pdf/wall_2022.pdf), vacuum permittivity and vacuum light speed rows. In this SI representation permittivity already depends on the light speed. That inverse is circular as an independent determination. Direct NIST value queries for plkl, plkt and ep0 returned invalid requests and all_2022.pdf was inaccessible. Planck units here use the explicitly defined convention. This limited check was not a novelty search, experimental comparison or review of historical originals.

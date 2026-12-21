@@ -792,6 +792,181 @@ graph TD
     P074_F04 --> P074_F05
     P069_F02 --> P074_F05
     P069_F04 --> P074_F05
+    P075_A01 --> P075_F01
+    P075_A02 --> P075_F01
+    P074_F04 --> P075_F01
+    P075_A01 --> P075_F02
+    P075_A02 --> P075_F02
+    P069_F04 --> P075_F02
+    P075_F02 --> P075_F03
+    P017_F04 --> P075_F03
+    P075_F01 --> P075_F04
+    P075_F02 --> P075_F04
+    P075_F03 --> P075_F04
+    P075_A03 --> P075_F04
+    P075_F04 --> P075_F05
+    P074_F03 --> P075_F05
+    P074_F01 --> P075_F05
+    P069_F02 --> P075_F05
+    P080_A01 --> P080_F01
+    P080_A02 --> P080_F01
+    P001_F08 --> P080_F01
+    P080_F01 --> P080_F02
+    P080_F02 --> P080_F03
+    P080_A03 --> P080_F03
+    P080_F03 --> P080_F04
+    P080_A04 --> P080_F04
+    P016_F01 --> P080_F04
+    P080_A01 --> P080_F05
+    P080_A05 --> P080_F05
+    P070_F01 --> P080_F05
+    P001_F09 --> P080_F05
+    P001_D01 --> P080_F05
+    P081_A01 --> P081_F01
+    P081_A02 --> P081_F01
+    P081_A01 --> P081_F02
+    P081_A03 --> P081_F02
+    P081_A04 --> P081_F03
+    P001_F08 --> P081_F03
+    P001_F09 --> P081_F03
+    P018_F03 --> P081_F03
+    P081_A01 --> P081_F04
+    P081_A05 --> P081_F04
+    P081_F01 --> P081_F05
+    P081_F02 --> P081_F05
+    P081_F03 --> P081_F05
+    P081_F04 --> P081_F05
+    P082_A01 --> P082_F01
+    P082_A02 --> P082_F01
+    P082_A03 --> P082_F02
+    P082_F01 --> P082_F02
+    P082_A04 --> P082_F03
+    P082_F01 --> P082_F03
+    P082_A02 --> P082_F04
+    P082_A03 --> P082_F04
+    P082_F02 --> P082_F04
+    P082_F01 --> P082_F05
+    P001_D01 --> P082_F05
+    P022_F03 --> P082_F05
+    P067_F01 --> P082_F05
+    P083_A01 --> P083_F01
+    P083_A02 --> P083_F01
+    P083_A03 --> P083_F01
+    P022_F04 --> P083_F01
+    P016_F01 --> P083_F01
+    P083_A01 --> P083_F02
+    P083_A03 --> P083_F02
+    P083_F01 --> P083_F02
+    P067_F05 --> P083_F02
+    P083_A04 --> P083_F03
+    P083_F01 --> P083_F03
+    P083_F02 --> P083_F03
+    P083_A02 --> P083_F04
+    P083_A03 --> P083_F04
+    P083_F01 --> P083_F04
+    P022_F04 --> P083_F04
+    P083_A04 --> P083_F05
+    P083_F02 --> P083_F05
+    P083_F03 --> P083_F05
+    P016_F01 --> P083_F05
+    P084_A01 --> P084_F01
+    P084_A02 --> P084_F01
+    P070_F01 --> P084_F01
+    P084_A03 --> P084_F02
+    P084_F01 --> P084_F02
+    P084_F02 --> P084_F03
+    P084_F03 --> P084_F04
+    P070_F04 --> P084_F04
+    P084_F03 --> P084_F05
+    P084_A04 --> P084_F05
+    P085_A01 --> P085_F01
+    P085_A02 --> P085_F01
+    P085_A01 --> P085_F02
+    P085_A02 --> P085_F02
+    P085_F01 --> P085_F02
+    P085_A01 --> P085_F03
+    P085_F01 --> P085_F03
+    P085_A03 --> P085_F04
+    P085_F01 --> P085_F04
+    P085_F03 --> P085_F04
+    P085_A01 --> P085_F05
+    P085_A02 --> P085_F05
+    P085_F01 --> P085_F05
+    P086_A01 --> P086_F01
+    P086_A02 --> P086_F01
+    P086_A03 --> P086_F02
+    P086_F01 --> P086_F02
+    P086_A04 --> P086_F03
+    P086_F01 --> P086_F03
+    P036_F03 --> P086_F03
+    P086_F01 --> P086_F04
+    P086_A01 --> P086_F05
+    P086_A05 --> P086_F05
+    P087_A01 --> P087_F01
+    P087_A02 --> P087_F01
+    P087_A02 --> P087_F02
+    P087_A03 --> P087_F02
+    P087_F01 --> P087_F02
+    P087_A01 --> P087_F03
+    P087_A02 --> P087_F03
+    P087_A04 --> P087_F03
+    P087_F01 --> P087_F03
+    P087_A03 --> P087_F04
+    P087_A04 --> P087_F04
+    P087_F02 --> P087_F04
+    P087_F03 --> P087_F04
+    P087_A04 --> P087_F05
+    P087_A05 --> P087_F05
+    P087_F03 --> P087_F05
+    P088_A01 --> P088_F01
+    P088_A02 --> P088_F01
+    P029_F01 --> P088_F01
+    P088_F01 --> P088_F02
+    P016_F01 --> P088_F02
+    P088_F02 --> P088_F03
+    P080_F03 --> P088_F03
+    P088_F03 --> P088_F04
+    P088_F02 --> P088_F05
+    P088_F04 --> P088_F05
+    P088_A03 --> P088_F05
+    P089_A01 --> P089_F01
+    P089_A02 --> P089_F01
+    P089_A03 --> P089_F01
+    P089_F01 --> P089_F02
+    P089_F01 --> P089_F03
+    P016_F01 --> P089_F03
+    P089_F02 --> P089_F04
+    P089_F03 --> P089_F04
+    P089_F02 --> P089_F05
+    P090_A01 --> P090_F01
+    P090_F01 --> P090_F02
+    P016_F01 --> P090_F02
+    P090_F02 --> P090_F03
+    P090_F03 --> P090_F04
+    P090_A02 --> P090_F04
+    P090_A03 --> P090_F05
+    P091_A01 --> P091_F01
+    P091_A02 --> P091_F01
+    P091_F01 --> P091_F02
+    P080_F04 --> P091_F02
+    P080_F05 --> P091_F02
+    P091_F02 --> P091_F03
+    P091_A03 --> P091_F04
+    P001_F03 --> P091_F04
+    P080_F05 --> P091_F04
+    P091_A03 --> P091_F05
+    P082_F02 --> P091_F05
+    P082_F03 --> P091_F05
+    P092_A01 --> P092_F01
+    P092_A02 --> P092_F01
+    P084_F01 --> P092_F01
+    P082_F02 --> P092_F01
+    P092_A03 --> P092_F02
+    P092_F01 --> P092_F02
+    P092_F02 --> P092_F03
+    P092_F01 --> P092_F04
+    P092_A04 --> P092_F05
+    P092_F01 --> P092_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1718,3 +1893,213 @@ graph TD
 | F03 | Mean gamma budget | DERIVED | &#124;Delta Y&#124;<=G^(3/5) delta^(2/5) | Mean gamma <=G for both, delta<=1 | R121 |
 | F04 | Feasibility threshold | DERIVED | G_min=1+(m²/q)(gamma(q/m)-1), unique minimizing law on {0,q/m} | m²<q<m, gamma=1/h | R121 |
 | F05 | Sharp minimax rates | CONDITIONAL | Absolute risk orders epsilon^(1/4) unrestricted, epsilon^(2/5) with mean budget slack, epsilon under cap | Fixed interior moment pair for each class. G_min<G<infinity for the budget class. | R121 |
+
+## [P075](../papers/P075/paper.pdf) · revision 1
+
+- **A01** One inertial lab. Normalized speed u in [0,1), ideal time laws, h=sqrt(1-u²), gamma=1/h, Y=E h. No acceleration constraint.
+- **A02** Common exact m=E u, q=E u² and finite G=E gamma, m²<q<m.
+- **A03** Full dimensionless K(t)=E[(u-t)|u-t|] over [0,1] with ambient additive sup-norm noise epsilon.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Exact feasibility | DERIVED | G>=G*=1+(m²/q)(gamma(q/m)-1). Use x=(my-q)/(y-m), p_y=(m-x)/(y-x) | q/m<=y<1. At the minimum only the law on {0,q/m} is feasible. | R122 |
+| F02 | Exact cancellation | DERIVED | u_j=1-jd, a=(1,-3,3,-1,0), b=(0,1,-3,3,-1), r=(a·gamma)/(b·gamma), w=(a-rb)/(4(1+r)) | j=1..5, 0<d<1/5. Signed weights annihilate 1,u,u²,gamma. | R122 |
+| F03 | Surviving clock signal | DERIVED | &#124;w·h&#124;~k sqrt(d), k>0 | d tends to zero from above | R122 |
+| F04 | Common compensator | DERIVED | alpha=C sqrt(d), 2 alpha w_1 d²<=delta<=32 alpha d², &#124;Delta Y&#124;~C k d | 0<C<G-G*, sufficiently small d. delta is scan sup distance. Same exact triple at all scales. | R122 |
+| F05 | Exact-mean minimax recovery | CONDITIONAL | Absolute risk Theta(epsilon^(2/5)) for G>G*, zero at minimum. Separate fixed cap gives linear order for interior triples. | Small additive scan noise, fixed feasible triple. Cap interior in convex hull of (u,u²,gamma) on [0,V], 0<V<1. | R122 |
+
+## [P080](../papers/P080/paper.pdf) · revision 1
+
+- **A01** One lab, positive rest energies U and measured inertial coefficients m. Define M=m c², d=U-M in J.
+- **A02** Exact recoil-free transitions with matched speeds, external light only, same additive reference and kinetic coefficient.
+- **A03** Finite additive endpoints. Include reaction rows S only with independent balances implying SU=SM.
+- **A04** Feasible positive state vector. Optional exact linear readings AU=y.
+- **A05** Separate additional premise for each route. Assigned energy transforms as four-vector component, or use a specified homogeneous dispersion.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Two pulses | DERIVED | K_i-K_f=(gamma-1)L, m_i-m_f=L/c² | Positive rest loss and low-speed limit | R127 |
+| F02 | Network | DERIVED | Dd=0 iff d=Bz, rank D=n-k | D incidence, B component indicators, k components, consistent losses | R127 |
+| F03 | Composite reactions | COUNTEREXAMPLE | SBz=0. For M=(5,4,3,6) J, d=t(1,1,1,2) survives count changes. | Rows (1,-1,0,0), (0,1,1,-1), (0,2,0,-1). t>-3 J | R127 |
+| F04 | Anchor criterion | DERIVED | ellᵀU fixed iff ell in row([D;S;A]). Minimum coordinate anchors k-rank(SB). | Exact, positive and feasible. Equality to M also requires y=AM. | R127 |
+| F05 | Alternative premises | CONDITIONAL | H=d+sqrt(M²+(pc)²) and H=gamma U at v!=0 imply d=0. Separately U/(mc²)=f''(0). | Second formula for H=Uf(pc/U), f(0)=1, positive curvature. | R127 |
+
+## [P081](../papers/P081/paper.pdf) · revision 1
+
+- **A01** Use coherent SI units and positive branches. The energy-conversion speed s and light speed c are distinct symbols until a stated model identifies them; no equality follows from naming.
+- **A02** For a complete rest system U=m_s*s^2 with U>0 and m_s>0 independently measured in compatible units. The conversion mass m_s is not silently identified with a gravitational mass.
+- **A03** A positive massless branch in one inertial frame obeys E=p*c, with independently measured E>0 and p>0. Source PHY.SR.PHOTON.001 in formulas/registry.json.
+- **A04** P001/F08-F09 emission relations are conditional on their stated balances and symmetric emission. P018/F03 uses an equilibrated receiver, retained gain Q>0, and distinct fixed-momentum and fixed-velocity protocols; its fixed-velocity inversion also needs an independent v>0 and Gamma>1.
+- **A05** The radius route assumes the uncharged, nonrotating Schwarzschild convention with asymptotic gravitational mass M_g>0. G, M_g, and r_s must be independent inputs for a unique c_gr. Source PHY.GR.RADIUS.001 in formulas/registry.json.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Rest conversion scale | DERIVED | s=sqrt(U/m_s); if the same-system P001/F09 normalization U=m_s*c^2 is imposed, then s=c by that premise | U>0, m_s>0, complete rest system, independent U and m_s | R128 |
+| F02 | Positive massless propagation route | CONDITIONAL | c_ph=E/p | E>0, p>0; zero invariant mass; same inertial frame; independent E and p | R128 |
+| F03 | Conditional transfer routes | CONDITIONAL | c_em=sqrt(L/Delta_m); Gamma=Delta_E_v/Q; c_rx=v*Gamma/sqrt(Gamma^2-1) | L,Delta_m,Q,v>0; P001 emission premises; P018 fixed-v receiver; Gamma>1; v independent of c | R128 |
+| F04 | Schwarzschild radius route | CONDITIONAL | c_gr=sqrt(2*G*M_g/r_s); c->a*c, G->a^2*G preserves r_s when M_g is fixed | G>0, M_g>0, r_s>0; uncharged nonrotating Schwarzschild model; all three inputs independent for unique c_gr | R128 |
+| F05 | Dimensionless agreement and missing-input obstruction | DERIVED | rho=c_ph/s=(E/p)*sqrt(m_s/U); rho^2=m_s*E^2/(p^2*U); rho=1 iff m_s*E^2=p^2*U | U,m_s,E,p>0 in fixed coherent units; independent routes; common multiplicative speed-unit scale cancels | R128 |
+
+## [P082](../papers/P082/paper.pdf) · revision 1
+
+- **A01** One lab, calibrated z=pc/U>=0 and conditional positive family D_k(z)=1/sqrt(1+k^2 z^2), k>0.
+- **A02** Each instrument has stable additive offset A_i and positive stable slope S_i during its setting sequence.
+- **A03** Exact readings at three distinct calibrated settings; the primary design includes rest z0=0<z1<z2.
+- **A04** A possible unknown common scale z=lambda*z_hat or a controlled-speed relation beta=k*z*D_k is treated as a separate observation model.
+- **A05** Repeated and reversed settings may diagnose drift; arbitrary time-varying offsets or zero instrument gain are outside the stable positive-gain identification result.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Affine instrument response | CONDITIONAL | Y_ij=A_i+S_i D_k(z_j), D_k=(1+k^2 z^2)^(-1/2), S_i>0 | One lab; stable instrument offset and gain across the selected settings; k>0. | R129 |
+| F02 | Three-setting scale invariant | DERIVED | Q=(Y_0-Y_1)/(Y_0-Y_2)=(1-D_k(z_1))/(1-D_k(z_2)); (z_1/z_2)^2<Q<1 and Q is strictly increasing in k | 0=z_0<z_1<z_2, exact responses and stable positive gain. | R129 |
+| F03 | Scale and velocity aliases | COUNTEREXAMPLE | D_k(lambda*z_hat)=D_(k*lambda)(z_hat); at beta=k*z*D_k, D_k=sqrt(1-beta^2) | Common unknown lambda>0 or controlled beta without calibrated momentum. | R129 |
+| F04 | Missing-rest and sequence controls | DERIVED | Three distinct nonzero z settings retain the monotone loss ratio; two moving readings admit every k by re-solving A,S. Repeats and reversal check drift; symmetric pairs cancel linear additive drift. | Three nonzero settings for identification; S>0. Arbitrary per-reading drift is unrestricted and non-identifying. | R129 |
+| F05 | B05 affine-root confounding | DERIVED | A+S[b+(1-b)D_1]=(A+Sb)+S(1-b)D_1; unknown affine instrument calibration absorbs b, unlike the conditional P022 D_k shape parameter. | B05 root-plus-share with unknown A,S; 0<=b<1 and stable instrument; b=1 is constant response. | R129 |
+
+## [P083](../papers/P083/paper.pdf) · revision 1
+
+- **A01** P022/F04 conditional integrated-share model C_ij=b_i T_j+(1-b_i) tau_j with stable shares
+- **A02** Complete finite network in one lab; readings and times in seconds; T_j>=tau_j>0
+- **A03** Exact compatible readings and shares 0<=b_i<=1; no noise or missing cells
+- **A04** Any calibrated share or trip-time anchor is independent, in the same lab, and has stated uncertainty zero in this exact model
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Differenced feasibility and share geometry | DERIVED | X_ij=C_ij-C_1j=(b_i-b_1)D_j, D_j=T_j-tau_j>=0; rank(X)<=1 and nonzero columns share a nonnegative ray iff the complete positive record is feasible | Complete positive C; stable 0<=b_i<=1; one inertial lab; D_j>=0 | R130 |
+| F02 | Admissible affine gauge | CONDITIONAL | b'_i=alpha*b_i+beta; D'_j=D_j/alpha; tau'_j=tau_j-beta*D_j/alpha; T'_j=tau_j+(1-beta)*D_j/alpha | alpha>0; every transformed share in [0,1]; transformed tau_j>0 and D'_j>=0 | R130 |
+| F03 | Two calibrated share reconstruction | DERIVED | For normalized positions u_r!=u_s, alpha=(b_s*-b_r*)/(u_s-u_r), beta=b_r*-alpha*u_r; D_j and tau_j follow from the observed differences and anchored share | Nonzero rank-one differences; two distinct normalized positions; alpha>0 and all endpoint constraints hold | R130 |
+| F04 | Degenerate and infeasible branches | COUNTEREXAMPLE | D_j=0 for every trip hides all shares; rank-two differences or rank-one differences with changing sign across columns are infeasible | Complete finite exact network with nonnegative trip gaps | R130 |
+| F05 | Minimal independent anchors | DERIVED | One calibrated share leaves one affine gauge degree generically; two distinct calibrated shares, or one complete calibrated trip pair with D_j>0, fix alpha and beta | Feasible nonzero-gap network; anchors compatible with 0<=b_i<=1 and T_j>=tau_j>0 | R130 |
+
+## [P084](../papers/P084/paper.pdf) · revision 1
+
+- **A01** Fixed lab. Two stable states, offset root H=U-M+sqrt(M²+q²), M=m c²>0 in J, q=pc=sx with positive shared gain s and dimensionless x.
+- **A02** K_j(x)=H_j(x)-H_j(0) with separate references. Independent positive Q=U_2-U_1 in same units. lambda=(M_2-M_1)/Q.
+- **A03** A=K_1(x), C=K_2(x), x>0. Optionally B=K_1(rx), F=K_2(rx), known r>1.
+- **A04** Common energy unit change on all readings. No state-specific drift.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Positive branches | DERIVED | K_j²+2M_j K_j=s²x²=W | J². Positive gaps for nonzero settings. | R131 |
+| F02 | Matched setting | DERIVED | 2Q lambda=(A-C)(1+W/(AC)), W>max(A²,C²) | A,C positive, all such W possible. A=C implies zero. | R131 |
+| F03 | Third gap | DERIVED | D=r²A-B, W=AB(B-A)/D, 2M_1=(B²-r²A²)/D | Exact image rA<B<r²A, W>C² | R131 |
+| F04 | Transfer | CONDITIONAL | lambda=(A-C)[CD+B(B-A)]/(2QCD). Optional fourth test AB(B-A)(r²C-F)=CF(F-C)D | F03 and, if observed, rC<F<r²C | R131 |
+| F05 | Conditioning | DERIVED | d log(W/A²)/dy=1/y+1/(y-1)+1/(r²-y) | y=B/A in (r,r²). Common energy rescaling cancels in lambda. | R131 |
+
+## [P085](../papers/P085/paper.pdf) · revision 1
+
+- **A01** Newtonian isotropic hydrostatic equilibrium on a<=r<=b with a>0, fixed G, P in C1, P'<=0, continuous rho>=0, no rotation and no external body force
+- **A02** Complete pressure record only on the observed shell; core mass is either independently known or finite and nonnegative
+- **A03** Optional local density or enclosed-mass reading is exact, calibrated and in the same shell
+- **A04** No equation of state, relativistic correction, centre extrapolation or global core-realizability condition is imposed
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Shell mass-square increment | DERIVED | S(r)=(8*pi/G)*integral_a^r s^4*(-P'(s)) ds; m(r)^2=m_a^2+S(r) | a>0; fixed G>0; continuous nonnegative density; isotropic Newtonian hydrostatic shell | R132 |
+| F02 | Core-parametrized mass and density image | DERIVED | m(r)=sqrt(m_a^2+S(r)); rho(r)=-r^2 P'(r)/(G*sqrt(m_a^2+S(r))) for m_a>0; outer mass ranges from sqrt(S(b)) to infinity with lower endpoint controlled by F03 | P'<=0; finite m_a>=0; endpoint regularity required if m_a=0 | R132 |
+| F03 | Zero-core endpoint regularity | DERIVED | Zero core requires finite right density limit at a if S>0 beyond a. After a nontrivial initial flat segment require zero right limit at onset. Fully flat gives rho=0. | a>0; continuous pressure derivative and nonnegative shell density | R132 |
+| F04 | Single local density reconstruction | DERIVED | For P'(r0)<0, m(r0)=-r0^2 P'(r0)/(G*rho0); m_a^2=m(r0)^2-S(r0)>=0, subject to F03 at the inner edge | a<r0<=b; positive calibrated rho0; pressure gradient strictly negative at r0 | R132 |
+| F05 | Pressure-only shell degeneracy | COUNTEREXAMPLE | For P=P0-kappa*(r-a), S(b)=8*pi*kappa*(b^5-a^5)/(5G); distinct positive core masses have the same shell pressure and different outer masses | kappa>0 and P0>kappa*(b-a)>0 on a<=r<=b | R132 |
+
+## [P086](../papers/P086/paper.pdf) · revision 1
+
+- **A01** Flat Minkowski spacetime with signature (-,+,+,+), x^0=ct, symmetric stationary stress-energy, zero rest energy flux T^{0i}=0, and finite integrated energy and stress.
+- **A02** Uniform Lorentz boost with |beta|<1; integrated primed components use the contracted constant-time slice d^3x'=d^3x/gamma.
+- **A03** An isotropic radiation field subsystem has rest-frame integrated stress Sigma=(E0/3)I; its confining boundary is excluded.
+- **A04** An idealized bounded static electric-field region has uniform orientation at 45 degrees in the x-y plane and integrated energy W>0, yielding Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]. Boundary charges, supports, and external field are excluded; this is not a globally localized source-free electrostatic solution.
+- **A05** For total-stress closure, T^{mu nu} is conserved and symmetric on a common stationary rest-frame slice, with finite first spatial moments and vanishing weighted boundary traction, or an explicitly included closed boundary.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Integrated stress under a uniform boost | DERIVED | E'=gamma*(E0+beta^2*n^T*Sigma*n); cP_parallel'=gamma*beta*(E0+n^T*Sigma*n); cP_perp'=beta*(Sigma*n-(n^T*Sigma*n)*n) | Unit direction n, &#124;beta&#124;<1, rest T^{0i}=0, contracted common-time slice | R133 |
+| F02 | Isotropic radiation subsystem | DERIVED | Sigma=(E0/3)I; E'=gamma*E0*(1+beta^2/3); cP'=(4/3)*gamma*beta*E0*n | Isotropic rest-frame radiation; field-only subsystem with confinement excluded | R133 |
+| F03 | Anisotropic static electric-field stress | CONDITIONAL | Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]; for n=e_x, E'=gamma*W and cP'=(gamma*beta*W,-beta*W,0) | Idealized bounded static 45-degree electric field region; Maxwell T^mu_mu=0; boundary charges, supports, and external field excluded | R133 |
+| F04 | Directional momentum identifiability | DERIVED | Longitudinal residual=gamma*beta*n^T*Sigma*n; six unisolvent directions determine symmetric Sigma; three independent full-vector boosts determine its columns | Arbitrary symmetric 3x3 integrated stress, nonzero boost speeds; finite directional data only | R133 |
+| F05 | Vanishing integrated stress for the closed stationary total | DERIVED | d/dx^0 integral(x^j*T^{0i})d^3x + surface_flux - Sigma_total^{ji}=0; stationarity and zero weighted boundary traction imply Sigma_total=0 | Complete localized system, conservation, symmetric tensor, finite moments, common rest-frame simultaneity slice | R133 |
+
+## [P087](../papers/P087/paper.pdf) · revision 1
+
+- **A01** One aperture, two fixed populations, optically thin additive line fluxes and one common fraction x in [0,1]
+- **A02** Known positive endpoint fluxes P0,P1,R0,R1,T0,T1 in consistent flux units
+- **A03** A hypothetical positive process factor q multiplies P/R; q is not itself a measured line flux or clock reading
+- **A04** The independent tracer ratio T/R uses the same aperture, reference and population weights
+- **A05** Exact noiseless ratios; no extra populations, differential extinction, transfer, selection or calibration drift. P051 and P022 are context only. Absolute fluxes are not supplied.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Additive two-population fluxes | CONDITIONAL | P(x)=P0+x(P1-P0), R(x)=R0+x(R1-R0), T(x)=T0+x(T1-T0) | 0<=x<=1; positive endpoint fluxes; one aperture and shared weights | R134 |
+| F02 | Single-ratio factor-population ambiguity | COUNTEREXAMPLE | y=q P(x)/R(x); for every x in [0,1], q(x)=y R(x)/P(x)>0 gives the same y | positive endpoint fluxes and y>0; q is hypothetical | R134 |
+| F03 | Independent same-reference tracer inversion | DERIVED | z=T(x)/R(x); dz/dx=(T1 R0-T0 R1)/R(x)^2; x=(z R0-T0)/[(T1-T0)-z(R1-R0)] | T1 R0 != T0 R1; z lies on the endpoint segment; same reference and weights | R134 |
+| F04 | Factor recovery and tracer degeneracy | DERIVED | q=y R(x)/P(x); if T1 R0=T0 R1 then z is constant and x is not identified | positive P,R; exact admissible x; hypothetical q only | R134 |
+| F05 | Reference-weight and scope control | CONDITIONAL | A ratio normalized by S(x) requires S0,S1 in its inverse; using R0,R1 for S != R can misidentify x | single aperture, matching endpoint weights; no clock interpretation of line flux | R134 |
+
+## [P088](../papers/P088/paper.pdf) · revision 1
+
+- **A01** Differentiable extensive material energy E(S,V,N) in J on the positive orthant, S in J/K, V in m³ and N in mol.
+- **A02** Compare complete T,P and fixed reaction derivatives in constrained states, not just equilibrium.
+- **A03** Closed total energy only for the optional mass translation.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Field data | CONDITIONAL | T=E_S, P=-E_V, a_R=R grad_N E | R fixed reaction directions | R135 |
+| F02 | Residual class | DERIVED | F=Phi(LN), Phi(tq)=t Phi(q), ker L=row R | Full row rank L, t>0, differentiable Phi | R135 |
+| F03 | Two charges | COUNTEREXAMPLE | F=-kappa XY/n is invisible on pure axes, equals -kappa n/4 at equal charges | X=N1+N2, Y=N3, n=X+Y, R=(1,-1,0), positive convex base as in R135 | R135 |
+| F04 | Finite anchors | COUNTEREXAMPLE | f1-f0=epsilon product (x-xi)², x=X/n | Finite set of fractions xi, small positive epsilon, f0=Kx² with K>0 | R135 |
+| F05 | Repair | CONDITIONAL | F=n f(X/n), partial_X F at fixed n=f'(X/n), plus one reference fixes f | Calibrated exchange derivative on interval. Mass difference F/c² only for complete closed energy. | R135 |
+
+## [P089](../papers/P089/paper.pdf) · revision 1
+
+- **A01** One smooth regime in dimensionless t=log(mu/mu0). Dimensionless h,p,s. Fixed squared amplitude X>0, Y>=0 and r=Y/X.
+- **A02** V4=hX²+2pXY+sY². AVED C-0006 reduced formula and C-0007 negative branch are conditional inputs.
+- **A03** No imposed running equations. Spectator s>0 except explicit singular cases.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Constrained minimum | DERIVED | r*=max(0,-p/s), F=h-min(p,0)²/s | s>0, fixed X | R136 |
+| F02 | Contact | DERIVED | h=sr², h'+2rp'+r²s'=0, F''=h''+2rp''+r²s''-2(p'+rs')²/s>=0 | Necessary at smooth interior zero minimum, p<0 | R136 |
+| F03 | Inverse family | COUNTEREXAMPLE | p=-sr, h=F+sr² | Any positive r,s profiles in negative portal branch | R136 |
+| F04 | Ray plus scale | DERIVED | s=e/(1+r²), e the nonzero quartic matrix eigenvalue | Negative portal, zero contact, fixed basis | R136 |
+| F05 | Local obstruction | COUNTEREXAMPLE | F=t²(1-t) touches zero locally but F(2)<0 | [-1,2], no global conclusion | R136 |
+
+## [P090](../papers/P090/paper.pdf) · revision 1
+
+- **A01** Positive ordered emission wavelengths from one event. Observed y=a+gZ lambda in the same length units. Gain g and stretch Z positive.
+- **A02** Optional common dimensionless template scale u with known laboratory wavelengths L.
+- **A03** Separate known emission value u_e>0, elapsed time Delta>=0 in seconds and cap K>=0 per second.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Doublet | DERIVED | q=(lambda2-lambda1)/(lambda2+lambda1+2a/(gZ)) | Distinct pair, positive observed wavelengths | R137 |
+| F02 | Affine ambiguity | COUNTEREXAMPLE | (4,6) fits (2,3) and (1,3) with different intrinsic spacing | Unknown intercept and positive slope | R137 |
+| F03 | Third line | DERIVED | I_j=(y_j-y_1)/(y_2-y_1) equals the emission ratio iff the same map fits every j>=3 | Ordered distinct references | R137 |
+| F04 | Common stretch | CONDITIONAL | y_i=a+gZu L_i invariant under (Z,u)->(tZ,u/t) | t>0, no independent scale | R137 |
+| F05 | Present state | BOUND | u_now in [u_e-K Delta,u_e+K Delta] intersect (0,infinity) | Separate evolution coordinate, bounded derivative, every allowed value attainable | R137 |
+
+## [P091](../papers/P091/paper.pdf) · revision 1
+
+- **A01** Finite B06 graph as exported, rule inputs and conditions conjunctive, alternative rules disjunctive.
+- **A02** Declared leaf granularity only. Exact Boolean reachability.
+- **A03** Independent mathematical checks beyond the declared routes.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Support recursion | DERIVED | Pool unions of one support per prerequisite, discard strict supersets | Finite directed acyclic hypergraph | R138 |
+| F02 | Minimal supports | DERIVED | A={r,b,i,n,a}, B={m*,s}, C={m*,v,h,q} | B06 absolute rest energy target | R138 |
+| F03 | Blocking sets | DERIVED | {x,m*} or {x,s,y}, x in A, y in {v,h,q}, total 5 pairs and 15 triples | All inclusion-minimal hitting sets | R138 |
+| F04 | Curvature counterexample | COUNTEREXAMPLE | f''(0)=1 without full norm. Log-cosh norm residual z^4/12+O(z^6) | Homogeneous H=Uf(pc/U) near rest | R138 |
+| F05 | Calibration | CONDITIONAL | D_k(tz)=D_(kt)(z). Stable gain cancellation does not calibrate momentum. | t,k>0, stable offset and gain, distinct magnitudes | R138 |
+
+## [P092](../papers/P092/paper.pdf) · revision 1
+
+- **A01** One state and frame, root gap, M=m_i c²>0 in J, calibrated gaps above rest.
+- **A02** Conditional response Y=A+S D with stable offset and S>0.
+- **A03** Rest and two distinct gaps 0<a<b in J.
+- **A04** Optional response share 0<=b0<=1.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Root response | DERIVED | D=M/(M+K), Y=A+S D | K>=0 in J | R139 |
+| F02 | Loss ratio | DERIVED | L_K=Y(0)-Y(K), I=L_a/L_b=a(M+b)/(b(M+a)) | Y(0)>Y(a)>Y(b) | R139 |
+| F03 | Inverse | DERIVED | M=ab(1-I)/(bI-a), S=L_a(M+a)/a, A=Y(0)-S | a/b<I<1, M in J | R139 |
+| F04 | Line test | DERIVED | K/L_K=M/S+K/S | All K>0, positive slope and intercept | R139 |
+| F05 | Hidden share | DERIVED | A+S[b0+(1-b0)D]=(A+S b0)+S(1-b0)D | b0=1 gives constant readings | R139 |

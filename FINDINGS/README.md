@@ -1,6 +1,12 @@
 # Research findings
 
-[Current session · E-051 through E-061](session-04.md) · [Worked example · equal arrivals, unequal actions](fixed-slot-closure.md)
+[Current checkpoint · A01–A12 and the kinetic-gap test](session-06.md)
+
+[Previous checkpoint · Analytical framework, E-062 and the paused queue](session-05.md) · [Parameter atlas](../atlas/parameter-c.md)
+
+[How to speed up verified formula transformations · B03](formula-throughput.md)
+
+[Earlier session · E-051 through E-061](session-04.md) · [Worked example · equal arrivals, unequal actions](fixed-slot-closure.md)
 
 [Previous session · E-041 through E-050](session-03.md)
 

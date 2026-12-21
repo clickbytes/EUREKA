@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "description": "Reviewed local anchors and discovery policy for pinned analytical sources. Candidate lines are untrusted text.",
+  "gitlinks": {
+    "SEED-G": "related/SEED-G",
+    "SEED": "related/SEED",
+    "SPECIAL-THEORY-OF-OBJECTIVITY": "related/SPECIAL-THEORY-OF-OBJECTIVITY",
+    "objectivity": "related/objectivity",
+    "time-matters": "related/time-matters",
+    "mass-confusion": "related/mass-confusion",
+    "MATTER": "related/MATTER",
+    "SIRA": "related/SIRA",
+    "AVED": "related/AVED",
+    "ASAP": "related/ASAP",
+    "DFID": "related/DFID",
+    "research-boilerplate": "related/research-boilerplate"
+  },
+  "sources": [
+    {
+      "lab": "SEED",
+      "gitlink": "related/SEED",
+      "id": "SEED.H",
+      "path": "docs/dispersion-control.md",
+      "anchor": "Postulated norm consequence f = sqrt(1+z^2)",
+      "needle": "f = √(1+z²)",
+      "publication": "Exploratory mathematical control: Does a speed limit determine the energy law?"
+    },
+    {
+      "lab": "time-matters",
+      "gitlink": "related/time-matters",
+      "id": "TM.R",
+      "path": "proofs/D1-068.md",
+      "anchor": "First-order affine rate formula R_ij=b_i+a_iD_j",
+      "needle": "R_{ij}=b_i+a_iD_j",
+      "publication": "D1-068 — Processes of one carrier share a common time exactly when their shares are equal"
+    },
+    {
+      "lab": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "gitlink": "related/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "id": "STO.E",
+      "path": "docs/moving-calorimeter.md",
+      "anchor": "Differential receiver energy identity dE=v dp+dU/gamma",
+      "needle": "dE = v dp + dU/γ",
+      "publication": "A moving calorimeter and the finite-time limit of E6"
+    },
+    {
+      "lab": "SEED-G",
+      "gitlink": "related/SEED-G",
+      "id": "SEED-G.CODATA",
+      "path": "sources/S-0006.md",
+      "anchor": "Local CODATA source-index entry",
+      "needle": "Derived constant relations, adjusted values and data-dependence context.",
+      "publication": "Local index for CODATA recommended values of the fundamental physical constants: 2022"
+    },
+    {
+      "lab": "MATTER",
+      "gitlink": "related/MATTER",
+      "id": "MATTER.C1",
+      "path": "iterations/I-0032.md",
+      "anchor": "Unit convention c = 1",
+      "needle": "c = 1",
+      "publication": "I-0032 · exact twin-journey convention case"
+    },
+    {
+      "lab": "objectivity",
+      "gitlink": "related/objectivity",
+      "id": "OBJECTIVITY.U",
+      "path": "docs/middle-ground.md",
+      "anchor": "P-03 Schwarzschild compactness inversion",
+      "needle": "u=2GM/(Rc²)",
+      "publication": "Middle Ground: pressure, radiation and geometry controls"
+    },
+    {
+      "lab": "mass-confusion",
+      "gitlink": "related/mass-confusion",
+      "id": "MASS-CONFUSION.TICKS",
+      "path": "claims/C-0002.md",
+      "anchor": "Computed Compton ticks M c^2 t0/hbar",
+      "needle": "Compton ticks M c² t0/ħ",
+      "publication": "C-0002 · computed claim indexed in mass-confusion"
+    },
+    {
+      "lab": "SIRA",
+      "gitlink": "related/SIRA",
+      "id": "SIRA.DENSITY-MASS",
+      "path": "README.md",
+      "anchor": "Energy-density mass relation",
+      "needle": "dm/dr = 4πr²ε/c²",
+      "publication": "SIRA README · gravitational mass from an energy-density table"
+    }
+  ],
+  "discover": {
+    "extensions": ["*.md", "*.tex"],
+    "pattern": "c[[:space:]]*=|c\\^2|c²|H\\^2|H²|speed of light",
+    "maximum_lines": 100,
+    "maximum_context_chars": 1200,
+    "status": "candidate_untrusted"
+  }
+}

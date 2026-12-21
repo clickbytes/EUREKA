@@ -1,0 +1,83 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P088 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{What pressure and temperature leave undetermined}
+\heading{01 \quad The inverse problem}
+Can complete pressure, temperature and reaction data fix the rest
+energy of a material? Even pure-species energy references can leave
+an entire function of composition undetermined.
+
+Compare differentiable extensive energies $E(S,V,N)$ on the positive
+orthant of entropy, volume and molar amounts in one rest frame.
+Include rest terms. Suppose we know the fields
+\[
+ T=E_S,\qquad P=-E_V,\qquad a_R=R\nabla_N E
+\]
+on constrained states throughout the domain. The rows of $R$ are
+constant reaction directions. Reversing the sign of the last observable
+to use the opposite affinity convention changes no conclusion.
+Knowing only the zero affinities at equilibrium would be weaker.
+\heading{02 \quad The exact freedom}
+For two models reproducing all readings, their difference $F$ is
+independent of $S,V$ because both partial derivatives vanish.
+Along every row of $R$ its directional derivative vanishes as well.
+Take $L$ of full row rank with $\ker L=\operatorname{row}R$.
+Each positive composition fibre of $L$ is convex. Integrating between
+any two points in a fibre and applying extensivity yields
+\[
+ \boxed{F(N)=\Phi(LN),\qquad \Phi(tq)=t\Phi(q)\quad(t>0).}
+\]
+Local linear sections through positive representatives ensure
+differentiability on the image. Every such differentiable function
+works by the chain rule. If no charge remains, $F=0$. One positive
+charge $Q$ gives only $\alpha Q$, fixed by one absolute anchor.
+
+Several charges permit a nonlinear dependence. Extensivity under
+replication at fixed composition does not impose additivity under
+mixing. P080 treats additive separated endpoints. This material
+model allows mixing within one phase.
+\newpage
+\banner{WORKING PAPER}
+\titleline{A convex counterexample with pure references}
+\heading{03 \quad Two energies, the same fields}
+For three species and $R=(1,-1,0)$ take $X=N_1+N_2$, $Y=N_3$,
+$n=X+Y$ and positive coefficients with $0<\kappa<4u$. Define
+\[
+ E_0=u n + a S^2/n+b n^2/V,\qquad E_1=E_0-\kappa XY/n.
+\]
+Use $u,\kappa$ in J/mol and choose $a,b$ so each term is in joules.
+Both energies are positive since $XY/n\le n/4$. They are extensive
+and convex. Indeed $-XY/n=X^2/n-X$ and the second differential
+of $X^2/n$ is $2(dX-X\,dn/n)^2/n$. The same argument applies to
+the other quadratic-over-linear terms.
+
+Both give $T=2aS/n$, $P=bn^2/V^2$ and the same reaction affinity.
+They coincide on the pure-species axes by continuity. At $X=Y$
+their difference is $-\kappa n/4$. A single mixed energy determines
+$\kappa$ in this family if the base is given.
+\heading{04 \quad Even a finite anchor list can fail}
+For the unrestricted two-charge model put $x=X/n$.
+Given any finite set of reference fractions $A$ including 0 and 1,
+let
+\[
+ g(x)=\prod_{\xi\in A}(x-\xi)^2,\quad f_0=Kx^2,\quad
+ f_1=f_0+\epsilon g,\quad 0<\epsilon<\frac{2K}{1+\max_{[0,1]}|g''|}.
+\]
+Both functions are convex for $K>0$. The extensive terms $nf_i(x)$
+are convex by the perspective construction and agree in value
+and first derivative at every anchor. Add them separately to $E_0$.
+They differ at every other fraction.
+\heading{05 \quad What would suffice?}
+A calibrated derivative exchanging X for Y at fixed $n,S,V$
+determines the missing $f'$ everywhere in the connected interval.
+One energy reference then fixes the constant. At unchanged charges
+the offset already cancels. Converting $F$ into $F/c^2$ requires
+the entire closed resting system and a specified mass convention.
+\heading{References and checks}
+P029/F01, P080/F03--04. MATTER bd4b4f2 and objectivity fa10bc3
+supply context only. R135, plan 3dccc68, exact derivative and
+convexity controls. No empirical claim.
+\finalpage
+\end{document}

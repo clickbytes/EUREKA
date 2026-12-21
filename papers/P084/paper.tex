@@ -1,0 +1,86 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P084 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Three kinetic gaps measure an inertia change}
+\heading{01 \quad The calibration question}
+Can a rest-energy increment be compared with the change in inertia
+without knowing either mass or the momentum calibration? In the
+offset root model three kinetic gaps suffice. Two at one setting
+can already rule out a full conversion in some records.
+
+For two stable states of one receiver in an inertial lab take
+\[
+ H_j(x)=U_j-M_j+\sqrt{M_j^2+s^2x^2},\qquad M_j=m_j c^2>0.
+\]
+The dimensionless setting $x$ gives momentum times $c$ equal to
+$s x$ for one unknown positive gain $s$ in joules. Rest energies
+$U_j$ and kinetic gaps $K_j(x)=H_j(x)-H_j(0)$ use the same energy
+unit. Assume that $Q=U_2-U_1>0$ has been measured independently.
+Each gap needs its own rest reference. The target is
+$\lambda=(M_2-M_1)/Q$. No equality of $U_j$ and $M_j$ is assumed.
+
+\heading{02 \quad The whole ambiguity at one setting}
+Fix $x>0$. Put $A=K_1(x)$, $C=K_2(x)$ and $W=s^2x^2$.
+Squaring the positive branches gives
+\[
+ 2M_1=W/A-A,\quad 2M_2=W/C-C,\quad
+ 2Q\lambda=(A-C)(1+W/(AC)).
+\]
+Every $W>\max(A^2,C^2)$ gives one admissible pair and all pairs
+arise this way. Thus $A=C$ fixes zero response. Otherwise the sign
+is fixed and the absolute response ranges over the open half-line
+\[
+ |\lambda|>\frac{|A^2-C^2|}{2Q\min(A,C)}.
+\]
+The excluded endpoint requires zero inertia. In particular
+$\lambda=1$ remains possible exactly if $A>C$ and $2QC>A^2-C^2$.
+
+For $A=2$, $C=1$, $Q=13/2$ in joules take identical rest energies
+$(5,23/2)$ J. With $W=24$ or $12$ square joules the inertia pairs
+are $(5,23/2)$ or $(2,11/2)$ J respectively. The same record
+allows $\lambda=1$ and $\lambda=7/13$.
+\newpage
+\banner{WORKING PAPER}
+\titleline{A second magnitude closes the inverse}
+\heading{03 \quad Exact image and reconstruction}
+Take $B=K_1(rx)$ at a known $r>1$. Eliminate $M_1$ between
+$A^2+2M_1A=W$ and $B^2+2M_1 B=r^2W$. For $D=r^2A-B$,
+\[
+ W=\frac{AB(B-A)}{D},\qquad 2M_1=\frac{B^2-r^2 A^2}{D}.
+\]
+The gap increases strictly so $B>A$, and the first formula requires
+$D>0$. The second needs $B>rA$. Conversely $A,C>0$,
+$rA<B<r^2A$ and $W>C^2$ reconstruct positive $M_1,M_2,s$.
+The positive branches reproduce all three gaps. Substitution gives
+\[
+ \boxed{\lambda=\frac{(A-C)[CD+B(B-A)]}{2QCD}.}
+\]
+For the example, $r=2$, $B=6$ J selects $W=24$ square joules.
+The two original gaps leave a continuum for unequal readings, so one
+more scalar gap is minimal in this menu. A reversal alone repeats
+the same magnitude. A unit response fixes only an increment.
+\heading{04 \quad One further measurement can reject the model}
+Let $F=K_2(rx)$. Repeating the inversion on state two requires
+$rC<F<r^2 C$ and
+\[
+ AB(B-A)(r^2C-F)=CF(F-C)(r^2A-B).
+\]
+These conditions and the first pair's image test suffice for a common
+gain. A mismatch could arise from the dispersion, calibration or
+instability. If the gain differs by state, C alone leaves $M_2$ free.
+\heading{05 \quad Units and conditioning}
+A common energy rescaling cancels in $\lambda$. An independent
+scale error in $Q$ remains. For $y=B/A$ and $w=W/A^2$,
+\[
+ \frac{d\log w}{dy}=\frac1y+\frac1{y-1}+\frac1{r^2-y}.
+\]
+The scale inversion becomes sensitive near the upper boundary.
+The admissible interval shrinks to zero width as $r\to1$.
+\heading{References and checks}
+P070/F01--05, P044/F01, P061/F02. SEED 04680c8 (norm premise)
+and mass-confusion 81f9c6d C-0001 (scale convention). R131,
+plan 3571aca, checks both quadratic routes and exact witnesses.
+\finalpage
+\end{document}
