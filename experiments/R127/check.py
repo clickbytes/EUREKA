@@ -17,7 +17,12 @@ def balances():
     g,r = (t+1/t)/2,(t-1/t)/2
     assert s.expand(g**2-r**2)==1
     assert s.simplify((H-d).subs(p,M*r/c)**2-(M*g)**2)==0
-    assert s.simplify(s.diff(H,p).subs(p,M*r/c)**2-(c*r/g)**2)==0
+    # g>0 fixes the root without squaring away the velocity sign.
+    assert g.is_positive and M.is_positive
+    velocity = s.diff(H,p)
+    assert s.simplify(velocity*(H-d)-p*c**2)==0
+    assert s.simplify((M*r/c)*c**2/(M*g)-c*r/g)==0
+    assert s.simplify(velocity.subs(p,-M/c)+c/s.sqrt(2))==0
     assert s.expand(d+g*M-g*(M+d)-(1-g)*d)==0
     assert s.expand((1-g)*d+d*(t-1)**2/(2*t))==0
     z = p*c/U

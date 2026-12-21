@@ -45,7 +45,15 @@ def main():
     assert inverse(2,6,4,q,2)[-1]<0
     fourth = s.sqrt((s.Rational(23,2))**2+4*24)-s.Rational(23,2)
     assert s.simplify((F**2+2*n*F-4*W).subs({A:2,B:6,C:1,r:2,F:fourth}))==0
-    assert inverse(1,3,2,q,2)[0]!=24 # admissible on its own, incompatible gain
+    # Second state's gaps 1,3 fit a stable separate gain, but not W=24.
+    gain2,mass2,_,_ = inverse(1,3,2,q,2)
+    assert gain2==6 and mass2==s.Rational(5,2)
+    assert (F**2+2*n*F-4*W).subs({A:2,B:6,C:1,r:2,F:3})!=0
+    # For any independently chosen inertia, unrestricted drift absorbs each gap.
+    inert = s.symbols('inert',positive=True)
+    for setting,gap in [(1,1),(2,3)]:
+        gain_squared = gap*(gap+2*inert)/setting**2
+        assert s.factor(inert**2+gain_squared*setting**2-(inert+gap)**2)==0
     for bad in [(0,1,1,q,2),(2,6,1,0,2),(2,2,1,q,1),(2,2,1,q,-1),
                 (2,4,1,q,2),(2,8,1,q,2),(2,6,5,q,2),(2,6,0,q,2),
                 (2,6,1,q,0)]:

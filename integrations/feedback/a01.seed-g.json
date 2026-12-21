@@ -16,7 +16,7 @@
       "id": "source.pilot",
       "title": "P001 rev 2",
       "uri": "https://github.com/clickbytes/EUREKA/blob/b74aa41f18d7c8542afb976dcbc59ba8ee30040d/papers/P001/registry.json",
-      "locator": "F08 and F09",
+      "locator": "A01 curvature, A03 shell, A08 inertia, F08 and F09",
       "reading_level": "extract"
     },
     {
@@ -117,7 +117,7 @@
       "provenance": [
         {
           "source": "source.pilot",
-          "locator": "F08 and F09"
+          "locator": "A01 curvature, A03 shell, A08 inertia, F08 and F09"
         }
       ]
     },
@@ -137,7 +137,7 @@
       "provenance": [
         {
           "source": "source.pilot",
-          "locator": "F08 and F09"
+          "locator": "A01 curvature, A03 shell, A08 inertia, F08 and F09"
         }
       ]
     },
@@ -153,7 +153,7 @@
       "families": [
         "mass_energy"
       ],
-      "expression": "D=incidence, S=independent balanced reaction rows",
+      "expression": "D incidence, SU=SM after all external corrections, additive endpoints",
       "provenance": [
         {
           "source": "source.extension",
@@ -237,7 +237,7 @@
       "provenance": [
         {
           "source": "source.pilot",
-          "locator": "F08 and F09"
+          "locator": "A01 curvature, A03 shell, A08 inertia, F08 and F09"
         }
       ]
     },
@@ -277,7 +277,7 @@
       "provenance": [
         {
           "source": "source.pilot",
-          "locator": "F08 and F09"
+          "locator": "A01 curvature, A03 shell, A08 inertia, F08 and F09"
         }
       ]
     },
@@ -464,7 +464,7 @@
       ]
     },
     {
-      "id": "relation.covariance",
+      "id": "relation.shell_curvature",
       "kind": "derivation",
       "label": "Differentiate the positive energy shell twice.",
       "context": "context.rest_energy",
@@ -478,7 +478,7 @@
         "law.absolute"
       ],
       "statement": "Differentiate the positive energy shell twice.",
-      "scope": "Absolute four-vector premise, one state.",
+      "scope": "Positive shell as an added premise. This step does not derive four-vector covariance.",
       "verification": {
         "status": "symbolic_checked",
         "method": "Exact controls with scoped proof",

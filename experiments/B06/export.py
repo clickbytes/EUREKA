@@ -11,7 +11,7 @@ SOURCES = {
     'translation': ('Einstein, September 1905, English translation',
                     'https://www.fourmilab.ch/etexts/einstein/E_mc2/www/index.html',
                     '1923 translation, balances to mass loss'),
-    'pilot': ('P001 rev 2',BASE+'papers/P001/registry.json','F08 and F09'),
+    'pilot': ('P001 rev 2',BASE+'papers/P001/registry.json','A01 curvature, A03 shell, A08 inertia, F08 and F09'),
     'seed': ('SEED dispersion control',REPO+'SEED/blob/04680c8c23ed664c83dd51f4ec4219f6e90e0322/docs/dispersion-control.md',
              'Separate inputs from consequences'),
     'extension': ('R127 transition network',PROOF,'F01 through F05'),
@@ -45,7 +45,7 @@ def graph():
     node('loss','Positive mass loss','m_i-m_f=L/c²','pilot')
     edge('limit',['kinetic'],['inertia'],'loss','Compare coefficients at zero speed.',
          'Mass differences only.',True)
-    require('network','Finite additive endpoint network','D=incidence, S=independent balanced reaction rows')
+    require('network','Finite additive endpoint network','D incidence, SU=SM after all external corrections, additive endpoints')
     node('nullspace','Admissible differences from inertial energies','d=U-mc², Dd=Sd=0')
     edge('network',['loss'],['network'],'nullspace','Stack the transition and reaction rows.',
          'Only include reactions with independently justified balances.')
@@ -56,8 +56,8 @@ def graph():
     node('motion','Hamiltonian inertial curvature','1/m=Hpp(0)','pilot')
     node('velocity','Hamiltonian velocity','v=dH/dp','seed')
     require('shell','Positive four-vector shell for the assigned energy','H²=(pc)²+U², H>0','pilot')
-    edge('covariance',['motion'],['shell'],'absolute','Differentiate the positive energy shell twice.',
-         'Absolute four-vector premise, one state.',True)
+    edge('shell_curvature',['motion'],['shell'],'absolute','Differentiate the positive energy shell twice.',
+         'Positive shell as an added premise. This step does not derive four-vector covariance.',True)
     require('homogeneous','One common homogeneous family','H=U f(pc/U), f(0)=1, f″>0','seed')
     require('norm','Additional SEED response norm','(f′)²+(f-zf′)²=1','seed')
     node('root','Selected homogeneous function','f=sqrt(1+z²)','seed')
