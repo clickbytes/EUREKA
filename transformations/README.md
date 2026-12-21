@@ -13,12 +13,14 @@ For target $j$, if $A^T w=e_j$, exponentiating gives $x_j=\prod_i q_i^{w_i}$ whe
 | Operation | Implemented scope |
 |---|---|
 | OP01, OP09 | Positive monomial isolation and exact identification |
-| OP02, OP03, OP04 | Substitution and elimination by integer powers, factor matching by exponent vectors |
+| OP02, OP03 | Explicit clock substitution and elimination by integer powers |
+| OP04 | Factor extraction inside OP14 only, no general factorization command |
 | OP05 | Partial derivatives of a recovered monomial and explicit clock derivatives |
 | OP06, OP07, OP11 | B04 reviewed examples for the ramp integral, cap series and endpoint limit. Additional clock controls use explicit expressions. |
 | OP08 | Zero-dimension products checked on the declared base vectors |
 | OP10 | Research proposal only. No automatic generalization |
 | OP12, OP13, OP16 | Exact scaling symmetries, deletion of one equation and constructive nonidentifiability |
-| OP14, OP15 | Search one elimination followed by one factor substitution. Cross-field identification of symbols requires review. |
+| OP14 | Search one elimination followed by one factor substitution. |
+| OP15 | Manual bridges only. Cross-field identification of symbols requires review. |
 
 A role assignment or operation label does not certify a proof. Two formulas sharing a symbol can use different systems. The [registry](../formulas/registry.json) uses one declared meaning per symbol. Separate other meanings before importing them. Registry expressions from papers remain inert display data.

@@ -9,6 +9,7 @@ from atlas import read_papers, render, verify
 
 ROOT = Path(__file__).resolve().parents[1]
 
+analytical = "--analytical" in sys.argv
 papers = read_papers(ROOT)
 atlas = render(papers)
 
@@ -38,9 +39,10 @@ for name, residuals in tests.items():
         if s.simplify(value) != 0:
             raise ValueError((name,value))
     print("PASS",name)
-if not 1.0869 < float(norm(l).subs(z,2)) < 1.0870:
+if not analytical and not 1.0869 < float(norm(l).subs(z,2)) < 1.0870:
     raise ValueError("Negative control unexpectedly passed the norm")
-print("z=2: R, L, L norm",*[float(x.subs(z,2)) for x in (r,l,norm(l))])
+if not analytical:
+    print("z=2: R, L, L norm",*[float(x.subs(z,2)) for x in (r,l,norm(l))])
 scripts = {
     "reproduction": "R00/reproduction",
     "R01": "R01",
@@ -111,8 +113,11 @@ checks = {row["check"] for paper in papers.values() for row in paper["equations"
 pilot = {row["check"] for row in papers["P001"]["equations"]}
 if not set(tests) <= pilot or checks - tests.keys() - scripts.keys():
     raise ValueError("Check coverage mismatch")
+if analytical:
+    subprocess.run([sys.executable, ROOT/"experiments/B05/check.py"], check=True, cwd=ROOT)
+    print("PASS analytical workflow (legacy scripts skipped)")
 for name, folder in scripts.items():
-    if name in checks:
+    if not analytical and name in checks:
         script = ROOT / "experiments" / folder / "check.py"
         subprocess.run([sys.executable, script], check=True, stdout=subprocess.DEVNULL)
         print("PASS", name)

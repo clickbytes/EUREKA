@@ -19,7 +19,7 @@ def validate(data):
     for key,row in rows.items():
         if not re.fullmatch('[A-Z][A-Z0-9.]+',key) or not row['source'] or not row['name']:
             raise ValueError('missing provenance')
-        if row['kind'] not in {'model','law','identity','definition','hypothesis'}:
+        if row['kind'] not in {'model','law','identity','definition','hypothesis','derived'}:
             raise ValueError('missing premise status')
         if not row['experimental'] or not row['domain'] or not all(row['domain']):
             raise ValueError('missing scope')
@@ -157,6 +157,9 @@ def connections(data):
                     canonical = (pivot**n/residual)**(1/n)
                     yield dict(elimination=out,match=other,operation='OP14',
                                canonical=f'{pivot} = {s.simplify(canonical)}',
+                               substitution=dict(target=target,power=p,common=common,
+                                                 multiplier=str(factor),residual='0'),
+                               review='Verify cross-domain variable identities before reuse.',
                                expression=f'{product(rest)} = {expr}',level='L4 candidate',
                                **scope(rows,[left,right,other]))
 
