@@ -1,0 +1,18 @@
+{
+  "research_mode": "analytical",
+  "simulation": {"enabled": false},
+  "symbolic_derivation": {"enabled": true},
+  "analytical_counterexamples": {"enabled": true},
+  "cross_project_research": {"enabled": true},
+  "historical_reconstruction": {"enabled": true},
+  "formal_verification": {"enabled": true},
+  "experimental_data": {"existing_measurements": "allowed"},
+  "publication": {
+    "require_derivation": true,
+    "require_assumptions": true,
+    "require_model_comparison": true,
+    "require_final_equations": true,
+    "require_dependency_graph": true
+  },
+  "novelty": {"require_literature_review": true, "allow_unverified_discovery_claims": false}
+}
