@@ -201,3 +201,6 @@ validation, coupled cosmology, source review of the SIRA pressure guard,
 and operational clock calibration. Next independent graph R85 proposed,
 unexecuted, with five source-linked targets. Freeze its detailed plan
 before testing. See individual runs for corrected draft errors.
+
+Final full suite passed 33 groups including gitlinks. R64 rejected all four
+invalid fixtures. Full output saved in RESEARCH-SESSION-2026-12-21.md.

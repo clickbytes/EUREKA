@@ -116,3 +116,60 @@ phi V'−4V. The Einstein coefficient kappa^-1−xi phi² may vanish;
 Proca trace can have either sign. Periodic scalar rest and balanced
 traveling records with E=100, P=0 give respective trace integrals
 −100 and −36. [Evidence](experiments/R84/RUN-001.md).
+
+## Final verification and repository state
+
+19 completed turns, 95 formula targets, P019–P037, E-006–E-024.
+The full check including gitlinks reported 33 PASS groups. All four
+negative registry controls rejected their intentionally invalid inputs.
+Branch research/R01-premises; commit range 56ca217..d7b728a,
+39 local commits before this verification record. No remote push.
+The next five-target graph is [R85](experiments/R85/PLAN.md), proposed and unexecuted.
+
+### Full final check output
+
+~~~text
+PASS newton
+PASS root
+PASS norm
+PASS offset
+PASS log
+PASS series
+z=2: R, L, L norm 2.23606797749979 2.3250027473578645 1.0869165621356836
+PASS reproduction
+PASS R01
+PASS R60
+PASS R61
+PASS R61E
+PASS R62
+PASS R63
+PASS R66
+PASS R67
+PASS R68
+PASS R69
+PASS R70
+PASS R71
+PASS R72
+PASS R73
+PASS R74
+PASS R75
+PASS R76
+PASS R77
+PASS R78
+PASS R79
+PASS R80
+PASS R81
+PASS R82
+PASS R83
+PASS R84
+PASS gitlinks
+~~~
+
+### Negative controls
+
+~~~text
+PASS rejected P016/F01
+PASS rejected P016/F01: missing {'P999/F01'}
+PASS rejected ('nodes are in a cycle', ['P016/F01', 'P017/F02', 'P016/F01'])
+PASS rejected Stale atlas. Run python tools/check.py --write
+~~~
