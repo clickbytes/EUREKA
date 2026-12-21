@@ -1,0 +1,31 @@
+# R155 · How much offset can a finite apparatus hide?
+
+Parents P080, P095/F05 and [R147](../R147/proof.md) at fccf67e, with [R153](../R153/proof.md) and [R154](../R154/proof.md). Use one spatial boost direction, accounting separately for transverse closure. All pairs $(E,cp)$ in J. Orient edges from initial to final, reactions products minus reactants. Write $d=(1,0)^T$, $B=\gamma\left(\begin{smallmatrix}1&\beta\\\beta&1\end{smallmatrix}\right)$ for the plus-sign frame convention, $|\beta|<1$.
+
+## Cuts and signs
+
+Use $x^0=ct$, $T^{00}=u,T^{0j}=S_j/c,T^{i0}=cg_i,T^{ij}=\Pi_{ij}$. For ordinary contributions integrate $T^{\mu\nu}d\Sigma_\nu$ on future-oriented end surfaces and outward-oriented sides, projected onto energy and longitudinal momentum. For a fixed spatial wall the side pair is $\int(S\cdot n,c(\Pi n)_\parallel)\,dA\,dt$. A moving surface needs the full spacetime normal. Count external supplies either as a signed volume source or as entering flux, never twice.
+
+For the **same spacetime region**, total ordinary residual X is final minus initial plus outward flux minus sources. Covariance of tensor, surface element and sources yields BX for that same geometric record, regardless of tilt. For measurements on a different simultaneity slice near endpoint k, let $W_k$ be the oriented wedge from the transformed old cut to the measured one. The new cap minus transformed old cap equals
+$$D_k=\int_{W_k}\partial_\nu T^{\mu\nu}\,d^4x-\int_{\mathrm{side}(W_k)}T^{\mu\nu}d\Sigma_\nu.$$
+Split intersecting cuts into signed pieces. Thus the measured residual differs by $D_f-D_i$ plus any change of side and source integrals. These terms cancel for a completely accounted ordinary closed deformation. Do not assign arbitrary physical noncovariance to a closed Maxwell field. Include weights, source depletion, battery, recoil, supports, wall impulse and work, stored field and cell energy or their explicit signed exchanges. Match the same reaction events and counts, restricting wedge cuts to endpoint legs with no extra reaction. R154 supplies zero wall terms only inside its support window. Even exact pressure maps alone on a different wall do not fix every side term. R153 supplies the target rest increment $Q=W-\Delta E_R-\Delta E_C$ only with those true allocations known. Leave the common gradient in the admissible set otherwise.
+
+## Joint compatibility
+
+Let D be the incidence matrix and N the endpoint counts. Proposed offsets $\alpha$ in J per count add $q_e d$, $q=DN\alpha$, **in each frame**, not boosted as a four-vector. Ordinary free target roots transform by rapidity addition as in R147. Define $X_e,X'_e$ to be the two true ordinary ledger sums under the declared measurement and cut model, with the assigned offsets excluded. Set $z_e=X'_e-BX_e$ (second minus transported first). First-frame closure $X_e=-q_ed$ and second-frame closure $X'_e=-q_ed$ are equivalent to first closure and
+
+$$q_e(d-Bd)+z_e=0.$$
+
+This is an identification test for incomplete ledgers. If all ordinary records are known to transform covariantly across matched surfaces then z is exactly zero regardless of detector precision. A free error budget must represent actual uncertainty in comparison or missing terms, not a way to make nonconservation physical.
+
+Explicitly let $\theta$ run over all allowed common calibration errors, unresolved wedge flux moments, source changes and cell allocations consistent with the raw observations. For a proposed $\alpha$ retain the same $\theta$ satisfying first closure on every edge, positive energies, and any transverse observations. Project $X'(\theta)-BX(\theta)$ to get $Z_\alpha$. Feasibility is precisely $(DN\alpha)\otimes(Bd-d)\in Z_\alpha$. For signed affine channels $z=z_0+H\theta$ in a box $|\theta_i|\le b_i$ with no other constraints, any linear functional l satisfying
+$$l^T(z_{\rm req}-z_0)>\sum_i b_i|(H^Tl)_i|$$
+excludes the proposal by the triangle inequality. Additional constraints can only shrink this box image. With zero defect a nonzero boost forces $DN\alpha=0$. Zero boost checks only z.
+
+## Witness and residual freedom
+
+For A to B and A+B to C the rows are $(-1,1,0),(-1,-1,1)$. Their kernel is $s(1,1,2)$. Take $\beta=3/5$, hence $v=Bd-d=(1/4,3/4)$. Suppose first ordinary totals have independent missing energy contributions capable of spanning $[-1,1]$ J along d on each edge. In the boosted comparison the only unresolved mismatch is a single repeated side correction of amplitude h in $[-1,1]$ J, so $X'_e=BX_e+h v$. One way to obtain this channel is a common unknown net rest-energy packet counted as $hBd$ on a tilted end but subtracted as $hd$ by the reference ledger. It models a **difference of assignments** in the comparison. The spacelike difference is not a single radiation pulse. Treating the comparison as a fully matched physical surface with no missing terms would instead force h=0.
+
+For $\alpha=(0,1,0)$ J one needs $q=(1,-1)$ J, allowed by the first totals. Every second-frame scalar projection lies within its marginal interval. Yet the difference of the two longitudinal corrections must vanish, whereas the required difference is $3/2$ J. This l separates the hypothesis even with nonzero uncertainties. In contrast $(0,1,2)$ J requires $(1,1)$ J and fits at $h=1$. At fixed fitted increments, adding any small conserved shift leaves all observations unchanged. Independently measuring $U_A-M_A$ fixes the kernel coordinate, since its coefficient on the kernel is one. When h remains free, its calibration is also needed to fix both increments. None of these edge tests proves an absolute energy law.
+
+**Two explicit worlds for the surviving kernel.** In R147's endpoint control take M=(3,2,4) J and compare offsets (0,0,0) and (1,1,2) J. Rest levels are respectively (3,2,4) and (4,3,6) J, all positive. Both reactions have measured ordinary target changes (−1,0) J, two outgoing opposite packets of energy 1/2 J each counted as (+1,0) J in the complement, no other endpoint change, and the same boosted pairs (−5/4,−3/4) and (5/4,3/4) J. Allow ideal rest reactions with negligible other costs and free endpoint legs. The two measured edge ledgers coincide at h=0. The repeated nonzero channel above remains a measurement model, without a claim that the spacelike assignment is physical radiation.
