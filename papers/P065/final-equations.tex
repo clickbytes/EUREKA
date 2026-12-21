@@ -1,0 +1,35 @@
+\titleline{Two-channel spectral inverse}
+\small $x=\nu/\nu_c>0$; $\mu_\pm$ are lab spectral energy-density measures;
+$U_\pm(q)=\mu_\pm([q,\infty))$. $P$ is signed absorbed pressure and $Q$
+is unsigned absorbed flux divided by $c$, in pressure units.
+\heading{F01 \quad Direction-resolved tails}
+For sharp threshold and rapidity $\eta$,
+\[
+P=e^{-2\eta}U_+(e^\eta)-e^{2\eta}U_-(e^{-\eta}),\qquad
+Q=e^{-2\eta}U_+(e^\eta)+e^{2\eta}U_-(e^{-\eta}).
+\]
+\[
+\boxed{U_+(q)=\frac{q^2}{2}[Q(\ln q)+P(\ln q)]},\qquad
+\boxed{U_-(q)=\frac{q^2}{2}[Q(-\ln q)-P(-\ln q)]}.
+\]
+Inclusive tails include threshold atoms and are left-continuous.
+\heading{F02 \quad Finite scan}
+For $|\eta|\le a$, each tail is identified only on
+$[e^{-a},e^a]$. Equal known total energies do not determine unscanned
+spectral shapes.
+\heading{F03 \quad Noise}
+If $|\delta P|\le\epsilon_P$ and $|\delta Q|\le\epsilon_Q$,
+$|\delta U_j(q)|\le q^2(\epsilon_P+\epsilon_Q)/2$; the window
+amplification is at most $e^{2a}$.
+\heading{F04 \quad Finite-window counterexample}
+At $x=(1/10,1/5,2/5)$, weights $(5/12,1/12,1/2)$ and
+$(1/4,7/12,1/6)$ have equal total and equal $\int x^{-1}d\mu=35/6$.
+Their tails agree on $[1/2,2]$ and differ at $2/5$.
+\heading{F05 \quad Targets}
+For $a<b$ in the scanned interval, $\mu([a,b))=U(a)-U(b)$.
+For a smooth $\phi$ with derivative supported in $[q_L,q_H]$, grid
+spacing $h$, density cap $L$, and channel error $\epsilon$,
+\[
+\left|\Delta\int\phi\,d\mu\right|
+\le(q_H^2\epsilon+Lh/2)\int_{q_L}^{q_H}|\phi'(q)|\,dq.
+\]

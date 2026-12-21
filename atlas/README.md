@@ -592,6 +592,25 @@ graph TD
     P063_A01 --> P063_F04
     P063_F01 --> P063_F05
     P063_F04 --> P063_F05
+    P065_A01 --> P065_F01
+    P065_A02 --> P065_F01
+    P065_A03 --> P065_F01
+    P051_F01 --> P065_F01
+    P051_F04 --> P065_F01
+    P065_A01 --> P065_F02
+    P065_A04 --> P065_F02
+    P065_F01 --> P065_F02
+    P065_A03 --> P065_F03
+    P065_A04 --> P065_F03
+    P065_F01 --> P065_F03
+    P065_A01 --> P065_F04
+    P065_A04 --> P065_F04
+    P065_F02 --> P065_F04
+    P065_A01 --> P065_F05
+    P065_A05 --> P065_F05
+    P065_F01 --> P065_F05
+    P065_F03 --> P065_F05
+    P050_F02 --> P065_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1344,3 +1363,19 @@ graph TD
 | F03 | Transport comparison | BOUND | &#124;p_nu-p_rho&#124;<=min(1,2 sqrt(2 L W1(nu,rho))) | both densities bounded by L | R110 |
 | F04 | Moment-preserving lower witness | COUNTEREXAMPLE | four-cell signed bump annihilates moments 0,1,2; band contrast 4 lambda h, scan difference<=256 lambda h^3 | L>1/2, 0<3lambda<=min(1/2,L-1/2), 0<h<=1/2 | R110 |
 | F05 | Optimized noise exponent and stencil | DERIVED | h=(6 epsilon/L)^(1/3), error O(epsilon^(1/3)); lower witness matches exponent | 0<h<1; centered stencil speeds legal | R110 |
+
+## [P065](../papers/P065/paper.pdf) · revision 1
+
+- **A01** Finite nonnegative direction-labelled lab spectral energy-density measures on x=nu/nu_c>0 with known totals M_+ and M_-
+- **A02** Ideal sharp absorber accepts rest frequency nu' >= nu_c, including threshold atoms; collinear Doppler law
+- **A03** Signed absorbed pressure P and unsigned absorbed flux divided by c, Q, are separately measured in pressure units
+- **A04** Finite rapidity scan |eta|<=a; no support or smoothness restriction unless stated for an interpolation bound
+- **A05** For grid interpolation only, spectral energy-density measure has a density bounded by L
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Two-channel directional tail inverse | DERIVED | U_+(q)=q^2[Q(ln q)+P(ln q)]/2; U_-(q)=q^2[Q(-ln q)-P(-ln q)]/2 | q>0 in calibrated scan; positive finite spectral energy measures; inclusive tails | R112 |
+| F02 | Finite rapidity tail coverage | DERIVED | &#124;eta&#124;<=a identifies U_+,U_- only for q in [exp(-a),exp(a)]; total energies do not fix unscanned tail shapes | arbitrary finite positive measures; endpoint atoms included | R112 |
+| F03 | Noise and rapidity condition bound | BOUND | &#124;delta U_j(q)&#124;<=q^2(epsilon_P+epsilon_Q)/2; symmetric-window amplification <=exp(2a) | absolute channel errors in pressure units; threshold and direction fixed | R112 |
+| F04 | Equal-total and equal-count finite-window witness | COUNTEREXAMPLE | weights (5/12,1/12,1/2) and (1/4,7/12,1/6) at x=(1/10,1/5,2/5) share total 1 and count 35/6; tails coincide on q in [1/2,2] but differ at q=2/5 | normalized per-beam energy density; sharp threshold; scan &#124;eta&#124;<=ln 2 | R112 |
+| F05 | Band and smooth-acceptance recovery bounds | BOUND | mu([a,b))=U(a)-U(b); smooth target error <=(q_H^2 epsilon+L h/2) integral &#124;phi'&#124; for grid spacing h and density cap L | band endpoints inside scan; smooth acceptance derivative supported on [q_L,q_H]; no atom interpolation bound without A05 | R112 |

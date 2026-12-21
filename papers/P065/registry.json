@@ -1,0 +1,59 @@
+{
+  "paper": "P065",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Finite nonnegative direction-labelled lab spectral energy-density measures on x=nu/nu_c>0 with known totals M_+ and M_-",
+    "A02": "Ideal sharp absorber accepts rest frequency nu' >= nu_c, including threshold atoms; collinear Doppler law",
+    "A03": "Signed absorbed pressure P and unsigned absorbed flux divided by c, Q, are separately measured in pressure units",
+    "A04": "Finite rapidity scan |eta|<=a; no support or smoothness restriction unless stated for an interpolation bound",
+    "A05": "For grid interpolation only, spectral energy-density measure has a density bounded by L"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Two-channel directional tail inverse",
+      "status": "DERIVED",
+      "parents": ["A01", "A02", "A03", "P051/F01", "P051/F04"],
+      "expression": "U_+(q)=q^2[Q(ln q)+P(ln q)]/2; U_-(q)=q^2[Q(-ln q)-P(-ln q)]/2",
+      "domain": "q>0 in calibrated scan; positive finite spectral energy measures; inclusive tails",
+      "check": "R112"
+    },
+    {
+      "id": "F02",
+      "model": "Finite rapidity tail coverage",
+      "status": "DERIVED",
+      "parents": ["A01", "A04", "F01"],
+      "expression": "|eta|<=a identifies U_+,U_- only for q in [exp(-a),exp(a)]; total energies do not fix unscanned tail shapes",
+      "domain": "arbitrary finite positive measures; endpoint atoms included",
+      "check": "R112"
+    },
+    {
+      "id": "F03",
+      "model": "Noise and rapidity condition bound",
+      "status": "BOUND",
+      "parents": ["A03", "A04", "F01"],
+      "expression": "|delta U_j(q)|<=q^2(epsilon_P+epsilon_Q)/2; symmetric-window amplification <=exp(2a)",
+      "domain": "absolute channel errors in pressure units; threshold and direction fixed",
+      "check": "R112"
+    },
+    {
+      "id": "F04",
+      "model": "Equal-total and equal-count finite-window witness",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A01", "A04", "F02"],
+      "expression": "weights (5/12,1/12,1/2) and (1/4,7/12,1/6) at x=(1/10,1/5,2/5) share total 1 and count 35/6; tails coincide on q in [1/2,2] but differ at q=2/5",
+      "domain": "normalized per-beam energy density; sharp threshold; scan |eta|<=ln 2",
+      "check": "R112"
+    },
+    {
+      "id": "F05",
+      "model": "Band and smooth-acceptance recovery bounds",
+      "status": "BOUND",
+      "parents": ["A01", "A05", "F01", "F03", "P050/F02"],
+      "expression": "mu([a,b))=U(a)-U(b); smooth target error <=(q_H^2 epsilon+L h/2) integral |phi'| for grid spacing h and density cap L",
+      "domain": "band endpoints inside scan; smooth acceptance derivative supported on [q_L,q_H]; no atom interpolation bound without A05",
+      "check": "R112"
+    }
+  ]
+}

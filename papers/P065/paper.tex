@@ -1,0 +1,114 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P065 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Two-channel spectral inversion over a finite rapidity window}
+\heading{01 \quad Question and model}
+Can directional spectra be recovered from threshold scans of two opposing
+collinear radiation beams? Set $x=\nu/\nu_c>0$ and represent each beam by
+a finite nonnegative lab spectral energy-density measure $\mu_\pm$ with
+known total $M_\pm$. The absorber is ideal and accepts exactly when its
+rest frequency satisfies $\nu'\ge\nu_c$. At equality an atom is absorbed.
+No density assumption is made for exact scan inversion.
+
+Let $U_\pm(q)=\mu_\pm([q,\infty))$. With rapidity $\eta$, the $+$ beam
+frequency is shifted by $e^{-\eta}$ and the $-$ beam by $e^{+\eta}$, so
+the corresponding lab thresholds are $e^\eta$ and $e^{-\eta}$. Write
+$P$ for signed absorbed pressure, positive in the $+$ direction, and $Q$
+for unsigned absorbed energy flux divided by $c$. Both have units J/m$^3$.
+The ideal collinear beam pressure magnitude equals energy flux divided by
+$c$; the two readings retain independent sign and sum information.
+
+\heading{02 \quad Exact two-channel inverse}
+The separated contributions are $A_+=e^{-2\eta}U_+(e^\eta)$ and
+$A_-=e^{2\eta}U_-(e^{-\eta})$. Since $P=A_+-A_-$ and $Q=A_++A_-$,
+adding and subtracting the readings gives $A_+=(Q+P)/2$ and
+$A_-=(Q-P)/2$. Substitution at $\eta=\ln q$ and $\eta=-\ln q$ yields
+the two formulae on the final sheet. Their necessary pointwise condition
+is $Q\ge|P|$; recovered tails must also be bounded by $M_\pm$ and
+globally nonincreasing. With noisy readings, all tail error intervals must
+admit one joint nonincreasing selection; checking adjacent differences
+against a local tolerance alone can miss a global conflict. The inclusive convention makes the tail left-continuous:
+an atom at $q$ is included, but the limit from larger thresholds excludes it.
+
+For a single line of weight $w$ at $x_0$, the tail is $w$ for $q\le x_0$
+and zero for $q>x_0$. Mixed lines sum. This handles atoms without
+differentiating a scan. P051/F04 gives the signed-only combination; its
+one equation cannot generally separate two directional tails. The unsigned
+channel supplies the missing independent sum.
+
+\heading{03 \quad Finite window and noise}
+For $|\eta|\le a$, both channels cover thresholds only in
+$[e^{-a},e^a]$. At the endpoints an atom is included. The aggregate energy
+density below the lowest threshold is $M-U(e^{-a})$, but its internal
+distribution is not resolved. The tail at $e^a$ fixes the aggregate above
+the top endpoint, but not its internal shape. Known totals do not close
+either gap.
+
+If absolute errors in $P,Q$ are bounded by $\epsilon_P,\epsilon_Q$, each
+separated channel error is at most $(\epsilon_P+\epsilon_Q)/2$. Therefore
+the tail error is at most $q^2(\epsilon_P+\epsilon_Q)/2$, or $q^2\epsilon$
+when both readouts have error at most $\epsilon$. The worst factor over
+the symmetric scan is $e^{2a}$. For a fixed lab threshold $q$, rapidity is
+not a free optimization: it is $\ln q$ for the $+$ beam and $-\ln q$ for
+the $-$ beam. Centering a log-symmetric window at $\nu_c$ minimizes its
+maximum rapidity for a fixed log-frequency span. Moving a feature with
+$q>1$ toward $q=1$ reduces $q^2$; for $q<1$ that move increases the factor,
+and a lower threshold gives a smaller absolute tail-error factor. This
+changes the scan design rather than improving a fixed threshold.
+
+\heading{04 \quad Exact finite-window counterexample}
+Let $a=\ln2$, so the threshold window is $[1/2,2]$. Normalize each beam's
+energy density to one. Two candidate $+$ measures at
+$x=(1/10,1/5,2/5)$ use weights $(5/12,1/12,1/2)$ and
+$(1/4,7/12,1/6)$. All weights are positive and each triple sums to one.
+Their inverse-frequency moments agree because the difference vector is
+$(1,-3,2)/6$ and $10-15+5=0$; both photon counts are $35/6$ in units
+$(h\nu_c)^{-1}$. Give the $-$ beam the same spectrum in both cases.
+Every $+$ line lies below $1/2$, so all scanned tails vanish in both
+cases and both pressure and unsigned-flux records coincide. At the
+unscanned threshold $q=2/5$, the tails are $1/2$ and $1/6$. More generally,
+any finite threshold grid has an open gap: for any three ordered lines
+$x_1<x_2<x_3$ in that gap, $v=(x_2^{-1}-x_3^{-1},x_3^{-1}-x_1^{-1},
+x_1^{-1}-x_2^{-1})$ annihilates total energy and count; a positive baseline
+and small perturbations $\pm\lambda v$ yield distinct positive spectra
+with identical sampled tails, even inside the continuous scan window.
+Thus even equal energy, equal count, and both channels leave a global finite-window
+null space. The witness does not imply nonuniqueness inside the scanned
+tail interval.
+
+\heading{05 \quad Band and smooth targets}
+For continuously measured tails and endpoints inside the window,
+$\mu([a,b))=U(a)-U(b)$, including atoms under the chosen half-open band
+convention. With grid nodes, a density cap $L$ bounds the endpoint
+rounding bias by $Lh/2$ per endpoint for mesh $h$. If channel errors are
+bounded by $\epsilon$, band error is at most $2q_H^2\epsilon+Lh$.
+Without the density cap, an atom between nodes invalidates interpolation.
+
+For smooth acceptance $\phi$ whose derivative is supported on
+$[q_L,q_H]$, known total $M$, and $\phi$ constant below $q_L$,
+integration against the tail gives
+$\int\phi\,d\mu=\phi(q_L)M+\int_{q_L}^{q_H}\phi'(q)U(q)dq$.
+With grid spacing $h$, the density cap makes the tail $L$-Lipschitz;
+linear interpolation error is at most $Lh/2$. Combining this with node
+noise gives the F05 bound. It is deterministic and does not assume a
+probability law for measurement error.
+
+The comparison with P050/F02 is structural. Its angular force scan
+recovers a measure through a third distributional derivative. The present
+two-channel spectral scan recovers tails directly; converting a tail into
+a density would require differentiation and would amplify noise. Band
+and smooth acceptance targets can instead be bounded without differentiating.
+
+\heading{References and audit}
+P051 rev. 1/F01 and F04 (selective force and combined Doppler scan),
+P050 rev. 1/F02 (angular scan inverse; P050/F03 is the noisy-scan bound),
+all at EUREKA plan commit `61b8302`. Context-only pinned inputs: SIRA
+N13 `c3aba9c`, MATTER `bd4b4f2`, and STO `27f8d86`. Their full source
+pins are recorded in R112/RUN-001.md. No empirical detector claim or
+upstream hypothesis is used. See R112/RUN-001.md and
+experiments/R112/check.py for exact commands and outputs.
+\newpage
+\input{final-equations.tex}
+\end{document}
