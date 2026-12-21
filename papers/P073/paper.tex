@@ -1,0 +1,91 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P073 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Equal arrivals and the phase of a hidden order}
+\heading{01 \quad A fixed schedule}
+In one lab with $c=1$, a target initially at rest with energy $E$
+emits at times 1, 2 and 3. Each photon of signed momentum $q$
+subtracts $(|q|,q)$ from the target. Each unit coast in state
+$(e,p)$ adds $p/e$ to displacement and $e-p^2/e$ to positive action
+$I=\int M\,d\tau$. The canonical free action is $-I$.
+Consider the orders $A=(-a,a,-b)$ and $B=(a,-b,-a)$.
+Both end at momentum $(E-2a-b,b)$. Their displacements are
+\[
+ x_A=\frac a{E-a},\qquad x_B=-\frac a{E-a}+\frac{b-a}{E-a-b}.
+\]
+Setting these equal gives $b=3a(E-a)/(E+a)$. The final state is
+future timelike exactly when $E>2(a+b)$, giving
+$E/a>(7+\sqrt{33})/2$ for $a>0$. P057 then ensures every prefix
+is future timelike. The first two action increments match. The
+last ones differ by $b-a+(b-a)^2/(E-a-b)=2a(E-2a)/(E-a)>0$.
+
+\heading{02 \quad A minimal collision}
+Take $E=22$, $a=2$, $b=5$. Direct enumeration of all six orders
+gives exactly two at $x=1/10$:
+\[
+\begin{array}{c|cc|c|c}
+&\text{after first}&\text{after second}&\text{final}&I\\\hline
+A&(20,2)&(18,0)&(13,5)&299/5\\
+B&(20,-2)&(15,3)&(13,5)&281/5
+\end{array}
+\]
+One bit, the sign of the first recoil, distinguishes the pair.
+Two distinct photons cannot produce this kind of ambiguity from
+rest with a common positive interval. Their intermediate velocity
+$-q/(E-|q|)$ is strictly decreasing in signed photon momentum.
+Equal displacement forces the same first photon.
+
+\heading{03 \quad What could a fringe reveal?}
+A stored recoil record can destroy interference. The radiation and
+apparatus must also overlap across the alternatives. We stipulate a
+coherent comparison of each candidate against a reference with
+calibrated visibility at two settings. No emission or gain mechanism
+is inferred. Total momentum including the escaped photons stays
+$(22,0)$; only the target free segments enter $I$.
+\newpage
+\banner{WORKING PAPER}
+\titleline{Choosing two calibrated settings}
+\heading{04 \quad Unknown common offset}
+Let $A=I/\hbar$ now denote the dimensionless template value and
+$Z_j=V_j e^{i(\theta-g_j A)}+e_j$. Here $V_j$ is known and the
+same for both candidates, $\theta$ is an unknown but common phase
+and $|e_j|\le\epsilon_j$. A single channel can be rotated into
+agreement for any candidate. For two positive visibilities the
+noise-free product $Z_2\overline Z_1/(V_1V_2)$ removes the offset.
+Independent unknown offsets would make this cancellation impossible.
+
+\heading{05 \quad When can candidates share a reading?}
+Compare the two candidate circles with separately chosen nuisance
+offsets. In setting $j$ the two error disks meet iff the center
+chord is at most $2\epsilon_j$. This restricts the relative offset
+to an arc of half-width $a_j$ given on the final sheet. The angular
+distance $d$ between arc centers is the residual action difference
+modulo a turn. Both arcs meet iff $d\le a_1+a_2$. Channel midpoints
+then supply a common reading, including at tangency.
+
+For common radius $e$ and positive visibility, the smallest ambiguity-producing
+radius is found by splitting the shorter arc at $u$ and minimizing
+\[
+ \max\{V_1\sin(u/2),V_2\sin((d-u)/2)\},\qquad 0\le u\le d.
+\]
+The two terms vary oppositely. Equating them and expanding the
+second sine gives the threshold on the final sheet.
+\heading{06 \quad Finite menu and risk}
+For unit action scale, a gain difference $5\pi/18$ turns the gap
+$18/5$ into a half turn. Twice that spacing aliases exactly.
+Within the specified menu and at equal visibility the adjacent pairs
+maximize the threshold. This choice uses the known candidate gap.
+
+For real targets the midrange of the surviving values minimizes
+worst absolute loss. Maximizing over readings gives half the largest
+gap between any pair admitting a common record. Every such pair
+forces that loss. Conversely each nonempty feasible set contains
+its own extreme pair. Empty sets reject the assumed model or errors.
+\heading{References and audit}
+P016/F01 and F03, P057/F01--F03, P064/F01, P066/F01--F05,
+P069/F02. R120 and its fixed-schedule supplement record the
+derivation, checks and corrected timelike boundary.
+\finalpage
+\end{document}

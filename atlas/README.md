@@ -736,6 +736,22 @@ graph TD
     P071_A05 --> P071_F05
     P046_F01 --> P071_F05
     P046_F02 --> P071_F05
+    P073_A01 --> P073_F01
+    P057_F01 --> P073_F01
+    P064_F01 --> P073_F01
+    P066_F01 --> P073_F01
+    P073_A02 --> P073_F02
+    P066_F03 --> P073_F02
+    P016_F01 --> P073_F02
+    P073_F02 --> P073_F03
+    P073_A03 --> P073_F03
+    P073_F01 --> P073_F04
+    P073_F03 --> P073_F04
+    P073_A04 --> P073_F05
+    P073_F01 --> P073_F05
+    P073_F03 --> P073_F05
+    P016_F03 --> P073_F05
+    P069_F02 --> P073_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1616,3 +1632,18 @@ graph TD
 | F03 | Root selection | CONDITIONAL | f=1+(sqrt(1+k²z²)-1)/k | Strict convexity or limiting slope one. P001 is the k=1 comparison. | R118 |
 | F04 | Scaled root | COUNTEREXAMPLE | y=sqrt(1+u²x²), residual magnitude <=1-u², sup &#124;y-h&#124; infinite | 0<u<1 on half-line, epsilon=1-u² | R118 |
 | F05 | Global repair | CONDITIONAL | sup &#124;y-h&#124;<=2 sqrt(epsilon), or sqrt(epsilon) for R>=0 | Half-line, common supporting slopes, no strict convexity needed | R118 |
+
+## [P073](../papers/P073/paper.pdf) · revision 1
+
+- **A01** One spatial dimension, c=1, initial rest energy E. Emissions at t=1,2,3. Fixed signed momenta -a,a,-b.
+- **A02** Coherent comparison against a reference with common unknown offset across settings and known visibility per setting identical across candidates.
+- **A03** Independent closed complex error disks, radius eps_j at setting j. Known dimensionless gains.
+- **A04** Two-candidate class selected by the terminal event, real target I in energy times time.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Fixed-schedule collision | COUNTEREXAMPLE | b=3a(E-a)/(E+a), x=a/(E-a), Delta I=2a(E-2a)/(E-a) | a>0, E/a>(7+sqrt(33))/2. Orders (-a,a,-b) and (a,-b,-a). | R120 |
+| F02 | Common phase quotient | CONDITIONAL | d=dist((g2-g1) Delta I/hbar,2 pi Z) | Positive visibilities for noiseless product, independent offsets excluded | R120 |
+| F03 | Disk separation | DERIVED | Ambiguity iff d<=a1+a2, a_j=2 asin(min(1,eps_j/V_j)), pi at zero visibility | Two settings, shared nuisance rotation within each template | R120 |
+| F04 | Finite gain choice | CONDITIONAL | e*=V sin(d/4). Menu gaps 5pi/18 and 5pi/9 give thresholds V/sqrt(2) and zero | Equal visibility and common error radius, Delta I/hbar=18/5. Touching is ambiguous. | R120 |
+| F05 | Order risk | DERIVED | Worst absolute I error = 9/5 if d<=a1+a2, zero otherwise | E=22, a=2, b=5, x=1/10. Unit slots and common offset. | R120 |

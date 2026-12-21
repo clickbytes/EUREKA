@@ -1,0 +1,18 @@
+{
+  "paper":"P073",
+  "revision":1,
+  "state":"working-paper",
+  "assumptions":{
+    "A01":"One spatial dimension, c=1, initial rest energy E. Emissions at t=1,2,3. Fixed signed momenta -a,a,-b.",
+    "A02":"Coherent comparison against a reference with common unknown offset across settings and known visibility per setting identical across candidates.",
+    "A03":"Independent closed complex error disks, radius eps_j at setting j. Known dimensionless gains.",
+    "A04":"Two-candidate class selected by the terminal event, real target I in energy times time."
+  },
+  "equations":[
+    {"id":"F01","model":"Fixed-schedule collision","status":"COUNTEREXAMPLE","parents":["A01","P057/F01","P064/F01","P066/F01"],"expression":"b=3a(E-a)/(E+a), x=a/(E-a), Delta I=2a(E-2a)/(E-a)","domain":"a>0, E/a>(7+sqrt(33))/2. Orders (-a,a,-b) and (a,-b,-a).","check":"R120"},
+    {"id":"F02","model":"Common phase quotient","status":"CONDITIONAL","parents":["A02","P066/F03","P016/F01"],"expression":"d=dist((g2-g1) Delta I/hbar,2 pi Z)","domain":"Positive visibilities for noiseless product, independent offsets excluded","check":"R120"},
+    {"id":"F03","model":"Disk separation","status":"DERIVED","parents":["F02","A03"],"expression":"Ambiguity iff d<=a1+a2, a_j=2 asin(min(1,eps_j/V_j)), pi at zero visibility","domain":"Two settings, shared nuisance rotation within each template","check":"R120"},
+    {"id":"F04","model":"Finite gain choice","status":"CONDITIONAL","parents":["F01","F03"],"expression":"e*=V sin(d/4). Menu gaps 5pi/18 and 5pi/9 give thresholds V/sqrt(2) and zero","domain":"Equal visibility and common error radius, Delta I/hbar=18/5. Touching is ambiguous.","check":"R120"},
+    {"id":"F05","model":"Order risk","status":"DERIVED","parents":["A04","F01","F03","P016/F03","P069/F02"],"expression":"Worst absolute I error = 9/5 if d<=a1+a2, zero otherwise","domain":"E=22, a=2, b=5, x=1/10. Unit slots and common offset.","check":"R120"}
+  ]
+}
