@@ -468,6 +468,87 @@ graph TD
     P053_A04 --> P053_F05
     P053_F01 --> P053_F05
     P038_F04 --> P053_F05
+    P054_A01 --> P054_F01
+    P050_F02 --> P054_F01
+    P054_A01 --> P054_F02
+    P054_A02 --> P054_F02
+    P054_F01 --> P054_F02
+    P054_A01 --> P054_F03
+    P054_A03 --> P054_F03
+    P050_F05 --> P054_F03
+    P054_A01 --> P054_F04
+    P054_A04 --> P054_F04
+    P050_F05 --> P054_F04
+    P054_A02 --> P054_F05
+    P054_A04 --> P054_F05
+    P054_F04 --> P054_F05
+    P055_A01 --> P055_F01
+    P055_A02 --> P055_F01
+    P017_F03 --> P055_F01
+    P055_A01 --> P055_F02
+    P055_A02 --> P055_F02
+    P017_F03 --> P055_F02
+    P055_A01 --> P055_F03
+    P055_A02 --> P055_F03
+    P055_F01 --> P055_F04
+    P055_F02 --> P055_F04
+    P055_F03 --> P055_F04
+    P055_A01 --> P055_F05
+    P055_A02 --> P055_F05
+    P055_A03 --> P055_F05
+    P056_A01 --> P056_F01
+    P056_A02 --> P056_F01
+    P046_F01 --> P056_F01
+    P046_F02 --> P056_F01
+    P056_A02 --> P056_F02
+    P056_F01 --> P056_F02
+    P056_A01 --> P056_F03
+    P056_A03 --> P056_F03
+    P046_F01 --> P056_F03
+    P056_A04 --> P056_F04
+    P046_F05 --> P056_F04
+    P056_A05 --> P056_F05
+    P001_F02 --> P056_F05
+    P001_F03 --> P056_F05
+    P057_A01 --> P057_F01
+    P057_A02 --> P057_F01
+    P052_F04 --> P057_F01
+    P053_F04 --> P057_F01
+    P057_A01 --> P057_F02
+    P057_A03 --> P057_F02
+    P053_F01 --> P057_F02
+    P053_F02 --> P057_F02
+    P053_F03 --> P057_F02
+    P057_A04 --> P057_F03
+    P053_F03 --> P057_F03
+    P053_F04 --> P057_F03
+    P057_A05 --> P057_F04
+    P044_F03 --> P057_F04
+    P001_F02 --> P057_F04
+    P057_A06 --> P057_F05
+    P038_F04 --> P057_F05
+    P053_F05 --> P057_F05
+    P058_A01 --> P058_F01
+    P058_A02 --> P058_F01
+    P050_F02 --> P058_F01
+    P058_F01 --> P058_F02
+    P058_F02 --> P058_F03
+    P058_A03 --> P058_F03
+    P058_F02 --> P058_F04
+    P058_F01 --> P058_F05
+    P058_F03 --> P058_F05
+    P058_F04 --> P058_F05
+    P059_A01 --> P059_F01
+    P059_A02 --> P059_F01
+    P050_F02 --> P059_F01
+    P059_A01 --> P059_F02
+    P059_F01 --> P059_F02
+    P059_A01 --> P059_F03
+    P059_F01 --> P059_F03
+    P059_F02 --> P059_F04
+    P059_F03 --> P059_F04
+    P059_A03 --> P059_F05
+    P059_F02 --> P059_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1070,3 +1151,93 @@ graph TD
 | F03 | Lab integrand | DERIVED | M c² dtau=(E-c² p²/E)dt | timelike kinematic identity | R100 |
 | F04 | Sharp interval | DERIVED | (1-V²/c²)A<=integral M c² dtau<=A-c²&#124;B&#124;²/A | relaxed profiles, &#124;v&#124;<=V<c, A>0, B feasible | R100 |
 | F05 | Boundary distinction | CONDITIONAL | integral L dt+Delta G=M c² Delta tau for closed coasting system | complete finite-moment support, not emission impulse | R100 |
+
+## [P054](../papers/P054/paper.pdf) · revision 1
+
+- **A01** Normalized nonnegative angular measures on [-1,1] with fixed first two moments and ideal calibrated P050 absorber kernel
+- **A02** Per-probe normalized scan error bounded in absolute value by epsilon
+- **A03** Finite number of calibrated probe speeds in (-1,1); arbitrary finite angular measures
+- **A04** Band B=[0,1], fixed second moment s=1/3, and unrestricted measure class
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Continuous smooth acceptance | DERIVED | int A d(P-Q)=1/4 int A'''(t) K_(P-Q)(t) dt; abs Delta <= delta &#124;&#124;A'''&#124;&#124;_1/4 | A in C^3[-1,1], matching moments m0,m1,m2; endpoint atoms allowed | R102 |
+| F02 | Finite midpoint smooth acceptance | DERIVED | error <= 2 h &#124;&#124;A'''&#124;&#124;_1 + epsilon &#124;&#124;A'''&#124;&#124;_1/4 | uniform midpoint partition width h=2/N; arbitrary measure; calibrated P050 kernel | R102 |
+| F03 | Exact finite-probe acceptance span | DERIVED | universal exact identification iff A in span{1,mu,mu^2,k_b1,...,k_bn} | all finite angular measures matching moments through degree two | R102 |
+| F04 | Fixed-moment band instability | COUNTEREXAMPLE | m0=1,m1=0,m2=1/3; scan sup <= 8 w_d d^2; band contrast w_d/2 -> 1/3 | B=[0,1], 0<d<1, w_d=(2/3)/(1-d^2/3), positive atomic measures | R102 |
+| F05 | Finite-noise minimax lower bound | DERIVED | if 8 w_d d^2 <= 2 epsilon, worst-case absolute band-mass error >= w_d/4 -> 1/6 | bounded uniform absolute scan error; arbitrary-measure class | R102 |
+
+## [P055](../papers/P055/paper.pdf) · revision 1
+
+- **A01** Normalized time probability on u in [0,B], 0<B<1; ideal-clock tau/T=E sqrt(1-u^2)
+- **A02** Fixed first and second moments m and q; no regularity of the time measure
+- **A03** Optional measured third moment r=E[u^3]
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Moment boundaries | DERIVED | q=m^2 implies delta_m; q=Bm implies (1-m/B)delta_0+(m/B)delta_B | 0<=m<=B<1 | R103 |
+| F02 | Small variance width | DERIVED | U-L=c(B,m)(q-m^2)+O((q-m^2)^2) | fixed 0<m<B<1 | R103 |
+| F03 | Maximum variance width | DERIVED | U-L=cmax(B,m)(Bm-q)+O((Bm-q)^2), cmax=-H_y(0,B)/m-H_x(0,B)/(B-m)>=0 | fixed 0<m<B<1 | R103 |
+| F04 | Noisy moment enclosure | DERIVED | min feasible L <= E h <= max feasible U over measured moment rectangle intersect feasibility wedge | fixed B<1; empty intersection rejects record | R103 |
+| F05 | Third-moment certificate | DERIVED | cubic Taylor center with &#124;R&#124;<=B^2 Var(u) max&#124;h''''&#124;/24 | fixed B<1 | R103 |
+
+## [P056](../papers/P056/paper.pdf) · revision 1
+
+- **A01** Dimensionless convex differentiable f on declared domain D; dual g(beta)=inf_z(f(z)-beta z) on compact slope interval I
+- **A02** For F01–F02, dual minimization domain D subset [-Z,Z], |z|<=Z, sample errors <=epsilon and coverage radius r; F02 adds |g_doubleprime|<=M
+- **A03** For F03, finite symmetric sample set S and compact I; perturbation amplitude eta is sufficiently small to preserve strict concavity
+- **A04** For F04, g is concave differentiable; noisy samples have stated absolute error bounds
+- **A05** F05 compares fixed P001 root and logcosh models; it does not identify unrestricted convex laws
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Sparse finite envelope | DERIVED | max_j(beta_j z+y_j-epsilon) <= f_I(z) <= max_j(beta_j z+y_j+epsilon+2 Z r) | &#124;z&#124;<=Z; every beta in I within r of a sample | R104 |
+| F02 | Curvature interpolation | DERIVED | linear interpolation error <= M h^2/8, plus epsilon for noisy endpoints | compact slope cell width h; &#124;g''&#124;<=M | R104 |
+| F03 | Finite inverse ambiguity | DERIVED | g0=1-a beta^2; g1=g0-eta beta^2 product_{s in S}(beta^2-s^2)^2 | finite symmetric S; compact I; sufficiently small eta>0 | R104 |
+| F04 | Secant inverse | DERIVED | z1 <= -(g2-g1)/(beta2-beta1) <= z2 | beta2>beta1; z_i=-g'(beta_i); concave differentiable g | R104 |
+| F05 | Fixed model discriminator | DERIVED | fL(1)-fR(1)=log(cosh 1)-(sqrt(2)-1)>0 | fixed root and logcosh models at dimensionless z=1 | R104 |
+
+## [P057](../papers/P057/paper.pdf) · revision 1
+
+- **A01** c=1 unless restored; metric (+,-); finite future-null photon list; isolated target plus escaping radiation
+- **A02** T01 final target future timelike; strict positive target mass after each pulse
+- **A03** T02 fixed finite photons and lab times; target follows free coasting between pulses
+- **A04** T03 step or cellwise bounds explicitly assumed; arbitrary smooth interpolation obstruction is relaxed, not irreversible-emission physics
+- **A05** T04 coherent diagonal stationary branches, common worldline and a specified phase reference/readout
+- **A06** T05 STO whole-system boundary identity applies only to closed isolated system
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Future-cone prefix feasibility | DERIVED | P_k=P_f+sum_{i>k}q_i; future timelike P_f plus future-null q_i implies every prefix future timelike | finite photon list; future-directed photons; final target strict timelike | R101 |
+| F02 | Order-sensitive target rates and phase action | DERIVED | for six orders of (1,+1),(2,-2),(3,+3) from (20,0), min sum M^2/E=13108/255 and max=18052/323 | c=1; three listed axial photons; one unit slot in each pre-emission state including initial rest | R101 |
+| F03 | Target recoil integrand | DERIVED | Mc^2 d tau/dt=E-c^2 p^2/E | future timelike target four-momentum | R101 |
+| F04 | Diagonal transition phase | CONDITIONAL | (Delta E-v Delta p)t/hbar=Delta m c^2 t/(gamma hbar)=Delta m c^2 tau/hbar | coherent diagonal branches; common constant-velocity worldline and phase reference | R101 |
+| F05 | Target versus isolated boundary | CONDITIONAL | whole-system conservation does not determine target intermediate phase during emission | open target with escaping radiation; boundary and transition records required | R101 |
+
+## [P058](../papers/P058/paper.pdf) · revision 1
+
+- **A01** Probability angular law on [-1,1], ideal calibrated P050 kernel K
+- **A02** Known A in C^3[-1,1] and known m1,m2; no regularity of unknown angular law
+- **A03** Per-scan absolute error epsilon; n scan readings
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Forward acceptance identity | DERIVED | E A=Q_A(m1,m2)+(1/4) integral A'''(beta)[K(beta)+m2-2 beta m1+beta^2] d beta | A in C^3[-1,1] | R105 |
+| F02 | Weighted-centroid cell error | BOUND | per sign-constant piece error <= M_i length_i^3/48, before scan noise | K' Lipschitz with &#124;K''&#124;<=2 | R105 |
+| F03 | Signed weights and error | BOUND | split positive and negative derivative weights; noise contribution epsilon sum &#124;W_i&#124;/4 | one probe per nonzero sign piece | R105 |
+| F04 | Optimized allocation | DERIVED | n_i proportional to (M_i length_i^3/48)^(1/3); bound (sum a_i^(1/3))^3/n^2 | continuous optimum then integer allocation with nonzero pieces covered | R105 |
+| F05 | Limits and controls | CONDITIONAL | moment-only exactness when A'''=0; C^3 target bound does not cover band indicators | cubic/quartic controls, endpoint atoms, calibrated speed domain | R105 |
+
+## [P059](../papers/P059/paper.pdf) · revision 1
+
+- **A01** Probability measures on [-1,1] with matching first two moments and ideal calibrated P050 absorber kernel
+- **A02** Dimensionless axial Euclidean transport cost and full scan supremum bound
+- **A03** Uniform scan mesh with bounded node error epsilon
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | CDF transport identity | DERIVED | W1(P,Q)=int &#124;F_(P-Q)&#124; dx=&#124;&#124;K''&#124;&#124;_1/4; endpoint traces K=K'=0 | probability measures on [-1,1], equal moments through order two; endpoint atoms allowed | R106 |
+| F02 | Scan smoothing upper bound | DERIVED | W1<=4 delta/h^2+2h; choose h=delta^(1/3), yielding 6 delta^(1/3) | full scan sup norm <= delta<=1; arbitrary measures | R106 |
+| F03 | Disjoint fixed-moment witness | COUNTEREXAMPLE | d=1/(3n), lambda=8/11, W1=lambda d and scan sup<=54 lambda d^3; m1=0,m2=1/3 | n>=2, local four-atom pairs plus common symmetric endpoint mixture | R106 |
+| F04 | Optimal stability exponent | DERIVED | no uniform W1<=C delta^alpha for alpha>1/3 | unrestricted probability measures with fixed first two moments under ideal scan | R106 |
+| F05 | Finite-grid noisy scan bound | DERIVED | W1<=6(epsilon+h^2/2)^(1/3) | uniform mesh width h; pair-scan node errors <=epsilon (individual scan errors e imply epsilon=2e); exact endpoint values; epsilon+h^2/2<=1 | R106 |

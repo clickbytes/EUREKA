@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P059 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Transport stability from moving-absorber scans}
+\heading{01 \quad Question and model}
+For normalized angular laws $P,Q$ on $[-1,1]$ with equal first two
+moments, how does the full ideal absorber scan control their axial
+transport distance? Write $\sigma=P-Q$ and
+$K(t)=\int(x-t)|x-t|d\sigma(x)$. The scan speed $t=v/c$ is dimensionless
+and lies in $(-1,1)$. The absorber law is the conditional P050 premise;
+there are no empirical detector data here.
+\heading{02 \quad Transport identity}
+With $F(x)=\sigma([-1,x])$, the one-dimensional transport formula is
+$W_1(P,Q)=\int_{-1}^1|F(x)|dx$. Distributionally $K''=-4F$ and
+$K'''=-4\sigma$. Since the first two moments match, $K=K'=0$ outside
+$[-1,1]$, including endpoint traces; endpoint atoms are encoded as jumps
+of $K''$. Therefore $W_1=\|K''\|_1/4$.
+\heading{03 \quad Upper stability rate}
+Let $T_h$ average with the triangular density
+$(h-|u|)_+/h^2$. Then $T_hK''$ is the centered second difference divided by
+$h^2$. If $\|K\|_\infty\le\delta$ and $0<h\le1$, support length is at
+most four and the stencil gives $\|T_hK\|_1\le16\delta/h^2$. Also
+$\mathrm{TV}(K'')=4\|\sigma\|_{TV}\le8$; the BV translation inequality
+gives $\|K''-T_hK''\|_1\le8h$. Hence
+\[
+W_1(P,Q)\le4\delta h^{-2}+2h\le6\delta^{1/3}
+\quad(0<\delta\le1),
+\]
+choosing $h=\delta^{1/3}$. This is a worst-case bound for arbitrary
+probability measures and requires the complete scan supremum bound.
+\heading{04 \quad Matching fixed-moment witness}
+For $n\ge2$, put $d=1/(3n)$ and centers
+$c_i=-1/2+(i-1/2)/n$. At each center place
+$P_i=(\delta_{c_i-3d/2}+3\delta_{c_i+d/2})/4$ and
+$Q_i=(3\delta_{c_i-d/2}+\delta_{c_i+3d/2})/4$; average each family
+equally to $\bar P,\bar Q$. Each local signed pair annihilates quadratics.
+The interval hulls are disjoint in their interiors, so the CDF absolute
+areas add and $W_1(\bar P,\bar Q)=d$. The scan vanishes outside each hull;
+inside one hull its absolute difference is at most $18d^2$. Averaging over
+the $n$ disjoint hulls gives $\|K_{\bar P}-K_{\bar Q}\|_\infty\le18d^2/n
+=54d^3$.
+
+Their common second moment is exactly $m=1/12$: the midpoint-grid identity
+is $\frac1n\sum_i c_i^2=1/12-1/(12n^2)$ and $3d^2/4=1/(12n^2)$.
+Mix both with common endpoint law
+$R=(\delta_{-1}+\delta_1)/2$ using $\lambda=(2/3)/(1-m)$. The resulting
+laws have exactly $m_1=0,m_2=1/3$, and
+$W_1=\lambda d$, scan discrepancy at most $54\lambda d^3$. For this grid
+$\lambda=8/11$, so the lower witness has a fixed positive constant and
+proves that exponent $1/3$ is optimal up to constants.
+\heading{05 \quad Finite scan and scope}
+If equally spaced samples of the pair discrepancy $K_\sigma$ have node
+error at most $\epsilon$ and mesh $h$, then $|K''|=4|F|\le4$ a.e.; linear
+interpolation differs from $K$ by at most $h^2/2$. Endpoint values are exact
+zeros from the matched moments. Individual scan errors bounded by $e$ give
+$\epsilon=2e$. Consequently replace $\delta$ in the upper bound by
+$\epsilon+h^2/2$. This is conservative and does not use a support-grid
+prior. All distances are dimensionless axial Euclidean transport costs.
+The results do not validate the absorber calibration or extend automatically
+to transverse angular transport.
+\heading{References and audit}
+P050 rev. 1/F02 (ideal scan inverse) and R102 smooth scan identity;
+R106 frozen plan `add4f1e`. SIRA and MATTER are contextual pinned inputs
+listed in `docs/pins.json`, not premises in the proof. Reproduction command:
+`python experiments/R106/check.py`; see R106/RUN-001.md for exact output.
+\newpage
+\input{final-equations.tex}
+\end{document}

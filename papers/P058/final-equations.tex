@@ -1,0 +1,34 @@
+\titleline{Final model equations · P058}
+\heading{A01 · Scan model}
+\[
+ \nu\in\mathcal P([-1,1]),\quad m_j=\int\mu^j d\nu,\quad
+ K(\beta)=\int(\mu-\beta)|\mu-\beta|d\nu,\quad |K''|\le2\ \text{a.e.}
+\]
+\heading{F01 · Acceptance identity}
+\[
+ Q_A=A(-1)+A'(-1)(m_1+1)+\tfrac12A''(-1)(m_2+2m_1+1).
+\]
+\[
+ \boxed{\int A d\nu=Q_A+\tfrac14\int_{-1}^1A'''(\beta)[K(\beta)+m_2-2\beta m_1+\beta^2]d\beta.}
+\]
+\heading{F02 · Sign-piece centroid bound}
+\[
+ W_i=\int_{I_i}A'''d\beta,\quad c_i=\frac{\int_{I_i}\beta A'''d\beta}{W_i},\quad M_i=\sup_{I_i}|A'''|,\quad \ell_i=|I_i|.
+\]
+\[
+ \left|\int_{I_i}A'''K-W_iK(c_i)\right|/4\le M_i\ell_i^3/48.
+\]
+\heading{F03 · Probe noise and sign changes}
+\[
+ E_{scan}\le\sum_iM_i\ell_i^3/48+\epsilon\sum_i|W_i|/4,
+\]
+where positive and negative derivative pieces are separate probes; zero pieces require none.
+\heading{F04 · Probe allocation}
+\[
+ a_i=M_i\ell_i^3/48,\qquad n_i=n\frac{a_i^{1/3}}{\sum_j a_j^{1/3}},\qquad E_{bias}\le\frac{(\sum_i a_i^{1/3})^3}{n^2}.
+\]
+Integer allocation reserves at least one probe per nonzero piece.
+\heading{F05 · Polynomial control}
+\[
+ A'''=0\Longrightarrow \int A d\nu=Q_A;\qquad A\in C^3\text{ required for this finite-scan bound.}
+\]

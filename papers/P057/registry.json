@@ -1,0 +1,20 @@
+{
+  "paper": "P057",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "c=1 unless restored; metric (+,-); finite future-null photon list; isolated target plus escaping radiation",
+    "A02": "T01 final target future timelike; strict positive target mass after each pulse",
+    "A03": "T02 fixed finite photons and lab times; target follows free coasting between pulses",
+    "A04": "T03 step or cellwise bounds explicitly assumed; arbitrary smooth interpolation obstruction is relaxed, not irreversible-emission physics",
+    "A05": "T04 coherent diagonal stationary branches, common worldline and a specified phase reference/readout",
+    "A06": "T05 STO whole-system boundary identity applies only to closed isolated system"
+  },
+  "equations": [
+    {"id":"F01","model":"Future-cone prefix feasibility","status":"DERIVED","parents":["A01","A02","P052/F04","P053/F04"],"expression":"P_k=P_f+sum_{i>k}q_i; future timelike P_f plus future-null q_i implies every prefix future timelike","domain":"finite photon list; future-directed photons; final target strict timelike","check":"R101"},
+    {"id":"F02","model":"Order-sensitive target rates and phase action","status":"DERIVED","parents":["A01","A03","P053/F01","P053/F02","P053/F03"],"expression":"for six orders of (1,+1),(2,-2),(3,+3) from (20,0), min sum M^2/E=13108/255 and max=18052/323","domain":"c=1; three listed axial photons; one unit slot in each pre-emission state including initial rest","check":"R101"},
+    {"id":"F03","model":"Target recoil integrand","status":"DERIVED","parents":["A04","P053/F03","P053/F04"],"expression":"Mc^2 d tau/dt=E-c^2 p^2/E","domain":"future timelike target four-momentum","check":"R101"},
+    {"id":"F04","model":"Diagonal transition phase","status":"CONDITIONAL","parents":["A05","P044/F03","P001/F02"],"expression":"(Delta E-v Delta p)t/hbar=Delta m c^2 t/(gamma hbar)=Delta m c^2 tau/hbar","domain":"coherent diagonal branches; common constant-velocity worldline and phase reference","check":"R101"},
+    {"id":"F05","model":"Target versus isolated boundary","status":"CONDITIONAL","parents":["A06","P038/F04","P053/F05"],"expression":"whole-system conservation does not determine target intermediate phase during emission","domain":"open target with escaping radiation; boundary and transition records required","check":"R101"}
+  ]
+}

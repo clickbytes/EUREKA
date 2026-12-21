@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P057 / REV 0}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Emission histories, recoil, and clock inference}
+\heading{01 \quad Scope}
+This paper tests causal reachability and phase inference for a target that emits a fixed finite list of photons. Units use $c=1$ unless restored; four-vectors use metric $(+,-)$. Photons have positive lab energy and are future null. The target plus escaping photons is isolated. These are mathematical conditional results, not empirical claims.
+\heading{02 \quad Reachability and ordering}
+If the final target is future timelike, adding any subset of future photon momenta gives future-timelike earlier target states. Thus every prefix is admissible, even though its proper-time rate can depend on emission order. An exact three-photon enumeration has the same initial and final target four-momenta for all six orders, with one unit lab-time slot in each pre-emission state including initial rest, and distinct proper-time sums and mass-phase actions. The phase integrand per lab time is $M c^2 d\tau/dt=M^2c^4/E$, not $Mc^2$. A final null target is a boundary case and is not included in the strict claim.
+\heading{03 \quad Finite sensor records}
+A measured state history integrates the invariant target-mass rate $E-c^2p^2/E$. Under step assumptions it is exactly computable; under cellwise component bounds monotonicity gives certified intervals. Endpoint samples alone cannot constrain arbitrary interior histories in the relaxed smooth interpolation class. Such excursions are not claims about irreversible positive-energy photon emission, which makes target energy nonincreasing and must satisfy causal reachability. The null limit sends the rate to zero.
+\heading{04 \quad Transition phases}
+A diagonal coherent two-state model gives relative phase $\Delta m c^2\tau/\hbar$. Along $x=vt$, the phase is $(\Delta E-v\Delta p)t/\hbar=\Delta m c^2t/(\gamma\hbar)$, equal to the proper-time expression. At fixed momentum the first-order energy gap is $\Delta m c^2/\gamma$; finite mass gaps need the exact square-root difference. This is conditional on a specified Hamiltonian, coherent preparation, common path, reference, visibility and phase-unwrapping procedure. Without those operational conditions, a general transition action cannot be inferred from mass alone.
+\heading{05 \quad Whole-system boundary}
+The isolated center-of-energy record includes all radiation and boundary flux. During emission the target is open, and its intermediate proper-time history is not fixed by total endpoint conservation. Testing a target-only relation requires time-resolved recoil and photon data, calorimeter boundary records, and a specified transition/reference model.
+\heading{References and audit}
+Development controls P052 and P053 supply the mass-history, order and lab-integrand identities; P044 supplies phase comparison conventions. STO E6 supplies the whole-system boundary framing.
+
+Source pins are recorded in `docs/pins.json` for SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, and SEED. No novelty or empirical claim is made.
+\newpage
+\input{final-equations.tex}
+\end{document}

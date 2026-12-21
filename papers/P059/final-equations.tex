@@ -1,0 +1,41 @@
+\titleline{Final equations · P059}
+Dimensionless axial coordinate $x\in[-1,1]$, scan $t\in(-1,1)$;
+$P,Q$ probability measures with matching first two moments,
+$\sigma=P-Q$, $K(t)=\int(x-t)|x-t|d\sigma(x)$.
+\heading{F01 \quad CDF transport identity}
+\[
+\boxed{W_1(P,Q)=\int_{-1}^1|F_\sigma(x)|dx
+=\frac14\|K''\|_{L^1[-1,1]}}.
+\]
+Endpoint atoms are included distributionally; $K=K'=0$ at $t=\pm1$.
+\heading{F02 \quad Smoothing upper bound}
+For $0<\delta\le1$ and $\|K\|_\infty\le\delta$ choose $h=\delta^{1/3}$:
+\[
+\boxed{W_1\le4\delta h^{-2}+2h\le6\delta^{1/3}}.
+\]
+\heading{F03 \quad Fixed-moment lower witness}
+For $n\ge2$, $d=1/(3n)$, $c_i=-1/2+(i-1/2)/n$,
+$\bar P=n^{-1}\sum_iP_i$, $\bar Q=n^{-1}\sum_iQ_i$ with
+\[
+P_i=\tfrac14(\delta_{c_i-3d/2}+3\delta_{c_i+d/2}),\quad
+Q_i=\tfrac14(3\delta_{c_i-d/2}+\delta_{c_i+3d/2}).
+\]
+Mix each with $R=(\delta_{-1}+\delta_1)/2$ at weight $1-\lambda$,
+$\lambda=8/11$ on the local average. Then $m_1=0,m_2=1/3$ and
+\[
+\boxed{W_1=\lambda d},\qquad
+\boxed{\|K_P-K_Q\|_\infty\le54\lambda d^3}.
+\]
+\heading{F04 \quad Sharp exponent}
+Along $n\to\infty$, $W_1=\lambda d$ and scan discrepancy is at most
+$54\lambda d^3$; thus no uniform bound $W_1\le C\delta^\alpha$ can hold
+with $\alpha>1/3$.
+\heading{F05 \quad Finite uniform scan}
+For mesh $h$ and pair-discrepancy node error $\epsilon$, $|K''|\le4$ a.e.;
+endpoint values are exact zeros. Thus $\|K\|_\infty\le\epsilon+h^2/2$
+(individual scan errors $e$ give $\epsilon=2e$). Consequently
+\[
+\boxed{W_1\le6(\epsilon+h^2/2)^{1/3}}
+\]
+when $\epsilon+h^2/2\le1$. Ideal calibrated absorber law assumed;
+dimensionless axial Euclidean cost only.

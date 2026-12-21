@@ -1,0 +1,22 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P058 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Finite scan allocation for smooth angular acceptance}
+\heading{Model and exact identity}
+Let $\nu$ be a probability angular measure on $[-1,1]$, $m_j=\int\mu^j d\nu$, and $K(\beta)=\int(\mu-\beta)|\mu-\beta|d\nu$, the ideal calibrated absorber kernel of P050. For known $A\in C^3[-1,1]$, Taylor's formula with integral remainder and $x_+^2=(x^2+x|x|)/2$ give
+\[
+ \int A\,d\nu=Q_A(m_1,m_2)+\frac14\int_{-1}^1 A'''(\beta)[K(\beta)+m_2-2\beta m_1+\beta^2]d\beta,
+\]
+where $Q_A=A(-1)+A'(-1)(m_1+1)+A''(-1)(m_2+2m_1+1)/2$. The quadratic integral is known and evaluated exactly; only the weighted scan integral requires probes.
+\heading{Centroid rule and signed weights}
+For each sign-constant piece $I_i$ of the derivative weight $w=A'''$, define $W_i=\int_{I_i}w$ and $c_i=W_i^{-1}\int_{I_i}\beta w(\beta)d\beta$. Then the first-order Taylor term of $K$ at $c_i$ cancels. P050 gives $K'=-2\int|\mu-\beta|d\nu$, so $K'$ is 2-Lipschitz. With $M_i=\sup_{I_i}|w|$ and length $\ell_i$, the weighted-centroid variance is bounded by $M_i\ell_i^3/12$. Therefore the target error from this piece is at most $M_i\ell_i^3/48$. Sign-changing weights are split into positive and negative pieces, each requiring a centroid reading; zero-weight pieces require none. Centroids remain in the calibrated interval. If endpoints are excluded by calibration, endpoint centroids require limiting probes or a cell refinement.
+
+For bounded reading error $\epsilon$, add $\epsilon\sum_i|W_i|/4$. For a sign-constant segment divided into $n_i$ equal cells, its curvature error is at most $a_i/n_i^2$, $a_i=M_i\ell_i^3/48$. Minimizing $\sum a_i/n_i^2$ with $\sum n_i=n$ gives continuous allocation $n_i=n a_i^{1/3}/\sum_j a_j^{1/3}$ and total bound $(\sum_i a_i^{1/3})^3/n^2$. Round to integers while reserving a probe for every nonzero sign piece. Equal allocation is optimal only when the segment weights agree. The comparison is a sufficient certified bound, not a minimax theorem.
+\heading{Controls and limits}
+When $A'''=0$, moments recover the target exactly. Cubic and quartic acceptances have nonzero curvature errors in the scan quadrature unless the relevant K is affine over a cell; atom crossings remain controlled by the Lipschitz derivative bound. Endpoint atoms are included in K and require no altered formula. Discontinuous band indicators are outside $C^3$ and are not stabilized by this result; R102 establishes a separate instability. The proof assumes no regularity of $\nu$ and makes no empirical detector claim.
+\heading{References and audit}
+P050/F02 scan identity and ideal absorber model. R105 frozen plan `add4f1e`; inputs pinned SIRA `c3aba9c3d5674c2bb3574b4199a6ba1ce8501b3f`, MATTER `bd4b4f2e`. Reproduce with `python experiments/R105/check.py`. Numerical quadrature is independent of arbitrary TeX identities.
+\finalpage
+\end{document}

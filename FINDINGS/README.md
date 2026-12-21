@@ -94,3 +94,5 @@ Can a transition respond differently to the two equal-energy, equal-momentum sta
 
 - [E-041 · Fixed-moment angular instability and smooth recovery](angular-stability.md)
 - [E-042/E-043 · Proper-time moments and finite dual reconstruction](moment-dual-stability.md)
+- [E-044 · Emission reachability and common-worldline phase](recoil-history.md#e-044--reachability-and-phase-comparison)
+- [E-045/E-046 · Smooth probe design and sharp angular stability exponent](scan-transport.md)

@@ -84,6 +84,12 @@ scripts = {
     "R98": "R98",
     "R99": "R99",
     "R100": "R100",
+    "R101": "R101",
+    "R102": "R102",
+    "R103": "R103",
+    "R104": "R104",
+    "R105": "R105",
+    "R106": "R106",
 }
 checks = {row["check"] for paper in papers.values() for row in paper["equations"]}
 pilot = {row["check"] for row in papers["P001"]["equations"]}
