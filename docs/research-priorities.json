@@ -1,0 +1,233 @@
+{
+  "P050/F02": {
+    "question": "For a continuous calibrated scan, what is identifiable from the kernel derivatives, including endpoint atoms?",
+    "rationale": "The registry gives distributional derivatives and endpoint limits; the board asks for their inversion scope.",
+    "units": "Dimensionless K and beta. E_w denotes an expectation over normalized directions.",
+    "lost": "Finite probe samples can lose angular detail between probe speeds.",
+    "recovered": "Continuous scan derivatives encode the CDF and, distributionally, the direction measure.",
+    "failure": "Endpoint atoms or unavailable derivative data may prevent pointwise recovery; establish endpoint conventions first.",
+    "labs": [
+      "SIRA",
+      "MATTER"
+    ],
+    "scores": {
+      "I": 0.9,
+      "T": 0.8,
+      "C": 0.8,
+      "N": 0,
+      "R": 0.8,
+      "F": 0.8
+    },
+    "codes": [
+      "INV"
+    ]
+  },
+  "P017/F03": {
+    "question": "How do the sharp proper-time bounds behave as the measured second moment approaches either feasible boundary?",
+    "rationale": "F03 supplies a two-moment interval on a strict interior domain, leaving its boundary limits to analyze.",
+    "units": "tau/T and dimensionless speed moments mu, m, B.",
+    "lost": "A single mean does not retain the measured second-moment constraint.",
+    "recovered": "The second moment narrows the proper-time interval within mu^2 < m < B mu.",
+    "failure": "The displayed formula's denominators or arguments may reach boundary cases outside its stated domain.",
+    "labs": [
+      "time-matters",
+      "SIRA"
+    ],
+    "scores": {
+      "I": 0.8,
+      "T": 0.9,
+      "C": 0.9,
+      "N": 0,
+      "R": 0.9,
+      "F": 0.9
+    },
+    "codes": [
+      "BND"
+    ]
+  },
+  "P053/F05": {
+    "question": "Which support and boundary terms distinguish the closed-coasting mass-phase identity from an emission-impulse claim?",
+    "rationale": "The conditional registry identity explicitly requires complete finite-moment support and excludes an emission impulse.",
+    "units": "Energy times time for the integrated terms; mass times c^2 times proper-time increment.",
+    "lost": "An emission-only ledger omits portions of the closed-system history and boundary contribution Delta G.",
+    "recovered": "The stated identity applies to a closed coasting full stress tensor under its support assumptions.",
+    "failure": "Incomplete support, divergent moments, or changing the system boundary invalidates the stated premise.",
+    "labs": [
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "mass-confusion"
+    ],
+    "scores": {
+      "I": 0.9,
+      "T": 0.7,
+      "C": 0.7,
+      "N": 0,
+      "R": 0.7,
+      "F": 0.7
+    },
+    "codes": [
+      "ASM"
+    ]
+  },
+  "P046/F01": {
+    "question": "Under the strict dual slope map, which regularity and domain conditions make the inversion recover the energy function uniquely?",
+    "rationale": "F01 states a strict dual slope map and common dual construction, while uniqueness conditions are the target.",
+    "units": "Dimensionless beta, z, normalized energy f and response g.",
+    "lost": "If the slope map is not injective or the common domain is lost, the dual data need not identify a unique inverse.",
+    "recovered": "On the stipulated strict dual slope domain, f is defined as the Legendre supremum of beta z + g.",
+    "failure": "Failure of strict convexity, slope coverage, or domain matching blocks the proposed uniqueness inference.",
+    "labs": [
+      "SEED",
+      "SIRA"
+    ],
+    "scores": {
+      "I": 0.8,
+      "T": 0.8,
+      "C": 0.8,
+      "N": 0,
+      "R": 0.8,
+      "F": 0.8
+    },
+    "codes": [
+      "INV"
+    ]
+  },
+  "P052/F02": {
+    "question": "How does the recoil mass interval change when the axial second moment is only partially known?",
+    "rationale": "F02 gives bounds conditioned on a known axial second moment and identifies s=1 as the unrestricted case.",
+    "units": "M c^2, L are energies; s is a dimensionless axial second moment.",
+    "lost": "Partial information about s leaves the lower recoil bound uncertain.",
+    "recovered": "A permitted interval for s can be propagated through the displayed mass bounds.",
+    "failure": "The inferred s range must be feasible for the incoming distribution and remain within the registry's assumptions.",
+    "labs": [
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "MATTER"
+    ],
+    "scores": {
+      "I": 0.8,
+      "T": 0.8,
+      "C": 0.8,
+      "N": 0,
+      "R": 0.8,
+      "F": 0.8
+    },
+    "codes": [
+      "BND"
+    ]
+  },
+  "P047/F01": {
+    "question": "Which pressure data and normalization choices determine the integration constant in the cold equation of state?",
+    "rationale": "F01 reconstructs epsilon/n up to C; F02 is a conditional route to recover C from calibrated lapse and density data.",
+    "units": "P/n^2 integrated over n gives energy per particle; C has energy-per-particle units.",
+    "lost": "Pressure data alone leave the additive constant C undetermined.",
+    "recovered": "A valid calibrated pressure and normalization condition can fix C under F02's conditions.",
+    "failure": "Equal lapse and equal q leave C free; incompatible equal q with unequal lapse also defeats the stated inference.",
+    "labs": [
+      "MATTER",
+      "SEED"
+    ],
+    "scores": {
+      "I": 0.8,
+      "T": 0.8,
+      "C": 0.8,
+      "N": 0,
+      "R": 0.8,
+      "F": 0.8
+    },
+    "codes": [
+      "INV",
+      "OBS"
+    ]
+  },
+  "P040/F03": {
+    "question": "Under the stated DEC caps, when is the pressure bound attained and how does that limit the charge difference?",
+    "rationale": "F03 gives a pressure cap and a charge-difference bound for a fixed endpoint split.",
+    "units": "p is pressure; E/V is energy density; Delta Q follows the registry's charge convention.",
+    "lost": "A bound alone does not establish that its cap or charge endpoint is attained by an admissible configuration.",
+    "recovered": "The stated caps imply the displayed pressure and absolute charge-difference bounds under the domain assumptions.",
+    "failure": "Changing the fixed E, a, endpoint split, or DEC assumptions leaves the stated bound's domain.",
+    "labs": [
+      "objectivity",
+      "SPECIAL-THEORY-OF-OBJECTIVITY"
+    ],
+    "scores": {
+      "I": 0.7,
+      "T": 0.8,
+      "C": 0.8,
+      "N": 0,
+      "R": 0.8,
+      "F": 0.8
+    },
+    "codes": [
+      "BND"
+    ]
+  },
+  "P050/F05": {
+    "question": "What extra angular regularity or probe placement prevents distinct direction measures from colliding on a finite scan?",
+    "rationale": "The counterexample records finite samples with equal first three moments for unrestricted angular measures.",
+    "units": "Dimensionless beta and angular direction cosine mu; moments m0, m1, m2 of the measure.",
+    "lost": "Finite probe data can leave distinct unrestricted measures observationally indistinguishable.",
+    "recovered": "The first three moments within a probe gap determine its polynomial contribution to the sampled response.",
+    "failure": "No recovery claim follows without explicit restrictions and a demonstrated injectivity condition.",
+    "labs": [
+      "SIRA",
+      "MATTER"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 0.9,
+      "C": 0.9,
+      "N": 0,
+      "R": 0.9,
+      "F": 0.7
+    },
+    "codes": [
+      "OBS"
+    ]
+  },
+  "P017/F05": {
+    "question": "Which endpoint or feasibility conditions determine the clipped ramp parameter in the minimum proper-time profile?",
+    "rationale": "F05 gives a clipped ramp expression on a feasible-mean domain but does not state the endpoint cases in the formula itself.",
+    "units": "tau/T dimensionless; u and B dimensionless; A is coordinate acceleration and c speed.",
+    "lost": "Mean or feasibility data outside the ramp's admissible range do not determine the stated profile parameter.",
+    "recovered": "The prescribed mean selects a clipped ramp with free endpoint speeds. At the extreme means several offsets give the same constant speed.",
+    "failure": "Infeasible mean or endpoint constraints may make the clipped profile unavailable or nonunique.",
+    "labs": [
+      "time-matters",
+      "SIRA"
+    ],
+    "scores": {
+      "I": 0.7,
+      "T": 0.8,
+      "C": 0.7,
+      "N": 0,
+      "R": 0.8,
+      "F": 0.8
+    },
+    "codes": [
+      "BND"
+    ]
+  },
+  "P053/F04": {
+    "question": "Are the relaxed-profile interval endpoints attainable by admissible histories, or only sharp limits?",
+    "rationale": "F04 states a sharp interval over relaxed profiles; attainment in a narrower admissible history class remains a separate question.",
+    "units": "Integral M c^2 d tau has energy-time units; A and c^2|B|^2/A match those units.",
+    "lost": "Relaxation can discard history constraints relevant to endpoint attainment.",
+    "recovered": "The displayed interval bounds the integral under the stated relaxed-profile conditions.",
+    "failure": "The relaxed class and admissible history class may differ; equality needs an explicit admissible extremizer or limiting sequence.",
+    "labs": [
+      "time-matters",
+      "mass-confusion"
+    ],
+    "scores": {
+      "I": 0.95,
+      "T": 0.7,
+      "C": 0.9,
+      "N": 0,
+      "R": 0.9,
+      "F": 0.7
+    },
+    "codes": [
+      "BND"
+    ]
+  }
+}

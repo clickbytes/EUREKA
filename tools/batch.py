@@ -13,6 +13,7 @@ from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from importlib.metadata import version
 from pathlib import Path
 
+from passports import ancestry, priorities
 from atlas import read_papers, render, unique_object, verify
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -91,9 +92,16 @@ def snapshot(experiment, seeds):
     nodes = catalog()
     if any(key not in nodes or "expression" not in nodes[key] for key in seeds):
         raise ValueError("Unknown formula ID")
-    return dict(plan=plan, plan_sha=sha, seeds=seeds, nodes=closure(nodes, seeds),
-                pins=json.loads((ROOT / "docs/pins.json").read_text()),
-                operations=OPERATIONS)
+    pins = json.loads((ROOT / "docs/pins.json").read_text())
+    manifest = dict(plan=plan, plan_sha=sha, seeds=seeds, nodes=closure(nodes, seeds),
+                    pins=pins, operations=OPERATIONS)
+    board = priorities(nodes, pins)
+    selected = {key: board[key] for key in seeds if key in board}
+    if selected:
+        if git("status", "--porcelain", "--", "docs/research-priorities.json"):
+            raise ValueError("Commit the selected priorities first")
+        manifest["priorities"] = selected
+    return manifest
 
 
 def create(db, name, experiment, seeds, expand):
@@ -121,6 +129,9 @@ def load(db, name, validate=True):
     data = json.loads(row["manifest"])
     if validate:
         current = snapshot(Path(data["plan"]).parent.name, data["seeds"])
+        if "priorities" not in data:
+            # Legacy batches retain exactly the premises and questions frozen at creation.
+            current.pop("priorities", None)
         if dict(current, expand=data["expand"]) != data:
             raise ValueError("Stale inputs. Preserve this batch and create a new name.")
     return dict(data, source=row["source"])
@@ -158,11 +169,14 @@ def claim(db, name, actor, seconds, formula=None):
 
 
 def packet(job, data):
-    return dict(job, protocol=git("show", data["plan_sha"] + ":" + data["plan"]),
+    key = job["formula"]
+    return dict(job, premise_ids=sorted(ancestry(data["nodes"], key)["premises"]),
+                advisory_context=data.get("priorities", {}).get(key, {}),
+                protocol=git("show", data["plan_sha"] + ":" + data["plan"]),
                 pins=data["pins"], source=data["source"], plan=data["plan"], plan_sha=data["plan_sha"],
                 inputs=closure(data["nodes"], [job["formula"]]),
                 task=OPERATIONS[job["operation"]],
-                instructions="Read the frozen plan. Return JSON strings result, verification, limits. Cite inputs and checks. No file edits or publication.")
+                instructions="The frozen plan governs. Board questions are advisory. Return JSON strings result, verification, limits. Cite inputs and checks. No file edits or publication.")
 
 
 def submit(db, name, token, answer, failed=False):
