@@ -4,13 +4,45 @@ Generated from [research priorities](research-priorities.json). Scores schedule 
 
 ~~~mermaid
 flowchart TD
-    P073_F04["P073/F04"] --> review["Independent review"]
-    P070_F04["P070/F04"] --> review["Independent review"]
-    P072_F03["P072/F03"] --> review["Independent review"]
-    P065_F01["P065/F01"] --> review["Independent review"]
-    P069_F04["P069/F04"] --> review["Independent review"]
+    P092_F04["P092/F04"] --> review["Independent review"]
+    P084_F04["P084/F04"] --> review["Independent review"]
+    P082_F02["P082/F02"] --> review["Independent review"]
+    P088_F04["P088/F04"] --> review["Independent review"]
+    P091_F03["P091/F03"] --> review["Independent review"]
     review --> next[Select next five]
 ~~~
+
+### [P092/F04](../papers/P092/registry.json) · 0.850
+
+Which energy scales survive interval errors in both gaps and readings?
+
+The same rest reading enters every loss.
+
+### [P084/F04](../papers/P084/registry.json) · 0.849
+
+Can two states with independent gains identify a transfer coefficient using paired readings?
+
+Apply P092 separately in each state.
+
+### [P082/F02](../papers/P082/registry.json) · 0.848
+
+Which repeated references cancel linear detector drift?
+
+A drift can imitate a shape change.
+
+### [P088/F04](../papers/P088/registry.json) · 0.847
+
+What mixture energies survive a curvature bound with pure references fixed?
+
+Turn a nonunique lift into sharp bounds.
+
+### [P091/F03](../papers/P091/registry.json) · 0.846
+
+Which premise cuts survive adding an independent calibration route?
+
+Check graph dependence explicitly.
+
+## Reserve questions
 
 ### [P073/F04](../papers/P073/registry.json) · 0.830
 
@@ -41,35 +73,3 @@ Test whether one shared gain and one reference line can separate real directiona
 How many speed thresholds preserve the quarter-power error guarantee?
 
 The proof uses the entire scan. Quantify discretization under moment matching.
-
-## Reserve questions
-
-### [P071/F05](../papers/P071/registry.json) · 0.735
-
-Is the factor two in the signed-response bound sharp?
-
-Optimize the intercept error after a sign crossing under convexity and limiting slope one.
-
-### [P068/F03](../papers/P068/registry.json) · 0.710
-
-Which two radial probes are best if radii and pressures are both uncertain?
-
-Replace exact geometry with calibrated radius intervals and test the approach to the shell.
-
-### [P064/F01](../papers/P064/registry.json) · 0.698
-
-Can the subset recursion enforce arrival position without storing all paths?
-
-Coasting costs depend on the emitted subset. Arrival constraints also depend on accumulated displacement.
-
-### [P067/F05](../papers/P067/registry.json) · 0.670
-
-Can one known transition calibrate several unknown clock shares if offsets drift?
-
-Test shared versus separate nuisance offsets with more than one condition.
-
-### [P075/F05](../papers/P075/registry.json) · 0.580
-
-What is the optimal recovery constant on an exact gamma slice?
-
-P075 settles the exponent. The five-speed lower construction and smoothing bound leave a coefficient gap. Deferred behind the analytical campaigns.
