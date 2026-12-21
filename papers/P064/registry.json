@@ -17,7 +17,7 @@
       "parents": ["A01", "A02", "A03", "P057/F01"],
       "expression": "V_g^±(S)=w_|S| r_g(P(S)) + ext_{i not in S, B_i subset S} V_g^±(S union {i}); V_g^±(N)=0; O(n 2^n)",
       "domain": "finite future-null photon list; future-timelike final target; fixed nonnegative pre-event slots; feasible precedence relation; g in {proper time, mass-proper-time action}",
-      "check": "R111 T01"
+      "check": "R111"
     },
     {
       "id": "F02",
@@ -26,7 +26,7 @@
       "parents": ["A02", "A03", "F01", "P057/F02"],
       "expression": "J_g(...ab...)-J_g(...ba...)=w_(k+1)[r_g(P-q_a)-r_g(P-q_b)]",
       "domain": "adjacent emissions after the same prefix; same fixed slots; future-timelike intervening states",
-      "check": "R111 T02"
+      "check": "R111"
     },
     {
       "id": "F03",
@@ -35,7 +35,7 @@
       "parents": ["A01", "A02", "A03", "F02"],
       "expression": "P0=(21,-2); qa=(4,-4), qb=(6,-6), qc=(5,5); w=(5,1,6); global min J_phi(bac)=172178/1155, best c-first J_phi(cba)=296327/1680",
       "domain": "the stated three-photon list and slots; conclusion applies only to choosing each next photon by minimum immediate phase-action rate",
-      "check": "R111 T03"
+      "check": "R111"
     },
     {
       "id": "F04",
@@ -44,7 +44,7 @@
       "parents": ["A01", "A02", "A04", "F01", "F03"],
       "expression": "under a before c, J_phi in [172178/1155,134455/714]; with independent slots w_k±1/10, enclosure [239381/1650,919607/4760]",
       "domain": "F03 photon list; stated precedence and slot intervals; exact extrema over allowed orders and independent rectangular slot uncertainty",
-      "check": "R111 T04"
+      "check": "R111"
     },
     {
       "id": "F05",
@@ -53,7 +53,7 @@
       "parents": ["A03", "A05", "F03", "P053/F03"],
       "expression": "endpoint Pf=(6,3) is common; one time-stamped signed p(t) channel after every pulse resolves recoil changes +4,+6,-5 and hence the order in the noiseless declared class",
       "domain": "F03 list; known initial state and distinct photon recoils; ideal signed channel and resolved event times; operational phase interpretation remains conditional",
-      "check": "R111 T05"
+      "check": "R111"
     }
   ]
 }
