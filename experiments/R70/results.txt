@@ -1,0 +1,15 @@
+PASS R70/T01 lapse layer bounds; T05 TOV identity, bias direction and conditional widening
+PASS symbolic Gibbs-Duhem/Euler/Tolman/E9 cancellation
+PASS cold-limit and normalized hydrostatic profile controls
+PASS equilibrium mu*N constant and EOS-consistent non-Tolman gas countermodel
+normalized tolerance=1e-8; high-precision residuals <1e-45
+PASS exact trace integral and analytic form
+PASS weak-field limit and DEC/sign bracket
+PASS universal conformal cycle invariance
+PASS conditional nonuniversal rate discrepancy
+trace fraction u=.75 = 0.1275987284684357011881565152843114645681
+trace fraction u=8/9 = -0.359250004352020031395063140524126348861
+zero compactness = 0.7963477801380618940687432931031201699994 residual = 5.3455294e-51
+weak-field coefficients = -0.600003428594 -0.342859428588
+universal cycles original/transformed = 2.1 2.1
+nonuniversal double ratio = 1.0901383575693510276

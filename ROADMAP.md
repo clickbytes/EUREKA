@@ -40,3 +40,4 @@ R66 produced [P019 · Sharp proper-time and pressure bounds from Lipschitz const
 R67 produced [P020 · Endpoint constraints, peak energy and pressure sensors](papers/P020/paper.pdf), a consequence of P019.
 R68 produced [P021 · Cumulative mechanical work and finite pressure measurements](papers/P021/paper.pdf), connecting R67 peak bounds to work history and measurement intervals.
 R69 produced [P022 · Comparing objectivity, dispersion and carried-clock equations](papers/P022/paper.pdf) as a direct cross-project derivation. The [upstream graph](atlas/UPSTREAM.md) links the pinned formula families and local transformations.
+R70 produced [P023 · Objectivity lapse, trace and relativistic pressure inversion](papers/P023/paper.pdf), connecting STO and time-matters to the SIRA pressure route.

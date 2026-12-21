@@ -97,6 +97,15 @@ graph TD
     P019_F04 --> P022_F04
     P022_A05 --> P022_F05
     P018_F03 --> P022_F05
+    P023_A01 --> P023_F01
+    P021_F04 --> P023_F01
+    P023_A01 --> P023_F02
+    P023_A02 --> P023_F02
+    P023_A03 --> P023_F03
+    P022_F01 --> P023_F03
+    P023_A04 --> P023_F04
+    P023_A05 --> P023_F05
+    P016_F01 --> P023_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -225,3 +234,19 @@ graph TD
 | F03 | Observed-rate norm | CONDITIONAL | f=1+(sqrt(1+(1-b)² z²)-1)/(1-b) | conditional norm; b in [0,1) | R69 |
 | F04 | Integrated shares | CONDITIONAL | C_i=b_i T+(1-b_i) tau; unknown shares r<=min c_i | continuum integration premise | R69 |
 | F05 | Transfer inverse | CONDITIONAL | delta=U-(q²-s²)/(2s), s=y-U+sqrt(U²+q²) | q=&#124;pc&#124;>0, 0<s<q | R69 |
+
+## [P023](../papers/P023/paper.pdf) · revision 1
+
+- **A01** STO E9 static isotropic fluid and ordered pressure layers with bounded energy density
+- **A02** Single species local thermodynamics, Tolman equilibrium and Gibbs-Duhem
+- **A03** STO E9/E10 constant-density exact Schwarzschild interior, regular compactness <8/9
+- **A04** time-matters D3-001 universal inverse frequency scaling; D3-008 conditional nonuniversal rates
+- **A05** Regular static spherical TOV, positive density and nonnegative pressure, known compactness and pressure caps
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Lapse enclosure | DERIVED | sum log high-density ratios <= ln N_b/N_a <= sum log low-density ratios | layer pressure-record class | R70 |
+| F02 | Hot equilibrium | DERIVED | TN=const implies mu N=const via Euler and Gibbs-Duhem | equilibrium single species | R70 |
+| F03 | Uniform star trace | DERIVED | Q=-2+(9/2)sqrt(1-u)/u^(3/2)*(asin(sqrt(u))-sqrt(u(1-u))) | 0<u<8/9; DEC u<=3/4 | R70 |
+| F04 | Conformal cycles | CONDITIONAL | dC_tilde=dC; species double ratio=(N1/N2)^(beta_A-beta_B) | universal rescaling vs separate exponent model | R70 |
+| F05 | TOV pressure inversion | DERIVED | m²=(8pi/G)integral r⁴(-dP) (1-chi)/((1+w)(1+eta)) | regular static no horizon; lower bound needs caps | R70 |

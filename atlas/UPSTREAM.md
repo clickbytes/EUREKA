@@ -32,3 +32,28 @@ flowchart TD
 Planned next branches R70 and R71 explicitly compare STO gravitational
 lapse/Tolman trace expressions with SIRA and time-matters, and compare
 the actual Dirac-control Hamiltonian with SEED homogeneity.
+
+## R70 continuation — static gravity and matter thermodynamics
+
+~~~mermaid
+flowchart TD
+    STO_E9["STO E9 lapse"] --> P023_F01["P023/F01 layer lapse interval"]
+    STO_E9 --> P023_F02["P023/F02 hot equilibrium"]
+    STO_E9B["STO E9b cold chemical potential"] --> P023_F02
+    STO_E9 --> P023_F03["P023/F03 exact uniform-star trace"]
+    STO_E10["STO E10 Tolman minus trace"] --> P023_F03
+    TM_D3001["time-matters D3-001 universal scaling"] --> P023_F04["P023/F04 cycle and differential redshift"]
+    TM_D3008["time-matters D3-008 exponent model"] --> P023_F04
+    STO_E9 --> P023_F05["P023/F05 exact TOV pressure correction"]
+    SIRA_N32["SIRA N32 empirical guard"] -->|compare| P023_F05
+~~~
+
+| Pinned source | EUREKA result | Confirmed relation or boundary |
+|---|---|---|
+| STO E9/E9b, proofs/correspondence.py | P023/F01–F02 | Pressure layer intervals give sharp lapse enclosure in record class. Cold chemical-potential formula needs entropy term and thermal equilibrium at finite temperature. |
+| STO E10 | P023/F03 | Exact uniform-star trace ratio may be negative outside DEC while local lapse remains positive. Weak-field coefficient agrees. |
+| time-matters D3-001 and D3-008 | P023/F04 | Universal conformal cycle identity versus conditional differential exponents; distinct assumptions. |
+| SIRA models.py and N32-regime.md; STO E9 | P023/F05 | Exact TOV correction involves compactness plus two pressure ratios. The 2.6 guard is explicitly empirical and lacks an explicit compactness factor. R72 examines regular profiles. |
+
+Source SHAs are the same as the prior table, with R70 exact file
+paths and literature scope in [run evidence](../experiments/R70/RUN-001.md).

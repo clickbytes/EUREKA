@@ -1,0 +1,138 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P023 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Objectivity lapse, trace and relativistic pressure inversion}
+\heading{01 \quad Lapse reconstruction from matter intervals}
+The pinned STO E9 relation for static isotropic matter is
+$d\ln N=-dP/(\epsilon+P)$, with $\epsilon$ and $P$ in Pa.
+On a monotone pressure path from $P_a\ge P_b\ge0$, split the
+pressure range into known layers $[p_j^-,p_j^+]$ with
+$0<\epsilon_j^-\le\epsilon(P)\le\epsilon_j^+$.
+Then the dimensionless log ratio $\ell=\ln(N_b/N_a)$ obeys
+\[
+ \sum_j\ln\frac{\epsilon_j^++p_j^+}{\epsilon_j^++p_j^-}
+ \le\ell\le
+ \sum_j\ln\frac{\epsilon_j^-+p_j^+}{\epsilon_j^-+p_j^-}.
+\]
+The integrand decreases with energy density. The constant endpoint
+density in each layer attains the corresponding bound in the
+declared matter-record class. Interpolation gives all intermediate
+values. These profiles need not be globally self-consistent stars.
+A common rescaling of $P,\epsilon$ preserves the ratio.
+A local $P/\epsilon$ alone or normalized pressure without its scale
+relative to energy density generally leaves ambiguity.
+
+\heading{02 \quad Chemical potential and finite temperature}
+STO E9b uses the cold one-species relation
+$\mu=(\epsilon+P)/n$ and $d\epsilon=\mu\,dn$.
+Finite temperature gives instead
+$\epsilon+P=Ts+\mu n$, $dP=s\,dT+n\,d\mu$.
+With Tolman equilibrium $TN=\mathrm{constant}$ and E9,
+subtracting the entropy term gives $d\mu=\mu\,dT/T$
+for $n>0,T>0$. Thus $\mu N$ is constant in this equilibrium domain.
+Hydrostatic equilibrium alone does not impose it.
+For example, in local normalized $k_B=1$ units,
+$N=e^{-r}$, $T=1$, $P=n=e^{4r}$, $\epsilon=3P$,
+$\mu=4r$, $s=P(4-4r)$ satisfy hydrostatic E9, Euler and
+Gibbs--Duhem on $0\le r\le1/2$. Yet $\mu N=4re^{-r}$ varies.
+This is a local thermodynamic record with a compatible gas EOS,
+not a globally solved star. A non-Tolman temperature profile
+provides the distinction. The cold source derivation remains valid
+within its stated domain.
+
+\newpage
+\banner{GLOBAL TRACE AND CLOCK SCALES}
+\heading{03 \quad Exact uniform-density trace ratio}
+STO E10 gives the integrated negative trace
+$\mathcal L=\int(\epsilon-3P)N\,dV=Mc^2-6\int PN\,dV$.
+Use the exact incompressible Schwarzschild interior,
+$u=2GM/(Rc^2)<8/9$, $x=r/R$, $A=\sqrt{1-u}$,
+$s=\sqrt{1-ux^2}$, $N=(3A-s)/2$,
+$P/\epsilon=(s-A)/(3A-s)$, and
+$dV=4\pi R^3x^2 dx/s$, $Mc^2=4\pi\epsilon R^3/3$.
+Substitution yields
+\[
+ Q(u)=\frac{\mathcal L}{Mc^2}
+ =-2+\frac{9\sqrt{1-u}}{2u^{3/2}}
+ [\arcsin\sqrt u-\sqrt{u(1-u)}].
+\]
+The weak field is $1-3u/5+O(u^2)$, consistent with E10.
+The function strictly decreases: $A/s$ decreases pointwise for
+$x<1$, and $Q=-2+9\int_0^1x^2 A/s\,dx$.
+At $u=3/4$, $Q=0.1275987285$. As $u\uparrow8/9$,
+$Q\to-0.3592500044$. Its unique zero is
+$u_0=0.796347780138\ldots$.
+The dominant energy condition $P\le\epsilon$ for this interior
+requires $u\le3/4$, so the zero lies outside that domain.
+The local lapse is positive throughout every regular interior.
+The global trace ratio can be negative while the local lapse
+remains positive; interpreting one as an individual clock rate
+would exceed the mathematical identity. The incompressible model
+is an idealization with infinite sound speed.
+
+\heading{04 \quad Conformal cycles and differential clock rates}
+time-matters D3-001 assumes $\tilde g=\Omega^2g$,
+$\tilde\nu=\nu/\Omega$ for every clock. Therefore
+$\tilde\nu d\tilde\tau=\nu d\tau$ and accumulated cycles are
+invariant. This is a universal change of scale.
+The separate proposed D3-008 species parametrization
+$\dot C_i=\nu_iN^{1+\beta_i}$ in a static frame yields
+\[
+ \frac{(\dot C_A/\dot C_B)_1}{(\dot C_A/\dot C_B)_2}
+ =(N_1/N_2)^{\beta_A-\beta_B}.
+\]
+The reference frequency ratio cancels. Different exponents and
+different lapse values produce a conditional clock comparison
+signal even with the same optical geometry. Equal exponents
+give a null differential comparison. The exponent is an added
+physical model, not a consequence of the universal rescaling.
+No species violation is inferred from the source.
+
+\newpage
+\banner{PRESSURE INVERSION}
+\heading{05 \quad Exact TOV correction to SIRA mass}
+For regular static spherical isotropic matter, TOV and the
+gravitational mass function obey
+\[
+ m'=\frac{4\pi r^2\epsilon}{c^2},\qquad
+ -P'=\frac{G}{c^2}\frac{(\epsilon+P)(m+4\pi r^3P/c^2)}
+ {r^2(1-2Gm/(rc^2))}.
+\]
+Eliminating $dr$ from $d(m^2)=2m m'dr$ gives
+\[
+ m(R)^2=\frac{8\pi}{G}\int_0^R r^4(-dP)
+ \frac{1-\chi}{(1+w)(1+\eta)},
+\]
+where $\chi=2Gm/(rc^2)$, $w=P/\epsilon$,
+$\eta=4\pi r^3P/(mc^2)$. These three factors are dimensionless.
+For $P\ge0,\epsilon>0,m>0$ and no horizon, the integrand correction
+lies in $(0,1]$. Thus the Newtonian pressure inversion $m_N$
+with all correction factors set to one is an upper bound
+within this TOV domain. Known independent bounds
+$\chi\le\chi_*<1$, $w\le w_*$, $\eta\le\eta_*$
+give the lower enclosure on the final sheet.
+Nonincreasing energy density implies $\eta\le3w$ by integrating
+the mass function. SIRA's code uses $1/(1+2.6w_*)$, explicitly an
+empirical guard. The inequality
+$(1+2.6w)^2\ge(1+w)(1+3w)$ verifies that it overcorrects
+the pressure-only factor under monotone density. The rigorous
+combined correction also contains compactness. Comparison with
+that incomplete factor neither proves nor refutes the fitted
+guard for its original data. R72 examines regular profiles.
+
+\heading{References and audit}
+{\small\raggedright Frozen R70 plan \texttt{30f7b79}.
+STO \texttt{27f8d868} proofs/correspondence.py E9, E9b, E10.
+SIRA \texttt{c3aba9c3} models.py and N32-regime.md.
+time-matters \texttt{4ba43553} D3-001 and D3-008.
+Klein (1949), Rev. Mod. Phys. 21, 531, DOI 10.1103/RevModPhys.21.531.
+Buchdahl (1959), Phys. Rev. 116, 1027, DOI 10.1103/PhysRev.116.1027.
+Dicke (1962), Phys. Rev. 125, 2163.
+See R70 evidence notes for literature scope and source SHA.
+Symbolic and 50-digit checks test identities and model controls,
+including the trace zero. Novelty and empirical interpretation remain
+open.\par}
+\finalpage
+\end{document}

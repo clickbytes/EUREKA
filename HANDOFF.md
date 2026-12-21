@@ -167,3 +167,16 @@ P019/F01–F05, E-006, new R66 tests and cross-paper links. Commands:
 All checks passed. Four pages inspected. See R66/RUN-001.md and
 COORDINATION.md for evidence and pinned source references. Next graph:
 [R67](experiments/R67/PLAN.md), frozen at 7c6c09a.
+
+## Coordinated session · R67–R70 checkpoint
+
+R67–R70 each completed five formula targets, P020–P023/F01–F05,
+E-007 through E-010. Three Luna high agents coordinated per batch.
+See each RUN-001.md and results.txt, and atlas/UPSTREAM.md for direct
+pinned source comparisons. Commands for each Rnn: .venv/bin/python
+experiments/Rnn/check.py; .venv/bin/python tools/check.py --write;
+.venv/bin/python tools/check.py --pins; tectonic paper.tex in its paper
+directory and Poppler PNG/SVG last-page renders. R69 internal residual
+coefficient corrected after review, nonunit-radius check added.
+R70 thermal countermodel strengthened to locally EOS-consistent gas.
+No remote publication. Next graphs R71 (3fe9aff) and R72 (1ecf525).

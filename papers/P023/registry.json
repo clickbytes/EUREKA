@@ -1,0 +1,73 @@
+{
+  "paper": "P023",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "STO E9 static isotropic fluid and ordered pressure layers with bounded energy density",
+    "A02": "Single species local thermodynamics, Tolman equilibrium and Gibbs-Duhem",
+    "A03": "STO E9/E10 constant-density exact Schwarzschild interior, regular compactness <8/9",
+    "A04": "time-matters D3-001 universal inverse frequency scaling; D3-008 conditional nonuniversal rates",
+    "A05": "Regular static spherical TOV, positive density and nonnegative pressure, known compactness and pressure caps"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Lapse enclosure",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P021/F04"
+      ],
+      "expression": "sum log high-density ratios <= ln N_b/N_a <= sum log low-density ratios",
+      "domain": "layer pressure-record class",
+      "check": "R70"
+    },
+    {
+      "id": "F02",
+      "model": "Hot equilibrium",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "TN=const implies mu N=const via Euler and Gibbs-Duhem",
+      "domain": "equilibrium single species",
+      "check": "R70"
+    },
+    {
+      "id": "F03",
+      "model": "Uniform star trace",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "P022/F01"
+      ],
+      "expression": "Q=-2+(9/2)sqrt(1-u)/u^(3/2)*(asin(sqrt(u))-sqrt(u(1-u)))",
+      "domain": "0<u<8/9; DEC u<=3/4",
+      "check": "R70"
+    },
+    {
+      "id": "F04",
+      "model": "Conformal cycles",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04"
+      ],
+      "expression": "dC_tilde=dC; species double ratio=(N1/N2)^(beta_A-beta_B)",
+      "domain": "universal rescaling vs separate exponent model",
+      "check": "R70"
+    },
+    {
+      "id": "F05",
+      "model": "TOV pressure inversion",
+      "status": "DERIVED",
+      "parents": [
+        "A05",
+        "P016/F01"
+      ],
+      "expression": "m²=(8pi/G)integral r⁴(-dP) (1-chi)/((1+w)(1+eta))",
+      "domain": "regular static no horizon; lower bound needs caps",
+      "check": "R70"
+    }
+  ]
+}
