@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P072 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Finite-grid calibration of a conditional clock share}
+\heading{01 \quad Model and data}
+On a calibrated grid $0=\beta_0<\cdots<\beta_n<1$, measure normalized
+rates $R_i$ and normalized momenta $0=z_0<\cdots<z_n$. Assume only the
+stipulated conditional response $R'(\beta)=-kz(\beta)$, with one constant
+unknown share factor $0<k\le1$ and continuous strictly increasing $z$.
+Set $R_0=1$. All readings are dimensionless. One body and one frame are
+fixed. No dispersion law, derivative reading, or universal clock
+interpretation is assumed.
+\heading{02 \quad Exact adjacent secants}
+For $h_i=\beta_{i+1}-\beta_i$ and
+$q_i=(R_i-R_{i+1})/h_i$, integration gives
+\[
+q_i=k\,h_i^{-1}\int_{\beta_i}^{\beta_{i+1}}z(\beta)\,d\beta,
+\qquad kz_i<q_i<kz_{i+1}.
+\]
+The strict inequalities follow from the strict increase of $z$. Thus
+$q_i/z_{i+1}<k<q_i/z_i$ when $z_i>0$; the rest cell has no finite upper
+bound. For exact data, all contiguous-block inequalities can be
+intersected to obtain the sharp feasible interval, including whether
+$k=1$ is allowed. Equal lower and upper thresholds leave no feasible
+share because the profile inequalities are strict.
+\heading{03 \quad Interpolation and noisy boxes}
+For a feasible exact $k$, each cell's required average $q_i/k$ lies
+strictly between its measured endpoint momenta. For $t=(\beta-\beta_i)/h_i$, take
+$z=z_i+(z_{i+1}-z_i)t^a$, where
+$a=(z_{i+1}-z_i)/(q_i/k-z_i)-1>0$. This interpolates the endpoints
+and has the required mean. Joined profiles are continuous and strictly
+increasing.
+
+For noisy rate boxes $R_i\in[l_i,u_i]$, define for every contiguous block
+$i,\ldots,j-1$
+\[
+L_{ij}=\sum_{r=i}^{j-1}h_rz_r,\qquad
+U_{ij}=\sum_{r=i}^{j-1}h_rz_{r+1}.
+\]
+One shared set of node readings is feasible exactly when
+$u_i-l_j>kL_{ij}$ and $l_i-u_j<kU_{ij}$ for every $i<j$. These are the
+chain difference-constraint conditions. To see sufficiency, tighten all
+strict edge bounds by the same small positive amount, preserving the
+finitely many strict block inequalities. Propagate reachable closed
+intervals by adding the allowed increment interval to the previous
+range of $1-R$ and intersecting with the next node box. Every propagated
+lower bound is at most every propagated upper bound by the block
+conditions and nonempty edge and node intervals. The share set is
+an open interval at its data bounds, intersected with $(0,1]$; the value
+$1$ is included only when every strict data upper bound exceeds one.
+\newpage
+\heading{04 \quad Shared-node control}
+Take $\beta=(0,0.4,0.8)$, $z=(0,1,2)$ and independent rate boxes
+$[1,1]$, $[0.95,1.30]$, $[0.90,0.90]$. At $k=0.5$, adjacent checks can
+choose first drop $0.04\in(0,0.2)$ and second drop
+$0.30\in(0.2,0.4)$, but they require different middle readings. Over the
+two-cell block, the maximum endpoint drop is $0.10$ while the strict
+lower integrated increment is $0.20$. Therefore $k=0.5$ is infeasible.
+The same problem persists with all readings below or at one. Use
+$\beta=(0,1/4,1/2)$ and boxes $[1,1],[0.8,0.9],[0.6,0.6]$.
+Each cell admits a choice at $k=1/2$, yet the observed total drop
+$0.4$ exceeds the permitted upper bound $3/8$.
+\heading{05 \quad One extra sample at rest and one speed}
+Use only a rest reading and one added sample. Candidate speeds are
+$\{0.5,0.6,0.7\}$, with exact momentum calibration
+$z_*=2.5\beta_*$ at the sampled speed only. The profile between rest and
+the sample remains any continuous strictly increasing function. Compare
+finite nominal readings $\widehat R_*=1-0.625\beta_*^2$ with independent
+error $e=0.005$. The chain constraints give
+\[
+k\in\left(\frac{1-\widehat R_*-e}{\beta_*z_*},1\right],
+\]
+whose widths are $0.758$, $0.7555556$, and $0.7540816$. Under the declared
+loss “posterior interval width after this nominal reading,” select
+$\beta_*=0.7$. The widths remain close to the full unit range, so one
+rate reading leaves most shares feasible. This finite comparison is
+conditional on these nominal controls and is not a universal optimal
+design claim.
+\heading{06 \quad Rest and incompatibility}
+At rest $R_0=1$ for every $k$, so a rest-only reading gives no share
+information. A consistent redundant sample preserves feasibility while
+possibly narrowing the interval. Exact rates $(1,0.99,0.98)$ on the
+two-cell control grid give equal strict thresholds $k>0.025$ and
+$k<0.025$, hence no admissible profile. With noisy boxes, incompatibility
+means no share and no common set of box values satisfy all contiguous
+constraints. A noisy point estimate or separate adjacent secants alone
+does not establish incompatibility.
+\heading{References and audit}
+P046 rev. 1/F01 and F05 (dual and finite secants), P056 rev. 1/F02 and F04
+(finite data controls), P067 rev. 1/F01, F03 and F04 (share ambiguity and
+calibration bounds). R119 is frozen at EUREKA commit
+\texttt{61417d0b}; source pins and commands are in
+\texttt{experiments/R119/RUN-001.md}. Examples are synthetic development
+controls only. No observation or universal clock claim is made.
+\newpage
+\input{final-equations.tex}
+\end{document}

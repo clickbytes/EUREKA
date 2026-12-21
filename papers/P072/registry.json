@@ -1,0 +1,59 @@
+{
+  "paper": "P072",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Calibrated grid 0=beta0<...<betan<1 with exact momenta 0=z0<...<zn and conditional R'= -k z, 0<k<=1",
+    "A02": "Exact rate nodes or independent bounded rate boxes with a single shared value at each grid node",
+    "A03": "Continuous strictly increasing momentum profile through the calibrated nodes; no prescribed dispersion or exact derivative sample",
+    "A04": "One added sample only at beta in {0.5,0.6,0.7}, exact z*=2.5 beta* at that point, otherwise unknown continuous increasing profile; compare nominal Rhat*=1-0.625 beta*^2 with independent rate error <=0.005",
+    "A05": "All numerical grids and error boxes in R119 are synthetic development controls, not observations"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Exact adjacent secant bounds",
+      "status": "DERIVED",
+      "parents": ["A01", "A03", "P046/F05", "P056/F04", "P067/F01"],
+      "expression": "q_i=(R_i-R_(i+1))/h_i=k*mean(z); k*z_i<q_i<k*z_(i+1)",
+      "domain": "positive cell width; continuous strictly increasing z; exact momentum endpoints",
+      "check": "R119"
+    },
+    {
+      "id": "F02",
+      "model": "Admissible interpolation",
+      "status": "DERIVED",
+      "parents": ["A03", "F01", "P046/F01"],
+      "expression": "for each feasible k, cell average q_i/k in (z_i,z_(i+1)); a continuous strictly increasing profile interpolates nodes and integrals",
+      "domain": "exact rate nodes, or one shared node value selected from every feasible rate box",
+      "check": "R119"
+    },
+    {
+      "id": "F03",
+      "model": "Sharp noisy-box projection",
+      "status": "DERIVED",
+      "parents": ["A02", "A03", "F01", "P067/F03"],
+      "expression": "L_ij=sum(h_r*z_r), U_ij=sum(h_r*z_(r+1)); u_i-l_j>k*L_ij and l_i-u_j<k*U_ij for every contiguous block",
+      "domain": "independent bounded rate boxes, exact momenta, one shared value per node; strict increment endpoints",
+      "check": "R119"
+    },
+    {
+      "id": "F04",
+      "model": "One-sample nominal design comparison",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F03", "P056/F02", "P067/F04"],
+      "expression": "k in ((1-Rhat*-e)/(beta* z*),1]; nominal posterior width=1-(1-Rhat*-e)/(beta* z*); among beta*={0.5,0.6,0.7}, widths .758,.7555556,.7540816",
+      "domain": "one new sample only, exact z*=2.5 beta* at that speed, unknown intervening profile; loss is interval width for specified nominal reading and e=0.005",
+      "check": "R119"
+    },
+    {
+      "id": "F05",
+      "model": "Shared-node false certainty witness",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A02", "A05", "F03", "P056/F04"],
+      "expression": "beta=(0,0.4,0.8), z=(0,1,2), boxes=([1,1],[0.95,1.30],[0.90,0.90]); adjacent checks admit k=0.5 but contiguous lower drop 0.20 exceeds endpoint max 0.10",
+      "domain": "synthetic independent rate boxes; all-cell chain constraints required",
+      "check": "R119"
+    }
+  ]
+}

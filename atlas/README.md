@@ -736,6 +736,26 @@ graph TD
     P071_A05 --> P071_F05
     P046_F01 --> P071_F05
     P046_F02 --> P071_F05
+    P072_A01 --> P072_F01
+    P072_A03 --> P072_F01
+    P046_F05 --> P072_F01
+    P056_F04 --> P072_F01
+    P067_F01 --> P072_F01
+    P072_A03 --> P072_F02
+    P072_F01 --> P072_F02
+    P046_F01 --> P072_F02
+    P072_A02 --> P072_F03
+    P072_A03 --> P072_F03
+    P072_F01 --> P072_F03
+    P067_F03 --> P072_F03
+    P072_A04 --> P072_F04
+    P072_F03 --> P072_F04
+    P056_F02 --> P072_F04
+    P067_F04 --> P072_F04
+    P072_A02 --> P072_F05
+    P072_A05 --> P072_F05
+    P072_F03 --> P072_F05
+    P056_F04 --> P072_F05
     P073_A01 --> P073_F01
     P057_F01 --> P073_F01
     P064_F01 --> P073_F01
@@ -1652,6 +1672,22 @@ graph TD
 | F03 | Root selection | CONDITIONAL | f=1+(sqrt(1+k²z²)-1)/k | Strict convexity or limiting slope one. P001 is the k=1 comparison. | R118 |
 | F04 | Scaled root | COUNTEREXAMPLE | y=sqrt(1+u²x²), residual magnitude <=1-u², sup &#124;y-h&#124; infinite | 0<u<1 on half-line, epsilon=1-u² | R118 |
 | F05 | Global repair | CONDITIONAL | sup &#124;y-h&#124;<=2 sqrt(epsilon), or sqrt(epsilon) for R>=0 | Half-line, common supporting slopes, no strict convexity needed | R118 |
+
+## [P072](../papers/P072/paper.pdf) · revision 1
+
+- **A01** Calibrated grid 0=beta0<...<betan<1 with exact momenta 0=z0<...<zn and conditional R'= -k z, 0<k<=1
+- **A02** Exact rate nodes or independent bounded rate boxes with a single shared value at each grid node
+- **A03** Continuous strictly increasing momentum profile through the calibrated nodes; no prescribed dispersion or exact derivative sample
+- **A04** One added sample only at beta in {0.5,0.6,0.7}, exact z*=2.5 beta* at that point, otherwise unknown continuous increasing profile; compare nominal Rhat*=1-0.625 beta*^2 with independent rate error <=0.005
+- **A05** All numerical grids and error boxes in R119 are synthetic development controls, not observations
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Exact adjacent secant bounds | DERIVED | q_i=(R_i-R_(i+1))/h_i=k*mean(z); k*z_i<q_i<k*z_(i+1) | positive cell width; continuous strictly increasing z; exact momentum endpoints | R119 |
+| F02 | Admissible interpolation | DERIVED | for each feasible k, cell average q_i/k in (z_i,z_(i+1)); a continuous strictly increasing profile interpolates nodes and integrals | exact rate nodes, or one shared node value selected from every feasible rate box | R119 |
+| F03 | Sharp noisy-box projection | DERIVED | L_ij=sum(h_r*z_r), U_ij=sum(h_r*z_(r+1)); u_i-l_j>k*L_ij and l_i-u_j<k*U_ij for every contiguous block | independent bounded rate boxes, exact momenta, one shared value per node; strict increment endpoints | R119 |
+| F04 | One-sample nominal design comparison | CONDITIONAL | k in ((1-Rhat*-e)/(beta* z*),1]; nominal posterior width=1-(1-Rhat*-e)/(beta* z*); among beta*={0.5,0.6,0.7}, widths .758,.7555556,.7540816 | one new sample only, exact z*=2.5 beta* at that speed, unknown intervening profile; loss is interval width for specified nominal reading and e=0.005 | R119 |
+| F05 | Shared-node false certainty witness | COUNTEREXAMPLE | beta=(0,0.4,0.8), z=(0,1,2), boxes=([1,1],[0.95,1.30],[0.90,0.90]); adjacent checks admit k=0.5 but contiguous lower drop 0.20 exceeds endpoint max 0.10 | synthetic independent rate boxes; all-cell chain constraints required | R119 |
 
 ## [P073](../papers/P073/paper.pdf) · revision 1
 

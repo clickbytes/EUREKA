@@ -1,0 +1,35 @@
+\titleline{Final equations · P072}
+Grid $0=\beta_0<\cdots<\beta_n<1$, cell widths $h_i$, exact
+$0=z_0<\cdots<z_n$, continuous strictly increasing $z$, $R_0=1$, $R_i\in[l_i,u_i]$ and conditional $R'=-kz$, $0<k\le1$.
+\heading{F01 \quad Adjacent exact secants}
+For $q_i=(R_i-R_{i+1})/h_i$,
+\[
+\boxed{kz_i<q_i<kz_{i+1}}.
+\]
+\heading{F02 \quad Interpolant existence}
+For each feasible $k$, the required cell mean $q_i/k$ lies strictly
+between $z_i$ and $z_{i+1}$, so a continuous strictly increasing
+interpolant can realize all exact node readings.
+\heading{F03 \quad Noisy-box chain projection}
+For $i<j$, let $L_{ij}=\sum_{r=i}^{j-1}h_rz_r$ and
+$U_{ij}=\sum_{r=i}^{j-1}h_rz_{r+1}$. A single shared rate vector exists
+exactly when
+\[
+\boxed{u_i-l_j>kL_{ij},\qquad l_i-u_j<kU_{ij}\quad\text{for all }i<j}.
+\]
+The data bounds on $k$ are strict; intersect with $0<k\le1$.
+\heading{F04 \quad Finite-class sample choice}
+For one added sample with exact $z_*=2.5\beta_*$ at that point and
+$\widehat R_*=1-0.625\beta_*^2$, with otherwise unknown increasing profile
+and rate error $e=0.005$ at $\beta_*=0.5,0.6,0.7$ respectively,
+\[
+\boxed{k\in\left(\frac{1-\widehat R_*-e}{\beta_*z_*},1\right];\quad
+W(\beta_*)=0.758,0.7555556,0.7540816.}
+\]
+For this finite nominal comparison, select $\beta_*=0.7$.
+\heading{F05 \quad Shared-node witness}
+At $\beta=(0,0.4,0.8)$, $z=(0,1,2)$, boxes
+$([1,1],[0.95,1.30],[0.90,0.90])$, adjacent cells admit $k=0.5$
+separately, while the two-cell endpoint drop is at most $0.10<0.20$,
+its required strict lower increment. The shared reading makes $k=0.5$
+infeasible.
