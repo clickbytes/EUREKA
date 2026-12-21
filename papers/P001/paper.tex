@@ -60,10 +60,13 @@ Follow the SEED control [2]. Hold $p$ fixed and assume the same $f$ for every $U
 Since $f(0)=1$, $C=0$. This recovers $f_R$ and $\eta=1$. The norm is an extra premise. Interpreting $g$ as a clock rate would require an internal coupling model.
 \heading{07 \quad Evidence and open question}
 Einstein's opposite pulses [1] compare a change in energy with a change in inertia. See [3] for experimental context only. Neither supplies an absolute offset for an arbitrary Hamiltonian. Which independent transformation assumptions force the norm above? This remains open in this study.
-\heading{References}
-{\small [1] A. Einstein, Annalen der Physik 18 (1905), 639--641.\\
-{[2]} clickbytes/SEED, docs/dispersion-control.md, revision 04680c8c23ed.\\
-{[3]} S. Rainville et al., Nature 438 (2005), 1096--1097. DOI 10.1038/4381096a.}
+\heading{Verification}
+R00-R and R01 used Python 3.12.16 and SymPy 1.14.0. Both series
+routes agree exactly. The largest error against rounded controls at
+$z=2$ was $3.04\times10^{-16}$, below $5\times10^{-14}$.
+The L norm there is $1.0869165621$ versus one for R. See the run
+logs for the initial offset assertion failure and its correction.
+The tests use known examples. Novelty remains unresolved.
 \newpage
 \input{transfer.tex}
 \newpage

@@ -24,6 +24,14 @@ That difference disproves uniqueness under these premises. It says nothing again
 
 </details>
 
+## Working studies
+
+- [P016 · Incomplete records](papers/P016/paper.pdf) — exact recovery, sharp ranges and stability.
+- [P017 · Speed histories and proper time](papers/P017/paper.pdf) — [trip comparison](papers/P017/trips.png), moments and a coordinate acceleration cap.
+- [P018 · Information loss in physical laws](papers/P018/paper.pdf) — synchronization, fields, calorimetry and a two-cell plate.
+
+See the [findings](FINDINGS.md), [source log](docs/SOURCES.md) and [atlas](atlas/README.md). Each paper directory contains LaTeX, a PDF, a registry and final sheets in PNG and SVG.
+
 ## Reproduce the pilot
 
 Use Python 3.11 or 3.12 with a clean environment. Run from the repository root.
@@ -35,7 +43,7 @@ python -m pip install -r requirements.txt
 python tools/check.py --pins
 ~~~
 
-On Windows use PowerShell activation via `.\.venv\Scripts\Activate.ps1`. No submodule download is required for these checks. To rebuild the three-page paper and both sheets run `sh tools/render.sh` with Tectonic and Poppler on PATH. The first TeX run may fetch packages.
+On Windows use PowerShell activation via `.\.venv\Scripts\Activate.ps1`. No submodule download is required for these checks. To regenerate the trip plot install Matplotlib 3.11.2 under Python 3.12 and run `python experiments/R61/plot.py`. Run `python experiments/R64/check.py` for negative registry controls. To rebuild all papers and final sheets run `sh tools/render.sh` with Tectonic and Poppler on PATH. The first TeX run may fetch packages.
 
 ## How a result travels
 
@@ -52,4 +60,4 @@ flowchart TD
 
 [SEED-G](https://github.com/clickbytes/SEED-G) maps dependencies. EUREKA runs bounded comparisons and publishes the derivations. [Research hypothesis](HYPOTHESIS.md) explains how to test whether that workflow helps.
 
-**Status** · R00 is a working scaffold. P001 is an exploratory reconstruction using known examples. R01 awaits a frozen plan. No blind rediscovery, general automated discovery engine, peer review or new law is claimed.
+**Status** · P001 revision 2 includes the R01 two-pulse reconstruction. R60–R64 are development studies and integrity checks. Independent evaluation, empirical calibration, peer review and novelty assessment remain open.

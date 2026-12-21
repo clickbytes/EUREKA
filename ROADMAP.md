@@ -34,4 +34,4 @@ Experiment IDs track runs. Paper IDs track manuscripts. One paper can combine ma
 
 P001 and P002 feed P005 with P003. P002 also feeds P006. P005 and P006 inform P008. P008 and P005 inform P014, then P015. Verify prerequisites by ID before reuse. An unresolved link stays visible.
 
-Before automation, reproduce the pilot in a clean clone and introduce a multi-paper registry with cross-paper cycle detection. Before a historical benchmark, separate allowed source packs from evaluation papers and control for model memory. Before scaling search, demonstrate a gain against a simple baseline with equal budgets. A future CLI may accept domain, target, forbidden assumptions, depth and runtime. It does not exist today.
+R60–R64 reserve the study and audit IDs in this checkout. Multi-paper cycle checks are in place. Before automation, repeat the pilot in a clean clone. Before a historical benchmark, separate allowed source packs from evaluation papers and control for model memory. Before scaling search, demonstrate a gain against a simple baseline with equal budgets. A future CLI may accept domain, target, forbidden assumptions, depth and runtime. It does not exist today.

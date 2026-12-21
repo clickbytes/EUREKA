@@ -40,4 +40,4 @@ These labels summarize a result. Keep separate records for mathematical correctn
 
 ## 5. Tool boundaries
 
-Today Python and SymPy check explicit identities. Tectonic and Poppler publish them. The atlas renders a Mermaid dependency graph. Extend the single-paper checker before adding P002. Add numerical libraries for measured needs, Lean for selected proofs, Z3 for bounded consistency and C++ or CUDA only after profiling. Symbolic simplification is neither a formal proof of every premise nor a test of nature.
+Today Python and SymPy check explicit identities. Tectonic and Poppler publish them. The atlas renders a Mermaid dependency graph. Local parents precede children. Cross-paper parents use Pnnn/ID at the current repository revision. Validate the combined graph before adding P002. Add numerical libraries for measured needs, Lean for selected proofs, Z3 for bounded consistency and C++ or CUDA only after profiling. Symbolic simplification is neither a formal proof of every premise nor a test of nature.

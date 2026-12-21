@@ -1,6 +1,6 @@
 {
   "paper": "P001",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "One free coordinate, p real, U and c positive, v=dH/dp, m=1/H''(0), H even and analytic near zero",
@@ -9,14 +9,146 @@
     "A04": "U=m*c^2 imposed in normalized R versus L comparison only",
     "A05": "Logarithmic ansatz with dimensionless a>0",
     "A06": "H=U*f(pc/U) for all U, f(0)=1, f''>0 and (f')^2+(f-z*f')^2=1",
-    "A07": "Local expansion near z=0 with z=pc/U"
+    "A07": "Local expansion near z=0 with z=pc/U",
+    "A08": "Recoil-free rest loss L, two equal pulses, low-speed inertial coefficient",
+    "A09": "Independent free states with speed cap b and positive curvature",
+    "A10": "Two balances, photon boost with c and kinetic energy difference",
+    "A11": "Conserved four-momentum, null rays and rest P=(Mc,0)"
   },
   "equations": [
-    {"id":"F01","model":"N","status":"KNOWN","parents":["A01","A02"],"expression":"U+p**2/(2*m)","domain":"classical","check":"newton"},
-    {"id":"F02","model":"R","status":"KNOWN","parents":["A01","A03"],"expression":"sqrt(U**2+(p*c)**2)","domain":"positive branch","check":"root"},
-    {"id":"D01","model":"R","status":"CONDITIONAL","parents":["A01","A06"],"expression":"f(z)=sqrt(1+z**2)","domain":"all real z","check":"norm"},
-    {"id":"F04","model":"A","status":"COUNTEREXAMPLE","parents":["A01","A05"],"expression":"U*(1+log(cosh(a*z))/a)","domain":"a>0, z=pc/U","check":"offset"},
-    {"id":"F03","model":"L","status":"COUNTEREXAMPLE","parents":["F04","A04"],"expression":"U*(1+log(cosh(z)))","domain":"a=1","check":"log"},
-    {"id":"F05","model":"R,L,N","status":"DERIVED","parents":["F01","F02","F03","A04","A07"],"expression":"(H_L-H_R)/U=z**4/24-29*z**6/720+O(z**8)","domain":"abs(z)<<1","check":"series"}
+    {
+      "id": "F01",
+      "model": "N",
+      "status": "KNOWN",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "U+p**2/(2*m)",
+      "domain": "classical",
+      "check": "newton"
+    },
+    {
+      "id": "F02",
+      "model": "R",
+      "status": "KNOWN",
+      "parents": [
+        "A01",
+        "A03"
+      ],
+      "expression": "sqrt(U**2+(p*c)**2)",
+      "domain": "positive branch",
+      "check": "root"
+    },
+    {
+      "id": "D01",
+      "model": "R",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A06"
+      ],
+      "expression": "f(z)=sqrt(1+z**2)",
+      "domain": "all real z",
+      "check": "norm"
+    },
+    {
+      "id": "F04",
+      "model": "A",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A01",
+        "A05"
+      ],
+      "expression": "U*(1+log(cosh(a*z))/a)",
+      "domain": "a>0, z=pc/U",
+      "check": "offset"
+    },
+    {
+      "id": "F03",
+      "model": "L",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F04",
+        "A04"
+      ],
+      "expression": "U*(1+log(cosh(z)))",
+      "domain": "a=1",
+      "check": "log"
+    },
+    {
+      "id": "F05",
+      "model": "R,L,N",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "F02",
+        "F03",
+        "A04",
+        "A07"
+      ],
+      "expression": "(H_L-H_R)/U=z**4/24-29*z**6/720+O(z**8)",
+      "domain": "abs(z)<<1",
+      "check": "series"
+    },
+    {
+      "id": "D02",
+      "model": "Integrated velocities",
+      "status": "DERIVED",
+      "parents": [
+        "F02",
+        "F03",
+        "A07"
+      ],
+      "expression": "R: 1+z²/2-z⁴/8+z⁶/16, L: 1+z²/2-z⁴/12+z⁶/45, errors O(z⁸)",
+      "domain": "small z",
+      "check": "reproduction"
+    },
+    {
+      "id": "F06",
+      "model": "A",
+      "status": "UNRESOLVED",
+      "parents": [
+        "A08"
+      ],
+      "expression": "mass loss in (-infinity,m_i)",
+      "domain": "0<L<U_i",
+      "check": "R01"
+    },
+    {
+      "id": "F07",
+      "model": "B",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A08",
+        "A09"
+      ],
+      "expression": "U_j+m_j b² log cosh(p/(m_j b)) permits any positive final mass",
+      "domain": "b>0",
+      "check": "R01"
+    },
+    {
+      "id": "F08",
+      "model": "C",
+      "status": "DERIVED",
+      "parents": [
+        "A08",
+        "A10"
+      ],
+      "expression": "K_i-K_f=L(gamma-1), m_i-m_f=L/c²",
+      "domain": "abs(v)<c",
+      "check": "R01"
+    },
+    {
+      "id": "F09",
+      "model": "D",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A11"
+      ],
+      "expression": "M_i-M_f=L/c², U=Mc²",
+      "domain": "symmetric emission",
+      "check": "R01"
+    }
   ]
 }

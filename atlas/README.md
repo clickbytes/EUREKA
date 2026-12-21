@@ -1,25 +1,57 @@
 # EUREKA mathematical atlas
 
-[P001](../papers/P001/paper.pdf) · working revision 1
-
 ```mermaid
 graph TD
-    A01 --> F01
-    A02 --> F01
-    A01 --> F02
-    A03 --> F02
-    A01 --> D01
-    A06 --> D01
-    A01 --> F04
-    A05 --> F04
-    F04 --> F03
-    A04 --> F03
-    F01 --> F05
-    F02 --> F05
-    F03 --> F05
-    A04 --> F05
-    A07 --> F05
+    P001_A01 --> P001_F01
+    P001_A02 --> P001_F01
+    P001_A01 --> P001_F02
+    P001_A03 --> P001_F02
+    P001_A01 --> P001_D01
+    P001_A06 --> P001_D01
+    P001_A01 --> P001_F04
+    P001_A05 --> P001_F04
+    P001_F04 --> P001_F03
+    P001_A04 --> P001_F03
+    P001_F01 --> P001_F05
+    P001_F02 --> P001_F05
+    P001_F03 --> P001_F05
+    P001_A04 --> P001_F05
+    P001_A07 --> P001_F05
+    P001_F02 --> P001_D02
+    P001_F03 --> P001_D02
+    P001_A07 --> P001_D02
+    P001_A08 --> P001_F06
+    P001_A08 --> P001_F07
+    P001_A09 --> P001_F07
+    P001_A08 --> P001_F08
+    P001_A10 --> P001_F08
+    P001_A11 --> P001_F09
+    P016_A01 --> P016_F01
+    P016_F01 --> P016_F02
+    P016_A02 --> P016_F02
+    P016_A01 --> P016_F03
+    P016_A03 --> P016_F03
+    P017_A01 --> P017_F01
+    P017_F01 --> P017_F02
+    P017_A02 --> P017_F02
+    P016_F01 --> P017_F02
+    P017_F02 --> P017_F03
+    P017_A03 --> P017_F03
+    P017_F01 --> P017_F04
+    P016_F01 --> P017_F04
+    P017_F01 --> P017_F05
+    P017_A04 --> P017_F05
+    P018_A01 --> P018_F01
+    P016_F01 --> P018_F01
+    P018_A02 --> P018_F02
+    P018_A03 --> P018_F03
+    P001_F09 --> P018_F03
+    P018_A04 --> P018_F04
+    P016_F01 --> P018_F04
+    P001_F08 --> P018_D01
 ```
+
+## [P001](../papers/P001/paper.pdf) · revision 2
 
 - **A01** One free coordinate, p real, U and c positive, v=dH/dp, m=1/H''(0), H even and analytic near zero
 - **A02** Classical kinetic energy is exactly quadratic
@@ -28,12 +60,63 @@ graph TD
 - **A05** Logarithmic ansatz with dimensionless a>0
 - **A06** H=U*f(pc/U) for all U, f(0)=1, f''>0 and (f')^2+(f-z*f')^2=1
 - **A07** Local expansion near z=0 with z=pc/U
+- **A08** Recoil-free rest loss L, two equal pulses, low-speed inertial coefficient
+- **A09** Independent free states with speed cap b and positive curvature
+- **A10** Two balances, photon boost with c and kinetic energy difference
+- **A11** Conserved four-momentum, null rays and rest P=(Mc,0)
 
-| ID | Model | Status | Expression | Domain |
-|---|---|---|---|---|
-| F01 | N | KNOWN | `U+p**2/(2*m)` | `classical` |
-| F02 | R | KNOWN | `sqrt(U**2+(p*c)**2)` | `positive branch` |
-| D01 | R | CONDITIONAL | `f(z)=sqrt(1+z**2)` | `all real z` |
-| F04 | A | COUNTEREXAMPLE | `U*(1+log(cosh(a*z))/a)` | `a>0, z=pc/U` |
-| F03 | L | COUNTEREXAMPLE | `U*(1+log(cosh(z)))` | `a=1` |
-| F05 | R,L,N | DERIVED | `(H_L-H_R)/U=z**4/24-29*z**6/720+O(z**8)` | `abs(z)<<1` |
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | N | KNOWN | U+p**2/(2*m) | classical | newton |
+| F02 | R | KNOWN | sqrt(U**2+(p*c)**2) | positive branch | root |
+| D01 | R | CONDITIONAL | f(z)=sqrt(1+z**2) | all real z | norm |
+| F04 | A | COUNTEREXAMPLE | U*(1+log(cosh(a*z))/a) | a>0, z=pc/U | offset |
+| F03 | L | COUNTEREXAMPLE | U*(1+log(cosh(z))) | a=1 | log |
+| F05 | R,L,N | DERIVED | (H_L-H_R)/U=z**4/24-29*z**6/720+O(z**8) | abs(z)<<1 | series |
+| D02 | Integrated velocities | DERIVED | R: 1+z²/2-z⁴/8+z⁶/16, L: 1+z²/2-z⁴/12+z⁶/45, errors O(z⁸) | small z | reproduction |
+| F06 | A | UNRESOLVED | mass loss in (-infinity,m_i) | 0<L<U_i | R01 |
+| F07 | B | COUNTEREXAMPLE | U_j+m_j b² log cosh(p/(m_j b)) permits any positive final mass | b>0 | R01 |
+| F08 | C | DERIVED | K_i-K_f=L(gamma-1), m_i-m_f=L/c² | abs(v)<c | R01 |
+| F09 | D | CONDITIONAL | M_i-M_f=L/c², U=Mc² | symmetric emission | R01 |
+
+## [P016](../papers/P016/paper.pdf) · revision 1
+
+- **A01** Deterministic R,Y on common admissible histories
+- **A02** Two equal bins in [0,1]
+- **A03** Bounded real target and nonempty error set
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Factorization | DERIVED | F exists iff Y constant on every R fibre | image of R | R60 |
+| F02 | Mean square | DERIVED | r² to r²+min(r,1-r)² | 0<=r<=1 | R60 |
+| F03 | Minimax | DERIVED | midpoint risk (sup-inf)/2 | absolute error | R60 |
+
+## [P017](../papers/P017/paper.pdf) · revision 1
+
+- **A01** Flat inertial lab, ideal clock, path length and finite stops
+- **A02** 0<=u<=B<1, B>0, jumps permitted
+- **A03** Measured second moment m
+- **A04** Forward Lipschitz speed, free endpoint speeds, coordinate acceleration cap
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Clock | EQUIVALENT | tau=integral h dt=S+sum integral h ds/v | moving segments v>0 | R61 |
+| F02 | Mean | DERIVED | 1-mu(1-h(B))/B <= tau/T <= h(mu) | 0<=mu<=B | R61 |
+| F03 | Two moments | DERIVED | H((B mu-m)/(B-mu),B) <= tau/T <= H(0,m/mu) | mu²<m<B mu | R61E |
+| F04 | Occupation | DERIVED | tau/T=integral h dnu | time distribution | R61 |
+| F05 | Ramp | DERIVED | minimum tau/T=integral h(clip(d+ATy/c,0,B)) dy | 0<B<1 and feasible mean | R61E |
+
+## [P018](../papers/P018/paper.pdf) · revision 1
+
+- **A01** Stationary round trip, positive legs, instantaneous reflection
+- **A02** Work into charge plus field, outgoing flux, finite residual bound energy
+- **A03** Equilibrium receiver and retained gain Q>0
+- **A04** Static two equal cells, nonnegative uniform pressure per cell
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Synchronization | DERIVED | t_AB=(1+epsilon)T/2 | abs(epsilon)<1 | R62 |
+| F02 | Electron | CONDITIONAL | Delta K=W-R-B_f | fixed mass convention | R62 |
+| F03 | Receiver | CONDITIONAL | Delta E_p=Q(2U+Q)/(E_new+E), Delta E_v=gamma Q | U>0 | R62 |
+| F04 | Plate | DERIVED | F/A <= peak <= 2F/A | F>=0 and A>0 | R63 |
+| D01 | Historical comparison | DERIVED | loss L/c² leaves common offset free | no recoil | R01 |
