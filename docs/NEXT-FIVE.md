@@ -14,33 +14,33 @@ flowchart TD
 
 ### [P096/F04](../papers/P096/registry.json) · 0.850
 
-How do bounded moving-response errors change the sharp shared-reference threshold?
+Which correlated drift patterns collapse the R156 separation margin?
 
-Interpolate both noisy moving responses before projecting the rest band.
+Project one shared error vector through all readings.
 
 ### [P094/F05](../papers/P094/registry.json) · 0.848
 
-How tightly do three nearly equal beats bound unequal contacts with a calibrated momentum bracket?
+Can noisy beats certify that both thresholds have been crossed?
 
-Translate shell tolerances into a phase test with a known post-contact margin.
+Remove the tail certificate from R156.
 
 ### [P095/F01](../papers/P095/registry.json) · 0.846
 
-Which cell anchors identify multiple retained gaps on a composition network?
+Which noisy anchor paths give sharp gap intervals?
 
-Combine measured store work and complementary exchange differences.
+Extend cell calibration to uncertain networks.
 
 ### [P095/F04](../papers/P095/registry.json) · 0.844
 
-Can time-weighted pressure moments identify stress impulses without differentiating noisy maps?
+Which time weight minimizes worst-case pressure error?
 
-Integrate the moment identity against compact temporal weights.
+Compare clamped weights at fixed duration.
 
 ### [P095/F05](../papers/P095/registry.json) · 0.842
 
-Which measured wedge fluxes eliminate a common two-frame correction without absolute calibration?
+Can two boosts resolve a cap error with a known transformation law?
 
-Connect weighted stress records to a finite balance on paired cuts.
+Test the rank across two velocities.
 
 ## Reserve questions
 
