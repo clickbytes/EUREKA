@@ -69,3 +69,19 @@ For the continuous Dirac control of time-matters set H=bx+sqrt((pc)²+[U0+(1−b
 Hence at nonzero v reciprocity selects either pure binding b=0 or pure uncoupled shift b=1. The latter has zero inertia change under x. Measuring the incremental inertia separately resolves these endpoints: c² dm_i/dx=1−b. This is a more specific operational proposal than an inference from clock ratios alone. At rest both responses are one for every b. Finite changes at fixed v retain the same affine response, whereas fixed-p finite energy increments use the exact square-root difference.
 
 The two models in §6 and §7 expose different missing premises. The former retains the standard heating pair but changes absolute inertia. The latter varies the share of an internal increment that enters the moving dispersion. The symbols J and b have distinct dimensions and meanings.
+
+## 8. Minimal reference curve
+
+Let D(v,U)=Hv−c²p, now without scale homogeneity. At fixed velocity let K=p_U. In the reciprocal family K=−g_v=−A(U)v/g. The fixed-v heating slope is 1/g. Consequently a simultaneous momentum-transfer and energy-transfer measurement at any nonzero v yields
+
+    A(U)=−K g/v.
+
+If A(U) is independently known across the internal-state interval, then all momentum increments across U are determined. One absolute reference curve p(v,U0) determines the momentum at every state by integrating K. The energy follows from the rest anchor and Hamilton's velocity relation,
+
+    H(v,U)=U+v p(v,U)−∫₀ᵛ p(w,U) dw.
+
+An arbitrary admissible addition k(v) to p independent of U remains hidden without that curve. It shifts H by v k(v)−∫₀ᵛk(w)dw. Take k(0)=0 to respect the rest momentum. Thus one fixed-v transfer experiment, even with exact momentum differences at every U, cannot remove the J countermodel.
+
+A sharper diagnostic uses the derivative of the center discrepancy:
+    D_U|v = v g+(c²−v²) g_v = v(1+c² A(U))/g.
+If an independent transport test gives D=0 for one full reference curve and calibrated heating/momentum responses yield A=−1/c² throughout, integration gives D=0 for all states. Conversely D identically zero forces A=−1/c² and then H_p=c²p/H, yielding H²=U²+c²p² from the rest anchor. This identifies the specific missing observation and explains why an incremental measurement alone cannot fix an absolute inertia offset.
