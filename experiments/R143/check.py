@@ -15,3 +15,8 @@ assert s.simplify(D.subs(x,t*x)-D.subs(k,k*t))==0
 f=1+s.log(s.cosh(x))
 assert s.series(f.diff(x)**2+(f-x*f.diff(x))**2-1,x,0,6).removeO()==x**4/12
 print('PASS norm, tangencies, shape elasticity, simultaneous norms, time recovery, gain alias and non-root')
+ratio=R(b)/R(d)
+assert s.factor((b-ratio*d)/(ratio*(1-d)-(1-b))-g)==0
+assert s.simplify(h(x).diff(x,2)-1/h(x)**3)==0
+assert s.factor((1-(1-b))+(1-b)*((D-b)/(1-b))-D)==0
+print('PASS time-free inverse, curvature jump and calibrated rate map')

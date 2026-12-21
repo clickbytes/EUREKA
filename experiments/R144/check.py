@@ -27,3 +27,11 @@ r,G,m,dm,p=s.symbols('r G m dm p',positive=True)
 assert s.expand(4*s.pi*(3*r*r*p-r**3*G*m*dm/(4*s.pi*r**4))+G*m*dm/r-12*s.pi*r*r*p)==0
 assert 1+s.Rational(1,3)==s.Rational(4,3)
 print('PASS local energy and all momentum components, stress trace, opposite shear, shell boundary and radiation')
+beta,W,L,T=s.symbols('beta W L T',real=True)
+gamma=1/s.sqrt(1-beta**2)
+boost=s.Matrix([[gamma,gamma*beta,0],[gamma*beta,gamma,0],[0,0,1]])
+rest=s.Matrix([[W,0,0],[0,L,T],[0,T,0]])
+lab=boost*rest*boost.T/gamma
+assert (lab[0,:]-s.Matrix([[gamma*(W+beta**2*L),gamma*beta*(W+L),beta*T]])).applyfunc(s.simplify)==s.zeros(1,3)
+assert s.simplify(lab[0,1].subs(L,W/3)-4*gamma*beta*W/3)==0
+print('PASS longitudinal and transverse boosted stress and isotropic factor')

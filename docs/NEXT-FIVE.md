@@ -6,9 +6,9 @@ Generated from [research priorities](research-priorities.json). Scores schedule 
 flowchart TD
     P093_F03["P093/F03"] --> review["Independent review"]
     P093_F05["P093/F05"] --> review["Independent review"]
-    P082_F02["P082/F02"] --> review["Independent review"]
     P086_F05["P086/F05"] --> review["Independent review"]
-    P088_F04["P088/F04"] --> review["Independent review"]
+    P088_F05["P088/F05"] --> review["Independent review"]
+    P093_F02["P093/F02"] --> review["Independent review"]
     review --> next[Select next five]
 ~~~
 
@@ -24,25 +24,11 @@ Which nonunit slopes survive an explicit source, wall and recoil law in two fram
 
 Test covariance of the whole apparatus using the radiation boundary.
 
-### [P082/F02](../papers/P082/registry.json) · 0.848
-
-Which repeated references cancel linear detector drift?
-
-A drift can imitate a shape change.
-
 ### [P086/F05](../papers/P086/registry.json) · 0.848
 
 Can a measured surface traction and a changing pressure moment determine the missing wall contribution?
 
 Extend R144 to time-dependent moment balances.
-
-### [P088/F04](../papers/P088/registry.json) · 0.847
-
-What mixture energies survive a curvature bound with pure references fixed?
-
-Turn a nonunique lift into sharp bounds.
-
-## Reserve questions
 
 ### [P088/F05](../papers/P088/registry.json) · 0.847
 
@@ -50,17 +36,31 @@ Which exchange potentials determine an energy change under several independent c
 
 Link the reaction rank criterion to a measured separation path.
 
-### [P091/F03](../papers/P091/registry.json) · 0.846
-
-Which premise cuts survive adding an independent calibration route?
-
-Check graph dependence explicitly.
-
 ### [P093/F02](../papers/P093/registry.json) · 0.846
 
 What exact slope set survives a common nonlinear energy calibration across both traces?
 
 Common scaling cancels, nonlinear calibration need not.
+
+## Reserve questions
+
+### [P082/F02](../papers/P082/registry.json) · 0.838
+
+Which repeated references cancel linear detector drift?
+
+A drift can imitate a shape change.
+
+### [P088/F04](../papers/P088/registry.json) · 0.838
+
+What mixture energies survive a curvature bound with pure references fixed?
+
+Turn a nonunique lift into sharp bounds.
+
+### [P091/F03](../papers/P091/registry.json) · 0.838
+
+Which premise cuts survive adding an independent calibration route?
+
+Check graph dependence explicitly.
 
 ### [P073/F04](../papers/P073/registry.json) · 0.830
 

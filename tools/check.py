@@ -137,6 +137,11 @@ for name, folder in scripts.items():
         script = ROOT / "experiments" / folder / "check.py"
         subprocess.run([sys.executable, script], check=True, stdout=subprocess.DEVNULL)
         print("PASS", name)
+if analytical:
+    # These studies have proofs and tests but no separate paper registry.
+    for study in ("R142", "R143", "R144"):
+        subprocess.run([sys.executable, ROOT/"experiments"/study/"check.py"], check=True, cwd=ROOT)
+        print("PASS", study)
 path = ROOT / "atlas/README.md"
 if "--write" in sys.argv:
     path.write_text(atlas, encoding="utf-8")
