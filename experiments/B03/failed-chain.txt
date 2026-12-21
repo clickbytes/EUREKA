@@ -1,0 +1,33 @@
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/B03/chain.py", line 83, in <module>
+    print(json.dumps(controls(sys.argv[1:])))
+                     ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/B03/chain.py", line 78, in controls
+    return [task(int(i)) for i in selected]
+            ^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/B03/chain.py", line 63, in task
+    equal((phase/Q).subs(k,1-b),b+(1-b)/G)
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/B03/chain.py", line 34, in equal
+    raise ValueError((left, right))
+ValueError: ((-Q*w**2*(1 - b)/sqrt(w**2 + 1) - Q*(1 - b) + Q - sqrt(M**2*w**2 + M**2) + sqrt(w**2*(M + Q*(1 - b))**2 + (M + Q*(1 - b))**2))/Q, b + (1 - b)/sqrt(w**2 + 1))
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/B03/chain.py", line 88, in <module>
+    paired('five_energy_controls',lambda:[compute(i)[0] for i in ids],lambda:compute(*ids))
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/B03/benchmark.py", line 37, in paired
+    outputs[j] = calls[j]()
+                 ^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/B03/chain.py", line 88, in <lambda>
+    paired('five_energy_controls',lambda:[compute(i)[0] for i in ids],lambda:compute(*ids))
+                                          ^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/B03/chain.py", line 86, in compute
+    return json.loads(run(__file__, *indices))
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/B03/benchmark.py", line 17, in run
+    return subprocess.check_output([sys.executable, *args], cwd=ROOT, timeout=180)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/ppotepa/git/labs/physics/EUREKA/.venv/bin/python', '/home/ppotepa/git/labs/physics/EUREKA/experiments/B03/chain.py', '5']' returned non-zero exit status 1.
