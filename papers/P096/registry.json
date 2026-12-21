@@ -1,0 +1,73 @@
+{
+  "paper": "P096",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "P094 paired shell and affine response, one lab. Positive gains. Work independent of inertia. t<1/4 per J.",
+    "A02": "Work labels (1,4,1,2) J with independent errors ≤w clipped to (0,4], dial squares (5,32,8,18), exact moving responses (1,0,1,0).",
+    "A03": "One rest reading with a shared closed error band in its native units."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Positive cubic roots",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "P094/F03"
+      ],
+      "expression": "P_ab=(1−at)(1−bt)[k/b−j/a−(k−j)t]/(b−a)=P_cd=1/C",
+      "domain": "Ordered pairs. √(k/j)<u=Z_b/Z_a<k/j. Use each pair’s own dial squares.",
+      "check": "R151"
+    },
+    {
+      "id": "F02",
+      "model": "Rest interpolation",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "P094/F02"
+      ],
+      "expression": "R=u[1+2(y−u)/(u²−y)]/(u−1), y=k/j",
+      "domain": "Nominal state 1 gives 2 and 535/372. Common gain in (1/4,1] preserves both.",
+      "check": "R151"
+    },
+    {
+      "id": "F03",
+      "model": "First fold",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01"
+      ],
+      "expression": "min_t F(D,t)=0 at w*≈0.00101534918 J",
+      "domain": "F=P_ab−P_cd, D=(1+w,4−w,1−w,2+w), −.02≤t≤.09 inverse J.",
+      "check": "R151"
+    },
+    {
+      "id": "F04",
+      "model": "Sharp separation",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "F02",
+        "F03"
+      ],
+      "expression": "2ε<R₁(D,t₋)−R₁(D,t₊)",
+      "domain": "0≤w<w*. Both fits may choose different latent works. Equality admits the midpoint.",
+      "check": "R151"
+    },
+    {
+      "id": "F05",
+      "model": "Transfer",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "P094/F04"
+      ],
+      "expression": "λ=(m₂−m₁)(1−tQ′)/Q′ or (m₂−m₁)/(rQ)",
+      "domain": "Net displayed gap 0<Q′≤4 J or true Q>0. Free r>0.",
+      "check": "R151"
+    }
+  ]
+}

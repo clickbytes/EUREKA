@@ -33,7 +33,8 @@ for X,value in [(s.Rational(5,3),s.Rational(13,15)),(s.S(3),s.Rational(4,5)),(s.
     assert zero((level(4,s.Rational(4,3),X)-level(2,s.Rational(3,4),X))/2-value)
     A=s.sqrt(56)/13
     assert zero(level(2,A,X)-level(1,A,X)-s.Rational(13,15))
-    assert zero(level(2,3,X)-level(2,4,X))
+    # Independent all-root witness for these finite settings.
+    assert X<2*3 and zero(level(2,3,X)-level(2,4,X))
 assert zero(s.diff(q/h(q),q)-1/h(q)**3)
 assert zero((q/M2-a1).subs(q,M2*a1))
 # Variable contact chain rule and the smooth equal-endpoint bump example.
@@ -52,4 +53,4 @@ assert zero(s.diff(abump, U).subs(U, U2))
 assert zero((1-eta+eta*groot(q)).subs(eta, 0)-1)
 root_B = 1-eta + (M2*h(q/M2)-M1*h(q/M1))/delta
 assert zero(s.diff(root_B,q) - (q/M2/h(q/M2)-q/M1/h(q/M1))/delta)
-print('PASS R152 exact secant, derivative, supplied values, finite-reading obstruction, variable-contact response and boundaries')
+print('PASS R152 exact secant, derivative, supplied values, finite all-root example, variable-contact response and boundaries')

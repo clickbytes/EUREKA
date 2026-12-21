@@ -1009,6 +1009,17 @@ graph TD
     P095_A05 --> P095_F04
     P095_A01 --> P095_F05
     P095_A02 --> P095_F05
+    P096_A01 --> P096_F01
+    P096_A02 --> P096_F01
+    P094_F03 --> P096_F01
+    P096_F01 --> P096_F02
+    P094_F02 --> P096_F02
+    P096_F01 --> P096_F03
+    P096_A03 --> P096_F04
+    P096_F02 --> P096_F04
+    P096_F03 --> P096_F04
+    P096_F01 --> P096_F05
+    P094_F04 --> P096_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2192,3 +2203,17 @@ graph TD
 | F03 | Composite-reaction kernel and anchor | COUNTEREXAMPLE | nu=[[-1,1,0],[-1,-1,1]]; ker(nu)=span{(1,1,2)}; U=M+s(1,1,2); anchor U_A fixes s | Three-state reaction offsets in J; M=(3,2,4) J and s=1 J are positive witness values; anchor is independent input | R147 |
 | F04 | Maxwell directional stress witness | COUNTEREXAMPLE | initial integral Pi_z dV=epsilon_0 A diag(0,0,1); initial integral Pi_x dV=epsilon_0 A diag(1,0,0), A>0 | Initial integrated stress in J. Equal mean scalar pressure and wall traction until first possible arrival. Distinct directional time integrals for short positive times. | R149 |
 | F05 | Conditional boost residual | DERIVED | Total change under boost = J+q_e(d−Bd). Unknown defect J can cancel the shift. | Energy-momentum coordinates (E,cp) in J; q_e in J; nonzero boost; J is the unmodeled complement defect | R147 |
+
+## [P096](../papers/P096/paper.pdf) · revision 1
+
+- **A01** P094 paired shell and affine response, one lab. Positive gains. Work independent of inertia. t<1/4 per J.
+- **A02** Work labels (1,4,1,2) J with independent errors ≤w clipped to (0,4], dial squares (5,32,8,18), exact moving responses (1,0,1,0).
+- **A03** One rest reading with a shared closed error band in its native units.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Positive cubic roots | CONDITIONAL | P_ab=(1−at)(1−bt)[k/b−j/a−(k−j)t]/(b−a)=P_cd=1/C | Ordered pairs. √(k/j)<u=Z_b/Z_a<k/j. Use each pair’s own dial squares. | R151 |
+| F02 | Rest interpolation | CONDITIONAL | R=u[1+2(y−u)/(u²−y)]/(u−1), y=k/j | Nominal state 1 gives 2 and 535/372. Common gain in (1/4,1] preserves both. | R151 |
+| F03 | First fold | CONDITIONAL | min_t F(D,t)=0 at w*≈0.00101534918 J | F=P_ab−P_cd, D=(1+w,4−w,1−w,2+w), −.02≤t≤.09 inverse J. | R151 |
+| F04 | Sharp separation | CONDITIONAL | 2ε<R₁(D,t₋)−R₁(D,t₊) | 0≤w<w*. Both fits may choose different latent works. Equality admits the midpoint. | R151 |
+| F05 | Transfer | CONDITIONAL | λ=(m₂−m₁)(1−tQ′)/Q′ or (m₂−m₁)/(rQ) | Net displayed gap 0<Q′≤4 J or true Q>0. Free r>0. | R151 |
