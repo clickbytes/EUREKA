@@ -4,7 +4,7 @@ Generated from [research priorities](research-priorities.json). Scores schedule 
 
 ~~~mermaid
 flowchart TD
-    P094_F02["P094/F02"] --> review["Independent review"]
+    P096_F04["P096/F04"] --> review["Independent review"]
     P094_F05["P094/F05"] --> review["Independent review"]
     P095_F01["P095/F01"] --> review["Independent review"]
     P095_F04["P095/F04"] --> review["Independent review"]
@@ -12,35 +12,35 @@ flowchart TD
     review --> next[Select next five]
 ~~~
 
-### [P094/F02](../papers/P094/registry.json) · 0.850
+### [P096/F04](../papers/P096/registry.json) · 0.850
 
-What sharp tolerance on a shared rest reference preserves separation of two admissible calibrations?
+How do bounded moving-response errors change the sharp shared-reference threshold?
 
-The exact alias predicts distinct rest readings.
+Interpolate both noisy moving responses before projecting the rest band.
 
 ### [P094/F05](../papers/P094/registry.json) · 0.848
 
-Can a coherent finite-gap phase reject a contact that changes with internal energy?
+How tightly do three nearly equal beats bound unequal contacts with a calibrated momentum bracket?
 
-Compare the moving calorimeter derivative with a finite two-level phase.
+Translate shell tolerances into a phase test with a known post-contact margin.
 
 ### [P095/F01](../papers/P095/registry.json) · 0.846
 
-Which complementary-reservoir swaps separate a conservative reference bias from true mixing energy?
+Which cell anchors identify multiple retained gaps on a composition network?
 
-Compare complementary charge paths with fixed target endpoints.
+Combine measured store work and complementary exchange differences.
 
 ### [P095/F04](../papers/P095/registry.json) · 0.844
 
-Can pointwise scalar pressure and boundary traction still hide directional Maxwell stress?
+Can time-weighted pressure moments identify stress impulses without differentiating noisy maps?
 
-Replace spatial averaging with resolved scalar data on the identical slab.
+Integrate the moment identity against compact temporal weights.
 
 ### [P095/F05](../papers/P095/registry.json) · 0.842
 
-Can measured side fluxes bound a complementary boost defect tightly enough to reject an offset?
+Which measured wedge fluxes eliminate a common two-frame correction without absolute calibration?
 
-Combine finite-slab momentum balance and the reaction kernel.
+Connect weighted stress records to a finite balance on paired cuts.
 
 ## Reserve questions
 
