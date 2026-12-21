@@ -1,0 +1,98 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P020 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Endpoint constraints, peak energy and pressure sensors}
+\heading{01 \quad Distance and clock with unequal endpoint speeds}
+Extend P019's forward flat ideal-clock model. Write $w=\gamma v$,
+$v(w)=w/\sqrt{1+w^2/c^2}$ and $h(w)=\sqrt{1-v(w)^2/c^2}$.
+For fixed $w(0)=w_0,w(T)=w_1$, $0\le w\le C$, $|\dot w|\le a$,
+$a,T>0$, define
+\[
+ l(t)=\max(0,w_0-at,w_1-a(T-t)),\quad
+ u(t)=\min(C,w_0+at,w_1+a(T-t)).
+\]
+The endpoints are compatible iff $w_0,w_1\in[0,C]$ and
+$|w_1-w_0|\le aT$. Then every admissible profile lies between
+$l$ and $u$, which themselves meet the constraints. Monotonicity
+of $v$ gives the exact distance range $[\int v(l)dt,\int v(u)dt]$.
+Convex interpolation of the envelopes fills it. At either extreme
+the corresponding envelope is unique.
+For a prescribed feasible $D$, clip a threshold $s\ge0$ between
+$l,u$ to obtain $w_s=\min(u,\max(l,s))$.
+Continuity and monotonicity of $\int v(w_s)dt$ give a solution
+with distance $D$. The strictly concave function
+$\phi(v)=\sqrt{1-v^2/c^2}$ minus $\phi'(v(s))v$ is maximized
+pointwise by this clipped speed. Integrating cancels the equal
+distance term, proving that $w_s$ maximizes elapsed proper time.
+
+\heading{02 \quad Peak mechanical energy}
+Return to rest endpoints. Let $K=\min(C,aT/2)$ and define
+$A(W)=2c^2(\sqrt{1+W^2/c^2}-1)/a$ and
+$B(W)=A(W)+(T-2W/a)v(W)$.
+Every peak $W$ requires $0\le W\le K$ and $A(W)\le D\le B(W)$
+by the two-ramp occupation argument in P019. Conversely, use
+maximal-slope ramps, peak dwell $(D-A(W))/v(W)$ and remaining
+rest. Since $A$ and $B$ increase, the exact peak interval is
+$[B^{-1}(D),\min(K,A^{-1}(D))]$. Interpret zero distance as rest.
+For fixed inertial mass $m>0$ the standard positive-root
+dispersion gives
+$E_k(W)=mc^2(\sqrt{1+W^2/c^2}-1)$, strictly increasing for $W>0$.
+Its image is the exact peak kinetic-energy range in joules.
+The signed net mechanical work is zero at rest endpoints.
+Cumulative positive work is a separate history-dependent observable.
+
+\newpage
+\banner{PRESSURE RECONSTRUCTION}
+\heading{03 \quad One point and total normal force}
+On a stationary width-uniform strip of length $L$ and width $b$,
+assume nonnegative $G$-Lipschitz pressure $p$ with free endpoints.
+Measure $S=F/b=\int p\,dx$ and $p(s)=q\ge0$. For a candidate
+peak $P\ge q$, choose a possible peak location $y$ satisfying
+$P-q\le G|y-s|$. The least and greatest fields with this peak are
+\[
+ e_y(x)=\max(0,q-G|x-s|,P-G|x-y|),\quad
+ u_P(x)=\min(P,q+G|x-s|).
+\]
+Both meet the sensor and candidate peak, and bound every such field.
+The exact possible area interval is $[\min_y\int e_y,\int u_P]$,
+where the location set is compact and nonempty. Convex interpolation
+between the minimizing lower field and the upper field attains every
+area between them. The set of admissible fields at the measured $S$
+is convex and compact in the uniform norm by the Arzela--Ascoli theorem.
+The continuous peak map therefore has a closed interval as its image.
+An exact example is $L=b=1$, $s=q=0$, $G=1$, $S=1/8$ in SI units.
+For $0\le P\le1$ the minimum and maximum possible integrals are
+$P^2/2$ and $P-P^2/2$. Consequently $M\in[1-\sqrt3/2,1/2]$ Pa.
+
+\heading{04 \quad Rectangle with two-dimensional pressure}
+Remove width uniformity on $[0,L]\times[0,b]$. With Euclidean
+Lipschitz constant $G>0$ a peak $M$ at $y$ forces
+$p(x)\ge (M-G|x-y|)_+$. The integral of the cone is minimized at a
+corner. Indeed, layer cake reduces it to the areas of intersections
+with disks. In each row the intersection length of a centered
+interval with $[0,L]$ is minimized at a boundary center. Applying
+the same argument to vertical slices gives the corner.
+Thus the least force compatible with $M$ is
+\[
+ J(M)=\int_0^L\int_0^b (M-G\sqrt{x^2+y^2})_+\,dy\,dx.
+\]
+The corner field attains equality. $J$ is continuous, strictly
+increasing for positive $M$ and unbounded. It can be inverted to
+bound peak pressure. When $M/G\le\min(L,b)$, the support is a
+quarter disk and $J(M)=\pi M^3/(12G^2)$. The mean is attainable
+by the uniform pressure. Interpolating the two profiles fills the
+peak interval; the peak map is continuous. For $G=0$, pressure
+is uniformly $F/(Lb)$.
+
+\heading{References and verification}
+{\small\raggedright P019@1/F01--F05, P001@2/F02, P016@1/F01.
+R67 frozen plan \texttt{7c6c09a}. Source review and exact/50-digit
+controls in R67/motion.md, energy.md, pressure.md and results.txt.
+Quadrature for motion splits at affine cone crossings. The quarter
+disk was verified with polar and sliced integral routes.
+Heinonen, Lectures on Lipschitz Analysis (search excerpt).
+Scientific priority remains open. See R67 for limitations.\par}
+\finalpage
+\end{document}

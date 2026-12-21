@@ -1,0 +1,76 @@
+{
+  "paper": "P020",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Flat forward rectilinear motion, fixed endpoint w values, proper acceleration bound and speed cap",
+    "A02": "Standard relativistic energy at fixed inertial mass and rest endpoints",
+    "A03": "Strip pressure nonnegative and Lipschitz, exact point sensor and force",
+    "A04": "Rectangle nonnegative Euclidean Lipschitz pressure, free boundary"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Unequal endpoints",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P019/F02"
+      ],
+      "expression": "D in [integral v(l), integral v(u)]",
+      "domain": "compatible endpoints",
+      "check": "R67"
+    },
+    {
+      "id": "F02",
+      "model": "Maximum clock",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "P019/F03"
+      ],
+      "expression": "tau_max=integral h(clip(s,l,u)) dt",
+      "domain": "threshold chosen for D",
+      "check": "R67"
+    },
+    {
+      "id": "F03",
+      "model": "Peak energy",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "P019/F02",
+        "P019/F04",
+        "P001/F02"
+      ],
+      "expression": "W in [B^-1(D),min(K,A^-1(D))]; K_peak=m c²(sqrt(1+W²/c²)-1)",
+      "domain": "rest endpoints and feasible D",
+      "check": "R67"
+    },
+    {
+      "id": "F04",
+      "model": "Sensor pressure",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "P019/F05",
+        "P016/F01"
+      ],
+      "expression": "min_y integral e_y <= S <= integral u_P",
+      "domain": "reachable peak location y and sensor q",
+      "check": "R67"
+    },
+    {
+      "id": "F05",
+      "model": "Rectangular pressure",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "P019/F05"
+      ],
+      "expression": "M_max=J^-1(F), quarter disk (12 G² F/pi)^(1/3)",
+      "domain": "G>0, quarter disk support <= min sides",
+      "check": "R67"
+    }
+  ]
+}

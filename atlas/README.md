@@ -62,6 +62,19 @@ graph TD
     P019_A02 --> P019_F05
     P018_F04 --> P019_F05
     P016_F01 --> P019_F05
+    P020_A01 --> P020_F01
+    P019_F02 --> P020_F01
+    P020_F01 --> P020_F02
+    P019_F03 --> P020_F02
+    P020_A02 --> P020_F03
+    P019_F02 --> P020_F03
+    P019_F04 --> P020_F03
+    P001_F02 --> P020_F03
+    P020_A03 --> P020_F04
+    P019_F05 --> P020_F04
+    P016_F01 --> P020_F04
+    P020_A04 --> P020_F05
+    P019_F05 --> P020_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -146,3 +159,18 @@ graph TD
 | F03 | Maximum proper time | DERIVED | tau_max=H(W)+(T-2W/a)h(W) | threshold W solves distance | R66 |
 | F04 | Minimum proper time | DERIVED | tau_min=H(P)+q h(P)+T-2P/a-q | P=min(K,A^-1(D)); q=(D-A(P))/v(P); D=0 separately | R66 |
 | F05 | Peak pressure | DERIVED | S/L <= peak <= sqrt(2GS) for S<=GL²/2; else S/L+GL/2 | G>0; G=0 uniform; free endpoints | R66 |
+
+## [P020](../papers/P020/paper.pdf) · revision 1
+
+- **A01** Flat forward rectilinear motion, fixed endpoint w values, proper acceleration bound and speed cap
+- **A02** Standard relativistic energy at fixed inertial mass and rest endpoints
+- **A03** Strip pressure nonnegative and Lipschitz, exact point sensor and force
+- **A04** Rectangle nonnegative Euclidean Lipschitz pressure, free boundary
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Unequal endpoints | DERIVED | D in [integral v(l), integral v(u)] | compatible endpoints | R67 |
+| F02 | Maximum clock | DERIVED | tau_max=integral h(clip(s,l,u)) dt | threshold chosen for D | R67 |
+| F03 | Peak energy | DERIVED | W in [B^-1(D),min(K,A^-1(D))]; K_peak=m c²(sqrt(1+W²/c²)-1) | rest endpoints and feasible D | R67 |
+| F04 | Sensor pressure | DERIVED | min_y integral e_y <= S <= integral u_P | reachable peak location y and sensor q | R67 |
+| F05 | Rectangular pressure | DERIVED | M_max=J^-1(F), quarter disk (12 G² F/pi)^(1/3) | G>0, quarter disk support <= min sides | R67 |

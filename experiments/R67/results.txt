@@ -1,0 +1,11 @@
+PASS endpoint envelopes, range and threshold controls
+PASS endpoint-omission, rest and invalid-input controls
+Dmin = 0.04901821300314404499770189353076238652349
+Dmax = 0.3922929101435965453818691577938284406939
+Dtarget = 0.2206555615733702951897855256622954136087 threshold = 0.233101612073224755003338775833
+Dcheck = 0.2206555615733702951897857548796247317789 tau = 0.9749518678806902773735287313456364750326
+PASS 50-digit endpoint roots and three explicit peak witnesses
+PASS W interval= 0.23182324357785 0.66332495807108 K interval= 0.079558108944625 0.6
+PASS infeasible-distance and degenerate-rest controls; low-speed expansion
+normalized tolerance=1e-8; witness residuals <1e-45
+PASS R67/T04 envelopes, attained peak endpoint example; T05 50-digit cone quadrature and small-support inverse
