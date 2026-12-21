@@ -33,7 +33,8 @@ def main():
         bad['equations'][energy].update(change)
         reject(a.validate,bad)
     assert a.describe(d,'P001/F09')['mode']=='display only'
-    assert a.report(d,'c')==(ROOT/'atlas/parameter-c.md').read_text()
+    for key in ('c','G','hbar','alpha','k_B'):
+        assert a.report(d,key)==(ROOT/f'atlas/parameter-{key}.md').read_text()
     assert len(a.routes(d,'c'))==7
     assert a.routes(d,'c')==a.routes(d,'c')
     reject(a.routes,d,'__import__("os")')

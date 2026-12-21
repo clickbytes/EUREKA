@@ -77,6 +77,18 @@ def clock():
 
 
 def report(registry,parameter):
+    notes = read("formulas/constant-routes.json")
+    if parameter not in notes:
+        return monomial_report(registry, parameter)
+    title, discussion = notes[parameter]
+    header = (monomial_report(registry, parameter) if parameter in registry["variables"]
+              else f"# Parameter atlas · {parameter}\n")
+    links = " · ".join(f"[{k}](parameter-{k}.md)" for k in notes)
+    return (header + f"\n## {title}\n\n{discussion}\n\n{links}\n\n"
+            "[Sources and scope](../FINDINGS/session-07-sources.md)\n")
+
+
+def monomial_report(registry,parameter):
     rows = registry['equations']
     if parameter not in registry['variables']:
         raise ValueError('unknown parameter')
