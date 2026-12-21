@@ -86,3 +86,12 @@ Publish supported relations and explicit obstructions in P017 and P018
 revisions, or a separately numbered manuscript if warranted. Update the
 atlas, findings, source log, equation sheets, PDF, verification and
 handoff. Select five next targets from the resulting graph.
+
+## Freeze and coordination · 2026-12-21
+
+This amendment freezes T01–T05 as specified above before execution.
+The coordination window is 09:36–10:36 UTC. Three Luna high agents
+will independently derive T01–T03, T04, and T05 in separate files.
+The coordinator reviews their proofs, runs controls, integrates
+publication artifacts and dynamically freezes the next five targets.
+All work is local. No remote publication.
