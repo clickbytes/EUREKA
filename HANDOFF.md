@@ -302,3 +302,9 @@ PASS gitlinks
 </details>
 
 Next action — freeze a separate finite-scan protocol for E-036–038. Can equal-flux, equal-stress beams defeat angular band estimation under bounded noise? R101 remains proposed.
+
+## B01 · Persistent formula workflow
+
+Engineering only. No scientific IDs changed. Use [the batch guide](docs/BATCHES.md), [five-start board](docs/FORMULA-BOARD.md) and [B01 log with commands, versions and disputed review](experiments/B01/RUN-001.md). Plan 50f79ee, amendment c6dffe1. The source pins are embedded in the pilot export. Local queue data lives in .eureka, and committed exports carry review history. Registry search, dependency impact, manual agents and executable dispatch cover the atlas. Automatic symbolic execution currently covers P001/F02 only. All 49 existing groups and the focused queue checks passed.
+
+Next action — freeze a mixed five-operation protocol for small workers with independent review and a serial baseline. Measure time through adjudication. Keep the finite-scan question and R101 open. The 10× research-throughput target is unverified.

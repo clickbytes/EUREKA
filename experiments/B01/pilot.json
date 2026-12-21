@@ -1,0 +1,299 @@
+{
+  "batch": "pilot",
+  "inputs": {
+    "expand": true,
+    "nodes": {
+      "P001/A01": {
+        "premise": "One free coordinate, p real, U and c positive, v=dH/dp, m=1/H''(0), H even and analytic near zero"
+      },
+      "P001/A03": {
+        "premise": "Positive energy and H^2-(pc)^2=U^2"
+      },
+      "P001/F02": {
+        "check": "root",
+        "domain": "positive branch",
+        "expression": "sqrt(U**2+(p*c)**2)",
+        "id": "F02",
+        "model": "R",
+        "parents": [
+          "P001/A01",
+          "P001/A03"
+        ],
+        "revision": 2,
+        "status": "KNOWN"
+      }
+    },
+    "operations": {
+      "break": "Construct two admissible witnesses or prove why they cannot exist.",
+      "differentiate": "Derive a sensitivity. Specify fixed variables and singular points.",
+      "integrate": "Recover a history integral. Identify boundary terms and lost data.",
+      "invert": "Recover the input. Specify branches, uniqueness and conditioning.",
+      "substitute": "Compare a second law. Match units, scope and premises before substitution."
+    },
+    "pins": {
+      "ASAP": "fb888a556e69a1855760a2a24c5664bac6628328",
+      "AVED": "d0c3abf0d28dc68f0f5ee1108fb281f089aaf7ba",
+      "DFID": "77cd3e758222e66d3e1054685f5a5da842d38fd9",
+      "MATTER": "bd4b4f2ed3e8a3b8c352ec05f1108e9a30c46323",
+      "SEED": "04680c8c23ed664c83dd51f4ec4219f6e90e0322",
+      "SEED-G": "82e26171e497316cfe1476108a5b18db5456cf46",
+      "SIRA": "c3aba9c3d5674c2bb3574b4199a6ba1ce8501b3f",
+      "SPECIAL-THEORY-OF-OBJECTIVITY": "27f8d868ed16cc121bd908dd641cb5859611d6a4",
+      "mass-confusion": "81f9c6d0a154d31adfbe349c9c9fe3fd56e9613f",
+      "objectivity": "fa10bc3c638e98bb2607ba72ccc7e8e1f99a477d",
+      "research-boilerplate": "a657f62f5a3dab6330f0fcdb10c5bbfc7311594f",
+      "time-matters": "4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1"
+    },
+    "plan": "experiments/B01/PLAN.md",
+    "plan_sha": "50f79eee204845c38e48c5b8691ce5a99859ea1f",
+    "seeds": [
+      "P001/F02"
+    ],
+    "source": "50f79eee204845c38e48c5b8691ce5a99859ea1f"
+  },
+  "jobs": [
+    {
+      "id": 1,
+      "batch": "pilot",
+      "formula": "P001/F02",
+      "operation": "invert",
+      "state": "candidate",
+      "worker": "sympy",
+      "expires": null,
+      "history": [
+        {
+          "seq": 1,
+          "job": 1,
+          "at": 1797854090.2323596,
+          "actor": "sympy",
+          "action": "claimed",
+          "payload": {
+            "seconds": 300
+          }
+        },
+        {
+          "seq": 6,
+          "job": 1,
+          "at": 1797854090.3525653,
+          "actor": "sympy",
+          "action": "review",
+          "payload": {
+            "limits": "The inverse requires real |beta|<1; z and beta are dimensionless and the branch is monotone.",
+            "result": "For the positive-energy root, beta = z/sqrt(1+z^2), so z = beta/sqrt(1-beta^2).",
+            "verification": "Exact substitution gives the squared identity (z/sqrt(1+z^2))^2=beta^2; odd monotonicity fixes the matching sign on each branch."
+          }
+        },
+        {
+          "seq": 11,
+          "job": 1,
+          "at": 1797854113.2618868,
+          "actor": "luna-board",
+          "action": "candidate",
+          "payload": "For positive U and real z=pc/U, beta=(1/U)dH/dp=z/sqrt(1+z^2). Solving beta^2=z^2/(1+z^2) gives z^2=beta^2/(1-beta^2); oddness fixes sign, with |beta|<1."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "batch": "pilot",
+      "formula": "P001/F02",
+      "operation": "differentiate",
+      "state": "candidate",
+      "worker": "sympy",
+      "expires": null,
+      "history": [
+        {
+          "seq": 2,
+          "job": 2,
+          "at": 1797854090.2450328,
+          "actor": "sympy",
+          "action": "claimed",
+          "payload": {
+            "seconds": 300
+          }
+        },
+        {
+          "seq": 7,
+          "job": 2,
+          "at": 1797854090.3611712,
+          "actor": "sympy",
+          "action": "review",
+          "payload": {
+            "limits": "This is the dimensionless derivative with respect to z; it is odd, vanishes at z=0, and tends to ±1 as z tends to ±infinity.",
+            "result": "d(sqrt(1+z^2))/dz = z/sqrt(1+z^2).",
+            "verification": "SymPy simplifies the derivative residual to exactly zero."
+          }
+        },
+        {
+          "seq": 12,
+          "job": 2,
+          "at": 1797854117.804408,
+          "actor": "luna-board",
+          "action": "candidate",
+          "payload": "Differentiating sqrt(1+z^2) gives z/sqrt(1+z^2) for real z. It is odd, zero at zero, and tends to ±1 at the two infinite limits, consistent with the stated dimensionless variable."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "batch": "pilot",
+      "formula": "P001/F02",
+      "operation": "integrate",
+      "state": "candidate",
+      "worker": "sympy",
+      "expires": null,
+      "history": [
+        {
+          "seq": 3,
+          "job": 3,
+          "at": 1797854090.2506661,
+          "actor": "sympy",
+          "action": "claimed",
+          "payload": {
+            "seconds": 300
+          }
+        },
+        {
+          "seq": 8,
+          "job": 3,
+          "at": 1797854090.3688564,
+          "actor": "sympy",
+          "action": "review",
+          "payload": {
+            "limits": "The integration variable is dimensionless; this identity fixes the additive constant by the lower limit 0.",
+            "result": "The anchored integral from 0 to z of t/sqrt(1+t^2) dt is sqrt(1+z^2)-1.",
+            "verification": "Differentiating the primitive recovers the integrand, and the anchored endpoint residual is exactly zero."
+          }
+        },
+        {
+          "seq": 13,
+          "job": 3,
+          "at": 1797854121.1466053,
+          "actor": "luna-board",
+          "action": "candidate",
+          "payload": "The antiderivative of t/sqrt(1+t^2) is sqrt(1+t^2); evaluating from 0 to z gives sqrt(1+z^2)-1. Differentiation recovers the integrand and the lower endpoint sets the additive constant."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "batch": "pilot",
+      "formula": "P001/F02",
+      "operation": "substitute",
+      "state": "candidate",
+      "worker": "sympy",
+      "expires": null,
+      "history": [
+        {
+          "seq": 4,
+          "job": 4,
+          "at": 1797854090.2570367,
+          "actor": "sympy",
+          "action": "claimed",
+          "payload": {
+            "seconds": 300
+          }
+        },
+        {
+          "seq": 9,
+          "job": 4,
+          "at": 1797854090.377839,
+          "actor": "sympy",
+          "action": "review",
+          "payload": {
+            "limits": "This relation holds for real |beta|<1 and dimensionless z=pc/U; U and c are positive as specified by P001.",
+            "result": "Substituting z=beta/sqrt(1-beta^2) into the root gives 1/sqrt(1-beta^2).",
+            "verification": "The exact squared substitution residual is zero; positivity selects the displayed positive root."
+          }
+        },
+        {
+          "seq": 14,
+          "job": 4,
+          "at": 1797854124.4908454,
+          "actor": "luna-board",
+          "action": "candidate",
+          "payload": "With z=beta/sqrt(1-beta^2), 1+z^2=1/(1-beta^2); since the branch is positive and |beta|<1, sqrt(1+z^2)=1/sqrt(1-beta^2). Variables are dimensionless under z=pc/U."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "batch": "pilot",
+      "formula": "P001/F02",
+      "operation": "break",
+      "state": "candidate",
+      "worker": "sympy",
+      "expires": null,
+      "history": [
+        {
+          "seq": 5,
+          "job": 5,
+          "at": 1797854090.2617679,
+          "actor": "sympy",
+          "action": "claimed",
+          "payload": {
+            "seconds": 300
+          }
+        },
+        {
+          "seq": 10,
+          "job": 5,
+          "at": 1797854090.5504067,
+          "actor": "sympy",
+          "action": "review",
+          "payload": {
+            "limits": "This is a local algebraic counterexample to that identity for the stated law; it does not rule out other models or establish physical truth.",
+            "result": "The competing dimensionless law 1+log(cosh(z)) fails the root norm identity: its squared-norm residual has a nonzero z^4 coefficient.",
+            "verification": "Exact series expansion gives coefficient 1/12 for z^4 in f'(z)^2+(f(z)-z f'(z))^2-1."
+          }
+        },
+        {
+          "seq": 15,
+          "job": 5,
+          "at": 1797854128.9200432,
+          "actor": "luna-board",
+          "action": "reject",
+          "payload": "The stated z^4 residual coefficient is wrong. For f=1+log(cosh z), f-prime=tanh z and f-z f-prime=1-z^2/2+z^4/4+O(z^6). Thus the squared norm is 1-z^4/6+O(z^6), not 1+z^4/12+O(z^6). The qualitative nonzero-residual conclusion holds, but the submitted verification is mathematically incorrect."
+        },
+        {
+          "seq": 16,
+          "job": 5,
+          "at": 1797854199.4704466,
+          "actor": "coordinator",
+          "action": "reopen",
+          "payload": "Independent expansion includes (+1/4) from squaring -z²/2. Recheck exact value."
+        },
+        {
+          "seq": 17,
+          "job": 5,
+          "at": 1797854206.1895783,
+          "actor": "sympy",
+          "action": "claimed",
+          "payload": {
+            "seconds": 300
+          }
+        },
+        {
+          "seq": 18,
+          "job": 5,
+          "at": 1797854206.5885937,
+          "actor": "sympy",
+          "action": "review",
+          "payload": {
+            "limits": "This is a local algebraic counterexample to that identity for the stated law; it does not rule out other models or establish physical truth.",
+            "result": "The competing dimensionless law 1+log(cosh(z)) fails the root norm identity: its squared-norm residual has a nonzero z^4 coefficient.",
+            "verification": "Exact series expansion gives coefficient 1/12 for z^4 in f'(z)^2+(f(z)-z f'(z))^2-1."
+          }
+        },
+        {
+          "seq": 19,
+          "job": 5,
+          "at": 1797854206.7389448,
+          "actor": "coordinator",
+          "action": "candidate",
+          "payload": "f-zfprime=1-z²/2+z⁴/4. The squared coefficient is 1/4+1/2. With -2/3 from tanh² the total is +1/12."
+        }
+      ]
+    }
+  ]
+}

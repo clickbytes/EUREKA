@@ -14,3 +14,7 @@ Do not turn every question into a software project. A short proof that eliminate
 ## Findings and publication
 
 For each research turn, append the evidence IDs to FINDINGS/EVIDENCE.md and maintain the reader-facing index in FINDINGS/README.md. Document each substantive finding in English with its assumptions, derivation or counterexample, scope, source pins, evidence links and reproduction command. Preserve corrections and open questions. Verify links and checks, commit the reviewed work and push the current research branch to origin under the owner's standing instruction. Confirm the remote commit and report any failure. Keep source labs read-only.
+
+## Formula batch workflow
+
+For research turns use [the batch guide](docs/BATCHES.md) and [formula board](docs/FORMULA-BOARD.md). Coordinate five linked targets per turn, with small workers (prefer Luna High), parallel batches and independent review. Preserve rejected attempts and corrections. Record the next graph and measured throughput in the handoff. Treat 10× as a benchmark goal. A queue candidate requires scientific review before it becomes evidence.
