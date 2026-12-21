@@ -1,0 +1,6 @@
+PASS T01 min W+= 0.026519369648208 at Wlo= 0.23182324357785
+PASS T02 triangle equality W+=maD/2= 0.077032961426901 plateau strict
+PASS T03 equal subrecord D= 0.089578099440977 duration= 1.0
+  hA= 0.30262874684313 hB= 0.1 K_A= 0.044789049720489 K_B= 0.004987562112089 W+ discrepancy= 0.0398014876084
+PASS degeneracy and infeasible-distance controls; 50 dps, tol 1e-8
+PASS R68/T04 finite-sensor envelopes and inconsistencies; T05 attained peak interval

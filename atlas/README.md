@@ -75,6 +75,17 @@ graph TD
     P016_F01 --> P020_F04
     P020_A04 --> P020_F05
     P019_F05 --> P020_F05
+    P021_A01 --> P021_F01
+    P020_F03 --> P021_F01
+    P021_A01 --> P021_F02
+    P019_F01 --> P021_F02
+    P021_F01 --> P021_F03
+    P021_F02 --> P021_F03
+    P016_F01 --> P021_F03
+    P021_A02 --> P021_F04
+    P020_F04 --> P021_F04
+    P021_F04 --> P021_F05
+    P016_F01 --> P021_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -174,3 +185,16 @@ graph TD
 | F03 | Peak energy | DERIVED | W in [B^-1(D),min(K,A^-1(D))]; K_peak=m c²(sqrt(1+W²/c²)-1) | rest endpoints and feasible D | R67 |
 | F04 | Sensor pressure | DERIVED | min_y integral e_y <= S <= integral u_P | reachable peak location y and sensor q | R67 |
 | F05 | Rectangular pressure | DERIVED | M_max=J^-1(F), quarter disk (12 G² F/pi)^(1/3) | G>0, quarter disk support <= min sides | R67 |
+
+## [P021](../papers/P021/paper.pdf) · revision 1
+
+- **A01** Constant mass standard relativistic point-particle, P019 rest-to-rest, positive laboratory mechanical work
+- **A02** Stationary strip, global Lipschitz pressure, finite exact sensor positions and bounded pressure intervals
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Minimum positive work | DERIVED | min W_plus=K(B^-1(D)) | feasible distance | R68 |
+| F02 | Positive work cap | DERIVED | W_plus<=maD/2 | rest endpoints and forward motion | R68 |
+| F03 | Work-history witness | COUNTEREXAMPLE | equal T,D,peak with delta W_plus=K(h_A)-K(h_B)>0 | constructed normalized subhistories | R68 |
+| F04 | Sensor envelopes | DERIVED | l_i<=u_j+G&#124;x_i-x_j&#124;; F in [b integral ell,b integral u] | nonnegative interval records | R68 |
+| F05 | Exact force and peak | DERIVED | min_y integral max(ell,P-G&#124;x-y&#124;)<=F/b<=integral min(u,P) | reachable peak with compact location set | R68 |

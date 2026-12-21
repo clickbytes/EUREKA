@@ -1,0 +1,72 @@
+{
+  "paper": "P021",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Constant mass standard relativistic point-particle, P019 rest-to-rest, positive laboratory mechanical work",
+    "A02": "Stationary strip, global Lipschitz pressure, finite exact sensor positions and bounded pressure intervals"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Minimum positive work",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P020/F03"
+      ],
+      "expression": "min W_plus=K(B^-1(D))",
+      "domain": "feasible distance",
+      "check": "R68"
+    },
+    {
+      "id": "F02",
+      "model": "Positive work cap",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P019/F01"
+      ],
+      "expression": "W_plus<=maD/2",
+      "domain": "rest endpoints and forward motion",
+      "check": "R68"
+    },
+    {
+      "id": "F03",
+      "model": "Work-history witness",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F01",
+        "F02",
+        "P016/F01"
+      ],
+      "expression": "equal T,D,peak with delta W_plus=K(h_A)-K(h_B)>0",
+      "domain": "constructed normalized subhistories",
+      "check": "R68"
+    },
+    {
+      "id": "F04",
+      "model": "Sensor envelopes",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "P020/F04"
+      ],
+      "expression": "l_i<=u_j+G|x_i-x_j|; F in [b integral ell,b integral u]",
+      "domain": "nonnegative interval records",
+      "check": "R68"
+    },
+    {
+      "id": "F05",
+      "model": "Exact force and peak",
+      "status": "DERIVED",
+      "parents": [
+        "F04",
+        "P016/F01"
+      ],
+      "expression": "min_y integral max(ell,P-G|x-y|)<=F/b<=integral min(u,P)",
+      "domain": "reachable peak with compact location set",
+      "check": "R68"
+    }
+  ]
+}

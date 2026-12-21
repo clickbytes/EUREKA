@@ -38,3 +38,4 @@ R60–R64 reserve the study and audit IDs in this checkout. Multi-paper cycle ch
 
 R66 produced [P019 · Sharp proper-time and pressure bounds from Lipschitz constraints](papers/P019/paper.pdf), connecting P017 and P018 through a conditional mathematical envelope method. R67 follows with unequal endpoints, peak kinetic energy and sensor constraints.
 R67 produced [P020 · Endpoint constraints, peak energy and pressure sensors](papers/P020/paper.pdf), a consequence of P019.
+R68 produced [P021 · Cumulative mechanical work and finite pressure measurements](papers/P021/paper.pdf), connecting R67 peak bounds to work history and measurement intervals.

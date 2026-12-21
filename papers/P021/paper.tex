@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P021 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Cumulative mechanical work and finite pressure measurements}
+\heading{01 \quad Mechanical work at a specified trip record}
+Use P019 and P020's forward flat rest-to-rest model, fixed mass
+$m>0$, $w=\gamma v$, and $|\dot w|\le a$. Relativistic kinetic
+energy $K(w)=mc^2(\sqrt{1+w^2/c^2}-1)$ has derivative $m v(w)$.
+The laboratory force is $m\dot w$ and positive mechanical work is
+$W_+=m\int v(w)(\dot w)_+dt$. The total signed work vanishes.
+The peak $W$ forces the positive variation of kinetic energy to
+be at least $K(W)$. By P020/F03 the smallest peak is $W_l=B^{-1}(D)$,
+where $B$ is its reachable-distance function. A monotone ascent,
+peak dwell and monotone descent yield exactly $K(W_l)$.
+Also, equal ascent and descent energy variations imply
+\[
+ 2W_+=m\int v(w)|\dot w|dt\le ma\int v(w)dt=maD.
+\]
+Equality requires $|\dot w|=a$ almost everywhere at positive speed.
+A triangular pulse with peak $W\le\min(C,aT/2)$ and rest fills a
+trip at $D=A(W)$ and realizes the upper bound. The upper bound
+is strict for a positive-speed plateau of nonzero duration.
+This argument concerns laboratory work, without a model of fuel,
+heat or energy recovered by braking.
+
+\heading{02 \quad Stronger counterexample}
+Normalize $a=c=m=1$. During a unit duration, trajectory B ramps
+to $h_B=0.1$, dwells for $0.8$, then ramps down. Trajectory A
+uses a single triangular pulse of height $h_A$ and rest, with
+$A(h_A)=A(h_B)+(1-2h_B)v(h_B)$. The monotone root is
+$h_A=0.30262874684313$, and both distances are $0.089578099441$.
+Append to both the same triangular pulse of height $0.7$.
+The full records now agree in $T,D$ and peak kinetic energy,
+whereas positive works differ by
+\[
+ K(h_A)-K(h_B)=0.0398014876084
+\]
+in normalized energy units. The equal records have different
+positive variation of kinetic energy.
+
+\newpage
+\banner{FINITE SENSOR RECORDS}
+\heading{03 \quad Exact interval from multiple sensors}
+On the stationary strip with known $L,b>0$ and $G\ge0$, let
+$p(x_i)\in[l_i,u_i]$ at finitely many exact locations. Nonnegative
+pressure is uniform across the width. The least and greatest
+potential compatible fields are
+\[
+ \ell(x)=\max(0,\max_i(l_i-G|x-x_i|)),\quad
+ u(x)=\min_i(u_i+G|x-x_i|).
+\]
+Sensor consistency requires $l_i\le u_j+G|x_i-x_j|$ for all $i,j$.
+The triangle inequality then gives $\ell\le u$ everywhere.
+Each envelope is itself $G$-Lipschitz and within every sensor interval.
+Any intermediate force between $b\int\ell$ and $b\int u$ is
+realized by their convex combination. No probability distribution
+over the interval data was assumed.
+
+\heading{04 \quad Add the force and recover possible peaks}
+For a candidate peak $P\ge\max_i l_i$, define
+$Y_P=\{y:\ell(y)\le P\le u(y)\}$. If nonempty, use the lower
+field $\ell_{P,y}=\max(\ell,P-G|x-y|)$ and upper
+$u_P=\min(u,P)$. The gradient inequalities ensure they satisfy
+all sensors and both equal $P$ at $y$. For a fixed $P$ the
+exact integral range is $[\min_{y\in Y_P}\int\ell_{P,y},\int u_P]$.
+Interpolation gives sufficiency, and all admissible fields give
+necessity. At fixed feasible force the set of fields is convex
+and compact in the uniform norm, so its continuous peak image is
+a closed interval. At $G=0$, only constants with sensor-compatible
+value $F/(bL)$ survive.
+A second sensor on the other endpoint of a unit strip with
+$p(0)=p(1)=0$, $G=1$, $S=1/8$ improves the sharp upper peak
+from $1/2$ to $1/\sqrt8$ Pa. The minimum peak becomes
+$(1-1/\sqrt2)/2$ Pa. The extremizers are the clipped tent and
+a triangular cone centered at $1/2$.
+
+\heading{References and verification}
+{\small\raggedright Frozen R68 plan \texttt{f7f4fc9}.
+P019@1/F01--F05, P020@1/F03--F05, P016@1/F01.
+time-matters \texttt{4ba43553}, reviews/middle-ground-clock-boundary.md,
+distinguishes fixed-frame work from reset energies.
+SIRA \texttt{c3aba9c3}, models.py/profile\_bounds, uses radial
+monotone-pressure constraints in a different inverse problem.
+MATTER \texttt{bd4b4f2e}, docs/SEMANTICS.md, preserves interval
+measurement context. Literature screen: relativistic work-energy theorem
+in Physics LibreTexts 17.4 and McShane extension in MathWorld (excerpts).
+See R68 results and source records. All tests are constructed controls.
+Priority and empirical applicability remain open.\par}
+\finalpage
+\end{document}
