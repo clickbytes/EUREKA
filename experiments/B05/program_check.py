@@ -91,13 +91,14 @@ b, z = s.symbols("b z", real=True)
 observed = 1 + (s.sqrt(1 + (1 - b) ** 2 * z**2) - 1) / (1 - b)
 assert s.simplify(observed.subs(b, 0) - s.sqrt(1 + z**2)) == 0
 assert s.limit(observed, b, 1, dir="-") == 1
-assert not (0 <= 1 < 1)
+assert not s.Interval.Ropen(0,1).contains(s.Integer(1))
 
 doc = (ROOT / "docs/ANALYTICAL-PROGRAM.md").read_text()
-for marker in ("```mermaid", "A01–A12", "A01 · Genealogy", "A05 · Eliminate mass",
-               "L10", "OP16", "1+3 schedule", "objectivity", "SPECIAL-THEORY-OF-OBJECTIVITY",
-               "not five independent determinations", "does not claim that a general analytic engine"):
+for marker in ("```mermaid", "A01–A12", "1+3 schedule", *PROGRAM["roles"],
+               *PROGRAM["operations"], *PROGRAM["levels"]):
     assert marker in doc, marker
+for campaign in PROGRAM["campaigns"]:
+    assert campaign["id"] in doc and campaign["question"] in doc
 
 print("PASS A01-A12 queue order, proposed statuses, exact pinned labs and separate lab identities")
 print("PASS OP01-OP16, L0-L10 and eleven role mappings")

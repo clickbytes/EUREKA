@@ -132,7 +132,7 @@ def trace():
             "operation": "OP09",
             "expression": "For beta!=0, b=(R-g)/(1-g)=(R-sqrt(1-beta^2))/(1-sqrt(1-beta^2)); the diagnostic requires the positive root and an independent base response or beta calibration.",
             "conditions": [
-                "0<=b<=1 is allowed by the affine share line; the displayed denominator is nonzero only away from beta=0.",
+                "This diagnostic retains the additional calibrated line a+b=1 inside TM's general R=b+aD form; 0<=b<=1 is allowed and the displayed denominator is nonzero only away from beta=0.",
                 "No inverse of an arbitrary registry string is performed; this is a hand-derived rational rearrangement of the stated affine relation.",
             ],
             "parents": ["CLK02", "TM.R"],

@@ -51,7 +51,23 @@ The pinned `objectivity` repository (labelled OBJECTIVITY in prose) and `SPECIAL
 
 ## Roles and scheduling
 
-The B01 record documents one coordinator, a Luna High worker who built the adapter, another worker who reviewed it, and the coordinator's independent recomputation after a disputed coefficient. It does not disclose personal identities or document a third worker. The proposed 1+3 schedule means one coordinator and three bounded worker slots. A practical assignment is one builder (Algebraist), one independent critic (Skeptic/Verifier), and one cross-domain countercheck (Analyst/Connector). The coordinator (Governor) freezes scope, integrates work, resolves disputes and retains corrections. A reviewer must not review their own answer. The third slot is prospective, not a reported B01 result.
+BABE, FRACTALS, HARMONY and LEXIS can enter the queue once they provide formalized equations, scope and a pinned revision. The research-boilerplate pin is infrastructure. It supplies no physical premise by default.
+
+Use a 1+3 schedule. One coordinator freezes the question and integrates the results. Three workers can cover source mapping, derivation and independent challenge. Rotate responsibilities for independent verification. A worker cannot review their own result. Roles can be combined or sequenced. For B01 jobs use the existing claim, submit and review operations with distinct worker and reviewer identities. The analytical examples run separately.
+
+| Role | Responsibility |
+|---|---|
+| Archivist | Records exact pins, hashes, plans, commands, results, errors and retained revisions. |
+| Historian | Traces genealogy and dated context while keeping provenance and prior-work claims separate. |
+| Algebraist | Hand-derives and translates bounded symbolic relations under declared assumptions. |
+| Analyst | Checks variables, dimensions, frames, data boundaries, branches and uncertainty. |
+| Connector | Maps shared and differing premises across named labs without merging their identities. |
+| Theorist | States conditional models, derives consequences and identifies missing premises. |
+| Skeptic | Builds counterexamples and tests premise removal, limiting cases and alternative explanations. |
+| Verifier | Independently reproduces a result and records corrections without reviewing its own work. |
+| Librarian | Maintains the pinned-source index, references and precise lab-name mapping. |
+| Editor | Keeps the reader-facing explanation, status vocabulary and handoff clear and accurate. |
+| Governor | Acts as the coordinator who freezes scope, assigns three worker slots, integrates and arbitrates. Scientific acceptance remains the author's decision. |
 
 ## Levels and statuses
 
