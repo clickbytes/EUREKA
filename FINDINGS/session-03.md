@@ -39,6 +39,21 @@ In P060, let δ bound the full scan discrepancy and η₁, η₂ bound the first
 
 P057 uses the positive accumulated phase convention. P061 writes the action as S = px − Et. Along x = vt these agree through phase = −ΔS/ℏ. Two events remove a stable phase offset, leaving mass-gap aliases spaced by 2πℏ/(c²Δτ).
 
+## Reproduction and audit
+
+The [complete integrated output](../experiments/R110/integrated.txt) records 59 passing groups through R110, including the gitlink check. The checked scientific tree was b8bec14. Documentation and research scheduling updates are in 3295391. The tested environment used Python 3.12.16, SymPy 1.14.0 and NumPy 2.5.5. Follow the [setup instructions](../README.md#reproduce-the-integrated-checks) from the repository root.
+
+~~~sh
+python -u tools/check.py --pins
+python experiments/R64/check.py
+python experiments/B01/check.py
+python experiments/B02/check.py
+~~~
+
+R64 rejected all four invalid fixtures. B01 exercised a deliberately malformed worker response, so its successful log includes one failed fixture. B02 verified provenance, comparisons, ranking and frozen packets. All ten plan hashes matched their run logs. The ten PDFs contain 21 pages in total. Each final page contains all five registry IDs, and each paper has a PNG and parseable SVG.
+
+The audit corrected the R105 centroid variance argument, the R106 second-derivative stencil notation and the R110 translated-cell explanation. The R101 log retains the original phase error alongside the corrected control output. The checks exercise selected formulas and provenance. Empirical validation and priority assessment remain open.
+
 ## Next five questions
 
 ~~~mermaid
