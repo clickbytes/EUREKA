@@ -20,3 +20,4 @@ Can a transition respond differently to the two equal-energy, equal-momentum sta
 - [E-028 · Range inference and nuisance ambiguity](range-inverse.md)
 - [E-029 · Conformal source and transition response](conformal-response.md)
 - [E-030/E-031 · Operational clock phase and native lattice calibration](operational-clocks.md)
+- [E-032/E-033 · Common rate and dispersion reconstruction](dispersion-reconstruction.md)

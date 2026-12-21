@@ -1,0 +1,29 @@
+PASS Legendre origin curvature and exact finite-record ambiguity pair
+PASS independent calibrated curvature recovers b=1+R''(0); rest and b=1 degeneracies
+50-digit finite sensors beta=0,.2,.5,.8: both R records exactly agree
+interval 0.1 0.2 hybrid mean 0.151271467043320359 root low 0.100503781525921208 combined tolerance 0.0012 overlap True
+interval 0.6 0.62 hybrid mean 0.708972943819779951 root low 0.75 combined tolerance 0.002 overlap False
+PASS calibrated finite secant test; coarse hybrid hides mismatch, narrower high-speed interval rejects
+PASS sign-correct dual, root/logcosh inversion, concavity and normalization
+PASS finite sensor lower/upper enclosure and sparse-model counterexample
+PASS compact-domain boundary control: beta*(z=2)= 0.894427190999916 restricted/full= 2.2 2.23606797749979
+50-digit z=.3 lower/exact/upper = 1.036515138991168 1.04403065089105502 2.276515138991168
+50-digit dual errors root/logcosh = 2.6727647e-51 0.0
+beta lambda z(beta) f(z) SEED_norm_residual
+.1 0 0.10050378152592 1.0050378152592 1.5557538194653e-61
+.1 .25 0.10046167307721 1.0050346534261 2.0875081372259e-6
+.1 .5 0.1004195646285 1.005031491593 4.175018475303e-6
+.1 1 0.10033534773108 1.0050251679268 8.3500457540114e-6
+.6 0 0.75 1.25 -7.7787690973264e-62
+.6 .25 0.73578679513999 1.2432858878286 0.0029053871007141
+.6 .5 0.72157359027997 1.2365717756571 0.0058173540202624
+.6 1 0.69314718055995 1.2231435513142 0.011661027315861
+.95 0 3.0424349222967 3.2025630761017 0.0
+.95 .25 2.7397713974887 2.9429101696986 0.018186608833355
+.95 .5 2.4371078726807 2.6832572632955 0.037927521229971
+.95 1 1.8317808230648 2.1639514504892 0.082072256712985
+beta->1 lambda= 0 g_limit= 0.0 norm_residual_limit= 0.0
+beta->1 lambda= .25 g_limit= 0.07671320486001367 norm_residual_limit= 0.005884915799894425
+beta->1 lambda= .5 g_limit= 0.1534264097200273 norm_residual_limit= 0.0235396631995777
+beta->1 lambda= 1 g_limit= 0.3068528194400547 norm_residual_limit= 0.09415865279831081
+PASS strict concavity, Legendre inverse expansions, SEED norm control and endpoint limits

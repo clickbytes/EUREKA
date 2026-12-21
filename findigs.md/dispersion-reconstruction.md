@@ -1,0 +1,7 @@
+# E-032 and E-033 · Common rates and reconstructing dispersion
+
+For a homogeneous carrier H=U f(pc/U), the matched-speed path phase factor is g=f−z f', beta=f'. Given calibrated g(beta), the inverse is z=−g' and f(z)=sup_beta(beta z+g(beta)). A uniform rate-function error gives a uniform energy error bound on the same dual domain, while sparse observations need slope/curvature information. Exact common fixed-momentum rate across all unbounded energies with bounded speed forces H affine in U and common rate one under the declared rest normalization. Common rate at matched speed admits many homogeneous dispersions.
+
+In particular, the convex mixture of root and logcosh phase-rate functions preserves Newton curvature and limiting speed. The SEED norm equality holds throughout only for the root member. Its independent shared-rate coefficient is identifiable from origin curvature only if Newton calibration is known. A finite measurement consistency test uses z1≤−(g2−g1)/(beta2−beta1)≤z2. The synthetic root-momentum/logcosh-rate hybrid passes the coarse interval .1–.2, but fails .6–.62 even at the declared endpoint uncertainty. No physical deviation measured.
+
+[P045](../papers/P045/paper.pdf) · [P046](../papers/P046/paper.pdf) · [R92](../experiments/R92/RUN-001.md) · [R93](../experiments/R93/RUN-001.md). Reproduce with .venv/bin/python experiments/R92/check.py and .venv/bin/python experiments/R93/check.py.

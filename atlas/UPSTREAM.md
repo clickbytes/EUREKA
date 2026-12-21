@@ -277,3 +277,11 @@ STO E3 and P033 phase conversion; Objectivity S1–S3, time-matters D3-001/D3-00
 ## R91 — Carrier phase and coherence
 
 time-matters D1-065 and native D1-043/060/069/084, SEED dispersion, P024/F03 and P026/F03 yield fixed-p secants and matched-speed phase. P043 operational history extends to reduced momentum coherence and native lattice finite matched-speed rate. [Plan](../experiments/R91/PLAN.md) · [run](../experiments/R91/RUN-001.md).
+
+## R92 — Common phase rates and loops
+
+time-matters D1-065/D1-078 and SEED dispersion, P024/F03–F04, P044/F01–F04. Fixed-momentum exact common secants, matched-speed phase, native finite interval order and finite hybrid loop. [Plan](../experiments/R92/PLAN.md) · [run](../experiments/R92/RUN-001.md).
+
+## R93 — Dispersion inverse
+
+SEED root/logcosh and norm control, time-matters affine rate calibration, P045/F02–F05 and P016/F01. Matched-speed dual, sparse reconstruction and finite derivative-free consistency. [Plan](../experiments/R93/PLAN.md) · [run](../experiments/R93/RUN-001.md).

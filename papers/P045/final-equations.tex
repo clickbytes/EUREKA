@@ -1,0 +1,34 @@
+\titleline{Common rates and calibrated loops}
+SI $U,H$ in J, $p$ momentum, $v=H_p$, $R=H_U$.
+\heading{F01 \quad All finite gaps at fixed momentum}
+\[
+ \Delta H/\Delta U=R(p)\ \Longrightarrow\ H=R(p)U+C(p).
+\]
+If $U>0$ unbounded, $|H_p|\le c$ and $H(0,U)=U$, then $R=1$.
+\heading{F02 \quad Homogeneous phase}
+\[
+ H=Uf(z),\quad z=pc/U,\quad v=cf'(z),\quad
+ \boxed{H-pv=Ug,\quad g=f-zf'}.
+\]
+At fixed speed with invertible $f'$, the phase is linear in $U$.
+\heading{F03 \quad Affine recovery}
+For interval length $L$, actual derivative spread $S$, curvature bound $K$:
+\[
+ \boxed{\|H-H_{\rm chord}\|_\infty\le SL/4,\quad
+ \|H-H_{\rm chord}\|_\infty\le KL^2/8}.
+\]
+Each bound requires its own supplied regularity.
+\heading{F04 \quad Native lattice gap ordering}
+$|v|<\cos\theta_2$, positive coin angles and nonzero speed:
+\[
+ \boxed{\partial_\theta D=-v^2\sec^2\theta\tan\theta/D<0}.
+\]
+A fixed share $b<1$ preserves strict finite-interval ordering.
+\heading{F05 \quad Rectangle integrability}
+\[
+ \oint(v\,dp+R\,dU)=0,\quad
+ \boxed{C_h=b[U_2-U_1-E(U_2,P)+E(U_1,P)]>0}.
+\]
+Second relation is the calibrated hybrid $v=E_p$,
+$R=b+(1-b)E_U$, $E=\sqrt{U^2+c^2p^2}$, $P>0$, $b>0$, $U_2>U_1>0$.
+Error bound $2\epsilon_v|\Delta p|+2\epsilon_R|\Delta U|$.

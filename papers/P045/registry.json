@@ -1,0 +1,75 @@
+{
+  "paper": "P045",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Differentiable H(p,U), fixed comparison domain",
+    "A02": "Even smooth strictly convex homogeneous dispersion on moving branch",
+    "A03": "Bounded energy interval and declared actual derivative/curvature bounds",
+    "A04": "Native positive central lattice branch with fixed share",
+    "A05": "Calibrated rectangular p,U measurement and hybrid models"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Common finite gaps",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P044/F01"
+      ],
+      "expression": "Delta H/Delta U=R(p) for every interval implies H=R(p)U+C(p)",
+      "domain": "unbounded U and bounded speed force constant R",
+      "check": "R92"
+    },
+    {
+      "id": "F02",
+      "model": "Matched-speed homogeneity",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "P044/F02",
+        "P001/F01"
+      ],
+      "expression": "H-pv=U(f-zf_prime)",
+      "domain": "invertible f_prime; common matched speed",
+      "check": "R92"
+    },
+    {
+      "id": "F03",
+      "model": "Affine bounds",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "P016/F01"
+      ],
+      "expression": "chord error<=SL/4 or KL²/8",
+      "domain": "actual derivative spread or curvature bound respectively",
+      "check": "R92"
+    },
+    {
+      "id": "F04",
+      "model": "Lattice ordering",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "P044/F04"
+      ],
+      "expression": "d_theta D=-v² sec²theta tan(theta)/D<0",
+      "domain": "nonzero v and strict native branch",
+      "check": "R92"
+    },
+    {
+      "id": "F05",
+      "model": "Rectangle loop",
+      "status": "DERIVED",
+      "parents": [
+        "A05",
+        "P024/F04"
+      ],
+      "expression": "loop=0 for common H; same-U hybrid=b[DeltaU-DeltaE]",
+      "domain": "rectangle positive p side and U, stipulated hybrid",
+      "check": "R92"
+    }
+  ]
+}

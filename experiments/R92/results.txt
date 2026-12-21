@@ -1,0 +1,17 @@
+P 0.01 same-U hybrid loop 1.2499994531253e-6 native-affine-rate hybrid loop -1.82899898941464e-6 residual 1.9587807e-60
+P 1000.0 same-U hybrid loop 4.92500937303175 native-affine-rate hybrid loop 4.89001734114552 residual 1.7424443e-59
+PASS exact hybrid mixed-partial mismatch, native path closure and finite sign controls
+v= 0.3 Dbar I1= 0.94918861070229423271 I2= 0.91894226337187986202 rate ordering= True phase errors= 2.6727647e-51 6.6819118e-51
+v= 0.6 Dbar I1= 0.77702335027645585209 I2= 0.61281003145252619225 rate ordering= True phase errors= 1.7372971e-50 5.3455294e-51
+low-v exact= 0.99308399146179048378 series= 0.99308417875817310567 abs residual= 1.8729638e-7 res/v^6= 0.18729638
+PASS strict domain, rest/b=1 controls, gap limit and low-speed expansion
+sampled values U=10,11,12,13,14 match the affine H=U exactly
+p=0.5, eps=0.05, h=1: derivative spread= 0.290356773269169169 rate minimum= 0.854821613365415416 global |v| bound= 0.05
+midpoint residual by 60-digit quadrature= 0.0231058578630004879 closed form= 0.0231058578630004879 affine bound= 0.290356773269169169
+hidden frequency n: rate in [1/2,3/2], |v|<=1/(4*pi*n),
+curvature amplitude pi*n is unbounded while all integer samples stay affine
+PASS affine integral bounds, finite-sample hidden oscillation, positive rate and bounded velocity
+PASS affine finite-gap consequence and hidden one-gap periodic control
+PASS homogeneous derivatives and root/logcosh matched-speed inverses
+PASS low-speed fourth-order distinction and rest/domain controls
+50-digit rates at beta=.6 root/logcosh = 0.8 0.80725524297824257012

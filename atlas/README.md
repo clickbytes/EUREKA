@@ -355,6 +355,31 @@ graph TD
     P044_A04 --> P044_F05
     P044_F04 --> P044_F05
     P026_F02 --> P044_F05
+    P045_A01 --> P045_F01
+    P044_F01 --> P045_F01
+    P045_A02 --> P045_F02
+    P044_F02 --> P045_F02
+    P001_F01 --> P045_F02
+    P045_A03 --> P045_F03
+    P016_F01 --> P045_F03
+    P045_A04 --> P045_F04
+    P044_F04 --> P045_F04
+    P045_A05 --> P045_F05
+    P024_F04 --> P045_F05
+    P046_A01 --> P046_F01
+    P045_F02 --> P046_F01
+    P046_A02 --> P046_F02
+    P046_F01 --> P046_F02
+    P016_F01 --> P046_F02
+    P046_A03 --> P046_F03
+    P044_F05 --> P046_F03
+    P046_F01 --> P046_F03
+    P046_A04 --> P046_F04
+    P046_F01 --> P046_F04
+    P001_F01 --> P046_F04
+    P046_A01 --> P046_F05
+    P046_F01 --> P046_F05
+    P045_F05 --> P046_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -818,3 +843,34 @@ graph TD
 | F03 | Packet visibility | CONDITIONAL | C=integral rho exp(-i DeltaH t/hbar) dp; linear visibility=exp(-(sigma_p Delta_v t/hbar)²/2) | Gaussian and Taylor bound | R91 |
 | F04 | Native lattice secant | DERIVED | Dbar=(theta2-theta1)^-1 integral sqrt(1-v²/cos²theta) dtheta | strict central branch, matched speed | R91 |
 | F05 | Share calibration | CONDITIONAL | b=(R-Dbar)/(1-Dbar); b_hat=b+(1-b)(Dbar-h)/(1-h) | nonzero speed, calibrated finite gap | R91 |
+
+## [P045](../papers/P045/paper.pdf) · revision 1
+
+- **A01** Differentiable H(p,U), fixed comparison domain
+- **A02** Even smooth strictly convex homogeneous dispersion on moving branch
+- **A03** Bounded energy interval and declared actual derivative/curvature bounds
+- **A04** Native positive central lattice branch with fixed share
+- **A05** Calibrated rectangular p,U measurement and hybrid models
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Common finite gaps | DERIVED | Delta H/Delta U=R(p) for every interval implies H=R(p)U+C(p) | unbounded U and bounded speed force constant R | R92 |
+| F02 | Matched-speed homogeneity | DERIVED | H-pv=U(f-zf_prime) | invertible f_prime; common matched speed | R92 |
+| F03 | Affine bounds | DERIVED | chord error<=SL/4 or KL²/8 | actual derivative spread or curvature bound respectively | R92 |
+| F04 | Lattice ordering | DERIVED | d_theta D=-v² sec²theta tan(theta)/D<0 | nonzero v and strict native branch | R92 |
+| F05 | Rectangle loop | DERIVED | loop=0 for common H; same-U hybrid=b[DeltaU-DeltaE] | rectangle positive p side and U, stipulated hybrid | R92 |
+
+## [P046](../papers/P046/paper.pdf) · revision 1
+
+- **A01** Even strictly convex homogeneous dispersion with calibrated phase factor
+- **A02** Common dual domain and sparse rate observations with Lipschitz info for upper bound
+- **A03** Stipulated affine share, origin momentum calibration
+- **A04** Candidate convex mixture of root/logcosh rate functions
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Legendre dual | DERIVED | z=-g_prime; f=sup(beta z+g) | strict dual slope map | R93 |
+| F02 | Energy stability | DERIVED | sup error f<=sup error g on common domain | finite interval comparison restricted to same dual domain | R93 |
+| F03 | Unknown share | CONDITIONAL | R_doubleprime(0)=-(1-b)/f_doubleprime(0) | calibrated origin curvature for b inverse | R93 |
+| F04 | Mixture | CONDITIONAL | g_lambda=(1-lambda)g_root+lambda g_logcosh; endpoint lambda(1-ln2) | lambda in [0,1]; strict interior; norm residual positive for lambda>0 | R93 |
+| F05 | Finite secant check | DERIVED | z1<=-(g2-g1)/(beta2-beta1)<=z2 | monotone z, exact speed calibration | R93 |

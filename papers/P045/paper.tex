@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P045 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Exact common rates and finite integrability}
+\heading{01 \quad Functional constraints}
+At fixed momentum, an endpoint-independent secant
+$\Delta H/\Delta U=R(p)$ on every interval implies
+$H=R(p)U+C(p)$. If $|H_p|\le c$ for arbitrarily large
+positive $U$ at each $p$, then $R'=0$. The rest
+normalization $H(0,U)=U$ fixes $R=1$.
+A bounded energy interval admits nonconstant $R$ subject
+to its velocity bound. A single fixed gap also admits a
+hidden periodic remainder of that gap; continuity and
+two incommensurate periods on the real line remove it.
+\heading{02 \quad The kinematic distinction}
+For homogeneous $H=Uf(pc/U)$, put $z=pc/U$, $\beta=f'(z)$,
+and $g=f-zf'$. At fixed nonzero momentum, exact
+energy-independent rate forces $z f''=0$, so smooth even
+dispersion with zero rest slope becomes constant.
+At matched speed and invertible $f'$, the plane phase
+energy $H-pv=Ug$ is instead linear in $U$ for every
+such homogeneous $f$. Consequently exact common rates
+at matched speed alone do not select the root dispersion.
+For the root and logcosh models,
+$g_R=\sqrt{1-\beta^2}$ and
+$g_L=1-\log(1-\beta^2)/2-\beta\operatorname{atanh}\beta$.
+Their leading difference near rest is $\beta^4/24$.
+\heading{03 \quad Approximate and sparse records}
+If the derivative spread on an interval of length $L$
+is at most $S$, the endpoint chord approximation has
+maximum error at most $SL/4$. With an independent
+curvature bound $|H_{UU}|\le K$, the chord error is
+at most $KL^2/8$. Finite samples cannot supply these
+derivative assumptions. A smooth periodic sine perturbation
+vanishes on equally spaced energy measurements while changing
+between-sample slopes and curvature; bounded rate and speed
+can coexist with arbitrarily large hidden curvature.
+\newpage
+\banner{COMPARATIVE CONSISTENCY}
+\heading{04 \quad Native walk finite intervals}
+At fixed nonzero admissible lattice speed,
+$D(\theta,v)=\sqrt{1-v^2/\cos^2\theta}$ decreases strictly
+with positive $\theta$. Its finite phase averages therefore
+decrease on ordered disjoint coin intervals.
+For a fixed affine share $b<1$, their calibrated rates
+also decrease. Equal rates across all intervals require
+the rest branch or pure independent share in this stipulated
+class. The continuum matched-speed factor has no such
+coin-angle dependence.
+\heading{05 \quad Finite rectangle test}
+For a common differentiable Hamiltonian, the oriented sum
+of $v\,dp$ and $R\,dU$ around a calibrated rectangle is zero.
+Hybrid root velocity with same-$U$ affine rate gives the
+positive loop on the final sheet. Combining root velocity
+with the actual affine source rate also generically fails,
+but its loop sign can vary. The native affine pair itself
+is integrable. The distinction preserves the source model
+when testing a cross-pair. Independent errors in velocity
+and rate give an explicit error budget for the loop.
+\heading{References and audit}
+{\small R92 frozen plan \texttt{01bed4a}; P001, P024/F01--F05,
+P026, P044. SEED \texttt{04680c8}, time-matters \texttt{4ba43553}
+D1-065/D1-078, Objectivity \texttt{fa10bc3c}.
+R92 universality, recovery, native and loop evidence.
+Exact and high-precision development checks. Operational
+rate interpretation conditional on the declared calibration.}
+\finalpage
+\end{document}

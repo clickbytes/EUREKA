@@ -1,0 +1,77 @@
+{
+  "paper": "P046",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Even strictly convex homogeneous dispersion with calibrated phase factor",
+    "A02": "Common dual domain and sparse rate observations with Lipschitz info for upper bound",
+    "A03": "Stipulated affine share, origin momentum calibration",
+    "A04": "Candidate convex mixture of root/logcosh rate functions"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Legendre dual",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P045/F02"
+      ],
+      "expression": "z=-g_prime; f=sup(beta z+g)",
+      "domain": "strict dual slope map",
+      "check": "R93"
+    },
+    {
+      "id": "F02",
+      "model": "Energy stability",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "F01",
+        "P016/F01"
+      ],
+      "expression": "sup error f<=sup error g on common domain",
+      "domain": "finite interval comparison restricted to same dual domain",
+      "check": "R93"
+    },
+    {
+      "id": "F03",
+      "model": "Unknown share",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "P044/F05",
+        "F01"
+      ],
+      "expression": "R_doubleprime(0)=-(1-b)/f_doubleprime(0)",
+      "domain": "calibrated origin curvature for b inverse",
+      "check": "R93"
+    },
+    {
+      "id": "F04",
+      "model": "Mixture",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F01",
+        "P001/F01"
+      ],
+      "expression": "g_lambda=(1-lambda)g_root+lambda g_logcosh; endpoint lambda(1-ln2)",
+      "domain": "lambda in [0,1]; strict interior; norm residual positive for lambda>0",
+      "check": "R93"
+    },
+    {
+      "id": "F05",
+      "model": "Finite secant check",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "F01",
+        "P045/F05"
+      ],
+      "expression": "z1<=-(g2-g1)/(beta2-beta1)<=z2",
+      "domain": "monotone z, exact speed calibration",
+      "check": "R93"
+    }
+  ]
+}

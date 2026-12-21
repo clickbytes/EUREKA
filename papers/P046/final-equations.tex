@@ -1,0 +1,35 @@
+\titleline{Matched-speed dual and consistency}
+$H=Uf(z)$, $z=pc/U$, $\beta=f'(z)$; $g=f-z\beta$.
+\heading{F01 \quad Legendre inverse}
+\[
+ \boxed{z=-g'(\beta),\quad f(z)=g-\beta g',\quad
+ f(z)=\sup_{|\beta|<1}(\beta z+g(\beta))}.
+\]
+Strict convex/concave dual pair with stated endpoint slope map.
+\heading{F02 \quad Stable energy envelope}
+\[
+ \boxed{\|f_1-f_2\|_\infty\le\|g_1-g_2\|_\infty}.
+\]
+Common dual domain. For sparse readings lower envelope
+$\max_j(\beta_j z+g_j^{\rm lo})$; upper requires additional
+slope bound or support information.
+\heading{F03 \quad Conditional share}
+\[
+ R=b+(1-b)g,\quad R''(0)=-(1-b)/f''(0).
+\]
+Calibrated $f''(0)=1$ gives $b=1+R''(0)$.
+\heading{F04 \quad Convex mixture of rates}
+$g_R=\sqrt{1-\beta^2}$,
+$g_L=1-\ln(1-\beta^2)/2-\beta\operatorname{atanh}\beta$.
+\[
+ \boxed{g_\lambda=(1-\lambda)g_R+\lambda g_L},\quad
+ \lim_{\beta\to1}g_\lambda=\lambda(1-\ln2).
+\]
+$\lambda\in[0,1]$; SEED norm exceeds one for $\lambda>0$,
+$0<|\beta|<1$.
+\heading{F05 \quad Finite interval test}
+$\beta_2>\beta_1$ and monotone $z$:
+\[
+ \boxed{z_1\le-\frac{g_2-g_1}{\beta_2-\beta_1}\le z_2}.
+\]
+Calibrated coordinates. Broaden by endpoint measurement intervals.

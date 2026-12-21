@@ -69,3 +69,5 @@ R88 produced [P041 · Range inference with residual mass and gain](papers/P041/p
 R89 produced [P042 · Trace-mediated response from a matter action](papers/P042/paper.pdf), connecting P039/P040 to conservation and universal versus differential response.
 R90 produced [P043 · Transition phase and operational clock records](papers/P043/paper.pdf), connecting P042 to ideal unitary clock readout.
 R91 produced [P044 · Moving-carrier phase and coherence](papers/P044/paper.pdf), connecting P024/P026 with native time-matters finite-gap phase.
+R92 produced [P045 · Exact common rates and finite integrability](papers/P045/paper.pdf), connecting P044 with P001/P024 and D1-078.
+R93 produced [P046 · Dispersion reconstruction from phase rates](papers/P046/paper.pdf), connecting P045 with P016 and SEED norm controls.

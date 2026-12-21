@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P046 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Dispersion reconstruction from phase rates}
+\heading{01 \quad Legendre reconstruction}
+For $H=Uf(z)$ with even strictly convex $f$ and
+$\beta=f'(z)$, the matched-speed phase factor is $g=f-z\beta$.
+Differentiating gives $g'=-z$, $g''=-1/f''$.
+Conversely a smooth strictly concave $g$ with the required
+endpoint slope map defines the dual
+$f(z)=\sup_{|\beta|<1}(\beta z+g(\beta))$.
+The root and logcosh matched-speed rate functions recover
+their original source dispersions exactly.
+\heading{02 \quad Finite information}
+Uniform error at most $\epsilon$ in $g$ on a common dual domain
+gives energy error at most $\epsilon$ in the corresponding restricted
+supremum. Sparse measurements provide supporting-line lower bounds.
+A calibrated Lipschitz bound supplies upper cones and a finite
+energy upper enclosure on a compact domain. Point readings alone
+leave between-sample functions free; deriving $z=-g'$ requires
+further regularity. Boundary and domain truncation matter when
+claiming a full dispersion reconstruction.
+\heading{03 \quad Unknown independent share}
+A stipulated observed rate $R=b+(1-b)g$ gives
+$R''(0)=-(1-b)/f''(0)$. If $f''(0)=1$ is independently
+calibrated then $b=1+R''(0)$. Without that calibration two
+distinct share/dispersion pairs can produce the same entire rate
+curve. The rest rate $R(0)=1$ does not identify share, and
+$b=1$ hides the moving curve. A finite sensor set supplies
+only conditional curvature constraints.
+\newpage
+\banner{CANDIDATE FAMILY AND TEST}
+\heading{04 \quad A continuous comparison family}
+Take $g_\lambda=(1-\lambda)g_R+\lambda g_L$,
+$0\le\lambda\le1$, using P045 root and logcosh rates.
+The mixture is strictly concave on the interior, normalized
+at rest with the same Newton curvature and full endpoint
+slope map. Its dual through $z=-g_\lambda'$ is convex
+and speed bounded. Near rest the rate differs from root
+by $\lambda\beta^4/24+O(\beta^6)$; at the speed boundary
+$g_\lambda$ approaches $\lambda(1-\ln2)$.
+For $\lambda>0$ and nonzero speed the SEED norm
+$\beta^2+g_\lambda^2$ exceeds one. Only the root case
+satisfies that additional equality throughout the domain.
+\heading{05 \quad Finite phase/momentum test}
+For a common model, $-\Delta g/\Delta\beta$ equals the
+average calibrated $z$ over the speed interval.
+Monotonicity puts that average between endpoint momenta.
+A finite sensor interval gives a necessary consistency bound
+without differentiating noisy data.
+For root momentum mixed with logcosh rate, the interval
+$.1$--$.2$ hides the discrepancy, but $.6$--$.62$ rejects
+the hybrid even with endpoint rate errors $10^{-5}$ and
+momentum errors $.001$. The comparison assumes the speed
+and phase scale calibrations and declared measurement class.
+\heading{References and audit}
+{\small R93 frozen plan \texttt{9ac5e4b}; SEED \texttt{04680c8}
+dispersion control, time-matters \texttt{4ba43553} D1-065/D1-078,
+P001, P016, P024, P044 and P045. R93 inverse, calibration,
+mixture and consistency evidence. Exact and 60-digit controls.
+Conditional phase-rate model and calibrated coordinates.}
+\finalpage
+\end{document}
