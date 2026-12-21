@@ -1,5 +1,7 @@
 # Current checkpoint · 2026-12-21
 
+[Session 13 · Inertia and finite transfer](FINDINGS/session-13.md)
+
 [Session 12 · Fundamental energy response](FINDINGS/session-12.md) · [Ranked follow-up](docs/NEXT-FIVE.md)
 
 [Session 11 first batch](FINDINGS/session-11.md) · [Current queue](docs/NEXT-FIVE.md)
@@ -594,3 +596,7 @@ R156, E-096–100, plan b66da17, results c09f8d2. Five analytical arms and two i
 R157, E-101–105. Base 3894bb4, plan c474377, follow-up af68fbd, proof b762598. Three internal reviews with adjudications. [Proof and graph](FINDINGS/session-12.md). Prior queue archived in docs/session-11-priorities.json. Pin capture and commands in experiments/R157/RUN-001.md. Five next questions ranked on the board. First concrete action: freeze the joint reciprocal and center-of-energy observations in the general Legendre family, classify their shared solutions and distinguish a fixed reference from a velocity-dependent integration function. The formal countermodel J has no established apparatus. Keep the notes conditional until the comparison is complete.
 
 Second follow-up 5315553 (plan), 1c0326f (proof), E-106. The reference curve plus incremental momentum and heat data now reconstruct the full Legendre family. The revised first action is to test finite reference readings against a smooth velocity bump and derive a certified interval bound under an independently stated regularity constraint. Then compare finite transfer averages for state-dependent A(U). The full earlier queue is preserved in the archive.
+
+## Session 13 · 2026-12-22
+
+R158, E-107–111. [Results and graph](FINDINGS/session-13.md), [review and pins](experiments/R158/RUN-001.md). Five arms plus three amendments in one analytical batch. Previous priorities in docs/session-12-priorities.json. Run bash experiments/R151/audit/replay.sh and .venv/bin/python experiments/R158/check.py. Regenerate with .venv/bin/python tools/research.py board > docs/NEXT-FIVE.md and run .venv/bin/python experiments/B02/check.py after commit. First action is to bound the effect of correlated timing errors on both coordinates of the three-work estimator. Then bound the two-speed chord gap for a regularity-limited transition. Physical realization of the additive stress ledger and empirical limits on J remain open.

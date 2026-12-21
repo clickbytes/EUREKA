@@ -1,5 +1,7 @@
 # Research findings
 
+[Session 13 · Inertia and finite transfer](session-13.md)
+
 [Session 12 · Reciprocal energy responses](session-12.md)
 
 [First session 11 batch · Joint detector uncertainty](session-11.md)
