@@ -1,0 +1,22 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P063 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Band mass from finite scans under a density cap}
+\heading{Triangular CDF recovery}
+Let $f$ be a probability density on $[-1,1]$ with $0\le f\le L$, so $L\ge1/2$. Let $C(\beta)=\int_{-1}^\beta f(u)du$ and $K(\beta)=\int(u-\beta)|u-\beta|f(u)du$. P050 gives $K''=2(1-2C)$. The centered second difference $D_h^2K(0)$ is a triangular average of $K''$, with kernel $(h-|x|)/h^2$ for $|x|\le h$. Consequently $\widehat C=(2-D_h^2K)/4$ has smoothing bias at most $Lh/3$. With reading error at most $\epsilon$ per scan, the second difference error is at most $4\epsilon/h^2$, hence
+\[
+ |\widehat C-C(0)|\le Lh/3+\epsilon/h^2.
+\]
+Because densities have no atom at zero, target band mass is $p=\int_0^1f=1-C(0)$. The same error bound certifies $p$. Balancing terms gives $h=(6\epsilon/L)^{1/3}$ and error $O(L^{2/3}\epsilon^{1/3})$ when $h<1$. The stencil uses speeds $-h,0,h$ and respects the calibrated interval.
+\heading{Transport comparison}
+For two densities each bounded by $L$, under a coupling of cost $W_1$, differing band membership with displacement at most $\delta$ requires one endpoint in the boundary strip of width $\delta$ at zero; both marginal strip masses sum to at most $2L\delta$. Longer moves have probability at most $W_1/\delta$. Optimizing gives $|p_\nu-p_\rho|\le\min(1,2\sqrt{2LW_1})$. This is a valid but weaker conversion than the scan certificate, and it relies on the density cap on both laws.
+\heading{Matching lower rate}
+For $0<h\le 1/2$, partition $[-2h,2h]$ into four cells $I_j=[(j-2)h,(j-1)h]$ and let $g_h$ equal $\lambda(-1,3,-3,1)$ on the successive cells and zero elsewhere. Third finite differences annihilate polynomials through degree two, so $\int u^k g_h=0$ for $k=0,1,2$. Thus $f_\pm=1/2\pm g_h$ are normalized, have the same first two moments, and obey $0\le f_\pm\le L$ if $0<3\lambda\le\min(1/2,L-1/2)$. Their band mass contrast is $4\lambda h$. Outside the bump support the scan difference vanishes by the quadratic kernel and moment cancellation. Inside, $|u-\beta|\le4h$ and $\int|g_h|=8\lambda h$, giving $\sup_\beta|K_+-K_-|\le256\lambda h^3$. For $L>1/2$ fixed, choose $h$ proportional to $\epsilon^{1/3}$ so record error boxes overlap while band contrast is proportional to $\epsilon^{1/3}$. This matches the upper exponent. At $L=1/2$ only the uniform density is feasible and there is no ambiguity.
+\heading{Controls and limits}
+The uniform density has $p=1/2$, $m_1=0$, $m_2=1/3$. The moment-preserving bump checks exact zero perturbations in orders zero through two. Point masses are outside the density theorem; their presence invalidates its smoothing bias. For thresholds near a speed endpoint, one-sided stencils must remain inside the calibrated domain and have altered constants. A band indicator is not itself smooth; stability here comes from the explicit density cap, not from scan data implying regularity.
+\heading{References and audit}
+P050/F03 supplies triangular smoothing and noise propagation; R102 supplies the unrestricted-measure obstruction. SIRA pin \texttt{c3aba9c3d5674c2bb3574b4199a6ba1ce8501b3f}; MATTER pin \texttt{bd4b4f2e}. R110 plan \texttt{1fb66a2}. Reproduce with \texttt{python experiments/R110/check.py}.
+\finalpage
+\end{document}

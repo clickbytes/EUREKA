@@ -549,6 +549,49 @@ graph TD
     P059_F03 --> P059_F04
     P059_A03 --> P059_F05
     P059_F02 --> P059_F05
+    P060_A01 --> P060_F01
+    P060_A01 --> P060_F02
+    P060_A02 --> P060_F02
+    P059_F02 --> P060_F02
+    P060_A02 --> P060_F03
+    P060_A03 --> P060_F03
+    P060_F02 --> P060_F03
+    P060_A01 --> P060_F04
+    P060_F01 --> P060_F04
+    P060_A02 --> P060_F05
+    P060_A03 --> P060_F05
+    P060_F03 --> P060_F05
+    P060_F04 --> P060_F05
+    P061_A01 --> P061_F01
+    P061_A02 --> P061_F01
+    P001_F02 --> P061_F01
+    P057_F04 --> P061_F01
+    P061_A01 --> P061_F02
+    P061_A03 --> P061_F02
+    P001_F02 --> P061_F02
+    P061_A01 --> P061_F03
+    P061_A04 --> P061_F03
+    P061_F02 --> P061_F03
+    P061_A05 --> P061_F04
+    P044_F01 --> P061_F04
+    P044_F02 --> P061_F04
+    P061_A06 --> P061_F05
+    P044_F03 --> P061_F05
+    P061_F01 --> P061_F05
+    P062_A01 --> P062_F01
+    P062_A02 --> P062_F01
+    P017_F03 --> P062_F01
+    P062_A01 --> P062_F02
+    P062_F02 --> P062_F03
+    P062_F01 --> P062_F04
+    P062_A04 --> P062_F05
+    P063_A01 --> P063_F01
+    P050_F03 --> P063_F01
+    P063_F01 --> P063_F02
+    P063_A01 --> P063_F03
+    P063_A01 --> P063_F04
+    P063_F01 --> P063_F05
+    P063_F04 --> P063_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1241,3 +1284,63 @@ graph TD
 | F03 | Disjoint fixed-moment witness | COUNTEREXAMPLE | d=1/(3n), lambda=8/11, W1=lambda d and scan sup<=54 lambda d^3; m1=0,m2=1/3 | n>=2, local four-atom pairs plus common symmetric endpoint mixture | R106 |
 | F04 | Optimal stability exponent | DERIVED | no uniform W1<=C delta^alpha for alpha>1/3 | unrestricted probability measures with fixed first two moments under ideal scan | R106 |
 | F05 | Finite-grid noisy scan bound | DERIVED | W1<=6(epsilon+h^2/2)^(1/3) | uniform mesh width h; pair-scan node errors <=epsilon (individual scan errors e imply epsilon=2e); exact endpoint values; epsilon+h^2/2<=1 | R106 |
+
+## [P060](../papers/P060/paper.pdf) · revision 1
+
+- **A01** Probability measures on [-1,1] with equal mass and ideal calibrated P050 absorber kernel
+- **A02** First and second moment differences bounded by eta1 and eta2
+- **A03** Finite uniform scan grid with pair-discrepancy node error epsilon
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Exterior endpoint polynomial | DERIVED | K(t)=-b+2ta for t>=1; K(t)=b-2ta for t<=-1 | a=int x d(P-Q), b=int x^2 d(P-Q); endpoint atoms included | R107 |
+| F02 | Full-scan mismatch stability | DERIVED | D0=delta+eta2+4eta1; W1<=min(2,6 D0^(1/3)) | full scan bound delta on [-1,1]; arbitrary probability measures | R107 |
+| F03 | Finite-grid stability | DERIVED | D0=epsilon+H^2/2+4g+eta2+4eta1; W1<=min(2,6D0^(1/3)) | maximum grid gap H; endpoint gap g=1-b0; pair scan error epsilon | R107 |
+| F04 | Endpoint moment recovery | DERIVED | a=(K(1)+K(-1))/4; b=(K(-1)-K(1))/2; accessible endpoint error r=epsilon+4g | endpoint limits or interior probes at plus/minus b0 with g=1-b0 | R107 |
+| F05 | Combined calibration | DERIVED | eta1*=min(eta1,r/2), eta2*=min(eta2,r); D0=epsilon+H^2/2+4g+eta2*+4eta1* | external and endpoint-derived bounds; pair-scan error epsilon; dependence stated | R107 |
+
+## [P061](../papers/P061/paper.pdf) · revision 1
+
+- **A01** Positive relativistic Hamiltonian E(p,m)=sqrt(p^2 c^2+m^2 c^4), m>0, plane-wave phase S=px-Et
+- **A02** T01 coherent diagonal branches at one common velocity/worldline and shared phase reference event
+- **A03** T02 fixed lab momentum, distinct positive masses; no common velocity worldline asserted
+- **A04** T03 derivatives are evaluated at fixed p; midpoint bound uses sup mass curvature on interval
+- **A05** T04 uses P044 stipulated calorimeter transfer responses; pure mass transfer and infinitesimal limit where stated
+- **A06** T05 stable phase offset, coherent nonzero visibility; mass inference requires stated alias resolution conditions
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Equal-velocity common-path phase | DERIVED | Delta S=(v Delta p-Delta E)t=-Delta m c^2 t/gamma=-Delta m c^2 tau | common velocity &#124;v&#124;<c; coherent branches; common worldline | R108 |
+| F02 | Fixed-momentum finite gap | DERIVED | Delta E=c^2(sqrt(m_b^2+(p/c)^2)-sqrt(m_a^2+(p/c)^2)) | fixed p; m_a,m_b>0 | R108 |
+| F03 | Mass derivative and curvature | DERIVED | E_m=c^2 m/sqrt(m^2+(p/c)^2); E_mm=c^2(p/c)^2/[m^2+(p/c)^2]^(3/2)>=0; &#124;Delta E-Delta m E_m(mid)&#124;<=sup&#124;E_mm&#124; Delta m^2/8 | fixed p; m>0 | R108 |
+| F04 | Calorimeter response comparison | CONDITIONAL | fixed-p and matched-speed energy responses both approach 1/gamma infinitesimally; plane-wave phase S=-(H-pv)t has the opposite sign | P044 stipulated transfer model; b=0 differential limit | R108 |
+| F05 | Phase alias and mass inference | CONDITIONAL | Delta m aliases by 2 pi hbar/(c^2 Delta tau) after two-event offset cancellation; phase S carries minus sign | stable offset; nonzero visibility; event separation Delta tau>0 | R108 |
+
+## [P062](../papers/P062/paper.pdf) · revision 1
+
+- **A01** Ideal clock proper-time integrand h(u)=sqrt(1-u^2), speeds u in [0,1]
+- **A02** Angular/speed probability law; strict massive class may exclude u=1
+- **A03** Measured m=E u, q=E u^2 or transport record
+- **A04** Optional finite calibrated Lorentz-factor average g=E gamma, gamma=(1-u^2)^(-1/2)
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | B=1 moment interval | DERIVED | m^2<=q<=m; H((m-q)/(1-m),1)<=E h<=H(0,q/m), boundaries by equality laws | closed speed interval; strict massive feasibility requires q<m for m>0; lower endpoint is an infimum | R109 |
+| F02 | Endpoint Holder stability | BOUND | &#124;h(u)-h(v)&#124;<=sqrt(2&#124;u-v&#124;); exponent 1/2 sharp | u,v in [0,1] | R109 |
+| F03 | Transport proper-time enclosure | BOUND | &#124;E_nu h-E_rho h&#124;<=sqrt(2 W1(nu,rho)) | probability laws on [0,1] | R109 |
+| F04 | Robust moment record | DERIVED | optimize closed-class sharp endpoints over rectangle intersect m^2<=q<=m; strict class additionally q<m for m>0 | closed interval optimization; strict class also requires q<m for m>0, and rejects intersections only at q=m>0 | R109 |
+| F05 | Lorentz-factor certificate | BOUND | 1/g<=E h<=1 for g=E gamma finite; bounds sharp as infimum/supremum | gamma>=1 | R109 |
+
+## [P063](../papers/P063/paper.pdf) · revision 1
+
+- **A01** Probability density f on [-1,1], 0<=f<=L, L>=1/2; ideal P050 scan K
+- **A02** Target band [0,1], known density cap L
+- **A03** Per-scan absolute error epsilon; no atoms
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Triangular CDF estimate | BOUND | &#124;C_hat(0)-C(0)&#124;<=L h/3+epsilon/h^2 | 0<h<1, scans at -h,0,h | R110 |
+| F02 | Band mass upper bound | BOUND | &#124;p_hat-p&#124;<=L h/3+epsilon/h^2 for p=1-C(0) | density cap L | R110 |
+| F03 | Transport comparison | BOUND | &#124;p_nu-p_rho&#124;<=min(1,2 sqrt(2 L W1(nu,rho))) | both densities bounded by L | R110 |
+| F04 | Moment-preserving lower witness | COUNTEREXAMPLE | four-cell signed bump annihilates moments 0,1,2; band contrast 4 lambda h, scan difference<=256 lambda h^3 | L>1/2, 0<3lambda<=min(1/2,L-1/2), 0<h<=1/2 | R110 |
+| F05 | Optimized noise exponent and stencil | DERIVED | h=(6 epsilon/L)^(1/3), error O(epsilon^(1/3)); lower witness matches exponent | 0<h<1; centered stencil speeds legal | R110 |

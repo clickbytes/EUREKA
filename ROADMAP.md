@@ -86,3 +86,5 @@ R104 produced [P056 · Finite noisy Legendre reconstruction](papers/P056/paper.p
 R101 produced [P057 · Emission reachability and clock inference](papers/P057/paper.pdf).
 R105 produced [P058 · Smooth angular sensor allocation](papers/P058/paper.pdf).
 R106 produced [P059 · Angular transport stability](papers/P059/paper.pdf).
+
+R107–R110 produced [P060](papers/P060/paper.pdf), [P061](papers/P061/paper.pdf), [P062](papers/P062/paper.pdf) and [P063](papers/P063/paper.pdf). See [session results and next graph](FINDINGS/session-03.md).

@@ -16,7 +16,7 @@ EUREKA compares physical models one assumption at a time. Every paper ends with 
 
 ## Next research graph
 
-[Emission reachability and operational phase](experiments/R101/PLAN.md) continues R100’s recoil-order witness and reduced-history bounds. Five proposed targets, execution pending.
+[Latest findings](FINDINGS/session-03.md) · [Photon ordering](experiments/R111/PLAN.md) · [Spectral channels](experiments/R112/PLAN.md)
 
 ## First working paper
 

@@ -1,5 +1,7 @@
 # Research findings
 
+[Session summary · E-041 through E-050](session-03.md)
+
 [Evidence register](EVIDENCE.md) · [Session report](../RESEARCH-SESSION-2026-12-21-02.md) · [Pinned inputs](../docs/pins.json)
 
 ## Three cases where a reduced record loses information

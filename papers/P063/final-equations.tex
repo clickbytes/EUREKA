@@ -1,0 +1,31 @@
+\titleline{Final model equations · P063}
+\heading{A01 · Density and scan}
+\[
+ 0\le f\le L,\quad \int_{-1}^1f=1,\quad C(\beta)=\int_{-1}^\beta f,\quad K(\beta)=\int_{-1}^1(u-\beta)|u-\beta|f(u)du.
+\]
+\heading{F01 · Triangular CDF and band estimate}
+\[
+ D_h^2K(0)=\frac{K(h)-2K(0)+K(-h)}{h^2},\quad \widehat C(0)=\frac{2-D_h^2K(0)}4,\quad p=1-C(0).
+\]
+\[
+ |\widehat p-p|\le Lh/3+\epsilon/h^2,\qquad 0<h<1.
+\]
+\heading{F02 · Optimized stencil}
+\[
+ h_*=(6\epsilon/L)^{1/3},\qquad |\widehat p-p|\le Lh_*/3+\epsilon/h_*^2=O(L^{2/3}\epsilon^{1/3}).
+\]
+\heading{F03 · Transport comparison}
+\[
+ |p_\nu-p_\rho|\le\inf_{\delta>0}\min\{1,2L\delta+W_1/\delta\}=\min\{1,2\sqrt{2LW_1}\}.
+\]
+\heading{F04 · Moment-preserving witness}
+\[
+ g_h=\lambda(-1,3,-3,1)\text{ on four cells of width }h\le1/2,\quad f_\pm=1/2\pm g_h.\]\[ 0<3\lambda\le\min(1/2,L-1/2).
+\]
+\[
+ \int u^kg_h=0\ (k=0,1,2),\quad |p_+-p_-|=4\lambda h,\quad \|K_+-K_-\|_\infty\le256\lambda h^3.
+\]
+\heading{F05 · Error exponent}
+\[
+ L>1/2:\quad \text{upper error }O(\epsilon^{1/3}),\quad \text{witness lower error }\Omega(\epsilon^{1/3});\qquad L=1/2:\ f\equiv1/2.
+\]

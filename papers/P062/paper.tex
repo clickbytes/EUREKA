@@ -1,0 +1,26 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P062 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Proper-time stability at the null boundary}
+\heading{Moment interval at cap one}
+Under the ideal-clock metric model, normalized proper time is $\tau/T=E h(U)$, $h(u)=\sqrt{1-u^2}$. Let $U\in[0,1]$ with $m=EU$ and $q=EU^2$. Positivity of variance and $U(1-U)\ge0$ give $m^2\le q\le m$. At $q=m^2$ the law is $\delta_m$; at $q=m$ it is $(1-m)\delta_0+m\delta_1$ in the closed class. Strict massive feasibility requires $q<m$ when $m>0$; $m=q=0$ is allowed. For interior moments define $a=(m-q)/(1-m)$ and $b=q/m$. The same Hermite interpolation argument as P017 gives the closed-class interval
+\[
+ H(a,1)\le E h(U)\le H(0,b),\qquad H(x,y)=\frac{(y-m)h(x)+(m-x)h(y)}{y-x}.
+\]
+The upper endpoint is attained on $\{0,b\}$. The lower endpoint on $\{a,1\}$ is an infimum for strict massive histories. For each cap $B$ with $q/m<B<1$, the two-point law on $\{a_B,B\}$, $a_B=(Bm-q)/(B-m)$, matches the exact moments; as $B\uparrow1$ it converges to the closed extremizer. With mean alone the range is $[1-m,h(m)]$ in closure, with lower endpoint only approached for $0<m<1$.
+\heading{Endpoint Holder and transport stability}
+For $u,v\in[0,1]$,
+\[
+ |h(u)-h(v)|\le\sqrt{|u^2-v^2|}\le\sqrt{2|u-v|}.
+\]
+This exponent is sharp: $h(1)-h(1-\delta)=\sqrt{2\delta-\delta^2}\sim\sqrt{2\delta}$. For any coupling $(U,V)$, Cauchy/Jensen gives $|E h(U)-E h(V)|\le\sqrt{2E|U-V|}$; taking the optimal coupling yields $\sqrt{2W_1(\nu,\rho)}$. Thus transport changes are stable but not uniformly Lipschitz near the null endpoint.
+\heading{Moment errors and added signal}
+For errors on measured $(m,q)$, first intersect the rectangle with the closed wedge $0\le m\le1$, $m^2\le q\le m$ and optimize the continuous closed-class bounds there. For the strict massive class also require $q<m$ when $m>0$; reject if the rectangle intersects only the unattainable boundary $q=m>0$. The closed lower bound is an infimum wherever strict laws exist. No cap-uniform derivative bound is claimed.
+
+A conditional additional channel is a finite calibrated Lorentz-factor average $g=E\gamma$, $\gamma=(1-U^2)^{-1/2}$. Since $h=1/\gamma$ and reciprocal is convex, Jensen gives $1/g\le E h\le1$. Constant $\gamma=g$ attains the lower bound. Mixing $\gamma=1$ with an increasingly large finite value while holding the mean at $g$ makes $E h$ approach one, so the upper bound is sharp as a supremum. This channel is not direct proper-time measurement and may be difficult to calibrate near null speed.
+\heading{References and audit}
+P017/F03 supplies the bounded-moment extremal method; the cap-one result is its continuous endpoint extension. Time-matters pin `4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1`; SIRA pin `c3aba9c3d5674c2bb3574b4199a6ba1ce8501b3f`. R109 frozen plan `103ea91`. Reproduce with `python experiments/R109/check.py`. No new clock model or empirical claim.
+\finalpage
+\end{document}

@@ -1,0 +1,33 @@
+\titleline{Final model equations · P062}
+\heading{A01 · Clock and moments}
+\[
+ h(u)=\sqrt{1-u^2},\quad \tau/T=E h(U),\quad m=EU,\quad q=EU^2,\quad 0\le U\le1.
+\]
+\heading{F01 · Moment boundary and interval}
+\[
+ m^2\le q\le m;\quad q=m^2:\nu=\delta_m;\quad q=m:\nu=(1-m)\delta_0+m\delta_1.
+\]
+\[
+ a=\frac{m-q}{1-m},\quad b=\frac qm,\quad H(x,y)=\frac{(y-m)h(x)+(m-x)h(y)}{y-x},
+ \quad H(a,1)\le E h\le H(0,b).
+\]
+For strict massive speeds, require q<m when m>0; q=m>0 is closed-class only. The lower endpoint is an infimum.
+\heading{F02 · Endpoint Holder modulus}
+\[
+ |h(u)-h(v)|\le\sqrt{2|u-v|};\qquad h(1)-h(1-\delta)\sim\sqrt{2\delta}.
+\]
+\heading{F03 · Transport bound}
+\[
+ |E_\nu h-E_\rho h|\le\sqrt{2W_1(\nu,\rho)}.
+\]
+\heading{F04 · Robust moments}
+\[
+ \mathcal M=([\hat m-\eta_m,\hat m+\eta_m]\times[\hat q-\eta_q,\hat q+\eta_q])\cap\{(m,q):m^2\le q\le m,0\le m\le1\}.
+\]
+\[
+ \min_{\mathcal M}H(a,1)\le E h\le\max_{\mathcal M}H(0,b);\quad \mathcal M=\varnothing\Rightarrow\text{reject}.
+\]
+\heading{F05 · Lorentz-factor certificate}
+\[
+ \gamma=(1-U^2)^{-1/2},\quad g=E\gamma<\infty\quad\Longrightarrow\quad 1/g\le E h\le1.
+\]

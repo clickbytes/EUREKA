@@ -1,0 +1,62 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P060 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Angular scan stability with imperfect moment calibration}
+\heading{01 \quad Question and model}
+Let $P,Q$ be probability laws on $[-1,1]$, $\sigma=P-Q$, with moment
+differences $a=\int x\,d\sigma$ and $b=\int x^2d\sigma$. Under the ideal
+P050 absorber law define $K(t)=\int(x-t)|x-t|d\sigma(x)$ for dimensionless
+sensor speed $t=v/c\in(-1,1)$. We quantify the effect of bounded scan data
+and imperfect first and second moment calibration on axial $W_1$.
+\heading{02 \quad Exact endpoint polynomial}
+For $t\ge1$, the kernel is $-(x-t)^2$; for $t\le-1$ it is $(x-t)^2$.
+Because $\int d\sigma=0$,
+\[
+K(t)=-b+2ta\ (t\ge1),\qquad K(t)=b-2ta\ (t\le-1).
+\]
+Hence $K(1)=-b+2a$, $K(-1)=b+2a$, with exterior slopes $2a,-2a$.
+No density assumption is made and endpoint atoms are included.
+\heading{03 \quad Scan and moment stability}
+Suppose $|K|\le\delta$ on $[-1,1]$, $|a|\le\eta_1$, $|b|\le\eta_2$.
+For a triangular stencil radius $h\le1$, its extension interval adds at
+most $\eta_2+2\eta_1(1+h)\le\eta_2+4\eta_1$ by the endpoint polynomials.
+Put the h-independent $D_0=\delta+\eta_2+4\eta_1$. Since $K''=-4F_\sigma$ and
+$\mathrm{TV}(K'')\le8$, triangular smoothing gives
+\[
+W_1(P,Q)\le4D_0/h^2+2h\le6D_0^{1/3}\quad(0<D_0\le1),
+\]
+using $h=D_0^{1/3}$. For $D_0=0$, $K'''=-4\sigma$ implies $W_1=0$; for
+$D_0>1$ use $W_1\le2$.
+\heading{04 \quad Finite grid and endpoint inference}
+On each grid gap of width at most $h$, $|K''|=4|F_\sigma|\le4$ a.e.;
+linear interpolation has error at most $h^2/2$. Pair-scan node error
+$\epsilon$ adds directly. If endpoint-nearest nodes are $\pm b_0$,
+$g=1-b_0$, the bound $|K'|\le4$ gives endpoint extension error at most
+$4g$. With largest grid gap $H$, a safe stencil cap is
+$D_0=\epsilon+H^2/2+4g+\eta_2+4\eta_1$.
+
+Endpoint values also encode the moment differences:
+\[
+a=\frac{K(1)+K(-1)}4,\qquad b=\frac{K(-1)-K(1)}2.
+\]
+Interior probes at $\pm b_0$ with pair-scan error $\epsilon$ yield endpoint
+errors at most $r=\epsilon+4g$, and thus moment errors $r/2$ and $r$.
+Combine these with independent calibration bounds by taking the smaller
+valid bound for each moment. If the same scan supplies both, these bounds
+are dependent and must not be treated as independent measurements.
+\heading{05 \quad Controls and limitations}
+The exact checks cover endpoint polynomial signs, inversion, moment ranges,
+and the smoothing constant. For probability laws $|a|\le2$ and each second
+moment lies in $[0,1]$. The full-scan bound is conditional on the ideal
+absorber law. The grid estimate is conservative; no empirical detector,
+transverse transport, or optimal acquisition claim is made.
+\heading{References and audit}
+P050 rev. 1/F02 and R106/P059 provide the kernel and matched-moment bound;
+R107 frozen plan `103ea91`. SIRA and MATTER context pins are in
+`docs/pins.json`, not used as physical premises. Reproduce with
+`python experiments/R107/check.py`; see R107/RUN-001.md.
+\newpage
+\input{final-equations.tex}
+\end{document}

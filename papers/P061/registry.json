@@ -1,0 +1,20 @@
+{
+  "paper": "P061",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Positive relativistic Hamiltonian E(p,m)=sqrt(p^2 c^2+m^2 c^4), m>0, plane-wave phase S=px-Et",
+    "A02": "T01 coherent diagonal branches at one common velocity/worldline and shared phase reference event",
+    "A03": "T02 fixed lab momentum, distinct positive masses; no common velocity worldline asserted",
+    "A04": "T03 derivatives are evaluated at fixed p; midpoint bound uses sup mass curvature on interval",
+    "A05": "T04 uses P044 stipulated calorimeter transfer responses; pure mass transfer and infinitesimal limit where stated",
+    "A06": "T05 stable phase offset, coherent nonzero visibility; mass inference requires stated alias resolution conditions"
+  },
+  "equations": [
+    {"id":"F01","model":"Equal-velocity common-path phase","status":"DERIVED","parents":["A01","A02","P001/F02","P057/F04"],"expression":"Delta S=(v Delta p-Delta E)t=-Delta m c^2 t/gamma=-Delta m c^2 tau","domain":"common velocity |v|<c; coherent branches; common worldline","check":"R108"},
+    {"id":"F02","model":"Fixed-momentum finite gap","status":"DERIVED","parents":["A01","A03","P001/F02"],"expression":"Delta E=c^2(sqrt(m_b^2+(p/c)^2)-sqrt(m_a^2+(p/c)^2))","domain":"fixed p; m_a,m_b>0","check":"R108"},
+    {"id":"F03","model":"Mass derivative and curvature","status":"DERIVED","parents":["A01","A04","F02"],"expression":"E_m=c^2 m/sqrt(m^2+(p/c)^2); E_mm=c^2(p/c)^2/[m^2+(p/c)^2]^(3/2)>=0; |Delta E-Delta m E_m(mid)|<=sup|E_mm| Delta m^2/8","domain":"fixed p; m>0","check":"R108"},
+    {"id":"F04","model":"Calorimeter response comparison","status":"CONDITIONAL","parents":["A05","P044/F01","P044/F02"],"expression":"fixed-p and matched-speed energy responses both approach 1/gamma infinitesimally; plane-wave phase S=-(H-pv)t has the opposite sign","domain":"P044 stipulated transfer model; b=0 differential limit","check":"R108"},
+    {"id":"F05","model":"Phase alias and mass inference","status":"CONDITIONAL","parents":["A06","P044/F03","F01"],"expression":"Delta m aliases by 2 pi hbar/(c^2 Delta tau) after two-event offset cancellation; phase S carries minus sign","domain":"stable offset; nonzero visibility; event separation Delta tau>0","check":"R108"}
+  ]
+}

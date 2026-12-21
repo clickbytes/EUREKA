@@ -1,0 +1,11 @@
+{
+ "paper":"P063","revision":1,"state":"working-paper",
+ "assumptions":{"A01":"Probability density f on [-1,1], 0<=f<=L, L>=1/2; ideal P050 scan K","A02":"Target band [0,1], known density cap L","A03":"Per-scan absolute error epsilon; no atoms"},
+ "equations":[
+  {"id":"F01","model":"Triangular CDF estimate","status":"BOUND","parents":["A01","P050/F03"],"expression":"|C_hat(0)-C(0)|<=L h/3+epsilon/h^2","domain":"0<h<1, scans at -h,0,h","check":"R110"},
+  {"id":"F02","model":"Band mass upper bound","status":"BOUND","parents":["F01"],"expression":"|p_hat-p|<=L h/3+epsilon/h^2 for p=1-C(0)","domain":"density cap L","check":"R110"},
+  {"id":"F03","model":"Transport comparison","status":"BOUND","parents":["A01"],"expression":"|p_nu-p_rho|<=min(1,2 sqrt(2 L W1(nu,rho)))","domain":"both densities bounded by L","check":"R110"},
+  {"id":"F04","model":"Moment-preserving lower witness","status":"COUNTEREXAMPLE","parents":["A01"],"expression":"four-cell signed bump annihilates moments 0,1,2; band contrast 4 lambda h, scan difference<=256 lambda h^3","domain":"L>1/2, 0<3lambda<=min(1/2,L-1/2), 0<h<=1/2","check":"R110"},
+  {"id":"F05","model":"Optimized noise exponent and stencil","status":"DERIVED","parents":["F01","F04"],"expression":"h=(6 epsilon/L)^(1/3), error O(epsilon^(1/3)); lower witness matches exponent","domain":"0<h<1; centered stencil speeds legal","check":"R110"}
+ ]
+}
