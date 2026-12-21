@@ -1,0 +1,11 @@
+PASS exact lattice inverse and D1-043 norm
+PASS continuum calibration bias and lattice correction
+PASS rest degeneracy and invalid-data rejection
+k,theta,v,D,h = 0.5 0.7 0.494674286322424321 0.762688091724391646 0.869078448962692989
+b,R,bhat,bias = 0.2 0.810150473379513317 -0.450101416583338016 -0.650101416583338016
+true b=0 inferred share = -0.81262677072917252
+PASS exact phase/rate expansions and lattice norm slack
+PASS 50-digit continuum phase, signed/rest controls and leading slack
+PASS nonlinear P=sin(k), Pprime=0 endpoint, and linear P control
+normalized tolerance=1e-8; exact identities symbolic
+PASS R73/T05 monotone ratio, sharp joint inverse, invalid data and low-speed conditioning

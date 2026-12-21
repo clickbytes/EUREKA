@@ -128,6 +128,17 @@ graph TD
     P023_F05 --> P025_F04
     P025_A04 --> P025_F05
     P023_F03 --> P025_F05
+    P026_A01 --> P026_F01
+    P026_F01 --> P026_F02
+    P026_A02 --> P026_F02
+    P024_F02 --> P026_F02
+    P026_A01 --> P026_F03
+    P001_F02 --> P026_F03
+    P026_A03 --> P026_F04
+    P024_F02 --> P026_F04
+    P026_F01 --> P026_F05
+    P026_F02 --> P026_F05
+    P026_A02 --> P026_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -301,3 +312,17 @@ graph TD
 | F03 | Constant-w lapse | DERIVED | N2/N1=(P1/P2)^(w/(1+w)) | positive pressure endpoints | R72 |
 | F04 | TOV scaling | DERIVED | r,m scale lambda^-1/2; eps,P scale lambda; chi invariant | same scaled EOS and boundary | R72 |
 | F05 | Trace weighted bound | DERIVED | (1-3wmax)/(1+3wmax)<=trace/(Mc²)<=1 | weighted average; w nonnegative | R72 |
+
+## [P026](../papers/P026/paper.pdf) · revision 1
+
+- **A01** time-matters D1-043/D1-060 positive branch central lattice zone; dimensionless shared speed unit
+- **A02** time-matters D1-068 affine rate with constant share
+- **A03** time-matters D1-084 nonlinear canonical dispersion, differentiable momentum transform
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Native inverse | DERIVED | cos(theta)=abs(v)/sqrt(1-D²); k=atan(v sin(theta)/(D cos(theta))) | moving image v²+D²<1, v!=0, 0<D<1 | R73 |
+| F02 | Share bias | DERIVED | bhat=b-(1-b)h(1-cos(k))/(1-h) | nonzero speed; h=sqrt(1-v²) | R73 |
+| F03 | Continuum limit | DERIVED | omega=lambda E-lambda³ p²m²/(6E)+O(lambda^5); D²+v²-1=-v² tan²(theta) | fixed p,m>0, small lambda | R73 |
+| F04 | Momentum map | DERIVED | R²+(v/Pprime)²=1; v=P Pprime/H | Pprime nonzero; undivided norm elsewhere | R73 |
+| F05 | Two-speed inverse | DERIVED | q1/q2=(1-sqrt(1-t u1))/(1-sqrt(1-t u2)); b=1-q1/f_t(u1) | unique admissible root; nonzero distinct speeds | R73 |

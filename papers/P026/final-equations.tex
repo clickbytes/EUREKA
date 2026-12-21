@@ -1,0 +1,41 @@
+\titleline{Lattice observables and calibration}
+Positive branch $\cos\omega=\cos k\cos\theta$,
+$|k|<\pi/2$, $0<\theta<\pi/2$. Lattice variables dimensionless.
+$v$ in sites per step in a shared unit; $D=\partial_\theta\omega$.
+\heading{F01 \quad Inverse}
+\[
+ \boxed{\theta=\arccos(|v|/\sqrt{1-D^2}),\quad
+ k=\arctan(v\sin\theta/(D\cos\theta))}
+\]
+Moving domain $v\ne0$, $0<D<1$, $v^2+D^2<1$.
+At $(v,D)=(0,1)$, the gap is unidentified.
+\heading{F02 \quad Continuum calibration bias}
+With $R=b+(1-b)D$, $h=\sqrt{1-v^2}$ and $v\ne0$,
+\[
+ \boxed{\widehat b=b-(1-b)h(1-\cos k)/(1-h)}
+\]
+Bias is nonpositive. Lattice calibration uses $b=(R-D)/(1-D)$.
+\heading{F03 \quad Continuum expansion}
+$k=\lambda p$, $\theta=\lambda m$, $E=\sqrt{p^2+m^2}$,
+$m>0$ fixed. As $\lambda\downarrow0$,
+\[
+ \boxed{\omega=\lambda E-\lambda^3p^2m^2/(6E)+O(\lambda^5),
+ \quad D^2+v^2-1=-v^2\tan^2\theta}
+\]
+The residual begins at $-\lambda^2p^2m^2/E^2$.
+\heading{F04 \quad Momentum Jacobian}
+For $H=\sqrt{P(k)^2+m^2}$, $R=m/H$ and $v=P P'/H$,
+\[
+ \boxed{R^2+(\partial H/\partial P)^2=1,\quad
+ R^2+(v/P')^2=1\ \ (P'\ne0).}
+\]
+A constant $P'$ gives a constant physical speed calibration.
+\heading{F05 \quad Two-speed joint inverse}
+$0<u_1<u_2<1$, $t=\sec^2\theta$, $q_j=1-R_j>0$, $1<t<1/u_2$.
+\[
+ \boxed{\frac{q_1}{q_2}=\frac{1-\sqrt{1-tu_1}}{1-\sqrt{1-tu_2}},
+ \quad b=1-\frac{q_1}{1-\sqrt{1-tu_1}}}
+\]
+Unique monotone root if the ratio lies strictly between its
+two domain-endpoint limits and $b\in[0,1)$. At $b=1$ or equal
+speeds the inverse is degenerate.

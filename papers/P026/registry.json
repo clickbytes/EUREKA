@@ -1,0 +1,73 @@
+{
+  "paper": "P026",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "time-matters D1-043/D1-060 positive branch central lattice zone; dimensionless shared speed unit",
+    "A02": "time-matters D1-068 affine rate with constant share",
+    "A03": "time-matters D1-084 nonlinear canonical dispersion, differentiable momentum transform"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Native inverse",
+      "status": "DERIVED",
+      "parents": [
+        "A01"
+      ],
+      "expression": "cos(theta)=abs(v)/sqrt(1-D²); k=atan(v sin(theta)/(D cos(theta)))",
+      "domain": "moving image v²+D²<1, v!=0, 0<D<1",
+      "check": "R73"
+    },
+    {
+      "id": "F02",
+      "model": "Share bias",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "A02",
+        "P024/F02"
+      ],
+      "expression": "bhat=b-(1-b)h(1-cos(k))/(1-h)",
+      "domain": "nonzero speed; h=sqrt(1-v²)",
+      "check": "R73"
+    },
+    {
+      "id": "F03",
+      "model": "Continuum limit",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P001/F02"
+      ],
+      "expression": "omega=lambda E-lambda³ p²m²/(6E)+O(lambda^5); D²+v²-1=-v² tan²(theta)",
+      "domain": "fixed p,m>0, small lambda",
+      "check": "R73"
+    },
+    {
+      "id": "F04",
+      "model": "Momentum map",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "P024/F02"
+      ],
+      "expression": "R²+(v/Pprime)²=1; v=P Pprime/H",
+      "domain": "Pprime nonzero; undivided norm elsewhere",
+      "check": "R73"
+    },
+    {
+      "id": "F05",
+      "model": "Two-speed inverse",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "F02",
+        "A02"
+      ],
+      "expression": "q1/q2=(1-sqrt(1-t u1))/(1-sqrt(1-t u2)); b=1-q1/f_t(u1)",
+      "domain": "unique admissible root; nonzero distinct speeds",
+      "check": "R73"
+    }
+  ]
+}

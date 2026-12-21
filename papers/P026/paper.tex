@@ -1,0 +1,107 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P026 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Lattice dispersion and joint clock-share calibration}
+\heading{01 \quad Invert the native lattice observables}
+time-matters D1-043/060 give $\cos\omega=\cos k\cos\theta$,
+$v=\sin k\cos\theta/\sin\omega$, $D=\cos k\sin\theta/\sin\omega$.
+Use the central zone $|k|<\pi/2$, $0<\theta<\pi/2$ and the
+positive branch. Here $v$ is group speed in a single lattice
+unit and $D$ is a dimensionless first-order response.
+From $D^2+v^2/\cos^2\theta=1$ and the ratio $v/D$,
+\[
+ \cos\theta=|v|/\sqrt{1-D^2},\qquad
+ k=\arctan(v\sin\theta/(D\cos\theta)).
+\]
+The exact moving image is $v\ne0$, $0<D<1$, $v^2+D^2<1$.
+These inequalities define a unique admissible gap and momentum.
+Rest gives $(v,D)=(0,1)$ for every gap. The lattice limiting
+speed is $\cos\theta$ in the shared site-per-step unit.
+Distinct gaps thus have distinct limits in that same unit.
+
+\heading{02 \quad Bias from a continuum calibration}
+On the native affine-share model $R=b+(1-b)D$, one could
+incorrectly calibrate with $h=\sqrt{1-v^2}$ instead of $D$.
+But $D=h\cos k$ gives
+\[
+ \widehat b=b-\frac{(1-b)h(1-\cos k)}{1-h}.
+\]
+It is below the correct value whenever $v\ne0,b<1$, and can be
+negative for a valid nonnegative share. For $k=.5,\theta=.7,b=.2$,
+the native rate is $.8101504734$, and the continuum-calibrated
+share becomes $-.4501014166$. This is a model/calibration
+discrepancy, conditional on the native walk and rate assumptions.
+
+\heading{03 \quad Controlled continuum transform}
+Let $k=\lambda p$, $\theta=\lambda m$ for fixed finite $p,m$,
+$m>0$, and $E=\sqrt{p^2+m^2}$. Series inversion gives
+$\omega=\lambda E-\lambda^3p^2m^2/(6E)+O(\lambda^5)$.
+Differentiating yields
+\[
+ v=\frac pE-\frac{\lambda^2 m^2p(p^2+2m^2)}{6E^3}+O(\lambda^4),
+ \quad D=\frac mE-\frac{\lambda^2 p^2m(2p^2+m^2)}{6E^3}+O(\lambda^4).
+\]
+The exact naive unit-speed norm residual is
+$D^2+v^2-1=-v^2\tan^2\theta$, of leading order
+$-\lambda^2p^2m^2/E^2$. The continuum comparison recovers unit
+norm at leading order; its finite-spacing correction has a
+definite negative sign. SI units need an explicit step calibration.
+
+\newpage
+\banner{MOMENTUM AND TWO-SPEED INVERSION}
+\heading{04 \quad Nonlinear momentum transform}
+time-matters D1-084 studies $H(k,m)=\sqrt{P(k)^2+m^2}$,
+$R=m/H$, $v=P P'/H$. In the transformed momentum variable
+$\pi=P(k)$ the square-root norm is $R^2+(\partial H/\partial\pi)^2=1$.
+The native group speed has the extra Jacobian:
+$R^2+(v/P')^2=1$ for $P'\ne0$. At an extremum of $P(k)$,
+$v=0$ can occur with $R<1$; the quotient form then is undefined,
+while the undivided norm remains valid. With $P=\sin k$, the
+Jacobian is $\cos k$; a linear $P=ck$ restores the constant
+calibration. A nonlinear reparametrization of dispersion cannot
+retain the original group velocity unchanged everywhere.
+D1-084 proves the common-time condition $P''=0$ within the
+specified model; this comparison makes explicit the variable
+change relative to SEED's homogeneous momentum.
+
+\heading{05 \quad Infer both gap and share}
+At two distinct positive speed magnitudes, write $u_j=v_j^2$,
+$0<u_1<u_2<1$, $t=\sec^2\theta$, and $a=1-b$.
+Observed normalized rate deficits are
+$q_j=1-R_j=a(1-\sqrt{1-tu_j})$.
+For $a>0$, their ratio is
+\[
+ \rho=\frac{q_1}{q_2}
+ =\frac{u_1}{u_2}\frac{1+\sqrt{1-tu_2}}{1+\sqrt{1-tu_1}}.
+\]
+It decreases strictly for $1<t<1/u_2$: the derivative of
+$\ln\rho$ is
+$(1/\sqrt{1-tu_1}-1/\sqrt{1-tu_2})/(2t)<0$.
+The endpoints are open. Hence require
+\[
+ 1-\sqrt{1-u_1/u_2}<\rho<
+ \frac{1-\sqrt{1-u_1}}{1-\sqrt{1-u_2}} .
+\]
+Then solve uniquely for $t$ and set $b=1-q_1/(1-\sqrt{1-tu_1})$;
+reject if the resulting share is outside $[0,1)$.
+A rest readout or equal speeds supplies no second constraint,
+and $b=1$ makes both deficits zero. At low speed,
+$\rho=(u_1/u_2)[1+t(u_1-u_2)/4+O(t^2u_2^2)]$.
+The derivative magnitude shrinks as both speeds approach zero,
+so exact injectivity does not guarantee precise estimation.
+This transformation combines the pinned D1-068 affine-rate
+model with the D1-069 gap-dependent rate matrix.
+
+\heading{References and audit}
+{\small\raggedright Frozen R73 plan \texttt{b91baca}.
+time-matters \texttt{4ba43553}, D1-043, D1-060, D1-065,
+D1-068, D1-069, D1-084. SEED \texttt{04680c8c},
+docs/dispersion-control.md. P024/F01--F02.
+R73 logs contain exact and 50-digit checks with native equation
+provenance and corrected sign in the lattice norm residual.
+The walk predictions are mathematical; physical clock calibration
+and empirical lattice interpretation remain open.\par}
+\finalpage
+\end{document}

@@ -98,3 +98,23 @@ analytic limit is not a regular-center witness, and the regular
 numerical prefixes have nonzero edge pressure. See [R72 evidence](../experiments/R72/RUN-001.md).
 R74 independently refines the regular profiles and finite sample
 pressure integration, and derives a conditional rigorous correction.
+
+## R73 continuation — lattice versus continuum
+
+~~~mermaid
+flowchart TD
+    TM043["time-matters D1-043/060 walk"] --> P026_F01["P026/F01 inverse"]
+    TM043 --> P026_F02["P026/F02 continuum calibration bias"]
+    P024_F02["P024/F02 continuum share"] --> P026_F02
+    TM043 --> P026_F03["P026/F03 continuum expansion"]
+    TM084["time-matters D1-084 nonlinear momentum"] --> P026_F04["P026/F04 canonical momentum Jacobian"]
+    TM069["time-matters D1-069 gap rate"] --> P026_F05["P026/F05 joint inverse"]
+    TM068["time-matters D1-068 affine rate"] --> P026_F05
+~~~
+
+Native exact lattice identities are retained as source controls. The
+SEED-form norm applies to calibrated variables; gap and momentum are
+not identified by the rest rate. A continuum-calibrated affine share
+can become negative for a valid nonnegative lattice share. Two distinct
+nonzero speeds can recover gap and share jointly in the stipulated
+model, with low-speed conditioning loss. [R73 run](../experiments/R73/RUN-001.md).
