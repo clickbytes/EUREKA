@@ -879,6 +879,26 @@ graph TD
     P070_F04 --> P084_F04
     P084_F03 --> P084_F05
     P084_A04 --> P084_F05
+    P088_A01 --> P088_F01
+    P088_A02 --> P088_F01
+    P029_F01 --> P088_F01
+    P088_F01 --> P088_F02
+    P016_F01 --> P088_F02
+    P088_F02 --> P088_F03
+    P080_F03 --> P088_F03
+    P088_F03 --> P088_F04
+    P088_F02 --> P088_F05
+    P088_F04 --> P088_F05
+    P088_A03 --> P088_F05
+    P089_A01 --> P089_F01
+    P089_A02 --> P089_F01
+    P089_A03 --> P089_F01
+    P089_F01 --> P089_F02
+    P089_F01 --> P089_F03
+    P016_F01 --> P089_F03
+    P089_F02 --> P089_F04
+    P089_F03 --> P089_F04
+    P089_F02 --> P089_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1897,3 +1917,31 @@ graph TD
 | F03 | Third gap | DERIVED | D=r²A-B, W=AB(B-A)/D, 2M_1=(B²-r²A²)/D | Exact image rA<B<r²A, W>C² | R131 |
 | F04 | Transfer | CONDITIONAL | lambda=(A-C)[CD+B(B-A)]/(2QCD). Optional fourth test AB(B-A)(r²C-F)=CF(F-C)D | F03 and, if observed, rC<F<r²C | R131 |
 | F05 | Conditioning | DERIVED | d log(W/A²)/dy=1/y+1/(y-1)+1/(r²-y) | y=B/A in (r,r²). Common energy rescaling cancels in lambda. | R131 |
+
+## [P088](../papers/P088/paper.pdf) · revision 1
+
+- **A01** Differentiable extensive material energy E(S,V,N) in J on the positive orthant, S in J/K, V in m³ and N in mol.
+- **A02** Compare complete T,P and fixed reaction derivatives in constrained states, not just equilibrium.
+- **A03** Closed total energy only for the optional mass translation.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Field data | CONDITIONAL | T=E_S, P=-E_V, a_R=R grad_N E | R fixed reaction directions | R135 |
+| F02 | Residual class | DERIVED | F=Phi(LN), Phi(tq)=t Phi(q), ker L=row R | Full row rank L, t>0, differentiable Phi | R135 |
+| F03 | Two charges | COUNTEREXAMPLE | F=-kappa XY/n is invisible on pure axes, equals -kappa n/4 at equal charges | X=N1+N2, Y=N3, n=X+Y, R=(1,-1,0), positive convex base as in R135 | R135 |
+| F04 | Finite anchors | COUNTEREXAMPLE | f1-f0=epsilon product (x-xi)², x=X/n | Finite set of fractions xi, small positive epsilon, f0=Kx² with K>0 | R135 |
+| F05 | Repair | CONDITIONAL | F=n f(X/n), partial_X F at fixed n=f'(X/n), plus one reference fixes f | Calibrated exchange derivative on interval. Mass difference F/c² only for complete closed energy. | R135 |
+
+## [P089](../papers/P089/paper.pdf) · revision 1
+
+- **A01** One smooth regime in dimensionless t=log(mu/mu0). Dimensionless h,p,s. Fixed squared amplitude X>0, Y>=0 and r=Y/X.
+- **A02** V4=hX²+2pXY+sY². AVED C-0006 reduced formula and C-0007 negative branch are conditional inputs.
+- **A03** No imposed running equations. Spectator s>0 except explicit singular cases.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Constrained minimum | DERIVED | r*=max(0,-p/s), F=h-min(p,0)²/s | s>0, fixed X | R136 |
+| F02 | Contact | DERIVED | h=sr², h'+2rp'+r²s'=0, F''=h''+2rp''+r²s''-2(p'+rs')²/s>=0 | Necessary at smooth interior zero minimum, p<0 | R136 |
+| F03 | Inverse family | COUNTEREXAMPLE | p=-sr, h=F+sr² | Any positive r,s profiles in negative portal branch | R136 |
+| F04 | Ray plus scale | DERIVED | s=e/(1+r²), e the nonzero quartic matrix eigenvalue | Negative portal, zero contact, fixed basis | R136 |
+| F05 | Local obstruction | COUNTEREXAMPLE | F=t²(1-t) touches zero locally but F(2)<0 | [-1,2], no global conclusion | R136 |

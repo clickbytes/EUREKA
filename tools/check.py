@@ -113,12 +113,14 @@ scripts = {
     "R128": "R128",
     "R129": "R129",
     "R130": "R130",
+    "R135": "R135",
+    "R136": "R136",
 }
 checks = {row["check"] for paper in papers.values() for row in paper["equations"]}
 pilot = {row["check"] for row in papers["P001"]["equations"]}
 if not set(tests) <= pilot or checks - tests.keys() - scripts.keys():
     raise ValueError("Check coverage mismatch")
-analytical_checks = {"R127", "R128", "R129", "R130", "R131"}
+analytical_checks = {"R127", "R128", "R129", "R130", "R131", "R135", "R136"}
 if analytical:
     subprocess.run([sys.executable, ROOT/"experiments/B05/check.py"], check=True, cwd=ROOT)
     print("PASS analytical workflow (legacy scripts skipped)")

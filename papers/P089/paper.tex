@@ -1,0 +1,78 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P089 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{What survives a two-field quartic reduction?}
+\heading{01 \quad The domain matters}
+SEED distinguishes a zero coupling at a specified scale from tangency
+of a running function. AVED C-0006 considers the reduced quartic
+$h-p^2/s$. We ask which coefficients the reduced function determines
+and when that expression is the constrained minimum.
+
+In one smooth effective regime let $t=\log(\mu/\mu_0)$.
+Use dimensionless quartics $h,p,s$ and nonnegative squared amplitudes
+$X,Y$ in the same normalization. For $X>0$ fixed and $s>0$,
+\[
+ V_4=hX^2+2pXY+sY^2,\quad
+ V_4/X^2=s(r+p/s)^2+h-p^2/s,\quad r=Y/X.
+\]
+Thus $r_*=\max(0,-p/s)$ and $F=\min V_4/X^2=h-\min(p,0)^2/s$.
+At $h=p=s=1$ the unrestricted expression vanishes, but
+$(X+Y)^2$ is positive on every admissible nonzero ray.
+AVED C-0007 explicitly assumes a negative portal in its HHSI
+branch. This positive-portal control concerns extrapolation.
+Holding $X+Y$ fixed or integrating out a field is a different problem.
+\heading{02 \quad Differentiate after minimizing}
+For $p<0$, write $r=-p/s$. With dots denoting derivatives in $t$,
+a zero interior minimum requires
+\[
+ h=sr^2,\quad \dot h+2r\dot p+r^2\dot s=0,\quad
+ \ddot F=\ddot h+2r\ddot p+r^2\ddot s-
+ \frac{2(\dot p+r\dot s)^2}{s}\ge0 .
+\]
+The last term follows from $s\dot r=-\dot p-r\dot s$.
+Ignoring movement of the minimizing ray misses a nonpositive
+term. At $p=0$ the reduced function can lose its second derivative.
+For $p=t$, $s=1$, $h=0$ it equals $-t^2$ on the left and zero
+on the right.
+\newpage
+\banner{WORKING PAPER}
+\titleline{Two free functions behind one contact}
+\heading{03 \quad Exact inverse family}
+For any reduced function $F$ and any smooth positive $r,s$ define
+\[
+ \boxed{p=-sr,\qquad h=F+sr^2.}
+\]
+Every such lift reproduces $F$ and all negative-portal lifts have
+this form. Even observing $F$ throughout the interval leaves two
+arbitrary functions unless further dynamics are imposed.
+
+Take $F=t^2$. Both $(s,r)=(1,1)$ and $(2,e^t)$ have the same strict
+global contact. Their triples $(h,p,s)$ at zero are $(1,-1,1)$ and
+$(2,-2,2)$. Their first derivatives of $h$ are 0 and 4 respectively.
+The examples impose no shared renormalization-group equations.
+\heading{04 \quad What another reading can determine}
+At contact the quartic matrix in the declared $X,Y$ basis is
+\[
+ \begin{pmatrix} h&p\\p&s\end{pmatrix}
+ =s\begin{pmatrix}r^2&-r\\-r&1\end{pmatrix}.
+\]
+The direction $r$ fixes its shape. An independent $s$ or nonzero
+eigenvalue $e=s(1+r^2)$ fixes the scale. This is a matrix eigenvalue
+in a specified convention. A particle mass would require a physical
+mass model. Contact values do not determine the derivatives.
+\heading{05 \quad Local and global tests}
+For $F=t^2(1-t)$ on $[-1,2]$, the zero value and slope at zero
+with positive curvature give a strict local minimum, yet $F(2)<0$.
+A zero minimum at an endpoint can have nonzero slope, as for
+$F=t$ on $[0,1]$. The function $t^4$ has zero curvature at its
+minimum. The nonnegative $t^2(t-1)^2$ touches zero twice.
+Neither uniqueness nor global stability follows from local
+stationarity. Thresholds require their own matching conditions.
+\heading{References and checks}
+SEED 04680c8, foundation forms F1, F2 and V2. AVED d0c3abf,
+C-0004, C-0006 and C-0007. R136 plan 3dccc68, exact square,
+derivative and lift checks. The upstream hypotheses remain assumptions.
+\finalpage
+\end{document}

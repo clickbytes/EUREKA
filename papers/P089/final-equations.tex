@@ -1,0 +1,35 @@
+\titleline{A constrained quartic and its inverse}
+One smooth regime, dimensionless $t=\log(\mu/\mu_0)$ and quartics
+$h,p,s$. Squared amplitudes $X>0$ fixed, $Y\ge0$, $r=Y/X$.
+\heading{F01 \quad Fixed-amplitude reduction}
+For $s>0$ and $V_4=hX^2+2pXY+sY^2$,
+\[
+ \boxed{r_*=\max(0,-p/s),\qquad F=\min_{r\ge0}V_4/X^2
+ =h-\min(p,0)^2/s.}
+\]
+At $s=0$ the result is $h$ if $p\ge0$ and unbounded below
+otherwise. At $s<0$ it is unbounded below. Check $X=0$ separately.
+\heading{F02 \quad Smooth interior contact}
+For $p<0$, $s>0$, $r=-p/s$, a zero minimum requires
+\[
+ h=sr^2,\quad \dot h+2r\dot p+r^2\dot s=0,
+\]
+\[
+ \ddot F=\ddot h+2r\ddot p+r^2\ddot s-
+ 2(\dot p+r\dot s)^2/s\ge0 .
+\]
+\heading{F03 \quad All lifts in this branch}
+\[
+ \boxed{s,r>0\ \text{arbitrary},\qquad p=-sr,\qquad h=F+sr^2.}
+\]
+Even a complete reduced profile leaves two functions undetermined.
+\heading{F04 \quad Direction plus a scale}
+At contact the nonzero quartic matrix eigenvalue $e$ and ray $r$
+give $s=e/(1+r^2)$, $p=-sr$ and $h=sr^2$. This identifies values
+in the declared basis, without determining their derivatives.
+\heading{F05 \quad Global obstruction}
+\[
+ F=t^2(1-t),\quad F(0)=\dot F(0)=0,\quad \ddot F(0)=2,\quad F(2)<0.
+\]
+A global zero minimum also requires nonnegativity over the full
+domain. A zero at an endpoint need not be stationary.
