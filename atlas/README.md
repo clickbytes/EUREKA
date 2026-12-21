@@ -957,6 +957,16 @@ graph TD
     P091_A03 --> P091_F05
     P082_F02 --> P091_F05
     P082_F03 --> P091_F05
+    P092_A01 --> P092_F01
+    P092_A02 --> P092_F01
+    P084_F01 --> P092_F01
+    P082_F02 --> P092_F01
+    P092_A03 --> P092_F02
+    P092_F01 --> P092_F02
+    P092_F02 --> P092_F03
+    P092_F01 --> P092_F04
+    P092_A04 --> P092_F05
+    P092_F01 --> P092_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2078,3 +2088,18 @@ graph TD
 | F03 | Blocking sets | DERIVED | {x,m*} or {x,s,y}, x in A, y in {v,h,q}, total 5 pairs and 15 triples | All inclusion-minimal hitting sets | R138 |
 | F04 | Curvature counterexample | COUNTEREXAMPLE | f''(0)=1 without full norm. Log-cosh norm residual z^4/12+O(z^6) | Homogeneous H=Uf(pc/U) near rest | R138 |
 | F05 | Calibration | CONDITIONAL | D_k(tz)=D_(kt)(z). Stable gain cancellation does not calibrate momentum. | t,k>0, stable offset and gain, distinct magnitudes | R138 |
+
+## [P092](../papers/P092/paper.pdf) · revision 1
+
+- **A01** One state and frame, root gap, M=m_i c²>0 in J, calibrated gaps above rest.
+- **A02** Conditional response Y=A+S D with stable offset and S>0.
+- **A03** Rest and two distinct gaps 0<a<b in J.
+- **A04** Optional response share 0<=b0<=1.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Root response | DERIVED | D=M/(M+K), Y=A+S D | K>=0 in J | R139 |
+| F02 | Loss ratio | DERIVED | L_K=Y(0)-Y(K), I=L_a/L_b=a(M+b)/(b(M+a)) | Y(0)>Y(a)>Y(b) | R139 |
+| F03 | Inverse | DERIVED | M=ab(1-I)/(bI-a), S=L_a(M+a)/a, A=Y(0)-S | a/b<I<1, M in J | R139 |
+| F04 | Line test | DERIVED | K/L_K=M/S+K/S | All K>0, positive slope and intercept | R139 |
+| F05 | Hidden share | DERIVED | A+S[b0+(1-b0)D]=(A+S b0)+S(1-b0)D | b0=1 gives constant readings | R139 |

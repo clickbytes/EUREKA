@@ -1,0 +1,73 @@
+{
+  "paper": "P092",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One state and frame, root gap, M=m_i c²>0 in J, calibrated gaps above rest.",
+    "A02": "Conditional response Y=A+S D with stable offset and S>0.",
+    "A03": "Rest and two distinct gaps 0<a<b in J.",
+    "A04": "Optional response share 0<=b0<=1."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Root response",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "P084/F01",
+        "P082/F02"
+      ],
+      "expression": "D=M/(M+K), Y=A+S D",
+      "domain": "K>=0 in J",
+      "check": "R139"
+    },
+    {
+      "id": "F02",
+      "model": "Loss ratio",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "F01"
+      ],
+      "expression": "L_K=Y(0)-Y(K), I=L_a/L_b=a(M+b)/(b(M+a))",
+      "domain": "Y(0)>Y(a)>Y(b)",
+      "check": "R139"
+    },
+    {
+      "id": "F03",
+      "model": "Inverse",
+      "status": "DERIVED",
+      "parents": [
+        "F02"
+      ],
+      "expression": "M=ab(1-I)/(bI-a), S=L_a(M+a)/a, A=Y(0)-S",
+      "domain": "a/b<I<1, M in J",
+      "check": "R139"
+    },
+    {
+      "id": "F04",
+      "model": "Line test",
+      "status": "DERIVED",
+      "parents": [
+        "F01"
+      ],
+      "expression": "K/L_K=M/S+K/S",
+      "domain": "All K>0, positive slope and intercept",
+      "check": "R139"
+    },
+    {
+      "id": "F05",
+      "model": "Hidden share",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "F01"
+      ],
+      "expression": "A+S[b0+(1-b0)D]=(A+S b0)+S(1-b0)D",
+      "domain": "b0=1 gives constant readings",
+      "check": "R139"
+    }
+  ]
+}
