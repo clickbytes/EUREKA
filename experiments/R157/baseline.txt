@@ -1,0 +1,147 @@
+c474377c57437cb2f965df1681804009dcdd951d
+ fb888a556e69a1855760a2a24c5664bac6628328 related/ASAP (heads/main)
+ d0c3abf0d28dc68f0f5ee1108fb281f089aaf7ba related/AVED (v0.14.0-11-gd0c3abf)
+ 77cd3e758222e66d3e1054685f5a5da842d38fd9 related/DFID (adaptive-data-v1-10-g77cd3e7)
+ bd4b4f2ed3e8a3b8c352ec05f1108e9a30c46323 related/MATTER (v0.33.0-14-gbd4b4f2)
+ 04680c8c23ed664c83dd51f4ec4219f6e90e0322 related/SEED (v0.26-117-g04680c8)
+ 82e26171e497316cfe1476108a5b18db5456cf46 related/SEED-G (heads/main)
+ c3aba9c3d5674c2bb3574b4199a6ba1ce8501b3f related/SIRA (heads/main)
+ 27f8d868ed16cc121bd908dd641cb5859611d6a4 related/SPECIAL-THEORY-OF-OBJECTIVITY (v0.2.0-808-g27f8d868ed)
+ 81f9c6d0a154d31adfbe349c9c9fe3fd56e9613f related/mass-confusion (heads/main)
+ fa10bc3c638e98bb2607ba72ccc7e8e1f99a477d related/objectivity (heads/main)
+-a657f62f5a3dab6330f0fcdb10c5bbfc7311594f related/research-boilerplate
+ 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 related/time-matters (hrcm-0.10.66-22-g4ba4355)
+Python 3.12.16
+SymPy 1.14.0 jsonschema 4.25.1
+PASS newton
+PASS root
+PASS norm
+PASS offset
+PASS log
+PASS series
+B05 sources: 8 exact anchors; statuses={'available': 8}; bounded untrusted discovery PASS
+PASS A01-A12 queue order, first-pass registry links, exact pinned labs and separate lab identities
+PASS OP01-OP16, L0-L10 and eleven role mappings
+PASS independent P018 receiver identity, SI dimensions, P022 zero-share root and limit/invalid branch
+PASS check_trace_contract
+PASS check_homogeneous_differentials
+PASS check_conditional_inverse_and_source_match
+PASS check_distinct_p022_p071_norm
+PASS check_branch_diagnostics_and_loss
+PASS B05 clock trace: source conditions retained, exact identities, distinct P022/P071 model, branches, negative control, and conditioning
+PASS exact inverse, omission, sensitivities, scaling witnesses, inconsistent equations and status
+PASS policy, dimensions, parameter atlas, factor search, replay, premise inheritance and review gate
+PASS analytical workflow (legacy scripts skipped)
+PASS R127
+PASS R131
+PASS R128
+PASS R129
+PASS R130
+PASS R135
+PASS R136
+PASS R132
+PASS R133
+PASS R134
+PASS R137
+PASS R138
+PASS R139
+PASS R140
+PASS R141
+PASS R146
+PASS R147
+PASS R148
+PASS R149
+PASS R150
+PASS R151
+PASS Hessian, exchange, axes, replication, nonadditivity and charge rank
+PASS R142
+PASS norm, tangencies, shape elasticity, simultaneous norms, time recovery, gain alias and non-root
+PASS time-free inverse, curvature jump and calibrated rate map
+PASS R143
+PASS local energy and all momentum components, stress trace, opposite shear, shell boundary and radiation
+PASS longitudinal and transverse boosted stress and isotropic factor
+PASS R144
+PASS 1 raw scale, normalized scales, shift and transfer
+PASS 2 four-vector defect, nonunit witness, two source recoils
+PASS 3 momentum, energy, boundary and traceless moment
+PASS 4 three charges, hidden offset, convexity and curl rejection
+PASS 5 common gap map, signed slopes, three aliases, ratio inversion
+PASS R145
+PASS R152 exact secant, derivative, supplied values, finite all-root example, variable-contact response and boundaries
+PASS R152
+PASS R153/Q1: three conserved amounts, two coordinates, fixed endpoints
+PASS R153/Q1: both reservoirs and exchange realizations balance
+PASS R153/Q1: reading and complete-record gauge invariance
+PASS R153/Q1: orientation, total scaling, and second-difference control
+PASS corrected calibrated weight, cell and two allocation records
+PASS R153
+PASS symmetric zero-traction moment factor, rotated sign, and U isotropic coefficient
+PASS toroidal A/C equal pointwise energy and zero azimuthally integrated initial cross tensor
+PASS positive A-minus-C integrated Pi_zz witness and divergence constraints
+PASS energy and stress boundary product rules
+PASS R154
+PASS boost, wedge signs, nullspace, anchor, compatible and separated joint defects
+PASS R155
+PASS equal-error threshold 0.010029798875682767 0.010029798875682809
+PASS saturation, graph, weak stress and boost projections
+PASS R156
+PASS gitlinks
+PASS 1 raw scale, normalized scales, shift and transfer
+PASS 2 four-vector defect, nonunit witness, two source recoils
+PASS 3 momentum, energy, boundary and traceless moment
+PASS 4 three charges, hidden offset, convexity and curl rejection
+PASS 5 common gap map, signed slopes, three aliases, ratio inversion
+PASS declared ancestry and premise differences
+PASS dimensions, guarded equivalence, limits, numerical checks and witnesses
+PASS scoring, validation and generated board
+PASS five frozen advisory packets
+P001/D01 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 9
+P001/F03 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 13
+P022/F04 anchor found 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 proofs/D1-068.md 13
+P018/F03 anchor found 27f8d868ed16cc121bd908dd641cb5859611d6a4 docs/moving-calorimeter.md 11
+PASS seed-g.graph/1 4.25.1 15 nodes 7 relations, three routes and four negative controls
+PASS pinned SEED-G schema, reproducible DAG and 7 single-leaf omissions
+PASS board
+PASS pinned SEED-G schema, reproducible DAG and 6 single-leaf omissions
+PASS shell, monotone ratio, sparse polynomial, two exact fits, unique and empty cases, rest discriminant and signed lines
+PASS two-frame nonzero-boost residual iff edge shift vanishes
+PASS incidence-rank examples, missing-edge kernel, and conserved combination
+PASS charged count change, absolute anchor and rapidity addition
+PASS R148/Q1 homogeneous exchange derivatives
+PASS R148/Q1 hidden residual at y=1/2 and scaled totals
+PASS R148/Q1 gradient and nonzero-curl control
+PASS R148/Q1 two apparatus partitions
+PASS hidden gradient, two open paths, reservoir work, curvature and oriented circulation
+PASS divergence-free compact radial curl and Maxwell trace identity
+PASS equal scalar energy, zero initial momentum, rotated distinct tensor
+PASS tensor constitutive form; compact support plus finite propagation implies zero wall flux
+PASS R145 trace mismatch with D=diag(1,-1,0) and radial angular factor
+PASS fixed momentum derivative, matched phase, finite secant, tail plateau, contact, process map and strict example
+PASS derivative enclosures
+single 0.001 0.2304492639665338 0.2304492639665343
+single 0.003 0.07167377981490997 0.07167377981491066
+first fold (56966/56104837, 609339/600127537)
+four 1/10000 0.26579935741029587 0.26579935741029637
+four 1/10000 0.24847369014563303 0.2484736901456335
+roots [[0.001789018722700362, 0.001789018722700399], [0.06110379917746951, 0.061103799177469595]] [[1.9792107425762897, 1.9792107425762893], [1.4476120277556974, 1.447612027755697]]
+roots [[-0.001618233366600735, -0.0016182333666006578], [0.06376130397228036, 0.06376130397228041]] [[2.01916785986765, 2.019167859867649], [1.4297874804097743, 1.429787480409774]]
+four 1/1000 0.033375919454088486 0.033375919454088625
+four 1/1000 0.03138007630429775 0.03138007630429788
+roots [[0.029379442363913703, 0.029379442363913724], [0.03702826622154691, 0.03702826622154692]] [[1.6972138422168448, 1.6972138422168446], [1.6304620033086676, 1.6304620033086676]]
+roots [[-0.014184709873735544, -0.014184709873735499], [0.07309633286585787, 0.07309633286585789]] [[2.1781462056285665, 2.1781462056285656], [1.3707132940864406, 1.3707132940864406]]
+PASS third dial separates by work alone at 0.0001 J
+PASS common record and nominal third response
+PASS universal ratio reconstruction and original detector equations
+PASS R152 exact secant, derivative, supplied values, finite all-root example, variable-contact response and boundaries
+PASS R153/Q1: three conserved amounts, two coordinates, fixed endpoints
+PASS R153/Q1: both reservoirs and exchange realizations balance
+PASS R153/Q1: reading and complete-record gauge invariance
+PASS R153/Q1: orientation, total scaling, and second-difference control
+PASS corrected calibrated weight, cell and two allocation records
+PASS symmetric zero-traction moment factor, rotated sign, and U isotropic coefficient
+PASS toroidal A/C equal pointwise energy and zero azimuthally integrated initial cross tensor
+PASS positive A-minus-C integrated Pi_zz witness and divergence constraints
+PASS energy and stress boundary product rules
+PASS boost, wedge signs, nullspace, anchor, compatible and separated joint defects
+PASS pinned SEED-G schema, reproducible DAG and 6 single-leaf omissions
+PASS whitespace
