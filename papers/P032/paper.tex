@@ -1,0 +1,105 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P032 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Radial acceleration and the optical mass ambiguity}
+\heading{01 \quad Historical fit, inverse and elasticity}
+Mass-confusion C-0004/C-0005 use the reported historical fit
+$g_o=g_b/[1-\exp(-\sqrt{g_b/g_\dagger})]$.
+For $u=\sqrt{g_b/g_\dagger}>0$, let $F(u)=g_o/g_\dagger$.
+Its derivative is
+$u e^u[2(e^u-1)-u]/(e^u-1)^2>0$. Limits 0 and infinity
+therefore give a unique inversion for each $g_o>0$.
+Its logarithmic elasticity is
+\[
+ \eta=\frac{d\ln g_o}{d\ln g_b}
+ =1-\frac{u}{2(e^u-1)}\in(1/2,1).
+\]
+The inverse relative sensitivity lies between 1 and 2.
+Small acceleration gives
+$g_o=\sqrt{g_\dagger g_b}+g_b/2+
+g_b^{3/2}/(12\sqrt{g_\dagger})+O(g_b^2/g_\dagger)$,
+while $g_o/g_b=1+e^{-u}+O(e^{-2u})$ for large $u$.
+The excess share is $e^{-u}$, so equal contributions occur
+at $g_b=(\ln2)^2g_\dagger$ as in C-0004.
+
+\heading{02 \quad Equivalent spherical source}
+Outside baryonic support, approximate its mass by a spherical
+point mass $M_b$, $r_\dagger=\sqrt{GM_b/g_\dagger}$ and
+$u=r_\dagger/r$. A Newtonian effective source interpretation gives
+\[
+ M_{\rm eff}=\frac{M_b}{1-e^{-u}},\qquad
+ \rho_{\rm eff}=\frac{M_b u e^{-u}}{4\pi r^3(1-e^{-u})^2}.
+\]
+It has positive excess density, exponential suppression at
+$r\ll r_\dagger$, and density proportional to $r^{-2}$ at large
+$r$. The resulting far-field circular speed approaches
+$(GM_b g_\dagger)^{1/4}$. The extrapolated mass diverges as
+$r\to\infty$; this is a finite-domain effective interpretation,
+not a mass detection or a global halo model.
+
+\heading{03 \quad Geometry and the acceleration scale}
+For an ideal infinite sheet, $g=2\pi G\Sigma$ on either side.
+A spherical enclosed mass with projected-average surface density
+$\Sigma=M/(\pi r^2)$ instead gives $g=\pi G\Sigma$.
+Thus C-0004's $g_\dagger/(2\pi G)$ is a natural sheet scale
+(about 137 solar masses per square parsec using its constants).
+It differs by a geometry factor from the spherical average,
+and the equal-contribution acceleration is smaller by
+$(\ln2)^2$ than $g_\dagger$. Acceleration alone supplies no
+geometry.
+
+\newpage
+\banner{SCALE COMPARISON AND LENSING}
+\heading{04 \quad Dimensionless historical scale}
+With the source's $H_0=67.4$ km/s/Mpc held fixed and
+$g_\dagger=1.20\times10^{-10}$ m/s$^2$, the ratio
+$g_\dagger/(cH_0)$ is about .183. Quoted historical errors
+$\pm.02$ random and $\pm.24$ systematic in units
+$10^{-10}$ m/s$^2$ act linearly on this ratio when $H_0$ is fixed.
+SEED iteration 114 screened the near coincidence with $1/(2\pi)$
+and reported corrected $p=.86$ (negative result). Algebraic
+similarity or overlap of error intervals cannot establish a
+common physical origin.
+
+\heading{05 \quad Same dynamical profile, different optics}
+For a finite weak radial interval set
+$U(r)=c^{-2}\int_r^{r_o}g_o(s)ds$ so $U'=-g_o/c^2$.
+Use STO E8's first-order metric ansatz, with
+$U_s=f(r)U$, $U_m=(1-f(r))U$.
+The time metric reads the total $U$, giving the same slow
+radial acceleration for all choices. The optical index is
+$n=1+2U_m$. For an unperturbed straight ray of impact parameter
+$b$, radial argument $r=\sqrt{b^2+z^2}$ and a segment kept in
+the weak finite domain,
+\[
+ \alpha_f=\frac{2b}{c^2}\int
+ \frac{(1-f)g_o+c^2 f' U}{r}\,dz .
+\]
+For constant $f=0$ it is all-metric bending, and for $f=1$
+it vanishes while the slow acceleration is unchanged.
+Radially varying $f$ adds the derivative term; substituting a
+local constant PPN parameter without that term is invalid.
+Changing the additive potential constant changes that term
+unless the boundary or full model fixes the potential.
+For a synthetic interval $[10^{20},4\times10^{20}]$ m with
+$M_b=10^{30}$ kg, $b=2\times10^{20}$ m and
+$z\in[-10^{20},10^{20}]$ m, maximum $U=1.38\times10^{-12}$.
+The all-metric angle is $1.846719\times10^{-12}$ rad; pure
+conformal gives zero, and $f=.3$ gives $1.292703\times10^{-12}$ rad.
+These potentials are model constructions without a solved
+underlying field theory. Dynamical RAR alone cannot select
+one optical signal.
+
+\heading{References and audit}
+{\small\raggedright Frozen R79 plan \texttt{e32a7d6}.
+mass-confusion \texttt{81f9c6d0} C-0004/C-0005;
+McGaugh, Lelli and Schombert (2016), PRL 117, 201101,
+DOI 10.1103/PhysRevLett.117.201101 (historical reported fit).
+SEED \texttt{04680c8c}, iteration 114 report.
+STO \texttt{27f8d868} E8/E8c, P031/F03--F04.
+See R79 for exact and 50-digit tests and source scope.
+No new observations or fit.\par}
+\finalpage
+\end{document}

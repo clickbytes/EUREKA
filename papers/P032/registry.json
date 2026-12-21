@@ -1,0 +1,72 @@
+{
+  "paper": "P032",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Historical reported RAR relation g_obs=g_bar/[1-exp(-sqrt(g_bar/g_dagger)]), used as given",
+    "A02": "Spherical Newtonian effective-source interpretation outside finite baryonic support",
+    "A03": "Sheet and spherical-average geometries are separately declared",
+    "A04": "Historical g_dagger and H0 inputs held fixed; no new fit",
+    "A05": "First-order weak static E8 potential split on a finite radial domain with fixed outer potential normalization"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "RAR inverse and elasticity",
+      "status": "DERIVED",
+      "parents": [
+        "A01"
+      ],
+      "expression": "u=sqrt(g_bar/g_dagger); g_obs/g_dagger=u^2/(1-exp(-u)); dln(g_obs)/dln(g_bar)=1-u/[2(exp(u)-1)]",
+      "domain": "g_bar>0, g_dagger>0; continuous inverse at zero",
+      "check": "R79"
+    },
+    {
+      "id": "F02",
+      "model": "Equivalent spherical source",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A02"
+      ],
+      "expression": "M_eff=M_bar/(1-exp(-u)); rho_eff=M_bar*u*exp(-u)/[4*pi*r^3(1-exp(-u))^2]; v_inf^4=G M_bar g_dagger",
+      "domain": "outside finite baryonic support; Newtonian effective interpretation only",
+      "check": "R79"
+    },
+    {
+      "id": "F03",
+      "model": "Surface-density geometry",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "F01"
+      ],
+      "expression": "Sigma_sheet=g/(2*pi*G); Sigma_spherical_mean=g/(pi*G)",
+      "domain": "ideal infinite sheet or explicitly defined spherical projected mean",
+      "check": "R79"
+    },
+    {
+      "id": "F04",
+      "model": "Historical dimensionless scale",
+      "status": "DERIVED",
+      "parents": [
+        "A04"
+      ],
+      "expression": "g_dagger/(c*H0)=0.183 for historical fixed H0; SEED iteration 114 negative coincidence result retained",
+      "domain": "historical source inputs only",
+      "check": "R79"
+    },
+    {
+      "id": "F05",
+      "model": "Finite optical comparison",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A05",
+        "F01"
+      ],
+      "expression": "alpha_f=(2*b/c^2) integral {[(1-f)g_obs]+c^2 f_prime U}/sqrt(b^2+z^2) dz, U_prime=-g_obs/c^2",
+      "domain": "weak static finite path within declared radial interval; first order in potentials",
+      "check": "R79"
+    }
+  ]
+}
