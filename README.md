@@ -1,5 +1,7 @@
 # EUREKA
 
+[Research findings and reproducible examples](findigs.md/README.md)
+
 **Exploratory Unified Research Engine for Knowledge Advancement**
 
 *What else follows from what we already know?*

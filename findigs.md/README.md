@@ -1,0 +1,16 @@
+# Research findings
+
+Start with the [complete evidence register](../FINDINGS.md) for E-001 through E-024, including negative results. The notes below explain four findings from the [21 December session](../RESEARCH-SESSION-2026-12-21.md). Each links to the model, proof and reproducible checks. Scientific priority and experimental validation remain open.
+
+| Evidence | Question | Outcome |
+|---|---|---|
+| [E-012 and E-014](pressure.md) | Does SIRA’s empirical pressure correction always enclose the true mass? | A constant-pressure-ratio model defeats the extrapolation. |
+| [E-020](phase.md) | How many full Compton cycles does STO count? | Divide angular phase by $2\pi$. |
+| [E-024](trace.md) | Do total energy and momentum determine the integrated trace? | Two periodic configurations differ by 64% in trace magnitude. |
+| [E-018](clocks.md) | Can clock ratios predict differential acceleration? | The relation requires matched sensitivities. |
+
+## Next question
+
+Can a transition respond differently to the two equal-energy, equal-momentum states? A test needs a specified coupling between the field and the transition, a common boundary model and independently calibrated sensitivities. The periodic trace calculation alone supplies no clock rate.
+
+[Five proposed targets](../experiments/R85/PLAN.md) · [Formula dependencies](../atlas/README.md) · [Upstream comparisons](../atlas/UPSTREAM.md)

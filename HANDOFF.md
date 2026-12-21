@@ -204,3 +204,16 @@ before testing. See individual runs for corrected draft errors.
 
 Final full suite passed 33 groups including gitlinks. R64 rejected all four
 invalid fixtures. Full output saved in RESEARCH-SESSION-2026-12-21.md.
+
+## Findings publication
+
+At 5676430, Python 3.12.16 and SymPy 1.14.0, ran
+`.venv/bin/python tools/check.py --pins`. All 33 groups passed with the
+same output as the final check in RESEARCH-SESSION-2026-12-21.md.
+Created [findigs.md](findigs.md/README.md) with notes for E-012/E-014,
+E-018, E-020 and E-024. Existing evidence IDs and pinned sources apply.
+The owner requested ongoing documentation and research-branch pushes.
+Publish with `git push --set-upstream origin research/R01-premises`
+and verify with `git ls-remote --heads origin research/R01-premises`.
+Next action is to freeze the R85 protocol, including the open question of
+how transition sensitivity could depend on an integrated stress trace.

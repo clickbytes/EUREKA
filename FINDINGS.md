@@ -1,5 +1,7 @@
 # Findings · 2026-12-21
 
+[Research findings and reproducible examples](findigs.md/README.md)
+
 These are conditional deductions and development controls. Baseline 1e3822096204fd69810eeb9e099c53e5a6904ec5. The [atlas](atlas/README.md) records assumptions, [source log](docs/SOURCES.md) records upstream revisions. Run `python tools/check.py --pins` and `python experiments/R64/check.py` at 0b62cae114fac8aea5e7f0e09a8c8654f92d3628. No observational sample, novelty claim or blind prediction. See each linked run's adjacent plan for tolerances.
 
 - E-001 · P001@2, [R00-R](experiments/R00/reproduction/RUN-001.md) and [R01](experiments/R01/RUN-001.md), 4cd4798. Two free laws diverge at fourth order. A and B permit zero or positive mass loss for the same L. C gives L/c² for recoil-free loss from light boosts and two balances. D imports normalization. The initial symbolic offset comparison failed structurally and passed after simplification. Which independent interaction fixes a common offset?

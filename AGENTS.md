@@ -10,3 +10,7 @@
 8. End each session by updating HANDOFF.md with exact commands, changed IDs, unresolved questions and one next action. Cite commit IDs for upstream inputs. Report work honestly and leave scientific acceptance to the author.
 
 Do not turn every question into a software project. A short proof that eliminates a model is sufficient progress.
+
+## Findings and publication
+
+For each research turn, append the evidence IDs to FINDINGS.md and maintain the reader-facing index in findigs.md/README.md. Document each substantive finding in English with its assumptions, derivation or counterexample, scope, source pins, evidence links and reproduction command. Preserve corrections and open questions. Verify links and checks, commit the reviewed work and push the current research branch to origin under the owner's standing instruction. Confirm the remote commit and report any failure. Keep source labs read-only.
