@@ -68,3 +68,16 @@ There is also a distinct, experimentally meaningful two-protocol comparison. Sta
     ΔH_fixed-p ΔH_fixed-v ≥ ΔH_fixed-v (ΔH_fixed-v−vΔp) ≥ Q².
 
 Strict convexity makes the first inequality strict if Δp≠0. Even a conventional root then gives a positive two-protocol excess. The fixed-speed diagnostic must retain its impulse term.
+
+## G. Two energy readings suffice for the binary test
+
+Use the identical retained interval Q, profile a(U) and energy calibration at 0<β₁<β₂<1. Set k=β₂²/β₁² and t=(1−aβ₁²)^(−1/2). The second local slope is
+
+    φ(t)=t/[k+(1−k)t²]^(1/2),
+    φ''(t)=3k(k−1)t/[k+(1−k)t²]^(5/2)>0.
+
+The denominator inside brackets is t²(1−aβ₂²)>0. Write Y_i=ΔH_i/Q. On [1,γ₁], the endpoint chord joins (1,1) and (γ₁,γ₂). Averaging the strict chord inequality gives
+
+    (Y₂−1)/(γ₂−1) ≤ (Y₁−1)/(γ₁−1).
+
+Equality forces a=0 or 1 almost everywhere. Conversely binary a attains equality. A single intermediate Y₁ admits the constant a=(1−Y₁⁻²)/β₁² and a binary mixture, so two settings are minimal for the general energy-only test. For continuous a the intermediate equality excludes the reciprocal family. The constant-share model gives equality at 1−b and the piecewise binary model can mimic it even across all speeds. Strict inequality rejects both of those models under matched conditions. Independent speed-dependent gains, a different internal interval or support work omitted from ΔH defeat the comparison. A common multiplicative gain on both energies and Q cancels.

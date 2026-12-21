@@ -33,3 +33,12 @@ def work_ratio(t):
 estimate = sum(2*work_ratio(t)/s.prod(t-u for u in samples if u!=t) for t in samples)
 assert estimate==2
 print('PASS one-speed chord, binary alias and three-work recovery')
+t,k=s.symbols('t k',positive=True)
+den=k+(1-k)*t**2
+phi=t/s.sqrt(den)
+zero(s.diff(phi,t,2)-3*k*(k-1)*t/den**s.Rational(5,2))
+# beta1=3/5 and beta2=4/5, constant a=1/2 lies strictly below chord.
+def fraction(beta):
+    return (1/s.sqrt(1-beta**2/2)-1)/(1/s.sqrt(1-beta**2)-1)
+assert fraction(s.Rational(4,5)) < fraction(s.Rational(3,5))
+print('PASS two-energy strict convexity and interior witness')
