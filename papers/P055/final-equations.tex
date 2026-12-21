@@ -1,0 +1,48 @@
+\titleline{Final model equations · P055}
+$u=v/c$, $m=\mathbb E u$, $q=\mathbb E u^2$, $r=\mathbb E u^3$,
+$\tau/T=\mathbb E h$, all dimensionless.
+\heading{A01 · Moment feasibility}
+\[
+ 0\le m\le B<1,\qquad m^2\le q\le Bm.
+\]
+\heading{F01 · Moment boundary laws}
+\[
+ q=m^2:\quad \nu=\delta_m,\qquad \mathbb E h=h(m).
+\]
+\[
+ q=Bm:\quad \nu=(1-m/B)\delta_0+(m/B)\delta_B,
+ \qquad \mathbb E h=1-m/B+(m/B)h(B).
+\]
+\heading{F02 · Small-variance width}
+\[h(u)=\sqrt{1-u^2},\quad H(x,y)=\frac{(y-m)h(x)+(m-x)h(y)}{y-x},\quad L=H(a,B),\ U=H(0,b),\]
+\[a=\frac{Bm-q}{B-m},\qquad b=\frac qm.\]
+\[
+ v=q-m^2\downarrow0:\quad U-L=c(B,m)v+O(v^2),
+\]
+\[
+ c=\frac{1-h(m)+m h'(m)}{m^2}
+ -\frac{h(B)-h(m)-h'(m)(B-m)}{(B-m)^2}.
+\]
+\heading{F03 · Maximum-variance width}
+\[
+ \delta=Bm-q\downarrow0:\quad U-L=c_{max}(B,m)\delta+O(\delta^2),
+\]
+\[
+ c_{max}=-\frac{H_y(0,B)}m-\frac{H_x(0,B)}{B-m}\ge0.
+\]
+\heading{F04 · Robust noisy-moment enclosure}
+\[
+ \mathcal R=([\hat m-\eta_1,\hat m+\eta_1]\times[\hat q-\eta_2,\hat q+\eta_2])
+ \cap\{(m,q):m^2\le q\le Bm\}.
+\]
+\[
+ \min_{(m,q)\in\mathcal R} L(m,q)\le\mathbb E h\le
+ \max_{(m,q)\in\mathcal R} U(m,q).
+\]
+\heading{F05 · Third-moment certificate}
+\[
+ \mathbb E h=h(m)+\tfrac12h''(m)v+\tfrac16h'''(m)(r-3mq+2m^3)+R,
+\]
+\[
+ |R|\le \frac{B^2v}{24}\max_{[0,B]}|h''''|.
+\]

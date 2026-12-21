@@ -89,3 +89,8 @@ Can a transition respond differently to the two equal-energy, equal-momentum sta
 - [E-034/E-035 · Cold and warm thermodynamic inverse](thermodynamic-inverse.md)
 - [E-036/E-037/E-038 · Radiation directional and spectral information](radiation-moments.md)
 - [E-039/E-040 · Recoil and unequal phase histories](recoil-history.md)
+
+## Finite measurement and stability studies
+
+- [E-041 · Fixed-moment angular instability and smooth recovery](angular-stability.md)
+- [E-042/E-043 · Proper-time moments and finite dual reconstruction](moment-dual-stability.md)

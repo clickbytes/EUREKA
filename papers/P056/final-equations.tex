@@ -1,0 +1,24 @@
+\titleline{Finite noisy Legendre reconstruction}
+Dimensionless convex differentiable $f$, $g(\beta)=\inf_z(f(z)-\beta z)$, compact slope interval $I$, and dual minimization domain $D\subseteq[-Z,Z]$ for F01.
+\heading{F01 \quad Sparse envelope bounds}
+Samples $y_j$ satisfy $|y_j-g(\beta_j)|\le\epsilon$, $|z|\le Z$, every $\beta\in I$ within $r$ of a sample:
+\[
+\boxed{\max_j[\beta_jz+y_j-\epsilon]\le f_I(z)\le
+\max_j[\beta_jz+y_j+\epsilon+2Zr]},\quad
+f_I(z)=\sup_{\beta\in I}(\beta z+g(\beta)).
+\]
+Missing slope coverage removes the stated upper bound.
+\heading{F02 \quad Curvature interpolation}
+If $|g''|\le M$ and grid gap $h$, linear interpolation error is at most $Mh^2/8$; noisy endpoint readings add at most $\epsilon$.
+\heading{F03 \quad Finite inverse ambiguity}
+For finite symmetric $S$, $P(\beta)=\beta^2\prod_{s\in S}(\beta^2-s^2)^2$. On compact $I$, sufficiently small $\eta>0$ makes both $g_0=1-a\beta^2$ and $g_1=g_0-\eta P$ strictly concave, even, and identical on $S$, but distinct elsewhere.
+\heading{F04 \quad Secant inverse}
+For $\beta_2>\beta_1$, $z_i=-g'(\beta_i)$:
+\[
+\boxed{z_1\le-\frac{g(\beta_2)-g(\beta_1)}{\beta_2-\beta_1}\le z_2}.
+\]
+\heading{F05 \quad Fixed-model discriminator}
+For root and logcosh models at $z=1$:
+\[
+\boxed{f_L(1)-f_R(1)=\log(\cosh 1)-(\sqrt2-1)>0.}
+\]

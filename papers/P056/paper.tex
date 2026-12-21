@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P056 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Finite noisy Legendre reconstruction}
+\heading{01 \quad Scope and conventions}
+Let dimensionless convex differentiable $f$ have declared domain $D$ and define
+$g(\beta)=\inf_{z\in D}(f(z)-\beta z)$. The dual $g$ is concave.
+All statements below concern a declared compact slope interval $I$ and
+$f_I(z)=\sup_{\beta\in I}(\beta z+g(\beta))$. Recovering unrestricted
+$f$ requires that the interval contain a supporting slope. The results are
+mathematical and conditional; they do not assign an operational clock meaning
+to $g$.
+\heading{02 \quad Sparse readings}
+If readings $y_j$ have errors at most $\epsilon$, then each observed tangent
+contributes a rigorous lower bound on $f_I$. With the entire dual minimization domain $D\subseteq[-Z,Z]$ and $|z|\le Z$, and
+sample coverage radius $r$, the bounded slope Lipschitz property of $g$
+gives a finite upper bound as well. Curvature information improves the
+interpolation rate from a first-order coverage estimate to a second-order
+one. Proof and explicit endpoint/error conditions are in the research record.
+\heading{03 \quad Inverse ambiguity}
+A finite set of exact readings leaves infinitely many admissible concave
+dual functions. An even polynomial perturbation vanishing at all sampled
+slopes preserves those readings and, at sufficiently small amplitude,
+preserves strict concavity and the positive branch. Consequently finite
+records do not identify a general dual law.
+\heading{04 \quad Inverse estimates and model tests}
+Secant slopes enclose endpoint derivatives by concavity. Noise widens the
+secant interval, and a curvature bound gives a local derivative tolerance.
+For the fixed P001 root and logcosh alternatives, a finite nonzero momentum
+measurement separates their predictions; the difference is small near zero.
+No such single measurement identifies an unrestricted convex function or
+validates the conditional P022 share model without its extra assumptions.
+\heading{References and audit}
+P001, P022, P046 and P044. R104 frozen plan at \texttt{70cf3db}.
+SEED \texttt{04680c8c}, MATTER \texttt{bd4b4f2}, time-matters
+\texttt{4ba43553}. Full pins and controls in the R104 run record.
+
+\finalpage
+\end{document}

@@ -1,0 +1,93 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P054 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{What finite absorber scans can recover}
+\heading{01 \quad Question and scope}
+Can finitely many moving-absorber force measurements stably recover
+angular observables of an arbitrary radiation measure? Under the ideal
+calibrated absorber law, this note derives a positive answer for smooth
+acceptances with an explicit approximation and noise bound, and a negative
+worst-case result for a band indicator. The results are mathematical and
+conditional; no detector data or empirical calibration are used.
+\heading{02 \quad Inputs and conventions}
+The angular variable $\mu$ and sensor speed $\beta=v/c$ are dimensionless,
+with $\mu\in[-1,1]$ and $\beta\in(-1,1)$. Let $P,Q$ be normalized
+nonnegative angular measures with the same first two moments, and
+$\sigma=P-Q$ (so $\|\sigma\|_{TV}\le2$ and $\int 1,\mu,\mu^2\,d\sigma=0$).
+The normalized ideal force scan is
+\[
+K_P(\beta)=\int_{-1}^1 k_\beta(\mu)\,dP(\mu),\qquad
+k_\beta(\mu)=(\mu-\beta)|\mu-\beta|.
+\]
+The full P050 absorber law and Lorentz transformation are premises, not
+independently validated detector physics. Endpoint atoms are allowed.
+\heading{03 \quad Smooth acceptance bound}
+For $A\in C^3[-1,1]$, Taylor's integral formula at $-1$ gives a quadratic
+$q_2$ plus $\tfrac12\int_{-1}^1(\mu-t)_+^2A'''(t)dt$. Since
+$(\mu-t)_+^2=[k_t(\mu)+(\mu-t)^2]/2$ and $\sigma$ annihilates quadratics,
+\[
+\int A\,d\sigma=\frac14\int_{-1}^1 A'''(t)K_\sigma(t)dt.
+\]
+This identity is endpoint safe and requires no density assumption. If the
+continuous scan obeys $|K_\sigma(t)|\le\delta$, then
+$|\int A d\sigma|\le\delta\|A'''\|_1/4$. For midpoint probes of a uniform
+partition of width $h=2/N$, use $c_j=\tfrac14\int_{I_j}A'''(t)dt$.
+The kernel is 8-Lipschitz in $t$, since $|\partial_t k_t|\le4$ and
+$\|\sigma\|_{TV}\le2$. Thus the finite-scan estimate has deterministic
+error at most $2h\|A'''\|_1+\epsilon\|A'''\|_1/4$ when each measured scan
+difference has absolute error at most $\epsilon$. The factor 2 uses the
+cell diameter bound; midpoint regularity of the unknown measure is not
+assumed.
+\heading{04 \quad Exact finite-probe scope}
+For speeds $b_j$, let $V=\mathrm{span}\{1,\mu,\mu^2,k_{b_1},\ldots,k_{b_n}\}$.
+An acceptance is universally exactly identifiable from these probes and
+the known moments iff it belongs to $V$: outside this finite-dimensional
+space, separation gives a finite signed atomic measure annihilating $V$
+but not the acceptance; its positive and negative parts can be normalized
+to a pair with equal moments. Every element of $V$ is globally $C^1$ and
+piecewise quadratic, with knots only at sampled speeds. Therefore
+$A(\mu)=|\mu-a|^3$ for an interior $a$ not among the probe speeds is not
+representable. Coefficients in a representation propagate per-probe error
+by their $\ell^1$ norm. This is a universal finite-measure statement;
+restricted finite support grids can instead be reconstructed when their
+calibrated response matrix has full column rank.
+\heading{05 \quad Fixed-moment band obstruction}
+Fix $B=[0,1]$ and $s=1/3$. For $0<d<1$, put
+\[
+w_d=\frac{1-s}{1-d^2/3},\quad
+P_d=w_d(\tfrac34\delta_{-d/3}+\tfrac14\delta_d)
++\tfrac{1-w_d}{2}(\delta_{-1}+\delta_1),
+\]
+\[
+Q_d=w_d(\tfrac14\delta_{-d}+\tfrac34\delta_{d/3})
++\tfrac{1-w_d}{2}(\delta_{-1}+\delta_1).
+\]
+These are positive normalized measures with $m_1=0,m_2=s$ exactly.
+The local signed pair annihilates quadratics. Outside its atom hull its
+scan difference vanishes; inside, $|\beta|\le d$ and the four kernel terms
+give the conservative uniform bound $|K_{P_d}-K_{Q_d}|\le8w_dd^2\le8d^2$.
+But $|P_d(B)-Q_d(B)|=w_d/2\to1/3$. With scan error $\epsilon$, record
+intervals overlap once $8w_dd^2\le2\epsilon$, forcing worst-case absolute
+band-mass error at least $w_d/4\to1/6$. Adaptive speed selection cannot
+separate this pair under that error bound. This lower bound does not say
+that every finite scan fails on every restricted measure class.
+\heading{06 \quad Verification and limitations}
+Three independent controls check the exact moment construction, smooth
+kernel identity and finite-span counterexample. Their commands and output
+are recorded in R102/RUN-001.md. The band scan bound is analytic and
+conservative; a dense numerical scan is only a control. No noise model
+beyond a uniform absolute error bound, finite-grid support prior, or
+empirical detector evidence is asserted. Uniform finite-probe recovery of
+discontinuous targets is impossible on the unrestricted measure class;
+continuous-target rates require the stated smoothness and calibration
+premises.
+\heading{References and audit}
+P050 rev. 1, F02--F05, derived under its ideal absorber assumptions;
+R102 frozen plan `51750ea`; local R102 T01--T05 derivations and checks.
+Pinned context includes SIRA at `c3aba9c3` and MATTER at `bd4b4f2`; neither
+supplies the absorber scan premise. Full commits are in `docs/pins.json`.
+\newpage
+\input{final-equations.tex}
+\end{document}

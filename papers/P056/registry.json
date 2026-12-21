@@ -1,0 +1,78 @@
+{
+  "paper": "P056",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Dimensionless convex differentiable f on declared domain D; dual g(beta)=inf_z(f(z)-beta z) on compact slope interval I",
+    "A02": "For F01–F02, dual minimization domain D subset [-Z,Z], |z|<=Z, sample errors <=epsilon and coverage radius r; F02 adds |g_doubleprime|<=M",
+    "A03": "For F03, finite symmetric sample set S and compact I; perturbation amplitude eta is sufficiently small to preserve strict concavity",
+    "A04": "For F04, g is concave differentiable; noisy samples have stated absolute error bounds",
+    "A05": "F05 compares fixed P001 root and logcosh models; it does not identify unrestricted convex laws"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Sparse finite envelope",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "P046/F01",
+        "P046/F02"
+      ],
+      "expression": "max_j(beta_j z+y_j-epsilon) <= f_I(z) <= max_j(beta_j z+y_j+epsilon+2 Z r)",
+      "domain": "|z|<=Z; every beta in I within r of a sample",
+      "check": "R104"
+    },
+    {
+      "id": "F02",
+      "model": "Curvature interpolation",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "F01"
+      ],
+      "expression": "linear interpolation error <= M h^2/8, plus epsilon for noisy endpoints",
+      "domain": "compact slope cell width h; |g''|<=M",
+      "check": "R104"
+    },
+    {
+      "id": "F03",
+      "model": "Finite inverse ambiguity",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A03",
+        "P046/F01"
+      ],
+      "expression": "g0=1-a beta^2; g1=g0-eta beta^2 product_{s in S}(beta^2-s^2)^2",
+      "domain": "finite symmetric S; compact I; sufficiently small eta>0",
+      "check": "R104"
+    },
+    {
+      "id": "F04",
+      "model": "Secant inverse",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "P046/F05"
+      ],
+      "expression": "z1 <= -(g2-g1)/(beta2-beta1) <= z2",
+      "domain": "beta2>beta1; z_i=-g'(beta_i); concave differentiable g",
+      "check": "R104"
+    },
+    {
+      "id": "F05",
+      "model": "Fixed model discriminator",
+      "status": "DERIVED",
+      "parents": [
+        "A05",
+        "P001/F02",
+        "P001/F03"
+      ],
+      "expression": "fL(1)-fR(1)=log(cosh 1)-(sqrt(2)-1)>0",
+      "domain": "fixed root and logcosh models at dimensionless z=1",
+      "check": "R104"
+    }
+  ]
+}

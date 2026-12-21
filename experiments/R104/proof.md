@@ -1,0 +1,15 @@
+# R104 proof notes: finite noisy Legendre reconstruction
+
+Assume convex differentiable dimensionless f on a declared compact z-domain [-Z,Z] (or R when explicitly stated), and g(β)=inf_z(f(z)-βz), on slope interval I=[-B,B]. On I, g is concave and Bounded-domain conjugate reconstruction is f_I(z)=sup_{β∈I}(βz+g(β)). The unconstrained f is recovered only when the slope interval covers a supporting slope at z.
+
+**T01 finite envelope.** Samples y_j with |y_j-g(β_j)|≤ε imply the valid lower envelope L(z)=max_j{β_j z+y_j-ε}≤f_I(z). If every β∈I is within r of a sample and |z|≤Z, the bounded slope support z-domain implies |g(β)-g(β_j)|≤Zr. Therefore f_I(z)≤U(z)=max_j{β_jz+y_j+ε+2Zr}; proof: for any β choose j with |β-β_j|≤r and bound βz−β_jz≤Zr plus g difference ≤Zr. Missing slope coverage invalidates a global upper bound; endpoints use one-sided gaps.
+
+**T02 curvature refinement.** If additionally |g''|≤M on I, linear interpolation through adjacent exact samples has pointwise error ≤M h²/8 on a cell of width h. With noisy samples, add ε to this interpolation error. Taking sup of βz plus that interpolant gives a computable upper reconstruction bound (and the sampled lower envelope remains valid). For noisy interval data, require nonempty concave feasible set; inconsistent intervals mean no model fits.
+
+**T03 finite inverse ambiguity.** For finite symmetric sample set S⊂(-B,B), choose even polynomial P(β)=β²∏_{s∈S}(β²−s²)², nonzero away from S and zero at β=0. On compact I, P'' is bounded. Let g_0(β)=1−aβ² with a>0 and g_1=g_0−ηP for η>0 small enough that 2a+ηP''≥a. Both are even, strictly concave, agree exactly on S, and have positive branch z(β)=−g'(β)>0 for β>0 when η is small (since z_0=2a|β| and perturbation derivative is bounded; away from β=0 choose η sufficiently small; at zero both z=0). They differ off S. Their reconstructed f_i(z)=sup_{β∈I}(βz+g_i(β)) differ for slopes attained by the unique maximizer off S. Thus exact finite records do not determine the dual law, even with these shape constraints.
+
+**T04 inverse secants.** For β_2>β_1 and concave differentiable g, z_i=−g'(β_i) is nondecreasing and
+z_1≤−(g_2−g_1)/(β_2−β_1)≤z_2.
+If observations have errors ε_i, the secant lies in [−(y_2+ε_2−y_1+ε_1)/Δβ, −(y_2−ε_2−y_1+ε_1)/Δβ]. A known |g''|≤M sharpens endpoint derivative intervals to secant ±MΔβ/2. With no curvature bound, a finite secant does not identify either endpoint derivative.
+
+**T05 discrimination.** Compare P001 positive-root f_R(z)=√(1+z²) and logcosh f_L(z)=1+log cosh z. Near zero, f_L−f_R=z⁴/24+O(z⁶), so small-z measurements are poorly conditioned. At z=1 the exact contrast is log(cosh 1)−(√2−1)>0; that single energy ordinate separates the two fixed models when its absolute error is below half this contrast. It cannot identify an unrestricted convex f. For the P022 conditional share, one must separately calibrate the share b or measure R''(0) under its assumptions; finite g samples alone do not validate that operational interpretation. No claim that g is a clock is made.

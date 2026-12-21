@@ -47,3 +47,7 @@ These are conditional deductions and development controls. Baseline 1e3822096204
 
 P049 revision 2 display correction: F03 uses the positive-side split when m=0 and the separate deterministic |m|=s=1 endpoint. Existing proof and tests already included these cases. No changed scientific bound.
 P047 and P048 revision 2 domain clarifications from the final audit: P047 equal chemical offsets with unequal lapse violate positive enthalpy, equal lapse leaves C unidentified; P048 explicitly requires static perfect-fluid Tolman/Klein equilibrium and T>0 for temperature-ratio calibration. Detailed proofs already covered these conditions. No changed scientific bound.
+
+- E-041 · P054@1, [R102](../experiments/R102/RUN-001.md), frozen 51750ea. Fixed stress and flux, band contrast tends to 1/3 while uniform scan discrepancy vanishes. Smooth acceptance stable in scan sup norm; finite exact span and bounded-error certificate.
+- E-042 · P055@1, [R103](../experiments/R103/RUN-001.md), frozen 70cf3db. Sharp two-moment interval boundary laws and local width asymptotics; noisy feasible-region certificate; third-moment remainder.
+- E-043 · P056@1, [R104](../experiments/R104/RUN-001.md), frozen 70cf3db. Bounded-domain finite dual reconstruction, curvature interpolation, finite exact ambiguity preserving rest normalization, derivative bounds and fixed-law discriminator.

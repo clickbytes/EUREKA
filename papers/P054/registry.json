@@ -1,0 +1,18 @@
+{
+  "paper": "P054",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Normalized nonnegative angular measures on [-1,1] with fixed first two moments and ideal calibrated P050 absorber kernel",
+    "A02": "Per-probe normalized scan error bounded in absolute value by epsilon",
+    "A03": "Finite number of calibrated probe speeds in (-1,1); arbitrary finite angular measures",
+    "A04": "Band B=[0,1], fixed second moment s=1/3, and unrestricted measure class"
+  },
+  "equations": [
+    {"id":"F01","model":"Continuous smooth acceptance","status":"DERIVED","parents":["A01","P050/F02"],"expression":"int A d(P-Q)=1/4 int A'''(t) K_(P-Q)(t) dt; abs Delta <= delta ||A'''||_1/4","domain":"A in C^3[-1,1], matching moments m0,m1,m2; endpoint atoms allowed","check":"R102"},
+    {"id":"F02","model":"Finite midpoint smooth acceptance","status":"DERIVED","parents":["A01","A02","F01"],"expression":"error <= 2 h ||A'''||_1 + epsilon ||A'''||_1/4","domain":"uniform midpoint partition width h=2/N; arbitrary measure; calibrated P050 kernel","check":"R102"},
+    {"id":"F03","model":"Exact finite-probe acceptance span","status":"DERIVED","parents":["A01","A03","P050/F05"],"expression":"universal exact identification iff A in span{1,mu,mu^2,k_b1,...,k_bn}","domain":"all finite angular measures matching moments through degree two","check":"R102"},
+    {"id":"F04","model":"Fixed-moment band instability","status":"COUNTEREXAMPLE","parents":["A01","A04","P050/F05"],"expression":"m0=1,m1=0,m2=1/3; scan sup <= 8 w_d d^2; band contrast w_d/2 -> 1/3","domain":"B=[0,1], 0<d<1, w_d=(2/3)/(1-d^2/3), positive atomic measures","check":"R102"},
+    {"id":"F05","model":"Finite-noise minimax lower bound","status":"DERIVED","parents":["A02","A04","F04"],"expression":"if 8 w_d d^2 <= 2 epsilon, worst-case absolute band-mass error >= w_d/4 -> 1/6","domain":"bounded uniform absolute scan error; arbitrary-measure class","check":"R102"}
+  ]
+}

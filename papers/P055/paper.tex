@@ -1,0 +1,35 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P055 / REV 1}
+\input{../style.tex}
+\begin{document}
+\setlength{\parskip}{4pt}
+\banner{WORKING PAPER}
+\titleline{Proper-time moment boundary and stability}
+\heading{Model and exact interval}
+Let the normalized time occupation measure of a forward history be a probability law of dimensionless speed $u=v/c\in[0,B]$, with fixed $0<B<1$. Under the ideal-clock metric rule, $\tau/T=\int h(u)d\nu$, $h(u)=\sqrt{1-u^2}$. Write $m=\int u d\nu$ and $q=\int u^2d\nu$. Feasibility is $m^2\le q\le Bm$. If $q=m^2$, variance vanishes and $\nu=\delta_m$. If $q=Bm$, nonnegative $u(B-u)$ has zero expectation, forcing $\nu=(1-m/B)\delta_0+(m/B)\delta_B$. These include the endpoints $m=0,B$.
+
+For interior moments put $a=(Bm-q)/(B-m)$ and $b=q/m$. The laws on $\{a,B\}$ and $\{0,b\}$ matching moments have high-speed weights $(m-a)/(B-a)$ and $m/b$. Let $H(x,y)=((y-m)h(x)+(m-x)h(y))/(y-x)$. Then
+\[
+ \boxed{H(a,B)\le \tau/T\le H(0,b).}
+\]
+For the lower bound interpolate $h$ by the quadratic matching it at $a,B$ and its slope at $a$. The remainder has sign $h'''(\xi)(u-a)^2(u-B)/6\ge0$, since $h'''=-3u(1-u^2)^{-5/2}\le0$. For the upper bound use nodes $0,b,b$; its remainder is nonpositive. Both quadratics have expectation determined by $1,m,q$. The two atomic laws attain the bounds. Their mixtures preserve moments and fill the interval.
+\heading{Boundary scaling}
+At fixed interior $m$ and variance $v=q-m^2\downarrow0$, rare endpoint atoms in the extremizers contribute at first order. Direct expansion gives $U-L=c(B,m)v+O(v^2)$, where
+\[
+ c(B,m)=\frac{1-h(m)+m h'(m)}{m^2}-\frac{h(B)-h(m)-h'(m)(B-m)}{(B-m)^2}>0.
+\]
+The width collapses linearly to zero; replacing the endpoint secant remainders by a local third-derivative approximation would miss this coefficient. At the other boundary set $\delta=Bm-q\downarrow0$. Both extremal support pairs converge to $\{0,B\}$, so their values converge to the unique endpoint law. The leading coefficient is the one-sided derivative $c_{max}=-H_y(0,B)/m-H_x(0,B)/(B-m)$, with partials at fixed $m$; it is nonnegative since the width is nonnegative for feasible $\delta>0$. It can vanish in limiting edge cases. As $B\uparrow1$, derivatives of $h$ diverge; stability constants therefore apply only to a fixed cap bounded below one.
+\heading{Noisy moments and an extra certificate}
+For errors $|\hat m-m|\le\eta_1$, $|\hat q-q|\le\eta_2$, intersect the measurement rectangle with $m^2\le q\le Bm$. Empty intersection rejects the record. Minimize the lower endpoint and maximize the upper endpoint over this feasible intersection to obtain a rigorous robust interval. In compact interior subsets its local sensitivity follows from $|\Delta H|\le|H_m|\eta_1+|H_q|\eta_2+o(\eta_1+\eta_2)$. The cap dependence is not uniform near light speed because $h'(B)=-B/\sqrt{1-B^2}$.
+
+If the third moment $r=E[u^3]$ is measured, cubic Taylor expansion around $m$ gives
+\[
+ E h=h(m)+\frac{h''(m)}2v+\frac{h'''(m)}6(r-3mq+2m^3)+R,\qquad |R|\le\frac{B^2v}{24}\max_{[0,B]}|h''''|.
+\]
+The bound uses $|u-m|\le B$ and $E(u-m)^2=v$. This makes the skew correction observable and retains a finite rigorous remainder. It is a conditional certificate, not a universal exact reconstruction.
+\heading{References and audit}
+P017/F03; R103 plan \texttt{70cf3db}. Time-matters \texttt{4ba43553}
+and SIRA \texttt{c3aba9c3}; full pins and controls in R103.
+
+\finalpage
+\end{document}

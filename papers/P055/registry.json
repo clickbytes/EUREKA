@@ -1,0 +1,17 @@
+{
+  "paper": "P055",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Normalized time probability on u in [0,B], 0<B<1; ideal-clock tau/T=E sqrt(1-u^2)",
+    "A02": "Fixed first and second moments m and q; no regularity of the time measure",
+    "A03": "Optional measured third moment r=E[u^3]"
+  },
+  "equations": [
+    {"id":"F01","model":"Moment boundaries","status":"DERIVED","parents":["A01","A02","P017/F03"],"expression":"q=m^2 implies delta_m; q=Bm implies (1-m/B)delta_0+(m/B)delta_B","domain":"0<=m<=B<1","check":"R103"},
+    {"id":"F02","model":"Small variance width","status":"DERIVED","parents":["A01","A02","P017/F03"],"expression":"U-L=c(B,m)(q-m^2)+O((q-m^2)^2)","domain":"fixed 0<m<B<1","check":"R103"},
+    {"id":"F03","model":"Maximum variance width","status":"DERIVED","parents":["A01","A02"],"expression":"U-L=cmax(B,m)(Bm-q)+O((Bm-q)^2), cmax=-H_y(0,B)/m-H_x(0,B)/(B-m)>=0","domain":"fixed 0<m<B<1","check":"R103"},
+    {"id":"F04","model":"Noisy moment enclosure","status":"DERIVED","parents":["F01","F02","F03"],"expression":"min feasible L <= E h <= max feasible U over measured moment rectangle intersect feasibility wedge","domain":"fixed B<1; empty intersection rejects record","check":"R103"},
+    {"id":"F05","model":"Third-moment certificate","status":"DERIVED","parents":["A01","A02","A03"],"expression":"cubic Taylor center with |R|<=B^2 Var(u) max|h''''|/24","domain":"fixed B<1","check":"R103"}
+  ]
+}

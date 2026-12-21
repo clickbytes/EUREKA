@@ -1,0 +1,55 @@
+\titleline{Final equations · P054}
+Dimensionless $\mu,\beta\in[-1,1]$, scan speeds $\beta\in(-1,1)$;
+$P,Q$ normalized nonnegative measures with equal $m_0,m_1,m_2$;
+$\sigma=P-Q$, $K_\sigma(\beta)=\int(\mu-\beta)|\mu-\beta|d\sigma$.
+Ideal calibrated absorber law assumed.
+\heading{F01 \quad Smooth acceptance, continuous scan}
+For $A\in C^3[-1,1]$:
+\[
+\boxed{\int A\,d\sigma=\frac14\int_{-1}^1 A'''(t)K_\sigma(t)dt},\qquad
+\boxed{\|K_\sigma\|_\infty\le\delta\Rightarrow
+|\int A d\sigma|\le\frac{\delta}{4}\|A'''\|_1}.
+\]
+Endpoint atoms included.
+\heading{F02 \quad Smooth acceptance, finite midpoint scan}
+For cells $I_j$ of width $h=2/N$, $c_j=\frac14\int_{I_j}A'''(t)dt$,
+and per-probe error at most $\epsilon$:
+\[
+\boxed{|\int A d\sigma-\sum_j c_jK_{obs}(t_j)|
+\le2h\|A'''\|_1+\frac{\epsilon}{4}\|A'''\|_1}.
+\]
+Here $K_\sigma$ is 8-Lipschitz from $\|\sigma\|_{TV}\le2$.
+\heading{F03 \quad Exact finite probes}
+With probe speeds $b_j$, universal exact identifiability over finite
+measures holds iff
+\[
+\boxed{A\in\mathrm{span}\{1,\mu,\mu^2,k_{b_1},\ldots,k_{b_n}\}}.
+\]
+Elements are globally $C^1$ piecewise quadratics; e.g.
+$|\mu-a|^3$ is outside for $a$ not a probe knot. Coefficient error is
+bounded by the coefficient $\ell^1$ norm times per-probe error.
+\heading{F04 \quad Fixed-moment band null limit}
+For $s=1/3$, $0<d<1$, $w_d=(2/3)/(1-d^2/3)$ and the positive measures
+$P_d,Q_d$ are
+\[
+P_d=w_d(\tfrac34\delta_{-d/3}+\tfrac14\delta_d)
++\tfrac{1-w_d}{2}(\delta_{-1}+\delta_1),\quad
+Q_d=w_d(\tfrac14\delta_{-d}+\tfrac34\delta_{d/3})
++\tfrac{1-w_d}{2}(\delta_{-1}+\delta_1).
+\]
+\[
+\boxed{m_0=1,\ m_1=0,\ m_2=s},\qquad
+\boxed{\|K_{P_d}-K_{Q_d}\|_{\infty,(-1,1)}\le8w_dd^2},
+\]
+\[
+\boxed{|P_d([0,1])-Q_d([0,1])|=w_d/2\to1/3}.
+\]
+\heading{F05 \quad Finite-noise minimax obstruction}
+If the absolute scan error is $\epsilon$ and $8w_dd^2\le2\epsilon$, the
+two observation sets overlap, so any estimator has worst-case band-mass
+error at least
+\[
+\boxed{w_d/4\to1/6\quad(d\to0)}.
+\]
+This applies to arbitrary angular measures under the ideal kernel and
+fixed moments; restricted known finite grids may be invertible.
