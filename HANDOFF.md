@@ -1,6 +1,6 @@
 # Current checkpoint · 2026-12-21
 
-R00-R, R01 and R60–64 executed on research/R01-premises. Read the [findings](FINDINGS.md) and current run record below. The earlier instructions are retained as history.
+R00-R, R01 and R60–64 executed on research/R01-premises. Read the [findings](FINDINGS/EVIDENCE.md) and current run record below. The earlier instructions are retained as history.
 
 ## Historical start · R00 to R01
 
@@ -86,7 +86,7 @@ PASS gitlinks
 SEED already supplies the norm argument and the logarithmic counterexample. SEED-G provides methodological context. No IDs changed. The independent physical motivation for A06 remains open. Next action: reproduce P001 from the velocity expansions in the documented environment before freezing R01.
 ## Current run · 2026-12-21
 
-Starting main 1e3822096204fd69810eeb9e099c53e5a6904ec5. Preserved the two prior local session notes. Publication checkpoint 0b62cae114fac8aea5e7f0e09a8c8654f92d3628. Working papers P001@2 (D02, F06–09, A08–11), P016@1 (F01–03), P017@1 (F01–05), P018@1 (D01, F01–04). The author requested standard speed, so P017 uses ds/dt and retains the path integral as a check. See [FINDINGS](FINDINGS.md) for E-001–005, failures, open questions and evidence paths. See [source log](docs/SOURCES.md) for all six pinned input SHAs. No remote publication. No nested initialization.
+Starting main 1e3822096204fd69810eeb9e099c53e5a6904ec5. Preserved the two prior local session notes. Publication checkpoint 0b62cae114fac8aea5e7f0e09a8c8654f92d3628. Working papers P001@2 (D02, F06–09, A08–11), P016@1 (F01–03), P017@1 (F01–05), P018@1 (D01, F01–04). The author requested standard speed, so P017 uses ds/dt and retains the path integral as a check. See [FINDINGS](FINDINGS/EVIDENCE.md) for E-001–005, failures, open questions and evidence paths. See [source log](docs/SOURCES.md) for all six pinned input SHAs. No remote publication. No nested initialization.
 
 ~~~sh
 git status --short --branch
@@ -210,7 +210,7 @@ invalid fixtures. Full output saved in RESEARCH-SESSION-2026-12-21.md.
 At 5676430, Python 3.12.16 and SymPy 1.14.0, ran
 `.venv/bin/python tools/check.py --pins`. All 33 groups passed with the
 same output as the final check in RESEARCH-SESSION-2026-12-21.md.
-Created [findigs.md](findigs.md/README.md) with notes for E-012/E-014,
+Created [FINDINGS](FINDINGS/README.md) with notes for E-012/E-014,
 E-018, E-020 and E-024. Existing evidence IDs and pinned sources apply.
 The owner requested ongoing documentation and research-branch pushes.
 Publish with `git push --set-upstream origin research/R01-premises`
@@ -238,5 +238,67 @@ hashes, then launch T01–T04 under the assignments in the plan.
 
 ## Second coordinated hour · R85–R100
 
-Started 10:44:33 UTC, baseline ba401df, research branch research/R85-trace-clocks. Sixteen completed five-target turns, P038–P053 and E-025–E-040, eighty formula targets. Three Luna High agents carried out disjoint tasks and coordinated review. [Second session report](RESEARCH-SESSION-2026-12-21-02.md), [findings](findigs.md/README.md), [registry atlas](atlas/README.md). Eight source labs remained initialized at their original pins, four optional modules uninitialized; all upstream hypotheses conditional, no upstream edits. Commands per turn: .venv/bin/python experiments/Rnn/check.py; .venv/bin/python tools/check.py --write --pins (or equivalent distinct invocations); .venv/bin/python experiments/R64/check.py; tectonic paper.tex in each new paper directory, pdfinfo, pdftocairo final PNG/SVG, pdftoppm all page review. Python 3.12.16, SymPy 1.14, mpmath 1.3, Tectonic 0.17, Poppler 25.03. Explicit failures and corrections retained in evidence. No empirical or novelty acceptance. Next independent graph [R101](experiments/R101/PLAN.md): emission reachability, order and phase/clock calibration. It is proposed and unexecuted; freeze detailed protocol before tests.
+Started 10:44:33 UTC, baseline ba401df, research branch research/R85-trace-clocks. Sixteen completed five-target turns, P038–P053 and E-025–E-040, eighty formula targets. Three Luna High agents carried out disjoint tasks and coordinated review. [Second session report](RESEARCH-SESSION-2026-12-21-02.md), [findings](FINDINGS/README.md), [registry atlas](atlas/README.md). Eight source labs remained initialized at their original pins, four optional modules uninitialized; all upstream hypotheses conditional, no upstream edits. Commands per turn: .venv/bin/python experiments/Rnn/check.py; .venv/bin/python tools/check.py --write --pins (or equivalent distinct invocations); .venv/bin/python experiments/R64/check.py; tectonic paper.tex in each new paper directory, pdfinfo, pdftocairo final PNG/SVG, pdftoppm all page review. Python 3.12.16, SymPy 1.14, mpmath 1.3, Tectonic 0.17, Poppler 25.03. Explicit failures and corrections retained in evidence. No empirical or novelty acceptance. Next independent graph [R101](experiments/R101/PLAN.md): emission reachability, order and phase/clock calibration. It is proposed and unexecuted; freeze detailed protocol before tests.
 Final integrated suite passed 49 groups and all four R64 negative fixtures before revision-only display/domain corrections P047/P048/P049. A subsequent full rerun hit process timeout; final direct atlas/pin validation and R94–R96/R64 reruns passed. See R100/RUN-001.md and final logs. 67 findings links and 16 complete manuscript packages verified. Read second session report for the source-specific findings and correction history.
+
+## Findings directory and research priorities
+
+Base 301828a, Python 3.12.16. Moved all notes and the E-001–040 register to [FINDINGS](FINDINGS/README.md). Historical R85 plan retains its original path spellings. No new evidence IDs. Checked 210 local Markdown links across the directory, README, handoff and session report with Python pathlib. All resolved. The full rerun of `.venv/bin/python tools/check.py --pins` completed with exit 0 (49 groups), resolving the earlier timeout. Output matches the following record.
+
+<details><summary>Integrated run</summary>
+
+~~~text
+PASS newton
+PASS root
+PASS norm
+PASS offset
+PASS log
+PASS series
+z=2: R, L, L norm 2.23606797749979 2.3250027473578645 1.0869165621356836
+PASS reproduction
+PASS R01
+PASS R60
+PASS R61
+PASS R61E
+PASS R62
+PASS R63
+PASS R66
+PASS R67
+PASS R68
+PASS R69
+PASS R70
+PASS R71
+PASS R72
+PASS R73
+PASS R74
+PASS R75
+PASS R76
+PASS R77
+PASS R78
+PASS R79
+PASS R80
+PASS R81
+PASS R82
+PASS R83
+PASS R84
+PASS R85
+PASS R86
+PASS R87
+PASS R88
+PASS R89
+PASS R90
+PASS R91
+PASS R92
+PASS R93
+PASS R94
+PASS R95
+PASS R96
+PASS R97
+PASS R98
+PASS R99
+PASS R100
+PASS gitlinks
+~~~
+</details>
+
+Next action — freeze a separate finite-scan protocol for E-036–038. Can equal-flux, equal-stress beams defeat angular band estimation under bounded noise? R101 remains proposed.

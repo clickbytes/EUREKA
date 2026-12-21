@@ -1,6 +1,6 @@
 # EUREKA
 
-[Research findings and reproducible examples](findigs.md/README.md)
+[Research findings and reproducible examples](FINDINGS/README.md)
 
 **Exploratory Unified Research Engine for Knowledge Advancement**
 
@@ -36,7 +36,7 @@ That difference disproves uniqueness under these premises. It says nothing again
 - [P017 · Speed histories and proper time](papers/P017/paper.pdf) — [trip comparison](papers/P017/trips.png), moments and a coordinate acceleration cap.
 - [P018 · Information loss in physical laws](papers/P018/paper.pdf) — synchronization, fields, calorimetry and a two-cell plate.
 
-See the [findings](FINDINGS.md), [source log](docs/SOURCES.md) and [atlas](atlas/README.md). Each paper directory contains LaTeX, a PDF, a registry and final sheets in PNG and SVG.
+See the [findings](FINDINGS/EVIDENCE.md), [source log](docs/SOURCES.md) and [atlas](atlas/README.md). Each paper directory contains LaTeX, a PDF, a registry and final sheets in PNG and SVG.
 
 ## Reproduce the pilot
 

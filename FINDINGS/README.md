@@ -1,0 +1,91 @@
+# Research findings
+
+[Evidence register](EVIDENCE.md) · [Session report](../RESEARCH-SESSION-2026-12-21-02.md) · [Pinned inputs](../docs/pins.json)
+
+## Three cases where a reduced record loses information
+
+### 1. Which side of an absorber feels more pressure?
+
+Let $w$ be the normalized energy distribution of direction cosine $\mu$. At zero flux and $s=\langle\mu^2\rangle$, signed pressure divided by lab energy density $E$ satisfies
+
+$$|h|\leq \frac{s(1-s)}{1+s}.$$
+
+Put one quarter of the energy at $\mu=1$ and three quarters uniformly around the cone $\mu=-1/3$. Reflection preserves zero flux and all second moments. Both fields have isotropic stress, yet the stationary two-sided ideal absorber reads $+E/6$ and $-E/6$ because it weights directions by $\mu|\mu|$.
+
+For a detector moving at $\beta=v/c$, normalize its rest-frame pressure by $E\gamma^2$. The ideal scan gives
+
+$$K(\beta)=\int(\mu-\beta)|\mu-\beta|\,dw(\mu),\qquad K'''=-4w.$$
+
+The second derivative of the kernel is twice the sign of $\mu-\beta$. Its derivative is a negative point mass of weight four. This recovers the axial distribution inside the continuous scan interval in the distributional sense. Endpoint beams require boundary information. [Evidence and reproduction, E-036–038](radiation-moments.md)
+
+### 2. Can final momentum tell us how much phase accumulated?
+
+In units $c=1$, emit photons $(E,p)=(1,1)$ and $(2,-2)$ in either order. The target starts at $(10,0)$ and ends at $(7,1)$. The intermediate states $(9,-1)$ and $(8,2)$ give different proper-time rates. Their mass-phase integrands differ by $80/9-15/2=25/18$.
+
+For speed at most $V<c$, write $A=\int E\,dt$, $B=\int \mathbf p\,dt$ and $I=\int Mc^2\,d\tau$. The speed cap and weighted Cauchy–Schwarz inequality give
+
+$$(1-V^2/c^2)A\le I\le A-\frac{c^2\lVert B\rVert^2}{A}.$$
+
+These bounds are sharp over relaxed histories. Emission dynamics may restrict them. Interpreting $I/\hbar$ as a measurable phase requires a transition model. [Evidence and reproduction, E-039–040](recoil-history.md) · [R101 proposal](../experiments/R101/PLAN.md)
+
+### 3. Can internal pressure change a finite-range signal?
+
+Hold the radius $a$ and component energies of a supported sphere fixed. In the stipulated trace-sourced scalar model, the interior and supporting shell have different radial weights. For interior volume $V$, inverse range $\mu$ and $x=\mu a$,
+
+$$\Delta Q=3V\Delta p\left[\frac{3(x\cosh x-\sinh x)}{x^3}-\frac{\sinh x}{x}\right].$$
+
+Both weights tend to one at zero inverse range. At finite range the shell has greater weight, so positive pressure changes give negative charge changes. The weak exterior metric stays fixed. A physical signal requires a coupling and calibrated detector. [Evidence and reproduction, E-026–027](finite-range.md) · [Clock coupling, E-029](conformal-response.md)
+
+## Recommended next study · finite detector scans
+
+Proposed, pending a separate frozen protocol. Estimate the fraction of energy in a chosen angular band from a finite set of noisy pressure readings.
+
+~~~mermaid
+flowchart TD
+ A["1. Bound errors in normalized pressure"] --> B["2. Bound angular band energy from finite scans"]
+ B --> C["3. Construct indistinguishable beam mixtures"]
+ B --> D["4. Choose the next detector speed"]
+ C --> E["5. Check coverage on held-out profiles"]
+ D --> E
+~~~
+
+1. Propagate calibration and pressure errors into bounds on each $K_i$. Fix the band, speed range and budget before evaluation.
+2. Minimize and maximize $w([a,b])$ over nonnegative unit measures satisfying all scan intervals and known moments. Distinguish limiting extrema from attained values.
+3. Seek explicit mixtures matching the same readings. Certify bounds over continuous angles using upper and lower envelopes of the band indicator. Check whether a grid misses narrow beams.
+4. Choose the speed minimizing the worst remaining interval width across compatible readings. Compare with uniform spacing at equal cost. If sharp band edges prevent improvement, study a separately declared smooth response.
+5. Freeze independent profiles before evaluation. Report coverage, width and sensitivity to noise. A missed true value invalidates the enclosure. For persistent ambiguity test a direction-sensitive channel.
+
+### First decision before collecting data
+
+Start with the unregularized case. A narrow beam just inside a band and one just outside may have nearly identical pressure curves. Check this obstruction first, then repeat with the same known flux and stress imposed on both mixtures. If the sharp band remains unstable, use a calibrated angular acceptance $0\le W(\mu)\le 1$ and bound $\int W\,dw$. Report the two targets separately.
+
+Use the same speed limits and error budget for every design. For each candidate speed, consider every compatible next reading and record the widest remaining energy interval. Select the speed with the smallest such width. If no speed improves the bound, compare a split detector that measures the two hemispheres separately. Preserve the failing mixtures as controls.
+
+## Earlier examples
+
+Start with the [complete evidence register](EVIDENCE.md) for E-001 through E-040, including negative results. The notes below explain four findings from the [21 December session](../RESEARCH-SESSION-2026-12-21.md). Each links to the model, proof and reproducible checks. Scientific priority and experimental validation remain open.
+
+| Evidence | Question | Outcome |
+|---|---|---|
+| [E-012 and E-014](pressure.md) | Does SIRA’s empirical pressure correction always enclose the true mass? | A constant-pressure-ratio model defeats the extrapolation. |
+| [E-020](phase.md) | How many full Compton cycles does STO count? | Divide angular phase by $2\pi$. |
+| [E-024](trace.md) | Do total energy and momentum determine the integrated trace? | Two periodic configurations differ by 64% in trace magnitude. |
+| [E-018](clocks.md) | Can clock ratios predict differential acceleration? | The relation requires matched sensitivities. |
+
+## Earlier question behind R85
+
+Can a transition respond differently to the two equal-energy, equal-momentum states? A test needs a specified coupling between the field and the transition, a common boundary model and independently calibrated sensitivities. The periodic trace calculation alone supplies no clock rate.
+
+[R85 · Five planned tests from field trace to clock response](../experiments/R85/PLAN.md) · [Formula dependencies](../atlas/README.md) · [Upstream comparisons](../atlas/UPSTREAM.md)
+
+## Results from R85 through R100
+
+- [E-025 · Boundary cancellation and spatial trace response](trace-boundary.md)
+- [E-026/E-027 · Matched pressure geometry and finite-range charge](finite-range.md)
+- [E-028 · Range inference and nuisance ambiguity](range-inverse.md)
+- [E-029 · Conformal source and transition response](conformal-response.md)
+- [E-030/E-031 · Operational clock phase and native lattice calibration](operational-clocks.md)
+- [E-032/E-033 · Common rate and dispersion reconstruction](dispersion-reconstruction.md)
+- [E-034/E-035 · Cold and warm thermodynamic inverse](thermodynamic-inverse.md)
+- [E-036/E-037/E-038 · Radiation directional and spectral information](radiation-moments.md)
+- [E-039/E-040 · Recoil and unequal phase histories](recoil-history.md)
