@@ -1,0 +1,3 @@
+# Analytic follow-up after the finite search
+
+The search from aa2fae7 found (-2,2,-5) and (2,-5,-2) at initial energy 22. This result is now known. Test the family (-a,a,-b) versus (a,-b,-a), positive a,b. Solve for b by equating positions, characterize the timelike domain, sign the action contrast and show whether one intermediate recoil sign separates this pair. Check rational examples including the boundary E=3a and E=22,a=2 against the direct trace. Same units, inputs and forbidden substitutions as PLAN.md. No blind result. Stop at an analytic family or obstruction and exact checks within two minutes.
