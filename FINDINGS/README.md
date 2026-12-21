@@ -1,6 +1,8 @@
 # Research findings
 
-[Current checkpoint · When does a measurement decide?](session-10.md) · [P096](../papers/P096/paper.pdf)
+[First session 11 batch · Joint detector uncertainty](session-11.md)
+
+[Session 10 · When does a measurement decide?](session-10.md) · [P096](../papers/P096/paper.pdf)
 
 [Session 09 · Paired events and closed balances](session-09.md)
 

@@ -133,3 +133,8 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-093 · [R153](../experiments/R153/proof.md), plan 99d67b1, P095/F01 extension. A calibrated weight can miss a conservative transfer-cell allocation.
 - E-094 · [R154](../experiments/R154/proof.md), plan e984a69, P095/F04 extension. Complete pressure maps over time fix the stress integral in the empty-wall class, while local cross stress remains ambiguous.
 - E-095 · [R155](../experiments/R155/proof.md), plan 3aabfa9, P095/F05 extension. A correlated comparison channel rejects offsets admitted by its marginals.
+- E-096 · [R156 §1](../experiments/R156/proof.md), plan b66da17. Sharp independent near, far and rest tolerance below the P096 fold.
+- E-097 · [R156 §2](../experiments/R156/proof.md). A calibrated common tail interval bounds unequal contacts.
+- E-098 · [R156 §3](../experiments/R156/proof.md). Connected calibrated cell paths determine endpoint differences.
+- E-099 · [R156 §4](../experiments/R156/proof.md). A clamped quartic gives a stable weighted stress average.
+- E-100 · [R156 §5](../experiments/R156/proof.md). Complete projections can fix a defect amplitude while a hidden cap defeats side-only inference.

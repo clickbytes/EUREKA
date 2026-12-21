@@ -1,5 +1,7 @@
 # Current checkpoint · 2026-12-21
 
+[Session 11 first batch](FINDINGS/session-11.md) · [Current queue](docs/NEXT-FIVE.md)
+
 Start with [Session 10](FINDINGS/session-10.md), [P096](papers/P096/paper.pdf) and the [next five](docs/NEXT-FIVE.md). See the last section for replay and the first action.
 
 Previous checkpoint [Session 09](FINDINGS/session-09.md), [P094](papers/P094/paper.pdf), [P095](papers/P095/paper.pdf) and the [next five](docs/NEXT-FIVE.md). R145 passed the full baseline. See the last section.
@@ -580,3 +582,7 @@ graph LR
 ~~~
 
 First action after checking free IDs and freezing a protocol. At fixed shell ratio u, derive the two coefficients multiplying the near and far moving responses in the interpolated rest value. Apply independent bounded errors before optimizing over works. Test whether D still controls both inner endpoints. Keep any shared reference error single. Follow the [ranked queue](docs/NEXT-FIVE.md) for phase, allocation, time-weighted stress and finite boundary records.
+
+## Session 11 · First batch · 2026-12-21
+
+R156, E-096–100, plan b66da17, results c09f8d2. Five analytical arms and two internal reviews in approximately three minutes including replay. [Graph and next targets](FINDINGS/session-11.md). Input pins in [baseline](experiments/R156/baseline.txt). Previous queue in docs/session-10-priorities.json. Run bash experiments/R151/audit/replay.sh and .venv/bin/python experiments/R156/check.py. Regenerate with .venv/bin/python tools/research.py board > docs/NEXT-FIVE.md and run .venv/bin/python experiments/B02/check.py after committing. First next action is to freeze a shared drift vector for the three readings and compare its projection with independent errors. The published atlas remains at P096. R156 is a research note.
