@@ -668,6 +668,28 @@ graph TD
     P067_A05 --> P067_F05
     P022_F03 --> P067_F05
     P022_F04 --> P067_F05
+    P068_A01 --> P068_F01
+    P068_A02 --> P068_F01
+    P040_F02 --> P068_F01
+    P068_A03 --> P068_F02
+    P068_F01 --> P068_F02
+    P068_A03 --> P068_F03
+    P068_A04 --> P068_F03
+    P068_F02 --> P068_F03
+    P040_F03 --> P068_F03
+    P068_A05 --> P068_F04
+    P068_A06 --> P068_F04
+    P040_F04 --> P068_F04
+    P042_F03 --> P068_F04
+    P042_F05 --> P068_F04
+    P041_F04 --> P068_F04
+    P068_A02 --> P068_F05
+    P068_A03 --> P068_F05
+    P068_A06 --> P068_F05
+    P068_F01 --> P068_F05
+    P068_F02 --> P068_F05
+    P068_F04 --> P068_F05
+    P041_F02 --> P068_F05
     P070_A01 --> P070_F01
     P070_A02 --> P070_F01
     P022_F03 --> P070_F01
@@ -1513,6 +1535,23 @@ graph TD
 | F03 | Slope-momentum calibration error | CONDITIONAL | b=1+R'/z; &#124;delta b&#124;<=eps_s/(z_min-eps_z)+S*eps_z/[z_min*(z_min-eps_z)]; central-difference eps_s=e/h+M*h^2/6 | &#124;z&#124;>=z_min>eps_z, &#124;R'&#124;<=S; endpoint response errors <=e and &#124;R'''&#124;<=M on central-difference cell | R114 |
 | F04 | Covered-slope energy reconstruction | DERIVED | f_b(z_b(beta))=[R(beta)-b-beta*R'(beta)]/(1-b), z_b(beta)=-R'(beta)/(1-b) | only beta in the calibrated interval with an invertible slope map; no extrapolation implied | R114 |
 | F05 | Multispecies affine gauge | CONDITIONAL | g_s=1+s*(g-1); 1-b_i,s=(1-b_i)/s preserves R_i=b_i+(1-b_i)g for every species | s>0 restricted to admissible transformed shares and declared curvature constraints | R114 |
+
+## [P068](../papers/P068/paper.pdf) · revision 1
+
+- **A01** Static weak-field spherical uniform interior and force-balanced thin shell; prescribed leading-order source
+- **A02** Matched radius and component energies, linearized GR, fixed transfer convention and static same-transition probes
+- **A03** Two independently calibrated penetrating probes at known distinct interior radii and bounded log-ratio error
+- **A04** Nonnegative pressure and P040 interior/shell dominant-energy caps for fixed component energies
+- **A05** Optional separately calibrated non-universal scalar transition template; universal conformal scaling alone leaves local transition ratios unchanged
+- **A06** Common readout offset and stable gains; pressure-state preparation and support backreaction excluded
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Matched-mass interior pressure redshift | DERIVED | Delta U=2pi G Delta p(r^2-a^2)/c^4 inside, zero outside; Delta ln R12=2pi G Delta p(r1^2-r2^2)/c^4 | first-order weak static metric; 0<=r1,r2<=a; matched exterior energy and same-transition transfer | R115 |
+| F02 | Two-radius pressure inverse | DERIVED | Delta p=c^4 Delta ln R12/[2pi G(r1^2-r2^2)] | known interior radii with r1^2 != r2^2; calibrated common transfer convention | R115 |
+| F03 | Error, cap and baseline feasibility | DERIVED | abs(error Delta p)<=c^4 epsilon/[2pi G abs(r1^2-r2^2)]; pmax=min(Ei/V,2Es/(3V)), V=4pi a^3/3; signal_max=2pi G pmax abs(r1^2-r2^2)/c^4 | epsilon bounds error on final double difference between pressure states; p1,p2 in [0,pmax]; interior sensor interval fixed | R115 |
+| F04 | Conditional scalar separation and nuisance rank | CONDITIONAL | z_kj=b+beta x_j+gamma s_kj; rank([1,x,s])=3 identifies b,beta,gamma; collinear s=q x identifies only beta+q gamma | calibrated transition-dependent scalar template; stable common offset; full-rank design required | R115 |
+| F05 | Minimal paired probes and null controls | DERIVED | Delta p=0 or r1=r2 gives zero metric signal; matched-mass metric-only exterior pair gives 0 (conditional scalar exterior contribution not excluded); common additive metric potential cancels; exchanging radii reverses sign | static clocks, fixed geometry and transfer convention; two radii for pressure, third independent channel for scalar plus offset fit | R115 |
 
 ## [P070](../papers/P070/paper.pdf) · revision 1
 

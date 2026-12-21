@@ -1,0 +1,60 @@
+{
+  "paper": "P068",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Static weak-field spherical uniform interior and force-balanced thin shell; prescribed leading-order source",
+    "A02": "Matched radius and component energies, linearized GR, fixed transfer convention and static same-transition probes",
+    "A03": "Two independently calibrated penetrating probes at known distinct interior radii and bounded log-ratio error",
+    "A04": "Nonnegative pressure and P040 interior/shell dominant-energy caps for fixed component energies",
+    "A05": "Optional separately calibrated non-universal scalar transition template; universal conformal scaling alone leaves local transition ratios unchanged",
+    "A06": "Common readout offset and stable gains; pressure-state preparation and support backreaction excluded"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Matched-mass interior pressure redshift",
+      "status": "DERIVED",
+      "parents": ["A01", "A02", "P040/F02"],
+      "expression": "Delta U=2pi G Delta p(r^2-a^2)/c^4 inside, zero outside; Delta ln R12=2pi G Delta p(r1^2-r2^2)/c^4",
+      "domain": "first-order weak static metric; 0<=r1,r2<=a; matched exterior energy and same-transition transfer",
+      "check": "R115"
+    },
+    {
+      "id": "F02",
+      "model": "Two-radius pressure inverse",
+      "status": "DERIVED",
+      "parents": ["A03", "F01"],
+      "expression": "Delta p=c^4 Delta ln R12/[2pi G(r1^2-r2^2)]",
+      "domain": "known interior radii with r1^2 != r2^2; calibrated common transfer convention",
+      "check": "R115"
+    },
+    {
+      "id": "F03",
+      "model": "Error, cap and baseline feasibility",
+      "status": "DERIVED",
+      "parents": ["A03", "A04", "F02", "P040/F03"],
+      "expression": "abs(error Delta p)<=c^4 epsilon/[2pi G abs(r1^2-r2^2)]; pmax=min(Ei/V,2Es/(3V)), V=4pi a^3/3; signal_max=2pi G pmax abs(r1^2-r2^2)/c^4",
+      "domain": "epsilon bounds error on final double difference between pressure states; p1,p2 in [0,pmax]; interior sensor interval fixed",
+      "check": "R115"
+    },
+    {
+      "id": "F04",
+      "model": "Conditional scalar separation and nuisance rank",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "A06", "P040/F04", "P042/F03", "P042/F05", "P041/F04"],
+      "expression": "z_kj=b+beta x_j+gamma s_kj; rank([1,x,s])=3 identifies b,beta,gamma; collinear s=q x identifies only beta+q gamma",
+      "domain": "calibrated transition-dependent scalar template; stable common offset; full-rank design required",
+      "check": "R115"
+    },
+    {
+      "id": "F05",
+      "model": "Minimal paired probes and null controls",
+      "status": "DERIVED",
+      "parents": ["A02", "A03", "A06", "F01", "F02", "F04", "P041/F02"],
+      "expression": "Delta p=0 or r1=r2 gives zero metric signal; matched-mass metric-only exterior pair gives 0 (conditional scalar exterior contribution not excluded); common additive metric potential cancels; exchanging radii reverses sign",
+      "domain": "static clocks, fixed geometry and transfer convention; two radii for pressure, third independent channel for scalar plus offset fit",
+      "check": "R115"
+    }
+  ]
+}

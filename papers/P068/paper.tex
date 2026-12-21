@@ -1,0 +1,75 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P068 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Equal exterior mass, different interior clock ratios (SI units)}
+\small
+\heading{01 \quad Question and model}
+Can calibrated static clocks distinguish equal-mass weak spherical interiors
+with different pressure? Compare fixed $a,E_i,E_s$ states of a uniform sphere
+and force-balanced shell, with $\Delta p=p_2-p_1$. These are prescribed
+leading-order controls; material preparation is not supplied.
+
+Write $g_{00}=-(1+2U)$ with dimensionless potential $U$. A static clock has
+lapse $N=1+U+O(U^2)$. Each probe uses the same calibrated transition, and its
+frequency is transferred to a common exterior static reference by
+$\nu_\infty=N\nu_{\rm local}$. The transfer path and endpoint convention are
+fixed between preparations. This defines the observable $R_{12}$ and cancels
+a potential offset common to both radii.
+\heading{02 \quad Pressure signal}
+Linearized static GR has active source $\rho+3p/c^2$. Pressure changes the
+interior active energy and the balanced shell stress together. With the
+matched exterior boundary, the pressure perturbation is
+$\Delta U=2\pi G\Delta p(r^2-a^2)/c^4$ inside and zero outside. Therefore
+$\Delta\ln R_{12}=2\pi G\Delta p(r_1^2-r_2^2)/c^4$. Positive pressure
+contrast lowers central lapse relative to the surface; exchanging radii
+reverses the sign. This is first order in the weak metric.
+\heading{03 \quad Inverse and design}
+For $r_1^2\ne r_2^2$, invert the radial pair as
+$\Delta p=c^4\Delta\ln R_{12}/[2\pi G(r_1^2-r_2^2)]$. If the measured
+final double-difference in log ratio has absolute error $\epsilon$, its
+deterministic pressure error is bounded by
+$c^4\epsilon/[2\pi G|r_1^2-r_2^2|]$. The baseline that minimizes this bound
+uses the allowed radial interval endpoints. If the entire interior is
+available, this favors a central and near-surface pair; the shell boundary
+itself is not an interior probe.
+
+For nonnegative pressures P040 gives
+$p_{\max}=\min(E_i/V,2E_s/(3V))$, $V=4\pi a^3/3$. The cap and null error intervals are
+disjoint iff $2\pi Gp_{\max}|r_1^2-r_2^2|/c^4>2\epsilon$. A zero pressure
+contrast or coincident radii gives zero signal. Outside the shell, matched
+total energy yields identical metric potential, so a metric-only exterior
+channel cannot recover the interior pressure split. This does not exclude a
+conditional scalar exterior contribution.
+\heading{04 \quad Conditional scalar and inverse rank}
+An independently calibrated transition-dependent response can be written
+$z_{kj}=b+\beta x_j+\gamma s_{kj}$, with radial metric shape
+$x_j=(r_j^2-r_0^2)/(r_1^2-r_0^2)$ and scalar template
+$s_{kj}=\Delta K_k[\psi(r_j)-\psi(r_0)]/\psi_0$. Here $b$ is a common offset,
+$\beta$ the ordinary metric amplitude and $\gamma$ the conditional scalar
+amplitude. P042's universal conformal scaling with fixed Jordan parameters
+leaves local transition ratios unchanged; it does not by itself predict the
+additional $\gamma$ term.
+
+For a full-rank example, take the same transition at $r_0$ and $r_1$ with
+zero differential scalar sensitivity, then a second calibrated transition
+at $r_1$ with normalized scalar template one. The rows $(x,s,1)$ are
+$(0,0,1),(1,0,1),(1,1,1)$ and have determinant one. If $s=qx$ throughout,
+the metric and scalar columns are collinear and only $\beta+q\gamma$ is
+observable. This is an exact nuisance degeneracy.
+\heading{05 \quad Scope and preparation}
+Static clocks use the same transition for pressure inversion, known radii,
+calibrated gains and a common transfer convention. One additional channel is
+needed to fit two amplitudes and a shared offset. Material response, transfer
+changes, finite probe size and support backreaction are excluded. P040's cap
+is a model-level bound; preparation needs a constitutive protocol. No scalar
+or empirical frequency shift is claimed.
+\heading{References and audit}
+Parents: P040/F02--F05; P042/F03--F05; P038/F05; P041/F02,F04. Context pins:
+STO \texttt{27f8d868} E6; SIRA \texttt{c3aba9c3} inverse methods. Not empirical
+evidence. Check: R115/check.py.
+\newpage
+\normalsize
+\input{final-equations.tex}
+\end{document}
