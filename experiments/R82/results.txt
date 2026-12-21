@@ -1,0 +1,14 @@
+PASS DD TC1 exchange coefficient 1/k; k=1/2 negative control returns 2
+PASS exact E8b two-sigma inversion and endpoint reconstruction
+gamma_low, fmax, d_g^2_max = 39999/40000 1/80000 1/79999
+Mstar/M_Pl exact, linearized, linear relative excess = 399.997499992187451 400.0 6.25005859436e-6
+d_g^2 linear relative correction = 1.2500156252e-5
+PASS two-source exact recovery X,Y and simultaneous sign ambiguity
+PASS equal-source rank loss, negative-Y rejection and pure-trace limit
+PASS exact Eotvos denominator and inversion for D_E/k
+PASS SI dimensions: eta, charge, k dimensionless; g_N in m/s^2
+source inverse: Q=(1/10,1/5), D=(21/1000,11/500) -> X=1/50, Y=1/100; rank 2
+free-fall check: D_E=21/1000, DeltaQ=1/20, k=1 -> eta=42/41743
+clock product: -DeltaK*D_E*U=-63/1000000; rescaling witnesses preserve it; unknown sensitivity rank 1
+equal source compositions: determinant 0; optical share adds no row absent a pinned coupling map
+PASS

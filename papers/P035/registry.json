@@ -1,0 +1,74 @@
+{
+  "paper": "P035",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "DD weak linear scalar model with adjustable kinetic coefficient k",
+    "A02": "Known distinct source and probe composition charges",
+    "A03": "Universal TC6 and historical E8b input",
+    "A04": "Calibrated transition sensitivity and potential"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Scalar exchange",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "V=-GMm/r(1+alpha_E alpha_B/k)",
+      "domain": "weak point source",
+      "check": "R82"
+    },
+    {
+      "id": "F02",
+      "model": "Two-source inverse",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "Y=(D2-D1)/(Q2-Q1); X=D1-YQ1",
+      "domain": "distinct Q and Y>=0",
+      "check": "R82"
+    },
+    {
+      "id": "F03",
+      "model": "Universal PPN",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "P031/F03"
+      ],
+      "expression": "f=d_g²/(1+d_g²); gamma=1-2f",
+      "domain": "universal coupling",
+      "check": "R82"
+    },
+    {
+      "id": "F04",
+      "model": "Free-fall inverse",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "F02"
+      ],
+      "expression": "D_E/k=eta a_bar/(g_N DeltaQ)",
+      "domain": "nonzero g_N, a_bar, DeltaQ",
+      "check": "R82"
+    },
+    {
+      "id": "F05",
+      "model": "Clock ratio",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F02",
+        "F04",
+        "P031/F05"
+      ],
+      "expression": "delta ln(nu_i/nu_j)=-DeltaK D_E U",
+      "domain": "known sensitivity or product ambiguity",
+      "check": "R82"
+    }
+  ]
+}
