@@ -47,3 +47,5 @@ flowchart TD
 ```
 
 These are working notes for adjudication before consolidating a manuscript. The [checks](../experiments/R145/check.py) use exact rational and symbolic identities. They are separate from a complete checkout replay, which is still pending.
+
+**Subsequent verification.** The [Session 09 replay](../experiments/R146/audit/baseline.txt) at 0fcf5b3 passed the full analytical and source checks, including B05, B02 and both graphs. The original connector limitations above describe the earlier run.

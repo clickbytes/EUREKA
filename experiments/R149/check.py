@@ -5,7 +5,7 @@ if not __debug__:
     raise RuntimeError("Run without -O")
 
 x, y, z, eps = s.symbols("x y z eps", real=True)
-r = s.symbols("r", positive=True)
+r = s.sqrt(x*x+y*y+z*z)  # radial chain rule away from origin, smooth extension there
 psi = s.Function("psi")
 q = s.Function("q")
 coords = (x, y, z)
@@ -54,4 +54,6 @@ print("PASS equal scalar energy, zero initial momentum, rotated distinct tensor"
 print("PASS tensor constitutive form; compact support plus finite propagation implies zero wall flux")
 phi=(1-x*x-y*y-z*z)**2
 assert s.expand(phi.diff(x,2)-phi.diff(y,2))==8*(x*x-y*y)
-print('PASS R145 trace mismatch with D=diag(1,-1,0)')
+theta,angle=s.symbols('theta angle',real=True)
+assert s.integrate(s.sin(theta)**3,(theta,0,s.pi))*s.integrate(s.cos(angle)**2,(angle,0,2*s.pi))==4*s.pi/3
+print('PASS R145 trace mismatch with D=diag(1,-1,0) and radial angular factor')

@@ -118,3 +118,13 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-083 · [§3](../experiments/R145/proof.md#3-outer-traction-and-pressure-do-not-fix-every-integrated-stress). Trace-free transient with identical boundary traction.
 - E-084 · [§4](../experiments/R145/proof.md#4-exchange-work-for-three-independently-counted-amounts). Three-amount reconstruction and a hidden convex term.
 - E-085 · [§5](../experiments/R145/proof.md#5-a-common-nonlinear-energy-dial-can-change-the-inferred-transfer). Exact identified set for a shared fractional-linear gap map.
+
+## Session 09 · Calibration, reservoirs, field and independent phase
+
+[Full report](session-09.md) · [Baseline and R145 review](../experiments/R146/audit/R145.md). Proofs and reviewed runs at 21926ab. Working papers at 078fb21. Subsequent corrections are recorded in the experiment logs.
+
+- E-086 · [R146](../experiments/R146/RUN-001.md), plan 58732d8, [P094/F01–04](../papers/P094/registry.json). An exact reference triple identifies distortion and product scale. Two moving pairs can leave two solutions.
+- E-087 · [R147](../experiments/R147/RUN-001.md), plan f213389, [P095/F02–03,05](../papers/P095/registry.json). Covariant complementary changes constrain offset differences on the reaction network.
+- E-088 · [R148](../experiments/R148/RUN-001.md), plan 8ce58b4, [P095/F01](../papers/P095/registry.json). Conservative biases survive zero circulation and scaling of the same exchange path.
+- E-089 · [R149](../experiments/R149/RUN-001.md), plan 2d2d7a2, [P095/F04](../papers/P095/registry.json). Transient Maxwell fields alias averaged pressure and early traction.
+- E-090 · [R150](../experiments/R150/RUN-001.md), plan cca9a7e, [P094/F05](../papers/P094/registry.json). A finite same-momentum beat separates a common tangent plateau from the strict root under independent phase controls.

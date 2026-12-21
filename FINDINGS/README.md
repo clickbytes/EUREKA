@@ -1,6 +1,8 @@
 # Research findings
 
-[Current checkpoint · Calibration, transfer and boundary conditions](session-08.md)
+[Current checkpoint · Paired events and closed balances](session-09.md)
+
+[Session 08 · Calibration, transfer and boundary conditions](session-08.md)
 
 [Session 07 · Joint derivations and the two-state transfer test](session-07.md)
 
