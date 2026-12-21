@@ -249,3 +249,7 @@ Massive conformally improved scalar may have zero trace at an individual field n
 ## R84 — Curved and composite stress-trace records
 
 STO T2 / P036/F05 yields the curved nonminimal scalar trace and effective Einstein coefficient. STO T1/T3 is compared with Proca; P036/F02 yields the weighted trace enclosure and P016/F01 the equal-record obstruction. [Five-target plan](../experiments/R84/PLAN.md) · [run](../experiments/R84/RUN-001.md).
+
+## R85 — Trace to transition response
+
+STO T2 / P037/F01–F02 lead to curvature compatibility and conservation; P037/F04 and P017 lead to spectral moment bounds; STO E6/E6c and P022 specify complete apparatus boundary accounting. Objectivity S2/S3, time-matters D3-008 and P035/F05 motivate a conditional transition rank control. [Five-target plan](../experiments/R85/PLAN.md) · [run](../experiments/R85/RUN-001.md).

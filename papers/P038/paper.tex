@@ -1,0 +1,73 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P038 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{From field trace to a clock response}
+\heading{01 \quad Curvature compatibility}
+For the nonminimal scalar of P037, write $X=(\nabla\phi)^2$,
+$Y=\Box\phi$, $F=\kappa^{-1}-\xi\phi^2$.
+Taking the trace before dividing gives
+$-FR=(6\xi-1)X+6\xi\phi Y-4V$.
+The scalar equation $Y=V'+\xi R\phi$ then yields the determinant
+$D=1+\kappa\xi(6\xi-1)\phi^2$. The full metric coefficient
+$F$ and $D$ have distinct zero sets. At a reachable zero of $F$,
+$D=6\kappa\xi^2\phi^2>0$. At $D=0$, a local pair exists only
+when the projected source vanishes. The trace system alone does
+not guarantee the remaining tensor equations.
+\heading{02 \quad Conservation}
+For the full Hilbert tensor the commutator of the covariant
+derivatives and the contracted Bianchi identity yield
+$\nabla^\mu T_{\mu\nu}=(\Box\phi-V'-\xi R\phi)\nabla_\nu\phi$.
+After moving $\xi\phi^2G_{\mu\nu}$ to the geometric side,
+the gradient of its coefficient must be retained. Dropping it
+can create an artificial source imbalance.
+\heading{03 \quad Spectral information}
+For free periodic modes, positive energy fractions $w_j$,
+$x_j=k_j^2/m^2$ and $0\le x_j\le b$, let $\mu=\sum w_jx_j$.
+Convexity of $(1+x)^{-1}$ and its endpoint chord give the
+sharp interval on the final sheet. A discrete spectrum replaces
+the Jensen bound by interpolation between adjacent allowed
+points. A calibrated energy-weighted speed-squared moment
+recovers the trace exactly in this model. P017 uses a different
+time-weighted function, so its clock bounds need separate data.
+\newpage
+\banner{BOUNDARIES AND CALIBRATION}
+\heading{04 \quad Complete apparatus}
+Integrating momentum conservation in a fixed region yields
+$L=E-\dot X\cdot P-\dot G-B$ with $B$ the signed weighted
+surface traction. For a closed rest apparatus $B=P=0$.
+At matched endpoint $G$ its integrated negative trace equals
+$E$ times duration. A static spherical cavity gives a force-balance
+check. Its shell tension is $pa/2$ and the two tangential
+stresses integrate to $-3pV$, cancelling the interior $3pV$.
+The support energy remains an independent constitutive input.
+The periodic witness omits the support and has anisotropic
+stress; the isotropic cavity is a separate control.
+\heading{05 \quad What a transition could see}
+The periodic preparations at $E=100,P=0$ have normalized
+trace contrast $16/25$. A coherent pair with $m=3,k=4$
+has time-averaged trace density $-36(1+\cos 2kx)$ at
+normalized volume. A nonnegative detector weight
+$W=1+\cos 2kx$ with mean one gives contrast $23/50$;
+randomizing relative phase restores $16/25$. Complete stationary
+matched-energy apparatuses give zero global contrast.
+The proposed response law $y=\Delta\beta u+\lambda z+b_0$
+requires a transition sensitivity to the declared source $z$.
+Independent preparation and lapse changes identify the three
+coefficients with a fixed gain; collinearity or drifting gain
+creates an exact ambiguity. The two-source, same-lapse
+difference isolates only the proposed coupling. The ratio
+does not itself establish a physical coupling to trace.
+\heading{References and audit}
+{\small Frozen R85 plan \texttt{bcda374}, contrasts \texttt{4f6ef87}.
+P037/F01--F05, P017, P022, P031/F05 and P035/F05.
+STO \texttt{27f8d868} T2, E6/E6c, TC1--TC2;
+objectivity \texttt{fa10bc3c} S2/S3; time-matters
+\texttt{4ba43553} D3-008. Literature orientation:
+Giulini, arXiv:1808.09320; Damour and Donoghue,
+arXiv:1007.2790 and 1007.2792 (abstracts).
+Exact development controls in R85.
+No measured transition response.}
+\finalpage
+\end{document}

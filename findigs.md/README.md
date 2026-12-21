@@ -14,3 +14,5 @@ Start with the [complete evidence register](../FINDINGS.md) for E-001 through E-
 Can a transition respond differently to the two equal-energy, equal-momentum states? A test needs a specified coupling between the field and the transition, a common boundary model and independently calibrated sensitivities. The periodic trace calculation alone supplies no clock rate.
 
 [R85 · Five planned tests from field trace to clock response](../experiments/R85/PLAN.md) · [Formula dependencies](../atlas/README.md) · [Upstream comparisons](../atlas/UPSTREAM.md)
+
+- [E-025 · Boundary cancellation and spatial trace response](trace-boundary.md)

@@ -1,0 +1,78 @@
+{
+  "paper": "P038",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Classical nonminimal scalar with Einstein gravity, smooth fields",
+    "A02": "Positive energy orthogonal periodic modes, common positive mass, fixed frame",
+    "A03": "Flat conserved symmetric total tensor and fixed spatial domain",
+    "A04": "Proposed linear differential transition response, calibrated lapse/proxy, constant gain"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Curvature compatibility",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P037/F01",
+        "P037/F02"
+      ],
+      "expression": "D R=-kappa[(6xi-1)X+6xi phi V_prime-4V]; D=1+kappa xi(6xi-1)phi²",
+      "domain": "local trace and scalar equations; D=0 compatibility",
+      "check": "R85"
+    },
+    {
+      "id": "F02",
+      "model": "Conservation",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P037/F02"
+      ],
+      "expression": "nabla^mu T_mu_nu=(Box phi-V_prime-xi R phi) grad_nu phi",
+      "domain": "full Hilbert tensor",
+      "check": "R85"
+    },
+    {
+      "id": "F03",
+      "model": "Spectral bounds",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "P037/F04",
+        "P017/F01"
+      ],
+      "expression": "-1+mu/(1+b)<=r<=-1/(1+mu); r=-1+sum w_j v_j²",
+      "domain": "continuum x in [0,b], positive weights",
+      "check": "R85"
+    },
+    {
+      "id": "F04",
+      "model": "Boundary identity",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "P022/F01"
+      ],
+      "expression": "L=E-Xdot.P-Gdot-B; closed static rest L=E",
+      "domain": "fixed region, signed traction B, full support tensor",
+      "check": "R85"
+    },
+    {
+      "id": "F05",
+      "model": "Transition response",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F03",
+        "F04",
+        "P031/F05",
+        "P035/F05"
+      ],
+      "expression": "y=Delta_beta u+lambda z+b0; lambda=(y_plus-y_minus)/(2d)",
+      "domain": "same lapse, opposite nonzero contrast, fixed gain",
+      "check": "R85"
+    }
+  ]
+}

@@ -62,3 +62,4 @@ R84 produced [P037 · Curved and composite stress-trace records](papers/P037/pap
 Trace inversion and stress conservation check the model. Spectral measurements
 and wall stresses determine the available source records. Clock comparisons
 then test identifiability under alternative response assumptions. Execution pending.
+R85 produced [P038 · From field trace to a clock response](papers/P038/paper.pdf), connecting P037, STO E6 and time-matters D3-008.

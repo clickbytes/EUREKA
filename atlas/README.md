@@ -259,6 +259,21 @@ graph TD
     P036_F02 --> P037_F04
     P037_F04 --> P037_F05
     P016_F01 --> P037_F05
+    P038_A01 --> P038_F01
+    P037_F01 --> P038_F01
+    P037_F02 --> P038_F01
+    P038_A01 --> P038_F02
+    P037_F02 --> P038_F02
+    P038_A02 --> P038_F03
+    P037_F04 --> P038_F03
+    P017_F01 --> P038_F03
+    P038_A03 --> P038_F04
+    P022_F01 --> P038_F04
+    P038_A04 --> P038_F05
+    P038_F03 --> P038_F05
+    P038_F04 --> P038_F05
+    P031_F05 --> P038_F05
+    P035_F05 --> P038_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -615,3 +630,18 @@ graph TD
 | F03 | Proca trace | DERIVED | T=-m² A_mu A^mu | flat 4D free Proca; local vector norm | R84 |
 | F04 | Mode mixture | CONDITIONAL | T_int/E=-sum(E_j/E)m²/omega_j²; sharp spectral endpoint bounds | orthogonal periodic massive modes | R84 |
 | F05 | Equal energy momentum | COUNTEREXAMPLE | (E,P) equal, trace/E=-1 vs -m²/(m²+k²) | rest vs counterpropagating periodic modes | R84 |
+
+## [P038](../papers/P038/paper.pdf) · revision 1
+
+- **A01** Classical nonminimal scalar with Einstein gravity, smooth fields
+- **A02** Positive energy orthogonal periodic modes, common positive mass, fixed frame
+- **A03** Flat conserved symmetric total tensor and fixed spatial domain
+- **A04** Proposed linear differential transition response, calibrated lapse/proxy, constant gain
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Curvature compatibility | DERIVED | D R=-kappa[(6xi-1)X+6xi phi V_prime-4V]; D=1+kappa xi(6xi-1)phi² | local trace and scalar equations; D=0 compatibility | R85 |
+| F02 | Conservation | DERIVED | nabla^mu T_mu_nu=(Box phi-V_prime-xi R phi) grad_nu phi | full Hilbert tensor | R85 |
+| F03 | Spectral bounds | DERIVED | -1+mu/(1+b)<=r<=-1/(1+mu); r=-1+sum w_j v_j² | continuum x in [0,b], positive weights | R85 |
+| F04 | Boundary identity | DERIVED | L=E-Xdot.P-Gdot-B; closed static rest L=E | fixed region, signed traction B, full support tensor | R85 |
+| F05 | Transition response | CONDITIONAL | y=Delta_beta u+lambda z+b0; lambda=(y_plus-y_minus)/(2d) | same lapse, opposite nonzero contrast, fixed gain | R85 |
