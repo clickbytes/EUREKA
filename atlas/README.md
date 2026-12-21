@@ -792,6 +792,22 @@ graph TD
     P074_F04 --> P074_F05
     P069_F02 --> P074_F05
     P069_F04 --> P074_F05
+    P075_A01 --> P075_F01
+    P075_A02 --> P075_F01
+    P074_F04 --> P075_F01
+    P075_A01 --> P075_F02
+    P075_A02 --> P075_F02
+    P069_F04 --> P075_F02
+    P075_F02 --> P075_F03
+    P017_F04 --> P075_F03
+    P075_F01 --> P075_F04
+    P075_F02 --> P075_F04
+    P075_F03 --> P075_F04
+    P075_A03 --> P075_F04
+    P075_F04 --> P075_F05
+    P074_F03 --> P075_F05
+    P074_F01 --> P075_F05
+    P069_F02 --> P075_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1718,3 +1734,17 @@ graph TD
 | F03 | Mean gamma budget | DERIVED | &#124;Delta Y&#124;<=G^(3/5) delta^(2/5) | Mean gamma <=G for both, delta<=1 | R121 |
 | F04 | Feasibility threshold | DERIVED | G_min=1+(m²/q)(gamma(q/m)-1), unique minimizing law on {0,q/m} | m²<q<m, gamma=1/h | R121 |
 | F05 | Sharp minimax rates | CONDITIONAL | Absolute risk orders epsilon^(1/4) unrestricted, epsilon^(2/5) with mean budget slack, epsilon under cap | Fixed interior moment pair for each class. G_min<G<infinity for the budget class. | R121 |
+
+## [P075](../papers/P075/paper.pdf) · revision 1
+
+- **A01** One inertial lab. Normalized speed u in [0,1), ideal time laws, h=sqrt(1-u²), gamma=1/h, Y=E h. No acceleration constraint.
+- **A02** Common exact m=E u, q=E u² and finite G=E gamma, m²<q<m.
+- **A03** Full dimensionless K(t)=E[(u-t)|u-t|] over [0,1] with ambient additive sup-norm noise epsilon.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Exact feasibility | DERIVED | G>=G*=1+(m²/q)(gamma(q/m)-1). Use x=(my-q)/(y-m), p_y=(m-x)/(y-x) | q/m<=y<1. At the minimum only the law on {0,q/m} is feasible. | R122 |
+| F02 | Exact cancellation | DERIVED | u_j=1-jd, a=(1,-3,3,-1,0), b=(0,1,-3,3,-1), r=(a·gamma)/(b·gamma), w=(a-rb)/(4(1+r)) | j=1..5, 0<d<1/5. Signed weights annihilate 1,u,u²,gamma. | R122 |
+| F03 | Surviving clock signal | DERIVED | &#124;w·h&#124;~k sqrt(d), k>0 | d tends to zero from above | R122 |
+| F04 | Common compensator | DERIVED | alpha=C sqrt(d), 2 alpha w_1 d²<=delta<=32 alpha d², &#124;Delta Y&#124;~C k d | 0<C<G-G*, sufficiently small d. delta is scan sup distance. Same exact triple at all scales. | R122 |
+| F05 | Exact-mean minimax recovery | CONDITIONAL | Absolute risk Theta(epsilon^(2/5)) for G>G*, zero at minimum. Separate fixed cap gives linear order for interior triples. | Small additive scan noise, fixed feasible triple. Cap interior in convex hull of (u,u²,gamma) on [0,V], 0<V<1. | R122 |

@@ -1,0 +1,38 @@
+\titleline{Exact moments and noisy proper-time recovery}
+In one lab use dimensionless time averages with $0\le u=v/c<1$,
+$h=\sqrt{1-u^2}$, $\gamma=1/h$, $Y=\tau/T=\E h$.
+Fix $M=(\E u,\E u^2,\E\gamma)=(m,q,G)$ with $m^2<q<m$.
+Observe $K(t)=\E[(u-t)|u-t|]$ on $[0,1]$ within sup error $\epsilon$.
+\heading{F01 \quad Exact feasibility}
+\[
+ \boxed{G\ge G_*=1+(m^2/q)(\gamma(q/m)-1).}
+\]
+Equality forces the unique law on $\{0,q/m\}$. Higher finite values
+are attainable by two-speed laws.
+\heading{F02--03 \quad Equal data and unequal clocks}
+For $u_j=1-jd$, $j=1,\ldots,5$, $0<d<1/5$, put
+$a=(1,-3,3,-1,0)$ and $b=(0,1,-3,3,-1)$. Then
+\[
+ r=\frac{a\cdot\gamma}{b\cdot\gamma},\quad w=\frac{a-rb}{4(1+r)},
+ \quad w\perp\{1,u,u^2,\gamma\},\quad |w\cdot h|\sim k\sqrt d,\ k>0.
+\]
+\heading{F04 \quad Hold the same triple at every scale}
+For $0<C<G-G_*$ mix the two parts of $w$ with weight $\alpha=C\sqrt d$
+into a common law restoring $M$. At $t=1-2d$ only the first atom
+exceeds threshold. For small $d$,
+\[
+ 2\alpha w_1d^2\le\delta=\|K_P-K_Q\|_\infty\le32\alpha d^2,
+ \qquad |\Delta Y|\sim Ckd.
+\]
+\heading{F05 \quad Worst absolute error for a fixed triple}
+For the supremum target gap $\omega(D)$ at scan distance at most $D$,
+\[
+ \boxed{\mathcal R(\epsilon)=\tfrac12\omega(2\epsilon)=
+ \begin{cases}
+ 0&G=G_*,\\
+ \Theta(\epsilon^{2/5})&G_*<G<\infty.
+ \end{cases}}
+\]
+These are small-noise orders without a speed cap. A separate cap
+$0<V<1$ gives $\Theta(\epsilon)$ for triples interior to the convex
+hull of $(u,u^2,\gamma)$ on $[0,V]$. Exact scans determine $Y$.

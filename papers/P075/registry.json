@@ -1,0 +1,17 @@
+{
+  "paper":"P075",
+  "revision":1,
+  "state":"working-paper",
+  "assumptions":{
+    "A01":"One inertial lab. Normalized speed u in [0,1), ideal time laws, h=sqrt(1-u²), gamma=1/h, Y=E h. No acceleration constraint.",
+    "A02":"Common exact m=E u, q=E u² and finite G=E gamma, m²<q<m.",
+    "A03":"Full dimensionless K(t)=E[(u-t)|u-t|] over [0,1] with ambient additive sup-norm noise epsilon."
+  },
+  "equations":[
+    {"id":"F01","model":"Exact feasibility","status":"DERIVED","parents":["A01","A02","P074/F04"],"expression":"G>=G*=1+(m²/q)(gamma(q/m)-1). Use x=(my-q)/(y-m), p_y=(m-x)/(y-x)","domain":"q/m<=y<1. At the minimum only the law on {0,q/m} is feasible.","check":"R122"},
+    {"id":"F02","model":"Exact cancellation","status":"DERIVED","parents":["A01","A02","P069/F04"],"expression":"u_j=1-jd, a=(1,-3,3,-1,0), b=(0,1,-3,3,-1), r=(a·gamma)/(b·gamma), w=(a-rb)/(4(1+r))","domain":"j=1..5, 0<d<1/5. Signed weights annihilate 1,u,u²,gamma.","check":"R122"},
+    {"id":"F03","model":"Surviving clock signal","status":"DERIVED","parents":["F02","P017/F04"],"expression":"|w·h|~k sqrt(d), k>0","domain":"d tends to zero from above","check":"R122"},
+    {"id":"F04","model":"Common compensator","status":"DERIVED","parents":["F01","F02","F03","A03"],"expression":"alpha=C sqrt(d), 2 alpha w_1 d²<=delta<=32 alpha d², |Delta Y|~C k d","domain":"0<C<G-G*, sufficiently small d. delta is scan sup distance. Same exact triple at all scales.","check":"R122"},
+    {"id":"F05","model":"Exact-mean minimax recovery","status":"CONDITIONAL","parents":["F04","P074/F03","P074/F01","P069/F02"],"expression":"Absolute risk Theta(epsilon^(2/5)) for G>G*, zero at minimum. Separate fixed cap gives linear order for interior triples.","domain":"Small additive scan noise, fixed feasible triple. Cap interior in convex hull of (u,u²,gamma) on [0,V], 0<V<1.","check":"R122"}
+  ]
+}
