@@ -1,0 +1,86 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P074 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{What a bound on extreme speeds buys}
+\heading{01 \quad One record, three error rates}
+Let $P$ be the time-occupation law of normalized speed $u=v/c$
+in a fixed inertial lab. The normalized proper time is
+$Y=\tau/T=\int h\,dP$ with $h=\sqrt{1-u^2}$. Assume exact
+$m=\int u\,dP$, $q=\int u^2\,dP$ and a stipulated full scan
+$K_P(t)=\int(u-t)|u-t|\,dP$ on $[0,1]$. Here $t$ is a dimensionless
+threshold. No physical identification of a radiation scan with a
+clock is made.
+
+For two laws matching both moments let $K=K_P-K_Q$ and
+$\delta=\|K\|_\infty$. P069 shows that the unrestricted exponent
+is $1/4$. The scan difference vanishes outside the common support
+interval by moment matching. From $K'''=-4(P-Q)$ distributionally,
+every smooth target obeys
+$\int f\,d(P-Q)=\int f'''K\,dt/4$.
+\heading{02 \quad A fixed speed cap}
+For $0\le u\le V<1$, $h''(u)=-(1-u^2)^{-3/2}$ decreases, so
+\[
+ |\Delta Y|\le\tfrac14[(1-V^2)^{-3/2}-1]\delta.
+\]
+For $m^2<q<Vm$ take four equidistant points in $(0,V)$
+with signed weights $(1,-3,3,-1)/4$. The two probability laws
+match moments through degree two but differ on $h$ since $h'''<0$
+there. Mix a small fixed fraction of each with a common law chosen
+to restore the prescribed moments. Its residual moments $a,b$
+remain interior. Mass $a^2/b$ at $b/a$ and the rest at zero suffice.
+Mix one resulting law toward the other. Scan distance and target
+gap both scale linearly. On either moment boundary the law is unique.
+
+\heading{03 \quad A mean budget instead}
+Take $\gamma=1/h$ and require only $\int\gamma\,dP\le G$ for each
+candidate. For $h_r=\sqrt{h^2+r}$ the nonnegative bias is at most
+$r\gamma/2$. Its expectations differ by at most $rG/2$.
+P069 gives $\|h_r'''\|_1\le2r^{-3/2}$ on $[0,1]$ for $0<r\le1$.
+With $r=(\delta/G)^{2/5}$ and $0<\delta\le1$ we get
+\[
+ |\Delta Y|\le rG/2+\delta/(2r^{3/2})=G^{3/5}\delta^{2/5}.
+\]
+\newpage
+\banner{WORKING PAPER}
+\titleline{When the budget actually leaves a choice}
+\heading{04 \quad Least possible mean Lorentz factor}
+At $m^2<q<m$, put $z=q/m$ and $w=m^2/q$. The law with mass
+$w$ at $z$ and the remainder at zero has these moments.
+It uniquely minimizes the mean Lorentz factor.
+
+Interpolate $\gamma$ with a quadratic $p$ matching its value at
+zero and its value and derivative at $z$. For any other $u>0$,
+Rolle's theorem applied three times to the interpolation error
+minus a multiple of $t(t-z)^2$ gives
+\[
+ \gamma(u)-p(u)=\gamma'''(\xi)u(u-z)^2/6>0,\quad
+ \gamma'''(t)=3t(3+2t^2)/(1-t^2)^{7/2}.
+\]
+Here $0<\xi<\max(u,z)$. The quadratic expectation is fixed.
+Thus the minimum is $G_*=1+w(\gamma(z)-1)$, with equality only on
+the two contact points. A smaller budget is infeasible.
+\heading{05 \quad Why two fifths cannot be improved}
+For any $G>G_*$ choose $0<C<G-G_*$. Use P069's four signed
+atoms at $1-jd$ for $j=1,2,3,4$ with the weights from section 02.
+Every speed lies strictly below one and the mean gamma in each arm
+is at most $1/\sqrt d$. Give each arm weight $C\sqrt d$ and restore
+$m,q$ with a common two-point law as before. This law can vary with
+$d$ and has mean gamma tending to $G_*$ by continuity. The full
+budget is met for all sufficiently small $d>0$.
+
+The original scan separation $3d^2/4$ and absolute target gap
+asymptotic to $c_0\sqrt d$ are both multiplied by $C\sqrt d$.
+Here $c_0=(6+\sqrt2-3\sqrt6)/4>0$. Hence
+\[
+ \delta=3Cd^{5/2}/4,\qquad |\Delta Y|\sim Cc_0d.
+\]
+This proves sharpness of the exponent at every fixed interior
+moment pair with slack. It does not address an exact measured gamma
+moment or an acceleration constraint.
+\heading{References and audit}
+P017 time occupation, P062/F01--F05, P069/F02 and F04,
+R116 direct supplement, R121 proof and controls (05e58ac).
+\finalpage
+\end{document}

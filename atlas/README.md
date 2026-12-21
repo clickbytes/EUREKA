@@ -752,6 +752,26 @@ graph TD
     P073_F03 --> P073_F05
     P016_F03 --> P073_F05
     P069_F02 --> P073_F05
+    P074_A01 --> P074_F01
+    P074_A02 --> P074_F01
+    P074_A03 --> P074_F01
+    P017_F04 --> P074_F01
+    P069_F04 --> P074_F01
+    P074_F01 --> P074_F02
+    P017_F03 --> P074_F02
+    P074_A01 --> P074_F03
+    P074_A02 --> P074_F03
+    P074_A03 --> P074_F03
+    P062_F05 --> P074_F03
+    P069_F04 --> P074_F03
+    P074_A01 --> P074_F04
+    P062_F01 --> P074_F04
+    P074_A04 --> P074_F05
+    P074_F02 --> P074_F05
+    P074_F03 --> P074_F05
+    P074_F04 --> P074_F05
+    P069_F02 --> P074_F05
+    P069_F04 --> P074_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1647,3 +1667,18 @@ graph TD
 | F03 | Disk separation | DERIVED | Ambiguity iff d<=a1+a2, a_j=2 asin(min(1,eps_j/V_j)), pi at zero visibility | Two settings, shared nuisance rotation within each template | R120 |
 | F04 | Finite gain choice | CONDITIONAL | e*=V sin(d/4). Menu gaps 5pi/18 and 5pi/9 give thresholds V/sqrt(2) and zero | Equal visibility and common error radius, Delta I/hbar=18/5. Touching is ambiguous. | R120 |
 | F05 | Order risk | DERIVED | Worst absolute I error = 9/5 if d<=a1+a2, zero otherwise | E=22, a=2, b=5, x=1/10. Unit slots and common offset. | R120 |
+
+## [P074](../papers/P074/paper.pdf) · revision 1
+
+- **A01** One inertial lab. Normalized time-occupation laws on [0,1), common exact moments m,q. Target Y=tau/T=E h, h=sqrt(1-u²).
+- **A02** Full stipulated dimensionless scan K_P(t)=E[(u-t)|u-t|] over [0,1]. Delta is sup distance.
+- **A03** Optional hard cap 0<V<1 or, separately, mean Lorentz factor at most G. No exact gamma reading.
+- **A04** Ambient sup-norm additive scan noise, radius epsilon. No acceleration constraint.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Hard cap | DERIVED | &#124;Delta Y&#124; <= ((1-V²)^(-3/2)-1) delta/4 | Both laws supported on [0,V], 0<V<1 | R121 |
+| F02 | Linear sharpness | DERIVED | Modulus Theta(delta) for m²<q<Vm, zero on moment boundary | Fixed V and common moments | R121 |
+| F03 | Mean gamma budget | DERIVED | &#124;Delta Y&#124;<=G^(3/5) delta^(2/5) | Mean gamma <=G for both, delta<=1 | R121 |
+| F04 | Feasibility threshold | DERIVED | G_min=1+(m²/q)(gamma(q/m)-1), unique minimizing law on {0,q/m} | m²<q<m, gamma=1/h | R121 |
+| F05 | Sharp minimax rates | CONDITIONAL | Absolute risk orders epsilon^(1/4) unrestricted, epsilon^(2/5) with mean budget slack, epsilon under cap | Fixed interior moment pair for each class. G_min<G<infinity for the budget class. | R121 |

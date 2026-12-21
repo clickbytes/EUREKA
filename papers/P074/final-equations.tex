@@ -1,0 +1,41 @@
+\titleline{Information about extreme speeds}
+$u=v/c\in[0,1)$ in one inertial lab. $P,Q$ are time-occupation
+laws with common exact first two moments $m,q$.
+$Y=\tau/T=\mathbb E h$, $h=\sqrt{1-u^2}$, $\gamma=1/h$.
+All quantities below are dimensionless.
+\[
+ \delta=\sup_{0\le t\le1}\left|\int(u-t)|u-t|\,d(P-Q)\right|\le1.
+\]
+\heading{F01 \quad Fixed cap}
+For support in $[0,V]$, $0<V<1$,
+\[
+ \boxed{|\Delta Y|\le[(1-V^2)^{-3/2}-1]\delta/4.}
+\]
+\heading{F02 \quad Cap boundary}
+Linear order is sharp for $m^2<q<Vm$.
+At $q=m^2$ or $q=Vm$ the law is unique.
+\heading{F03 \quad Upper budget without a cap}
+\[
+ \boxed{\mathbb E\gamma\le G<\infty\quad\Longrightarrow\quad
+ |\Delta Y|\le G^{3/5}\delta^{2/5}.}
+\]
+Both laws must satisfy the budget. At $G=1$ only rest is possible.
+\heading{F04 \quad Minimum feasible budget}
+For $m^2<q<m$ set $z=q/m$, $w=m^2/q$. Then
+\[
+ \boxed{G_*=1+w(\gamma(z)-1),\quad P_*=(1-w)\delta_0+w\delta_z.}
+\]
+$G<G_*$ is impossible. $G=G_*$ forces $P_*$.
+\heading{F05 \quad Sharp small-noise exponents}
+For a full scan in the sup norm with additive noise radius $\epsilon$,
+$\mathcal R=\omega(2\epsilon)/2$ for the scalar target, with
+$\omega$ the largest compatible contrast at the given scan distance
+or less (supremum). For interior moments in each class,
+\[
+\boxed{\mathcal R=\begin{cases}
+\Theta(\epsilon^{1/4})&\text{no extra restriction},\\
+\Theta(\epsilon^{2/5})&G_*<G<\infty,\\
+\Theta(\epsilon)&\text{fixed cap }V<1.
+\end{cases}}
+\]
+The exponents concern a stipulated integral transform of the speed law.

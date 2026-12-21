@@ -102,12 +102,12 @@ def controls():
     print("P068 interior contrast", integral, "P069 worst radius", max(risks))
 
 
-def publications(first=111, last=120):
+def publications(first=111, last=121):
     for number in range(first, last+1):
         lab = ROOT / f"experiments/R{number}"
         paper = ROOT / f"papers/P{number-47:03}"
         run = (lab / "RUN-001.md").read_text()
-        freeze = "61b8302" if number <= 113 else "d7436e6" if number <= 116 else "61417d0"
+        freeze = "61b8302" if number <= 113 else "d7436e6" if number <= 116 else "61417d0" if number <= 120 else "05e58ac"
         assert freeze in run, lab
         for plan in ["PLAN.md"] + (["EXECUTION.md"] if number < 113 else []):
             path = (lab / plan).relative_to(ROOT)

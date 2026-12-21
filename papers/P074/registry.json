@@ -1,0 +1,18 @@
+{
+  "paper":"P074",
+  "revision":1,
+  "state":"working-paper",
+  "assumptions":{
+    "A01":"One inertial lab. Normalized time-occupation laws on [0,1), common exact moments m,q. Target Y=tau/T=E h, h=sqrt(1-u²).",
+    "A02":"Full stipulated dimensionless scan K_P(t)=E[(u-t)|u-t|] over [0,1]. Delta is sup distance.",
+    "A03":"Optional hard cap 0<V<1 or, separately, mean Lorentz factor at most G. No exact gamma reading.",
+    "A04":"Ambient sup-norm additive scan noise, radius epsilon. No acceleration constraint."
+  },
+  "equations":[
+    {"id":"F01","model":"Hard cap","status":"DERIVED","parents":["A01","A02","A03","P017/F04","P069/F04"],"expression":"|Delta Y| <= ((1-V²)^(-3/2)-1) delta/4","domain":"Both laws supported on [0,V], 0<V<1","check":"R121"},
+    {"id":"F02","model":"Linear sharpness","status":"DERIVED","parents":["F01","P017/F03"],"expression":"Modulus Theta(delta) for m²<q<Vm, zero on moment boundary","domain":"Fixed V and common moments","check":"R121"},
+    {"id":"F03","model":"Mean gamma budget","status":"DERIVED","parents":["A01","A02","A03","P062/F05","P069/F04"],"expression":"|Delta Y|<=G^(3/5) delta^(2/5)","domain":"Mean gamma <=G for both, delta<=1","check":"R121"},
+    {"id":"F04","model":"Feasibility threshold","status":"DERIVED","parents":["A01","P062/F01"],"expression":"G_min=1+(m²/q)(gamma(q/m)-1), unique minimizing law on {0,q/m}","domain":"m²<q<m, gamma=1/h","check":"R121"},
+    {"id":"F05","model":"Sharp minimax rates","status":"CONDITIONAL","parents":["A04","F02","F03","F04","P069/F02","P069/F04"],"expression":"Absolute risk orders epsilon^(1/4) unrestricted, epsilon^(2/5) with mean budget slack, epsilon under cap","domain":"Fixed interior moment pair for each class. G_min<G<infinity for the budget class.","check":"R121"}
+  ]
+}
