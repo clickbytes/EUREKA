@@ -1,0 +1,78 @@
+{
+  "paper": "P036",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Classical real scalar on flat four-dimensional Minkowski spacetime with signature (-,+,+,+), smooth field, natural units",
+    "A02": "Specified improved stress tensor with coefficient xi and on-shell equation box(phi)=V'(phi)",
+    "A03": "Periodic mode is averaged over full temporal and spatial periods; periodic fluxes cancel and its declared integrated four-momentum defines a model-specific invariant",
+    "A04": "Finite smooth spacetime slab and boundary flux prescribed explicitly",
+    "A05": "Classical differentiable potential; no quantum anomaly or curved-space terms"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Conformally improved massive scalar",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "T=-m^2 phi^2; for m>0, pointwise zeros at phi=0 do not imply T identically zero",
+      "domain": "Box(phi)=m^2 phi, xi=1/6",
+      "check": "R83"
+    },
+    {
+      "id": "F02",
+      "model": "Periodic massive scalar mode",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A03",
+        "F01"
+      ],
+      "expression": "<T>=-m^2 Phi^2/2; <T>/(E/V)=-m^2/omega^2; for m>0 <T>/(E_inv/V)=-m/omega",
+      "domain": "omega^2=k^2+m^2; m>0 for invariant-energy ratio; m=0,k>0 gives null total four-momentum",
+      "check": "R83"
+    },
+    {
+      "id": "F03",
+      "model": "Massless nonconformal scalar and Maxwell control",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "T_scalar=(6xi-1)(partial phi)^2; T_Maxwell=(1-n/4)F_ab F^ab",
+      "domain": "Massless scalar on shell; Maxwell in n spacetime dimensions",
+      "check": "R83"
+    },
+    {
+      "id": "F04",
+      "model": "Improvement difference on finite slab",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "A04"
+      ],
+      "expression": "Delta T=3 Delta xi box(phi^2); integral_Omega Delta T d^4x=3 Delta xi integral_boundary n^mu partial_mu(phi^2) dSigma",
+      "domain": "Smooth field and stated boundary/periodicity conditions",
+      "check": "R83"
+    },
+    {
+      "id": "F05",
+      "model": "Conformal improvement with general classical potential",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "A05"
+      ],
+      "expression": "xi=1/6: T=phi V'(phi)-4V(phi); V=m^2 phi^2/2+lambda phi^4/4+V0 gives T=-m^2 phi^2-4V0",
+      "domain": "Flat four-dimensional classical theory, on shell",
+      "check": "R83"
+    }
+  ]
+}

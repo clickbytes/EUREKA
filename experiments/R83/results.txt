@@ -1,0 +1,17 @@
+$ /home/ppotepa/git/labs/physics/EUREKA/.venv/bin/python experiments/R83/field_trace_check.py
+PASS conformal massive trace is -m^2 phi^2; zeros are pointwise only
+PASS periodic rest/traveling trace, lab energy, and invariant four-momentum ratios
+m,k,omega, <T>, <E>, <P>, invariant E, T/E, T/E_inv = 3.0 4.0 5.0 -18.0 50.0 40.0 30.0 -0.36 -0.6
+exit=0
+$ /home/ppotepa/git/labs/physics/EUREKA/.venv/bin/python experiments/R83/trace_controls_check.py
+standing wave: box(phi)=0; at t=0,x=pi/(4k), (dphi)^2=A^2 k^2/2 and T_xi=0=-A^2 k^2/2
+conformal xi=1/6 trace=0; Maxwell trace factor (1-n/4)|n=4=0
+periodic-box integral: slab [0,pi/(4k)] -> A^2 k/2 per transverse area; full period -> 0
+improvement trace difference is 3 Delta_xi times the slab box(phi^2) integral
+PASS
+exit=0
+$ /home/ppotepa/git/labs/physics/EUREKA/.venv/bin/python experiments/R83/potential_check.py
+PASS improved on-shell trace, mass/quartic/constant cases
+PASS constant vacuum shift cancellation and zero-field control
+PASS 50 dps; potential and trace dimension four in natural units
+exit=0
