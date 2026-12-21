@@ -64,3 +64,13 @@ units, approximations and source statuses. Record disagreements at the
 original formula level, including when a native claim is reproduced under
 its own premises. Keep upstream hypotheses conditional and source repositories
 read-only. A failed implication or a missing measurement is a result.
+
+## Choosing the next five transformations
+
+Start from an unresolved discrepancy, an unexpected equivalence or a counterexample
+in the preceding turn. State why it matters and which earlier result would change
+the direction. Connect the five targets with named parent equations, including
+a comparison with a different pinned model or measurement convention. Include
+a competing explanation and a control that can separate it. For each possible
+outcome, record what the next graph should investigate. Select the next five
+after reviewing the evidence. Keep the original plan and date any amendment.

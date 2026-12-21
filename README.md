@@ -10,6 +10,10 @@ EUREKA compares physical models one assumption at a time. Every paper ends with 
 
 [Start the next session](HANDOFF.md) · [Research protocol](METHODOLOGY.md) · [Paper queue](ROADMAP.md) · [Mathematical atlas](atlas/README.md) · [Related labs](docs/INTEGRATIONS.md)
 
+## Next research graph
+
+[Can a clock distinguish equal-energy states?](experiments/R85/PLAN.md) R85 follows the R84 trace contrast through confinement, sensor limits and transition calibration. Protocol frozen, execution pending.
+
 ## First working paper
 
 [**P001 · Mass, energy and motion**](papers/P001/paper.pdf) · [LaTeX](papers/P001/paper.tex) · [Equation sheet](papers/P001/final-equations.png) · [Vector sheet](papers/P001/final-equations.svg) · [Registry](papers/P001/registry.json)

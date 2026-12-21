@@ -55,3 +55,10 @@ R81 produced [P034 · History averages and conditional trace closure](papers/P03
 R82 produced [P035 · Scalar charge normalization and source-composition observables](papers/P035/paper.pdf).
 R83 produced [P036 · Local field trace, improvement and finite-time accumulation](papers/P036/paper.pdf).
 R84 produced [P037 · Curved and composite stress-trace records](papers/P037/paper.pdf), connecting P036, P016 and native STO T2/E6.
+
+## R85 · Field trace to clock response
+
+[Five-target protocol](experiments/R85/PLAN.md) frozen at bcda374. Candidate P038.
+Trace inversion and stress conservation check the model. Spectral measurements
+and wall stresses determine the available source records. Clock comparisons
+then test identifiability under alternative response assumptions. Execution pending.

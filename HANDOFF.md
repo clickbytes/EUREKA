@@ -217,3 +217,21 @@ Publish with `git push --set-upstream origin research/R01-premises`
 and verify with `git ls-remote --heads origin research/R01-premises`.
 Next action is to freeze the R85 protocol, including the open question of
 how transition sensitivity could depend on an integrated stress trace.
+
+## R85 · Planning and integration
+
+Merged research/R01-premises through ab59254 into main by fast-forward.
+Frozen [R85 protocol](experiments/R85/PLAN.md) at bcda374938f823e67443dd786b55143734a3c209.
+The five targets continue P037 and compare STO, Objectivity and time-matters.
+No experiment executed for R85. P038 is a candidate. The open question is
+whether any trace contrast reaches a calibrated transition after confinement.
+
+Commands included `git fetch origin`, `git switch main`,
+`git merge --ff-only --quiet origin/research/R01-premises`, `git push origin main`,
+`git switch -c research/R85-trace-clocks` and `.venv/bin/python tools/check.py --pins`.
+At ab59254 with Python 3.12.16 and SymPy 1.14.0, all 33 groups passed with
+the same output recorded in RESEARCH-SESSION-2026-12-21.md. Documentation
+checks include local plan links and `git diff --check`. Publish via
+`git push -u origin research/R85-trace-clocks` and fast-forward main.
+Next action for the execution turn is to record the protocol SHA and input
+hashes, then launch T01–T04 under the assignments in the plan.
