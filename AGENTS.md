@@ -18,3 +18,5 @@ For each research turn, append the evidence IDs to FINDINGS/EVIDENCE.md and main
 ## Formula batch workflow
 
 For research turns use [the batch guide](docs/BATCHES.md) and [formula board](docs/FORMULA-BOARD.md). Coordinate five linked targets per turn, with small workers (prefer Luna High), parallel batches and independent review. Preserve rejected attempts and corrections. Record the next graph and measured throughput in the handoff. Treat 10× as a benchmark goal. A queue candidate requires scientific review before it becomes evidence.
+
+Use [the comparison guide](docs/RESEARCH.md) and [ranked questions](docs/NEXT-FIVE.md) before freezing the next plan. Review the premise differences, source units and any substitutions. Update docs/research-priorities.json after adjudication, regenerate the board and run python experiments/B02/check.py. Use a separate research protocol for new physical claims.

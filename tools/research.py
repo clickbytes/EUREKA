@@ -37,7 +37,7 @@ def graph(nodes, key):
     lines = ["flowchart TD"]
     for parent, child in ancestry(nodes, key)["edges"]:
         lines.append(f"    {parent.replace('/', '_')} --> {child.replace('/', '_')}")
-    return "\n".join(lines)
+    return "\n".join(lines).rstrip()
 
 
 def board(data):
@@ -55,7 +55,7 @@ def board(data):
         paper = key.split("/")[0]
         lines.extend([f"### [{key}](../papers/{paper}/registry.json) · {item['priority']:.3f}",
                       "", item["question"], "", item["rationale"], ""])
-    return "\n".join(lines)
+    return "\n".join(lines).rstrip()
 
 
 def main():

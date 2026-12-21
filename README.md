@@ -2,6 +2,8 @@
 
 [Research findings and reproducible examples](FINDINGS/README.md)
 
+[Compare formulas](docs/RESEARCH.md) · [Next five research questions](docs/NEXT-FIVE.md)
+
 [Run formula batches](docs/BATCHES.md) · [Ten candidate formulas](docs/FORMULA-BOARD.md) · [Pilot results](experiments/B01/RUN-001.md)
 
 **Exploratory Unified Research Engine for Knowledge Advancement**
