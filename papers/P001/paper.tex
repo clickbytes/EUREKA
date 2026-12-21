@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,xcolor}
+\usepackage[margin=24mm,a4paper]{geometry}
+\definecolor{sea}{HTML}{006862}
+\definecolor{ink}{HTML}{183348}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\newcommand{\heading}[1]{\par\medskip{\large\sffamily\bfseries\color{sea}#1}\par}
+\newcommand{\banner}[1]{{\sffamily\bfseries\color{sea}EUREKA \quad / \quad P001 \hfill #1}\par\hrule}
+\begin{document}
+\color{ink}
+\banner{WORKING PAPER \quad 01}
+{\LARGE Mass, energy and motion}\par
+{\large Which assumptions select the relativistic energy law?}
+\heading{01 \quad The question}
+Does Newtonian motion at low momentum, together with a limiting speed $c$, uniquely select the relativistic energy? We compare Hamiltonians for one free degree of freedom in a specified inertial frame. The alternatives test logical sufficiency. No new experimental fit is claimed.
+\heading{02 \quad Definitions and assumptions}
+Let $p$ be signed momentum, $U=H(0)>0$ rest energy and $c>0$ a speed. Assume $H$ is even, analytic near zero and strictly convex with $H''(0)>0$. Set $v=\partial H/\partial p$ at fixed internal state. Define inertial mass by $m=1/H''(0)$. Thus
+\[
+H=U+\frac{p^2}{2m}+O(p^4),\qquad v=\frac{p}{m}+O(p^3).
+\]
+Energy has units of joules, $pc$ also has units of joules and $z=pc/U$ is dimensionless. With $H=Uf(z)$ we obtain
+\[
+ H'=cf'(z),\quad H''(0)=\frac{c^2}{U} f''(0),\quad
+ \eta=\frac{U}{mc^2}=f''(0).
+\]
+Setting $f''(0)=1$ would already impose the mass relation under investigation.
+\heading{03 \quad What the speed limit leaves open}
+For any dimensionless $a>0$, take $f_a=1+a^{-1}\log\cosh(az)$. Then
+\[
+f_a(0)=1,\quad f_a'=\tanh(az),\quad
+f_a''=a\,\mathrm{sech}^2(az)>0 .
+\]
+Hence $|v|\to c$ at large $|p|$, yet $\eta=a$. For a fixed measured $m$, choose $U=amc^2$. The kinetic laws of this family then coincide and only the energy offset changes. A single free trajectory cannot measure this offset. Comparing different internal states requires a physical rule for energy transfer.
+\heading{04 \quad Scope}
+The construction does not impose Lorentz covariance. It cannot refute special relativity. It shows which information is missing from this reduced premise set.
+\newpage
+\banner{DERIVATIONS \quad 02}
+\heading{05 \quad Two models with a common normalization}
+Now impose $U=mc^2$ for the comparison only. For the positive relativistic branch, start from the imported invariant $H^2-p^2c^2=U^2$. Divide by $U^2$ and take the positive root. For the alternative use $a=1$. Differentiation gives
+\[
+f_R=\sqrt{1+z^2},\quad f_R'=\frac{z}{\sqrt{1+z^2}},
+\qquad f_L=1+\log\cosh z,\quad f_L'=\tanh z .
+\]
+Expand the root using the binomial series. For the logarithm substitute $x=\cosh z-1=z^2/2+z^4/24+z^6/720+O(z^8)$ into $x-x^2/2+x^3/3+O(x^4)$. Subtraction yields
+\[
+ f_L-f_R=\frac{z^4}{24}-\frac{29z^6}{720}+O(z^8).
+\]
+At $z=2$ the exact functions give $2.325003$ and $2.236068$ respectively. This is a calculation with exact functions, outside the local comparison used above.
+\heading{06 \quad An additional assumption that selects the root}
+Follow the SEED control [2]. Hold $p$ fixed and assume the same $f$ for every $U$. Then $g=\partial_U H=f-zf'$. Postulate $(f')^2+g^2=1$. Differentiating gives $2f''(f'-zg)=0$. With $f''>0$ everywhere this implies
+\[
+(1+z^2)f'=zf,\qquad
+\log f=\tfrac12\log(1+z^2)+C.
+\]
+Since $f(0)=1$, $C=0$. This recovers $f_R$ and $\eta=1$. The norm is an extra premise. Interpreting $g$ as a clock rate would require an internal coupling model.
+\heading{07 \quad Evidence and open question}
+Einstein's opposite pulses [1] compare a change in energy with a change in inertia. Neutron capture [3] tests energy differences including recoil. Neither supplies an absolute offset for an arbitrary Hamiltonian. Which independent transformation assumptions force the norm above? This remains open in this study.
+\heading{References}
+{\small [1] A. Einstein, Annalen der Physik 18 (1905), 639--641.\\
+{[2]} clickbytes/SEED, docs/dispersion-control.md, revision 04680c8c23ed.\\
+{[3]} S. Rainville et al., Nature 438 (2005), 1096--1097. DOI 10.1038/4381096a.}
+\newpage
+\input{final-equations.tex}
+\end{document}

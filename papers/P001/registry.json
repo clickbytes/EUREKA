@@ -1,0 +1,22 @@
+{
+  "paper": "P001",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One free coordinate, p real, U and c positive, v=dH/dp, m=1/H''(0), H even and analytic near zero",
+    "A02": "Classical kinetic energy is exactly quadratic",
+    "A03": "Positive energy and H^2-(pc)^2=U^2",
+    "A04": "U=m*c^2 imposed in normalized R versus L comparison only",
+    "A05": "Logarithmic ansatz with dimensionless a>0",
+    "A06": "H=U*f(pc/U) for all U, f(0)=1, f''>0 and (f')^2+(f-z*f')^2=1",
+    "A07": "Local expansion near z=0 with z=pc/U"
+  },
+  "equations": [
+    {"id":"F01","model":"N","status":"KNOWN","parents":["A01","A02"],"expression":"U+p**2/(2*m)","domain":"classical","check":"newton"},
+    {"id":"F02","model":"R","status":"KNOWN","parents":["A01","A03"],"expression":"sqrt(U**2+(p*c)**2)","domain":"positive branch","check":"root"},
+    {"id":"D01","model":"R","status":"CONDITIONAL","parents":["A01","A06"],"expression":"f(z)=sqrt(1+z**2)","domain":"all real z","check":"norm"},
+    {"id":"F04","model":"A","status":"COUNTEREXAMPLE","parents":["A01","A05"],"expression":"U*(1+log(cosh(a*z))/a)","domain":"a>0, z=pc/U","check":"offset"},
+    {"id":"F03","model":"L","status":"COUNTEREXAMPLE","parents":["F04","A04"],"expression":"U*(1+log(cosh(z)))","domain":"a=1","check":"log"},
+    {"id":"F05","model":"R,L,N","status":"DERIVED","parents":["F01","F02","F03","A04","A07"],"expression":"(H_L-H_R)/U=z**4/24-29*z**6/720+O(z**8)","domain":"abs(z)<<1","check":"series"}
+  ]
+}

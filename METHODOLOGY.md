@@ -1,0 +1,43 @@
+# Comparative derivation protocol
+
+## 1. Freeze a question
+
+Create experiments/Rnn/PLAN.md before collecting evaluation evidence. Identify the observable, competing models, assumptions allowed per arm, forbidden targets, input revisions, unit convention, budget, controls, tolerances and stop rule. Commit the plan separately. Preserve deviations in a dated amendment. Anything inspected during design is development evidence.
+
+## 2. Establish what the symbols mean
+
+Record system boundary, observer, dimension, sign, domain, quantity held fixed and measurement procedure. Distinguish rest energy from kinetic energy, an isolated apparatus from its receiver, a rate ratio from an absolute clock rate and process evolution from proper time. State if c denotes a speed bound, a measured photon speed or an invariant of frame transformations. Their equality needs justification.
+
+## 3. Derive and challenge
+
+- Write each model independently. Name substitutions, eliminations, inverse operations, discarded roots and integration constants. For series give the expansion variable, regime, retained order and remainder.
+- Try symmetry arguments, dimensional checks and limiting cases. A shared dimension does not establish a law. Run a second route with genuinely different premises or mark shared dependencies.
+- Remove one premise at a time. Search for a counterexample satisfying all remaining premises. Failure to find one within budget is inconclusive. Claim minimality only relative to the tested premise space.
+- Test whether differences survive a change of units, energy origin, frame or parameterization. For a thought experiment specify preparation, conserved quantities, observer, interactions, measured outputs and uncertainty.
+- Separate a mathematical countermodel from an empirical competitor. Compare the latter against published data with calibration, uncertainty, covariance and fitted parameters stated. Freeze held-out predictions before accessing evaluation data.
+- Search prior work, record query date and source locations. Rediscovery is valuable. With incomplete literature coverage keep novelty unresolved.
+
+## 4. Publish and preserve
+
+Each Pnnn folder owns paper.tex, paper.pdf, final-equations.tex, PNG, SVG, registry.json and verification instructions. Use the template. The last page should let a reader compare models without opening the code. Cite inline or via bibliography before the final equations. Update the atlas and add a reproducible check for each new formula family.
+
+A registry row contains a local ID, model, status, parents, expression, domain and check. Use A for assumptions, D for intermediate derivations and F for final equations. Order parents before children. Every independent route gets a distinct node. Expressions are display data. Verification code must be reviewed separately. For reuse cite repository, commit, paper revision and local ID, e.g. P001@1/F02 plus Git SHA. Carry all upstream assumptions and evidence limits. Record supersession and downstream impact when changing a result. Never use a later consequence as its own premise.
+
+| Status | Meaning |
+|---|---|
+| KNOWN | Established result with a source or standard derivation |
+| REDISCOVERED | Recovered independently and then matched to prior work |
+| EQUIVALENT | Explicit reversible mapping on the stated domain |
+| DERIVED | Implication checked under listed premises |
+| CONDITIONAL | Additional hypothesis still needs justification |
+| COUNTEREXAMPLE | Witness against a stated implication |
+| CANDIDATE | Proposed relation awaiting checks and prior-art review |
+| PREDICTIVE | Observable and evaluation protocol specified before evaluation |
+| REFUTED | Failed under the stated test, with evidence retained |
+| UNRESOLVED | Evidence or assumptions insufficient |
+
+These labels summarize a result. Keep separate records for mathematical correctness, empirical support and novelty. Each run log records commit, environment, commands, seed if relevant, data hashes, residuals, failures and decision. Record conflicting evidence alongside prior entries.
+
+## 5. Tool boundaries
+
+Today Python and SymPy check explicit identities. Tectonic and Poppler publish them. The atlas renders a Mermaid dependency graph. Extend the single-paper checker before adding P002. Add numerical libraries for measured needs, Lean for selected proofs, Z3 for bounded consistency and C++ or CUDA only after profiling. Symbolic simplification is neither a formal proof of every premise nor a test of nature.

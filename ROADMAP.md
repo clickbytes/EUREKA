@@ -1,0 +1,34 @@
+# Research programme
+
+Experiment IDs track runs. Paper IDs track manuscripts. One paper can combine many runs and one run may support multiple papers. Numbering is a queue, not evidence of completion.
+
+| Paper | Subject | Question or completion test |
+|---|---|---|
+| P001 | Mass, energy and motion | Working reconstruction. Audit missing assumptions and compare two normalized models. |
+| P002 | Origin of the Lorentz factor | Separate boosts, invariant speed and synchronization assumptions. |
+| P003 | Necessity of the speed of light | Which conditions identify a limiting speed with light in vacuum? |
+| P004 | Inertial mass and rest energy | Define independent measurements and identify offset ambiguities. |
+| P005 | Alternative energy–momentum relations | Compare velocities and test composition laws, beyond matching a series. |
+| P006 | Mathematical structure of time dilation | Derive rate ratios and specify events and worldlines. |
+| P007 | Universality of physical clocks | Compare independently calibrated processes sharing a trajectory. |
+| P008 | Energy and internal evolution | Contrast fixed momentum and fixed velocity, including recoil. |
+| P009 | Pressure in physical systems | State equilibrium and boundary assumptions in inverse mass estimates. |
+| P010 | Matter and radiation | Check transfer terms and total stress-energy conservation. |
+| P011 | Emergence of classical mechanics | Quantify approximation error and the domain of each limit. |
+| P012 | Fundamental constants | Separate dimensionless predictions from unit choices. |
+| P013 | Electromagnetism and inertia | Account for field, stress and binding contributions. |
+| P014 | Minimal assumptions of relativity | Publish tested premise subsets and surviving counterexamples. |
+| P015 | Common mathematical foundation | Compare shared and separate descriptions on held-out families. |
+
+## Experiment tracks
+
+- R00 establishes the paper format, registry and reproducible pilot.
+- R01 reconstructs Newton to Einstein under controlled premise sets. R02 isolates inertial, gravitational and rest-energy measurements. R03 compares dispersion families. R04 investigates the Lorentz factor. R05 tests process universality. R06 asks which extensions recover accepted limits.
+- R07–12 electromagnetism, R13–18 thermodynamics, R19–24 quantum mechanics, R25–30 particle physics, R31–36 gravitation, R37–42 cosmology.
+- R43–48 cross-domain relationships, R49–54 constants, R55 onward bounded automated hypothesis generation. These ranges are provisional.
+
+## Dependencies and engineering gates
+
+P001 and P002 feed P005 with P003. P002 also feeds P006. P005 and P006 inform P008. P008 and P005 inform P014, then P015. Verify prerequisites by ID before reuse. An unresolved link stays visible.
+
+Before automation, reproduce the pilot in a clean clone and introduce a multi-paper registry with cross-paper cycle detection. Before a historical benchmark, separate allowed source packs from evaluation papers and control for model memory. Before scaling search, demonstrate a gain against a simple baseline with equal budgets. A future CLI may accept domain, target, forbidden assumptions, depth and runtime. It does not exist today.

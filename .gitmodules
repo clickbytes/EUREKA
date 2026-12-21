@@ -1,0 +1,36 @@
+[submodule "related/SEED-G"]
+	path = related/SEED-G
+	url = https://github.com/clickbytes/SEED-G.git
+[submodule "related/SEED"]
+	path = related/SEED
+	url = https://github.com/clickbytes/SEED.git
+[submodule "related/SPECIAL-THEORY-OF-OBJECTIVITY"]
+	path = related/SPECIAL-THEORY-OF-OBJECTIVITY
+	url = https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git
+[submodule "related/objectivity"]
+	path = related/objectivity
+	url = https://github.com/clickbytes/objectivity.git
+[submodule "related/time-matters"]
+	path = related/time-matters
+	url = https://github.com/clickbytes/time-matters.git
+[submodule "related/mass-confusion"]
+	path = related/mass-confusion
+	url = https://github.com/clickbytes/mass-confusion.git
+[submodule "related/MATTER"]
+	path = related/MATTER
+	url = https://github.com/clickbytes/MATTER.git
+[submodule "related/SIRA"]
+	path = related/SIRA
+	url = https://github.com/clickbytes/SIRA.git
+[submodule "related/AVED"]
+	path = related/AVED
+	url = https://github.com/clickbytes/AVED.git
+[submodule "related/ASAP"]
+	path = related/ASAP
+	url = https://github.com/clickbytes/ASAP.git
+[submodule "related/DFID"]
+	path = related/DFID
+	url = https://github.com/clickbytes/DFID.git
+[submodule "related/research-boilerplate"]
+	path = related/research-boilerplate
+	url = https://github.com/clickbytes/research-boilerplate.git
