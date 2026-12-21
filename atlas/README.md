@@ -650,6 +650,19 @@ graph TD
     P066_A05 --> P066_F05
     P066_F01 --> P066_F05
     P066_F03 --> P066_F05
+    P070_A01 --> P070_F01
+    P070_A02 --> P070_F01
+    P022_F03 --> P070_F01
+    P044_F01 --> P070_F01
+    P070_F01 --> P070_F02
+    P046_F01 --> P070_F02
+    P070_F02 --> P070_F03
+    P070_A03 --> P070_F03
+    P070_F03 --> P070_F04
+    P044_F02 --> P070_F04
+    P018_F03 --> P070_F04
+    P070_F04 --> P070_F05
+    P070_A04 --> P070_F05
     P071_A01 --> P071_F01
     P071_A02 --> P071_F01
     P071_A03 --> P071_F01
@@ -1466,6 +1479,21 @@ graph TD
 | F03 | History-conditioned complex fringe | CONDITIONAL | C=zeta eta exp(i[Delta S_T/hbar+phi_cal]); P(chi)=1/2[1+Re(exp(i chi) C)] | balanced coherent preparation; common readout event; declared radiation and spatial mode overlaps | R113 |
 | F04 | Gaussian spatial closure overlap | CONDITIONAL | &#124;zeta&#124;=exp(-dx^2/(8 sigma_x^2)); witness dx=13T/36 before recombination | equal-width Gaussian target packets with common output momentum and position variance sigma_x^2 | R113 |
 | F05 | Timing controls and phase alias | DERIVED | opposite equal-energy photons give identical -80/9 action rates; closed witness timing gives x=1/14 and Delta S=19/14; equal-slot witness aliases when 25T/(18 hbar) is in 2 pi Z | prescribed free-coasting segments; closed witness uses unequal emission times; phase measured modulo 2 pi with calibrated reference | R113 |
+
+## [P070](../papers/P070/paper.pdf) · revision 1
+
+- **A01** One receiver in a lab. U=H(0), M=m_i c²>0 and q=pc in J. Common calibrated p.
+- **A02** Constant k_H and k_A in (0,1]. One common energy reference after initial alignment.
+- **A03** Independent rest transfer Q>0. M'=M+lambda Q. No state-dependent zero reset.
+- **A04** Matched known nonzero speed, independent bounded errors on X and Q.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Share parametrizations | DERIVED | H=U-M+sqrt(M²+q²), M_H=U/k_H, M_A=U0+k_A x | M_H uses native energy normalization | R117 |
+| F02 | Single-state motion | EQUIVALENT | v=cq/sqrt(M²+q²), H''(0)=c²/M | Common motion iff equal M. A common zero is separate. | R117 |
+| F03 | Two-state obstruction | DERIVED | lambda_H=1/k_H>=1>=k_A=lambda_A. Second match iff both k=1 | Matched initial inertia, common rest increment | R117 |
+| F04 | Receiver transfer | CONDITIONAL | Delta H_p=(1-lambda)Q+F(M')-F(M), F(m)=sqrt(m²+q²). Delta H_v=Q[1+lambda(gamma-1)], c Delta p=gamma beta lambda Q | Different protocols. Radiation-only input needs Delta H>=c&#124;Delta p&#124;. | R117 |
+| F05 | Momentum detector | CONDITIONAL | X=c² Delta p/(gamma v)=lambda Q, &#124;Xhat-lambda Q0&#124;<=eps_X+lambda eps_Q | Known nonzero speed. Disjoint intervals suffice for guaranteed discrimination. | R117 |
 
 ## [P071](../papers/P071/paper.pdf) · revision 1
 

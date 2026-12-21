@@ -1,0 +1,88 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P070 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Equal motion, unequal energy transfers}
+\heading{01 \quad Two meanings of a share}
+A rate measured for one process and the partition of an energy
+increment are separate model inputs. Can two proposed Hamiltonians
+agree on motion and still differ when the receiver changes state?
+Work in a single inertial lab. Use $q=pc$, rest label $U=H(0)$,
+and inertial scale $M$ in joules. Both models have
+\[
+ H=U-M+\sqrt{M^2+q^2},\qquad M>0.
+\]
+In the homogeneous arm H, the selected P022/F03 solution is
+$H/U=1+(\sqrt{1+k_H^2q^2/U^2}-1)/k_H$. Thus $M=U/k_H$.
+In the additive arm A, P044/F01 gives $U=U_0+x$ and
+$M=U_0+k_Ax$ before any constant energy shift. Both $k$ parameters
+lie in $(0,1]$ and stay fixed across the transfer.
+\heading{02 \quad Matching one state}
+The velocity curve $v=cq/\sqrt{M^2+q^2}$ fixes $M$ by its initial
+slope $c^2/M$. Equal $M$ suffices for identical motion at all momenta.
+The remaining constant can be aligned once if no absolute rest
+calibration is imposed. With a common unshifted rest energy and
+$x\ge0$, however, $M_A\le U\le M_H$. Matching requires equality.
+
+Take H with $U=8$ J and $k_H=4/5$. Match A at $U_0=10$ J and
+$x=0$ by subtracting 2 J once from its displayed energy. Both have
+$M=10$ J. Replacing the scale inside the root when shifting the
+energy reference would change the model.
+\heading{03 \quad Transferring energy}
+Calibrate the same rest increase $Q>0$ independently. The new
+inertial scale $M'=M+\lambda Q$ depends on
+\[
+ \lambda_H=1/k_H\ge1,\qquad
+ \lambda_{\rm SR}=1,\qquad \lambda_A=k_A\le1.
+\]
+A second kinetic match requires and suffices for equal slopes.
+Here this forces both shares $1-k$ to vanish. The rest offset changes
+by $(1-\lambda)Q$. If the share drifts, $k_H(U)=U/M_A(U)$ can match
+the additive model wherever this ratio is admissible. Independently
+resetting the energy zero at every state would abandon the common
+transfer calibration.
+\newpage
+\banner{WORKING PAPER}
+\titleline{Which transfers can radiation supply?}
+\heading{04 \quad Fixed momentum}
+Let $F(m)=\sqrt{m^2+q^2}$. The change
+$(1-\lambda)Q+F(M')-F(M)$ decreases strictly in $\lambda$
+at $q\ne0$, since its derivative is $Q(M'/F(M')-1)$. At rest the
+change equals $Q$. At high $|q|$ it approaches $(1-\lambda)Q$.
+
+For $Q=4$ J, $M=10$ J and both $k=4/5$, the computed lab energy
+increments in joules are
+\[
+\begin{array}{c|rrr}
+pc\ (\mathrm{J})&\mathrm{H}&\mathrm{SR}&\mathrm{A}\\\hline
+0&4&4&4\\
+3&3.85675&3.87751&3.89631\\
+100&-0.38001&0.47649&1.16868
+\end{array}
+\]
+Incoming photons alone cannot supply the negative entry.
+\heading{05 \quad Fixed velocity}
+At common $v$, $pc=\gamma\beta M$ with $\beta=v/c$.
+Energy and momentum must both be transferred. Two incident null
+pulses require nonnegative energies $(\Delta H_v\pm c\Delta p)/2$.
+This condition is sufficient for a lab ledger, without specifying
+an absorption mechanism. At $|\beta|=0.99$ arm H fails this test.
+At $\beta=3/5$ all three pass.
+
+At that slower setting let $X=c^2\Delta p/(\gamma v)$ and consider
+independent errors of 0.1 J on both $X$ and the calibrated $Q$.
+For a reported $Q=4$ J the possible reported $X$ intervals in joules
+are $[4.775,5.225]$, $[3.8,4.2]$ and $[3.02,3.38]$, respectively.
+They are disjoint. No fixed nonzero error separates arbitrarily
+nearby slopes. The receiver is open. An isolated total must include
+sources, fields and supports. The alternative ledgers assume no
+Lorentz transformation law for these carriers.
+\heading{References and audit}
+\raggedright
+P022/F03, P044/F01--F02, P046/F01 and R117.
+STO moving calorimeter (27f8d868), SEED dispersion control (04680c8)
+and time-matters D1-068 (4ba43553). The SR control sets $U=M$.
+An affine clock readout alone supplies no transfer law.
+\finalpage
+\end{document}

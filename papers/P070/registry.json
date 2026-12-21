@@ -1,0 +1,18 @@
+{
+  "paper": "P070",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One receiver in a lab. U=H(0), M=m_i c²>0 and q=pc in J. Common calibrated p.",
+    "A02": "Constant k_H and k_A in (0,1]. One common energy reference after initial alignment.",
+    "A03": "Independent rest transfer Q>0. M'=M+lambda Q. No state-dependent zero reset.",
+    "A04": "Matched known nonzero speed, independent bounded errors on X and Q."
+  },
+  "equations": [
+    {"id":"F01","model":"Share parametrizations","status":"DERIVED","parents":["A01","A02","P022/F03","P044/F01"],"expression":"H=U-M+sqrt(M²+q²), M_H=U/k_H, M_A=U0+k_A x","domain":"M_H uses native energy normalization","check":"R117"},
+    {"id":"F02","model":"Single-state motion","status":"EQUIVALENT","parents":["F01","P046/F01"],"expression":"v=cq/sqrt(M²+q²), H''(0)=c²/M","domain":"Common motion iff equal M. A common zero is separate.","check":"R117"},
+    {"id":"F03","model":"Two-state obstruction","status":"DERIVED","parents":["F02","A03"],"expression":"lambda_H=1/k_H>=1>=k_A=lambda_A. Second match iff both k=1","domain":"Matched initial inertia, common rest increment","check":"R117"},
+    {"id":"F04","model":"Receiver transfer","status":"CONDITIONAL","parents":["F03","P044/F02","P018/F03"],"expression":"Delta H_p=(1-lambda)Q+F(M')-F(M), F(m)=sqrt(m²+q²). Delta H_v=Q[1+lambda(gamma-1)], c Delta p=gamma beta lambda Q","domain":"Different protocols. Radiation-only input needs Delta H>=c|Delta p|.","check":"R117"},
+    {"id":"F05","model":"Momentum detector","status":"CONDITIONAL","parents":["F04","A04"],"expression":"X=c² Delta p/(gamma v)=lambda Q, |Xhat-lambda Q0|<=eps_X+lambda eps_Q","domain":"Known nonzero speed. Disjoint intervals suffice for guaranteed discrimination.","check":"R117"}
+  ]
+}
