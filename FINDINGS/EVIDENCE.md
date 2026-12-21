@@ -138,3 +138,8 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-098 · [R156 §3](../experiments/R156/proof.md). Connected calibrated cell paths determine endpoint differences.
 - E-099 · [R156 §4](../experiments/R156/proof.md). A clamped quartic gives a stable weighted stress average.
 - E-100 · [R156 §5](../experiments/R156/proof.md). Complete projections can fix a defect amplitude while a hidden cap defeats side-only inference.
+- E-101 · [R157 §1](../experiments/R157/proof.md), plan c474377. Reciprocal heating derivatives characterize the homogeneous root family and give an integrated residual bound.
+- E-102 · [R157 §§2,4](../experiments/R157/proof.md). Center transport supplies a distinct sufficient premise with explicit boundary terms.
+- E-103 · [R157 §3](../experiments/R157/proof.md). Mixed derivatives constrain process coupling with calibrated heating and clock slopes.
+- E-104 · [R157 §§5,7](../experiments/R157/proof.md). Rest return and reciprocity leave two pure coupling responses distinguishable by incremental inertia.
+- E-105 · [R157 §6](../experiments/R157/proof.md), amendment af68fbd. A nonhomogeneous Legendre family preserves reciprocal heating while violating the absolute inertial relation.

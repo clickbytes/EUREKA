@@ -1,5 +1,7 @@
 # Current checkpoint · 2026-12-21
 
+[Session 12 · Fundamental energy response](FINDINGS/session-12.md) · [Ranked follow-up](docs/NEXT-FIVE.md)
+
 [Session 11 first batch](FINDINGS/session-11.md) · [Current queue](docs/NEXT-FIVE.md)
 
 Start with [Session 10](FINDINGS/session-10.md), [P096](papers/P096/paper.pdf) and the [next five](docs/NEXT-FIVE.md). See the last section for replay and the first action.
@@ -586,3 +588,7 @@ First action after checking free IDs and freezing a protocol. At fixed shell rat
 ## Session 11 · First batch · 2026-12-21
 
 R156, E-096–100, plan b66da17, results c09f8d2. Five analytical arms and two internal reviews in approximately three minutes including replay. [Graph and next targets](FINDINGS/session-11.md). Input pins in [baseline](experiments/R156/baseline.txt). Previous queue in docs/session-10-priorities.json. Run bash experiments/R151/audit/replay.sh and .venv/bin/python experiments/R156/check.py. Regenerate with .venv/bin/python tools/research.py board > docs/NEXT-FIVE.md and run .venv/bin/python experiments/B02/check.py after committing. First next action is to freeze a shared drift vector for the three readings and compare its projection with independent errors. The published atlas remains at P096. R156 is a research note.
+
+## Session 12 · Fundamental response batch
+
+R157, E-101–105. Base 3894bb4, plan c474377, follow-up af68fbd, proof b762598. Three internal reviews with adjudications. [Proof and graph](FINDINGS/session-12.md). Prior queue archived in docs/session-11-priorities.json. Pin capture and commands in experiments/R157/RUN-001.md. Five next questions ranked on the board. First concrete action: freeze the joint reciprocal and center-of-energy observations in the general Legendre family, classify their shared solutions and distinguish a fixed reference from a velocity-dependent integration function. The formal countermodel J has no established apparatus. Keep the notes conditional until the comparison is complete.
