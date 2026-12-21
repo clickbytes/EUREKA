@@ -1,0 +1,243 @@
+{
+  "P093/F03": {
+    "question": "Can the two-state transfer and the process norm jointly calibrate momentum without a known native energy zero?",
+    "rationale": "The homogeneous route predicts a momentum multiplier from two independent ratios.",
+    "lost": "A shift of U changes the horizontal coordinate.",
+    "recovered": "R143 gives t=κλ with calibrated native U.",
+    "failure": "An additive response or an unknown native offset can break the map.",
+    "units": "J, kg m/s and dimensionless ratios",
+    "labs": [
+      "SEED",
+      "time-matters",
+      "SPECIAL-THEORY-OF-OBJECTIVITY"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 1.0
+    }
+  },
+  "P093/F05": {
+    "question": "Which nonunit slopes survive an explicit source, wall and recoil law in two frames?",
+    "rationale": "Test covariance of the whole apparatus using the radiation boundary.",
+    "lost": "Incoming rays alone omit support impulse.",
+    "recovered": "The fixed-speed demand determines two pulse energies.",
+    "failure": "One negative pulse excludes radiation alone. A support must also supply a consistent work term.",
+    "units": "J and kg m/s",
+    "labs": [
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "SEED"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.99
+    }
+  },
+  "P086/F05": {
+    "question": "Can a measured surface traction and a changing pressure moment determine the missing wall contribution?",
+    "rationale": "Extend R144 to time-dependent moment balances.",
+    "lost": "Scalar pressure omits shear and flux.",
+    "recovered": "Stationary closure fixes the integrated total stress.",
+    "failure": "Unmeasured moment derivatives may mimic traction.",
+    "units": "Pa, J and N",
+    "labs": [
+      "SIRA",
+      "SPECIAL-THEORY-OF-OBJECTIVITY"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.98
+    }
+  },
+  "P088/F05": {
+    "question": "Which exchange potentials determine an energy change under several independent conserved charges?",
+    "rationale": "Link the reaction rank criterion to a measured separation path.",
+    "lost": "A single composition leaves transverse directions free.",
+    "recovered": "R142 gives an integrated repair for one ratio.",
+    "failure": "A nonintegrable measured potential field would defeat a state function.",
+    "units": "J/mol and mol",
+    "labs": [
+      "MATTER",
+      "mass-confusion"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.97
+    }
+  },
+  "P093/F02": {
+    "question": "What exact slope set survives a common nonlinear energy calibration across both traces?",
+    "rationale": "Common scaling cancels, nonlinear calibration need not.",
+    "lost": "Projecting states separately loses shared constraints.",
+    "recovered": "R140 solves independent closed boxes.",
+    "failure": "An arbitrary monotone remapping may leave only ordering.",
+    "units": "J and detector units",
+    "labs": [
+      "SEED",
+      "time-matters"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.96
+    }
+  },
+  "P082/F02": {
+    "question": "Which repeated references cancel linear detector drift?",
+    "rationale": "A drift can imitate a shape change.",
+    "lost": "A single rest reading cannot monitor drift.",
+    "recovered": "A stable affine calibration cancels in loss ratios.",
+    "failure": "A variable gain may survive offset subtraction.",
+    "units": "s and detector units",
+    "labs": [
+      "time-matters",
+      "SEED"
+    ],
+    "codes": [
+      "INV",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.88
+    }
+  },
+  "P088/F04": {
+    "question": "What mixture energies survive a curvature bound with pure references fixed?",
+    "rationale": "Turn a nonunique lift into sharp bounds.",
+    "lost": "Pure references omit interior curvature.",
+    "recovered": "Conserved charge terms leave the measured gradients unchanged.",
+    "failure": "Without a scale the ambiguity can grow.",
+    "units": "J and amount in mol",
+    "labs": [
+      "MATTER",
+      "objectivity"
+    ],
+    "codes": [
+      "INV",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.88
+    }
+  },
+  "P091/F03": {
+    "question": "Which premise cuts survive adding an independent calibration route?",
+    "rationale": "Check graph dependence explicitly.",
+    "lost": "A route outside the graph can evade a cut.",
+    "recovered": "The existing minimal cuts are enumerated.",
+    "failure": "Duplicating an assumption can fake independence.",
+    "units": "Boolean premises",
+    "labs": [
+      "SEED-G",
+      "SEED"
+    ],
+    "codes": [
+      "INV",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.88
+    }
+  },
+  "P073/F04": {
+    "question": "Can three calibrated phase settings identify more than two closed histories when visibility varies?",
+    "rationale": "A wider gain gap aliased the two-order example. Optimize the least pair separation over a finite candidate list.",
+    "units": "Dimensionless gains and complex visibility, action in units of hbar.",
+    "lost": "An unknown reference removes absolute phase. Orthogonal emitted modes can erase the signal.",
+    "recovered": "The pairwise threshold is exact for two settings with a common offset.",
+    "failure": "Independent offsets or candidate-dependent visibility require a different observation model.",
+    "labs": [
+      "time-matters",
+      "SPECIAL-THEORY-OF-OBJECTIVITY"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 0.95,
+      "C": 1,
+      "N": 0,
+      "R": 0.95,
+      "F": 0.95
+    },
+    "codes": [
+      "INV",
+      "OBS"
+    ]
+  },
+  "P072/F03": {
+    "question": "What share interval survives if every momentum sample also has an error bar?",
+    "rationale": "The exact chain uses fixed momentum knots. Let the same unknown knot enter both neighboring cells.",
+    "units": "Normalized speed, momentum, response and share.",
+    "lost": "Separate interval choices can use incompatible values at the same measurement.",
+    "recovered": "All contiguous rate constraints are sharp with exact momentum samples.",
+    "failure": "Unordered or miscalibrated knots can make the record infeasible.",
+    "labs": [
+      "SEED",
+      "time-matters",
+      "SIRA"
+    ],
+    "scores": {
+      "I": 0.95,
+      "T": 0.95,
+      "C": 0.95,
+      "N": 0,
+      "R": 0.9,
+      "F": 0.9
+    },
+    "codes": [
+      "INV"
+    ]
+  }
+}

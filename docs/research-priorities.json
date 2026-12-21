@@ -1,18 +1,18 @@
 {
   "P093/F03": {
-    "question": "Can the two-state transfer and the process norm jointly calibrate momentum without a known native energy zero?",
-    "rationale": "The homogeneous route predicts a momentum multiplier from two independent ratios.",
-    "lost": "A shift of U changes the horizontal coordinate.",
-    "recovered": "R143 gives t=κλ with calibrated native U.",
-    "failure": "An additive response or an unknown native offset can break the map.",
-    "units": "J, kg m/s and dimensionless ratios",
+    "question": "Can paired dial and gap readings isolate a common nonlinear gain without fitting two separate shape curves?",
+    "rationale": "R145 §§1,5 give a scale ratio for separate summaries. Paired events also require row-by-row shell consistency.",
+    "lost": "A common nonlinear gap map can change the inferred transfer slope.",
+    "recovered": "The ratio of independent root shapes fixes the distortion in the stated class.",
+    "failure": "Reusing inertia to manufacture momentum or work is circular.",
+    "units": "J, inverse J and dimensionless dial settings",
     "labs": [
       "SEED",
       "time-matters",
       "SPECIAL-THEORY-OF-OBJECTIVITY"
     ],
     "codes": [
-      "DER",
+      "INV",
       "OBS"
     ],
     "scores": {
@@ -21,47 +21,24 @@
       "C": 1,
       "N": 0,
       "R": 1,
-      "F": 1.0
+      "F": 1
     }
   },
-  "P093/F05": {
-    "question": "Which nonunit slopes survive an explicit source, wall and recoil law in two frames?",
-    "rationale": "Test covariance of the whole apparatus using the radiation boundary.",
-    "lost": "Incoming rays alone omit support impulse.",
-    "recovered": "The fixed-speed demand determines two pulse energies.",
-    "failure": "One negative pulse excludes radiation alone. A support must also supply a consistent work term.",
-    "units": "J and kg m/s",
+  "P070/F03": {
+    "question": "Which rest-energy offsets can coexist with two-frame balance across a connected reaction network?",
+    "rationale": "Combine the R145 boost defect with P080 conserved directions and an explicit source.",
+    "lost": "One transition cannot fix a state-independent offset.",
+    "recovered": "An ordinary complement forces a unit slope on the tested velocity-preserving transition.",
+    "failure": "Separate covariance of every constituent could assume the conclusion.",
+    "units": "J and momentum times c in J",
     "labs": [
+      "SEED",
       "SPECIAL-THEORY-OF-OBJECTIVITY",
-      "SEED"
+      "mass-confusion"
     ],
     "codes": [
       "DER",
-      "OBS"
-    ],
-    "scores": {
-      "I": 1,
-      "T": 1,
-      "C": 1,
-      "N": 0,
-      "R": 1,
-      "F": 0.99
-    }
-  },
-  "P086/F05": {
-    "question": "Can a measured surface traction and a changing pressure moment determine the missing wall contribution?",
-    "rationale": "Extend R144 to time-dependent moment balances.",
-    "lost": "Scalar pressure omits shear and flux.",
-    "recovered": "Stationary closure fixes the integrated total stress.",
-    "failure": "Unmeasured moment derivatives may mimic traction.",
-    "units": "Pa, J and N",
-    "labs": [
-      "SIRA",
-      "SPECIAL-THEORY-OF-OBJECTIVITY"
-    ],
-    "codes": [
-      "DER",
-      "OBS"
+      "ASM"
     ],
     "scores": {
       "I": 1,
@@ -73,43 +50,20 @@
     }
   },
   "P088/F05": {
-    "question": "Which exchange potentials determine an energy change under several independent conserved charges?",
-    "rationale": "Link the reaction rank criterion to a measured separation path.",
-    "lost": "A single composition leaves transverse directions free.",
-    "recovered": "R142 gives an integrated repair for one ratio.",
-    "failure": "A nonintegrable measured potential field would defeat a state function.",
-    "units": "J/mol and mol",
+    "question": "Which exchange references distinguish a charge-linear offset from a measurable mixing contribution?",
+    "rationale": "Include reservoir energy in R145 §4 and compare closed exchanges across two totals.",
+    "lost": "A reference convention can mask linear terms in the exchange potentials.",
+    "recovered": "Complete exact gradients fix a homogeneous composition law up to C times total.",
+    "failure": "Unknown composition-dependent reservoir work cannot be absorbed by a constant offset.",
+    "units": "J and J/mol",
     "labs": [
       "MATTER",
+      "objectivity",
       "mass-confusion"
     ],
     "codes": [
-      "DER",
-      "OBS"
-    ],
-    "scores": {
-      "I": 1,
-      "T": 1,
-      "C": 1,
-      "N": 0,
-      "R": 1,
-      "F": 0.97
-    }
-  },
-  "P093/F02": {
-    "question": "What exact slope set survives a common nonlinear energy calibration across both traces?",
-    "rationale": "Common scaling cancels, nonlinear calibration need not.",
-    "lost": "Projecting states separately loses shared constraints.",
-    "recovered": "R140 solves independent closed boxes.",
-    "failure": "An arbitrary monotone remapping may leave only ordering.",
-    "units": "J and detector units",
-    "labs": [
-      "SEED",
-      "time-matters"
-    ],
-    "codes": [
-      "DER",
-      "OBS"
+      "OBS",
+      "DER"
     ],
     "scores": {
       "I": 1,
@@ -118,6 +72,54 @@
       "N": 0,
       "R": 1,
       "F": 0.96
+    }
+  },
+  "P086/F05": {
+    "question": "Can the traceless endpoint ambiguity occur in a realizable electromagnetic field with a specified boundary?",
+    "rationale": "R145 §3 gives balance fields only. Impose Maxwell equations and wall conditions explicitly.",
+    "lost": "Scalar pressure discards shear.",
+    "recovered": "Measured endpoint moments and outer and body force moments suffice for the integrated tensor.",
+    "failure": "Static boost formulas need not apply to a transient field.",
+    "units": "SI stress in Pa and integrated stress in J s",
+    "labs": [
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "SIRA"
+    ],
+    "codes": [
+      "BND",
+      "ASM"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.94
+    }
+  },
+  "P071/F03": {
+    "question": "Can a process phase measured independently of the gap map reject a tangent continuation on an accessible domain?",
+    "rationale": "Compare the R143 norm with P044, P046 and the R145 calibration assumptions.",
+    "lost": "Every finite root record allows a later change of branch.",
+    "recovered": "A common dial imposes a scale constraint on a root segment.",
+    "failure": "One detector used twice cannot certify an independent phase law.",
+    "units": "Dimensionless rates, phase in radians, energy in J",
+    "labs": [
+      "SEED",
+      "time-matters"
+    ],
+    "codes": [
+      "OBS",
+      "ASM"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.92
     }
   },
   "P082/F02": {

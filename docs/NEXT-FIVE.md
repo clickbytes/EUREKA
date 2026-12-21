@@ -5,42 +5,42 @@ Generated from [research priorities](research-priorities.json). Scores schedule 
 ~~~mermaid
 flowchart TD
     P093_F03["P093/F03"] --> review["Independent review"]
-    P093_F05["P093/F05"] --> review["Independent review"]
-    P086_F05["P086/F05"] --> review["Independent review"]
+    P070_F03["P070/F03"] --> review["Independent review"]
     P088_F05["P088/F05"] --> review["Independent review"]
-    P093_F02["P093/F02"] --> review["Independent review"]
+    P086_F05["P086/F05"] --> review["Independent review"]
+    P071_F03["P071/F03"] --> review["Independent review"]
     review --> next[Select next five]
 ~~~
 
 ### [P093/F03](../papers/P093/registry.json) · 0.850
 
-Can the two-state transfer and the process norm jointly calibrate momentum without a known native energy zero?
+Can paired dial and gap readings isolate a common nonlinear gain without fitting two separate shape curves?
 
-The homogeneous route predicts a momentum multiplier from two independent ratios.
+R145 §§1,5 give a scale ratio for separate summaries. Paired events also require row-by-row shell consistency.
 
-### [P093/F05](../papers/P093/registry.json) · 0.849
+### [P070/F03](../papers/P070/registry.json) · 0.848
 
-Which nonunit slopes survive an explicit source, wall and recoil law in two frames?
+Which rest-energy offsets can coexist with two-frame balance across a connected reaction network?
 
-Test covariance of the whole apparatus using the radiation boundary.
+Combine the R145 boost defect with P080 conserved directions and an explicit source.
 
-### [P086/F05](../papers/P086/registry.json) · 0.848
+### [P088/F05](../papers/P088/registry.json) · 0.846
 
-Can a measured surface traction and a changing pressure moment determine the missing wall contribution?
+Which exchange references distinguish a charge-linear offset from a measurable mixing contribution?
 
-Extend R144 to time-dependent moment balances.
+Include reservoir energy in R145 §4 and compare closed exchanges across two totals.
 
-### [P088/F05](../papers/P088/registry.json) · 0.847
+### [P086/F05](../papers/P086/registry.json) · 0.844
 
-Which exchange potentials determine an energy change under several independent conserved charges?
+Can the traceless endpoint ambiguity occur in a realizable electromagnetic field with a specified boundary?
 
-Link the reaction rank criterion to a measured separation path.
+R145 §3 gives balance fields only. Impose Maxwell equations and wall conditions explicitly.
 
-### [P093/F02](../papers/P093/registry.json) · 0.846
+### [P071/F03](../papers/P071/registry.json) · 0.842
 
-What exact slope set survives a common nonlinear energy calibration across both traces?
+Can a process phase measured independently of the gap map reject a tangent continuation on an accessible domain?
 
-Common scaling cancels, nonlinear calibration need not.
+Compare the R143 norm with P044, P046 and the R145 calibration assumptions.
 
 ## Reserve questions
 

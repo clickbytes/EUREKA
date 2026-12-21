@@ -1,6 +1,8 @@
 # Current checkpoint · 2026-12-21
 
-Start with [Session 07](FINDINGS/session-07.md), [P093](papers/P093/paper.pdf) and the last section below. The earlier checkpoints are historical.
+Start with [Session 08](FINDINGS/session-08.md), [R145](experiments/R145/proof.md) and the [new board](docs/NEXT-FIVE.md). Full checkout verification is pending. See the last section.
+
+Previous start: [Session 07](FINDINGS/session-07.md), [P093](papers/P093/paper.pdf) and the last section below. The earlier checkpoints are historical.
 
 Historical work through R121 and P074 follows. Start with [the fourth session](FINDINGS/session-04.md), [its validation record](experiments/R120/audit/RUN-001.md) and [the next five questions](docs/NEXT-FIVE.md). Earlier session notes below are retained as history. The last section gives the current handoff.
 
@@ -454,3 +456,18 @@ pdftoppm -scale-to 860 -png papers/P093/paper.pdf /tmp/review
 ~~~
 
 Open issues include calibration of Q, a transfer dynamics for nonunit slopes, regularity beyond finite observations and a consistent gravitational boundary. No priority claim or external scientific review. Next freeze a protocol for [the first question](docs/NEXT-FIVE.md). Allow an unknown common additive offset in native U and derive which momentum calibrations remain distinguishable across two states. Do not infer the gaps from the mass being tested.
+
+## Session 08 · R145 analytical notes · 2026-12-21
+
+Base 1ed58ae, plan d4bed60. E-081 to E-085 recorded in [the evidence ledger](FINDINGS/EVIDENCE.md). Five manual packets, two AI review passes by subject group, no new paper ID. [Run record](experiments/R145/RUN-001.md) contains exact commands, controls, measured replay time, limitations and the missing checkout gate. Preserve P093 and its stated hypotheses. [Original board data](docs/session-07-priorities.json) are archived. No changes in sibling repositories.
+
+**First action in a full checkout.** Check HEAD and active work, initialize only the required pinned dependencies, run the three commands below and B02. The partial connector replay passed R127–R145 individually but could not pass integrated B05. Preserve failures and resolve them before treating the work as integrated.
+
+~~~sh
+python tools/check.py --analytical --pins
+python experiments/B06/check.py
+python experiments/R141/graph.py
+python experiments/B02/check.py
+~~~
+
+Then freeze the first [new question](docs/NEXT-FIVE.md) on paired measurements at P093/F03. Keep the shape ratio in R145 as a known control. Test whether a shared raw gain and nonlinear distortion can be recovered **directly from paired rows** without independent fitted shapes. Include sign and rank failures. Follow with the two-frame network, exchange reservoirs, physical wall realization and the phase test. Use free experiment IDs. Keep this branch's research notes distinct from a reviewed manuscript.
