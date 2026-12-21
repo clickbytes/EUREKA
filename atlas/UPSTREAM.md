@@ -182,3 +182,21 @@ reported; the exact analytic threshold is 1.70922 solar masses for
 the source mu_e=2 constants. This is a distinction between the grid
 resolution and underlying model, not an observed stellar correction.
 [R76 evidence](../experiments/R76/RUN-001.md).
+
+## R77 continuation — reference-clock graph and energy probes
+
+~~~mermaid
+flowchart TD
+    TM_D5001["time-matters D5-001 pairwise relative readings"] --> P030_F01["P030/F01 auxiliary edge model"]
+    P030_F01 --> P030_F02["P030/F02 three spectral moments"]
+    TM_D5004["time-matters D5-004 n+1 generic classes"] --> P030_F03["P030/F03 one physical bit"]
+    P030_F03 --> P030_F04["P030/F04 two physical bits"]
+    TM_D5001 --> P030_F05["P030/F05 minimum energy probes"]
+    P016["P016/F01 recovery criterion"] --> P030_F05
+~~~
+
+Native pairwise reference-reading symmetry is preserved. The new
+exact graph moments exhibit loss of full spectral information, and
+two distinct identified physical bits select the original generic
+reference class. Coefficient recovery in an already identified
+labeling needs d=1+n+n(n-1)/2 scalar probes. [R77 evidence](../experiments/R77/RUN-001.md).

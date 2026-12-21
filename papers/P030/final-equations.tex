@@ -1,0 +1,42 @@
+\titleline{Energy graph and reconstruction}
+Diagonal $n$-bit pairwise energy
+$E(z)=c_0+\sum a_i z_i-\sum_{i<j}J_{ij}z_i z_j$.
+All coefficients in J, $s_i=1-2z_i$, reference $s_0=1$.
+\heading{F01 \quad Auxiliary graph}
+\[
+ \boxed{
+ \begin{gathered}
+ E=C+\sum_{a<b}K_{ab}s_as_b,\quad
+ C=c_0+\tfrac12\sum a_i-\tfrac14\sum J_{ij},\\
+ K_{0i}=-a_i/2+\tfrac14\sum_{j\ne i}J_{ij},\quad K_{ij}=-J_{ij}/4.
+ \end{gathered}}
+\]
+The relative reference $k$ permutes augmented vertices $0,k$.
+\heading{F02 \quad Uniform spectral moments}
+\[
+ \boxed{\langle E\rangle=C,\quad
+ \mathrm{Var}(E)=\sum K_{ab}^2,\quad
+ \langle(E-C)^3\rangle=6\sum_{a<b<c}K_{ab}K_{ac}K_{bc}}
+\]
+One edge of weight 2 and a four-cycle of unit weights share
+moments but have distinct spectra.
+\heading{F03--F04 \quad Physically labeled bits}
+For generic distinct spectra and $n\ge4$, D5-004 yields $n+1$
+reference classes $0,1,\ldots,n$ modulo cube symmetries.
+\[
+ \boxed{\mathcal C(z_i)=\{0,i\},\quad
+ \mathcal C(z_i,z_j)=\{0\}\ (i\ne j)}
+\]
+These require bit measurements at every energy level.
+The remaining cube symmetries among unlabeled bits are unresolved.
+\heading{F05 \quad Minimum energy probes}
+Known fixed reference and unrestricted pairwise coefficients:
+\[
+ \boxed{d=1+n+\binom n2,\quad
+ c_0=E(0),\quad a_i=E(e_i)-E(0)}
+\]
+\[
+ \boxed{J_{ij}=E(e_i)+E(e_j)-E(e_i+e_j)-E(0)}
+\]
+These $d$ labels suffice. Fewer scalar probes leave a coefficient
+nullspace. No dynamical transition law is part of this model.

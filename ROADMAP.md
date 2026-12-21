@@ -47,3 +47,4 @@ R73 produced [P026 · Lattice dispersion and joint clock-share calibration](pape
 R74 produced [P027 · Finite-sensor audit and a conditional relativistic mass enclosure](papers/P027/paper.pdf), an independently reproduced pressure-guard extrapolation counterexample and explicit conditional replacement.
 R75 produced [P028 · Finite mass-scale transformations in the General Theory of Objectivity](papers/P028/paper.pdf), connecting Objectivity S1–S4, mass-confusion and STO material-time contrast.
 R76 produced [P029 · Analytic stability and matter trace of the cold-sphere model](papers/P029/paper.pdf), connecting mass-confusion C-0003 to STO E9b/E10.
+R77 produced [P030 · Spectrum moments, reference readings and pairwise energy probes](papers/P030/paper.pdf), connecting time-matters D5 and EUREKA reconstruction criterion.

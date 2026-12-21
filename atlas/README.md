@@ -171,6 +171,16 @@ graph TD
     P029_A03 --> P029_F05
     P029_F01 --> P029_F05
     P023_F03 --> P029_F05
+    P030_A01 --> P030_F01
+    P030_F01 --> P030_F02
+    P030_A02 --> P030_F02
+    P016_F01 --> P030_F02
+    P030_F01 --> P030_F03
+    P030_A03 --> P030_F03
+    P030_F03 --> P030_F04
+    P030_A01 --> P030_F05
+    P030_A04 --> P030_F05
+    P016_F01 --> P030_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -403,3 +413,18 @@ graph TD
 | F03 | Radius maximum | DERIVED | Rmax=A/sqrt(B0 D0); Nmax=(B0/D0)^(3/2) | nonrelativistic source model | R76 |
 | F04 | Virial fraction | DERIVED | f_K=F/(F+x Fprime); 1/3<f_K<1/2 | stationary finite radius | R76 |
 | F05 | Local trace | DERIVED | eps_tot-3P_tot=eps_i+(m_e^4 c^5/(pi² hbar³)) integral t²/sqrt(1+t²)dt | cold fixed-composition material, no global binding term | R76 |
+
+## [P030](../papers/P030/paper.pdf) · revision 1
+
+- **A01** time-matters D5-001 diagonal pairwise bit energy, real unrestricted coefficients
+- **A02** Uniform measure over all labeled configurations
+- **A03** D5-004 generic distinct energy spectrum, n>=4, measured physical bit at every level
+- **A04** Fixed known reference and configuration labels, scalar energy probes
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Auxiliary graph | DERIVED | C=c0+sum a/2-sum J/4; K0i=-a_i/2+sum J_ij/4; Kij=-Jij/4 | finite pairwise energy | R77 |
+| F02 | Spectral moments | DERIVED | mean=C; variance=sum K²; third=6 sum triangles K_ab K_ac K_bc | uniform configurations | R77 |
+| F03 | Single physical bit | DERIVED | C(z_i)={0,i} | generic D5 reference classes | R77 |
+| F04 | Two physical bits | DERIVED | C(z_i,z_j)={0}, i!=j | generic; modulo remaining cube symmetries | R77 |
+| F05 | Coefficient recovery | DERIVED | d=1+n+n(n-1)/2; J=E_i+E_j-E_ij-E_0 | unrestricted coefficients and known labels | R77 |

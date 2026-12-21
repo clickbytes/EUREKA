@@ -1,0 +1,95 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P030 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Spectrum moments, reference readings and pairwise energy probes}
+\heading{01 \quad Exact auxiliary-spin transform}
+The pinned time-matters D5-001 diagonal pairwise model is
+$E(z)=c_0+\sum_i a_i z_i-\sum_{i<j}J_{ij}z_i z_j$, $z_i\in\{0,1\}$.
+Introduce $s_i=1-2z_i$, and an auxiliary reference spin $s_0=1$.
+Expansion yields an edge model on $n+1$ vertices:
+\[
+ E=C+\sum_{a<b}K_{ab}s_as_b,\quad
+ C=c_0+\frac12\sum a_i-\frac14\sum_{i<j}J_{ij},
+\]
+\[
+ K_{0i}=-a_i/2+\frac14\sum_{j\ne i}J_{ij},\quad
+ K_{ij}=-J_{ij}/4\quad(i,j>0).
+\]
+Changing to relative reading $R_k$ maps spins $s'_i=s_i s_k$
+for $i\ne k$ and $s'_k=s_k$. Equivalently exchange augmented
+vertices $0,k$ then normalize the new auxiliary spin to $+1$.
+Products are invariant under simultaneous sign change, so the
+edge matrix is permuted by that swap. The auxiliary vertex is a
+reference, not an additional physical clock.
+
+\heading{02 \quad Spectral moments and lost graph information}
+Uniform measure over all configurations gives mutually orthogonal
+nonconstant edge characters. Thus mean is $C$ and variance is
+$\sum K_{ab}^2$. For the third centered moment, repeated edges
+leave a nonconstant character and give zero. Products of three
+distinct edges contribute one exactly when they form a triangle:
+\[
+ \langle(E-C)^3\rangle=6\sum_{a<b<c}K_{ab}K_{ac}K_{bc}.
+\]
+Vertex permutation and spin switching preserve these moments.
+For $n=4$, one edge of weight 2 has spectrum $\{-2,2\}$ each
+with multiplicity 8. Four unit edges around a cycle instead
+give $-4,0,4$ with multiplicities $2,12,2$.
+Both have mean 0, variance 4 and third centered moment 0,
+but distinct energy multisets. Their support graphs also differ.
+This directly instantiates P016's criterion for reduced moments.
+These examples have nongeneric degenerate levels.
+
+\newpage
+\banner{PHYSICAL LABELS AND PROBE COUNT}
+\heading{03 \quad One physically identified bit}
+D5-004 establishes $n+1$ generic reference classes for $n\ge4$
+modulo cube symmetries. The distinct levels identify configurations
+within a candidate reading. In reference 0 every coordinate is a
+physical bit $z_i$. In reference $k>0$, its coordinates are $z_k$
+and $z_j\oplus z_k$ for $j\ne k$.
+A physical bit $z_l$ recorded at every energy level can correspond
+to one coordinate up to complement only in classes $0,l$.
+In every other class the available coordinate functions differ
+as truth tables. Thus a single physical label leaves exactly two
+reference choices in the generic class.
+
+\heading{04 \quad Two distinct physically identified bits}
+For distinct labels $i,j$ the allowed classes intersect at
+$\{0,i\}\cap\{0,j\}=\{0\}$. This identifies the original reference
+class modulo remaining ordinary cube symmetries. It does not
+identify unlabeled physical clock names. With degenerate energies
+a physical bit need not be a single-valued function of energy;
+the stated record requires resolving the degeneracy. For $n=3$
+the native D5-004 theorem has an exceptional larger group.
+
+\heading{05 \quad Recovering labeled coefficients}
+With a fixed reference and known configuration labels, arbitrary
+real pairwise coefficients form a vector space of dimension
+$d=1+n+\binom{n}{2}$. Each scalar energy probe is one linear
+functional, so fewer than $d$ leave a nontrivial nullspace.
+Reference, all singles and all doubles recover
+\[
+ c_0=E(0),\quad a_i=E(e_i)-E(0),\quad
+ J_{ij}=E(e_i)+E(e_j)-E(e_i+e_j)-E(0).
+\]
+Their design matrix is triangular up to signs, proving sufficiency
+at exactly $d$ probes. For $n=3$, omitting $110$ and $111$
+allows $E=0$ and $E=-z_1z_2$ to agree on all six observed
+configurations. These are configuration-energy probes and do
+not establish actual transition rates.
+
+\heading{References and audit}
+{\small\raggedright Frozen R77 plan \texttt{2bdd837}.
+time-matters \texttt{4ba43553}, D5-001, D5-004.
+SEED-G \texttt{82e26171} typed dependency graph context.
+objectivity \texttt{fa10bc3c}, reference-clock description.
+P016/F01. Exact rational enumerations for $n=4,5$ and
+an explicit nongeneric collision in R77 evidence logs.
+The native generic theorem is inherited; finite enumeration
+validates the additional transformation controls. No dynamical
+or empirical claim.\par}
+\finalpage
+\end{document}

@@ -1,0 +1,12 @@
+PASS n=4/n=5 exact bit-to-edge transform and relative-reference swap
+PASS n=4 exact mean, variance and triangle third moment
+PASS same first three moments but distinct spectra/support graphs
+moments = ('0', '4', '0')
+one-edge distinct spectrum/multiplicity = [('-2', 8), ('2', 8)]
+4-cycle distinct spectrum/multiplicity = [('-4', 2), ('0', 12), ('4', 2)]
+n=4: one-bit class count 2; every distinct two-bit pair selects original reference
+n=5: one-bit class count 2; every distinct two-bit pair selects original reference
+PASS R77/T03–T04 exact truth-table reference constraints and degeneracy control
+PASS n=4,n=5 exact full-rank probe recovery
+PASS n=3 six-probe counterexample: E0=0 and E1=-z1*z2 collide
+PASS fewer than d probes cannot identify unrestricted coefficients

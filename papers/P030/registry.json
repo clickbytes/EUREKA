@@ -1,0 +1,73 @@
+{
+  "paper": "P030",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "time-matters D5-001 diagonal pairwise bit energy, real unrestricted coefficients",
+    "A02": "Uniform measure over all labeled configurations",
+    "A03": "D5-004 generic distinct energy spectrum, n>=4, measured physical bit at every level",
+    "A04": "Fixed known reference and configuration labels, scalar energy probes"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Auxiliary graph",
+      "status": "DERIVED",
+      "parents": [
+        "A01"
+      ],
+      "expression": "C=c0+sum a/2-sum J/4; K0i=-a_i/2+sum J_ij/4; Kij=-Jij/4",
+      "domain": "finite pairwise energy",
+      "check": "R77"
+    },
+    {
+      "id": "F02",
+      "model": "Spectral moments",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "A02",
+        "P016/F01"
+      ],
+      "expression": "mean=C; variance=sum K²; third=6 sum triangles K_ab K_ac K_bc",
+      "domain": "uniform configurations",
+      "check": "R77"
+    },
+    {
+      "id": "F03",
+      "model": "Single physical bit",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "A03"
+      ],
+      "expression": "C(z_i)={0,i}",
+      "domain": "generic D5 reference classes",
+      "check": "R77"
+    },
+    {
+      "id": "F04",
+      "model": "Two physical bits",
+      "status": "DERIVED",
+      "parents": [
+        "F03"
+      ],
+      "expression": "C(z_i,z_j)={0}, i!=j",
+      "domain": "generic; modulo remaining cube symmetries",
+      "check": "R77"
+    },
+    {
+      "id": "F05",
+      "model": "Coefficient recovery",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A04",
+        "P016/F01"
+      ],
+      "expression": "d=1+n+n(n-1)/2; J=E_i+E_j-E_ij-E_0",
+      "domain": "unrestricted coefficients and known labels",
+      "check": "R77"
+    }
+  ]
+}
