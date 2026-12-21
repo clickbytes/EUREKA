@@ -1,0 +1,47 @@
+{
+  "paper": "P016",
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Deterministic R,Y on common admissible histories",
+    "A02": "Two equal bins in [0,1]",
+    "A03": "Bounded real target and nonempty error set"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Factorization",
+      "status": "DERIVED",
+      "parents": [
+        "A01"
+      ],
+      "expression": "F exists iff Y constant on every R fibre",
+      "domain": "image of R",
+      "check": "R60"
+    },
+    {
+      "id": "F02",
+      "model": "Mean square",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "A02"
+      ],
+      "expression": "r² to r²+min(r,1-r)²",
+      "domain": "0<=r<=1",
+      "check": "R60"
+    },
+    {
+      "id": "F03",
+      "model": "Minimax",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A03"
+      ],
+      "expression": "midpoint risk (sup-inf)/2",
+      "domain": "absolute error",
+      "check": "R60"
+    }
+  ],
+  "revision": 1
+}

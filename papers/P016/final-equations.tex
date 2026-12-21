@@ -1,0 +1,35 @@
+\titleline{Reconstruction from a reduced record}
+\heading{F01 \quad Exact reconstruction}
+$X$ is the admissible history class, $R$ the measurement and $Y$ the
+target, in fixed units and frame. On the observed image only,
+\[
+\boxed{\exists F:R(X)\to Y(X),\ Y=F\circ R
+\ \Longleftrightarrow\
+ \forall x,x'\in X,\ R(x)=R(x')\Rightarrow Y(x)=Y(x').}
+\]
+A further observation $Z$ repairs the record precisely when this
+test passes for $(R,Z)$. The minimum depends on the allowed sensors.
+
+\heading{F02 \quad Two equal-duration bins}
+For dimensionless $a,b\in[0,1]$, $r=(a+b)/2$, $Y=(a^2+b^2)/2$,
+$k=\min(r,1-r)$,
+\[
+ \boxed{r^2\le Y\le r^2+k^2,\quad Y=r^2+(a-r)^2.}
+\]
+Equality below requires $a=b$. Equality above requires $|a-r|=k$.
+All intermediate values occur. At $r=1/2$ the endpoints are $1/4$
+and $1/2$. Observing $a$ resolves the ambiguity.
+
+\heading{F03 \quad Bounded measurement errors}
+Let $C=\{x:d(R(x),r_{\rm obs})\le\delta\}$, with $\delta$ in record
+units. Reject empty $C$. For bounded real targets set $L=\inf_C Y$,
+$H=\sup_C Y$. These bounds need not be attained.
+\[
+ \boxed{\widehat Y=(L+H)/2,\qquad\inf_{y\in\mathbb R}
+ \sup_{x\in C}|Y(x)-y|=(H-L)/2.}
+\]
+At $\delta=0$, a positive width proves non-identifiability at this record.
+For a unique factor $F$, local stability is tested on its image by
+$\sup_{d(r,r')\le\delta}|F(r')-F(r)|\to0$ at fixed $r$.
+For $r=x^2$ on $[0,1]$, recovering $x$ at zero gives width
+$\sqrt{\delta}$ for $0\le\delta\le1$.

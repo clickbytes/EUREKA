@@ -1,0 +1,12 @@
+\usepackage{amsmath,amssymb,xcolor,graphicx}
+\usepackage[margin=23mm,a4paper]{geometry}
+\definecolor{sea}{HTML}{006862}
+\definecolor{ink}{HTML}{183348}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\heading}[1]{\par\medskip{\large\sffamily\bfseries\color{sea}#1}\par}
+\newcommand{\banner}[1]{{\sffamily\bfseries\color{sea}EUREKA \quad / \quad \paperid\hfill #1}\par\hrule\medskip}
+\newcommand{\titleline}[1]{{\LARGE\raggedright #1\par}\medskip}
+\newcommand{\finalpage}{\newpage\banner{FINAL MATHEMATICAL FORMULATIONS}\input{final-equations.tex}}
+\newcommand{\E}{\mathbb E}
+\AtBeginDocument{\color{ink}}

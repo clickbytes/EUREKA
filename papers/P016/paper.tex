@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P016 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{On the Incompleteness of Reduced Physical Descriptions}
+\heading{01 \quad What survives a measurement?}
+A measurement can determine a target exactly even when it leaves the
+history ambiguous. We give an exact test and separate instability from
+ambiguity. All examples are constructed controls. No observational
+errors were fitted.
+
+Let $X$ be the admissible histories, including frame, units and system
+boundary. A01 fixes deterministic maps $R:X\to S$ and $Y:X\to B$.
+For $r\in R(X)$ let $X_r=\{x:R(x)=r\}$. If $Y=F\circ R$, two
+histories in $X_r$ give the same $F(r)$. Conversely if each fibre has
+one target value, assign that unique value to $F(r)$. This defines a
+unique map on the image and proves both implications. No value is
+specified off the image. No continuity or computable inverse follows.
+This is the set-level factorization property, related to structural
+identifiability [1]. A calibrated change of units by a bijection of
+records preserves the fibres.
+
+\heading{02 \quad Two equal time bins (A02)}
+Take dimensionless levels $a,b\in[0,1]$ constant for successive halves
+of a unit interval. Measure $r=(a+b)/2$ and seek the mean square $Y$.
+Write $a=r+d,b=r-d$. Both constraints hold exactly when
+$|d|\le k=\min(r,1-r)$. Thus
+\[
+  Y=r^2+d^2,\qquad Y(X_r)=[r^2,r^2+k^2].
+\]
+Every value occurs by choosing the nonnegative square root for $d$.
+At $r=1/2$, the constant half-level gives $1/4$, while zero then one
+gives $1/2$. The mean loses contrast. For a fixed resistance the
+corresponding mean Joule powers differ by a factor two at the same
+current scale. One extra bin reading determines both levels. Among
+individual bin readings this is minimal for interior means. Order
+alone does not recover the contrast. R60 verifies both endpoints by
+exact arithmetic with Python 3.12.16.
+
+\heading{03 \quad What error bars can and cannot tell us}
+For scalar bounded targets, take the infimum and supremum over all
+admissible histories consistent with the error bar. Their midpoint
+minimizes worst absolute error: either endpoint can be approached, so
+the larger distance is at least half the width. The midpoint need not
+be a possible target. At zero error a positive width already obstructs
+uniqueness. For the bins, clip $r_{\rm obs}\pm\delta$ to $[0,1]$ by
+intersection. If the result is $[l,u]$, the envelope is
+$[l^2,u^2+\min(u,1-u)^2]$ by monotonicity on either side of $1/2$.
+Empty intersection rejects the observation.
+
+\newpage
+\banner{DIAGNOSTICS}
+\heading{04 \quad Stability of an exact answer}
+For a nonnegative dimensionless state $x\le1$, record $r=x^2$.
+Then $F(r)=\sqrt r$. At $r=0$ the ambiguity for error $\delta\le1$
+is $[0,\sqrt\delta]$. The inverse is continuous but has no finite
+Lipschitz constant there. On $r\ge r_0>0$, rationalizing the difference
+gives the bound $1/(2\sqrt{r_0})$. In contrast, if $Y$ is the indicator
+of $x>0$, every positive tolerance at zero permits both outcomes.
+Thus exact identifiability can coexist with discontinuity.
+
+\heading{05 \quad Audit vocabulary}
+{\small Each row gives the loss or condition, a repair and a consequence.
+Multiple labels may apply to one record.\par
+\renewcommand{\arraystretch}{1.32}
+\begin{tabular}{@{}lp{5.3cm}p{8.2cm}@{}}
+ID & Missing information or scope & Repair and observable consequence\\\hline
+INC-01 & Mean hides contrast & Read one bin to recover mean power.\\
+INC-02 & Truncated energy series & Retain fourth order to separate P001 models at small momentum.\\
+INC-03 & Recoil assumed absent & Measure final momentum to correct the rest loss.\\
+INC-04 & Material temperature omitted & Record temperature and equation of state to predict expansion.\\
+INC-05 & Speed history discarded & Record dwell fractions for ideal clock readings (P017).\\
+INC-06 & Escaping radiation excluded & Integrate flux to close the energy balance.\\
+INC-07 & Classical scale exceeded & Check $v/c$ and calibrate kinetic error.\\
+INC-08 & Symmetry imposed & Test boost predictions in a second frame.\\
+INC-09 & Same record, different targets & Split fibres by another channel and test residual width.\\
+INC-10 & Aggregate mass hides geometry & Measure radius distribution to infer inertia.\\
+INC-11 & Distant clock convention & Specify synchronization for one-way times.\\
+INC-12 & Proposed new physics & Require an independent discriminating observable and a separate protocol.\\
+\end{tabular}\par}
+Exhausting other labels supplies no evidence for INC-12. For a finite
+candidate list of sensors, minimality means the smallest subset
+separating every pair with unequal targets. The target itself is excluded.
+Whether the criterion helps on unseen systems remains open.
+
+\heading{References and verification}
+[1] Parameter Identifiability of Fundamental Pharmacodynamic Models,
+PMC5136565, structural identifiability definition (excerpt).
+See the project source log and R60/RUN-001.md for scope and checks.
+\finalpage
+\end{document}
