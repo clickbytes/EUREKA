@@ -1,0 +1,4 @@
+# R63 · P018
+Frozen by local researcher 2026-12-21. Independent domain transfer: does total normal force identify peak pressure? SI, rigid flat plate, two equal uniform cells, area A>0, nonnegative tractions. Compare uniform with one loaded cell and add one cell force. No assumed uniformity across cells. Prove sharp range and test exact force and peak at 9 equally spaced allocations for F=8 N, A=2 m². Reject negative loads. One proof and grid, no measured data.
+
+Baseline EUREKA 1e3822096204fd69810eeb9e099c53e5a6904ec5, user brief and R00 known. All supplied examples, predictions and bounds are development controls. Cutoff today. No sampled data. Run python experiments/R63/check.py with Python 3.12 and SymPy 1.14. Stop per arm at proof, admissible counterexample or stated budget. Mark unresolved on exhaustion and record deviations separately with plan SHA. Algebra requires zero residual. No novelty or empirical inference.
