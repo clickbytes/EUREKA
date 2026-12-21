@@ -14,33 +14,33 @@ flowchart TD
 
 ### [P071/F03](../papers/P071/registry.json) · 0.850
 
-Can finite reference momentum readings bound the center discrepancy on an interval?
+Can bounded timing errors fake the three-work curvature?
 
-R157 gives D_U exactly after the reference curve is anchored.
+R158 eliminates the momentum dial.
 
 ### [P070/F04](../papers/P070/registry.json) · 0.848
 
-Which finite transfer observations recover the state-dependent coefficient A(U)?
+How wide is the one-speed chord gap for a bounded state derivative?
 
-Compare integrated fixed-speed momentum increments with the differential identity A=-Kg/v.
+Quantify how rapidly reciprocal channels can switch.
 
 ### [P022/F03](../papers/P022/registry.json) · 0.846
 
-Can the process share be inferred independently by differential recoil?
+Which interior pulses distinguish partial sharing from alternating pure coupling?
 
-Compare the mixed derivative of velocity with a measured rate slope.
+Compare the same retained interval with an interior split.
 
 ### [P086/F05](../papers/P086/registry.json) · 0.844
 
-Under what dynamical boundaries does the center law select the inertial shell?
+Can measured wall tractions bound changes in stress between speed settings?
 
-Combine energy transport with stress and external impulse ledgers.
+Test the stationary subsystem assumption of the work estimator.
 
 ### [P071/F05](../papers/P071/registry.json) · 0.842
 
-What reciprocal defect bounds imply uniform shell accuracy without homogeneity?
+What reference regularity controls departures from quadratic work between probes?
 
-Compare Legendre integration constants and anchor data.
+Extend the R158 finite bump obstruction.
 
 ## Reserve questions
 

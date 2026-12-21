@@ -144,3 +144,8 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-104 · [R157 §§5,7](../experiments/R157/proof.md). Rest return and reciprocity leave two pure coupling responses distinguishable by incremental inertia.
 - E-105 · [R157 §6](../experiments/R157/proof.md), amendment af68fbd. A nonhomogeneous Legendre family preserves reciprocal heating while violating the absolute inertial relation.
 - E-106 · [R157 §8](../experiments/R157/proof.md), amendment 5315553. A reference momentum curve complements exact fixed-speed transfer data and removes the remaining integration function.
+- E-107 · [R158 A](../experiments/R158/proof.md). Calibrated work residual identifies J in the restricted model.
+- E-108 · [R158 B](../experiments/R158/proof.md). A finite positive transfer has a nonnegative reciprocal product excess.
+- E-109 · [R158 C](../experiments/R158/proof.md). Momentum transfer identifies the mean process share.
+- E-110 · [R158 D–E](../experiments/R158/proof.md). Three accounted works separate constant stress from quadratic curvature. The primary record lacks matched endpoints.
+- E-111 · [R158 F–G](../experiments/R158/proof.md). Two speeds test a binary reciprocal profile, with a persistent endpoint alias.
