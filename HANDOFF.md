@@ -1,6 +1,6 @@
 # Current checkpoint · 2026-12-21
 
-R00-R, R01 and R60–64 executed on research/R01-premises. Read the [findings](FINDINGS/EVIDENCE.md) and current run record below. The earlier instructions are retained as history.
+Current work runs through R121 and P074. Start with [the fourth session](FINDINGS/session-04.md), [its validation record](experiments/R120/audit/RUN-001.md) and [the next five questions](docs/NEXT-FIVE.md). Earlier session notes below are retained as history. The last section gives the current handoff.
 
 ## Historical start · R00 to R01
 
@@ -322,3 +322,34 @@ Next action — freeze a dedicated experiment on P050/F05. Can a calibrated smoo
 ## Third session audit
 
 Scientific baseline b8bec14, documentation 3295391. The [study index and verification record](FINDINGS/session-03.md) cover E-041–E-050, P054–P063 and R101–R110. Ran `.venv/bin/python -u tools/check.py --pins`, `.venv/bin/python experiments/R64/check.py`, `.venv/bin/python experiments/B01/check.py` and `.venv/bin/python experiments/B02/check.py`. All passed. Updated the setup requirements and refreshed [the board](docs/NEXT-FIVE.md) using `.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md`. The ranking reflects coordinator judgment. Next action is to execute [R111](experiments/R111/PLAN.md) under a detailed frozen protocol. R112 remains proposed.
+
+## Fourth session · R111–R121
+
+21 December 2026 on research/R111-observables, base a5e826b. [Working papers, experiments, results, caveats and commit index](FINDINGS/session-04.md). P064–P074 at revision 1, E-051–E-061. The P057 banner now agrees with its existing revision 1. Eleven five-formula packages extend the atlas to 304 formulas in 60 working papers. R111 and R112 reuse the pre-existing plans with separate execution freezes. R116 gained an independently frozen sharpness supplement. R120 includes the bounded closure search and correction. R121 was selected after the R116 comparison.
+
+Scientific and scheduling snapshot 9bdd8aa, report 1833262, [audit archive](experiments/R120/audit/RUN-001.md) ecfb1a4. Commands from the repository root included
+
+~~~bash
+git status --short --branch
+git rev-parse HEAD
+git submodule status
+.venv/bin/python -V
+.venv/bin/python -u tools/check.py --pins
+for n in {111..121}; do .venv/bin/python "experiments/R$n/check.py"; done
+.venv/bin/python experiments/R116/direct/check.py
+.venv/bin/python experiments/R120/closure/check.py
+.venv/bin/python experiments/R120/audit/check.py
+.venv/bin/python -u tools/check.py --write --pins
+.venv/bin/python -u tools/check.py --pins
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R64/check.py
+.venv/bin/python experiments/B01/check.py
+.venv/bin/python experiments/B02/check.py
+git diff --check a5e826b..HEAD
+~~~
+
+Baseline 59 PASS groups. Both combined runs returned 70 PASS groups with identical output. All new PDFs were rendered with Tectonic and inspected via Poppler. Both final-sheet formats were byte-checked against fresh exports. Checkers validate selected controls and provenance. No scientific acceptance, empirical result, literature priority or throughput speedup is asserted.
+
+The eight initialized labs stayed pinned. SEED 04680c8c, SEED-G 82e26171, SPECIAL-THEORY-OF-OBJECTIVITY 27f8d868, time-matters 4ba43553, SIRA c3aba9c3, MATTER bd4b4f2e, mass-confusion 81f9c6d0 and objectivity fa10bc3c. [Full SHA list](docs/pins.json). Only relevant sources were used. The four optional uninitialized labs remained untouched.
+
+**Next action.** Check free IDs and freeze one test of P074/F05 with a common exact value of the mean Lorentz factor above the feasibility threshold. Can a modified four-atom pair preserve that value, the two speed moments and a two-fifths lower bound simultaneously? The equal-budget construction alone does not settle it. Other open questions include a realizable coherent reference, finite sensor gains and a complete source plus receiver transfer. Keep the angular-to-speed mapping conditional.
