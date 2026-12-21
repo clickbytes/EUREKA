@@ -1,10 +1,10 @@
 {
-  "P094/F02": {
-    "question": "What sharp tolerance on a shared rest reference preserves separation of two admissible calibrations?",
-    "rationale": "The exact alias predicts distinct rest readings.",
-    "lost": "Common rest uncertainty couples all paired losses.",
-    "recovered": "Monotonicity removes the ambiguity for exact triples.",
-    "failure": "Disjoint nominal ratios may overlap after a shared error.",
+  "P096/F04": {
+    "question": "How do bounded moving-response errors change the sharp shared-reference threshold?",
+    "rationale": "Interpolate both noisy moving responses before projecting the rest band.",
+    "lost": "The same moving error enters slope and intercept.",
+    "recovered": "The work-only worst corner is certified.",
+    "failure": "An interior extremum could replace the corner.",
     "units": "J and detector units",
     "labs": [
       "SEED",
@@ -24,11 +24,11 @@
     }
   },
   "P094/F05": {
-    "question": "Can a coherent finite-gap phase reject a contact that changes with internal energy?",
-    "rationale": "Compare the moving calorimeter derivative with a finite two-level phase.",
-    "lost": "A common tangent contact may fail across levels.",
-    "recovered": "Two distinct positive settings on a shared tail give equal beats.",
-    "failure": "Reference drift or a moving contact can change the beat.",
+    "question": "How tightly do three nearly equal beats bound unequal contacts with a calibrated momentum bracket?",
+    "rationale": "Translate shell tolerances into a phase test with a known post-contact margin.",
+    "lost": "Tiny slope changes imitate a plateau.",
+    "recovered": "Three exact equal beats force common contact.",
+    "failure": "Unknown cycle counts or gain can erase the bound.",
     "units": "J and radians",
     "labs": [
       "SPECIAL-THEORY-OF-OBJECTIVITY",
@@ -49,11 +49,11 @@
     }
   },
   "P095/F01": {
-    "question": "Which complementary-reservoir swaps separate a conservative reference bias from true mixing energy?",
-    "rationale": "Compare complementary charge paths with fixed target endpoints.",
-    "lost": "Loop closure cancels both unknown gradients.",
-    "recovered": "Independent work and reservoir differences fix Q.",
-    "failure": "Changing reservoir calibration at each swap restores the ambiguity.",
+    "question": "Which cell anchors identify multiple retained gaps on a composition network?",
+    "rationale": "Combine measured store work and complementary exchange differences.",
+    "lost": "A common gradient moves energy into the cell.",
+    "recovered": "One scalar functional fixes one gap.",
+    "failure": "Disconnected reference paths leave a charge gauge.",
     "units": "J and J/mol",
     "labs": [
       "MATTER",
@@ -73,11 +73,11 @@
     }
   },
   "P095/F04": {
-    "question": "Can pointwise scalar pressure and boundary traction still hide directional Maxwell stress?",
-    "rationale": "Replace spatial averaging with resolved scalar data on the identical slab.",
-    "lost": "The demonstrated rotation changes local energy density.",
-    "recovered": "A compact curl gives equal means before wall arrival.",
-    "failure": "Known full initial fields force identical evolutions.",
+    "question": "Can time-weighted pressure moments identify stress impulses without differentiating noisy maps?",
+    "rationale": "Integrate the moment identity against compact temporal weights.",
+    "lost": "Instantaneous curvature is unstable.",
+    "recovered": "Full clean maps give integrated stress.",
+    "failure": "An omitted normal-power moment changes the result.",
     "units": "Pa and J s",
     "labs": [
       "SIRA",
@@ -97,11 +97,11 @@
     }
   },
   "P095/F05": {
-    "question": "Can measured side fluxes bound a complementary boost defect tightly enough to reject an offset?",
-    "rationale": "Combine finite-slab momentum balance and the reaction kernel.",
-    "lost": "A wall cut can omit changing field momentum.",
-    "recovered": "Zero defect forces every tested offset increment to vanish.",
-    "failure": "Unobserved stress can offset the inferred violation.",
+    "question": "Which measured wedge fluxes eliminate a common two-frame correction without absolute calibration?",
+    "rationale": "Connect weighted stress records to a finite balance on paired cuts.",
+    "lost": "Edge intervals omit correlated side errors.",
+    "recovered": "A shared defect has an exact separating functional.",
+    "failure": "An unmeasured tilted cap can mimic the defect.",
     "units": "J and kg m/s",
     "labs": [
       "SEED",

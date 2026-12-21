@@ -1,0 +1,426 @@
+{
+  "schema_version": "seed-g.graph/1",
+  "id": "eureka.workbox",
+  "title": "P096 paired calibration",
+  "purpose": "research_case",
+  "description": "Local extension. Provenance cites inputs. New statements are in R151.",
+  "contexts": [
+    {
+      "id": "context.paired",
+      "description": "One lab. M,K,X in J. Dial x dimensionless. b_gap denotes the larger gap."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "law.factor",
+      "kind": "law",
+      "label": "Inner root response",
+      "meaning": "Inner root response",
+      "expression": "F=sqrt(M²+(pc)²), D=F_M=M/F",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Inner root response"
+        }
+      ]
+    },
+    {
+      "id": "law.share",
+      "kind": "law",
+      "label": "Normalized process",
+      "meaning": "Normalized process",
+      "expression": "R=b+(1-b)D_walk",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.tm",
+          "locator": "Normalized process"
+        }
+      ]
+    },
+    {
+      "id": "condition.link",
+      "kind": "condition",
+      "label": "Extra coupling and detector",
+      "meaning": "Extra coupling and detector",
+      "expression": "D_walk=D, 0<=b<1, Y=A0+G R, G>0 stable",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Extra coupling and detector"
+        }
+      ]
+    },
+    {
+      "id": "law.map",
+      "kind": "law",
+      "label": "Independent gap display",
+      "meaning": "Independent gap display",
+      "expression": "X=rK/(1+hK), t=h/r, K=F-M",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.input",
+          "locator": "Independent gap display"
+        }
+      ]
+    },
+    {
+      "id": "condition.dial",
+      "kind": "condition",
+      "label": "Shared paired settings",
+      "meaning": "Shared paired settings",
+      "expression": "pc=ρx, r and ρ positive, independent work at same event",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Shared paired settings"
+        }
+      ]
+    },
+    {
+      "id": "condition.domain",
+      "kind": "condition",
+      "label": "Bounded records",
+      "meaning": "Bounded records",
+      "expression": "Four-work box R151, w below first fold, single reference error <= epsilon",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Bounded records"
+        }
+      ]
+    },
+    {
+      "id": "law.loss",
+      "kind": "law",
+      "label": "Common rest loss",
+      "meaning": "Common rest loss",
+      "expression": "W=Y(0)-Y=G(1-b)K/(M+K)",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Common rest loss"
+        }
+      ]
+    },
+    {
+      "id": "law.shell",
+      "kind": "law",
+      "label": "Scaled shell",
+      "meaning": "Scaled shell",
+      "expression": "C x²=Z(Z+2rM), Z=X/(1-tX)",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Scaled shell"
+        }
+      ]
+    },
+    {
+      "id": "law.pair",
+      "kind": "law",
+      "label": "Divided difference",
+      "meaning": "Divided difference",
+      "expression": "P=(1-at)(1-b_gap t)(k/b_gap-j/a-t(k-j))/(b_gap-a)=1/C",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Divided difference"
+        }
+      ]
+    },
+    {
+      "id": "law.rest",
+      "kind": "law",
+      "label": "Rest interpolation",
+      "meaning": "Rest interpolation",
+      "expression": "R=u(1+2(y-u)/(u²-y))/(u-1), sqrt(y)<u<y",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Rest interpolation"
+        }
+      ]
+    },
+    {
+      "id": "law.test",
+      "kind": "law",
+      "label": "Reference tolerance",
+      "meaning": "Reference tolerance",
+      "expression": "2 epsilon < R_minus(D)-R_plus(D)",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Reference tolerance"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation.loss",
+      "kind": "derivation",
+      "label": "Absorb the normalized share into detector gain",
+      "context": "context.paired",
+      "inputs": [
+        "law.factor",
+        "law.share"
+      ],
+      "outputs": [
+        "law.loss"
+      ],
+      "conditions": [
+        "condition.link"
+      ],
+      "statement": "Absorb the normalized share into detector gain",
+      "scope": "Conditional receiver test in R151",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R151 proof and exact controls",
+        "evidence": [
+          "experiments/R151/proof.md",
+          "experiments/R151/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Input to R151 loss"
+        }
+      ]
+    },
+    {
+      "id": "relation.shell",
+      "kind": "derivation",
+      "label": "Eliminate work in each paired row",
+      "context": "context.paired",
+      "inputs": [
+        "law.factor",
+        "law.map"
+      ],
+      "outputs": [
+        "law.shell"
+      ],
+      "conditions": [
+        "condition.dial"
+      ],
+      "statement": "Eliminate work in each paired row",
+      "scope": "Conditional receiver test in R151",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R151 proof and exact controls",
+        "evidence": [
+          "experiments/R151/proof.md",
+          "experiments/R151/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Input to R151 shell"
+        }
+      ]
+    },
+    {
+      "id": "relation.pair",
+      "kind": "derivation",
+      "label": "Subtract shell rows after division by Z and impose the common P",
+      "context": "context.paired",
+      "inputs": [
+        "law.shell"
+      ],
+      "outputs": [
+        "law.pair"
+      ],
+      "conditions": [
+        "condition.domain"
+      ],
+      "statement": "Subtract shell rows after division by Z and impose the common P",
+      "scope": "Conditional receiver test in R151",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R151 proof and exact controls",
+        "evidence": [
+          "experiments/R151/proof.md",
+          "experiments/R151/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Input to R151 pair"
+        }
+      ]
+    },
+    {
+      "id": "relation.rest",
+      "kind": "derivation",
+      "label": "Interpolate two responses with y=k/j and u=Z_far/Z_near",
+      "context": "context.paired",
+      "inputs": [
+        "law.loss",
+        "law.pair"
+      ],
+      "outputs": [
+        "law.rest"
+      ],
+      "conditions": [
+        "condition.domain"
+      ],
+      "statement": "Interpolate two responses with y=k/j and u=Z_far/Z_near",
+      "scope": "Conditional receiver test in R151",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R151 proof and exact controls",
+        "evidence": [
+          "experiments/R151/proof.md",
+          "experiments/R151/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Input to R151 rest"
+        }
+      ]
+    },
+    {
+      "id": "relation.test",
+      "kind": "derivation",
+      "label": "Use certified derivative signs to attain both inner endpoints at D",
+      "context": "context.paired",
+      "inputs": [
+        "law.rest",
+        "law.pair"
+      ],
+      "outputs": [
+        "law.test"
+      ],
+      "conditions": [
+        "condition.domain"
+      ],
+      "statement": "Use certified derivative signs to attain both inner endpoints at D",
+      "scope": "Conditional receiver test in R151",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R151 proof and exact controls",
+        "evidence": [
+          "experiments/R151/proof.md",
+          "experiments/R151/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Input to R151 test"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "source.seed",
+      "title": "SEED",
+      "locator": "Root and fixed momentum derivative",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/SEED/blob/04680c8c23ed664c83dd51f4ec4219f6e90e0322/docs/dispersion-control.md"
+    },
+    {
+      "id": "source.tm",
+      "title": "time-matters",
+      "locator": "Normalized first-order process line",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/time-matters/blob/4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1/proofs/D1-068.md"
+    },
+    {
+      "id": "source.input",
+      "title": "EUREKA",
+      "locator": "Section 5, gap map",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/EUREKA/blob/b4c97549dafda51cc6d42160baf4b08ba70634c1/experiments/R145/proof.md"
+    },
+    {
+      "id": "source.paired",
+      "title": "EUREKA",
+      "locator": "Shared reference box",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/EUREKA/blob/b4c97549dafda51cc6d42160baf4b08ba70634c1/experiments/R151/proof.md"
+    }
+  ]
+}

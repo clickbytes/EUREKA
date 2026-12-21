@@ -1,0 +1,45 @@
+\titleline{Which reference error is safe?}
+One lab, $X=rK/(1+hK)$ in J from independent work, $r>0$,
+$t=h/r<1/4$ in inverse J. $Z=X/(1-tX)$, $m_i=rM_i>0$ J,
+$Cx^2=Z(Z+2m_i)$ with common $C>0$ in J$^2$ and raw dial $x$.
+Stable $Y=A_i+S_i m_i/(m_i+Z)$, $S_i>0$.
+Work tuple $(a,b,c,d)$ near $(1,4,1,2)$ J. Dial squares
+$(5,32,8,18)$ and readings $(1,0,1,0)$ exact, first pair in
+state 1. Observe $y_0=R_1+e$, $|e|\le\varepsilon$.
+
+\heading{F01 \quad Feasible calibrations}
+\[
+ P_{ab}(j,k)=\frac{(1-at)(1-bt)}{b-a}[k/b-j/a-(k-j)t],
+ \quad\boxed{P_{ab}(5,32)=P_{cd}(8,18)=1/C>0}.
+\]
+In each ordered positive pair require $\sqrt y<u<y$ for
+$y=k/j,\ u=Z_b/Z_a$. Then $m=Z_a(u^2-y)/(2(y-u))$.
+
+\heading{F02 \quad Exact work or a common scale}
+\[
+ R=\frac{u}{u-1}\left(1+\frac{2(y-u)}{u^2-y}\right),\quad
+ t=0,1/16,\quad R_1=2,535/372.
+\]
+At nominal work the uniform condition is $\varepsilon<209/744$.
+Multiplying all four works by $k_g\in(1/4,1]$ preserves these
+readings and divides both t values by $k_g$.
+
+\heading{F03--F04 \quad Independent errors clipped to $(0,4]$}
+For $0\le w<w_*\simeq0.00101534918$ J, solve F01 in increasing
+order $t_-<t_+$ at $D=(1+w,4-w,1-w,2+w)$.
+\[
+ \boxed{\varepsilon<\tfrac12[R_1(D,t_-)-R_1(D,t_+)]}
+\]
+Equality admits the midpoint. At $w_*$ the double root is one fit.
+\begin{center}
+\begin{tabular}{lcc}
+Work errors (J)&State 1 threshold&First ambiguity\\\hline
+Only d, 0.001 &0.23044926&two fits\\
+All four, 0.001 &0.03337592&two fits\\
+All four, $w_*$&0 (infimum)&coalescence
+\end{tabular}
+\end{center}
+\heading{F05 \quad What remains free}
+A positive net displayed gap $Q'\le4$ J gives
+$\lambda=(m_2-m_1)(1-tQ')/Q'$. For true independent $Q>0$,
+$\lambda=(m_2-m_1)/(rQ)$ still requires r.

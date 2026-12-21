@@ -2,6 +2,8 @@
 
 **Derive what is unknown from what is already known.**
 
+[Session 10 · When does a measurement decide?](FINDINGS/session-10.md) · [P096](papers/P096/paper.pdf) · [Next five](docs/NEXT-FIVE.md)
+
 [Session 09 · Paired events and closed balances](FINDINGS/session-09.md) · [P094](papers/P094/paper.pdf) · [P095](papers/P095/paper.pdf) · [Next five](docs/NEXT-FIVE.md)
 
 [Session 08 · One record, three transfer slopes](FINDINGS/session-08.md) · [R145](experiments/R145/proof.md) · [Next five](docs/NEXT-FIVE.md)

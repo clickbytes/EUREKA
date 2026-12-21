@@ -1,6 +1,8 @@
 # Research findings
 
-[Current checkpoint · Paired events and closed balances](session-09.md)
+[Current checkpoint · When does a measurement decide?](session-10.md) · [P096](../papers/P096/paper.pdf)
+
+[Session 09 · Paired events and closed balances](session-09.md)
 
 [Session 08 · Calibration, transfer and boundary conditions](session-08.md)
 

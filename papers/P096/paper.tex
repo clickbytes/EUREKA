@@ -1,0 +1,149 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P096 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{How precisely must one know the work?}
+\heading{01 \quad A shared reference for four events}
+Two exact calibrations in P094 survive the same moving readings.
+We find the largest uniform rest-error tolerance for their separation
+under independent bounded work errors. The critical pair uses the
+\emph{same} four true displays even if competing explanations may
+choose different ones. A small uncertainty in each work can consume
+most of the apparent margin of the reference.
+
+In one inertial lab measure acceleration work $K$ independently,
+the dimensionless momentum dial $x$ and detector response $Y$ at
+the same event. Keep the receiver's internal state fixed within
+each pair. Assume a root shell, $pc=\rho x$, $\rho>0$ J, and a stable
+display $X=rK/(1+hK)$ with $r>0$. Put $t=h/r<1/4$ in inverse J
+on the entire 0 to 4 J display range. Energies below use J.
+\[
+ Z_X=rK=\frac{X}{1-tX},\;  m_i=rM_i>0,\;  C=(r\rho)^2,\;
+ Cx^2=Z_X(Z_X+2m_i),\;  Y=A_i+S_i\frac{m_i}{m_i+Z_X}.
+\]
+Here $M_i$ is an inertia energy and $S_i>0$. A coupling of the
+root derivative to the readout is an extra physical assumption.
+Offsets and gains may differ by state.
+\begin{center}
+\begin{tabular}{c|cc|cc}
+ &\multicolumn{2}{c|}{Near}&\multicolumn{2}{c}{Far}\\
+ State & Work label & $(x^2,Y)$ & Work label & $(x^2,Y)$\\\hline
+ 1 & $a\simeq1$ & $(5,1)$ & $b\simeq4$ & $(32,0)$\\
+ 2 & $c\simeq1$ & $(8,1)$ & $d\simeq2$ & $(18,0)$
+\end{tabular}
+\end{center}
+Each work can differ by at most $w$ from its label, clipped to
+$(0,4]$. The symbol $c$ in a work tuple denotes the second near
+display. We use exactly one rest observation $y_0=R_1+e$,
+$|e|\le\varepsilon$ in state-1 detector units.
+
+\heading{02 \quad Reconstruct before comparing}
+Divide the shell by $Z_X$ and take a divided difference. For dial
+squares $j,k$ in a pair $a<b$ this gives
+\[
+ P_{ab}(j,k)=\frac{(1-at)(1-bt)}{b-a}
+ [k/b-j/a-(k-j)t]=1/C.
+\]
+Use the entire cubic $F=P_{ab}(5,32)-P_{cd}(8,18)$. A common near
+factor exists only in special cases. Discarding it in general
+would change the inverse problem.
+
+\newpage\banner{PROOF}
+\titleline{Two monotonicity tests}
+For $u=Z_b/Z_a$ and $y=k/j$, dividing the two shells gives
+$y=u(u+2m/Z_a)/(1+2m/Z_a)$. Thus for $P>0$ the precise positive
+branch is $\sqrt y<u<y$. Solve first for $m$ and then interpolate
+the two detector readings:
+\[
+ m=Z_a\frac{u^2-y}{2(y-u)},\quad
+ S=\frac{(m+Z_a)(m+Z_b)}{m(Z_b-Z_a)},\quad
+ R=A+S=\frac{u}{u-1}\left(1+\frac{2(y-u)}{u^2-y}\right).
+\]
+Both factors in R decrease strictly with $u$, which increases with
+$t$. At nominal work $F=(1-t)t(16t-1)$. The two physical roots
+give $R_1=2,535/372$. The pole at 1 is excluded. Thus uniform
+separation requires $\varepsilon<209/744$. The observed value 2
+itself rejects the second explanation up to the larger strict
+threshold $209/372$.
+
+\heading{03 \quad A fold in the four-dimensional box}
+Let $J=[-.02,.09]$ and $0\le w\le .0011$. Define
+\[
+ D=(1+w,4-w,1-w,2+w),\qquad G=(1-w,4,1+w,2-w).
+\]
+The exact sign certificate in R151 gives the following inequalities
+throughout the box on J:
+\[
+ F_{tt}>0,\quad F_a>0,\quad F_b<0,\quad F_c<0,\quad F_d>0.
+\]
+Both endpoint values of F are positive and the slopes there have
+opposite signs, negative first. The leading cubic coefficient is
+negative. Its derivative is a downward parabola, so there is no
+other minimum outside J. Positivity at $1/4$ excludes a further
+physical root. Both pairs pass the ratio test throughout J.
+
+D maximizes F pointwise. Its minimum over J increases strictly
+with $w$, from negative to positive. Its unique zero $w_*$ lies
+between $56966/56104837$ and $609339/600127537$ J by isolation of
+the cubic discriminant. Below it every tuple has two simple roots.
+At equality only D has a double root. Above it some tuples have
+no fit. Keep the full feasible set outside this continuation range.
+
+\heading{04 \quad Why varying both fits does not help}
+At a simple root the derivative of R in work $j$ has the sign of
+$(F_j-F_tu_j/u_t)/F_t$. For the first pair
+$u_a/u_t=-(1-bt)/(a(b-a))$ and $u_b/u_t=(1-at)/(b(b-a))$.
+The other two entries vanish. The corrected numerators retain
+all four signs above, also for the second pair after relabeling.
+
+\newpage\banner{INTERPRETATION AND CHECKS}
+\titleline{The first overlap is attainable}
+Write $R_\pm(H)$ for rest at the ordered roots of tuple H.
+The signs put the two nearest endpoints at D. The segment to G
+fills each image continuously. Hence the closed error bands first
+meet at the midpoint for D. This is a counterexample to separation
+even when the two explanations must share their latent works.
+At the fold itself omit the coincident endpoint from both simple
+images. A sequence of smaller boxes approaches it. No positive
+margin remains. With a fixed tuple, distinct roots always predict
+distinct exact rest values.
+
+For larger boxes the fold tuple is interior. There the determinant
+of the derivatives of $(F,F_t)$ in $(c,d)$ is positive by the same
+certificate. Locally prescribe $F=0$ and small opposite $F_t$ by
+varying these two works. One can even change $t$ while keeping u
+fixed by adjusting a since $u_a\ne0$. Different latent works can
+then give the same exact first reference.
+
+\heading{05 \quad What another measurement buys}
+At $w=.001$ J changing only d gives a margin of 0.230449.
+Allowing all four works reduces it to 0.033376. At $w=.0001$ J
+the two rest channels tolerate about 0.265799 and 0.248474 in
+their respective units. If each has its own error bound 0.30,
+neither is guaranteed to separate. Instead at $x^2=12$ in state 1
+the nominal lower fit gives $X=2$, $Y=1/2$. Every upper fit
+predicts $Z_3[5/Z_a+P(Z_3-Z_a)]<12$ throughout that work band.
+Thus a record of 2 J rules out the upper fit by work alone.
+
+A common multiplicative work error has different consequences.
+Scaling all works by $k\in(0,1]$ scales $m$ by k, C by $k^2$ and
+t by $1/k$. Rest is unchanged, with the upper solution lost at
+$k\le1/4$. Neither experiment fixes r separately.
+
+\heading{06 \quad Verification and scope}
+R151/check.py bounds each polynomial on one interval using
+Bernstein coefficients enclosed by rational interval operations.
+Their positive lower bounds suffice by partition of unity.
+Sturm isolation precedes rounding. The certificate uses exact
+moving responses. Allowing errors in those responses remains open.
+These are constructed records and conditional results.
+
+\heading{References}
+EUREKA P094 and R146, fccf67e, paired shell and sparse controls.
+R151 proof and exact certificate, b4c9754. J. Garloff,
+A. Schabert and A. P. Smith, \emph{Bounds on the Range of
+Multivariate Rational Functions}, PAMM 12 (2012), 649--650,
+Sec.~2, doi:10.1002/pamm.201210313.
+\finalpage
+\end{document}
