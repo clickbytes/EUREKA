@@ -1,0 +1,17 @@
+commits 33 first to last seconds 2586
+last new package to final log seconds 510
+coordination and tools 11 209981
+experiment code 14 64602
+experiment records 52 158083
+paper sources and registries 33 99606
+previous paper correction 3 296835
+renders 33 5922068
+all changed files and final bytes 146 6751175
+new rows by status {'DERIVED': 29, 'COUNTEREXAMPLE': 6, 'CONDITIONAL': 15, 'BOUND': 4, 'EQUIVALENT': 1}
+new rows per 45-minute budget 55
+P074/F05 nodes 58 formulas 32 check labels 11 papers 10
+P073/F04 nodes 68 formulas 33 check labels 19 papers 16
+P070/F04 nodes 32 formulas 17 check labels 12 papers 10
+P072/F03 nodes 56 formulas 29 check labels 16 papers 13
+P065/F01 nodes 16 formulas 7 check labels 4 papers 4
+P074/F05 P073/F04 P070/F04 P072/F03 P065/F01 nodes 170 formulas 87 check labels 37 papers 33

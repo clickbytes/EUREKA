@@ -1,0 +1,12 @@
+formula_count 304 papers 60 mapped ['P001/F02', 'P001/D01', 'P001/F03', 'P022/F03'] batch_root P001/F02
+P074/F05 formulas_in_closure 32 mapped_in_closure []
+P073/F04 formulas_in_closure 33 mapped_in_closure ['P001/D01', 'P001/F02', 'P022/F03']
+P070/F04 formulas_in_closure 17 mapped_in_closure ['P001/D01', 'P022/F03']
+P072/F03 formulas_in_closure 29 mapped_in_closure ['P001/D01', 'P001/F02', 'P022/F03']
+P065/F01 formulas_in_closure 7 mapped_in_closure []
+current_top_five_direct_mappings []
+R111-R121 records 55
+all_cross_paper_formula_edges 235
+five_controls {"trials": [[1.3398614969919436, 0.4876331110135652], [1.3726914100116119, 0.47148667805595323], [1.3522197940037586, 0.4644027660251595]], "medians": [1.3522197940037586, 0.47148667805595323], "ratio": 2.867991519037756}
+six_comparisons {"trials": [[2.1026596419978887, 0.5190278109512292], [2.1237389259622432, 0.5590551920467988], [2.0946929099736735, 0.5576144569786265]], "medians": [2.1026596419978887, 0.5576144569786265], "ratio": 3.7708126388812118}
+eleven_checks {"trials": [[2.7937143740127794, 1.1204250170267187], [3.163829764991533, 2.274782416992821], [2.6336566699901596, 1.0330912109930068]], "medians": [2.7937143740127794, 1.1204250170267187], "ratio": 2.493441623988799}
