@@ -78,4 +78,11 @@ R97 produced [P050 · Moving absorbers and directional recovery](papers/P050/pap
 R98 produced [P051 · Spectral correlation, selective force and recoil](papers/P051/paper.pdf), connecting MATTER's spectral reduction test to R01 energy-momentum accounting.
 R99 produced [P052 · Energy-transfer histories and phase records](papers/P052/paper.pdf), connecting P051 to R01/P001 and P033.
 R100 produced [P053 · Recoil histories and proper-time phase bounds](papers/P053/paper.pdf), connecting P052/P017/P044 and STO E3/E6.
-R101 is a [proposed five-target graph](experiments/R101/PLAN.md) extending recoil history reachability and operational phase inference. Unexecuted.
+R101 executed under its [frozen amendment](experiments/R101/AMENDMENT.md), producing P057.
+
+R102 produced [P054 · Finite angular scan stability](papers/P054/paper.pdf).
+R103 produced [P055 · Proper-time moment boundary and stability](papers/P055/paper.pdf).
+R104 produced [P056 · Finite noisy Legendre reconstruction](papers/P056/paper.pdf).
+R101 produced [P057 · Emission reachability and clock inference](papers/P057/paper.pdf).
+R105 produced [P058 · Smooth angular sensor allocation](papers/P058/paper.pdf).
+R106 produced [P059 · Angular transport stability](papers/P059/paper.pdf).
