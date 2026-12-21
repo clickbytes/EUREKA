@@ -19,6 +19,9 @@ Experiment IDs track runs. Paper IDs track manuscripts. One paper can combine ma
 | P013 | Electromagnetism and inertia | Account for field, stress and binding contributions. |
 | P014 | Minimal assumptions of relativity | Publish tested premise subsets and surviving counterexamples. |
 | P015 | Common mathematical foundation | Compare shared and separate descriptions on held-out families. |
+| P016 | On the Incompleteness of Reduced Physical Descriptions | R60, reconstruction on measurement fibres and stability. |
+| P017 | On the Reciprocal Representation of Velocity and Proper Time | R61, sharp bounds and missing moments. |
+| P018 | On Information Loss in the Derivation of Physical Laws | R62, historical comparisons and R63, pressure transfer. |
 
 ## Experiment tracks
 

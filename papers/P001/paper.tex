@@ -9,7 +9,7 @@
 \newcommand{\banner}[1]{{\sffamily\bfseries\color{sea}EUREKA \quad / \quad P001 \hfill #1}\par\hrule}
 \begin{document}
 \color{ink}
-\banner{WORKING PAPER \quad 01}
+\banner{WORKING PAPER / REV 2 \quad 01}
 {\LARGE Mass, energy and motion}\par
 {\large Which assumptions select the relativistic energy law?}
 \heading{01 \quad The question}
@@ -46,6 +46,10 @@ Expand the root using the binomial series. For the logarithm substitute $x=\cosh
 \[
  f_L-f_R=\frac{z^4}{24}-\frac{29z^6}{720}+O(z^8).
 \]
+Alternatively integrate $f'_R=z-z^3/2+3z^5/8+O(z^7)$ and
+$f'_L=z-z^3/3+2z^5/15+O(z^7)$ from zero and add one.
+The first follows by binomial expansion, the second by dividing the
+series for $\sinh z$ by that for $\cosh z$. Both recover the same coefficients.
 At $z=2$ the exact functions give $2.325003$ and $2.236068$ respectively. This is a calculation with exact functions, outside the local comparison used above.
 \heading{06 \quad An additional assumption that selects the root}
 Follow the SEED control [2]. Hold $p$ fixed and assume the same $f$ for every $U$. Then $g=\partial_U H=f-zf'$. Postulate $(f')^2+g^2=1$. Differentiating gives $2f''(f'-zg)=0$. With $f''>0$ everywhere this implies
@@ -55,11 +59,13 @@ Follow the SEED control [2]. Hold $p$ fixed and assume the same $f$ for every $U
 \]
 Since $f(0)=1$, $C=0$. This recovers $f_R$ and $\eta=1$. The norm is an extra premise. Interpreting $g$ as a clock rate would require an internal coupling model.
 \heading{07 \quad Evidence and open question}
-Einstein's opposite pulses [1] compare a change in energy with a change in inertia. Neutron capture [3] tests energy differences including recoil. Neither supplies an absolute offset for an arbitrary Hamiltonian. Which independent transformation assumptions force the norm above? This remains open in this study.
+Einstein's opposite pulses [1] compare a change in energy with a change in inertia. See [3] for experimental context only. Neither supplies an absolute offset for an arbitrary Hamiltonian. Which independent transformation assumptions force the norm above? This remains open in this study.
 \heading{References}
 {\small [1] A. Einstein, Annalen der Physik 18 (1905), 639--641.\\
 {[2]} clickbytes/SEED, docs/dispersion-control.md, revision 04680c8c23ed.\\
 {[3]} S. Rainville et al., Nature 438 (2005), 1096--1097. DOI 10.1038/4381096a.}
+\newpage
+\input{transfer.tex}
 \newpage
 \input{final-equations.tex}
 \end{document}
