@@ -88,3 +88,19 @@ R105 produced [P058 · Smooth angular sensor allocation](papers/P058/paper.pdf).
 R106 produced [P059 · Angular transport stability](papers/P059/paper.pdf).
 
 R107–R110 produced [P060](papers/P060/paper.pdf), [P061](papers/P061/paper.pdf), [P062](papers/P062/paper.pdf) and [P063](papers/P063/paper.pdf). See [session results and next graph](FINDINGS/session-03.md).
+
+## Session four · order, calibration and endpoint information
+
+- [R111](experiments/R111/RUN-001.md) produced [P064 · Emission order, partial records and greedy failure](papers/P064/paper.pdf).
+- [R112](experiments/R112/RUN-001.md) produced [P065 · Directional spectral inversion](papers/P065/paper.pdf).
+- [R113](experiments/R113/RUN-001.md) produced [P066 · Spatial closure and radiation visibility](papers/P066/paper.pdf).
+- [R114](experiments/R114/RUN-001.md) produced [P067 · Calibrating a clock share](papers/P067/paper.pdf).
+- [R115](experiments/R115/RUN-001.md) produced [P068 · Interior clocks and pressure](papers/P068/paper.pdf).
+- [R116](experiments/R116/RUN-001.md) produced [P069 · Sharp reconstruction moduli](papers/P069/paper.pdf).
+- [R117](experiments/R117/RUN-001.md) produced [P070 · Transfers that distinguish equal motion](papers/P070/paper.pdf).
+- [R118](experiments/R118/RUN-001.md) produced [P071 · Root and tangent alternatives](papers/P071/paper.pdf).
+- [R119](experiments/R119/RUN-001.md) produced [P072 · Finite and noisy clock samples](papers/P072/paper.pdf).
+- [R120](experiments/R120/RUN-001.md) produced [P073 · Closed orders and phase discrimination](papers/P073/paper.pdf).
+- [R121](experiments/R121/RUN-001.md) produced [P074 · Speed caps and mean Lorentz budgets](papers/P074/paper.pdf).
+
+[Session synthesis](FINDINGS/session-04.md) · [Next five and reserves](docs/NEXT-FIVE.md). The new questions await frozen protocols.

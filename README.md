@@ -16,7 +16,9 @@ EUREKA compares physical models one assumption at a time. Every paper ends with 
 
 ## Current research and next graph
 
-[Latest findings](FINDINGS/session-03.md) · [Photon ordering](experiments/R111/PLAN.md) · [Spectral channels](experiments/R112/PLAN.md)
+[Latest findings](FINDINGS/session-04.md) · [Two paths, one arrival](FINDINGS/fixed-slot-closure.md) · [Sharp scan error rates](papers/P074/paper.pdf) · [Next five](docs/NEXT-FIVE.md)
+
+Two targets can emit the same three photon momenta at the same times and reach the same event with the same final momentum. The order can still change their accumulated action. [The worked example](FINDINGS/fixed-slot-closure.md) shows exactly which extra bit separates the two histories.
 
 ## First working paper
 
@@ -54,7 +56,7 @@ git submodule update --init -- related/mass-confusion
 python tools/check.py --pins
 ~~~
 
-On Windows use PowerShell activation via `.\.venv\Scripts\Activate.ps1`. R76 reads the pinned mass-confusion scale table. The other gitlink checks read Git metadata. R105 and R110 use NumPy. See the [third session record](FINDINGS/session-03.md) for individual runs and the tested environment. To regenerate the trip plot install Matplotlib 3.11.2 under Python 3.12 and run `python experiments/R61/plot.py`. Run `python experiments/R64/check.py` for negative registry controls. To rebuild all papers and final sheets run `sh tools/render.sh` with Tectonic and Poppler on PATH. The first TeX run may fetch packages.
+On Windows use PowerShell activation via `.\.venv\Scripts\Activate.ps1`. R76 reads the pinned mass-confusion scale table. The other gitlink checks read Git metadata. R105 and R110 use NumPy. See the [fourth session audit](FINDINGS/session-04.md) for the latest integrated run. See the [third session record](FINDINGS/session-03.md) for individual runs and the tested environment. To regenerate the trip plot install Matplotlib 3.11.2 under Python 3.12 and run `python experiments/R61/plot.py`. Run `python experiments/R64/check.py` for negative registry controls. To rebuild all papers and final sheets run `sh tools/render.sh` with Tectonic and Poppler on PATH. The first TeX run may fetch packages.
 
 ## How a result travels
 
@@ -79,3 +81,4 @@ flowchart TD
 
 - [21 December 2026 second coordinated session](RESEARCH-SESSION-2026-12-21-02.md) — R85–R100, cross-project formula transformations, checked bounds and next graph.
 - [21 December 2026 third coordinated session](FINDINGS/session-03.md) — R101–R110, detector stability, emission order and clock measurements.
+- [21 December 2026 fourth coordinated session](FINDINGS/session-04.md) — R111–R121, closed emission histories, calibration, energy transfer and sharp error rates.
