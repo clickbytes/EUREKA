@@ -822,6 +822,53 @@ graph TD
     P070_F01 --> P080_F05
     P001_F09 --> P080_F05
     P001_D01 --> P080_F05
+    P081_A01 --> P081_F01
+    P081_A02 --> P081_F01
+    P081_A01 --> P081_F02
+    P081_A03 --> P081_F02
+    P081_A04 --> P081_F03
+    P001_F08 --> P081_F03
+    P001_F09 --> P081_F03
+    P018_F03 --> P081_F03
+    P081_A01 --> P081_F04
+    P081_A05 --> P081_F04
+    P081_F01 --> P081_F05
+    P081_F02 --> P081_F05
+    P081_F03 --> P081_F05
+    P081_F04 --> P081_F05
+    P082_A01 --> P082_F01
+    P082_A02 --> P082_F01
+    P082_A03 --> P082_F02
+    P082_F01 --> P082_F02
+    P082_A04 --> P082_F03
+    P082_F01 --> P082_F03
+    P082_A02 --> P082_F04
+    P082_A03 --> P082_F04
+    P082_F02 --> P082_F04
+    P082_F01 --> P082_F05
+    P001_D01 --> P082_F05
+    P022_F03 --> P082_F05
+    P067_F01 --> P082_F05
+    P083_A01 --> P083_F01
+    P083_A02 --> P083_F01
+    P083_A03 --> P083_F01
+    P022_F04 --> P083_F01
+    P016_F01 --> P083_F01
+    P083_A01 --> P083_F02
+    P083_A03 --> P083_F02
+    P083_F01 --> P083_F02
+    P067_F05 --> P083_F02
+    P083_A04 --> P083_F03
+    P083_F01 --> P083_F03
+    P083_F02 --> P083_F03
+    P083_A02 --> P083_F04
+    P083_A03 --> P083_F04
+    P083_F01 --> P083_F04
+    P022_F04 --> P083_F04
+    P083_A04 --> P083_F05
+    P083_F02 --> P083_F05
+    P083_F03 --> P083_F05
+    P016_F01 --> P083_F05
     P084_A01 --> P084_F01
     P084_A02 --> P084_F01
     P070_F01 --> P084_F01
@@ -1788,6 +1835,53 @@ graph TD
 | F03 | Composite reactions | COUNTEREXAMPLE | SBz=0. For M=(5,4,3,6) J, d=t(1,1,1,2) survives count changes. | Rows (1,-1,0,0), (0,1,1,-1), (0,2,0,-1). t>-3 J | R127 |
 | F04 | Anchor criterion | DERIVED | ellᵀU fixed iff ell in row([D;S;A]). Minimum coordinate anchors k-rank(SB). | Exact, positive and feasible. Equality to M also requires y=AM. | R127 |
 | F05 | Alternative premises | CONDITIONAL | H=d+sqrt(M²+(pc)²) and H=gamma U at v!=0 imply d=0. Separately U/(mc²)=f''(0). | Second formula for H=Uf(pc/U), f(0)=1, positive curvature. | R127 |
+
+## [P081](../papers/P081/paper.pdf) · revision 1
+
+- **A01** Use coherent SI units and positive branches. The energy-conversion speed s and light speed c are distinct symbols until a stated model identifies them; no equality follows from naming.
+- **A02** For a complete rest system U=m_s*s^2 with U>0 and m_s>0 independently measured in compatible units. The conversion mass m_s is not silently identified with a gravitational mass.
+- **A03** A positive massless branch in one inertial frame obeys E=p*c, with independently measured E>0 and p>0. Source PHY.SR.PHOTON.001 in formulas/registry.json.
+- **A04** P001/F08-F09 emission relations are conditional on their stated balances and symmetric emission. P018/F03 uses an equilibrated receiver, retained gain Q>0, and distinct fixed-momentum and fixed-velocity protocols; its fixed-velocity inversion also needs an independent v>0 and Gamma>1.
+- **A05** The radius route assumes the uncharged, nonrotating Schwarzschild convention with asymptotic gravitational mass M_g>0. G, M_g, and r_s must be independent inputs for a unique c_gr. Source PHY.GR.RADIUS.001 in formulas/registry.json.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Rest conversion scale | DERIVED | s=sqrt(U/m_s); if the same-system P001/F09 normalization U=m_s*c^2 is imposed, then s=c by that premise | U>0, m_s>0, complete rest system, independent U and m_s | R128 |
+| F02 | Positive massless propagation route | CONDITIONAL | c_ph=E/p | E>0, p>0; zero invariant mass; same inertial frame; independent E and p | R128 |
+| F03 | Conditional transfer routes | CONDITIONAL | c_em=sqrt(L/Delta_m); Gamma=Delta_E_v/Q; c_rx=v*Gamma/sqrt(Gamma^2-1) | L,Delta_m,Q,v>0; P001 emission premises; P018 fixed-v receiver; Gamma>1; v independent of c | R128 |
+| F04 | Schwarzschild radius route | CONDITIONAL | c_gr=sqrt(2*G*M_g/r_s); c->a*c, G->a^2*G preserves r_s when M_g is fixed | G>0, M_g>0, r_s>0; uncharged nonrotating Schwarzschild model; all three inputs independent for unique c_gr | R128 |
+| F05 | Dimensionless agreement and missing-input obstruction | DERIVED | rho=c_ph/s=(E/p)*sqrt(m_s/U); rho^2=m_s*E^2/(p^2*U); rho=1 iff m_s*E^2=p^2*U | U,m_s,E,p>0 in fixed coherent units; independent routes; common multiplicative speed-unit scale cancels | R128 |
+
+## [P082](../papers/P082/paper.pdf) · revision 1
+
+- **A01** One lab, calibrated z=pc/U>=0 and conditional positive family D_k(z)=1/sqrt(1+k^2 z^2), k>0.
+- **A02** Each instrument has stable additive offset A_i and positive stable slope S_i during its setting sequence.
+- **A03** Exact readings at three distinct calibrated settings; the primary design includes rest z0=0<z1<z2.
+- **A04** A possible unknown common scale z=lambda*z_hat or a controlled-speed relation beta=k*z*D_k is treated as a separate observation model.
+- **A05** Repeated and reversed settings may diagnose drift; arbitrary time-varying offsets or zero instrument gain are outside the stable positive-gain identification result.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Affine instrument response | CONDITIONAL | Y_ij=A_i+S_i D_k(z_j), D_k=(1+k^2 z^2)^(-1/2), S_i>0 | One lab; stable instrument offset and gain across the selected settings; k>0. | R129 |
+| F02 | Three-setting scale invariant | DERIVED | Q=(Y_0-Y_1)/(Y_0-Y_2)=(1-D_k(z_1))/(1-D_k(z_2)); (z_1/z_2)^2<Q<1 and Q is strictly increasing in k | 0=z_0<z_1<z_2, exact responses and stable positive gain. | R129 |
+| F03 | Scale and velocity aliases | COUNTEREXAMPLE | D_k(lambda*z_hat)=D_(k*lambda)(z_hat); at beta=k*z*D_k, D_k=sqrt(1-beta^2) | Common unknown lambda>0 or controlled beta without calibrated momentum. | R129 |
+| F04 | Missing-rest and sequence controls | DERIVED | Three distinct nonzero z settings retain the monotone loss ratio; two moving readings admit every k by re-solving A,S. Repeats and reversal check drift; symmetric pairs cancel linear additive drift. | Three nonzero settings for identification; S>0. Arbitrary per-reading drift is unrestricted and non-identifying. | R129 |
+| F05 | B05 affine-root confounding | DERIVED | A+S[b+(1-b)D_1]=(A+Sb)+S(1-b)D_1; unknown affine instrument calibration absorbs b, unlike the conditional P022 D_k shape parameter. | B05 root-plus-share with unknown A,S; 0<=b<1 and stable instrument; b=1 is constant response. | R129 |
+
+## [P083](../papers/P083/paper.pdf) · revision 1
+
+- **A01** P022/F04 conditional integrated-share model C_ij=b_i T_j+(1-b_i) tau_j with stable shares
+- **A02** Complete finite network in one lab; readings and times in seconds; T_j>=tau_j>0
+- **A03** Exact compatible readings and shares 0<=b_i<=1; no noise or missing cells
+- **A04** Any calibrated share or trip-time anchor is independent, in the same lab, and has stated uncertainty zero in this exact model
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Differenced feasibility and share geometry | DERIVED | X_ij=C_ij-C_1j=(b_i-b_1)D_j, D_j=T_j-tau_j>=0; rank(X)<=1 and nonzero columns share a nonnegative ray iff the complete positive record is feasible | Complete positive C; stable 0<=b_i<=1; one inertial lab; D_j>=0 | R130 |
+| F02 | Admissible affine gauge | CONDITIONAL | b'_i=alpha*b_i+beta; D'_j=D_j/alpha; tau'_j=tau_j-beta*D_j/alpha; T'_j=tau_j+(1-beta)*D_j/alpha | alpha>0; every transformed share in [0,1]; transformed tau_j>0 and D'_j>=0 | R130 |
+| F03 | Two calibrated share reconstruction | DERIVED | For normalized positions u_r!=u_s, alpha=(b_s*-b_r*)/(u_s-u_r), beta=b_r*-alpha*u_r; D_j and tau_j follow from the observed differences and anchored share | Nonzero rank-one differences; two distinct normalized positions; alpha>0 and all endpoint constraints hold | R130 |
+| F04 | Degenerate and infeasible branches | COUNTEREXAMPLE | D_j=0 for every trip hides all shares; rank-two differences or rank-one differences with changing sign across columns are infeasible | Complete finite exact network with nonnegative trip gaps | R130 |
+| F05 | Minimal independent anchors | DERIVED | One calibrated share leaves one affine gauge degree generically; two distinct calibrated shares, or one complete calibrated trip pair with D_j>0, fix alpha and beta | Feasible nonzero-gap network; anchors compatible with 0<=b_i<=1 and T_j>=tau_j>0 | R130 |
 
 ## [P084](../papers/P084/paper.pdf) · revision 1
 

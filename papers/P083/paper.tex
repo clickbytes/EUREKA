@@ -1,0 +1,103 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P083 / REV 1}
+\input{../style.tex}
+\begin{document}
+\setlength{\emergencystretch}{2em}
+\banner{WORKING PAPER}
+\titleline{What a network of integrated process clocks identifies}
+\heading{01 \quad The question}
+P022/F04 gives a conditional relation between process rates integrated
+over a trip. If several process clocks are read on several trips in one
+lab, can the network determine their stable shares and both trip times
+without an external time?
+
+For clock $i$ and trip $j$, let $C_{ij}$ be its integrated reading,
+$T_j$ the lab duration, $\tau_j$ the proper-time duration and $b_i$ a
+stable share. Assume
+\[
+C_{ij}=b_iT_j+(1-b_i)\tau_j,\qquad
+0\le b_i\le1,\quad T_j\ge\tau_j>0.
+\]
+The readings and times are in seconds. Trips are complete and share one
+lab. No absolute lab or proper time is supplied. This is the P022/F04
+model, not a general law for physical clocks.
+
+\heading{02 \quad Remove the trip-time offset}
+Set $D_j=T_j-\tau_j$. Then $C_{ij}=\tau_j+b_iD_j$. Subtracting a
+reference clock gives $X_{ij}=C_{ij}-C_{1j}=(b_i-b_1)D_j$. Thus the
+differenced matrix has rank at most one, and its nonzero trip columns
+must point along one nonnegative ray. Rank alone misses the direction
+constraint: two positive records with a clock difference $(1,-1)$ have
+rank one but require the sign of a stable share difference to reverse
+between trips.
+
+For a complete positive record these conditions are also sufficient.
+Factor $X_{ij}=u_i v_j$ with $v_j\ge0$, append $u_1=0$, and normalize
+the row scores between their minimum and maximum. The minimum-score row
+is the common smallest reading on every trip; use it for $\tau_j$ and
+scale $v_j$ for $D_j$. This gives positive $\tau_j$, nonnegative
+$D_j$, and reproduces all entries. The normalized share positions are
+identified whenever $X$ is nonzero.
+
+\newpage
+\banner{WORKING PAPER}
+\titleline{The affine freedom and what anchors remove}
+\heading{03 \quad Same network, different shares}
+The data retain a two-parameter affine freedom. Transform the shares by
+$b_i'=\alpha b_i+\beta$, scale each gap by $D_j'=D_j/\alpha$, and
+shift $\tau_j$ by $-\beta D_j/\alpha$. Then every $C_{ij}$ is unchanged.
+Only transformations with $\alpha>0$, bounded shares and positive
+transformed times are admissible. A calibrated share imposes one
+constraint and generically leaves one degree of freedom.
+
+Take three shares $(1/4,1/2,3/4)$ and two trip pairs $(10,8)$ and
+$(14,10)$ seconds. Their readings are
+$(17/2,11)$, $(9,12)$ and $(19/2,13)$. The nonidentity transform
+$(\alpha,\beta)=(1/2,1/4)$ gives shares $(3/8,1/2,5/8)$ and trip pairs
+$(11,7)$ and $(16,8)$ with exactly the same readings. The middle share
+stays fixed. This is a finite exact obstruction to identifying absolute
+shares from one calibrated share.
+
+Two distinct calibrated shares determine $\alpha$ and $\beta$, if their
+ordering agrees with the observed share geometry and all endpoint
+constraints pass. A fully calibrated $(T_j,\tau_j)$ on one positive-gap
+trip also fixes both gauge parameters. A single time endpoint leaves one
+degree of freedom in general; a zero-gap trip cannot calibrate share
+scale.
+
+\heading{04 \quad Equal rows and impossible data}
+If every $T_j=\tau_j$, every row is the same and all shares are hidden.
+If any gap is positive, equal rows instead imply equal shares. Repeating
+the same positive gap adds no independent trip contrast but does not
+erase the share ordering. Row and trip permutations preserve feasibility
+when labels are permuted with the data.
+
+Positive rank-two differences are impossible. A rank-one matrix whose
+columns reverse direction is also impossible because $D_j\ge0$. Missing
+cells are outside this complete-network model. Endpoint constraints are
+separate from rank: an otherwise correct affine map can still be
+rejected if it gives a share outside $[0,1]$ or a nonpositive $\tau_j$.
+
+\heading{05 \quad Context and limits}
+P016/F01 frames identifiability as constancy on observation fibres; the
+network fixes normalized share geometry but not the absolute affine
+coordinates without anchors. P067/F05 is an affine-gauge comparison for
+a distinct response model, not a premise that proves this result.
+P019/F03 concerns one bounded-acceleration trip and supplies no network
+anchor. P071/F03 remains conditional on its own root-selection premise.
+
+The pinned time-matters D1-068 result concerns a first-order rate matrix
+for a specified walk; it is not the integrated network model here. The
+pinned SIRA context distinguishes a matter-inferred static rate from a
+directly calibrated clock rate and has separate equilibrium and
+equivalence assumptions. No physical clock network, detector, fit,
+external time, simulation or novelty claim is made. The R130 plan and
+exact rational controls record the scope and limits.
+
+\heading{References and audit}
+P019/F03--F04, P022/F04, P016/F01, P067/F05 and P071/F03 are development
+inputs. P022/F04 carries its continuum integration premise.
+The context comes from SIRA c3aba9c3 and time-matters 4ba43553. R130 contains the derivation
+and exact controls.
+\finalpage
+\end{document}

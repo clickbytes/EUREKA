@@ -1,0 +1,112 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P081 / REV 1}
+\input{../style.tex}
+\begin{document}
+\setlength{\emergencystretch}{2em}
+\banner{WORKING PAPER}
+\titleline{Which speed calibrations are genuinely independent?}
+\heading{01 \quad Two calibration scales}
+Suppose a complete resting system has an independently measured energy
+$U>0$ and conversion mass $m_s>0$. Define a positive conversion scale
+$s$ by $U=m_s s^2$. A separate speed $c$ may enter propagation or a
+gravity model. Different symbols do not establish different physical
+speeds, and matching numerical values do not establish independent
+calibrations. We ask which positive measurements identify each scale.
+
+All quantities use coherent SI units. The conversion mass $m_s$ is not
+silently identified with an asymptotic gravitational mass $M_g$. No
+shared energy zero, fixed $G$, common mass, or clock calibration is
+assumed unless stated. From independent $U,m_s$ we obtain
+$s=\sqrt{U/m_s}$. If one first imposes the same-system normalization
+$U=m_s c^2$, then $s=c$ follows from the premise. That is not an
+independent comparison of $s$ with $c$. P001/F09 states its $U=Mc^2$
+relation conditionally for the same complete system and symmetric
+emission; it is retained as a premise with a boundary, not a free
+calibration.
+
+\heading{02 \quad Propagation and transfer routes}
+For a positive massless branch in one inertial frame, independently
+measured energy $E>0$ and momentum $p>0$ give $c_{\rm ph}=E/p$. Either
+input alone leaves a positive continuum: fixing $E$ and choosing any
+$c_*>0$ with $p=E/c_*$ gives the same energy reading. The massless
+model and independent momentum calibration are therefore part of this
+route.
+
+P001/F08--F09 give $\Delta m=L/c^2$ under their emission balances.
+If emitted rest energy $L$ and rest-mass decrement $\Delta m$ are
+separately measured, $c_{\rm em}=\sqrt{L/\Delta m}$. If the decrement
+was itself computed from $L/c^2$, this route simply reuses the target
+value. The symmetric-emission and whole-system conditions remain
+necessary.
+
+P018/F03 separates a fixed-momentum receiver from a fixed-velocity
+receiver:
+\[
+ \Delta E_p=\frac{Q(2U+Q)}{\sqrt{E^2+Q(2U+Q)}+E},\qquad
+ \Delta E_v=\gamma Q.
+\]
+For the stipulated SR model, $Q>0$, independent coordinate speed
+$v>0$, and $\Gamma=\Delta E_v/Q>1$ give
+$c_{\rm rx}=v\Gamma/\sqrt{\Gamma^2-1}$. The energy ratio cancels a
+common energy-unit scale, but not uncertainty in the separate
+readings. At rest $\Gamma=1$ for every $c$, so the receiver does not
+identify $c$. The fixed-momentum increment is not the fixed-velocity
+formula and needs its own independent inputs.
+
+\newpage
+\banner{WORKING PAPER}
+\titleline{Independent inputs and scale ambiguity}
+\heading{03 \quad Radius, mass, and $G$}
+Under the uncharged, nonrotating Schwarzschild convention with
+asymptotic mass $M_g>0$, $r_s=2GM_g/c^2$ yields
+$c_{\rm gr}=\sqrt{2GM_g/r_s}$ only if all three inputs are independently
+known. With $M_g,r_s$ fixed and $G$ unknown, the positive transformation
+\[
+ c\mapsto ac,\qquad G\mapsto a^2G,\qquad a>0
+\]
+leaves $r_s$ unchanged. If both $G$ and $M_g$ are unknown, the radius
+alone fixes only $GM_g/c^2$. The radius route therefore cannot supply
+an independent light-speed measurement while silently importing a
+fixed gravitational constant or a mass inferred through the same
+speed.
+
+\heading{04 \quad What an agreement test retains}
+When $U,m_s,E,p$ are independently known in compatible units, compare
+the rest and photon routes through
+\[
+ \rho=\frac{c_{\rm ph}}s=\frac Ep\sqrt{\frac{m_s}U},\qquad
+ \rho^2=\frac{m_sE^2}{p^2U}.
+\]
+All inputs are positive, so $\rho=1$ exactly when
+$m_sE^2=p^2U$. A common unknown multiplicative speed-unit scale
+applied to both reconstructed speeds cancels from $\rho$. Separate
+energy, momentum, or mass calibration errors do not. This is a
+dimensionless comparison of the declared routes, not evidence that a
+single calibration generalizes across systems.
+
+The parameter atlas also uses Planck force, length and time. These
+quantities reuse definitions. The vacuum electromagnetic identity uses
+linked SI constants. Each candidate input requires an independent
+calibration with a compatible system boundary.
+
+\heading{Verification and scope}
+The exact checker verifies the positive reconstructions, dimensions,
+fixed-momentum rationalization, receiver inverse, and two positive
+scaling witnesses. Inputs and sources are development controls. The
+root energy relation is postulated in SEED's dispersion note; the note
+explicitly does not determine $c$. Objectivity's Schwarzschild
+compactness inversion assumes a spherical model and surface radius.
+P001/F08 is derived under its balance assumptions; P001/F09 remains
+conditional on symmetric emission; P018/F03 distinguishes receiver
+protocols. No numerical fitting, simulation, independent empirical
+calibration, or novelty claim is made.
+
+Source records include P001/F08--F09 at \texttt{b74aa41f};
+P018/F03 at \texttt{f76f034d};
+SEED at \texttt{04680c8c};
+objectivity at \texttt{fa10bc3c}.
+The local monomial registry and parameter atlas are the frozen R128
+inputs.\par
+
+\finalpage
+\end{document}

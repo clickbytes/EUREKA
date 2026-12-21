@@ -1,0 +1,35 @@
+\titleline{Integrated process-clock networks and their anchors}
+Complete trips in one lab. $C_{ij},T_j,\tau_j$ in seconds, stable
+$0\le b_i\le1$, $T_j\ge\tau_j>0$, $D_j=T_j-\tau_j$.
+\heading{F01 \quad Differenced feasibility}
+\[
+X_{ij}=C_{ij}-C_{1j}=(b_i-b_1)D_j.
+\]
+The complete positive record is feasible iff $\operatorname{rank}X\le1$
+and the nonzero columns of $X$ lie on one nonnegative ray.
+\heading{F02 \quad Affine gauge}
+For $\alpha>0$,
+\[
+b'_i=\alpha b_i+\beta,\quad D'_j=D_j/\alpha,\quad
+\tau'_j=\tau_j-\beta D_j/\alpha,\quad
+T'_j=\tau_j+(1-\beta)D_j/\alpha.
+\]
+The record is unchanged when transformed shares and times satisfy their
+endpoint domains.
+\heading{F03 \quad Two share anchors}
+For normalized share positions $u_r\ne u_s$ and calibrated shares
+$b_r^*,b_s^*$,
+\[
+\alpha=\frac{b_s^*-b_r^*}{u_s-u_r},\quad
+\beta=b_r^*-\alpha u_r.
+\]
+Then $D_j,\tau_j,T_j$ follow from the record; require $\alpha>0$ and
+all share and time bounds.
+\heading{F04 \quad Degenerate and impossible records}
+If all $D_j=0$, all rows agree and shares are unobservable. Rank-two
+differences or a rank-one sign reversal across trips violate the model.
+\heading{F05 \quad Minimal anchor types}
+One calibrated share leaves one affine freedom generically. Two distinct
+share anchors, or one fully calibrated $(T_j,\tau_j)$ pair with $D_j>0$,
+fix both gauge parameters. Endpoint constraints can reject an anchor.
+All statements are conditional on P022/F04's integrated-share model.
