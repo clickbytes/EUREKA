@@ -1,0 +1,3 @@
+# R120 design lock
+
+21 December 2026. Refinement of 61417d0 after the fixed-slot family (36ebcab) and independent rotation control (3b938ca). The two orders at x=1/10 with gap 18/5 are development inputs. Gains multiply a dimensionless known action template. Test menu {1,1+5π/18,1+5π/9}, equal and unequal calibrated visibilities across settings, one common unknown angular offset, identical visibilities across candidates. Compare unit and zero visibility, equal and unequal positive disk radii, closed-set threshold, equal-error worst-case and independent numerical arc intersection. Do not equate phase gain with a known physical knob. Include a distinction between coherent reference interrogation and irreversible which-order recording. Same execution criteria as PLAN.md.
