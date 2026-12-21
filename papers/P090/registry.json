@@ -1,0 +1,69 @@
+{
+  "paper": "P090",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Positive ordered emission wavelengths from one event. Observed y=a+gZ lambda in the same length units. Gain g and stretch Z positive.",
+    "A02": "Optional common dimensionless template scale u with known laboratory wavelengths L.",
+    "A03": "Separate known emission value u_e>0, elapsed time Delta>=0 in seconds and cap K>=0 per second."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Doublet",
+      "status": "DERIVED",
+      "parents": [
+        "A01"
+      ],
+      "expression": "q=(lambda2-lambda1)/(lambda2+lambda1+2a/(gZ))",
+      "domain": "Distinct pair, positive observed wavelengths",
+      "check": "R137"
+    },
+    {
+      "id": "F02",
+      "model": "Affine ambiguity",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F01",
+        "P016/F01"
+      ],
+      "expression": "(4,6) fits (2,3) and (1,3) with different intrinsic spacing",
+      "domain": "Unknown intercept and positive slope",
+      "check": "R137"
+    },
+    {
+      "id": "F03",
+      "model": "Third line",
+      "status": "DERIVED",
+      "parents": [
+        "F02"
+      ],
+      "expression": "I_j=(y_j-y_1)/(y_2-y_1) equals the emission ratio iff the same map fits every j>=3",
+      "domain": "Ordered distinct references",
+      "check": "R137"
+    },
+    {
+      "id": "F04",
+      "model": "Common stretch",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F03",
+        "A02"
+      ],
+      "expression": "y_i=a+gZu L_i invariant under (Z,u)->(tZ,u/t)",
+      "domain": "t>0, no independent scale",
+      "check": "R137"
+    },
+    {
+      "id": "F05",
+      "model": "Present state",
+      "status": "BOUND",
+      "parents": [
+        "A03"
+      ],
+      "expression": "u_now in [u_e-K Delta,u_e+K Delta] intersect (0,infinity)",
+      "domain": "Separate evolution coordinate, bounded derivative, every allowed value attainable",
+      "check": "R137"
+    }
+  ]
+}

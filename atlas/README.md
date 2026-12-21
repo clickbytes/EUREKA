@@ -938,6 +938,25 @@ graph TD
     P089_F02 --> P089_F04
     P089_F03 --> P089_F04
     P089_F02 --> P089_F05
+    P090_A01 --> P090_F01
+    P090_F01 --> P090_F02
+    P016_F01 --> P090_F02
+    P090_F02 --> P090_F03
+    P090_F03 --> P090_F04
+    P090_A02 --> P090_F04
+    P090_A03 --> P090_F05
+    P091_A01 --> P091_F01
+    P091_A02 --> P091_F01
+    P091_F01 --> P091_F02
+    P080_F04 --> P091_F02
+    P080_F05 --> P091_F02
+    P091_F02 --> P091_F03
+    P091_A03 --> P091_F04
+    P001_F03 --> P091_F04
+    P080_F05 --> P091_F04
+    P091_A03 --> P091_F05
+    P082_F02 --> P091_F05
+    P082_F03 --> P091_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1977,14 +1996,14 @@ graph TD
 - **A01** Flat Minkowski spacetime with signature (-,+,+,+), x^0=ct, symmetric stationary stress-energy, zero rest energy flux T^{0i}=0, and finite integrated energy and stress.
 - **A02** Uniform Lorentz boost with |beta|<1; integrated primed components use the contracted constant-time slice d^3x'=d^3x/gamma.
 - **A03** An isotropic radiation field subsystem has rest-frame integrated stress Sigma=(E0/3)I; its confining boundary is excluded.
-- **A04** A static electric-field subsystem is oriented at 45 degrees in the x-y plane; integrated energy W>0 and Maxwell stress convention yields Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]. The boundary/source material is excluded.
+- **A04** An idealized bounded static electric-field region has uniform orientation at 45 degrees in the x-y plane and integrated energy W>0, yielding Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]. Boundary charges, supports, and external field are excluded; this is not a globally localized source-free electrostatic solution.
 - **A05** For total-stress closure, T^{mu nu} is conserved and symmetric on a common stationary rest-frame slice, with finite first spatial moments and vanishing weighted boundary traction, or an explicitly included closed boundary.
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | Integrated stress under a uniform boost | DERIVED | E'=gamma*(E0+beta^2*n^T*Sigma*n); cP_parallel'=gamma*beta*(E0+n^T*Sigma*n); cP_perp'=beta*(Sigma*n-(n^T*Sigma*n)*n) | Unit direction n, &#124;beta&#124;<1, rest T^{0i}=0, contracted common-time slice | R133 |
 | F02 | Isotropic radiation subsystem | DERIVED | Sigma=(E0/3)I; E'=gamma*E0*(1+beta^2/3); cP'=(4/3)*gamma*beta*E0*n | Isotropic rest-frame radiation; field-only subsystem with confinement excluded | R133 |
-| F03 | Anisotropic static electric-field stress | CONDITIONAL | Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]; for n=e_x, E'=gamma*W and cP'=(gamma*beta*W,-beta*W,0) | Static 45-degree electric field sector; Maxwell T^mu_mu=0; source and support material excluded | R133 |
+| F03 | Anisotropic static electric-field stress | CONDITIONAL | Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]; for n=e_x, E'=gamma*W and cP'=(gamma*beta*W,-beta*W,0) | Idealized bounded static 45-degree electric field region; Maxwell T^mu_mu=0; boundary charges, supports, and external field excluded | R133 |
 | F04 | Directional momentum identifiability | DERIVED | Longitudinal residual=gamma*beta*n^T*Sigma*n; six unisolvent directions determine symmetric Sigma; three independent full-vector boosts determine its columns | Arbitrary symmetric 3x3 integrated stress, nonzero boost speeds; finite directional data only | R133 |
 | F05 | Vanishing integrated stress for the closed stationary total | DERIVED | d/dx^0 integral(x^j*T^{0i})d^3x + surface_flux - Sigma_total^{ji}=0; stationarity and zero weighted boundary traction imply Sigma_total=0 | Complete localized system, conservation, symmetric tensor, finite moments, common rest-frame simultaneity slice | R133 |
 
@@ -2031,3 +2050,31 @@ graph TD
 | F03 | Inverse family | COUNTEREXAMPLE | p=-sr, h=F+sr² | Any positive r,s profiles in negative portal branch | R136 |
 | F04 | Ray plus scale | DERIVED | s=e/(1+r²), e the nonzero quartic matrix eigenvalue | Negative portal, zero contact, fixed basis | R136 |
 | F05 | Local obstruction | COUNTEREXAMPLE | F=t²(1-t) touches zero locally but F(2)<0 | [-1,2], no global conclusion | R136 |
+
+## [P090](../papers/P090/paper.pdf) · revision 1
+
+- **A01** Positive ordered emission wavelengths from one event. Observed y=a+gZ lambda in the same length units. Gain g and stretch Z positive.
+- **A02** Optional common dimensionless template scale u with known laboratory wavelengths L.
+- **A03** Separate known emission value u_e>0, elapsed time Delta>=0 in seconds and cap K>=0 per second.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Doublet | DERIVED | q=(lambda2-lambda1)/(lambda2+lambda1+2a/(gZ)) | Distinct pair, positive observed wavelengths | R137 |
+| F02 | Affine ambiguity | COUNTEREXAMPLE | (4,6) fits (2,3) and (1,3) with different intrinsic spacing | Unknown intercept and positive slope | R137 |
+| F03 | Third line | DERIVED | I_j=(y_j-y_1)/(y_2-y_1) equals the emission ratio iff the same map fits every j>=3 | Ordered distinct references | R137 |
+| F04 | Common stretch | CONDITIONAL | y_i=a+gZu L_i invariant under (Z,u)->(tZ,u/t) | t>0, no independent scale | R137 |
+| F05 | Present state | BOUND | u_now in [u_e-K Delta,u_e+K Delta] intersect (0,infinity) | Separate evolution coordinate, bounded derivative, every allowed value attainable | R137 |
+
+## [P091](../papers/P091/paper.pdf) · revision 1
+
+- **A01** Finite B06 graph as exported, rule inputs and conditions conjunctive, alternative rules disjunctive.
+- **A02** Declared leaf granularity only. Exact Boolean reachability.
+- **A03** Independent mathematical checks beyond the declared routes.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Support recursion | DERIVED | Pool unions of one support per prerequisite, discard strict supersets | Finite directed acyclic hypergraph | R138 |
+| F02 | Minimal supports | DERIVED | A={r,b,i,n,a}, B={m*,s}, C={m*,v,h,q} | B06 absolute rest energy target | R138 |
+| F03 | Blocking sets | DERIVED | {x,m*} or {x,s,y}, x in A, y in {v,h,q}, total 5 pairs and 15 triples | All inclusion-minimal hitting sets | R138 |
+| F04 | Curvature counterexample | COUNTEREXAMPLE | f''(0)=1 without full norm. Log-cosh norm residual z^4/12+O(z^6) | Homogeneous H=Uf(pc/U) near rest | R138 |
+| F05 | Calibration | CONDITIONAL | D_k(tz)=D_(kt)(z). Stable gain cancellation does not calibrate momentum. | t,k>0, stable offset and gain, distinct magnitudes | R138 |

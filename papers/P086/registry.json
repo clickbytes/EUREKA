@@ -6,7 +6,7 @@
     "A01": "Flat Minkowski spacetime with signature (-,+,+,+), x^0=ct, symmetric stationary stress-energy, zero rest energy flux T^{0i}=0, and finite integrated energy and stress.",
     "A02": "Uniform Lorentz boost with |beta|<1; integrated primed components use the contracted constant-time slice d^3x'=d^3x/gamma.",
     "A03": "An isotropic radiation field subsystem has rest-frame integrated stress Sigma=(E0/3)I; its confining boundary is excluded.",
-    "A04": "A static electric-field subsystem is oriented at 45 degrees in the x-y plane; integrated energy W>0 and Maxwell stress convention yields Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]. The boundary/source material is excluded.",
+    "A04": "An idealized bounded static electric-field region has uniform orientation at 45 degrees in the x-y plane and integrated energy W>0, yielding Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]. Boundary charges, supports, and external field are excluded; this is not a globally localized source-free electrostatic solution.",
     "A05": "For total-stress closure, T^{mu nu} is conserved and symmetric on a common stationary rest-frame slice, with finite first spatial moments and vanishing weighted boundary traction, or an explicitly included closed boundary."
   },
   "equations": [
@@ -34,7 +34,7 @@
       "status": "CONDITIONAL",
       "parents": ["A04", "F01", "P036/F03"],
       "expression": "Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]; for n=e_x, E'=gamma*W and cP'=(gamma*beta*W,-beta*W,0)",
-      "domain": "Static 45-degree electric field sector; Maxwell T^mu_mu=0; source and support material excluded",
+      "domain": "Idealized bounded static 45-degree electric field region; Maxwell T^mu_mu=0; boundary charges, supports, and external field excluded",
       "check": "R133"
     },
     {

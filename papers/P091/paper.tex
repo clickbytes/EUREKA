@@ -1,0 +1,47 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P091 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Which premises can block every derivation?}
+\heading{01 \quad A question about a particular graph}
+The B06 graph encodes three routes to absolute rest energy.
+A relation needs all inputs and conditions. Different relations
+producing the same target are alternatives. What is the smallest
+set of premises whose removal blocks every route?
+
+Assign each source leaf its singleton set. At a rule form unions of
+one sufficient set for each prerequisite. Pool alternatives and
+discard strict supersets. Induction along the acyclic graph gives
+exactly its minimal supports. A discarded superset can only produce
+a superset under further unions.
+\heading{02 \quad Three supports and twenty minimal cuts}
+For the assigned rest-energy relation $U=mc^2$ the supports are
+\[
+ A=\{r,b,i,n,a\},\quad B=\{m_*,s\},\quad C=\{m_*,v,h,q\}.
+\]
+Here A uses the two rays, balances, inertial limit, network and
+zero-compatible anchors. B uses the curvature definition and positive
+shell. C uses that definition, Hamiltonian velocity, homogeneity and
+the SEED norm. The common intersection is empty. The empty set
+derives nothing.
+
+Every blocking set must meet all three supports. Since A is
+disjoint from the other two, a minimal cut takes exactly one element
+of A, then either $m_*$ alone or $s$ and one of $v,h,q$.
+Thus five pairs and fifteen triples suffice minimally.
+No single premise blocks all paths.
+\heading{03 \quad What the graph cannot establish}
+Under $H=Uf(pc/U)$ and $m=1/H''(0)$ the relation is equivalent to
+$f''(0)=1$. The global norm in C is stronger. The log-cosh control
+has the required curvature but violates the norm at fourth order.
+Adding a curvature-only route could change the cut counts.
+Likewise, a stable gain cancels from the P082 ratio, but arbitrary
+per-reading offsets absorb every shape. Removing a nuisance value
+does not remove the need for stability.
+\heading{References and checks}
+P001/F03, P080/F04--05, P082/F02--03, SEED-G 82e2617 schema,
+B06 local graph. R138 plan 5d0c55c checks all 1,024 subsets.
+No universal premise set is asserted.
+\finalpage
+\end{document}

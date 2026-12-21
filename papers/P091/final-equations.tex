@@ -1,0 +1,35 @@
+\titleline{The A01 dependency graph}
+Boolean leaves denote declared inputs, dimensionless as graph data.
+Target $U=mc^2$ uses J, kg and m/s. Scope is the B06 graph only.
+\heading{F01 \quad Support recursion}
+A leaf has its singleton support. For each rule take unions of one
+support per prerequisite. Combine alternative rules by OR, retaining
+only inclusion-minimal sets.
+\heading{F02 \quad Minimal sufficient sets}
+\[
+ \boxed{A=\{r,b,i,n,a\},\quad B=\{m_*,s\},\quad C=\{m_*,v,h,q\}.}
+\]
+A uses radiation, balance, low-speed inertia, network and absolute
+anchors. B uses inertial curvature and the positive shell. C uses
+curvature, velocity, homogeneous dispersion and response norm.
+$A\cap B\cap C=\varnothing$ supplies no sufficient route.
+\heading{F03 \quad Minimal blocking sets}
+A deletion $D$ blocks the target iff $D$ meets each support.
+For $x\in A$ and $y\in\{v,h,q\}$ the complete minimal list is
+\[
+ \boxed{\{x,m_*\}\quad(5),\qquad \{x,s,y\}\quad(15).}
+\]
+Minimum deletion count is two at this graph resolution.
+\heading{F04 \quad Weaker mathematical input}
+For $H=Uf(z)$, $z=pc/U$, $f(0)=1$, $U>0$ and $m=1/H''(0)>0$,
+\[
+ U=mc^2\iff f''(0)=1.
+\]
+The function $1+\log\cosh z$ obeys this but violates
+$(f')^2+(f-zf')^2=1$ by $z^4/12+O(z^6)$ near zero.
+\heading{F05 \quad Calibration control}
+For $Y=A_0+S D_k(z)$, $S>0$, $D_k(z)=(1+k^2z^2)^{-1/2}$,
+the ratio of two nonzero losses from rest cancels stable $A_0,S$.
+Yet $D_k(tz)=D_{kt}(z)$ for $t>0$. An unknown momentum gain
+therefore survives. An arbitrary offset at each reading defeats
+the diagnostic.

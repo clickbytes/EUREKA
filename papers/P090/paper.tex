@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P090 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Which spectral changes survive calibration?}
+\heading{01 \quad The zero of a wavelength scale}
+Take positive ordered lines emitted at one event, with assigned
+coordinates $y_i=a+gZ\lambda_i>0$ in a common length unit.
+Here $g,Z>0$ are instrument gain and propagation stretch.
+The affine response is stable across the lines. With $B=gZ$,
+the relative spacing used in ASAP I-0009 becomes
+\[
+ q_y=\frac{y_2-y_1}{y_2+y_1}=
+ \frac{\lambda_2-\lambda_1}{\lambda_2+\lambda_1+2a/B}.
+\]
+It equals the emitted spacing for a distinct pair exactly at $a=0$.
+Every ordered pair fits every other one under a positive affine map.
+For instance $(4,6)$ arises from $(2,3)$ with $(a,B)=(0,2)$ or
+$(1,3)$ with $(3,1)$. Intrinsic spacings are $1/5$ and $1/2$.
+\heading{02 \quad The first testable shape}
+For at least three lines form
+\[
+ I_j=\frac{y_j-y_1}{y_2-y_1}
+     =\frac{\lambda_j-\lambda_1}{\lambda_2-\lambda_1},\quad j\ge3.
+\]
+The map matching the first two lines has unique positive slope
+$(y_2-y_1)/(\lambda_2-\lambda_1)$ and intercept $y_1-B\lambda_1$.
+Equality of the ratios makes that map fit every remaining line.
+This proves sufficiency as well as necessity. Use distinct reference
+lines. Unrestricted line-dependent errors defeat the test.
+\heading{03 \quad A past spectrum and a present value}
+For an emitted template $\lambda_i=uL_i$, only the product $gZu$
+enters the slope. Even with known $g$, replacing $(Z,u)$ by
+$(tZ,u/t)$ leaves every line unchanged. An independent $u$ or $Z$
+is needed. Suppose the emission value $u_e>0$ and elapsed time
+$\Delta>0$ are separately fixed in a specified evolution coordinate.
+Every positive present value fits without a rate bound.
+With $|\dot u|\le K$, integration gives the interval on the next
+page. Linear interpolation attains every permitted point.
+\heading{References and audit}
+ASAP fb888a5 I-0009, DFID 77cd3e7 light-cone discussion, P016/F01,
+P082/F02. R137, plan 5d0c55c, exact controls. No spectral fit.
+\finalpage
+\end{document}
