@@ -74,3 +74,7 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-059 · [P072](../papers/P072/paper.pdf), [R119](../experiments/R119/RUN-001.md), 61417d0. Finite rate boxes need shared interior readings. All contiguous block constraints give the sharp share interval under exact momentum calibration.
 - E-060 · [P073](../papers/P073/paper.pdf), [R120](../experiments/R120/RUN-001.md), 61417d0 and 10e3eb3. A [three-emission family](fixed-slot-closure.md) reaches one terminal event on a fixed schedule with different actions. Two equal-visibility phase settings have ambiguity threshold V sin(d/4). Closure plans aa2fae7 and 60ab9c8.
 - E-061 · [P074](../papers/P074/paper.pdf), [R121](../experiments/R121/RUN-001.md), 05e58ac. The sharp scan exponent rises to two fifths under a finite upper bound on mean Lorentz factor with slack, or one under a fixed subluminal cap. At the minimum feasible budget the speed law is unique.
+
+## B03 · Engineering evidence
+
+[Formula throughput analysis](formula-throughput.md) · [Raw timings, failures and protocol](../experiments/B03/RUN-001.md). One shared process or three concurrent checks reduced the measured time for four known workloads by factors of 2.49–3.77. This measures setup and checking costs. No new physical evidence ID or scientific acceptance rate is assigned.

@@ -1,5 +1,7 @@
 # Research findings
 
+[How to speed up verified formula transformations · B03](formula-throughput.md)
+
 [Current session · E-051 through E-061](session-04.md) · [Worked example · equal arrivals, unequal actions](fixed-slot-closure.md)
 
 [Previous session · E-041 through E-050](session-03.md)

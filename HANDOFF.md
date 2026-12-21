@@ -355,3 +355,18 @@ The eight initialized labs stayed pinned. SEED 04680c8c, SEED-G 82e26171, SPECIA
 **Next action.** Check free IDs and freeze one test of P074/F05 with a common exact value of the mean Lorentz factor above the feasibility threshold. Can a modified four-atom pair preserve that value, the two speed moments and a two-fifths lower bound simultaneously? The equal-budget construction alone does not settle it. Other open questions include a realizable coherent reference, finite sensor gains and a complete source plus receiver transfer. Keep the angular-to-speed mapping conditional.
 
 Post-merge verification at 7c30741 used [a separate local clone](experiments/R120/audit/RUN-001.md#replication-from-the-merged-revision). All 70 integrated groups and the independent publication checks reproduced the archived outputs byte for byte with the same environment and eight verified pinned inputs. The follow-up commit changes documentation only. The exact mean gamma question remains the next action.
+
+## B03 · Transformation throughput analysis
+
+[Analysis, example and next graph](FINDINGS/formula-throughput.md) and [full run record](experiments/B03/RUN-001.md). Source 1f878a0, plan 413fb6a, supplement d92a589, domain correction 6cf92bf, measured results 965f355. STO 27f8d868 and time-matters 4ba43553 are pinned context. No source labs, scientific registry, rankings, production adapter or checker changed. The 70-group baseline passed in 167.366 s. Paired medians showed 2.87× for five P001 controls, 3.77× for six normalized comparisons, 2.49× for the eleven recent scripts and 3.31× for the five-step energy family. These are known computation workloads. New reviewed results per hour remain unmeasured.
+
+~~~sh
+.venv/bin/python -u tools/check.py --pins
+.venv/bin/python experiments/B03/history.py
+.venv/bin/python -u experiments/B03/benchmark.py
+.venv/bin/python -u experiments/B03/chain.py
+.venv/bin/python experiments/B01/check.py
+.venv/bin/python experiments/B02/check.py
+~~~
+
+Next engineering action is to freeze a paired review-throughput experiment with equivalent task difficulty, explicit second operands and adjudication time. The separate scientific question about P074/F05 and exact gamma remains open. The B03 test harness is a local example and does not expand the production runner.
