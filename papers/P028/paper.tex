@@ -1,0 +1,108 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P028 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Finite mass-scale transformations in the General Theory of Objectivity}
+\heading{01 \quad Exact finite inverse of S2}
+The pinned objectivity S1--S4 model assumes
+$m_i=a_i\Lambda+b_iH$, $a_i,b_i\ge0$, positive mass and scales $\Lambda,H$.
+Here $H$ is a Higgs-related mass scale, not a Hamiltonian.
+Set $x=H/\Lambda>0$ and $r=m_A/m_B$.
+Then $r=(a_A+b_Ax)/(a_B+b_Bx)$ and
+\[
+ x=\frac{a_A-ra_B}{rb_B-b_A}.
+\]
+The ratio derivative has numerator $b_Aa_B-a_Ab_B$ over
+$(a_B+b_Bx)^2$. If the determinant vanishes, the ratio is constant
+and the inverse is singular. Otherwise the exact attainable
+range is the open interval between the $x\downarrow0$ and
+$x\to\infty$ limits. A common scale change cancels from the ratio.
+The result extends S2's differential identity in its own model.
+
+\heading{02 \quad Variable-mass dynamics}
+S3 uses the rest force from a position-dependent scalar mass.
+For a prescribed static field $m(s)>0$ in a flat 1D lab, vary
+$L=-m(s)c^2\sqrt{1-v^2/c^2}$. The momentum equation is
+$d(m\gamma v)/dt=-m'c^2/\gamma$. Expanding and solving gives
+$a=-(c^2/\gamma^2)\partial_s\ln m$.
+Let $\delta(s)=\ln(H/\Lambda)$ and $f_i=b_iH/m_i$.
+Two species at the same event and speed have differential
+coordinate acceleration
+\[
+ a_A-a_B=-\frac{c^2}{\gamma^2}(f_A-f_B)\delta'.
+\]
+It reproduces S3 at rest, and shows why unmatched speeds do
+not cancel the common gradient. The static position-dependent
+mass action is an assumption; additional forces are excluded.
+
+\heading{03 \quad Finite response and transition sensitivity}
+Write $t=\ln x$, so $f_i=b_ix/(a_i+b_ix)$ and
+$df_i/dt=f_i(1-f_i)$. Thus the exact log ratio difference is
+$\int_{t_0}^{t_1}(f_A-f_B)dt$. Its linear error is bounded by
+$(t_1-t_0)^2/8$, since the absolute second derivative of the
+ratio's log is at most $1/4$. The quadratic coefficient is
+$[f_A(1-f_A)-f_B(1-f_B)]/2$, and the remainder is at most
+$|t_1-t_0|^3/24$.
+A transition between masses $m_1,m_2$ with positive difference has
+sensitivity
+$(f_2m_2-f_1m_1)/(m_2-m_1)$,
+generally different
+from the total mass coefficient. For normalized $m_1=1,f_1=.2$
+and $m_2=2,f_2=.8$, it equals $1.4$. Both states admit
+nonnegative two-origin coefficients. This algebraic example agrees
+with mass-confusion's warning about constituent and transition scales.
+
+
+\newpage
+\banner{MATCHED MOTION AND RATE CONTRAST}
+\heading{04 \quad Equal energy versus equal gamma}
+Conventional relativistic kinetic energy $K$ obeys
+$\gamma_i=1+K/(m_i c^2)$. In the P024 conditional common-share
+model $R_i=b+(1-b)/\gamma_i$. The SR ideal-clock control is $b=0$.
+At equal kinetic energy, distinct masses generally have distinct
+rates even when $b$ is common.
+For normalized $c=1$, $m_A=1,m_B=2$, and equal-energy settings
+$K_1=1,K_2=3$, the double ratio
+$(R_A/R_B)_2/(R_A/R_B)_1$ is $5/6$ in the SR control and
+$2185/2262$ for the common share $b=.3$.
+At matched gamma, choose $K_i=(\gamma-1)m_ic^2$, making both
+rates equal under the same share assumption. This transforms
+mass-confusion's fixed-energy composition warning into an
+exact matched-setting test.
+
+\heading{05 \quad Finite scale contrast and nuisance rank}
+STO's material-time study defines $K=(R_{A2}/R_{B2})/(R_{A1}/R_{B1})$.
+Assume mass-proportional frequencies from the two-origin model
+and a common positive setting factor. Let $r(x)$ be the T01 ratio.
+Then the contrast is $K=r(x_2)/r(x_1)$ and
+\[
+ K-1=\frac{(a_B b_A-a_A b_B)(x_2-x_1)}
+ {(a_A+b_Ax_1)(a_B+b_Bx_2)}.
+\]
+It equals one exactly for proportional coefficients or equal scale
+ratios. Given calibrated $x_1$ and nonproportional coefficients,
+invert $K r(x_1)$ using the T01 inverse. Both $x_1,x_2$
+unknown require an additional calibration.
+For observed rates multiplied by arbitrary gains $g_{ij}$,
+\[
+ \ln K_{\mathrm{obs}}=\ln K+
+ \ln(g_{A2}/g_{B2})-\ln(g_{A1}/g_{B1}).
+\]
+Common setting gains and stable channel gains cancel.
+A varying differential gain lies in the same one-dimensional
+contrast direction as the physical signal. Without an independent
+calibration they are unidentifiable, even if the native scale
+model is correct.
+
+\heading{References and audit}
+{\small\raggedright Frozen R75 plan \texttt{d4eed64}.
+objectivity \texttt{fa10bc3c}, proofs/scale.py S1--S4 and README O6.
+mass-confusion \texttt{81f9c6d0}, docs/material-time.md and
+C-0001. STO \texttt{27f8d868}, docs/material-time.md.
+time-matters \texttt{4ba43553}, D3-001, D1-065/068.
+P024/F02. Evidence paths in R75 run contain source forms, exact
+identities and SI numerical controls. No observational claim,
+source status promotion or empirical theory violation.\par}
+\finalpage
+\end{document}

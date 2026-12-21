@@ -1,0 +1,42 @@
+\titleline{Two-origin mass response and calibration}
+Positive mass scales $\Lambda,H$ in kg, $m_i=a_i\Lambda+b_iH>0$,
+known nonnegative dimensionless coefficients. $x=H/\Lambda>0$,
+$f_i=b_iH/m_i$, $r=m_A/m_B$.
+\heading{F01 \quad Exact relative scale}
+\[
+ \boxed{r=\frac{a_A+b_Ax}{a_B+b_Bx},\quad
+ x=\frac{a_A-ra_B}{rb_B-b_A}}
+\]
+The nonproportional model is invertible within the open endpoint
+ratio range. Proportional coefficients leave $x$ unidentified.
+\heading{F02 \quad Matched-speed differential acceleration}
+Static scalar mass, flat 1D lab, no further force, $\delta=\ln x$:
+\[
+ \boxed{a=-c^2\gamma^{-2}\partial_s\ln m,\quad
+ a_A-a_B=-c^2\gamma^{-2}(f_A-f_B)\partial_s\delta}
+\]
+Same speed for the second relation. At rest recovers S3.
+\heading{F03 \quad Finite scale response}
+Let $\Delta t=\ln(x_2/x_1)$, $F_i=f_A-f_B$ at initial state.
+\[
+ \boxed{|\Delta\ln r-F_i\Delta t|\le(\Delta t)^2/8,\quad
+ f_{\rm trans}=(f_2m_2-f_1m_1)/(m_2-m_1)}
+\]
+Positive transition gap. Transition sensitivity is model dependent.
+\heading{F04 \quad Equal kinetic energy and matched gamma}
+\[
+ \boxed{\gamma_i=1+K_i/(m_i c^2),\quad
+ R_i=b+(1-b)/\gamma_i,\quad K_i=(\gamma-1)m_ic^2}
+\]
+Last condition matches gamma. With common $b$, matched gamma
+gives equal normalized rates; equal energy does not generally.
+\heading{F05 \quad Double ratio and differential gains}
+\[
+ \boxed{\mathcal K-1=
+ \frac{(a_Bb_A-a_Ab_B)(x_2-x_1)}
+ {(a_A+b_Ax_1)(a_B+b_Bx_2)}}
+\]
+Assume mass-proportional clock frequencies and common setting
+factor. $\ln\mathcal K_{\rm obs}=\ln\mathcal K+
+\ln(g_{A2}/g_{B2})-\ln(g_{A1}/g_{B1})$. Unknown differential
+gain needs independent calibration.

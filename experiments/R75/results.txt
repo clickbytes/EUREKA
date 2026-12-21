@@ -1,0 +1,11 @@
+PASS finite two-origin ratio inversion and common scaling
+PASS proportional coefficients and invalid-ratio controls
+PASS variable-mass relativistic action, rest and finite velocity
+Lambda,H,mA,mB,ratio,x = 4.0e+26 1.6e+26 3.12e+26 2.0e+26 1.56 0.4
+proportional ratio = 0.5
+delta_prime, a_diff_rest, a_diff_beta_.6 = 2.0e-20 0.000534644106325491519 0.000342172228048314572
+Euler-Lagrange residual = 0.0
+PASS exact S2 derivatives, finite signed error bounds, two-level sensitivity= 7/5
+PASS equal-T SR double ratio= 0.83333333333333 P024 b=.3 double ratio= 0.96595932802829 matched-gamma=1
+PASS rest/equal-mass and positive-level controls; 50 dps, tolerance=1e-8
+PASS R75/T05 finite double ratio, inverse, common-scale cancellation and nuisance rank

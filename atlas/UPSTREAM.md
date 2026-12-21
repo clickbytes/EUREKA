@@ -138,3 +138,27 @@ and density still overlap while empirical pressure excludes the
 reference mass. The alternative lower bound requires independent
 density/pressure-ratio constraints, no horizon and monotone density.
 [R74 run](../experiments/R74/RUN-001.md).
+
+## R75 continuation — General Theory of Objectivity S1–S4
+
+New targeted inputs initialized at exact pins objectivity
+fa10bc3c638e98bb2607ba72ccc7e8e1f99a477d and mass-confusion
+81f9c6d0a154d31adfbe349c9c9fe3fd56e9613f.
+
+~~~mermaid
+flowchart TD
+    OBJ_S2["objectivity S2 two-origin mass"] --> P028_F01["P028/F01 finite inverse"]
+    OBJ_S3["objectivity S3 rest force"] --> P028_F02["P028/F02 finite matched-speed force"]
+    OBJ_S2 --> P028_F02
+    OBJ_S2 --> P028_F03["P028/F03 finite sensitivity"]
+    MC_MT["mass-confusion material-time composition"] --> P028_F03
+    MC_MT --> P028_F04["P028/F04 fixed energy vs matched gamma"]
+    P024_F02["P024/F02 continuum calibration"] --> P028_F04
+    OBJ_S4["objectivity S4 common-time rank"] --> P028_F05["P028/F05 finite double ratio"]
+    STO_MT["STO material-time log contrast"] --> P028_F05
+~~~
+
+Sources S1–S4 are checked under the two-origin mass and proportional
+clock-frequency premises. P028 preserves that limitation, derives a
+finite inverse and matched-speed action result, and explicitly shows
+the transition sensitivity and gain degeneracy. [R75 run](../experiments/R75/RUN-001.md).

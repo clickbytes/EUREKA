@@ -1,0 +1,74 @@
+{
+  "paper": "P028",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "objectivity S1-S4 pinned fa10bc3c, positive two-origin mass scales and known nonnegative coefficients",
+    "A02": "Static prescribed scalar mass action, no other force, matched velocity",
+    "A03": "Mass-proportional frequencies or explicit two-level transition model",
+    "A04": "Standard relativistic kinetic energy and conditional common share calibration",
+    "A05": "STO material-time double ratio with common setting factor or specified gain nuisance"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Finite ratio",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "x=(a_A-r a_B)/(r b_B-b_A)",
+      "domain": "positive finite x; nonproportional coefficients",
+      "check": "R75"
+    },
+    {
+      "id": "F02",
+      "model": "Variable mass acceleration",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A02"
+      ],
+      "expression": "a=-c² gamma^-2 d ln m/ds; delta a=-c² gamma^-2 (f_A-f_B) delta_prime",
+      "domain": "flat static scalar action and matched speed",
+      "check": "R75"
+    },
+    {
+      "id": "F03",
+      "model": "Finite sensitivity",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A03"
+      ],
+      "expression": "abs(delta ln r-(fA-fB) delta t)<=delta t²/8; f_transition=(f2 m2-f1 m1)/(m2-m1)",
+      "domain": "positive gap and two-origin state energies",
+      "check": "R75"
+    },
+    {
+      "id": "F04",
+      "model": "Matched gamma",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "P024/F02"
+      ],
+      "expression": "gamma=1+K/(m c²); equal gamma iff K proportional to mass for nonzero speed",
+      "domain": "common normalized share model",
+      "check": "R75"
+    },
+    {
+      "id": "F05",
+      "model": "Finite contrast",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A03",
+        "A05"
+      ],
+      "expression": "K-1=(aB bA-aA bB)(x2-x1)/((aA+bA x1)(aB+bB x2))",
+      "domain": "common setting gain; differential unknown unidentifiable",
+      "check": "R75"
+    }
+  ]
+}

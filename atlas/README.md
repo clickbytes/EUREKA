@@ -151,6 +151,16 @@ graph TD
     P027_A04 --> P027_F05
     P027_F02 --> P027_F05
     P027_F04 --> P027_F05
+    P028_A01 --> P028_F01
+    P028_F01 --> P028_F02
+    P028_A02 --> P028_F02
+    P028_F01 --> P028_F03
+    P028_A03 --> P028_F03
+    P028_A04 --> P028_F04
+    P024_F02 --> P028_F04
+    P028_F01 --> P028_F05
+    P028_A03 --> P028_F05
+    P028_A05 --> P028_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -353,3 +363,19 @@ graph TD
 | F03 | Self compactness enclosure | DERIVED | chi<=chi_N; 8pi integral r⁴(-dP)/Cbar <= m² <= m_N² | chi_N<1 and independent pressure ratio cap | R74 |
 | F04 | Layerwise enclosure | DERIVED | lower=8pi sum r_i⁴ d_i^-/Cbar_i; upper=8pi sum r_(i+1)⁴ d_i^+ | whole-cell ratio and compactness caps; zero lower for uncapped cells | R74 |
 | F05 | Paired overlap witness | COUNTEREXAMPLE | empirical pressure interval overlaps density while excluding true synthetic mass | exact 2048-sample prefix; interval case separate | R74 |
+
+## [P028](../papers/P028/paper.pdf) · revision 1
+
+- **A01** objectivity S1-S4 pinned fa10bc3c, positive two-origin mass scales and known nonnegative coefficients
+- **A02** Static prescribed scalar mass action, no other force, matched velocity
+- **A03** Mass-proportional frequencies or explicit two-level transition model
+- **A04** Standard relativistic kinetic energy and conditional common share calibration
+- **A05** STO material-time double ratio with common setting factor or specified gain nuisance
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Finite ratio | CONDITIONAL | x=(a_A-r a_B)/(r b_B-b_A) | positive finite x; nonproportional coefficients | R75 |
+| F02 | Variable mass acceleration | CONDITIONAL | a=-c² gamma^-2 d ln m/ds; delta a=-c² gamma^-2 (f_A-f_B) delta_prime | flat static scalar action and matched speed | R75 |
+| F03 | Finite sensitivity | CONDITIONAL | abs(delta ln r-(fA-fB) delta t)<=delta t²/8; f_transition=(f2 m2-f1 m1)/(m2-m1) | positive gap and two-origin state energies | R75 |
+| F04 | Matched gamma | CONDITIONAL | gamma=1+K/(m c²); equal gamma iff K proportional to mass for nonzero speed | common normalized share model | R75 |
+| F05 | Finite contrast | CONDITIONAL | K-1=(aB bA-aA bB)(x2-x1)/((aA+bA x1)(aB+bB x2)) | common setting gain; differential unknown unidentifiable | R75 |
