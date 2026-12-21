@@ -1,0 +1,71 @@
+{
+  "paper": "P018",
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Stationary round trip, positive legs, instantaneous reflection",
+    "A02": "Work into charge plus field, outgoing flux, finite residual bound energy",
+    "A03": "Equilibrium receiver and retained gain Q>0",
+    "A04": "Static two equal cells, nonnegative uniform pressure per cell"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Synchronization",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P016/F01"
+      ],
+      "expression": "t_AB=(1+epsilon)T/2",
+      "domain": "abs(epsilon)<1",
+      "check": "R62"
+    },
+    {
+      "id": "F02",
+      "model": "Electron",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02"
+      ],
+      "expression": "Delta K=W-R-B_f",
+      "domain": "fixed mass convention",
+      "check": "R62"
+    },
+    {
+      "id": "F03",
+      "model": "Receiver",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "P001/F09"
+      ],
+      "expression": "Delta E_p=Q(2U+Q)/(E_new+E), Delta E_v=gamma Q",
+      "domain": "U>0",
+      "check": "R62"
+    },
+    {
+      "id": "F04",
+      "model": "Plate",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "P016/F01"
+      ],
+      "expression": "F/A <= peak <= 2F/A",
+      "domain": "F>=0 and A>0",
+      "check": "R63"
+    },
+    {
+      "id": "D01",
+      "model": "Historical comparison",
+      "status": "DERIVED",
+      "parents": [
+        "P001/F08"
+      ],
+      "expression": "loss L/c² leaves common offset free",
+      "domain": "no recoil",
+      "check": "R01"
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,173 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P018 / REV 1}
+\input{../style.tex}
+\usepackage{array}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{On Information Loss in the Derivation of Physical Laws}
+\heading{01 \quad Synchronization (INC-11)}
+A round trip fixes a sum. A kinetic-energy balance depends on the
+chosen boundary. A mass loss depends on the transfer assumptions.
+We use P016 to distinguish these three operations and test its
+criterion on a loaded plate. Historical statements below follow
+English translations [1,2], with modern symbols.
+
+\textbf{Text.} In June \S1 Einstein explicitly defines synchronization
+by $t_B-t_A=t'_A-t_B$. He gives $2AB/(t'_A-t_A)=c$.
+Section 2 compares clocks on a moving rod. Section 4 derives a
+moving clock reading $t\sqrt{1-v^2/c^2}$ for constant speed.
+These statements have different observational inputs.
+
+\textbf{Modern interpretation.} Fix stationary sites separated by an
+independently calibrated $D>0$, one inertial lab and instantaneous
+reflection. A records emission and return on one clock. Its elapsed
+$T$ fixes $c=2D/T$. For positive one-way coordinate times define
+\[
+ t_{AB}=(1+\epsilon)D/c,\quad t_{BA}=(1-\epsilon)D/c,\qquad
+ -1<\epsilon<1.
+\]
+Every split occurs since $\epsilon=2t_{AB}/T-1$. The endpoints
+$0,T$ are excluded. The shift $t'=t+\epsilon x/c$ at $x_A=0,x_B=D$
+preserves both local elapsed times and the return reading. Coordinate
+speeds become $c/(1\pm\epsilon)$. With these coordinates the metric
+also changes: $c^2d\tau^2=(c\,dt'-\epsilon dx)^2-dx^2$ along the axis.
+Inserting these speeds into the unshifted metric would mix conventions.
+
+\textbf{Test.} For $\epsilon=0,1/2$ the outward fractions are $1/2,3/4$
+of the same local duration. Setting the relative clock offset fixes the
+reported split [3]. Testing physical anisotropy would require an
+independent convention-invariant signal. At fixed $D$ a small fractional
+error in $T$ induces the opposite fractional error in $c$ to first order.
+
+\heading{02 \quad The electron (INC-03, 06, 07)}
+\textbf{Text.} In June \S10 Einstein explicitly neglects radiation for
+slow acceleration. For a longitudinal electrostatic force, his energy
+of motion in modern notation is
+\[
+ W_{\rm field}=\int eE_x\,dx
+ =\int_0^v m\gamma(w)^3 w\,dw=mc^2(\gamma(v)-1)
+\]
+for a fixed mass starting at rest, $\gamma(w)=(1-w^2/c^2)^{-1/2}$.
+The last step uses $c^2 d\gamma/dw=w\gamma^3$. Slow acceleration
+does not by itself require a low final speed.
+
+\newpage
+\banner{BOUNDARIES AND TRANSFERS}
+\heading{03 \quad Restoring energy channels}
+\textbf{Modern interpretation.} Define $W$ as external work delivered
+to the charge plus its self-field, excluding the external source.
+Integrate local energy conservation over a large enclosing world tube.
+Count outgoing radiation once as flux $R$ with no incoming radiation,
+allowing for propagation delay. Split the remaining stored change
+into mechanical $\Delta K$ and a finite bound-field change $B_f$.
+Use a fixed mass convention absorbing the stationary self-energy,
+with the remaining reversible near-field term kept on the field side
+[4]. There is no separate self-force work term in this accounting:
+\[
+ W=\Delta K+R+B_f,\qquad R\ge0,\quad B_f\text{ signed}.
+\]
+\textbf{Test.} At matched bound-field endpoints $B_f=0$, a body
+initially at rest has $0\le\Delta K\le W$ by this balance alone.
+For $W=10$ J and $R=0,2$ J this gives $10,8$ J. With $R=2$ J
+and $B_f=-1$ J it gives $9$ J. These are admissible ledger entries.
+Dynamical reachability requires specifying the driving field. One
+net correction $R+B_f$ suffices, with error bounded by the sum of
+channel errors. Equality with work requires zero net correction.
+
+\heading{04 \quad Mass and energy (INC-03, 06, 10)}
+\textbf{Text.} June \S8 transforms light energy. September [2] uses
+opposite pulses and two balances. For positive emitted rest energy
+$L$, P001 C yields initial minus final $\Delta m=L/c^2$ while leaving
+a common additive constant. A and B have no pulse boost.
+
+\textbf{Modern interpretation.} Now adopt D's normalization for an
+equilibrated receiver with $U=Mc^2$, $E^2=U^2+p^2c^2$, $E>0$.
+Here changes are final minus initial. Let $Q>0$ be retained rest
+energy after accounting for losses and work. Differentiate the
+invariant with $v=pc^2/E$, $\gamma=E/U$:
+\[
+ dE=v\,dp+dU/\gamma,\quad
+ \Delta E_p=\frac{Q(2U+Q)}{\sqrt{E^2+Q(2U+Q)}+E},
+ \qquad \Delta E_v=\gamma Q.
+\]
+At fixed momentum substitute $U+Q$ and rationalize. At fixed velocity
+$E=\gamma U$ and $\Delta p=\gamma vQ/c^2$. Balanced pulses in the
+lab or receiver frame respectively implement these alternatives [5].
+An isolated source plus receiver plus fields conserves total
+four-momentum and invariant mass. Receiver gain alone cannot measure
+a change of the whole.
+
+\newpage
+\banner{TRANSFER OUTSIDE KINEMATICS}
+\heading{05 \quad What else must be measured?}
+\textbf{Test.} For fixed $U,Q,v\ne0$, $\Delta E_p<Q<\Delta E_v$
+since $\sqrt{U^2+p^2c^2}$ has slope below one in $U$ at $p\ne0$.
+The two-protocol range consists of these two points. They coincide
+at rest. One protocol bit selects the answer. Even with identical
+rest mass two ideal thin rings of radii $r,2r$ have axial moments
+$Mr^2,4Mr^2$. For the same small torque their initial angular
+accelerations differ by a factor four. Radius resolves this two-state
+ambiguity under rigid Newtonian assumptions. Neither mass nor an
+ideal proper time specifies a biological rate. Calibration and process
+coupling are independent questions [6].
+
+\heading{06 \quad R63: pressure from total force}
+Take a stationary flat plate with two equal cells, uniform nonnegative
+normal pressure in each. Let total compressive force be $F\ge0$ and
+area $A>0$. Cell forces $x,F-x$ with $0\le x\le F$ give
+\[
+ \bar P=F/A,\quad P_{\max}=2\max(x,F-x)/A
+ =F/A+2|x-F/2|/A.
+\]
+Uniform and single-cell loading attain the minimum and maximum.
+At 8 N on 2 m$^2$, nine allocations give peaks
+$8,7,6,5,4,5,6,7,8$ Pa. A 6 Pa threshold distinguishes histories
+with identical means. One cell reading is minimal among individual
+cell sensors for $F>0$. At fixed $F,A$ an error $\delta x$ changes
+the peak by at most $2|\delta x|/A$. Without the cell model a
+force $F>0$ on a patch of area $\alpha A$ gives $F/(\alpha A)$,
+so there is no finite universal upper bound as $\alpha\downarrow0$.
+This is a constructed transfer of the criterion, with no pressure data.
+
+\heading{07 \quad Verification and open question}
+Python 3.12.16 and SymPy 1.14.0 verified the pulse and receiver
+identities, the electron work derivative and the ledger controls.
+R63 used exact fractions and rejected a negative load. Sources were
+available during design. No numerical fit or claim of novelty follows.
+Can finite sensor footprints bound peak load with a measured gradient
+limit? See the catalogue for further conditional problems.
+
+\newpage
+\banner{CANDIDATE CATALOGUE}
+\heading{08 \quad When is the reported scalar enough?}
+{\small SI in a fixed frame. D denotes definition, A approximation,
+C conditional law, R reduction. These are candidate audits except for
+the R63 test. The last column names an additional measurement or
+assumption and the resulting observable.\par
+\renewcommand{\arraystretch}{1.55}
+
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{5.4cm}>{\raggedright\arraybackslash}p{6.5cm}@{}}
+Record & Scope and loss & Additional input and consequence\\\hline
+$\Delta\mathbf v/T$ D,R & Average acceleration loses peaks & Resolved velocity trace for peak acceleration under smoothness.\\
+$\mathbf F=m\mathbf a$ C & Constant mass, inertial lab, net external force & Record momentum flux for an open system to predict thrust.\\
+$\mathbf p=m\mathbf v$ C,A & Newtonian body, low speed for relativistic use & Speed relative to $c$ fixes the Lorentz correction for free mass.\\
+$K=mv^2/2$ A & Leading low-speed term & Measure $v/c$ and choose dispersion to bound higher terms.\\
+$F_\perp/A$ D,R & Mean over planar surface hides peak & One cell force suffices in the two-cell model.\\
+$\rho=m/V$ D,R & Bulk density hides layers & One layer mass and known volumes recover two uniform densities.\\
+$Q=mc_p\Delta T$ C,A & Constant pressure, only expansion work, no transition & Integrate measured $c_p(T)$ for sensible heat.\\
+$PV=nRT$ C,A & Equilibrium ideal gas & Compressibility factor corrects real-gas pressure.\\
+$N_0e^{-\lambda t}$ C & Mean count at constant hazard & Integrated hazard predicts survival under variable rates.\\
+Spectral shift R & Frequency ratio mixes causes & Known emitter line and gravitational correction isolate radial Doppler shift under a specified geometry.\\
+$GMm/r^2$ C,A & Point or spherical sources, weak field and slow motion & Multipoles correct acceleration for extended sources.\\
+\end{tabular}\par}
+\heading{References}
+{\small [1] Einstein, On the Electrodynamics of Moving Bodies (1905),
+\S\S1--2,4,8,10. [2] Einstein, Does the Inertia of a Body Depend upon
+its Energy-Content? (1905). Fourmilab English editions.
+[3] Stanford Encyclopedia, Conventionality of Simultaneity.
+[4] Gal'tsov and Spirin, hep-th/0405121, abstract.
+[5] Moving calorimeter, SPECIAL-THEORY-OF-OBJECTIVITY 27f8d868ed16.
+[6] time-matters 4ba43553c20a, D1-068, model-specific context.
+See docs/SOURCES.md for access scope.}
+\finalpage
+\end{document}
