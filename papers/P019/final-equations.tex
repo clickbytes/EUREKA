@@ -1,0 +1,43 @@
+\titleline{Constrained motion and pressure}
+Motion: flat inertial laboratory, forward rectilinear ideal-clock
+history, $w(0)=w(T)=0$, $|\dot w|\le a$ a.e., $a>0$ in m/s$^2$,
+$0\le w\le C$ in m/s. Define $h(w)=(1+w^2/c^2)^{-1/2}$,
+$v(w)=wh(w)$, $K=\min(C,aT/2)$.
+\heading{F01--F02 \quad Transformation and reachable distance}
+\[
+ \boxed{\dot w=\alpha,\quad \tau=\int_0^T h(w)dt,\quad
+ D_{\max}=A(K)+(T-2K/a)v(K)}
+\]
+where $A(W)=2c^2(\sqrt{1+W^2/c^2}-1)/a$ in metres, and
+$H(W)=2c\operatorname{asinh}(W/c)/a$ in seconds.
+Require $0\le D\le D_{\max}$.
+
+\heading{F03 \quad Maximum clock reading}
+For $W\in[0,K]$ satisfying $D=A(W)+(T-2W/a)v(W)$,
+\[
+ \boxed{\tau_{\max}=H(W)+(T-2W/a)h(W)}
+\]
+Attained by the clipped ramp $\min(at,a(T-t),W)$.
+
+\heading{F04 \quad Minimum clock reading}
+For $D>0$, set $P=\min(K,A^{-1}(D))$, $q=(D-A(P))/v(P)$.
+\[
+ \boxed{\tau_{\min}=H(P)+q h(P)+T-2P/a-q}
+\]
+Attained by ramps at slope magnitude $a$, peak dwell $q$ and
+remaining rest. All intermediate readings occur. At $D=0$, both
+readings equal $T$.
+
+\heading{F05 \quad Plate with bounded pressure gradient}
+$L,b>0$ in metres, $S=F/b$ in N/m, $G\ge0$ in Pa/m.
+Nonnegative pressure, uniform across width, free endpoint pressure.
+\[
+ \boxed{\frac{S}{L}\le M\le
+ \begin{cases}
+ \sqrt{2GS}, & G>0,\ S\le GL^2/2,\\
+ S/L+GL/2, & S\ge GL^2/2.
+ \end{cases}}
+\]
+For $G=0$, $M=S/L$. Uniform field and endpoint cone
+$p(x)=\max(0,M-Gx)$ attain the corresponding bounds (cone at upper
+bound). The gradient cap is an input.

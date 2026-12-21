@@ -1,0 +1,11 @@
+PASS T02 rest, uncapped and capped envelope controls
+PASS T03 clipped profile finite and feasible
+PASS low-speed expansion and V>=c rejection
+dmax_uncapped = 0.2360679774997896964091736687312762354406
+dmax_cap_0.2 = 0.1572774865200243511657871230481000725077
+T03 wstar=0.3: D,Tau = 0.2030006854279684554903760600694813272318 0.9744765403686406620711200299986805156184
+PASS normalized identities and positive r monotonicity control
+PASS clipped pulse feasibility: W= 0.5 D= 0.4 tau= 1.92372454912
+PASS split triangular lobes: tau_opt= 1.99261187586 tau_split= 1.9947604414
+precision=50 dps; tolerance=1e-8 normalized (residual checks stricter)
+PASS R66/T05 symbolic branches, inverse, sharpness, endpoint control, G=0

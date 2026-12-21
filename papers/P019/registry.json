@@ -1,0 +1,74 @@
+{
+  "paper": "P019",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Forward flat inertial motion, ideal clock, rest endpoints, proper acceleration bound a>0 and nonnegative w with cap C",
+    "A02": "Stationary rectangular strip with nonnegative pressure uniform across width and Lipschitz bound G, free endpoints"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Proper acceleration",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P001/F02",
+        "P017/F01"
+      ],
+      "expression": "w=gamma v; dw/dt=alpha",
+      "domain": "rectilinear, signed proper acceleration",
+      "check": "R66"
+    },
+    {
+      "id": "F02",
+      "model": "Reachability",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "P017/F05"
+      ],
+      "expression": "Dmax=A(K)+(T-2K/a)v(K)",
+      "domain": "K=min(aT/2,C); D in [0,Dmax]",
+      "check": "R66"
+    },
+    {
+      "id": "F03",
+      "model": "Maximum proper time",
+      "status": "DERIVED",
+      "parents": [
+        "F02",
+        "P017/F02"
+      ],
+      "expression": "tau_max=H(W)+(T-2W/a)h(W)",
+      "domain": "threshold W solves distance",
+      "check": "R66"
+    },
+    {
+      "id": "F04",
+      "model": "Minimum proper time",
+      "status": "DERIVED",
+      "parents": [
+        "F02",
+        "F03",
+        "P017/F04"
+      ],
+      "expression": "tau_min=H(P)+q h(P)+T-2P/a-q",
+      "domain": "P=min(K,A^-1(D)); q=(D-A(P))/v(P); D=0 separately",
+      "check": "R66"
+    },
+    {
+      "id": "F05",
+      "model": "Peak pressure",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "P018/F04",
+        "P016/F01"
+      ],
+      "expression": "S/L <= peak <= sqrt(2GS) for S<=GL²/2; else S/L+GL/2",
+      "domain": "G>0; G=0 uniform; free endpoints",
+      "check": "R66"
+    }
+  ]
+}

@@ -153,3 +153,17 @@ git submodule status, .venv/bin/python -V,
 .venv/bin/python tools/check.py --pins. Python 3.12.16 and SymPy 1.14.0.
 All 14 check groups passed, including gitlinks. Six source submodules
 remain checked out at their recorded pins. No test failures.
+
+## Coordinated session · R66 checkpoint
+
+Plan d168db3. Three high-reasoning gpt-6-luna agents completed five targets.
+P019/F01–F05, E-006, new R66 tests and cross-paper links. Commands:
+`.venv/bin/python experiments/R66/check.py`,
+`.venv/bin/python experiments/R66/plot.py`,
+`.venv/bin/python tools/check.py --write`,
+`.venv/bin/python tools/check.py --pins`,
+`.venv/bin/python experiments/R64/check.py`,
+`tectonic paper.tex` in papers/P019 and Poppler last-page renders.
+All checks passed. Four pages inspected. See R66/RUN-001.md and
+COORDINATION.md for evidence and pinned source references. Next graph:
+[R67](experiments/R67/PLAN.md), frozen at 7c6c09a.

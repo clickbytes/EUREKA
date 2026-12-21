@@ -1,0 +1,126 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P019 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Sharp proper-time and pressure bounds from Lipschitz constraints}
+\heading{01 \quad Model and scope}
+We extend P017@1 from free endpoint speeds and coordinate acceleration
+to a forward, rectilinear timelike worldline starting and ending at
+rest. Take a flat inertial frame, an ideal clock, duration $T>0$,
+distance $D\ge0$, light speed $c$, and proper acceleration cap $a>0$.
+Signed proper acceleration may change discontinuously. Set
+$v=c\tanh\eta$, $w=\gamma v=c\sinh\eta$ and
+$h(w)=(1+w^2/c^2)^{-1/2}$, so $v(w)=wh(w)$.
+The metric signature is $(-,+)$. From the four-velocity
+$U=(c\cosh\eta,c\sinh\eta)$ and its proper-time derivative,
+$A\cdot A=c^2(d\eta/d\tau)^2$. Differentiating $w$ with respect
+to laboratory time gives
+\[
+  \dot w=c\cosh\eta\,(d\eta/d\tau)h(w)=\alpha,
+  \qquad \dot v=\alpha/\gamma^3 .
+\]
+Thus $w$ is nonnegative, $a$-Lipschitz, and zero at endpoints. An
+optional speed cap $V<c$ becomes $C=V/\sqrt{1-V^2/c^2}$.
+Use $C=\infty$ when no cap is imposed.
+
+\heading{02 \quad Reachability}
+Every admissible profile satisfies $w(t)\le e(t)=
+\min(at,a(T-t),C)$. Let $K=\min(aT/2,C)$, and define
+\[
+ A(W)=\frac{2c^2}{a}(\sqrt{1+W^2/c^2}-1),
+ \quad H(W)=\frac{2c}{a}\operatorname{asinh}(W/c).
+\]
+These are the distance and proper time in two maximum-slope ramps
+of peak $W$. Their units are metres and seconds. The distance at
+the full envelope is $D_{\max}=A(K)+(T-2K/a)v(K)$.
+It is attained by $e$. Scaling $e$ continuously from zero to one
+realizes every distance in $[0,D_{\max}]$.
+
+\heading{03 \quad Maximum proper time}
+For a threshold $W\in[0,K]$ let $w(t)=\min(W,e(t))$.
+Solve $D=A(W)+(T-2W/a)v(W)$, whose right side increases strictly
+up to $K$ except in the zero-cap case.
+In speed coordinates $\phi(v)=\sqrt{1-v^2/c^2}$ is strictly concave.
+For $\lambda=\phi'(v(W))$, the function $\phi(v)-\lambda v$
+is maximized pointwise over $[0,v(e(t))]$ at the proposed clipped speed.
+Integrating cancels the equal-distance linear term. This proves global
+optimality and uniqueness up to equality almost everywhere.
+The resulting proper time is $H(W)+(T-2W/a)h(W)$.
+
+\newpage
+\banner{MINIMUM AND PRESSURE TRANSFER}
+\heading{04 \quad Minimum proper time}
+Let a feasible profile have peak $P>0$. For every continuous
+nonnegative test function $f$ on $[0,P]$, use its antiderivative
+on each side of a peak. Since $|\dot w|\le a$, integration gives
+$\int f(w(t))dt\ge(2/a)\int_0^P f(y)dy$.
+Thus the occupation measure contains the ramp contribution.
+The remaining time is $T-2P/a$, with distance $D-A(P)$.
+Clock deficit $g(w)=1-h(w)$ is convex as a function of speed,
+so $g(w)\le v(w)g(P)/v(P)$ for $w\le P$. Hence
+\[
+  T-\tau\le B(P)+r(P)[D-A(P)],\quad
+  B(P)=2P/a-H(P),\quad r(P)=g(P)/v(P).
+\]
+The derivative of the bound is $r'(P)[D-A(P)]\ge0$
+because $r=v/[c^2(1+h)]$ increases with peak speed.
+The largest feasible peak is $P=\min(K,A^{-1}(D))$.
+Indeed its residual distance is nonnegative and at most
+$(T-2P/a)v(P)$, using $D\le D_{\max}$ when $P=K$.
+Choose a single ramp up, dwell at peak for $(D-A(P))/v(P)$,
+ramp down, and allocate the remaining duration at rest.
+This attains the upper deficit bound. Additional split pulses
+cannot improve it. At $D=0$ the unique clock reading is $T$.
+
+To obtain intermediate clock readings, blend the two extremizing
+$w$ profiles pointwise. Since $v(w)$ is concave for $w\ge0$,
+the blended distance is at least $D$. Scale down the blend by
+a continuously varying factor to restore $D>0$ exactly.
+Both operations preserve endpoint, slope and speed constraints.
+The continuous clock integral spans the entire interval.
+
+\heading{05 \quad Peak pressure on a strip}
+On a stationary plate of length $L$ and width $b$, assume
+nonnegative pressure $p$ uniform across width with Lipschitz
+constant $G$ along the length and total force $F=b\int p\,dx$.
+If the maximum is $M$ at $z$, then
+$p(x)\ge\max(0,M-G|x-z|)$. The one-sided cone integral as a
+function of span is concave and vanishes at zero. Its sum
+over spans $z,L-z$ is at least the integral over span $L$.
+Writing $S=F/b$, inversion of that lower integral yields the
+upper bound on the final sheet. The endpoint cone attains it,
+and the constant pressure attains the mean. Interpolating these
+profiles fills the interval. This needs a declared regularity
+constraint and the strip geometry.
+
+\newpage
+\banner{VERIFICATION AND SCOPE}
+\heading{06 \quad Controls and provenance}
+R66/T01--T05 use the frozen protocol at \texttt{d168db3}.
+Three independently assigned Luna high agents developed the proofs
+and controls. The coordinator reviewed both extrema and the pressure
+cone method. The signed acceleration identity was checked by
+rapidity and four-velocity routes. The discarded expression
+$\dot w=\gamma\alpha$ omitted the conversion between time parameters.
+Convexity of $g$ in $w$ is another discarded route. The correct
+chord argument uses $g$ as a function of ordinary speed.
+See the run record for the numerical controls and failed attempts.
+
+\includegraphics[width=\linewidth]{bounds.png}
+
+\heading{References and further work}
+{\small\raggedright EUREKA P001@2/F02, P016@1/F01, P017@1/F01--F05,
+P018@1/F04 at repository baseline \texttt{6272712}.
+SEED and SEED-G provide model-comparison and dependency context.
+SPECIAL-\allowbreak THEORY-\allowbreak OF-\allowbreak OBJECTIVITY \texttt{27f8d868} and time-matters
+\texttt{4ba43553} provide frame and clock context.
+SIRA \texttt{c3aba9c3} and MATTER \texttt{bd4b4f2e}
+provide inverse-problem context. See R66 source intake for pinned paths.
+The literature screen includes Morin, introductory mechanics notes,
+chapter 13, and the MathOverflow discussion, Bounding supremum norm
+of Lipschitz function by L1 norm (partial excerpts).
+Scientific priority remains unresolved. The results are conditional
+mathematical bounds. No new empirical observations were made.\par}
+\finalpage
+\end{document}

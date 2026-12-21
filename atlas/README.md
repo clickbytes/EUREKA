@@ -49,6 +49,19 @@ graph TD
     P018_A04 --> P018_F04
     P016_F01 --> P018_F04
     P001_F08 --> P018_D01
+    P019_A01 --> P019_F01
+    P001_F02 --> P019_F01
+    P017_F01 --> P019_F01
+    P019_F01 --> P019_F02
+    P017_F05 --> P019_F02
+    P019_F02 --> P019_F03
+    P017_F02 --> P019_F03
+    P019_F02 --> P019_F04
+    P019_F03 --> P019_F04
+    P017_F04 --> P019_F04
+    P019_A02 --> P019_F05
+    P018_F04 --> P019_F05
+    P016_F01 --> P019_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -120,3 +133,16 @@ graph TD
 | F03 | Receiver | CONDITIONAL | Delta E_p=Q(2U+Q)/(E_new+E), Delta E_v=gamma Q | U>0 | R62 |
 | F04 | Plate | DERIVED | F/A <= peak <= 2F/A | F>=0 and A>0 | R63 |
 | D01 | Historical comparison | DERIVED | loss L/c² leaves common offset free | no recoil | R01 |
+
+## [P019](../papers/P019/paper.pdf) · revision 1
+
+- **A01** Forward flat inertial motion, ideal clock, rest endpoints, proper acceleration bound a>0 and nonnegative w with cap C
+- **A02** Stationary rectangular strip with nonnegative pressure uniform across width and Lipschitz bound G, free endpoints
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Proper acceleration | DERIVED | w=gamma v; dw/dt=alpha | rectilinear, signed proper acceleration | R66 |
+| F02 | Reachability | DERIVED | Dmax=A(K)+(T-2K/a)v(K) | K=min(aT/2,C); D in [0,Dmax] | R66 |
+| F03 | Maximum proper time | DERIVED | tau_max=H(W)+(T-2W/a)h(W) | threshold W solves distance | R66 |
+| F04 | Minimum proper time | DERIVED | tau_min=H(P)+q h(P)+T-2P/a-q | P=min(K,A^-1(D)); q=(D-A(P))/v(P); D=0 separately | R66 |
+| F05 | Peak pressure | DERIVED | S/L <= peak <= sqrt(2GS) for S<=GL²/2; else S/L+GL/2 | G>0; G=0 uniform; free endpoints | R66 |
