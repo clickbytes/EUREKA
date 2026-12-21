@@ -49,3 +49,9 @@ R75 produced [P028 · Finite mass-scale transformations in the General Theory of
 R76 produced [P029 · Analytic stability and matter trace of the cold-sphere model](papers/P029/paper.pdf), connecting mass-confusion C-0003 to STO E9b/E10.
 R77 produced [P030 · Spectrum moments, reference readings and pairwise energy probes](papers/P030/paper.pdf), connecting time-matters D5 and EUREKA reconstruction criterion.
 R78 produced [P031 · Mass-scale force, optical geometry and differential clock consistency](papers/P031/paper.pdf), connecting Objectivity S3, STO E2/E8, and time-matters D3.
+R79 produced [P032 · Radial acceleration and the optical mass ambiguity](papers/P032/paper.pdf).
+R80 produced [P033 · Phase counts and histories with changing mass](papers/P033/paper.pdf).
+R81 produced [P034 · History averages and conditional trace closure](papers/P034/paper.pdf).
+R82 produced [P035 · Scalar charge normalization and source-composition observables](papers/P035/paper.pdf).
+R83 produced [P036 · Local field trace, improvement and finite-time accumulation](papers/P036/paper.pdf).
+R84 produced [P037 · Curved and composite stress-trace records](papers/P037/paper.pdf), connecting P036, P016 and native STO T2/E6.

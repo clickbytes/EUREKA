@@ -61,3 +61,7 @@ flowchart TD
 [SEED-G](https://github.com/clickbytes/SEED-G) maps dependencies. EUREKA runs bounded comparisons and publishes the derivations. [Research hypothesis](HYPOTHESIS.md) explains how to test whether that workflow helps.
 
 **Status** · P001 revision 2 includes the R01 two-pulse reconstruction. R60–R64 are development studies and integrity checks. Independent evaluation, empirical calibration, peer review and novelty assessment remain open.
+
+## Formula research sessions
+
+- [21 December 2026 coordinated research session](RESEARCH-SESSION-2026-12-21.md) — formula transformations, source comparisons, dependency graph and reproducible discrepancies.

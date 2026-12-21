@@ -53,3 +53,14 @@ counterexample or explicit unresolved obstruction for every target.
 Update the atlas, findings, manuscripts, equation sheets, tests and
 handoff after execution. End with five proposed targets for the next
 turn. Preserve prior IDs and failed attempts.
+
+In coordinated turns, use three high-reasoning Luna agents when available
+and explicitly requested. Assign disjoint proof/check branches. The coordinator
+reviews their actual equations, negative controls and measurement domains before
+integration. Draw direct graph edges from the project's own pinned upstream
+formula IDs, especially Objectivity, SPECIAL-THEORY-OF-OBJECTIVITY,
+time-matters, SEED and SIRA. Compare reversible transforms, normalization,
+units, approximations and source statuses. Record disagreements at the
+original formula level, including when a native claim is reproduced under
+its own premises. Keep upstream hypotheses conditional and source repositories
+read-only. A failed implication or a missing measurement is a result.

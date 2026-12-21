@@ -195,6 +195,70 @@ graph TD
     P031_F04 --> P031_F05
     P031_A05 --> P031_F05
     P028_F03 --> P031_F05
+    P032_A01 --> P032_F01
+    P032_F01 --> P032_F02
+    P032_A02 --> P032_F02
+    P032_A03 --> P032_F03
+    P032_F01 --> P032_F03
+    P032_A04 --> P032_F04
+    P032_A05 --> P032_F05
+    P032_F01 --> P032_F05
+    P033_A01 --> P033_F01
+    P033_F01 --> P033_F02
+    P033_A02 --> P033_F02
+    P033_A03 --> P033_F03
+    P033_F02 --> P033_F04
+    P033_A04 --> P033_F05
+    P033_F01 --> P033_F05
+    P034_A01 --> P034_F01
+    P034_A03 --> P034_F01
+    P034_A01 --> P034_F02
+    P034_A02 --> P034_F02
+    P034_A05 --> P034_F02
+    P034_A01 --> P034_F03
+    P034_A02 --> P034_F03
+    P034_A05 --> P034_F03
+    P034_A01 --> P034_F04
+    P034_A02 --> P034_F04
+    P034_A06 --> P034_F04
+    P034_A01 --> P034_F05
+    P034_A02 --> P034_F05
+    P034_A04 --> P034_F05
+    P035_A01 --> P035_F01
+    P035_A01 --> P035_F02
+    P035_A02 --> P035_F02
+    P035_A03 --> P035_F03
+    P031_F03 --> P035_F03
+    P035_F01 --> P035_F04
+    P035_F02 --> P035_F04
+    P035_A04 --> P035_F05
+    P035_F02 --> P035_F05
+    P035_F04 --> P035_F05
+    P031_F05 --> P035_F05
+    P036_A01 --> P036_F01
+    P036_A02 --> P036_F01
+    P036_A01 --> P036_F02
+    P036_A02 --> P036_F02
+    P036_A03 --> P036_F02
+    P036_F01 --> P036_F02
+    P036_A01 --> P036_F03
+    P036_A02 --> P036_F03
+    P036_A01 --> P036_F04
+    P036_A02 --> P036_F04
+    P036_A04 --> P036_F04
+    P036_A01 --> P036_F05
+    P036_A02 --> P036_F05
+    P036_A05 --> P036_F05
+    P037_A01 --> P037_F01
+    P036_F05 --> P037_F01
+    P037_A01 --> P037_F02
+    P037_F01 --> P037_F02
+    P037_A02 --> P037_F03
+    P036_F03 --> P037_F03
+    P037_A03 --> P037_F04
+    P036_F02 --> P037_F04
+    P037_F04 --> P037_F05
+    P016_F01 --> P037_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -458,3 +522,96 @@ graph TD
 | F03 | Optical split | CONDITIONAL | gamma_PPN=1-2f; alpha=4(1-f)GM/(b_imp c²) | weak constant-share point-source model | R78 |
 | F04 | Two potential rank | CONDITIONAL | (A_d,A_l)=(A_m+A_s,A_m) | known calibration shapes | R78 |
 | F05 | Clock acceleration | CONDITIONAL | delta a=-c² grad ln(nu_A/nu_B) | rest and mass-proportional rates; transition sensitivity confound | R78 |
+
+## [P032](../papers/P032/paper.pdf) · revision 1
+
+- **A01** Historical reported RAR relation g_obs=g_bar/[1-exp(-sqrt(g_bar/g_dagger)]), used as given
+- **A02** Spherical Newtonian effective-source interpretation outside finite baryonic support
+- **A03** Sheet and spherical-average geometries are separately declared
+- **A04** Historical g_dagger and H0 inputs held fixed; no new fit
+- **A05** First-order weak static E8 potential split on a finite radial domain with fixed outer potential normalization
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | RAR inverse and elasticity | DERIVED | u=sqrt(g_bar/g_dagger); g_obs/g_dagger=u^2/(1-exp(-u)); dln(g_obs)/dln(g_bar)=1-u/[2(exp(u)-1)] | g_bar>0, g_dagger>0; continuous inverse at zero | R79 |
+| F02 | Equivalent spherical source | CONDITIONAL | M_eff=M_bar/(1-exp(-u)); rho_eff=M_bar*u*exp(-u)/[4*pi*r^3(1-exp(-u))^2]; v_inf^4=G M_bar g_dagger | outside finite baryonic support; Newtonian effective interpretation only | R79 |
+| F03 | Surface-density geometry | DERIVED | Sigma_sheet=g/(2*pi*G); Sigma_spherical_mean=g/(pi*G) | ideal infinite sheet or explicitly defined spherical projected mean | R79 |
+| F04 | Historical dimensionless scale | DERIVED | g_dagger/(c*H0)=0.183 for historical fixed H0; SEED iteration 114 negative coincidence result retained | historical source inputs only | R79 |
+| F05 | Finite optical comparison | CONDITIONAL | alpha_f=(2*b/c^2) integral {[(1-f)g_obs]+c^2 f_prime U}/sqrt(b^2+z^2) dz, U_prime=-g_obs/c^2 | weak static finite path within declared radial interval; first order in potentials | R79 |
+
+## [P033](../papers/P033/paper.pdf) · revision 1
+
+- **A01** Conditional STO angular phase integral
+- **A02** Positive imported evaporation coefficient and finite mass cutoff
+- **A03** Historical de Sitter approximation and toy absorption
+- **A04** Flat dust plus Lambda Hubble sphere
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Phase and cycles | DERIVED | N=Phi/(2pi)=integral M c² dt/h | specified positive mass history | R80 |
+| F02 | Variable emission | CONDITIONAL | t=G²/(hbar c⁴) integral M²/g dM; Phi=G²/(hbar² c²) integral M³/g dM | finite positive cutoff | R80 |
+| F03 | Cooling crossing | CONDITIONAL | t0<=t_cross<=t0-ln(1-zeta)/H_L | zeta<1 and initially hotter bath | R80 |
+| F04 | Entropy cutoff | CONDITIONAL | Phi=(s0²-sf²)/(64pi²g); N=Phi/(2pi) | constant g; s=S/k_B | R80 |
+| F05 | Hubble sphere history | CONDITIONAL | integral M_H dt=c³/(6GH0²) | flat dust+Lambda from bang to a=1 | R80 |
+
+## [P034](../papers/P034/paper.pdf) · revision 1
+
+- **A01** Four-dimensional GR with signature (-,+,+,+), kappa=8piG/c^4 and positive four-volume measure
+- **A02** Closure Lambda=kappa<T>_4/4 is conditional on the separate global premise <R>_4=0
+- **A03** Finite nonzero regulated history volume; exact additive cell volumes and trace integrals
+- **A04** Perfect-fluid sign argument assumes eps>=0 and P>=0; w bounds are history-wide
+- **A05** Flat dust+positive-Lambda and closed-dust cycloid are GR histories used as conditional algebra controls, not O5 solutions
+- **A06** Vacuum shift is T^vac_munu=-rho g_munu; varying shifts require compensating dynamics for conservation
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | History average | DERIVED | <T>_4=integral(T dV4)/integral(dV4)=sum(V_i t_i)/sum(V_i); invariant under exact refinement | finite nonzero four-volume | R81 |
+| F02 | Flat dust history | DERIVED | <T>=-rho_m0 c^2 (t_f-t_i)/I; I=A^3[(sinh(2kt_f)-sinh(2kt_i))/(4k)-(t_f-t_i)/2] | flat dust+positive-Lambda GR background, fixed comoving region | R81 |
+| F03 | Closed dust cycloid | DERIVED | <T>=-(64/35)rho_max c^2; Lambda_O5=-12/(35A^2) | full closed-dust GR cycloid; closure remains conditional | R81 |
+| F04 | Vacuum shift | DERIVED | constant rho: delta(T_munu-g_munu<T>/4)=0; varying rho: deltaS_munu=-g_munu(rho-<rho>) | trace-subtracted source on finite-volume domain | R81 |
+| F05 | Conditional closure sign | CONDITIONAL | Lambda_O5=kappa<T>_4/4; Lambda>0 iff integral(3P-eps)dV4>0 | global <R>_4=0 and declared history | R81 |
+
+## [P035](../papers/P035/paper.pdf) · revision 1
+
+- **A01** DD weak linear scalar model with adjustable kinetic coefficient k
+- **A02** Known distinct source and probe composition charges
+- **A03** Universal TC6 and historical E8b input
+- **A04** Calibrated transition sensitivity and potential
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Scalar exchange | CONDITIONAL | V=-GMm/r(1+alpha_E alpha_B/k) | weak point source | R82 |
+| F02 | Two-source inverse | CONDITIONAL | Y=(D2-D1)/(Q2-Q1); X=D1-YQ1 | distinct Q and Y>=0 | R82 |
+| F03 | Universal PPN | CONDITIONAL | f=d_g²/(1+d_g²); gamma=1-2f | universal coupling | R82 |
+| F04 | Free-fall inverse | CONDITIONAL | D_E/k=eta a_bar/(g_N DeltaQ) | nonzero g_N, a_bar, DeltaQ | R82 |
+| F05 | Clock ratio | CONDITIONAL | delta ln(nu_i/nu_j)=-DeltaK D_E U | known sensitivity or product ambiguity | R82 |
+
+## [P036](../papers/P036/paper.pdf) · revision 1
+
+- **A01** Classical real scalar on flat four-dimensional Minkowski spacetime with signature (-,+,+,+), smooth field, natural units
+- **A02** Specified improved stress tensor with coefficient xi and on-shell equation box(phi)=V'(phi)
+- **A03** Periodic mode is averaged over full temporal and spatial periods; periodic fluxes cancel and its declared integrated four-momentum defines a model-specific invariant
+- **A04** Finite smooth spacetime slab and boundary flux prescribed explicitly
+- **A05** Classical differentiable potential; no quantum anomaly or curved-space terms
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Conformally improved massive scalar | DERIVED | T=-m^2 phi^2; for m>0, pointwise zeros at phi=0 do not imply T identically zero | Box(phi)=m^2 phi, xi=1/6 | R83 |
+| F02 | Periodic massive scalar mode | CONDITIONAL | <T>=-m^2 Phi^2/2; <T>/(E/V)=-m^2/omega^2; for m>0 <T>/(E_inv/V)=-m/omega | omega^2=k^2+m^2; m>0 for invariant-energy ratio; m=0,k>0 gives null total four-momentum | R83 |
+| F03 | Massless nonconformal scalar and Maxwell control | DERIVED | T_scalar=(6xi-1)(partial phi)^2; T_Maxwell=(1-n/4)F_ab F^ab | Massless scalar on shell; Maxwell in n spacetime dimensions | R83 |
+| F04 | Improvement difference on finite slab | DERIVED | Delta T=3 Delta xi box(phi^2); integral_Omega Delta T d^4x=3 Delta xi integral_boundary n^mu partial_mu(phi^2) dSigma | Smooth field and stated boundary/periodicity conditions | R83 |
+| F05 | Conformal improvement with general classical potential | DERIVED | xi=1/6: T=phi V'(phi)-4V(phi); V=m^2 phi^2/2+lambda phi^4/4+V0 gives T=-m^2 phi^2-4V0 | Flat four-dimensional classical theory, on shell | R83 |
+
+## [P037](../papers/P037/paper.pdf) · revision 1
+
+- **A01** Classical smooth curved scalar with nonminimal action and Einstein equation
+- **A02** Classical flat four-dimensional free Proca
+- **A03** Orthogonal periodic modes, common positive mass, positive mean energies
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Nonminimal scalar | CONDITIONAL | T=(6xi-1)[(nabla phi)^2+xi R phi²]+6xi phi V_prime-4V | classical curved scalar on shell | R84 |
+| F02 | Effective Einstein coefficient | CONDITIONAL | (1/kappa-xi phi²)G_mu_nu=T_can+xi(g_mu_nu box-nabla_mu nabla_nu)phi² | division only if coefficient nonzero | R84 |
+| F03 | Proca trace | DERIVED | T=-m² A_mu A^mu | flat 4D free Proca; local vector norm | R84 |
+| F04 | Mode mixture | CONDITIONAL | T_int/E=-sum(E_j/E)m²/omega_j²; sharp spectral endpoint bounds | orthogonal periodic massive modes | R84 |
+| F05 | Equal energy momentum | COUNTEREXAMPLE | (E,P) equal, trace/E=-1 vs -m²/(m²+k²) | rest vs counterpropagating periodic modes | R84 |

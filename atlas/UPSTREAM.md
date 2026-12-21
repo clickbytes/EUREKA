@@ -220,3 +220,32 @@ transition frequencies; counter-controls show distinct transition
 sensitivities can mimic a disagreement. Optical E8 potential share
 is not the same parameter as body composition sensitivity.
 [R78 evidence](../experiments/R78/RUN-001.md).
+
+## R79 — Radial acceleration and the optical mass ambiguity
+
+Historical mass-confusion radial fit is strictly invertible, has bounded relative inverse sensitivity and yields a conditional spherical effective density. Sheet and spherical surface densities differ by two. SEED negative coincidence result retained. STO E8 permits the same acceleration with different deflection; variable split adds a derivative term. No new empirical fit.
+[Five-target graph and evidence](../experiments/R79/PLAN.md) · [run](../experiments/R79/RUN-001.md).
+
+## R80 — Phase counts and histories with changing mass
+
+STO E3 defines a full cycle, while E5 and mass-confusion C-0002 label angular phase as ticks; cycle counts differ by 2pi. Variable emission changes scaling and finite mass cutoffs yield entropy differences. A bounded absorption toy model encloses the crossing time. Flat dust+Lambda integrated changing Hubble-sphere mass differs from the snapshot product by 1/(3 Omega_m H0 t0). No operational black-hole or cosmological clock claim.
+[Five-target graph and evidence](../experiments/R80/PLAN.md) · [run](../experiments/R80/RUN-001.md).
+
+## R81 — History averages and conditional trace closure
+
+STO closure requires actual four-volume weights, constant vacuum shifts cancel while varying shifts leave a residual. Finite flat dust+positive-Lambda GR history gives negative inferred closure; closed cycloid yields -64/35 times maximum-expansion dust energy density. Dust and radiation cannot yield positive closure under the stated premise; sufficient stiff weight can. These GR controls are not self-consistent closure solutions.
+[Five-target graph and evidence](../experiments/R81/PLAN.md) · [run](../experiments/R81/RUN-001.md).
+
+## R82 — Scalar charge normalization and source-composition observables
+
+DD scalar exchange coefficient is 1/k; k=1/2 reproduces the wrong factor two. Two source compositions identify d_q² and d_q d_g with simultaneous sign ambiguity. Historical universal PPN inverse gives M*/M_Pl >=399.99749999, compared with linearized 400. Exact Eotvos inverse needs calibrated mean acceleration and unknown transition sensitivity adds product ambiguity. No new empirical bounds.
+[Five-target graph and evidence](../experiments/R82/PLAN.md) · [run](../experiments/R82/RUN-001.md).
+
+## R83 — Local field trace, improvement and finite-time accumulation
+
+Massive conformally improved scalar may have zero trace at an individual field node. A periodic traveling mode has distinct trace ratios to lab energy and to the invariant norm. The massless traveling invariant norm vanishes. Massless canonical standing wave may have nonzero trace; conformal improvement and Maxwell n=4 controls vanish. Finite slab improvement is a boundary flux. General classical conformal potential gives T=phi V_prime-4V.
+[Five-target graph and evidence](../experiments/R83/PLAN.md) · [run](../experiments/R83/RUN-001.md).
+
+## R84 — Curved and composite stress-trace records
+
+STO T2 / P036/F05 yields the curved nonminimal scalar trace and effective Einstein coefficient. STO T1/T3 is compared with Proca; P036/F02 yields the weighted trace enclosure and P016/F01 the equal-record obstruction. [Five-target plan](../experiments/R84/PLAN.md) · [run](../experiments/R84/RUN-001.md).
