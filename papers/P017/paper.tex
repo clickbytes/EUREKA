@@ -1,0 +1,186 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P017 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Speed histories and the reconstruction of proper time}
+\heading{01 \quad What a trip record determines}
+Duration and path length give sharp upper and lower bounds on the
+proper time of an ideal clock. Even a second speed moment usually
+leaves a nonzero interval. We derive both intervals and a separate
+coordinate-acceleration constraint. Controls are synthetic.
+
+A01. Work in a flat inertial laboratory with Einstein synchronization,
+$t\in[0,T]$, $T>0$. Use piecewise smooth timelike motion,
+$s(t)=\int_0^t|\dot{\mathbf x}|\,dt$, $D=s(T)$ and standard speed
+$v=ds/dt=|\dot{\mathbf x}|$. The time average is $D/T$. Vector
+velocity averages to displacement divided by $T$. A reversal adds
+length even when displacement vanishes. The distance average of speed
+is $\int v^2dt/D$ when $D>0$.
+With $u=v/c$ and $h(u)=\sqrt{1-u^2}$, assume the Minkowski interval
+and ideal clock hypothesis [1]. Then
+\[
+ c^2d\tau^2=c^2dt^2-ds^2,\qquad
+ \tau=\int_0^T h(u(t))\,dt .
+\]
+This local rule uses no acceleration term. Its physical applicability
+to a particular instrument requires calibration.
+
+\heading{02 \quad A path-coordinate check}
+On each moving segment $dt=ds/v$. Time per length $q_t=1/v$ and
+$q_\tau=h(v/c)/v$ have units s/m. Thus $q_\tau^2=q_t^2-c^{-2}$.
+Multiplying by $c^2ds^2$ recovers the same interval. Sum segments
+separately, adding the duration $S$ of the finitely many stops:
+\[
+ T=S+\sum\int \frac{ds}{v},\qquad
+ \tau=S+\sum\int \sqrt{v^{-2}-c^{-2}}\,ds .
+\]
+At a stop $s$ cannot parametrize time. Isolated zeros are treated by
+improper limits. $T/D$ includes $S/D$ in addition to the moving path
+average of $1/v$. For $D=0$, $v=0$ almost everywhere and $\tau=T$.
+A null segment has zero interval, with no photon rest frame.
+
+\heading{03 \quad Exact range at fixed distance (A02)}
+Let $0<B=V/c<1$, $0\le u\le B$, $\mu=D/(cT)$.
+Since $h''(u)=-(1-u^2)^{-3/2}<0$, Jensen [2] gives
+$\tau/T\le h(\mu)$ with equality precisely for constant speed almost
+everywhere. The chord $h(u)\ge1-u(1-h(B))/B$ gives the lower bound.
+Strict concavity forces equality only at $0,B$, with time fraction
+$\mu/B$ at the cap. Any convex mixture of the two occupation laws
+is realized by concatenating scaled durations. Hence there are no gaps.
+For $D=VT$ both solutions coincide, as for $D=0$.
+
+\newpage
+\banner{TRIP CONTROLS}
+\heading{04 \quad Same endpoints and different elapsed times}
+Take $T=1$ Julian year (365.25 days), $cT=1$ light-year, $D=cT/2$.
+All motion is forward. A uses $u=0.5$. B uses $0.1,0.9$ for equal
+times. Their path fractions in B are $0.1,0.9$. The distance integrals
+give $0.05h(.1)/.1+0.45h(.9)/.9$ for B in years, exactly the
+time average. The smooth control $u=.5-.4\cos(\pi t/T)$ has the same
+mean and still gives strict Jensen inequality. Smooth approximations
+to B using $.5+.4\tanh[k(t/T-.5)]$ preserve the mean by reflection
+and approach B's integral by dominated convergence as $k\to\infty$.
+
+\includegraphics[width=\linewidth]{trips.png}
+{\small A and B meet again after one year. The shaded region is the
+exact range at each distance for a common cap. Points mark all three
+clocks. The plotted ordinates are in laboratory units.}
+
+\[
+\begin{array}{lrr}
+ &\tau/T\ \text{by time}&\tau/T\ \text{by path}\\\hline
+ A&0.866025403784439&0.866025403784439\\
+ B&0.715438665730344&0.715438665730344\\
+ \text{Smooth}&0.795038121710081&0.795038121710081
+\end{array}
+\]
+A exceeds B by 55.0018060743 days. A half-time stop followed by
+$0.8c$ gives $0.8T$. Reversing $0.5c$ halfway gives A's elapsed time
+with zero displacement. These examples separate INC-01, 05 and 09.
+
+\newpage
+\banner{ADDITIONAL INFORMATION}
+\heading{05 \quad What a second moment buys (A03)}
+Let $m=\E_t u^2$. Positivity of variance and $u(B-u)\ge0$ imply
+$\mu^2\le m\le B\mu$. At either endpoint the earlier equality profiles
+are forced. Otherwise $0<\mu<B$. The following two laws both match
+the moments, proving feasibility as well:
+\[
+ a=\frac{B\mu-m}{B-\mu},\quad b=\frac m\mu,\qquad
+ \begin{array}{c|cc}
+ &\text{speeds}/c&\text{fraction at higher speed}\\\hline
+ - &a,B&(\mu-a)/(B-a)\\
+ + &0,b&\mu/b
+ \end{array}
+\]
+Indeed $0<a<\mu<b<B$. The weights fix the mean, and
+$\E[(u-l)(u-r)]=0$ on a two-point support $l,r$ fixes
+$m=(l+r)\mu-lr$. Write $H(l,r)$ for the linear interpolation of
+$h(l),h(r)$ at $\mu$. Then
+\[
+ \boxed{H(a,B)\le \tau/T\le H(0,b).}
+\]
+For the lower bound take the quadratic matching $h$ at $a,B$ and
+its slope at $a$. The interpolation error is
+$h'''(\xi)(u-a)^2(u-B)/6\ge0$, since
+$h'''(x)=-3x(1-x^2)^{-5/2}$. For the upper interpolate at $0,b$
+with double node $b$. The error has sign of $-u(u-b)^2$.
+These remainders follow by subtracting a multiple of the nodal cubic
+to create a fourth zero counting multiplicity and applying Rolle
+three times. Quadratic expectations depend only on the two moments.
+Equality requires the indicated support almost everywhere. Mixtures
+again fill the interval. This is a bounded moment problem [3].
+
+For $B=.8,\mu=.4,m=.2$, M spends equal times at $.2,.6$,
+N spends fractions $(1,6,1)/8$ at $0,.4,.8$. Both fit, yet their
+times are $.889897949T$ and $.887386354T$. The sharp endpoints
+are $.883151361T$ and $.892820323T$. At low speeds
+$\tau/T=1-m/2-\E_t u^4/8+O(B^6)$, so an accurate low-order
+estimate can coexist with ambiguity.
+
+\heading{06 \quad Which extra channel?}
+The normalized time occupation measure $\nu(A)=T^{-1}\int
+{\bf1}_{u(t)\in A}dt$ gives $\tau/T=\int h\,d\nu$, independent of order.
+For three known distinct levels and an interior mean, one extra second
+moment resolves the fractions by the invertible Vandermonde system.
+For arbitrary speeds, no finite list of ordinary power moments works
+universally. Interpolate $h$ on $n+1$ distinct nodes by a polynomial
+of degree at most $n$. Choose another point where it differs, possible
+since $h$ is nonpolynomial. Evaluation there minus the weighted nodal
+interpolant annihilates all such polynomials, including one. Normalize
+its positive and negative weights separately to obtain two probability
+laws with equal moments through $n$ and different clock readings.
+
+\newpage
+\banner{LIMITS AND VERIFICATION}
+\heading{07 \quad Massive limit and noisy records}
+As $B\uparrow1$ the lower endpoint tends to $T-D/c$. For $0<D<cT$,
+$h(u)>1-u$ wherever $0<u<1$. The infimum is approached by faster
+and shorter moving phases but never attained by massive trajectories.
+$D=cT$ is infeasible for them. The upper endpoint survives.
+At fixed $T,B$, clip a measured mean interval to $[0,B]$ and reject
+an empty intersection. Evaluate the decreasing lower bound at its right
+end and the upper at its left. Endpoint sensitivities in units of $T$
+are $B/(1+h(B))$ and $\mu/h(\mu)$ in magnitude. The latter diverges
+near light speed even when speed is known to be constant.
+
+\heading{08 \quad Bounded coordinate acceleration (A04)}
+Restrict to forward straight motion, free initial and final speeds,
+$|\dot v|\le A$ almost everywhere with $v$ Lipschitz, $A>0$.
+For $y=t/T$ let $k=AT/c$ and
+$r(y)=\min(B,\max(0,d+ky))$. Choose $d$ for mean $\mu$ by continuity
+from the all-zero to the all-cap profile. The exact minimum is
+$T\int_0^1 h(r(y))dy$. Constant speed still maximizes time.
+
+To prove this, sort any feasible speed into increasing quantiles $w$.
+These retain the occupation law and are $k$-Lipschitz. Indeed, crossing
+any interior band $(l,r)$ of the speed range takes at least $(r-l)/k$
+of normalized time by continuity and the slope constraint. Between two
+quantile ranks the mass strictly between their values is at most the
+rank difference. Together these give the claim, including atoms by
+limits. On the ramp $w-r$ is nonincreasing, before it nonnegative
+and after it nonpositive. Equal means force a crossing unless identical.
+Subtract the tangent at the crossing speed from $h$. The residual
+increases to that speed and decreases thereafter, so it is pointwise
+larger for $w$ than for $r$ in the weak sense. The tangent integrates
+equally. Strictness requires identical sorted profiles for equality.
+Continuous interpolation with constant speed fills the range.
+At $B=.8,k=1,\mu=.4$, the ramp spans $.1$ to $.9$ in $y$, giving
+$.4+\arcsin(.8)/2= .863647609$ in units of $T$, above the jump
+minimum $.8$. Fixed endpoint speeds and proper acceleration remain open.
+
+\heading{09 \quad Numerical audit and references}
+{\small R61 used SymPy and midpoint sums versus exact segments and
+60-digit quadrature. For the smooth path we inverted $s(t)$ by bisection.
+From 64 to 256 equal path cells the absolute error fell from
+$6.01\,10^{-7}$ to $1.00\,10^{-16}$ in $T$ units. At 4096 cells all
+cases met $10^{-7}$ absolute and $10^{-6}$ relative tolerance after
+repairing reciprocal cancellation. See R61 logs for the failed run.
+
+[1] Proper time, Barcelona repository, \S2.5 (excerpt).
+[2] Columbia, Jensen's Inequality, slide 4.
+[3] NBS, Bounds on a distribution function that are functions of moments
+to order four, p. 377. Context only. Full links in docs/SOURCES.md.}
+\finalpage
+\end{document}

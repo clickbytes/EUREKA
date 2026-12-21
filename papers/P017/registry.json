@@ -1,0 +1,73 @@
+{
+  "paper": "P017",
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Flat inertial lab, ideal clock, path length and finite stops",
+    "A02": "0<=u<=B<1, B>0, jumps permitted",
+    "A03": "Measured second moment m",
+    "A04": "Forward Lipschitz speed, free endpoint speeds, coordinate acceleration cap"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Clock",
+      "status": "EQUIVALENT",
+      "parents": [
+        "A01"
+      ],
+      "expression": "tau=integral h dt=S+sum integral h ds/v",
+      "domain": "moving segments v>0",
+      "check": "R61"
+    },
+    {
+      "id": "F02",
+      "model": "Mean",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "A02",
+        "P016/F01"
+      ],
+      "expression": "1-mu(1-h(B))/B <= tau/T <= h(mu)",
+      "domain": "0<=mu<=B",
+      "check": "R61"
+    },
+    {
+      "id": "F03",
+      "model": "Two moments",
+      "status": "DERIVED",
+      "parents": [
+        "F02",
+        "A03"
+      ],
+      "expression": "H((B mu-m)/(B-mu),B) <= tau/T <= H(0,m/mu)",
+      "domain": "mu²<m<B mu",
+      "check": "R61E"
+    },
+    {
+      "id": "F04",
+      "model": "Occupation",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "P016/F01"
+      ],
+      "expression": "tau/T=integral h dnu",
+      "domain": "time distribution",
+      "check": "R61"
+    },
+    {
+      "id": "F05",
+      "model": "Ramp",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "A04"
+      ],
+      "expression": "minimum tau/T=integral h(clip(d+ATy/c,0,B)) dy",
+      "domain": "0<B<1 and feasible mean",
+      "check": "R61E"
+    }
+  ],
+  "revision": 1
+}

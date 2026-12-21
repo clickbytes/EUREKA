@@ -1,0 +1,39 @@
+\titleline{Proper time from speed records}
+In one flat inertial frame, $T>0$ in seconds, path length $D$ in metres,
+speed $v=ds/dt$, $0\le v\le V<c$ in m/s. Write $u=v/c$,
+$B=V/c>0$, $\mu=D/(cT)\in[0,B]$, $h(u)=\sqrt{1-u^2}$.
+Time averages are normalized by $T$. An ideal clock reads
+\[
+ \boxed{\tau=\int_0^T h(u(t))dt=S+\sum_{\rm moving}\int h(v/c)\,ds/v}
+\]
+with stop duration $S$. Use the time integral at rest. Direction
+changes preserve the contribution of a given speed.
+\heading{F02 \quad Distance, duration and cap}
+\[
+ \boxed{T-\frac{D}{V}\left(1-\sqrt{1-V^2/c^2}\right)
+ \le\tau\le T\sqrt{1-\frac{D^2}{T^2c^2}}}
+\]
+Minimum: move at $V$ for $D/V$ and rest otherwise. Maximum: constant
+speed $D/T$. Any ordering works, up to sets of zero duration. All
+intermediate times occur if jumps are allowed. Without a common cap,
+$\inf\tau=T-D/c$ is unattained for massive motion with $0<D<cT$.
+At $D=0$ only $\tau=T$ occurs.
+
+\heading{F03--F04 \quad More speed data}
+For $m=\E_t u^2$ strictly between $\mu^2$ and $B\mu$, write
+$a=(B\mu-m)/(B-\mu)$, $b=m/\mu$ and
+$H(l,r)=[(r-\mu)h(l)+(\mu-l)h(r)]/(r-l)$. Then
+\[
+ \boxed{H(a,B)\le\tau/T\le H(0,b),\qquad \tau/T=\int h\,d\nu.}
+\]
+Equality uses only the corresponding two speeds in units of $c$ with
+weights fixed by the mean. Boundary moments force constant or stop-cap
+motion respectively. The full time distribution $\nu$ suffices.
+
+\heading{F05 \quad Free endpoint speeds, straight forward motion}
+For Lipschitz $v$ with $|dv/dt|\le A$ (coordinate, m/s$^2$), set
+$r(y)=\min(B,\max(0,d+ATy/c))$ with $\int_0^1r\,dy=\mu$.
+\[
+ \boxed{\tau_{\min}=T\int_0^1h(r(y))\,dy,\qquad \tau_{\max}=Th(\mu).}
+\]
+The clipped ramp and constant profile attain the bounds respectively.
