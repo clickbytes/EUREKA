@@ -4,72 +4,72 @@ Generated from [research priorities](research-priorities.json). Scores schedule 
 
 ~~~mermaid
 flowchart TD
-    P057_F02["P057/F02"] --> review["Independent review"]
-    P051_F04["P051/F04"] --> review["Independent review"]
-    P050_F05["P050/F05"] --> review["Independent review"]
-    P053_F04["P053/F04"] --> review["Independent review"]
-    P046_F01["P046/F01"] --> review["Independent review"]
+    P074_F05["P074/F05"] --> review["Independent review"]
+    P073_F04["P073/F04"] --> review["Independent review"]
+    P070_F04["P070/F04"] --> review["Independent review"]
+    P072_F03["P072/F03"] --> review["Independent review"]
+    P065_F01["P065/F01"] --> review["Independent review"]
     review --> next[Select next five]
 ~~~
 
-### [P057/F02](../papers/P057/registry.json) · 0.830
+### [P074/F05](../papers/P074/registry.json) · 0.850
 
-Which emission order minimizes mass action for a fixed photon list and unequal waiting times?
+Does measuring the exact mean Lorentz factor improve the two-fifths rate?
 
-R101 enumerated six orders. R111 asks whether a subset recursion and a local swap test can replace enumeration.
+The diluted endpoint pair obeys a common upper budget. Its two mean values need not agree. Test exact equality with an extra compensating atom.
 
-### [P051/F04](../papers/P051/registry.json) · 0.810
+### [P073/F04](../papers/P073/registry.json) · 0.830
 
-How much spectral information do simultaneous signed force and unsigned energy readings recover?
+Can three calibrated phase settings identify more than two closed histories when visibility varies?
 
-R112 extends the collinear Doppler example to finite coverage and noisy channels.
+A wider gain gap aliased the two-order example. Optimize the least pair separation over a finite candidate list.
 
-### [P050/F05](../papers/P050/registry.json) · 0.770
+### [P070/F04](../papers/P070/registry.json) · 0.810
 
-How much does a density cap estimated with uncertainty widen the three-speed error bound?
+Can a complete source and receiver realize the proposed transfer without unrecorded work?
 
-R110 assumes an independently known cap. Uncertainty in that input changes the choice of probe speed.
+At some speeds the alternative ledger requires spacelike net input. Include source recoil and the support that maintains speed.
 
-### [P053/F04](../papers/P053/registry.json) · 0.718
+### [P072/F03](../papers/P072/registry.json) · 0.797
 
-Which integrated bounds remain sharp under a rate cap on emissions?
+What share interval survives if every momentum sample also has an error bar?
 
-R101 resolved fixed-list prefix feasibility. A continuous emission-rate cap requires a new reachable class.
+The exact chain uses fixed momentum knots. Let the same unknown knot enter both neighboring cells.
 
-### [P046/F01](../papers/P046/registry.json) · 0.680
+### [P065/F01](../papers/P065/registry.json) · 0.782
 
-Which additional slope sample most reduces the worst-case finite reconstruction interval?
+How accurately must the two spectral channels be calibrated relative to one another?
 
-R104 bounds reconstruction error for a given grid. Optimizing the next sample is open.
+Test whether one shared gain and one reference line can separate real directional contrast from gain mismatch.
 
 ## Reserve questions
 
-### [P047/F01](../papers/P047/registry.json) · 0.680
+### [P069/F04](../papers/P069/registry.json) · 0.745
 
-Which pressure data and normalization choices determine the integration constant in the cold equation of state?
+How many speed thresholds preserve the quarter-power error guarantee?
 
-F01 reconstructs epsilon/n up to C; F02 is a conditional route to recover C from calibrated lapse and density data.
+The proof uses the entire scan. Quantify discretization under moment matching.
 
-### [P052/F02](../papers/P052/registry.json) · 0.680
+### [P071/F05](../papers/P071/registry.json) · 0.735
 
-How does the recoil mass interval change when the axial second moment is only partially known?
+Is the factor two in the signed-response bound sharp?
 
-F02 gives bounds conditioned on a known axial second moment and identifies s=1 as the unrestricted case.
+Optimize the intercept error after a sign crossing under convexity and limiting slope one.
 
-### [P040/F03](../papers/P040/registry.json) · 0.655
+### [P068/F03](../papers/P068/registry.json) · 0.710
 
-Under the stated DEC caps, when is the pressure bound attained and how does that limit the charge difference?
+Which two radial probes are best if radii and pressures are both uncertain?
 
-F03 gives a pressure cap and a charge-difference bound for a fixed endpoint split.
+Replace exact geometry with calibrated radius intervals and test the approach to the shell.
 
-### [P053/F05](../papers/P053/registry.json) · 0.645
+### [P064/F01](../papers/P064/registry.json) · 0.698
 
-Which support and boundary terms distinguish the closed-coasting mass-phase identity from an emission-impulse claim?
+Can the subset recursion enforce arrival position without storing all paths?
 
-The conditional registry identity explicitly requires complete finite-moment support and excludes an emission impulse.
+Coasting costs depend on the emitted subset. Arrival constraints also depend on accumulated displacement.
 
-### [P017/F05](../papers/P017/registry.json) · 0.635
+### [P067/F05](../papers/P067/registry.json) · 0.670
 
-Which endpoint or feasibility conditions determine the clipped ramp parameter in the minimum proper-time profile?
+Can one known transition calibrate several unknown clock shares if offsets drift?
 
-F05 gives a clipped ramp expression on a feasible-mean domain but does not state the endpoint cases in the formula itself.
+Test shared versus separate nuisance offsets with more than one condition.

@@ -1,222 +1,63 @@
 {
-  "P053/F05": {
-    "question": "Which support and boundary terms distinguish the closed-coasting mass-phase identity from an emission-impulse claim?",
-    "rationale": "The conditional registry identity explicitly requires complete finite-moment support and excludes an emission impulse.",
-    "units": "Energy times time for the integrated terms; mass times c^2 times proper-time increment.",
-    "lost": "An emission-only ledger omits portions of the closed-system history and boundary contribution Delta G.",
-    "recovered": "The stated identity applies to a closed coasting full stress tensor under its support assumptions.",
-    "failure": "Incomplete support, divergent moments, or changing the system boundary invalidates the stated premise.",
-    "labs": [
-      "SPECIAL-THEORY-OF-OBJECTIVITY",
-      "mass-confusion"
-    ],
-    "scores": {
-      "I": 0.9,
-      "T": 0.7,
-      "C": 0.7,
-      "N": 0,
-      "R": 0.7,
-      "F": 0.7
-    },
-    "codes": [
-      "ASM"
-    ]
-  },
-  "P046/F01": {
-    "question": "Which additional slope sample most reduces the worst-case finite reconstruction interval?",
-    "rationale": "R104 bounds reconstruction error for a given grid. Optimizing the next sample is open.",
-    "units": "Dimensionless beta, z, normalized energy f and response g.",
-    "lost": "If the slope map is not injective or the common domain is lost, the dual data need not identify a unique inverse.",
-    "recovered": "On the stipulated strict dual slope domain, f is defined as the Legendre supremum of beta z + g.",
-    "failure": "Failure of strict convexity, slope coverage, or domain matching blocks the proposed uniqueness inference.",
-    "labs": [
-      "SEED",
-      "SIRA"
-    ],
-    "scores": {
-      "I": 0.8,
-      "T": 0.8,
-      "C": 0.8,
-      "N": 0,
-      "R": 0.8,
-      "F": 0.8
-    },
-    "codes": [
-      "INV"
-    ]
-  },
-  "P052/F02": {
-    "question": "How does the recoil mass interval change when the axial second moment is only partially known?",
-    "rationale": "F02 gives bounds conditioned on a known axial second moment and identifies s=1 as the unrestricted case.",
-    "units": "M c^2, L are energies; s is a dimensionless axial second moment.",
-    "lost": "Partial information about s leaves the lower recoil bound uncertain.",
-    "recovered": "A permitted interval for s can be propagated through the displayed mass bounds.",
-    "failure": "The inferred s range must be feasible for the incoming distribution and remain within the registry's assumptions.",
-    "labs": [
-      "SPECIAL-THEORY-OF-OBJECTIVITY",
-      "MATTER"
-    ],
-    "scores": {
-      "I": 0.8,
-      "T": 0.8,
-      "C": 0.8,
-      "N": 0,
-      "R": 0.8,
-      "F": 0.8
-    },
-    "codes": [
-      "BND"
-    ]
-  },
-  "P047/F01": {
-    "question": "Which pressure data and normalization choices determine the integration constant in the cold equation of state?",
-    "rationale": "F01 reconstructs epsilon/n up to C; F02 is a conditional route to recover C from calibrated lapse and density data.",
-    "units": "P/n^2 integrated over n gives energy per particle; C has energy-per-particle units.",
-    "lost": "Pressure data alone leave the additive constant C undetermined.",
-    "recovered": "A valid calibrated pressure and normalization condition can fix C under F02's conditions.",
-    "failure": "Equal lapse and equal q leave C free; incompatible equal q with unequal lapse also defeats the stated inference.",
-    "labs": [
-      "MATTER",
-      "SEED"
-    ],
-    "scores": {
-      "I": 0.8,
-      "T": 0.8,
-      "C": 0.8,
-      "N": 0,
-      "R": 0.8,
-      "F": 0.8
-    },
-    "codes": [
-      "INV",
-      "OBS"
-    ]
-  },
-  "P040/F03": {
-    "question": "Under the stated DEC caps, when is the pressure bound attained and how does that limit the charge difference?",
-    "rationale": "F03 gives a pressure cap and a charge-difference bound for a fixed endpoint split.",
-    "units": "p is pressure; E/V is energy density; Delta Q follows the registry's charge convention.",
-    "lost": "A bound alone does not establish that its cap or charge endpoint is attained by an admissible configuration.",
-    "recovered": "The stated caps imply the displayed pressure and absolute charge-difference bounds under the domain assumptions.",
-    "failure": "Changing the fixed E, a, endpoint split, or DEC assumptions leaves the stated bound's domain.",
-    "labs": [
-      "objectivity",
-      "SPECIAL-THEORY-OF-OBJECTIVITY"
-    ],
-    "scores": {
-      "I": 0.7,
-      "T": 0.8,
-      "C": 0.8,
-      "N": 0,
-      "R": 0.8,
-      "F": 0.8
-    },
-    "codes": [
-      "BND"
-    ]
-  },
-  "P050/F05": {
-    "question": "How much does a density cap estimated with uncertainty widen the three-speed error bound?",
-    "rationale": "R110 assumes an independently known cap. Uncertainty in that input changes the choice of probe speed.",
-    "units": "Dimensionless beta and angular direction cosine mu; moments m0, m1, m2 of the measure.",
-    "lost": "Finite probe data can leave distinct unrestricted measures observationally indistinguishable.",
-    "recovered": "The first three moments within a probe gap determine its polynomial contribution to the sampled response.",
-    "failure": "No recovery claim follows without explicit restrictions and a demonstrated injectivity condition.",
+  "P074/F05": {
+    "question": "Does measuring the exact mean Lorentz factor improve the two-fifths rate?",
+    "rationale": "The diluted endpoint pair obeys a common upper budget. Its two mean values need not agree. Test exact equality with an extra compensating atom.",
+    "units": "Normalized speeds, Lorentz factor and proper time divided by lab time.",
+    "lost": "A bound allows different mean Lorentz factors in the two histories.",
+    "recovered": "With budget slack the sharp exponent is two fifths for the stipulated full scan.",
+    "failure": "The law is already unique at the least feasible budget.",
     "labs": [
       "SIRA",
-      "MATTER"
-    ],
-    "scores": {
-      "I": 1,
-      "T": 0.9,
-      "C": 0.9,
-      "N": 0,
-      "R": 0.9,
-      "F": 0.7
-    },
-    "codes": [
-      "OBS"
-    ]
-  },
-  "P017/F05": {
-    "question": "Which endpoint or feasibility conditions determine the clipped ramp parameter in the minimum proper-time profile?",
-    "rationale": "F05 gives a clipped ramp expression on a feasible-mean domain but does not state the endpoint cases in the formula itself.",
-    "units": "tau/T dimensionless; u and B dimensionless; A is coordinate acceleration and c speed.",
-    "lost": "Mean or feasibility data outside the ramp's admissible range do not determine the stated profile parameter.",
-    "recovered": "The prescribed mean selects a clipped ramp with free endpoint speeds. At the extreme means several offsets give the same constant speed.",
-    "failure": "Infeasible mean or endpoint constraints may make the clipped profile unavailable or nonunique.",
-    "labs": [
-      "time-matters",
-      "SIRA"
-    ],
-    "scores": {
-      "I": 0.7,
-      "T": 0.8,
-      "C": 0.7,
-      "N": 0,
-      "R": 0.8,
-      "F": 0.8
-    },
-    "codes": [
-      "BND"
-    ]
-  },
-  "P053/F04": {
-    "question": "Which integrated bounds remain sharp under a rate cap on emissions?",
-    "rationale": "R101 resolved fixed-list prefix feasibility. A continuous emission-rate cap requires a new reachable class.",
-    "units": "Integral M c^2 d tau has energy-time units; A and c^2|B|^2/A match those units.",
-    "lost": "Relaxation can discard history constraints relevant to endpoint attainment.",
-    "recovered": "The displayed interval bounds the integral under the stated relaxed-profile conditions.",
-    "failure": "The relaxed class and admissible history class may differ; equality needs an explicit admissible extremizer or limiting sequence.",
-    "labs": [
-      "time-matters",
-      "mass-confusion"
-    ],
-    "scores": {
-      "I": 0.95,
-      "T": 0.7,
-      "C": 0.9,
-      "N": 0,
-      "R": 0.9,
-      "F": 0.7
-    },
-    "codes": [
-      "BND"
-    ]
-  },
-  "P057/F02": {
-    "question": "Which emission order minimizes mass action for a fixed photon list and unequal waiting times?",
-    "rationale": "R101 enumerated six orders. R111 asks whether a subset recursion and a local swap test can replace enumeration.",
-    "units": "Energy times lab time, c=1.",
-    "lost": "Endpoint four-momentum omits emission order.",
-    "recovered": "A complete time-ordered photon list fixes coasting states and action.",
-    "failure": "A phase readout also needs an explicit coupling and reference.",
-    "labs": [
-      "SPECIAL-THEORY-OF-OBJECTIVITY",
       "time-matters"
     ],
     "scores": {
       "I": 1,
-      "T": 0.9,
+      "T": 1,
       "C": 1,
       "N": 0,
       "R": 1,
       "F": 1
     },
     "codes": [
-      "DER"
+      "BND",
+      "INV"
     ]
   },
-  "P051/F04": {
-    "question": "How much spectral information do simultaneous signed force and unsigned energy readings recover?",
-    "rationale": "R112 extends the collinear Doppler example to finite coverage and noisy channels.",
-    "units": "Dimensionless rapidity and calibrated spectral energy per volume.",
-    "lost": "One signed scan mixes two spectral tails.",
-    "recovered": "Separating direction resolves each tail over the sampled frequency window.",
-    "failure": "Finite coverage and unknown gain can hide spectral detail.",
+  "P073/F04": {
+    "question": "Can three calibrated phase settings identify more than two closed histories when visibility varies?",
+    "rationale": "A wider gain gap aliased the two-order example. Optimize the least pair separation over a finite candidate list.",
+    "units": "Dimensionless gains and complex visibility, action in units of hbar.",
+    "lost": "An unknown reference removes absolute phase. Orthogonal emitted modes can erase the signal.",
+    "recovered": "The pairwise threshold is exact for two settings with a common offset.",
+    "failure": "Independent offsets or candidate-dependent visibility require a different observation model.",
     "labs": [
-      "SIRA",
-      "MATTER"
+      "time-matters",
+      "SPECIAL-THEORY-OF-OBJECTIVITY"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 0.95,
+      "C": 1,
+      "N": 0,
+      "R": 0.95,
+      "F": 0.95
+    },
+    "codes": [
+      "INV",
+      "OBS"
+    ]
+  },
+  "P070/F04": {
+    "question": "Can a complete source and receiver realize the proposed transfer without unrecorded work?",
+    "rationale": "At some speeds the alternative ledger requires spacelike net input. Include source recoil and the support that maintains speed.",
+    "units": "Energy in joules and momentum in kg m/s in one calibrated lab.",
+    "lost": "Receiver motion alone loses the transfer mechanism and the energy zero.",
+    "recovered": "Two nonnegative incident null energies require a future-causal input.",
+    "failure": "A kinematically valid ledger alone supplies no emission or absorption dynamics.",
+    "labs": [
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "SEED",
+      "time-matters"
     ],
     "scores": {
       "I": 1,
@@ -225,6 +66,169 @@
       "N": 0,
       "R": 0.9,
       "F": 0.9
+    },
+    "codes": [
+      "ASM",
+      "OBS"
+    ]
+  },
+  "P072/F03": {
+    "question": "What share interval survives if every momentum sample also has an error bar?",
+    "rationale": "The exact chain uses fixed momentum knots. Let the same unknown knot enter both neighboring cells.",
+    "units": "Normalized speed, momentum, response and share.",
+    "lost": "Separate interval choices can use incompatible values at the same measurement.",
+    "recovered": "All contiguous rate constraints are sharp with exact momentum samples.",
+    "failure": "Unordered or miscalibrated knots can make the record infeasible.",
+    "labs": [
+      "SEED",
+      "time-matters",
+      "SIRA"
+    ],
+    "scores": {
+      "I": 0.95,
+      "T": 0.95,
+      "C": 0.95,
+      "N": 0,
+      "R": 0.9,
+      "F": 0.9
+    },
+    "codes": [
+      "INV"
+    ]
+  },
+  "P065/F01": {
+    "question": "How accurately must the two spectral channels be calibrated relative to one another?",
+    "rationale": "Test whether one shared gain and one reference line can separate real directional contrast from gain mismatch.",
+    "units": "Pressure and flux divided by c in J per cubic metre, frequency relative to threshold.",
+    "lost": "A signed channel alone mixes two directional tails.",
+    "recovered": "Ideal signed and unsigned channels recover both tails on the scanned window.",
+    "failure": "Unknown relative gain and out-of-window lines can defeat the inversion.",
+    "labs": [
+      "MATTER",
+      "SIRA"
+    ],
+    "scores": {
+      "I": 0.95,
+      "T": 0.9,
+      "C": 0.95,
+      "N": 0,
+      "R": 0.9,
+      "F": 0.85
+    },
+    "codes": [
+      "INV"
+    ]
+  },
+  "P069/F04": {
+    "question": "How many speed thresholds preserve the quarter-power error guarantee?",
+    "rationale": "The proof uses the entire scan. Quantify discretization under moment matching.",
+    "units": "Normalized scan distance and target contrast.",
+    "lost": "Interpolation between sample points is absent from the finite data.",
+    "recovered": "The full scan gives a sharp quarter-power modulus for the square-root target.",
+    "failure": "Incomplete endpoint coverage changes the question.",
+    "labs": [
+      "SIRA",
+      "MATTER"
+    ],
+    "scores": {
+      "I": 0.9,
+      "T": 0.85,
+      "C": 0.85,
+      "N": 0,
+      "R": 0.9,
+      "F": 0.9
+    },
+    "codes": [
+      "BND"
+    ]
+  },
+  "P071/F05": {
+    "question": "Is the factor two in the signed-response bound sharp?",
+    "rationale": "Optimize the intercept error after a sign crossing under convexity and limiting slope one.",
+    "units": "Dimensionless energy and squared-norm residual.",
+    "lost": "Finite speeds leave the asymptote unobserved.",
+    "recovered": "The global signed bound is twice the square root of the residual tolerance.",
+    "failure": "Without a limiting slope constraint the global discrepancy can diverge.",
+    "labs": [
+      "SEED",
+      "time-matters"
+    ],
+    "scores": {
+      "I": 0.8,
+      "T": 0.85,
+      "C": 0.95,
+      "N": 0,
+      "R": 0.85,
+      "F": 0.9
+    },
+    "codes": [
+      "BND"
+    ]
+  },
+  "P068/F03": {
+    "question": "Which two radial probes are best if radii and pressures are both uncertain?",
+    "rationale": "Replace exact geometry with calibrated radius intervals and test the approach to the shell.",
+    "units": "Radii in m, pressure in Pa, dimensionless logarithmic clock ratios.",
+    "lost": "An exterior record loses the pressure contrast at fixed total source energy.",
+    "recovered": "Two interior clocks recover pressure under the weak static model and calibrated geometry.",
+    "failure": "Coincident radii or probe backreaction invalidate the ideal inverse.",
+    "labs": [
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "SIRA"
+    ],
+    "scores": {
+      "I": 0.8,
+      "T": 0.8,
+      "C": 0.9,
+      "N": 0,
+      "R": 0.85,
+      "F": 0.85
+    },
+    "codes": [
+      "INV"
+    ]
+  },
+  "P064/F01": {
+    "question": "Can the subset recursion enforce arrival position without storing all paths?",
+    "rationale": "Coasting costs depend on the emitted subset. Arrival constraints also depend on accumulated displacement.",
+    "units": "Energy times time for action, distance in c=1 units.",
+    "lost": "The emitted subset forgets how each intermediate state was reached.",
+    "recovered": "The existing recursion solves unconstrained order extrema.",
+    "failure": "Equal final momentum need not guarantee spatial closure.",
+    "labs": [
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "mass-confusion"
+    ],
+    "scores": {
+      "I": 0.85,
+      "T": 0.75,
+      "C": 0.85,
+      "N": 0,
+      "R": 0.8,
+      "F": 0.85
+    },
+    "codes": [
+      "OBS"
+    ]
+  },
+  "P067/F05": {
+    "question": "Can one known transition calibrate several unknown clock shares if offsets drift?",
+    "rationale": "Test shared versus separate nuisance offsets with more than one condition.",
+    "units": "Dimensionless response and clock shares.",
+    "lost": "Unknown normalization leaves a common scaling freedom.",
+    "recovered": "A known nonzero momentum and calibrated response derivative fix one share.",
+    "failure": "Multiple unanchored species need not identify the absolute scale.",
+    "labs": [
+      "time-matters",
+      "SEED"
+    ],
+    "scores": {
+      "I": 0.8,
+      "T": 0.75,
+      "C": 0.8,
+      "N": 0,
+      "R": 0.8,
+      "F": 0.8
     },
     "codes": [
       "INV"
