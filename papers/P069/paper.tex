@@ -1,0 +1,132 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P069 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{A common modulus of reconstruction}
+\heading{01 \quad When is exact reconstruction stable?}
+Let $X$ be the admissible state space, $R:X\to S$ its record in a metric
+space, and $Y:X\to\mathbb R$ a bounded target. Exact reconstruction means
+that $Y$ is constant on each exact record fibre, as in P016/F01. Define
+the record modulus
+\[
+\omega(\delta)=\sup\{|Y(x)-Y(x')|:d_S(Rx,Rx')\le\delta\}.
+\]
+If $X$ is compact and $R,Y$ continuous, a sequence of pairs with record
+distance tending to zero has a convergent subsequence. Its limit is an
+exact fibre pair, so exactness and continuity force target difference to
+zero. Thus $\omega(\delta)\to0$. The hypotheses matter: on the
+noncompact space $(0,\infty)$, $R(x)=x$ and $Y(x)=\sin(x^2)$ give exact
+reconstruction with bounded target but no uniform modulus. The pairs
+$\sqrt{2\pi n+\pi/2}$ and $\sqrt{2\pi n+3\pi/2}$ have record distance
+tending to zero and target difference two.
+
+\heading{02 \quad Sharp deterministic minimax radius}
+For observation $s$ and absolute record tolerance $\delta$, collect all
+feasible target values
+$Z_s=\{Y(x):d_S(Rx,s)\le\delta\}$. If it is nonempty and bounded, its
+midrange estimate $(\inf Z_s+\sup Z_s)/2$ has worst absolute error
+$(\sup Z_s-\inf Z_s)/2$. No other estimate can improve this: distances
+to the two limiting endpoints cannot both be less than half the width.
+The statement uses supremum risk, so open target ranges are allowed and
+their extreme values need not be attained. An empty feasible set rejects
+the observation; an unbounded target range has no finite guarantee.
+
+If record space is normed, two feasible states for one observation can
+have records separated by as much as $2\delta$. Conversely any two
+records within $2\delta$ share their midpoint as a possible observation.
+Therefore the all-observation minimax risk is exactly
+$\omega(2\delta)/2$. This factor two comes from independent errors of
+opposite sign. For record spaces without midpoint balls the expression is
+only an upper bound.
+
+\heading{03 \quad Composition can lose sharpness}
+For maps $G:S\to T$ and $H:T\to\mathbb R$ with compatible metrics,
+substitution yields
+$\omega_{H\circ G}(r)\le\omega_H(\omega_G(r))$. The bound needs the
+same intermediate values and metric in both moduli. It can be loose:
+$G(x)=x^2$ on $[0,1]$ has modulus $2r-r^2$ for $0\le r\le1$, while $H(y)=\sqrt y$ has
+modulus $\sqrt r$, but $H(G(x))=x$ is Lipschitz with modulus $r$.
+Exponent arithmetic alone neither proves compatibility nor sharpness.
+
+\newpage
+\banner{WORKING PAPER}
+\titleline{How the target changes the answer}
+\heading{04 \quad Detector, band, and proper-time examples}
+Under the matched-moment P054 ideal absorber law, a $C^3$ angular acceptance obeys
+$|\Delta\langle A\rangle|\le\delta\|A'''\|_1/4$ from a full scan.
+The unrestricted band target behaves differently: P054/F04 has fixed
+moment measures whose band contrast tends to $1/3$ while scan distance
+tends to zero, so exact band recovery has no vanishing common modulus.
+P063 restores a worst-case $O(\epsilon^{1/3})$ band bound only with its
+declared density cap and finite-stencil error conditions.
+
+P059/F02 gives $W_1\le6\delta^{1/3}$ for matched-moment measures under
+the complete calibrated scan. P062/F03 gives
+$|\Delta E\sqrt{1-U^2}|\le\sqrt{2W_1}$ for speed laws on $[0,1]$.
+If the same probability laws on $[0,1]$ satisfy both sets of premises,
+composition gives $|\Delta E h|\le\sqrt{12}\,\delta^{1/6}$. The direct
+bound on the next page improves this exponent. Identifying an angular
+distribution with a speed law would require a separate physical model.
+
+\heading{05 \quad A measurement can strictly improve the radius}
+Adding a deterministic channel refines each feasible set, so its target
+diameter and minimax radius cannot increase. For a finite control, take
+two-bin states $(a,b)=(1/2,1/2),(0,1),(1,0)$, record the mean
+$r=(a+b)/2$, and target the mean square $Y=(a^2+b^2)/2$. All three have
+$r=1/2$ and targets $1/4,1/2,1/2$, giving old radius $1/8$. Recording the
+first bin $a$ separates the constant state from the mixed states and
+determines $Y$ exactly; the new radius is zero.
+
+\heading{06 \quad Units and unknown offsets}
+If the record metric scales by $a>0$ and the scalar target changes to
+$bY+c$, its modulus is $|b|\omega(\delta/a)$. If an unobserved scalar
+offset in $[-B,B]$ enters the record additively, two records can be
+brought within $\delta$ exactly when the original distance is at most
+$\delta+2B$. Thus the augmented-state modulus is
+$\omega(\delta+2B)$. This uses an independent nuisance choice under
+each candidate and fails for an offset already eliminated by differences.
+
+\newpage
+\banner{WORKING PAPER}
+\titleline{A sharp quarter-power exponent}
+\heading{07 \quad Direct scan estimate}
+Let $\sigma=P-Q$ for laws on $[0,1]$ with equal first two moments.
+Write $K(t)=\int(u-t)|u-t|\,d\sigma$, $\delta=\|K\|_\infty$.
+Matching makes $K$ zero outside $[0,1]$ and $K^{(3)}=-4\sigma$.
+For $h=\sqrt{1-u^2}$ replace $h$ by $h_r=\sqrt{1+r-u^2}$.
+The error $h_r-h$ lies in $[0,\sqrt r]$. Its two expectations
+differ by at most $\sqrt r$. Integrating by parts distributionally
+with a smooth extension of $h_r$ gives
+\[
+ \left|\int h\,d\sigma\right|
+ \le\sqrt r+\tfrac14\delta\|h_r^{(3)}\|_{L^1[0,1]},
+ \quad \|h_r^{(3)}\|_1=(1+r)r^{-3/2}-(1+r)^{-1/2}.
+\]
+Indeed $h_r''$ decreases throughout. Take $r=\sqrt\delta$ for
+$0<\delta\le1$ to get $(3/2)\delta^{1/4}$. At zero pass to the limit.
+\heading{08 \quad Matching obstruction}
+At $u_j=1-jd$ for $j=1,2,3,4$ and $0<d<1/4$, use signed weights
+$(1,-3,3,-1)/4$. The two probability laws match moments through
+degree two by third differencing. With $s=(1-t)/d$ the scan divided
+by $d^2$ on $[1,2],[2,3],[3,4]$ is respectively
+\[
+ (s-1)^2/2,\qquad ((s-1)^2-3(s-2)^2)/2,\qquad (4-s)^2/2.
+\]
+It vanishes elsewhere. The peak is $3/4$, whereas the absolute
+target contrast divided by $\sqrt d$ tends to
+$\sqrt2\,|1-3\sqrt2+3\sqrt3-2|/4>0$.
+This excludes any larger uniform exponent even below speed one.
+
+For any fixed $m^2<q<m$, mix both laws with the same compensating
+law, retaining a sufficiently small fixed positive weight of the
+original pair. The required residual moments $a,b$ remain interior
+uniformly by boundedness. Put mass $a^2/b$ at $b/a$ and the rest at
+zero. Both contrasts rescale equally. On the moment boundary the law
+is unique, so no such lower bound applies.
+\heading{References and audit}
+\raggedright
+P016/F01--F03, P054/F01 and F04--F05, P059/F02, P062/F02--F03,
+P063/F02 and F05. R116 (d7436e6), direct supplement (0fb3148).
+\finalpage
+\end{document}

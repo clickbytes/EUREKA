@@ -690,6 +690,23 @@ graph TD
     P068_F02 --> P068_F05
     P068_F04 --> P068_F05
     P041_F02 --> P068_F05
+    P069_A01 --> P069_F01
+    P016_F01 --> P069_F01
+    P069_A02 --> P069_F02
+    P016_F03 --> P069_F02
+    P069_A03 --> P069_F03
+    P069_F02 --> P069_F03
+    P062_F02 --> P069_F03
+    P069_A04 --> P069_F04
+    P054_F01 --> P069_F04
+    P054_F05 --> P069_F04
+    P059_F02 --> P069_F04
+    P062_F03 --> P069_F04
+    P063_F05 --> P069_F04
+    P062_F01 --> P069_F04
+    P069_A05 --> P069_F05
+    P016_F02 --> P069_F05
+    P069_F02 --> P069_F05
     P070_A01 --> P070_F01
     P070_A02 --> P070_F01
     P022_F03 --> P070_F01
@@ -1552,6 +1569,22 @@ graph TD
 | F03 | Error, cap and baseline feasibility | DERIVED | abs(error Delta p)<=c^4 epsilon/[2pi G abs(r1^2-r2^2)]; pmax=min(Ei/V,2Es/(3V)), V=4pi a^3/3; signal_max=2pi G pmax abs(r1^2-r2^2)/c^4 | epsilon bounds error on final double difference between pressure states; p1,p2 in [0,pmax]; interior sensor interval fixed | R115 |
 | F04 | Conditional scalar separation and nuisance rank | CONDITIONAL | z_kj=b+beta x_j+gamma s_kj; rank([1,x,s])=3 identifies b,beta,gamma; collinear s=q x identifies only beta+q gamma | calibrated transition-dependent scalar template; stable common offset; full-rank design required | R115 |
 | F05 | Minimal paired probes and null controls | DERIVED | Delta p=0 or r1=r2 gives zero metric signal; matched-mass metric-only exterior pair gives 0 (conditional scalar exterior contribution not excluded); common additive metric potential cancels; exchanging radii reverses sign | static clocks, fixed geometry and transfer convention; two radii for pressure, third independent channel for scalar plus offset fit | R115 |
+
+## [P069](../papers/P069/paper.pdf) · revision 1
+
+- **A01** Compact state space and continuous record/target maps, with exact targets constant on record fibres; explicitly dropped for the noncompact control
+- **A02** Bounded scalar target, deterministic absolute record error, nonempty feasible set, and midpoint-compatible record balls for sharp factor-two result
+- **A03** Composition maps share compatible metric domains and codomains and have stated moduli on actual ranges
+- **A04** P054 ideal calibrated angular scan, P059 matched-moment full scan, P062 proper-time law, and P063 density-capped band class are conditional mathematical premises
+- **A05** Additional deterministic channel refines the feasible record fibre
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Compact exactness implies uniform reconstruction continuity | DERIVED | compact X, continuous R,Y and Y constant on R fibres imply omega(delta)=sup{&#124;Y(x)-Y(x')&#124;:d(Rx,Rx')<=delta}->0 | compact state space; bounded real target; metric record | R116 |
+| F02 | Sharp deterministic minimax radius | DERIVED | risk(s)=(sup Z_s-inf Z_s)/2; global risk=omega(2 delta)/2 for midpoint-compatible record balls | bounded nonempty feasible scalar target set; reject empty set; unattained extrema allowed | R116 |
+| F03 | Compatible composition modulus | BOUND | omega_(H o G)(r)<=omega_H(omega_G(r)); bound need not be sharp (x^2 then sqrt(x) gives identity) | common compatible intermediate metric range | R116 |
+| F04 | Different target classes have different moduli | BOUND | smooth scan target O(delta); density-capped band O(epsilon^(1/3)); unrestricted band has nonvanishing contrast; matched-scan proper-time composition <=sqrt(12) delta^(1/6); direct &#124;Delta E h&#124;<=1.5 delta^(1/4), sharp exponent at fixed interior moments | Distinct scan classes. Direct result uses the same law on [0,1], matched first two moments, full scan, h=sqrt(1-u²), delta<=1. | R116 |
+| F05 | Added-channel monotonicity and strict improvement | DERIVED | refining record fibres cannot increase target diameter or minimax radius; two-bin finite instance improves radius 1/8 to 0 | deterministic added channel; finite state witness specified in proof | R116 |
 
 ## [P070](../papers/P070/paper.pdf) · revision 1
 

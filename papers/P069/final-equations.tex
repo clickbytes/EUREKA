@@ -1,0 +1,30 @@
+\titleline{A common modulus of reconstruction}
+\heading{F01 \quad Compactness and exactness}
+For compact $X$, continuous $R,Y$, and $Y$ constant on exact record
+fibres, the target modulus
+$\omega(\delta)=\sup_{d(Rx,Rx')\le\delta}|Y(x)-Y(x')|$ satisfies
+$\omega(\delta)\to0$. Bounded $Y$ alone is insufficient without compactness.
+\heading{F02 \quad Deterministic minimax radius}
+For nonempty bounded feasible target set $Z_s$, estimate its midrange:
+\[
+\boxed{\operatorname{risk}(s)=\frac{\sup Z_s-\inf Z_s}{2}},\qquad
+\boxed{\operatorname{risk}_{\rm all}=\frac{\omega(2\delta)}2}
+\]
+for record noise radius $\delta$ in a normed space. Empty sets are rejected; extrema may be unattained.
+\heading{F03 \quad Composition}
+For compatible maps with moduli $\omega_G,\omega_H$,
+$\omega_{H\circ G}(r)\le\omega_H(\omega_G(r))$; composition need not be sharp.
+\heading{F04 \quad Conditional examples}
+Smooth scan target: $O(\delta)$. Density-capped band: $O(\epsilon^{1/3})$.
+Unrestricted band: nonvanishing worst-case ambiguity. For probability laws $P,Q$ on $[0,1]$ with matched first two moments,
+$h(u)=\sqrt{1-u^2}$, $K(t)=\int(u-t)|u-t|d(P-Q)$ and
+$\delta=\|K\|_\infty\le1$, composition gives $\sqrt{12}\,\delta^{1/6}$.
+Directly,
+\[
+ \boxed{|\Delta\mathbb E h|\le\tfrac32\delta^{1/4}.}
+\]
+The exponent is sharp for each fixed interior moment pair $m^2<q<m$.
+All quantities in this scan comparison are dimensionless.
+\heading{F05 \quad Added channel}
+Refining a record cannot increase minimax radius. For $(a,b)=(1/2,1/2),(0,1),(1,0)$, adding $a$ to $(a+b)/2$
+reduces the radius for $(a^2+b^2)/2$ from $1/8$ to zero.

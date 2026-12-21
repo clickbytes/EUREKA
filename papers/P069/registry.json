@@ -1,0 +1,81 @@
+{
+  "paper": "P069",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Compact state space and continuous record/target maps, with exact targets constant on record fibres; explicitly dropped for the noncompact control",
+    "A02": "Bounded scalar target, deterministic absolute record error, nonempty feasible set, and midpoint-compatible record balls for sharp factor-two result",
+    "A03": "Composition maps share compatible metric domains and codomains and have stated moduli on actual ranges",
+    "A04": "P054 ideal calibrated angular scan, P059 matched-moment full scan, P062 proper-time law, and P063 density-capped band class are conditional mathematical premises",
+    "A05": "Additional deterministic channel refines the feasible record fibre"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Compact exactness implies uniform reconstruction continuity",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P016/F01"
+      ],
+      "expression": "compact X, continuous R,Y and Y constant on R fibres imply omega(delta)=sup{|Y(x)-Y(x')|:d(Rx,Rx')<=delta}->0",
+      "domain": "compact state space; bounded real target; metric record",
+      "check": "R116"
+    },
+    {
+      "id": "F02",
+      "model": "Sharp deterministic minimax radius",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "P016/F03"
+      ],
+      "expression": "risk(s)=(sup Z_s-inf Z_s)/2; global risk=omega(2 delta)/2 for midpoint-compatible record balls",
+      "domain": "bounded nonempty feasible scalar target set; reject empty set; unattained extrema allowed",
+      "check": "R116"
+    },
+    {
+      "id": "F03",
+      "model": "Compatible composition modulus",
+      "status": "BOUND",
+      "parents": [
+        "A03",
+        "F02",
+        "P062/F02"
+      ],
+      "expression": "omega_(H o G)(r)<=omega_H(omega_G(r)); bound need not be sharp (x^2 then sqrt(x) gives identity)",
+      "domain": "common compatible intermediate metric range",
+      "check": "R116"
+    },
+    {
+      "id": "F04",
+      "model": "Different target classes have different moduli",
+      "status": "BOUND",
+      "parents": [
+        "A04",
+        "P054/F01",
+        "P054/F05",
+        "P059/F02",
+        "P062/F03",
+        "P063/F05",
+        "P062/F01"
+      ],
+      "expression": "smooth scan target O(delta); density-capped band O(epsilon^(1/3)); unrestricted band has nonvanishing contrast; matched-scan proper-time composition <=sqrt(12) delta^(1/6); direct |Delta E h|<=1.5 delta^(1/4), sharp exponent at fixed interior moments",
+      "domain": "Distinct scan classes. Direct result uses the same law on [0,1], matched first two moments, full scan, h=sqrt(1-u²), delta<=1.",
+      "check": "R116"
+    },
+    {
+      "id": "F05",
+      "model": "Added-channel monotonicity and strict improvement",
+      "status": "DERIVED",
+      "parents": [
+        "A05",
+        "P016/F02",
+        "F02"
+      ],
+      "expression": "refining record fibres cannot increase target diameter or minimax radius; two-bin finite instance improves radius 1/8 to 0",
+      "domain": "deterministic added channel; finite state witness specified in proof",
+      "check": "R116"
+    }
+  ]
+}
