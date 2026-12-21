@@ -1,0 +1,105 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P024 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Homogeneity, clock calibration and transfer networks}
+\heading{01 \quad Actual carrier and transformed norm}
+time-matters D1-065's continuum control in SI energy units is
+$H=bx+E$, $E=\sqrt{(pc)^2+M^2}$, $M=U_0+(1-b)x$.
+The full rest energy is $U=U_0+x>0$. Assume $M>0$ and $U_0>0$,
+$0\le b\le1$. In SEED's variables $z=pc/U$, $q=U_0/U$,
+\[
+ H/U=b(1-q)+\sqrt{z^2+[1-b(1-q)]^2}.
+\]
+Joint scaling of all energies leaves $q,z$ fixed for any $b$.
+At fixed $U_0$, the partial derivative of this ratio with respect
+to $q$ is $b(-1+a/\sqrt{z^2+a^2})$, $a=1-b+bq>0$.
+For $z>0$ it vanishes exactly when $b=0$.
+Hence SEED's one-variable homogeneity is recovered for the zero share.
+This distinguishes the actual D1 carrier from P022's separately
+postulated observed-rate norm.
+Direct derivatives give $\beta=v/c=pc/E$, $g_0=M/E$ and
+$R=b+(1-b)g_0$. Thus the calibrated norm for $b<1$ is
+$\beta^2+((R-b)/(1-b))^2=1$. The uncalibrated residual is
+\[
+ \beta^2+R^2-1=b(1-g_0)[b+(2-b)g_0].
+\]
+It is strictly positive for $p\ne0,b>0$. The inferred share
+$b=(R-g_0)/(1-g_0)$ is singular at rest and increasingly
+ill-conditioned for $\beta\to0$. At $b=1$ the observed rate
+is always one yet the carrier may move.
+
+\heading{02 \quad Finite-gap response}
+A signed internal energy change $d\ne0$ at fixed $p$ gives
+$M'=M+(1-b)d>0$, $E'=\sqrt{(pc)^2+M'^2}$. Rationalization yields
+\[
+ \overline R=b+(1-b)\frac{M'+M}{E'+E}.
+\]
+It lies between the two local endpoint responses because $M/E$
+is increasing in $M$ for nonzero $p$. Its expansion is
+$R+d(1-b)^2(pc)^2/(2E^3)+O(d^2)$.
+At fixed velocity rather than momentum the finite response is
+$b+\gamma(1-b)$; the transfer protocol is material to the result.
+At $p=0$, both positive-gap endpoints give one.
+
+\newpage
+\banner{INTEGRABILITY AND NETWORKS}
+\heading{03 \quad Cross-model compatibility}
+D1-065 gives the mixed-partial identity $R_p=v_x$. Conversely
+for $C^1$ fields on a simply connected rectangle, this identity
+makes the one-form $v\,dp+R\,dx$ exact. Integrate along a path from
+a base point to obtain a scalar Hamiltonian, up to a constant.
+This establishes a compatibility check for paired measured fields.
+
+The native D1 pair passes. If one combines a SEED velocity
+$v=c^2p/\sqrt{(pc)^2+U^2}$, $U=U_0+x$, with an affine
+rate $R=b+(1-b)U/\sqrt{(pc)^2+U^2}$, their mixed-partial
+difference becomes
+\[
+ R_p-v_x=\frac{bc^2pU}{((pc)^2+U^2)^{3/2}}.
+\]
+At moving points with positive $b$ this pair cannot come
+from a single scalar Hamiltonian. This is a discrepancy in a
+candidate hybrid, while each native source remains internally
+consistent. D1's use of $M=U_0+(1-b)x$ in both derivatives
+restores the exact relation. This test assumes calibrated
+$x,p,v,R$ at fixed complementary variables.
+
+\heading{04 \quad Finite transfer signals}
+Use the conditional finite model in time-matters
+reviews/moving-calorimeter.md. P022 gives the exact monotone
+inverse of $y=\delta+F(U-\delta)-F(U)$, $F(U)=\sqrt{(pc)^2+U^2}$.
+On a bounded valid transfer interval, the slope
+$m(\delta)=1-(U-\delta)/F(U-\delta)$ is positive and increasing
+for $p\ne0$. Let its minimum be $m_*>0$.
+The inverse Lipschitz bound is $1/m_*$ and is sharp in the
+local limit at that endpoint. At $p=0$, all signals vanish.
+
+For independently prescribed zero-sum transfer columns of an
+$n$ by $k$ matrix $S$, the individual inverse gives
+$\delta=S^\mathsf Tb$. If $\operatorname{rank}S=n-1$ and
+$\sigma_+$ is its least nonzero singular value, then
+\[
+ \|b-\bar b\,\mathbf 1\|_2\le
+ \|\delta\|_2/\sigma_+.
+\]
+The bound follows by decomposing $b$ into the constant direction
+and orthogonal singular-vector basis. Signal errors
+$|y_j|\le e_j$ around zero imply $|\delta_j|\le e_j/m_j$ for
+known positive derivative minima on the relevant domains.
+Consequently zero signals force common shares only at full
+zero-sum rank; the common value remains unidentifiable.
+A rank-deficient transfer set admits nonconstant kernel directions.
+The availability of rest-calibrated, identical transfers is a
+physical premise. The finite Hamiltonian is an additional model.
+
+\heading{References and audit}
+{\small\raggedright Frozen R71 plan \texttt{3fe9aff}.
+time-matters \texttt{4ba43553}, D1-065, D1-068, reviews/moving-calorimeter.md.
+SEED \texttt{04680c8c}, docs/dispersion-control.md.
+STO \texttt{27f8d868}, docs/moving-calorimeter.md.
+P001/F02 and P022/F03--F05. Exact checks and SI controls in R71 logs.
+No empirical data or source status promotion. Priority remains open.\par}
+\finalpage
+\end{document}

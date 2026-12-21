@@ -106,6 +106,17 @@ graph TD
     P023_A04 --> P023_F04
     P023_A05 --> P023_F05
     P016_F01 --> P023_F05
+    P024_A01 --> P024_F01
+    P022_F03 --> P024_F01
+    P024_F01 --> P024_F02
+    P001_D01 --> P024_F02
+    P024_F01 --> P024_F03
+    P018_F03 --> P024_F03
+    P024_F01 --> P024_F04
+    P024_A02 --> P024_F04
+    P022_F03 --> P024_F04
+    P024_A03 --> P024_F05
+    P022_F05 --> P024_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -250,3 +261,17 @@ graph TD
 | F03 | Uniform star trace | DERIVED | Q=-2+(9/2)sqrt(1-u)/u^(3/2)*(asin(sqrt(u))-sqrt(u(1-u))) | 0<u<8/9; DEC u<=3/4 | R70 |
 | F04 | Conformal cycles | CONDITIONAL | dC_tilde=dC; species double ratio=(N1/N2)^(beta_A-beta_B) | universal rescaling vs separate exponent model | R70 |
 | F05 | TOV pressure inversion | DERIVED | m²=(8pi/G)integral r⁴(-dP) (1-chi)/((1+w)(1+eta)) | regular static no horizon; lower bound needs caps | R70 |
+
+## [P024](../papers/P024/paper.pdf) · revision 1
+
+- **A01** time-matters D1-065 continuum model at 4ba43553, fixed U0, shares b in [0,1]
+- **A02** Calibrated C1 velocity and rate fields on simply connected rectangle
+- **A03** Independent zero-sum transfer matrix and conditional finite fixed-p model
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Carrier homogeneity | DERIVED | H/U=b(1-q)+sqrt(z²+[1-b(1-q)]²); fixed-baseline one-variable form iff b=0 | U,M,U0 positive | R71 |
+| F02 | Calibrated norm | DERIVED | beta²+((R-b)/(1-b))²=1; beta²+R²-1=b(1-g0)[b+(2-b)g0] | b<1 for calibrated quotient | R71 |
+| F03 | Finite gap | DERIVED | Rbar_p=b+(1-b)(Mprime+M)/(Eprime+E); Rbar_v=b+gamma(1-b) | both gap endpoints positive | R71 |
+| F04 | Mixed partial compatibility | DERIVED | R_p=v_x; hybrid residual=b c² p U/E³ | candidate mixed model with U=U0+x | R71 |
+| F05 | Transfer network | CONDITIONAL | &#124;&#124;Pi b&#124;&#124;<=&#124;&#124;delta&#124;&#124;/sigma_plus; delta=S^T b | rank n-1 and p nonzero for inverse | R71 |

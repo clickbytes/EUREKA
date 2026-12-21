@@ -57,3 +57,25 @@ flowchart TD
 
 Source SHAs are the same as the prior table, with R70 exact file
 paths and literature scope in [run evidence](../experiments/R70/RUN-001.md).
+
+## R71 continuation — calibrating the actual carrier
+
+~~~mermaid
+flowchart TD
+    TM065["time-matters D1-065 Dirac carrier"] --> P024_F01["P024/F01 homogeneity check"]
+    SEED_N["SEED homogeneous root"] -->|compare| P024_F01
+    P024_F01 --> P024_F02["P024/F02 calibrated norm"]
+    P022_F03["P022/F03 observed-rate norm"] -->|compare| P024_F02
+    TM065 --> P024_F03["P024/F03 finite gap"]
+    TM065 --> P024_F04["P024/F04 mixed partial compatibility"]
+    SEED_N -->|candidate hybrid| P024_F04
+    TM_TRANSFER["time-matters transfer model"] --> P024_F05["P024/F05 rank and error bound"]
+    P022_F05["P022/F05 inverse"] --> P024_F05
+~~~
+
+Actual D1-065 sources are used at their pinned time-matters revision.
+The candidate hybrid mixed-partial mismatch is a model-combination
+obstruction. It is not a failure of either native Hamiltonian.
+The source finite transfer proposal only determines differences
+between shares at full zero-sum rank; the common share needs another
+calibration. See [R71 evidence](../experiments/R71/RUN-001.md).

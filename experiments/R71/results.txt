@@ -1,0 +1,13 @@
+PASS SEED norm, calibrated response norm and residual identity
+PASS share inversion and b=1 / beta=0 degeneracies
+PASS all-energy scaling and fixed-U0 homogeneity distinction
+SI inputs U0,x,p,pc = 5.0 2.0 0.000000004 1.199169832
+b,beta,g0,R,residual = 0.4 0.189895190140514601 0.981804367866377852 0.989082620719826711 0.0143446138485027728
+recovered b = 0.4
+fixed-U0 normalized mismatch b=.4 = 0.00384095906475087661
+b=1: beta,R,norm residual = 0.233220287869255185 1.0 0.0543917026738182573
+PASS exact secant, Taylor derivative, native and cross-pair identities
+PASS positive/negative gaps, p=0 and b=1 domains at 50 dps
+PASS rectangle reconstruction and conditional incompatibility
+normalized tolerance=1e-8; high-precision residuals <1e-45
+PASS R71/T05 exact inverse, conditioning, p=0 obstruction and network rank bound

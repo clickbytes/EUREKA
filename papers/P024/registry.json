@@ -1,0 +1,73 @@
+{
+  "paper": "P024",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "time-matters D1-065 continuum model at 4ba43553, fixed U0, shares b in [0,1]",
+    "A02": "Calibrated C1 velocity and rate fields on simply connected rectangle",
+    "A03": "Independent zero-sum transfer matrix and conditional finite fixed-p model"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Carrier homogeneity",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P022/F03"
+      ],
+      "expression": "H/U=b(1-q)+sqrt(z²+[1-b(1-q)]²); fixed-baseline one-variable form iff b=0",
+      "domain": "U,M,U0 positive",
+      "check": "R71"
+    },
+    {
+      "id": "F02",
+      "model": "Calibrated norm",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "P001/D01"
+      ],
+      "expression": "beta²+((R-b)/(1-b))²=1; beta²+R²-1=b(1-g0)[b+(2-b)g0]",
+      "domain": "b<1 for calibrated quotient",
+      "check": "R71"
+    },
+    {
+      "id": "F03",
+      "model": "Finite gap",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "P018/F03"
+      ],
+      "expression": "Rbar_p=b+(1-b)(Mprime+M)/(Eprime+E); Rbar_v=b+gamma(1-b)",
+      "domain": "both gap endpoints positive",
+      "check": "R71"
+    },
+    {
+      "id": "F04",
+      "model": "Mixed partial compatibility",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "A02",
+        "P022/F03"
+      ],
+      "expression": "R_p=v_x; hybrid residual=b c² p U/E³",
+      "domain": "candidate mixed model with U=U0+x",
+      "check": "R71"
+    },
+    {
+      "id": "F05",
+      "model": "Transfer network",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "P022/F05"
+      ],
+      "expression": "||Pi b||<=||delta||/sigma_plus; delta=S^T b",
+      "domain": "rank n-1 and p nonzero for inverse",
+      "check": "R71"
+    }
+  ]
+}
