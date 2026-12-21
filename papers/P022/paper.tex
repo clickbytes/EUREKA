@@ -1,0 +1,110 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P022 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Comparing objectivity, dispersion and carried-clock equations}
+\heading{01 \quad Finite-time trace estimator}
+The pinned SPECIAL-THEORY-OF-OBJECTIVITY moving-calorimeter
+note extends E6 under isolated, symmetric conserved classical
+stress-energy, timelike total four-momentum and finite moments.
+In a flat inertial frame with signature $(-,+,+,+)$ and $x^0=ct$,
+set $e=T^{00}$, $\mathbf g=T^{0i}/c$, $E=\int e\,d^3x$,
+$\mathbf P=\int\mathbf g\,d^3x$, $\mathbf X=\langle\mathbf x\rangle_e$,
+$\mathbf V=c^2\mathbf P/E$. The isolated quantities $E,\mathbf P$
+are constant, so the energy centroid is inertial. Define
+$\mathbf r=\mathbf x-\mathbf X$, $R^2=\langle|\mathbf r|^2\rangle_e$,
+$G=\int\mathbf r\cdot\mathbf g\,d^3x$, and
+$L=\int(-T^\mu{}_\mu)d^3x$.
+The source derives $\dot G=\int T^{ii}d^3x-\mathbf V\cdot\mathbf P$
+(using the sum over spatial components). Hence
+$L=Mc^2/\gamma_V-\dot G$. Energy continuity gives
+$R\dot R=c^2G/E$. Eliminating $G$ produces
+\[
+ \frac{\int Ldt}{Mc^2}
+ +\frac{\gamma_V}{c^2}[R\dot R]_1^2=\Delta\tau_X.
+\]
+Dimensional units are seconds. Measuring the endpoint moment
+or spread rate supplies the correction. The isolated centroid
+cannot serve as a variable-speed externally accelerated particle
+without changing the system boundary.
+
+\heading{02 \quad Spread bound versus dispersion norm}
+With $e\ge0$, causal local energy velocity
+$\mathbf u=c^2\mathbf g/e$, $|\mathbf u|\le c$, $R>0$,
+$\langle\mathbf u\rangle_e=\mathbf V$, and
+$\langle\mathbf r\cdot(\mathbf u-\mathbf V)\rangle_e=R\dot R$,
+completion of the square yields
+\[
+ c^2-|\mathbf V|^2-\dot R^2
+ =\langle c^2-|\mathbf u|^2\rangle_e+
+ \left\langle\left|\mathbf u-\mathbf V-\frac{\dot R}{R}\mathbf r
+ \right|^2\right\rangle_e.
+\]
+Both terms must vanish for equality. Opposite equal energy streams
+with speed $0.4c$ have $\mathbf V=0$, $\dot R=0.4c$, and centroid
+clock rate one. The SEED postulate $\beta^2+g^2=1$ uses a
+Hamiltonian response $g$, which has different premises and units
+from $\dot R$. Even opposite null streams saturating the bound
+supply no internal-clock coupling rule.
+
+\newpage
+\banner{CONDITIONAL CLOCK RESPONSES}
+\heading{03 \quad Transforming the common-share norm}
+SEED assumes $H=Uf(z)$, $z=pc/U$, $f(0)=1$, $f'(0)=0$ and
+$f''>0$. Define $g=f-zf'$ and $\beta=f'$. Its additional norm
+$\beta^2+g^2=1$ yields the square-root dispersion. The time-matters
+D1-065/D1-068 continuum control instead allows an affine first-order
+rate. We test the new conditional substitution
+$R_b=b+(1-b)g$ in the norm, with $0\le b<1$, $k=1-b$.
+Since $R_b'=-kzf''$, differentiation yields $f'=kzR_b$.
+The rest condition fixes the positive branch:
+\[
+ R_b=(1+k^2z^2)^{-1/2},\quad
+ f=1+\frac{\sqrt{1+k^2z^2}-1}{k},\quad
+ g=\frac{R_b-b}{k}.
+\]
+It has $f''(0)=k$, so $U/(m_i c^2)=k$ under the same inertial
+mass definition as P001. The limiting speed is $c$. For $b>0$
+the response $g$ becomes negative beyond
+$z=\sqrt{1-b^2}/[b(1-b)]$. Global $g\ge0$ requires $b=0$.
+At $b=1$ the new norm forces $f'=0$, inconsistent with strict
+convexity. This is a consequence of the new substitution,
+not an implication established by the original rate model.
+
+\heading{04 \quad Integrate the affine shares}
+For the continuum control only, additionally assume local adiabatic
+integration along a common worldline and constant share $b_i$.
+Then $C_i=b_iT+(1-b_i)\tau$. P019 supplies the sharp attainable
+$r=\tau/T\in[r_-,r_+]$. Let $c_i=C_i/T$.
+Known $b_i<1$ gives $r=(c_i-b_i)/(1-b_i)$, so all known
+nonunit shares must agree on one value in the interval.
+Unknown independent shares allow exactly $r\le c_i\le1$,
+yielding the restricted interval on the final sheet.
+A shared unknown share additionally requires equal readings.
+At $b_i=1$ the reading is always $T$. At $r=1$ every share
+reads $T$. Real processes require independent calibration.
+
+\heading{05 \quad Finite transfer signal}
+The time-matters moving-calorimeter review assumes a fixed-$p$
+finite Hamiltonian and independent rest-calibrated zero-sum transfer
+labels. Let $q=|pc|>0$, $F(U)=\sqrt{U^2+q^2}$ and
+$\delta=\mathbf b^\mathsf{T}\mathbf s$. The signal
+$y=\delta+F(U-\delta)-F(U)$ is monotone for $U-\delta>0$.
+Let $s=y-U+F(U)$. Then $s=F(U-\delta)-(U-\delta)$, giving
+$\delta=U-(q^2-s^2)/(2s)$ with $0<s<q$.
+The derivative $dy/d\delta=1-(U-\delta)/F(U-\delta)$ tends to
+zero as $p\to0$, and the signal is identically zero at rest.
+A measured rest signal cannot determine the share.
+
+\heading{References and audit}
+{\small\raggedright SPECIAL-THEORY-OF-OBJECTIVITY \texttt{27f8d868},
+docs/moving-calorimeter.md and correspondence E6.
+SEED \texttt{04680c8c}, docs/dispersion-control.md.
+time-matters \texttt{4ba43553}, D1-065, D1-068 and
+reviews/moving-calorimeter.md. P019/F03--04.
+R69 plan \texttt{ee88ef5}. Exact and 50-digit controls, full source
+SHAs, original evidence status and dimensional correction in R69 logs.
+No observation or model promotion. Priority remains open.\par}
+\finalpage
+\end{document}

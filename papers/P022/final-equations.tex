@@ -1,0 +1,47 @@
+\titleline{Cross-project correspondence and conditional transforms}
+\heading{F01--F02 \quad Isolated energy centroid (STO E6)}
+Flat inertial frame, isolated symmetric conserved tensor,
+positive timelike total energy, causal flux for F02. $L$ in J,
+$M$ in kg, $R$ in m, $\dot R$, $\mathbf V$ and $\mathbf u$ in m/s.
+Use energy-weighted averages, $\mathbf r=\mathbf x-\mathbf X$.
+\[
+ \boxed{\Delta\tau_X=\frac{\int L\,dt}{Mc^2}
+ +\frac{\gamma_V}{c^2}[R\dot R]_1^2}
+\]
+\[
+ \boxed{c^2-|\mathbf V|^2-\dot R^2=
+ \langle c^2-|\mathbf u|^2\rangle_e+
+ \langle|\mathbf u-\mathbf V-(\dot R/R)\mathbf r|^2\rangle_e}
+\]
+F02 requires $R>0$. Equality requires both flux and geometric deficits
+to vanish. These equations do not define a microscopic phase.
+
+\heading{F03 \quad Homogeneous observed-rate norm (conditional)}
+$z=pc/U\ge0$, $g=f-zf'$, $R_b=b+(1-b)g$, $k=1-b>0$.
+With additional norm $f'^2+R_b^2=1$ and strict convexity,
+\[
+ \boxed{f=1+\frac{\sqrt{1+k^2z^2}-1}{k},\quad
+ g=\frac{(1+k^2z^2)^{-1/2}-b}{k}.}
+\]
+For $b>0$, $g\ge0$ only if $z\le\sqrt{1-b^2}/(bk)$.
+Global nonnegative $g$ gives the SEED root $b=0$.
+At $b=1$ no strictly convex solution.
+
+\heading{F04 \quad Integrated shares and clock calibration}
+Assume the conditional local affine rule and integration.
+$T,C_i,\tau$ in s, $c_i=C_i/T$, $b_i\in[0,1]$.
+\[
+ \boxed{C_i=b_iT+(1-b_i)\tau,\qquad
+ r\in[r_-,\min(r_+,\min_i c_i)]}
+\]
+Unknown individual shares and exact readouts $c_i\le1$.
+Known $b_i<1$ instead fixes $r=(c_i-b_i)/(1-b_i)$.
+
+\heading{F05 \quad Fixed-momentum transfer signal}
+$q=|pc|>0$, $F(U)=\sqrt{U^2+q^2}$, $s=y-U+F(U)$, all in J,
+$\delta=b^\mathsf{T}s_{\rm labels}$ under the finite transfer model.
+\[
+ \boxed{y=\delta+F(U-\delta)-F(U),\quad
+ \delta=U-\frac{q^2-s^2}{2s},\quad 0<s<q.}
+\]
+If $q=0$, $y=0$ for every allowed transfer: no unique inverse.

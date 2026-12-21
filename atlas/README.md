@@ -86,6 +86,17 @@ graph TD
     P020_F04 --> P021_F04
     P021_F04 --> P021_F05
     P016_F01 --> P021_F05
+    P022_A01 --> P022_F01
+    P018_F03 --> P022_F01
+    P022_F01 --> P022_F02
+    P022_A02 --> P022_F02
+    P022_A03 --> P022_F03
+    P001_D01 --> P022_F03
+    P022_A04 --> P022_F04
+    P019_F03 --> P022_F04
+    P019_F04 --> P022_F04
+    P022_A05 --> P022_F05
+    P018_F03 --> P022_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -198,3 +209,19 @@ graph TD
 | F03 | Work-history witness | COUNTEREXAMPLE | equal T,D,peak with delta W_plus=K(h_A)-K(h_B)>0 | constructed normalized subhistories | R68 |
 | F04 | Sensor envelopes | DERIVED | l_i<=u_j+G&#124;x_i-x_j&#124;; F in [b integral ell,b integral u] | nonnegative interval records | R68 |
 | F05 | Exact force and peak | DERIVED | min_y integral max(ell,P-G&#124;x-y&#124;)<=F/b<=integral min(u,P) | reachable peak with compact location set | R68 |
+
+## [P022](../papers/P022/paper.pdf) · revision 1
+
+- **A01** STO moving-calorimeter at 27f8d868: isolated symmetric conserved tensor and finite moments
+- **A02** STO causal energy flux, nonnegative energy density and R>0
+- **A03** SEED 04680c8c homogeneity, new observed-rate norm with affine share from time-matters 4ba43553
+- **A04** time-matters D1-068 continuum control and conditional local integration of constant shares
+- **A05** time-matters reviews/moving-calorimeter finite transfer, independently calibrated labels, fixed p
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Trace correction | DERIVED | tau_X=integral L dt/(Mc²)+gamma_V [R Rdot]/c² | isolated inertial centroid | R69 |
+| F02 | Spread slack | DERIVED | c²-V²-Rdot²=<c²-u²>+<&#124;u-V-(Rdot/R)r&#124;²> | R>0 | R69 |
+| F03 | Observed-rate norm | CONDITIONAL | f=1+(sqrt(1+(1-b)² z²)-1)/(1-b) | conditional norm; b in [0,1) | R69 |
+| F04 | Integrated shares | CONDITIONAL | C_i=b_i T+(1-b_i) tau; unknown shares r<=min c_i | continuum integration premise | R69 |
+| F05 | Transfer inverse | CONDITIONAL | delta=U-(q²-s²)/(2s), s=y-U+sqrt(U²+q²) | q=&#124;pc&#124;>0, 0<s<q | R69 |

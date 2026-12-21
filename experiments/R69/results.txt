@@ -1,0 +1,13 @@
+PASS exact slack identity: homologous null streams
+PASS exact slack identity: timelike unequal streams
+PASS nonzero spread-residual case
+PASS dR/dt != centroid clock rate counterexample
+null: lhs, deficit, residual, Rdot, R = 0.0 0.0 0.0 1.0 1.0
+unequal: lhs, deficit, residual, Rdot, R = 0.8 0.8 0.0 -0.4 1.0
+four-point: lhs, deficit, residual, Rdot, R = 0.935 0.87 0.065 0.0 1.0
+clock counterexample: V, dRdt, dtaudt = 0 0.4 1.0
+PASS exact T03 norm, response and convexity residuals
+PASS b=0, b>0 sign threshold, b=1 obstruction
+PASS T05 source identity and inverse roundtrips at 50 dps
+PASS p=0 non-identifiability and delta>=0 signal domain; tolerance=1e-8
+PASS R69/T04 integrated shares, inversions, interval and degeneracy controls
