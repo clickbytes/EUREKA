@@ -1,0 +1,2 @@
+# R112 execution freeze
+Use the original five targets, direction-labeled positive energy measures and upper tails including threshold atoms. Check single line per direction, mixed lines, zero rapidity and finite scan limits, inconsistent signed/unsigned readings and a hidden pair. Calibrate units of energy flux divided by c separately from signed pressure. Preserve original PLAN.md. All example targets are development controls. No smoothness assumption except where declared. Stop on proof plus checks or explicit unresolved item.

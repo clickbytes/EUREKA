@@ -1,0 +1,2 @@
+# R111 execution freeze
+Use the original five targets with P057 three-photon pre-event slots as development controls. Verify by exhaustive permutations against subset extrema for independent small lists, equal and unequal slots and invalid constraints. Enforce positivity and free-coasting kinematics. Count measured scalar channels in a declared class. Exact action and tolerance 1e-10 for proper time. No blind evaluation or universal greedy optimality assumed. Retain the original PLAN.md. Stop on proof plus checks or explicit unresolved item.
