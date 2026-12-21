@@ -1,0 +1,59 @@
+{
+  "paper": "P086",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Flat Minkowski spacetime with signature (-,+,+,+), x^0=ct, symmetric stationary stress-energy, zero rest energy flux T^{0i}=0, and finite integrated energy and stress.",
+    "A02": "Uniform Lorentz boost with |beta|<1; integrated primed components use the contracted constant-time slice d^3x'=d^3x/gamma.",
+    "A03": "An isotropic radiation field subsystem has rest-frame integrated stress Sigma=(E0/3)I; its confining boundary is excluded.",
+    "A04": "A static electric-field subsystem is oriented at 45 degrees in the x-y plane; integrated energy W>0 and Maxwell stress convention yields Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]. The boundary/source material is excluded.",
+    "A05": "For total-stress closure, T^{mu nu} is conserved and symmetric on a common stationary rest-frame slice, with finite first spatial moments and vanishing weighted boundary traction, or an explicitly included closed boundary."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Integrated stress under a uniform boost",
+      "status": "DERIVED",
+      "parents": ["A01", "A02"],
+      "expression": "E'=gamma*(E0+beta^2*n^T*Sigma*n); cP_parallel'=gamma*beta*(E0+n^T*Sigma*n); cP_perp'=beta*(Sigma*n-(n^T*Sigma*n)*n)",
+      "domain": "Unit direction n, |beta|<1, rest T^{0i}=0, contracted common-time slice",
+      "check": "R133"
+    },
+    {
+      "id": "F02",
+      "model": "Isotropic radiation subsystem",
+      "status": "DERIVED",
+      "parents": ["A03", "F01"],
+      "expression": "Sigma=(E0/3)I; E'=gamma*E0*(1+beta^2/3); cP'=(4/3)*gamma*beta*E0*n",
+      "domain": "Isotropic rest-frame radiation; field-only subsystem with confinement excluded",
+      "check": "R133"
+    },
+    {
+      "id": "F03",
+      "model": "Anisotropic static electric-field stress",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F01", "P036/F03"],
+      "expression": "Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]; for n=e_x, E'=gamma*W and cP'=(gamma*beta*W,-beta*W,0)",
+      "domain": "Static 45-degree electric field sector; Maxwell T^mu_mu=0; source and support material excluded",
+      "check": "R133"
+    },
+    {
+      "id": "F04",
+      "model": "Directional momentum identifiability",
+      "status": "DERIVED",
+      "parents": ["F01"],
+      "expression": "Longitudinal residual=gamma*beta*n^T*Sigma*n; six unisolvent directions determine symmetric Sigma; three independent full-vector boosts determine its columns",
+      "domain": "Arbitrary symmetric 3x3 integrated stress, nonzero boost speeds; finite directional data only",
+      "check": "R133"
+    },
+    {
+      "id": "F05",
+      "model": "Vanishing integrated stress for the closed stationary total",
+      "status": "DERIVED",
+      "parents": ["A01", "A05"],
+      "expression": "d/dx^0 integral(x^j*T^{0i})d^3x + surface_flux - Sigma_total^{ji}=0; stationarity and zero weighted boundary traction imply Sigma_total=0",
+      "domain": "Complete localized system, conservation, symmetric tensor, finite moments, common rest-frame simultaneity slice",
+      "check": "R133"
+    }
+  ]
+}

@@ -99,3 +99,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Explicit conditional P022/F03 observed-rate bridge.
+k_shape, z_shape = s.symbols('k_shape z_shape',positive=True)
+f_shape = 1+(s.sqrt(1+k_shape**2*z_shape**2)-1)/k_shape
+R_shape = (1-k_shape)+k_shape*(f_shape-z_shape*f_shape.diff(z_shape))
+assert s.simplify(R_shape-1/s.sqrt(1+k_shape**2*z_shape**2))==0

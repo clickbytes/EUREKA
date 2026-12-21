@@ -1,0 +1,80 @@
+{
+  "paper": "P087",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One aperture, two fixed populations, optically thin additive line fluxes and one common fraction x in [0,1]",
+    "A02": "Known positive endpoint fluxes P0,P1,R0,R1,T0,T1 in consistent flux units",
+    "A03": "A hypothetical positive process factor q multiplies P/R; q is not itself a measured line flux or clock reading",
+    "A04": "The independent tracer ratio T/R uses the same aperture, reference and population weights",
+    "A05": "Exact noiseless ratios; no extra populations, differential extinction, transfer, selection or calibration drift. P051 and P022 are context only. Absolute fluxes are not supplied."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Additive two-population fluxes",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "P(x)=P0+x(P1-P0), R(x)=R0+x(R1-R0), T(x)=T0+x(T1-T0)",
+      "domain": "0<=x<=1; positive endpoint fluxes; one aperture and shared weights",
+      "check": "R134"
+    },
+    {
+      "id": "F02",
+      "model": "Single-ratio factor-population ambiguity",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A02",
+        "A03",
+        "F01"
+      ],
+      "expression": "y=q P(x)/R(x); for every x in [0,1], q(x)=y R(x)/P(x)>0 gives the same y",
+      "domain": "positive endpoint fluxes and y>0; q is hypothetical",
+      "check": "R134"
+    },
+    {
+      "id": "F03",
+      "model": "Independent same-reference tracer inversion",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "A04",
+        "F01"
+      ],
+      "expression": "z=T(x)/R(x); dz/dx=(T1 R0-T0 R1)/R(x)^2; x=(z R0-T0)/[(T1-T0)-z(R1-R0)]",
+      "domain": "T1 R0 != T0 R1; z lies on the endpoint segment; same reference and weights",
+      "check": "R134"
+    },
+    {
+      "id": "F04",
+      "model": "Factor recovery and tracer degeneracy",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "A04",
+        "F02",
+        "F03"
+      ],
+      "expression": "q=y R(x)/P(x); if T1 R0=T0 R1 then z is constant and x is not identified",
+      "domain": "positive P,R; exact admissible x; hypothetical q only",
+      "check": "R134"
+    },
+    {
+      "id": "F05",
+      "model": "Reference-weight and scope control",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "A05",
+        "F03"
+      ],
+      "expression": "A ratio normalized by S(x) requires S0,S1 in its inverse; using R0,R1 for S != R can misidentify x",
+      "domain": "single aperture, matching endpoint weights; no clock interpretation of line flux",
+      "check": "R134"
+    }
+  ]
+}

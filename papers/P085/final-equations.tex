@@ -1,0 +1,37 @@
+\titleline{Mass and density ranges on an observed shell}
+Newtonian isotropic equilibrium on $a\le r\le b$, $a>0$, with fixed
+$G$, pressure $P\in C^1$, continuous $\rho\ge0$, and $P'\le0$.
+\heading{F01 \quad Shell mass-square increment}
+\[
+S(r)=\frac{8\pi}{G}\int_a^r s^4[-P'(s)]\,ds,\qquad
+m(r)^2=m_a^2+S(r).
+\]
+Pressure fixes the increment, not the unknown core mass $m_a=m(a)$.
+\heading{F02 \quad Core-parametrized image}
+For $m_a>0$,
+\[
+m(r)=\sqrt{m_a^2+S(r)},\qquad
+\rho(r)=\frac{-r^2P'(r)}{G\sqrt{m_a^2+S(r)}}.
+\]
+Thus $m(b)=\sqrt{m_a^2+S(b)}$; zero core is included only if its
+boundary density limit is finite and continuous.
+\heading{F03 \quad Zero-core boundary test}
+For zero core and $S(r)>0$ throughout $r>a$, require
+\[
+\lim_{r\downarrow a}\frac{-r^2P'(r)}{G\sqrt{S(r)}}<\infty
+\]
+and assign that limit continuously. If $P'(a)<0$, the limit diverges
+as $(r-a)^{-1/2}$. On an initial flat interval the zero-core density
+is zero. At an interior onset its right limit must also be zero.
+\heading{F04 \quad One local density anchor}
+For $P'(r_0)<0$,
+\[
+m(r_0)=\frac{-r_0^2P'(r_0)}{G\rho(r_0)},\qquad
+m_a^2=m(r_0)^2-S(r_0)\ge0.
+\]
+The reading is feasible only if the resulting core boundary is regular.
+\heading{F05 \quad Pressure-shell counterexample}
+For $P=P_0-\kappa(r-a)$,
+$S(b)=8\pi\kappa(b^5-a^5)/(5G)$. Different positive $m_a$ yield
+the same pressure and different outer masses. No centre extrapolation
+or whole-core realizability follows.

@@ -879,6 +879,45 @@ graph TD
     P070_F04 --> P084_F04
     P084_F03 --> P084_F05
     P084_A04 --> P084_F05
+    P085_A01 --> P085_F01
+    P085_A02 --> P085_F01
+    P085_A01 --> P085_F02
+    P085_A02 --> P085_F02
+    P085_F01 --> P085_F02
+    P085_A01 --> P085_F03
+    P085_F01 --> P085_F03
+    P085_A03 --> P085_F04
+    P085_F01 --> P085_F04
+    P085_F03 --> P085_F04
+    P085_A01 --> P085_F05
+    P085_A02 --> P085_F05
+    P085_F01 --> P085_F05
+    P086_A01 --> P086_F01
+    P086_A02 --> P086_F01
+    P086_A03 --> P086_F02
+    P086_F01 --> P086_F02
+    P086_A04 --> P086_F03
+    P086_F01 --> P086_F03
+    P036_F03 --> P086_F03
+    P086_F01 --> P086_F04
+    P086_A01 --> P086_F05
+    P086_A05 --> P086_F05
+    P087_A01 --> P087_F01
+    P087_A02 --> P087_F01
+    P087_A02 --> P087_F02
+    P087_A03 --> P087_F02
+    P087_F01 --> P087_F02
+    P087_A01 --> P087_F03
+    P087_A02 --> P087_F03
+    P087_A04 --> P087_F03
+    P087_F01 --> P087_F03
+    P087_A03 --> P087_F04
+    P087_A04 --> P087_F04
+    P087_F02 --> P087_F04
+    P087_F03 --> P087_F04
+    P087_A04 --> P087_F05
+    P087_A05 --> P087_F05
+    P087_F03 --> P087_F05
     P088_A01 --> P088_F01
     P088_A02 --> P088_F01
     P029_F01 --> P088_F01
@@ -1917,6 +1956,53 @@ graph TD
 | F03 | Third gap | DERIVED | D=r²A-B, W=AB(B-A)/D, 2M_1=(B²-r²A²)/D | Exact image rA<B<r²A, W>C² | R131 |
 | F04 | Transfer | CONDITIONAL | lambda=(A-C)[CD+B(B-A)]/(2QCD). Optional fourth test AB(B-A)(r²C-F)=CF(F-C)D | F03 and, if observed, rC<F<r²C | R131 |
 | F05 | Conditioning | DERIVED | d log(W/A²)/dy=1/y+1/(y-1)+1/(r²-y) | y=B/A in (r,r²). Common energy rescaling cancels in lambda. | R131 |
+
+## [P085](../papers/P085/paper.pdf) · revision 1
+
+- **A01** Newtonian isotropic hydrostatic equilibrium on a<=r<=b with a>0, fixed G, P in C1, P'<=0, continuous rho>=0, no rotation and no external body force
+- **A02** Complete pressure record only on the observed shell; core mass is either independently known or finite and nonnegative
+- **A03** Optional local density or enclosed-mass reading is exact, calibrated and in the same shell
+- **A04** No equation of state, relativistic correction, centre extrapolation or global core-realizability condition is imposed
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Shell mass-square increment | DERIVED | S(r)=(8*pi/G)*integral_a^r s^4*(-P'(s)) ds; m(r)^2=m_a^2+S(r) | a>0; fixed G>0; continuous nonnegative density; isotropic Newtonian hydrostatic shell | R132 |
+| F02 | Core-parametrized mass and density image | DERIVED | m(r)=sqrt(m_a^2+S(r)); rho(r)=-r^2 P'(r)/(G*sqrt(m_a^2+S(r))) for m_a>0; outer mass ranges from sqrt(S(b)) to infinity with lower endpoint controlled by F03 | P'<=0; finite m_a>=0; endpoint regularity required if m_a=0 | R132 |
+| F03 | Zero-core endpoint regularity | DERIVED | Zero core requires finite right density limit at a if S>0 beyond a. After a nontrivial initial flat segment require zero right limit at onset. Fully flat gives rho=0. | a>0; continuous pressure derivative and nonnegative shell density | R132 |
+| F04 | Single local density reconstruction | DERIVED | For P'(r0)<0, m(r0)=-r0^2 P'(r0)/(G*rho0); m_a^2=m(r0)^2-S(r0)>=0, subject to F03 at the inner edge | a<r0<=b; positive calibrated rho0; pressure gradient strictly negative at r0 | R132 |
+| F05 | Pressure-only shell degeneracy | COUNTEREXAMPLE | For P=P0-kappa*(r-a), S(b)=8*pi*kappa*(b^5-a^5)/(5G); distinct positive core masses have the same shell pressure and different outer masses | kappa>0 and P0>kappa*(b-a)>0 on a<=r<=b | R132 |
+
+## [P086](../papers/P086/paper.pdf) · revision 1
+
+- **A01** Flat Minkowski spacetime with signature (-,+,+,+), x^0=ct, symmetric stationary stress-energy, zero rest energy flux T^{0i}=0, and finite integrated energy and stress.
+- **A02** Uniform Lorentz boost with |beta|<1; integrated primed components use the contracted constant-time slice d^3x'=d^3x/gamma.
+- **A03** An isotropic radiation field subsystem has rest-frame integrated stress Sigma=(E0/3)I; its confining boundary is excluded.
+- **A04** A static electric-field subsystem is oriented at 45 degrees in the x-y plane; integrated energy W>0 and Maxwell stress convention yields Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]. The boundary/source material is excluded.
+- **A05** For total-stress closure, T^{mu nu} is conserved and symmetric on a common stationary rest-frame slice, with finite first spatial moments and vanishing weighted boundary traction, or an explicitly included closed boundary.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Integrated stress under a uniform boost | DERIVED | E'=gamma*(E0+beta^2*n^T*Sigma*n); cP_parallel'=gamma*beta*(E0+n^T*Sigma*n); cP_perp'=beta*(Sigma*n-(n^T*Sigma*n)*n) | Unit direction n, &#124;beta&#124;<1, rest T^{0i}=0, contracted common-time slice | R133 |
+| F02 | Isotropic radiation subsystem | DERIVED | Sigma=(E0/3)I; E'=gamma*E0*(1+beta^2/3); cP'=(4/3)*gamma*beta*E0*n | Isotropic rest-frame radiation; field-only subsystem with confinement excluded | R133 |
+| F03 | Anisotropic static electric-field stress | CONDITIONAL | Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]; for n=e_x, E'=gamma*W and cP'=(gamma*beta*W,-beta*W,0) | Static 45-degree electric field sector; Maxwell T^mu_mu=0; source and support material excluded | R133 |
+| F04 | Directional momentum identifiability | DERIVED | Longitudinal residual=gamma*beta*n^T*Sigma*n; six unisolvent directions determine symmetric Sigma; three independent full-vector boosts determine its columns | Arbitrary symmetric 3x3 integrated stress, nonzero boost speeds; finite directional data only | R133 |
+| F05 | Vanishing integrated stress for the closed stationary total | DERIVED | d/dx^0 integral(x^j*T^{0i})d^3x + surface_flux - Sigma_total^{ji}=0; stationarity and zero weighted boundary traction imply Sigma_total=0 | Complete localized system, conservation, symmetric tensor, finite moments, common rest-frame simultaneity slice | R133 |
+
+## [P087](../papers/P087/paper.pdf) · revision 1
+
+- **A01** One aperture, two fixed populations, optically thin additive line fluxes and one common fraction x in [0,1]
+- **A02** Known positive endpoint fluxes P0,P1,R0,R1,T0,T1 in consistent flux units
+- **A03** A hypothetical positive process factor q multiplies P/R; q is not itself a measured line flux or clock reading
+- **A04** The independent tracer ratio T/R uses the same aperture, reference and population weights
+- **A05** Exact noiseless ratios; no extra populations, differential extinction, transfer, selection or calibration drift. P051 and P022 are context only. Absolute fluxes are not supplied.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Additive two-population fluxes | CONDITIONAL | P(x)=P0+x(P1-P0), R(x)=R0+x(R1-R0), T(x)=T0+x(T1-T0) | 0<=x<=1; positive endpoint fluxes; one aperture and shared weights | R134 |
+| F02 | Single-ratio factor-population ambiguity | COUNTEREXAMPLE | y=q P(x)/R(x); for every x in [0,1], q(x)=y R(x)/P(x)>0 gives the same y | positive endpoint fluxes and y>0; q is hypothetical | R134 |
+| F03 | Independent same-reference tracer inversion | DERIVED | z=T(x)/R(x); dz/dx=(T1 R0-T0 R1)/R(x)^2; x=(z R0-T0)/[(T1-T0)-z(R1-R0)] | T1 R0 != T0 R1; z lies on the endpoint segment; same reference and weights | R134 |
+| F04 | Factor recovery and tracer degeneracy | DERIVED | q=y R(x)/P(x); if T1 R0=T0 R1 then z is constant and x is not identified | positive P,R; exact admissible x; hypothetical q only | R134 |
+| F05 | Reference-weight and scope control | CONDITIONAL | A ratio normalized by S(x) requires S0,S1 in its inverse; using R0,R1 for S != R can misidentify x | single aperture, matching endpoint weights; no clock interpretation of line flux | R134 |
 
 ## [P088](../papers/P088/paper.pdf) · revision 1
 

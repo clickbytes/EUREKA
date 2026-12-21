@@ -1,0 +1,62 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P087 / REV 1}
+\input{../style.tex}
+\begin{document}
+\setlength{\emergencystretch}{2em}
+\banner{WORKING PAPER}
+\titleline{Separating a two-population mixture from a hypothetical process factor}
+\heading{01 \quad Observable and conditional model}
+In one aperture, suppose two fixed populations contribute optically thin
+additive line fluxes. Let $x\in[0,1]$ be their common fraction and let
+$P,R,T$ denote a process-sensitive line, a positive reference line, and an
+independently characterized tracer. Their endpoint fluxes are known and
+positive, and $P(x)=P_0+x(P_1-P_0)$, with analogous expressions for $R,T$.
+Fluxes carry common flux units; ratios are dimensionless. This is a
+stipulated mixture model, not a fit to a survey.
+
+\heading{02 \quad One ratio has an exact ambiguity}
+Write $y=qP(x)/R(x)$ for the hypothetical process-coupled readout, where
+$q>0$ is an unknown common factor. The template flux $P(x)$ is not supplied independently in this inverse problem.
+$q$ is not a flux and the spectrum is not a direct clock reading. For each
+$x\in[0,1]$, choosing $q=yR(x)/P(x)$ gives the same $y$. Positivity makes
+every such alias admissible. One ratio cannot separate mixture fraction
+and factor.
+
+\heading{03 \quad Same-reference tracer}
+An independent ratio $z=T(x)/R(x)$ supplies a second constraint only if
+the endpoint tracer-to-reference responses differ. With
+$\Delta=T_1R_0-T_0R_1$,
+\[
+\frac{dz}{dx}=\frac{\Delta}{R(x)^2}.
+\]
+For $\Delta\ne0$, $z$ is strictly monotone and
+\[
+x=\frac{zR_0-T_0}{(T_1-T_0)-z(R_1-R_0)},\qquad
+q=y\frac{R(x)}{P(x)}.
+\]
+The observed $z$ must be on the closed endpoint segment. Positive endpoints
+keep the formulas finite at $x=0$ and $x=1$, the pure-population limits.
+If $\Delta=0$, endpoint ratios agree and $z$ is constant. Equal raw tracer
+fluxes alone need not cause this degeneracy when the reference varies.
+
+\heading{04 \quad Weights and interpretation}
+The inverse uses the same reference, aperture, and population weights for
+both ratios. A tracer divided by another reference must use that reference's
+endpoint fluxes. A rational control in R134 gives true $x=1/2$ with
+$P=R=3/2$, $T=2$, and $q=3/2$; a second ratio using a constant alternative
+reference would be inverted incorrectly if treated as $T/R$. ASAP's pinned
+line-flux work likewise distinguishes summed fluxes from weighted diagnostic
+averages and reports sensitivity to the aggregation weights. It supplies
+context about actual line diagnostics, not a measured process factor.
+
+\heading{05 \quad References and audit}
+P022/F04 is conditional on continuum integration and supplies related
+share-model context. P051/F03--F04 concern joint spectral response and finite
+scan ambiguity. Pinned time-matters D1-068 is a first-order rate model under
+its own premises. Pinned ASAP docs/INFORMATION-DISTORTION.md,
+iterations/I-0010.md, and results/nebulae/README.md document line-flux
+aggregation, weights, apertures and limitations. Exact rational checks are
+in R134; no survey scripts, clock interpretation, or astrophysical time
+dependence is included.
+\finalpage
+\end{document}
