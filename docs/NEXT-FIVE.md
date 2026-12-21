@@ -4,43 +4,43 @@ Generated from [research priorities](research-priorities.json). Scores schedule 
 
 ~~~mermaid
 flowchart TD
+    P057_F02["P057/F02"] --> review["Independent review"]
+    P051_F04["P051/F04"] --> review["Independent review"]
     P050_F05["P050/F05"] --> review["Independent review"]
-    P017_F03["P017/F03"] --> review["Independent review"]
     P053_F04["P053/F04"] --> review["Independent review"]
-    P050_F02["P050/F02"] --> review["Independent review"]
     P046_F01["P046/F01"] --> review["Independent review"]
     review --> next[Select next five]
 ~~~
 
+### [P057/F02](../papers/P057/registry.json) · 0.830
+
+Which emission order minimizes mass action for a fixed photon list and unequal waiting times?
+
+R101 enumerated six orders. R111 asks whether a subset recursion and a local swap test can replace enumeration.
+
+### [P051/F04](../papers/P051/registry.json) · 0.810
+
+How much spectral information do simultaneous signed force and unsigned energy readings recover?
+
+R112 extends the collinear Doppler example to finite coverage and noisy channels.
+
 ### [P050/F05](../papers/P050/registry.json) · 0.770
 
-What extra angular regularity or probe placement prevents distinct direction measures from colliding on a finite scan?
+How much does a density cap estimated with uncertainty widen the three-speed error bound?
 
-The counterexample records finite samples with equal first three moments for unrestricted angular measures.
-
-### [P017/F03](../papers/P017/registry.json) · 0.740
-
-How do the sharp proper-time bounds behave as the measured second moment approaches either feasible boundary?
-
-F03 supplies a two-moment interval on a strict interior domain, leaving its boundary limits to analyze.
+R110 assumes an independently known cap. Uncertainty in that input changes the choice of probe speed.
 
 ### [P053/F04](../papers/P053/registry.json) · 0.718
 
-Are the relaxed-profile interval endpoints attainable by admissible histories, or only sharp limits?
+Which integrated bounds remain sharp under a rate cap on emissions?
 
-F04 states a sharp interval over relaxed profiles; attainment in a narrower admissible history class remains a separate question.
-
-### [P050/F02](../papers/P050/registry.json) · 0.705
-
-For a continuous calibrated scan, what is identifiable from the kernel derivatives, including endpoint atoms?
-
-The registry gives distributional derivatives and endpoint limits; the board asks for their inversion scope.
+R101 resolved fixed-list prefix feasibility. A continuous emission-rate cap requires a new reachable class.
 
 ### [P046/F01](../papers/P046/registry.json) · 0.680
 
-Under the strict dual slope map, which regularity and domain conditions make the inversion recover the energy function uniquely?
+Which additional slope sample most reduces the worst-case finite reconstruction interval?
 
-F01 states a strict dual slope map and common dual construction, while uniqueness conditions are the target.
+R104 bounds reconstruction error for a given grid. Optimizing the next sample is open.
 
 ## Reserve questions
 

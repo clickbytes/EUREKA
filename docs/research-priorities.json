@@ -1,50 +1,4 @@
 {
-  "P050/F02": {
-    "question": "For a continuous calibrated scan, what is identifiable from the kernel derivatives, including endpoint atoms?",
-    "rationale": "The registry gives distributional derivatives and endpoint limits; the board asks for their inversion scope.",
-    "units": "Dimensionless K and beta. E_w denotes an expectation over normalized directions.",
-    "lost": "Finite probe samples can lose angular detail between probe speeds.",
-    "recovered": "Continuous scan derivatives encode the CDF and, distributionally, the direction measure.",
-    "failure": "Endpoint atoms or unavailable derivative data may prevent pointwise recovery; establish endpoint conventions first.",
-    "labs": [
-      "SIRA",
-      "MATTER"
-    ],
-    "scores": {
-      "I": 0.9,
-      "T": 0.8,
-      "C": 0.8,
-      "N": 0,
-      "R": 0.8,
-      "F": 0.8
-    },
-    "codes": [
-      "INV"
-    ]
-  },
-  "P017/F03": {
-    "question": "How do the sharp proper-time bounds behave as the measured second moment approaches either feasible boundary?",
-    "rationale": "F03 supplies a two-moment interval on a strict interior domain, leaving its boundary limits to analyze.",
-    "units": "tau/T and dimensionless speed moments mu, m, B.",
-    "lost": "A single mean does not retain the measured second-moment constraint.",
-    "recovered": "The second moment narrows the proper-time interval within mu^2 < m < B mu.",
-    "failure": "The displayed formula's denominators or arguments may reach boundary cases outside its stated domain.",
-    "labs": [
-      "time-matters",
-      "SIRA"
-    ],
-    "scores": {
-      "I": 0.8,
-      "T": 0.9,
-      "C": 0.9,
-      "N": 0,
-      "R": 0.9,
-      "F": 0.9
-    },
-    "codes": [
-      "BND"
-    ]
-  },
   "P053/F05": {
     "question": "Which support and boundary terms distinguish the closed-coasting mass-phase identity from an emission-impulse claim?",
     "rationale": "The conditional registry identity explicitly requires complete finite-moment support and excludes an emission impulse.",
@@ -69,8 +23,8 @@
     ]
   },
   "P046/F01": {
-    "question": "Under the strict dual slope map, which regularity and domain conditions make the inversion recover the energy function uniquely?",
-    "rationale": "F01 states a strict dual slope map and common dual construction, while uniqueness conditions are the target.",
+    "question": "Which additional slope sample most reduces the worst-case finite reconstruction interval?",
+    "rationale": "R104 bounds reconstruction error for a given grid. Optimizing the next sample is open.",
     "units": "Dimensionless beta, z, normalized energy f and response g.",
     "lost": "If the slope map is not injective or the common domain is lost, the dual data need not identify a unique inverse.",
     "recovered": "On the stipulated strict dual slope domain, f is defined as the Legendre supremum of beta z + g.",
@@ -162,8 +116,8 @@
     ]
   },
   "P050/F05": {
-    "question": "What extra angular regularity or probe placement prevents distinct direction measures from colliding on a finite scan?",
-    "rationale": "The counterexample records finite samples with equal first three moments for unrestricted angular measures.",
+    "question": "How much does a density cap estimated with uncertainty widen the three-speed error bound?",
+    "rationale": "R110 assumes an independently known cap. Uncertainty in that input changes the choice of probe speed.",
     "units": "Dimensionless beta and angular direction cosine mu; moments m0, m1, m2 of the measure.",
     "lost": "Finite probe data can leave distinct unrestricted measures observationally indistinguishable.",
     "recovered": "The first three moments within a probe gap determine its polynomial contribution to the sampled response.",
@@ -208,8 +162,8 @@
     ]
   },
   "P053/F04": {
-    "question": "Are the relaxed-profile interval endpoints attainable by admissible histories, or only sharp limits?",
-    "rationale": "F04 states a sharp interval over relaxed profiles; attainment in a narrower admissible history class remains a separate question.",
+    "question": "Which integrated bounds remain sharp under a rate cap on emissions?",
+    "rationale": "R101 resolved fixed-list prefix feasibility. A continuous emission-rate cap requires a new reachable class.",
     "units": "Integral M c^2 d tau has energy-time units; A and c^2|B|^2/A match those units.",
     "lost": "Relaxation can discard history constraints relevant to endpoint attainment.",
     "recovered": "The displayed interval bounds the integral under the stated relaxed-profile conditions.",
@@ -228,6 +182,52 @@
     },
     "codes": [
       "BND"
+    ]
+  },
+  "P057/F02": {
+    "question": "Which emission order minimizes mass action for a fixed photon list and unequal waiting times?",
+    "rationale": "R101 enumerated six orders. R111 asks whether a subset recursion and a local swap test can replace enumeration.",
+    "units": "Energy times lab time, c=1.",
+    "lost": "Endpoint four-momentum omits emission order.",
+    "recovered": "A complete time-ordered photon list fixes coasting states and action.",
+    "failure": "A phase readout also needs an explicit coupling and reference.",
+    "labs": [
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "time-matters"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 0.9,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 1
+    },
+    "codes": [
+      "DER"
+    ]
+  },
+  "P051/F04": {
+    "question": "How much spectral information do simultaneous signed force and unsigned energy readings recover?",
+    "rationale": "R112 extends the collinear Doppler example to finite coverage and noisy channels.",
+    "units": "Dimensionless rapidity and calibrated spectral energy per volume.",
+    "lost": "One signed scan mixes two spectral tails.",
+    "recovered": "Separating direction resolves each tail over the sampled frequency window.",
+    "failure": "Finite coverage and unknown gain can hide spectral detail.",
+    "labs": [
+      "SIRA",
+      "MATTER"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 0.9,
+      "C": 1,
+      "N": 0,
+      "R": 0.9,
+      "F": 0.9
+    },
+    "codes": [
+      "INV"
     ]
   }
 }

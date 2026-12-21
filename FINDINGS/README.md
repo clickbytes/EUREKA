@@ -28,7 +28,7 @@ For speed at most $V<c$, write $A=\int E\,dt$, $B=\int \mathbf p\,dt$ and $I=\in
 
 $$(1-V^2/c^2)A\le I\le A-\frac{c^2\lVert B\rVert^2}{A}.$$
 
-These bounds are sharp over relaxed histories. Emission dynamics may restrict them. Interpreting $I/\hbar$ as a measurable phase requires a transition model. [Evidence and reproduction, E-039–040](recoil-history.md) · [R101 proposal](../experiments/R101/PLAN.md)
+These bounds are sharp over relaxed histories. Emission dynamics may restrict them. Interpreting $I/\hbar$ as a measurable phase requires a transition model. [Evidence and reproduction, E-039–040](recoil-history.md) · [R101 results](../experiments/R101/RUN-001.md)
 
 ### 3. Can internal pressure change a finite-range signal?
 
@@ -38,9 +38,9 @@ $$\Delta Q=3V\Delta p\left[\frac{3(x\cosh x-\sinh x)}{x^3}-\frac{\sinh x}{x}\rig
 
 Both weights tend to one at zero inverse range. At finite range the shell has greater weight, so positive pressure changes give negative charge changes. The weak exterior metric stays fixed. A physical signal requires a coupling and calibrated detector. [Evidence and reproduction, E-026–027](finite-range.md) · [Clock coupling, E-029](conformal-response.md)
 
-## Recommended next study · finite detector scans
+## Finite detector scans · original design and results
 
-Proposed, pending a separate frozen protocol. Estimate the fraction of energy in a chosen angular band from a finite set of noisy pressure readings.
+The original design below asked when a finite set of noisy readings determines the energy fraction in an angular band. R102, R105, R106, R107 and R110 established analytical bounds and counterexamples. A held-out comparison of adaptive designs remains open. [Results and controls](session-03.md)
 
 ~~~mermaid
 flowchart TD
@@ -65,7 +65,7 @@ Use the same speed limits and error budget for every design. For each candidate 
 
 ## Earlier examples
 
-Start with the [complete evidence register](EVIDENCE.md) for E-001 through E-040, including negative results. The notes below explain four findings from the [21 December session](../RESEARCH-SESSION-2026-12-21.md). Each links to the model, proof and reproducible checks. Scientific priority and experimental validation remain open.
+Start with the [complete evidence register](EVIDENCE.md) for E-001 through E-050, including negative results. The notes below explain four findings from the [21 December session](../RESEARCH-SESSION-2026-12-21.md). Each links to the model, proof and reproducible checks. Scientific priority and experimental validation remain open.
 
 | Evidence | Question | Outcome |
 |---|---|---|
@@ -98,3 +98,4 @@ Can a transition respond differently to the two equal-energy, equal-momentum sta
 - [E-042/E-043 · Proper-time moments and finite dual reconstruction](moment-dual-stability.md)
 - [E-044 · Emission reachability and common-worldline phase](recoil-history.md#e-044--reachability-and-phase-comparison)
 - [E-045/E-046 · Smooth probe design and sharp angular stability exponent](scan-transport.md)
+- [E-047–E-050 · Calibration, phase, speed limits and density bounds](session-03.md#study-index)

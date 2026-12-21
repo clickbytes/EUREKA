@@ -4,7 +4,7 @@
 
 [Compare formulas](docs/RESEARCH.md) · [Next five research questions](docs/NEXT-FIVE.md)
 
-[Run formula batches](docs/BATCHES.md) · [Ten candidate formulas](docs/FORMULA-BOARD.md) · [Pilot results](experiments/B01/RUN-001.md)
+[Run formula batches](docs/BATCHES.md) · [Original candidate pool](docs/FORMULA-BOARD.md) · [Pilot results](experiments/B01/RUN-001.md)
 
 **Exploratory Unified Research Engine for Knowledge Advancement**
 
@@ -14,7 +14,7 @@ EUREKA compares physical models one assumption at a time. Every paper ends with 
 
 [Start the next session](HANDOFF.md) · [Research protocol](METHODOLOGY.md) · [Paper queue](ROADMAP.md) · [Mathematical atlas](atlas/README.md) · [Related labs](docs/INTEGRATIONS.md)
 
-## Next research graph
+## Current research and next graph
 
 [Latest findings](FINDINGS/session-03.md) · [Photon ordering](experiments/R111/PLAN.md) · [Spectral channels](experiments/R112/PLAN.md)
 
@@ -42,7 +42,7 @@ That difference disproves uniqueness under these premises. It says nothing again
 
 See the [findings](FINDINGS/EVIDENCE.md), [source log](docs/SOURCES.md) and [atlas](atlas/README.md). Each paper directory contains LaTeX, a PDF, a registry and final sheets in PNG and SVG.
 
-## Reproduce the pilot
+## Reproduce the integrated checks
 
 Use Python 3.11 or 3.12 with a clean environment. Run from the repository root.
 
@@ -50,10 +50,11 @@ Use Python 3.11 or 3.12 with a clean environment. Run from the repository root.
 python -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
+git submodule update --init -- related/mass-confusion
 python tools/check.py --pins
 ~~~
 
-On Windows use PowerShell activation via `.\.venv\Scripts\Activate.ps1`. No submodule download is required for these checks. To regenerate the trip plot install Matplotlib 3.11.2 under Python 3.12 and run `python experiments/R61/plot.py`. Run `python experiments/R64/check.py` for negative registry controls. To rebuild all papers and final sheets run `sh tools/render.sh` with Tectonic and Poppler on PATH. The first TeX run may fetch packages.
+On Windows use PowerShell activation via `.\.venv\Scripts\Activate.ps1`. R76 reads the pinned mass-confusion scale table. The other gitlink checks read Git metadata. R105 and R110 use NumPy. See the [third session record](FINDINGS/session-03.md) for individual runs and the tested environment. To regenerate the trip plot install Matplotlib 3.11.2 under Python 3.12 and run `python experiments/R61/plot.py`. Run `python experiments/R64/check.py` for negative registry controls. To rebuild all papers and final sheets run `sh tools/render.sh` with Tectonic and Poppler on PATH. The first TeX run may fetch packages.
 
 ## How a result travels
 
@@ -77,3 +78,4 @@ flowchart TD
 - [21 December 2026 coordinated research session](RESEARCH-SESSION-2026-12-21.md) — formula transformations, source comparisons, dependency graph and reproducible discrepancies.
 
 - [21 December 2026 second coordinated session](RESEARCH-SESSION-2026-12-21-02.md) — R85–R100, cross-project formula transformations, checked bounds and next graph.
+- [21 December 2026 third coordinated session](FINDINGS/session-03.md) — R101–R110, detector stability, emission order and clock measurements.

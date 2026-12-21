@@ -12,7 +12,7 @@ Let `T_h f` be convolution with the triangular density
 `(h-|x|)_+/h^2`. Then `T_h K''= [K(t-h)-2K(t)+K(t+h)]/h^2`; its L1 norm
 is bounded by the supremum of K
 times the support length and the stencil coefficient: for `0<h<=1`,
-`||T_h K||_1 <= 16 delta/h^2` on `[-1-h,1+h]`.
+`||T_h K''||_1 <= 16 delta/h^2` on `[-1-h,1+h]`.
 For `f=K''` with `TV(f)=||K'''||_{TV}=4||sigma||_{TV}<=8`, the BV translation
 inequality gives `||f-T_h f||_1<=h TV(f)<=8h`. Therefore
 `W1<=4 delta/h^2+2h`; choosing `h=delta^(1/3)` for `0<delta<=1` yields

@@ -1,4 +1,6 @@
-# Formula board
+# Original formula board
+
+This is the B02 baseline. See the [current ranked questions](NEXT-FIVE.md) for the post-R110 selection.
 
 Ten existing registry targets, prioritized around the requested scan, proper-time, mass-phase, Legendre-inversion, and recoil threads. IDs and statuses below are copied from each paper's current registry; questions are proposed transformations, not results.
 
