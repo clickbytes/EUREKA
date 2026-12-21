@@ -1,6 +1,6 @@
 # Current checkpoint · 2026-12-21
 
-Start with [Session 08](FINDINGS/session-08.md), [R145](experiments/R145/proof.md) and the [new board](docs/NEXT-FIVE.md). Full checkout verification is pending. See the last section.
+Start with [Session 09](FINDINGS/session-09.md), [P094](papers/P094/paper.pdf), [P095](papers/P095/paper.pdf) and the [next five](docs/NEXT-FIVE.md). R145 passed the full baseline. See the last section.
 
 Previous start: [Session 07](FINDINGS/session-07.md), [P093](papers/P093/paper.pdf) and the last section below. The earlier checkpoints are historical.
 
@@ -471,3 +471,66 @@ python experiments/B02/check.py
 ~~~
 
 Then freeze the first [new question](docs/NEXT-FIVE.md) on paired measurements at P093/F03. Keep the shape ratio in R145 as a known control. Test whether a shared raw gain and nonlinear distortion can be recovered **directly from paired rows** without independent fitted shapes. Include sign and rank failures. Follow with the two-frame network, exchange reservoirs, physical wall realization and the phase test. Use free experiment IDs. Keep this branch's research notes distinct from a reviewed manuscript.
+
+## Session 09 · 2026-12-21 · research/session-09
+
+Source 0fcf5b308bc77e0996fe9dfa679e129dd9ec1fd3 on origin/research/session-08. Main 1ed58ae did not contain Session 08. Preserve both when reviewing. No merge requested. The [R145 replay](experiments/R146/audit/R145.md) resolved the missing-checkout question with no pin changes. [Exact inputs and versions](experiments/R146/audit/baseline.txt) include eleven clean lab checkouts. The optional boilerplate was absent.
+
+[Session report](FINDINGS/session-09.md) · [Reading log](FINDINGS/session-09-sources.md) · [Incoming queue](docs/session-08-priorities.json) · [Evidence IDs](FINDINGS/EVIDENCE.md) · [Local feedback](integrations/feedback/session-09.md)
+
+Manual packets and independent AI cross-review. Coordinator derived R146 and R150. Three Luna High workers covered R147, R148 and R149. Network and reservoir reviewers challenged the paired and phase proofs. The reservoir reviewer challenged network and field assumptions, the field reviewer checked the signed exchange work. The coordinator reviewed all five, extended the balance examples and tested the corrections. This is separate from author acceptance and independent physical replication.
+
+| Record | Frozen plan | Decision |
+|---|---|---|
+| R146 E-086 | 58732d8 | Paired triple inverse and discrete alias |
+| R147 E-087 | f213389 | Offset kernel under complementary covariance |
+| R148 E-088 | 8ce58b4 | Reservoir reference ambiguity |
+| R149 E-089 | 2d2d7a2 | Early transient Maxwell pair |
+| R150 E-090 | cca9a7e | Independent finite phase and plateau |
+
+Proofs 21926ab. P094 and P095 at 078fb21, updated graph and notation at 1a73f05, final radial derivative control and index 50c7e8d. Five decisions and ten registry rows in about 16 minutes from fetch at 16:16 UTC to first complete clean replay at 16:32 UTC. This includes failed checkout attempts and parallel reviews. No speedup estimate. Review overlapped execution, separate agent CPU times were not measured.
+
+### Reproduce
+
+~~~sh
+git status --short --branch
+git remote -v
+git fetch origin
+git branch -a --contains 0fcf5b308bc77e0996fe9dfa679e129dd9ec1fd3
+git submodule status
+git submodule foreach --quiet 'test -z "$(git status --porcelain)"'
+bash experiments/R146/audit/replay.sh /tmp/eureka-session09-board.md
+.venv/bin/python experiments/R146/graph.py
+for i in 146 147 148 149 150; do .venv/bin/python "experiments/R$i/check.py" || exit 1; done
+git diff --check 0fcf5b3 HEAD
+~~~
+
+The replay script runs the full analytical check with pins, R145, B02, B06, R141 graph and a regenerated board diff. Generate views using `.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md`, `.venv/bin/python tools/check.py --analytical --write --pins` and `.venv/bin/python experiments/R146/graph.py --write`. [P094](papers/P094/README.md) and [P095](papers/P095/README.md) give rendering commands. Both four-page papers were visually inspected with Poppler. Compared final pages with all ten registry records and the scope of symbolic tests. Finite propagation, graph rank generality and inference completeness rely on the proofs.
+
+### Clean checkout audit
+
+The first temporary filesystem filled during the large calorimeter checkout. Retried under HOME. Linking only the bin directory did not expose SymPy metadata, so a fresh venv was created in the clean copy. [Successful run](experiments/R146/audit/clean.txt) at 50c7e8d took 19.655 s including the local fast-forward check, new graph and standalone checks. Eight initialized labs cover all B05 anchors. Other pins are checked as gitlinks. No upstream scripts ran.
+
+From a complete local source checkout the following reproduces the clean setup on a volume with sufficient space. Use only a newly created destination.
+
+~~~sh
+set -eu
+source_dir="$PWD"
+target=$(mktemp -d "$HOME/eureka-clean.XXXXXXXX")
+git clone --quiet --local --no-hardlinks --single-branch --branch research/session-09 "$source_dir" "$target"
+cd "$target"
+for lab in SEED time-matters SPECIAL-THEORY-OF-OBJECTIVITY SEED-G MATTER SIRA mass-confusion objectivity; do
+  git config "submodule.related/$lab.url" "$source_dir/related/$lab"
+  git -c protocol.file.allow=always submodule update -q --init -- "related/$lab"
+done
+git submodule foreach --quiet 'test "$(git rev-parse HEAD)" = "$sha1" && test -z "$(git status --porcelain)"'
+"$source_dir/.venv/bin/python" -m venv .venv
+.venv/bin/python -m pip install -q -r requirements.txt jsonschema==4.25.1
+bash experiments/R146/audit/replay.sh "$target/.venv/board.md"
+.venv/bin/python experiments/R146/graph.py
+for i in 146 147 148 149 150; do .venv/bin/python "experiments/R$i/check.py"; done
+git diff --check 0fcf5b3 HEAD
+test -z "$(git status --porcelain)"
+~~~
+
+Next freeze a new protocol on P094/F02. Bound the common rest-reading error and paired work errors jointly. Determine exactly when the two predicted rest values 2 and 535/372 remain separable after allowing the other rows to vary. Keep the four-row counterexample as a development control. No global branch or empirical calibration is established.
