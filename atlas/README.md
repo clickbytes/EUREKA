@@ -808,6 +808,20 @@ graph TD
     P074_F03 --> P075_F05
     P074_F01 --> P075_F05
     P069_F02 --> P075_F05
+    P080_A01 --> P080_F01
+    P080_A02 --> P080_F01
+    P001_F08 --> P080_F01
+    P080_F01 --> P080_F02
+    P080_F02 --> P080_F03
+    P080_A03 --> P080_F03
+    P080_F03 --> P080_F04
+    P080_A04 --> P080_F04
+    P016_F01 --> P080_F04
+    P080_A01 --> P080_F05
+    P080_A05 --> P080_F05
+    P070_F01 --> P080_F05
+    P001_F09 --> P080_F05
+    P001_D01 --> P080_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1748,3 +1762,19 @@ graph TD
 | F03 | Surviving clock signal | DERIVED | &#124;w·h&#124;~k sqrt(d), k>0 | d tends to zero from above | R122 |
 | F04 | Common compensator | DERIVED | alpha=C sqrt(d), 2 alpha w_1 d²<=delta<=32 alpha d², &#124;Delta Y&#124;~C k d | 0<C<G-G*, sufficiently small d. delta is scan sup distance. Same exact triple at all scales. | R122 |
 | F05 | Exact-mean minimax recovery | CONDITIONAL | Absolute risk Theta(epsilon^(2/5)) for G>G*, zero at minimum. Separate fixed cap gives linear order for interior triples. | Small additive scan noise, fixed feasible triple. Cap interior in convex hull of (u,u²,gamma) on [0,V], 0<V<1. | R122 |
+
+## [P080](../papers/P080/paper.pdf) · revision 1
+
+- **A01** One lab, positive rest energies U and measured inertial coefficients m. Define M=m c², d=U-M in J.
+- **A02** Exact recoil-free transitions with matched speeds, external light only, same additive reference and kinetic coefficient.
+- **A03** Finite additive endpoints. Include reaction rows S only with independent balances implying SU=SM.
+- **A04** Feasible positive state vector. Optional exact linear readings AU=y.
+- **A05** Separate additional premise for each route. Assigned energy transforms as four-vector component, or use a specified homogeneous dispersion.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Two pulses | DERIVED | K_i-K_f=(gamma-1)L, m_i-m_f=L/c² | Positive rest loss and low-speed limit | R127 |
+| F02 | Network | DERIVED | Dd=0 iff d=Bz, rank D=n-k | D incidence, B component indicators, k components, consistent losses | R127 |
+| F03 | Composite reactions | COUNTEREXAMPLE | SBz=0. For M=(5,4,3,6) J, d=t(1,1,1,2) survives count changes. | Rows (1,-1,0,0), (0,1,1,-1), (0,2,0,-1). t>-3 J | R127 |
+| F04 | Anchor criterion | DERIVED | ellᵀU fixed iff ell in row([D;S;A]). Minimum coordinate anchors k-rank(SB). | Exact, positive and feasible. Equality to M also requires y=AM. | R127 |
+| F05 | Alternative premises | CONDITIONAL | H=d+sqrt(M²+(pc)²) and H=gamma U at v!=0 imply d=0. Separately U/(mc²)=f''(0). | Second formula for H=Uf(pc/U), f(0)=1, positive curvature. | R127 |

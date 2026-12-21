@@ -1,0 +1,89 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P080 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{What fixes the zero of rest energy?}
+\heading{01 \quad From two pulses to one difference}
+An energy release and an inertia change can determine a conversion
+factor. We ask when a network of such transitions also determines
+absolute rest energies. Even reactions that change the number of
+bodies can leave one undetermined constant.
+
+Take a body at rest before and after the simultaneous emission
+of two opposite pulses of energy $L/2$ each. There is no recoil,
+external work or other outgoing energy. Write $U_i,U_f$ for the
+body's two rest energies. In a second inertial frame the body has
+the same speed $v$ on both sides. With $\beta=v/c$,
+$\gamma=(1-\beta^2)^{-1/2}$ and rest-frame ray angle $\phi$, the
+two balances give
+\[
+ U_i-U_f=L,\quad H_i-H_f=
+ \tfrac12\gamma L(1-\beta\cos\phi)+
+ \tfrac12\gamma L(1+\beta\cos\phi)=\gamma L.
+\]
+Use $H_j-U_j=K_j+C$ with the same reference constant on both
+sides, as explicitly stipulated in Einstein's 1905 argument.
+Subtract and use $K_j=m_j v^2/2+o(v^2)$:
+\[
+ K_i-K_f=L(\gamma-1),\qquad
+ m_i-m_f=\lim_{v\to0}\frac{2L(\gamma-1)}{v^2}=\frac{L}{c^2}.
+\]
+This inference concerns the positive mass loss. Comparing the same
+speed before and after requires the recoil condition.
+\heading{02 \quad The network extension}
+For $n$ states let $M_j=m_j c^2$ denote the inertia in energy units
+and let $d=U-M$. A transition adds a row $e_i-e_f$ to a matrix $D$.
+The data require $Dd=0$. Signed losses must sum to zero around
+each cycle. This also suffices for differences to be consistent:
+choose a reference per component and integrate along any path.
+
+If the graph has $k$ components, including isolated vertices,
+$d=Bz$ where $B$ has their indicator vectors as columns.
+Paths equate all offsets within a component. Thus $D$ has rank
+$n-k$. More transitions inside a component test agreement but
+cannot fix its reference.
+\newpage
+\banner{WORKING PAPER}
+\titleline{A charge that survives changes of count}
+\heading{03 \quad A counterexample}
+A reaction row counts inputs minus outputs. Include it in $S$ only
+when separate energy and inertia balances justify $SU=SM$, with all
+corrections included. One sufficient case uses additive separated
+endpoints, all bodies comoving and only symmetric radiation lost.
+The argument on page one then applies to their sums.
+
+Take $A^*,A,B_0,C_0$ with inertias $M=(5,4,3,6)$ J. The formal
+reactions $A^*\to A$, $A+B_0\to C_0$, $A+A\to C_0$ release
+$1,1,2$ J respectively. Their rows impose
+\[
+ d_{A^*}=d_A,\quad d_A+d_{B_0}=d_{C_0},\quad
+ 2d_A=d_{C_0}\quad\Longrightarrow\quad d=t(1,1,1,2).
+\]
+Both $t=0$ and $t=1$ J give positive energies with identical
+releases. The last energy changes by 2 J. The integer vector is
+conserved even though the body count changes. This freedom differs
+from the unchanged frame reference $C$.
+\heading{04 \quad What another reading can settle}
+Stack $D,S$ and independent absolute reading rows $A$ into $N$.
+Given feasible strictly positive energies, $\ell^TU$ is fixed
+exactly when $\ell$ belongs to the row space of $N$. A row
+combination computes the target. Otherwise a null vector changes it,
+and small changes preserve positivity. Before adding $A$, the
+remaining dimension is $k-\operatorname{rank}(SB)$. That many
+independent scalar anchors suffice if any coordinate can be read.
+Here $U_{C_0}$ suffices while $U_A-U_{B_0}$ adds nothing.
+\heading{05 \quad What covariance adds}
+The free ledger $H_j=d_j+\sqrt{M_j^2+(pc)^2}$ has curvature
+$c^2/M_j$ at rest and gives $H_j=d_j+\gamma M_j$ at speed $v$.
+All the rows above cancel $d$. This supplies no emission dynamics.
+Requiring $H_j=\gamma U_j$ as a four-vector time component instead
+forces $(\gamma-1)d_j=0$. A separate homogeneous route uses
+SEED's response norm to select the positive root. Only its curvature
+is needed for the mass relation.
+\heading{References and checks}
+Einstein, September 1905, balances and conclusion, 1923 translation
+at Fourmilab. P001/F08--09, P016/F01, P070/F01, SEED 04680c8.
+R127 (3aa10da) verifies the exact rows and boosts. B06 maps premises.
+\finalpage
+\end{document}
