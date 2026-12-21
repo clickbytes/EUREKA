@@ -1,10 +1,10 @@
 {
   "P071/F03": {
-    "question": "Can finite reference momentum readings bound the center discrepancy on an interval?",
-    "rationale": "R157 gives D_U exactly after the reference curve is anchored.",
-    "lost": "An entire velocity integration function remains between finite readings.",
-    "recovered": "A complete reference curve and calibrated heating transfer reconstruct the shell.",
-    "failure": "A smooth bump between measured velocities can evade finite reference checks.",
+    "question": "Can bounded timing errors fake the three-work curvature?",
+    "rationale": "R158 eliminates the momentum dial.",
+    "lost": "An error in r moves both axes.",
+    "recovered": "At exact speeds a common gain preserves the zero test.",
+    "failure": "Close speeds amplify response errors.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "SEED",
@@ -24,11 +24,11 @@
     }
   },
   "P070/F04": {
-    "question": "Which finite transfer observations recover the state-dependent coefficient A(U)?",
-    "rationale": "Compare integrated fixed-speed momentum increments with the differential identity A=-Kg/v.",
-    "lost": "An increment averages the unknown coefficient along a state interval.",
-    "recovered": "An exact differential observation and a reference curve determine the Legendre family.",
-    "failure": "Interior state variations may cancel in finite differences.",
+    "question": "How wide is the one-speed chord gap for a bounded state derivative?",
+    "rationale": "Quantify how rapidly reciprocal channels can switch.",
+    "lost": "An arbitrarily narrow transition mimics a jump.",
+    "recovered": "R158 excludes a continuous exact binary alias.",
+    "failure": "Unbounded derivatives erase the separation margin.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "SEED",
@@ -48,11 +48,11 @@
     }
   },
   "P022/F03": {
-    "question": "Can the process share be inferred independently by differential recoil?",
-    "rationale": "Compare the mixed derivative of velocity with a measured rate slope.",
-    "lost": "Rest normalization allows both pure couplings.",
-    "recovered": "R157 gives a mixed derivative consistency test.",
-    "failure": "A variable share or independent gain spoils the inference.",
+    "question": "Which interior pulses distinguish partial sharing from alternating pure coupling?",
+    "rationale": "Compare the same retained interval with an interior split.",
+    "lost": "Endpoint Hamiltonians can coincide.",
+    "recovered": "An interior pure phase has a distinctive impulse.",
+    "failure": "Unknown ordering can hide the chosen split.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "SEED",
@@ -72,11 +72,11 @@
     }
   },
   "P086/F05": {
-    "question": "Under what dynamical boundaries does the center law select the inertial shell?",
-    "rationale": "Combine energy transport with stress and external impulse ledgers.",
-    "lost": "Side flux changes the center trajectory.",
-    "recovered": "R157 gives the exact first moment balance.",
-    "failure": "An open body cannot use the isolated-system identity.",
+    "question": "Can measured wall tractions bound changes in stress between speed settings?",
+    "rationale": "Test the stationary subsystem assumption of the work estimator.",
+    "lost": "Variable stress creates apparent curvature.",
+    "recovered": "Constant stress drops out of second differences.",
+    "failure": "Changing support state changes the coefficient.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "MATTER",
@@ -96,11 +96,11 @@
     }
   },
   "P071/F05": {
-    "question": "What reciprocal defect bounds imply uniform shell accuracy without homogeneity?",
-    "rationale": "Compare Legendre integration constants and anchor data.",
-    "lost": "Local heating tests miss functions of velocity.",
-    "recovered": "R157 bounds the homogeneous scaled shell discrepancy.",
-    "failure": "An arbitrary integration function can defeat even zero defect.",
+    "question": "What reference regularity controls departures from quadratic work between probes?",
+    "rationale": "Extend the R158 finite bump obstruction.",
+    "lost": "Finite samples miss smooth perturbations.",
+    "recovered": "Momentum curvature bounds control interpolation.",
+    "failure": "A free velocity integration function defeats extrapolation.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "SEED",
