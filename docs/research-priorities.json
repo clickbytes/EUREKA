@@ -1,10 +1,10 @@
 {
   "P096/F04": {
-    "question": "How do bounded moving-response errors change the sharp shared-reference threshold?",
-    "rationale": "Interpolate both noisy moving responses before projecting the rest band.",
-    "lost": "The same moving error enters slope and intercept.",
-    "recovered": "The work-only worst corner is certified.",
-    "failure": "An interior extremum could replace the corner.",
+    "question": "Which correlated drift patterns collapse the R156 separation margin?",
+    "rationale": "Project one shared error vector through all readings.",
+    "lost": "Marginal bands discard correlations.",
+    "recovered": "A common additive zero cancels.",
+    "failure": "A sign change may move the worst corner.",
     "units": "J and detector units",
     "labs": [
       "SEED",
@@ -24,11 +24,11 @@
     }
   },
   "P094/F05": {
-    "question": "How tightly do three nearly equal beats bound unequal contacts with a calibrated momentum bracket?",
-    "rationale": "Translate shell tolerances into a phase test with a known post-contact margin.",
-    "lost": "Tiny slope changes imitate a plateau.",
-    "recovered": "Three exact equal beats force common contact.",
-    "failure": "Unknown cycle counts or gain can erase the bound.",
+    "question": "Can noisy beats certify that both thresholds have been crossed?",
+    "rationale": "Remove the tail certificate from R156.",
+    "lost": "Unknown momentum range hides contacts.",
+    "recovered": "A known tail gives a slope bound.",
+    "failure": "A remote contact imitates root data.",
     "units": "J and radians",
     "labs": [
       "SPECIAL-THEORY-OF-OBJECTIVITY",
@@ -49,11 +49,11 @@
     }
   },
   "P095/F01": {
-    "question": "Which cell anchors identify multiple retained gaps on a composition network?",
-    "rationale": "Combine measured store work and complementary exchange differences.",
-    "lost": "A common gradient moves energy into the cell.",
-    "recovered": "One scalar functional fixes one gap.",
-    "failure": "Disconnected reference paths leave a charge gauge.",
+    "question": "Which noisy anchor paths give sharp gap intervals?",
+    "rationale": "Extend cell calibration to uncertain networks.",
+    "lost": "Cycle inconsistencies matter.",
+    "recovered": "Connected exact edges fix differences.",
+    "failure": "Joint offsets can couple paths.",
     "units": "J and J/mol",
     "labs": [
       "MATTER",
@@ -73,11 +73,11 @@
     }
   },
   "P095/F04": {
-    "question": "Can time-weighted pressure moments identify stress impulses without differentiating noisy maps?",
-    "rationale": "Integrate the moment identity against compact temporal weights.",
-    "lost": "Instantaneous curvature is unstable.",
-    "recovered": "Full clean maps give integrated stress.",
-    "failure": "An omitted normal-power moment changes the result.",
+    "question": "Which time weight minimizes worst-case pressure error?",
+    "rationale": "Compare clamped weights at fixed duration.",
+    "lost": "Averaging sacrifices time resolution.",
+    "recovered": "R156 controls one quartic average.",
+    "failure": "An optimum may require a limiting weight.",
     "units": "Pa and J s",
     "labs": [
       "SIRA",
@@ -97,11 +97,11 @@
     }
   },
   "P095/F05": {
-    "question": "Which measured wedge fluxes eliminate a common two-frame correction without absolute calibration?",
-    "rationale": "Connect weighted stress records to a finite balance on paired cuts.",
-    "lost": "Edge intervals omit correlated side errors.",
-    "recovered": "A shared defect has an exact separating functional.",
-    "failure": "An unmeasured tilted cap can mimic the defect.",
+    "question": "Can two boosts resolve a cap error with a known transformation law?",
+    "rationale": "Test the rank across two velocities.",
+    "lost": "Free cap terms imitate shifts.",
+    "recovered": "Known complete projections fix one amplitude.",
+    "failure": "Independent cap changes defeat identification.",
     "units": "J and kg m/s",
     "labs": [
       "SEED",
