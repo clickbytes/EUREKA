@@ -1,0 +1,70 @@
+{
+  "paper": "P033",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Conditional STO angular phase integral",
+    "A02": "Positive imported evaporation coefficient and finite mass cutoff",
+    "A03": "Historical de Sitter approximation and toy absorption",
+    "A04": "Flat dust plus Lambda Hubble sphere"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Phase and cycles",
+      "status": "DERIVED",
+      "parents": [
+        "A01"
+      ],
+      "expression": "N=Phi/(2pi)=integral M c² dt/h",
+      "domain": "specified positive mass history",
+      "check": "R80"
+    },
+    {
+      "id": "F02",
+      "model": "Variable emission",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A02"
+      ],
+      "expression": "t=G²/(hbar c⁴) integral M²/g dM; Phi=G²/(hbar² c²) integral M³/g dM",
+      "domain": "finite positive cutoff",
+      "check": "R80"
+    },
+    {
+      "id": "F03",
+      "model": "Cooling crossing",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03"
+      ],
+      "expression": "t0<=t_cross<=t0-ln(1-zeta)/H_L",
+      "domain": "zeta<1 and initially hotter bath",
+      "check": "R80"
+    },
+    {
+      "id": "F04",
+      "model": "Entropy cutoff",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F02"
+      ],
+      "expression": "Phi=(s0²-sf²)/(64pi²g); N=Phi/(2pi)",
+      "domain": "constant g; s=S/k_B",
+      "check": "R80"
+    },
+    {
+      "id": "F05",
+      "model": "Hubble sphere history",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F01"
+      ],
+      "expression": "integral M_H dt=c³/(6GH0²)",
+      "domain": "flat dust+Lambda from bang to a=1",
+      "check": "R80"
+    }
+  ]
+}

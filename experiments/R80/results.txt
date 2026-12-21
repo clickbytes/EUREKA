@@ -1,0 +1,17 @@
+PASS exact angular-phase to cycle conversion
+PASS E5 cutoff lifetime and entropy normalization
+PASS bounded variable-g phase interval
+one-second one-kg phase, cycles, tick[s] = 8.52246536175101571e+50 1.3563924896521321e+50 7.37249732381270789e-51
+M0,Mf,g,t[s] = 1.0e+12 100000000000.0 2.07232998818e-5 8.4030664218e+19
+S0/kB,Sf/kB,phase[radians],cycles = 2.6528868297e+40 2.6528868297e+38 5.37595202913e+82 8.55609339261e+81
+variable-g phase and bounds = 4.63816998358e+82 4.47996002428e+82 5.37595202913e+82
+PASS constant and variable-g exact loss integrals; phase versus cycles
+PASS C-0002 snapshot phase= 1.08046840854e+121 cycles= 1.71961888074e+120
+PASS integrated Hubble-sphere phase= 1.20187136405e+121 cycles= 1.91283768549e+120 ratio= 1.11236141154
+flat dust+Lambda exact age Gyr= 13.79528573 ratio= 1.11274153957
+50 dps; normalized tolerance=1e-8
+1 fixed crossing Gyr 308.542932284 zeta 2.65251689148e-28 shift bound yr 4.64910850128e-18
+4e6 fixed crossing Gyr 574.9873825 zeta 1.06100675659e-21 shift bound yr 1.85964340051e-11
+1e9 fixed crossing Gyr 671.762905307 zeta 2.65251689148e-19 shift bound yr 4.64910850128e-9
+2.7e11 fixed crossing Gyr 769.88733651 zeta 7.16179560701e-17 shift bound yr 1.25525929535e-6
+PASS historical fixed-mass crossing and bounded toy absorption

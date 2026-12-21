@@ -1,0 +1,32 @@
+\titleline{Phase, cutoff and boundary}
+Mass in kg, time in s; angular phase in radians, cycles dimensionless.
+\heading{F01 \quad Phase convention}
+\[
+ \Phi=\int Mc^2dt/\hbar,\qquad \boxed{N=\Phi/(2\pi)}.
+\]
+\heading{F02 \quad Variable loss coefficient}
+For $0<M_f<M_0$ and positive $g(M)$,
+\[
+ t=\frac{G^2}{\hbar c^4}\int_{M_f}^{M_0}\frac{M^2}{g(M)}dM,
+ \quad \Phi=\frac{G^2}{\hbar^2c^2}\int_{M_f}^{M_0}\frac{M^3}{g(M)}dM.
+\]
+\heading{F03 \quad Conditional crossing bound}
+Toy model $\dot M=-K/M^2+BM^2T_b^4$, $B=K/A^4$,
+$K=\hbar c^4/(15360\pi G^2)$, $A=\hbar c^3/(8\pi Gk_B)$.
+For $T_b=T_0e^{-H_Lt}$ initially hotter than $A/M_0$,
+\[
+ \boxed{t_0\le t_{\rm cross}\le t_0-\ln(1-\zeta)/H_L}
+\]
+where $t_0=\ln(T_0M_0/A)/H_L$, $\zeta=BM_0T_0^4/(4H_L)<1$.
+\heading{F04 \quad Entropy cutoff}
+Constant $g$, $s=S/k_B$, Schwarzschild entropy:
+\[
+ \boxed{\Phi=(s_0^2-s_f^2)/(64\pi^2g),\quad N=\Phi/(2\pi)}.
+\]
+\heading{F05 \quad Changing Hubble-sphere mass}
+Flat dust+$\Lambda$, $a=1$ today, $\Omega_m+\Omega_\Lambda=1$:
+\[
+ \boxed{\int M_Hdt=\frac{c^3}{6GH_0^2}},\qquad
+ \frac{\int M_Hdt}{M_H(t_0)t_0}=\frac1{3\Omega_mH_0t_0}.
+\]
+Mass-time units kg s. This record uses moving boundaries.
