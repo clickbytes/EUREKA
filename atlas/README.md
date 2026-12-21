@@ -822,6 +822,16 @@ graph TD
     P070_F01 --> P080_F05
     P001_F09 --> P080_F05
     P001_D01 --> P080_F05
+    P084_A01 --> P084_F01
+    P084_A02 --> P084_F01
+    P070_F01 --> P084_F01
+    P084_A03 --> P084_F02
+    P084_F01 --> P084_F02
+    P084_F02 --> P084_F03
+    P084_F03 --> P084_F04
+    P070_F04 --> P084_F04
+    P084_F03 --> P084_F05
+    P084_A04 --> P084_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1778,3 +1788,18 @@ graph TD
 | F03 | Composite reactions | COUNTEREXAMPLE | SBz=0. For M=(5,4,3,6) J, d=t(1,1,1,2) survives count changes. | Rows (1,-1,0,0), (0,1,1,-1), (0,2,0,-1). t>-3 J | R127 |
 | F04 | Anchor criterion | DERIVED | ellᵀU fixed iff ell in row([D;S;A]). Minimum coordinate anchors k-rank(SB). | Exact, positive and feasible. Equality to M also requires y=AM. | R127 |
 | F05 | Alternative premises | CONDITIONAL | H=d+sqrt(M²+(pc)²) and H=gamma U at v!=0 imply d=0. Separately U/(mc²)=f''(0). | Second formula for H=Uf(pc/U), f(0)=1, positive curvature. | R127 |
+
+## [P084](../papers/P084/paper.pdf) · revision 1
+
+- **A01** Fixed lab. Two stable states, offset root H=U-M+sqrt(M²+q²), M=m c²>0 in J, q=pc=sx with positive shared gain s and dimensionless x.
+- **A02** K_j(x)=H_j(x)-H_j(0) with separate references. Independent positive Q=U_2-U_1 in same units. lambda=(M_2-M_1)/Q.
+- **A03** A=K_1(x), C=K_2(x), x>0. Optionally B=K_1(rx), F=K_2(rx), known r>1.
+- **A04** Common energy unit change on all readings. No state-specific drift.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Positive branches | DERIVED | K_j²+2M_j K_j=s²x²=W | J². Positive gaps for nonzero settings. | R131 |
+| F02 | Matched setting | DERIVED | 2Q lambda=(A-C)(1+W/(AC)), W>max(A²,C²) | A,C positive, all such W possible. A=C implies zero. | R131 |
+| F03 | Third gap | DERIVED | D=r²A-B, W=AB(B-A)/D, 2M_1=(B²-r²A²)/D | Exact image rA<B<r²A, W>C² | R131 |
+| F04 | Transfer | CONDITIONAL | lambda=(A-C)[CD+B(B-A)]/(2QCD). Optional fourth test AB(B-A)(r²C-F)=CF(F-C)D | F03 and, if observed, rC<F<r²C | R131 |
+| F05 | Conditioning | DERIVED | d log(W/A²)/dy=1/y+1/(y-1)+1/(r²-y) | y=B/A in (r,r²). Common energy rescaling cancels in lambda. | R131 |

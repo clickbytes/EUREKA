@@ -1,0 +1,73 @@
+{
+  "paper": "P084",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Fixed lab. Two stable states, offset root H=U-M+sqrt(M²+q²), M=m c²>0 in J, q=pc=sx with positive shared gain s and dimensionless x.",
+    "A02": "K_j(x)=H_j(x)-H_j(0) with separate references. Independent positive Q=U_2-U_1 in same units. lambda=(M_2-M_1)/Q.",
+    "A03": "A=K_1(x), C=K_2(x), x>0. Optionally B=K_1(rx), F=K_2(rx), known r>1.",
+    "A04": "Common energy unit change on all readings. No state-specific drift."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Positive branches",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "P070/F01"
+      ],
+      "expression": "K_j²+2M_j K_j=s²x²=W",
+      "domain": "J². Positive gaps for nonzero settings.",
+      "check": "R131"
+    },
+    {
+      "id": "F02",
+      "model": "Matched setting",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "F01"
+      ],
+      "expression": "2Q lambda=(A-C)(1+W/(AC)), W>max(A²,C²)",
+      "domain": "A,C positive, all such W possible. A=C implies zero.",
+      "check": "R131"
+    },
+    {
+      "id": "F03",
+      "model": "Third gap",
+      "status": "DERIVED",
+      "parents": [
+        "F02"
+      ],
+      "expression": "D=r²A-B, W=AB(B-A)/D, 2M_1=(B²-r²A²)/D",
+      "domain": "Exact image rA<B<r²A, W>C²",
+      "check": "R131"
+    },
+    {
+      "id": "F04",
+      "model": "Transfer",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F03",
+        "P070/F04"
+      ],
+      "expression": "lambda=(A-C)[CD+B(B-A)]/(2QCD). Optional fourth test AB(B-A)(r²C-F)=CF(F-C)D",
+      "domain": "F03 and, if observed, rC<F<r²C",
+      "check": "R131"
+    },
+    {
+      "id": "F05",
+      "model": "Conditioning",
+      "status": "DERIVED",
+      "parents": [
+        "F03",
+        "A04"
+      ],
+      "expression": "d log(W/A²)/dy=1/y+1/(y-1)+1/(r²-y)",
+      "domain": "y=B/A in (r,r²). Common energy rescaling cancels in lambda.",
+      "check": "R131"
+    }
+  ]
+}
