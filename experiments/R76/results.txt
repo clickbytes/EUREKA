@@ -1,0 +1,14 @@
+PASS mean integral, thermodynamic pressure and chemical potential
+PASS nonrelativistic and ultrarelativistic pressure limits
+PASS gas+Coulomb+ion local trace identity
+x_small,x_large,pressure ratios = 0.00001 10000.0 0.999999999964285714 0.999999990000001398
+SI x=2.3: n,mu_total,eps_total,P_total = 7.13613607799e+36 3.00859995972e-10 2.14668868105e+27 2.89190631707e+23
+eps_coulomb, P_coulomb, trace = -4.59852342151e+21 -1.5328411405e+21 2.14582110916e+27
+mu_e= 1.0 Mcrit/Msun= 6.8368860427466 grid below/above= 5.88744807418 6.94757820841 root x,R(m)= 2.873149956 4934467.898
+mu_e= 2.0 Mcrit/Msun= 1.7092215106867 grid below/above= 1.56558356528 1.84749217734 root x,R(m)= 3.878688654 1865606.692
+PASS convexity, exact threshold, stationary/no-stationary and source-grid controls; 50 dps
+mu=1 Rmax=88445868.447239 storedR=88440000.0 relR=6.6351e-5 Mmax=4.2201318698783e+27 storedM=4141000000000000000000000000.0 relM=0.018751
+mu=2 Rmax=44222934.22362 storedR=44220000.0 relR=6.6351e-5 Mmax=1.0550329674696e+27 storedM=1101000000000000000000000000.0 relM=0.043569
+jupiter: x=0.0090542287111 R=85403906.55724 fK=0.33333658634249 stored=0.3333 difference=3.6586e-5
+sun: x=0.367584207014 R=21359909.78517 fK=0.3383734421125 stored=0.3384 difference=-2.6558e-5
+PASS R76/T03 analytic radius maximum and T04 exact virial shares

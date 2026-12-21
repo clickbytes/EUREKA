@@ -161,6 +161,16 @@ graph TD
     P028_F01 --> P028_F05
     P028_A03 --> P028_F05
     P028_A05 --> P028_F05
+    P029_A01 --> P029_F01
+    P023_F02 --> P029_F01
+    P029_F01 --> P029_F02
+    P029_A02 --> P029_F02
+    P029_F01 --> P029_F03
+    P029_A02 --> P029_F03
+    P029_F02 --> P029_F04
+    P029_A03 --> P029_F05
+    P029_F01 --> P029_F05
+    P023_F03 --> P029_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -379,3 +389,17 @@ graph TD
 | F03 | Finite sensitivity | CONDITIONAL | abs(delta ln r-(fA-fB) delta t)<=delta t²/8; f_transition=(f2 m2-f1 m1)/(m2-m1) | positive gap and two-origin state energies | R75 |
 | F04 | Matched gamma | CONDITIONAL | gamma=1+K/(m c²); equal gamma iff K proportional to mass for nonzero speed | common normalized share model | R75 |
 | F05 | Finite contrast | CONDITIONAL | K-1=(aB bA-aA bB)(x2-x1)/((aA+bA x1)(aB+bB x2)) | common setting gain; differential unknown unidentifiable | R75 |
+
+## [P029](../papers/P029/paper.pdf) · revision 1
+
+- **A01** mass-confusion C-0003 zero-temperature ideal electron gas and source constants
+- **A02** Uniform Newtonian sphere source variational energy, fixed particle number and charge-one Coulomb term
+- **A03** Local fixed-composition cold EOS, electron gas, ion rest energy and n^(4/3) Coulomb energy
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Cold Fermi EOS | DERIVED | F=3 integral t²(sqrt(1+x²t²)-1)dt; P=n m_e c² x Fprime/3 | zero temperature | R76 |
+| F02 | Exact critical mass | DERIVED | finite minimum iff 0<B(N)<3 m_e c²/4; critical M=mu_e m_p Ncrit | source Newtonian toy energy | R76 |
+| F03 | Radius maximum | DERIVED | Rmax=A/sqrt(B0 D0); Nmax=(B0/D0)^(3/2) | nonrelativistic source model | R76 |
+| F04 | Virial fraction | DERIVED | f_K=F/(F+x Fprime); 1/3<f_K<1/2 | stationary finite radius | R76 |
+| F05 | Local trace | DERIVED | eps_tot-3P_tot=eps_i+(m_e^4 c^5/(pi² hbar³)) integral t²/sqrt(1+t²)dt | cold fixed-composition material, no global binding term | R76 |

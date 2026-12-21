@@ -162,3 +162,23 @@ Sources S1–S4 are checked under the two-origin mass and proportional
 clock-frequency premises. P028 preserves that limitation, derives a
 finite inverse and matched-speed action result, and explicitly shows
 the transition sensitivity and gain degeneracy. [R75 run](../experiments/R75/RUN-001.md).
+
+## R76 continuation — mass-confusion cold sphere and STO matter trace
+
+~~~mermaid
+flowchart TD
+    MC_C3["mass-confusion C-0003 uniform cold sphere"] --> P029_F01["P029/F01 cold EOS"]
+    MC_C3 --> P029_F02["P029/F02 analytic threshold"]
+    MC_C3 --> P029_F03["P029/F03 analytic radius maximum"]
+    P029_F02 --> P029_F04["P029/F04 kinetic fraction"]
+    STO_E9B["STO E9b local cold equilibrium"] --> P029_F01
+    STO_E10["STO E10 global trace"] -->|compare local material EOS| P029_F05["P029/F05 Coulomb and fermion trace"]
+    P029_F01 --> P029_F05
+~~~
+
+The source C-0003 is a computed Newtonian variational toy model with
+a relativistic Fermi gas. Its last-stable grid sample is retained as
+reported; the exact analytic threshold is 1.70922 solar masses for
+the source mu_e=2 constants. This is a distinction between the grid
+resolution and underlying model, not an observed stellar correction.
+[R76 evidence](../experiments/R76/RUN-001.md).

@@ -1,0 +1,111 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P029 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Analytic stability and matter trace of the cold-sphere model}
+\heading{01 \quad Fermi gas and chemical potential}
+The pinned mass-confusion C-0003 uniform cold sphere uses
+electron number $N=M/(\mu_e m_p)$, density $n=3N/(4\pi R^3)$
+and $x=p_F/(m_ec)=\hbar(3\pi^2n)^{1/3}/(m_ec)$.
+Write the dimensionless mean kinetic energy
+\[
+ F(x)=3\int_0^1t^2(\sqrt{1+x^2t^2}-1)dt.
+\]
+It equals the source's relativistic closed form
+$3[x(2x^2+1)\sqrt{1+x^2}-\operatorname{asinh}x]/(8x^3)-1$.
+For energy density $\epsilon_e=nm_ec^2(1+F(x))$,
+the cold chemical potential is $\mu_{\rm el}=m_ec^2\sqrt{1+x^2}$.
+Thermodynamic pressure is
+$P_e=n\mu_{\rm el}-\epsilon_e=nm_ec^2 xF'(x)/3$.
+At small $x$, $F\simeq3x^2/10$ and
+$P_e/(nm_ec^2)\simeq x^2/5$. At large $x$,
+$F\simeq3x/4-1$ and $P_e/(nm_ec^2)\simeq x/4$.
+This supplies the local cold thermodynamic identity used in STO E9b
+when the additional one-fluid hydrostatic premises hold.
+
+\heading{02 \quad Exact variational stability threshold}
+Set $A_0=\hbar(9\pi/4)^{1/3}/(m_ec)$ so $R=A_0N^{1/3}/x$.
+The source global energy $E=K-C-W$ becomes
+\[
+ E/N=m_ec^2 F(x)-B(N)x,\quad
+ B(N)=\frac{0.9\alpha\hbar c+0.6G\mu_e^2m_p^2N^{2/3}}{A_0}.
+\]
+$F''=3\int_0^1t^4(1+x^2 t^2)^{-3/2}dt>0$.
+Its slope increases from zero to $3/4$. Thus a unique finite
+positive radius minimizes energy iff $0<B(N)<3m_ec^2/4$.
+At equality the radius tends to zero and the infimum is finite;
+above equality the toy energy is unbounded from below.
+The critical mass is
+\[
+ M_c=\mu_e m_p
+ \left[\frac{(3/4)m_ec^2 A_0-0.9\alpha\hbar c}
+ {0.6G\mu_e^2m_p^2}\right]^{3/2}.
+\]
+The numerator must be positive. Using the source's constants gives
+$6.836886\,M_\odot$ for $\mu_e=1$ and
+$1.709222\,M_\odot$ for $\mu_e=2$. The saved last-stable grid points
+are $5.887$ and $1.566\,M_\odot$. The latter threshold lies
+between that grid point and the next $1.84749\,M_\odot$.
+The source reports a finite grid result, while the above is the
+exact threshold for the specified uniform Newtonian energy model.
+No actual white-dwarf limit is inferred.
+
+\newpage
+\banner{VIRIAL FRACTION AND LOCAL TRACE}
+\heading{03 \quad Nonrelativistic maximum radius}
+In the nonrelativistic limit use
+$K=A N^{5/3}/R^2$, $C=B_0N^{4/3}/R$, and $W=D_0N^2/R$,
+with $A=(3/10)(\hbar^2/m_e)(9\pi/4)^{2/3}$,
+$B_0=.9\alpha\hbar c$ and $D_0=.6G\mu_e^2m_p^2$.
+The stationary radius is
+\[
+ R_*(N)=\frac{2AN^{1/3}}{B_0+D_0N^{2/3}}.
+\]
+It has one maximum at $D_0N^{2/3}=B_0$,
+with $R_{\max}=A/\sqrt{B_0D_0}$ and
+$M_{\max}=\mu_e m_p(B_0/D_0)^{3/2}$.
+For $\mu_e=1$ the values are
+$8.844586845\times10^7$ m and $4.220131870\times10^{27}$ kg.
+The stored radius is consistent at quoted precision; the
+selected sample mass is $4.141\times10^{27}$ kg.
+For $\mu_e=2$ the radius is halved and mass quartered.
+These are nonrelativistic scales in the source model, not
+stability thresholds of observed objects.
+
+\heading{04 \quad Exact kinetic fraction}
+At a stationary radius differentiation gives
+$C+W=N m_ec^2 xF'(x)$ and
+$f_K=F/(F+xF')$. For $y>0$ the elementary function
+$u(y)=\sqrt{1+y^2}-1$ obeys $1<yu'/u<2$.
+Weighting this inequality over occupied momentum states gives
+$1<xF'/F<2$. Thus $1/3<f_K<1/2$ at finite positive $x$,
+approaching one-third and one-half in the two limits.
+Independent stationary solves for the source Jupiter and Sun
+examples return $.3333365863$ and $.3383734421$, matching the
+stored $.3333$ and $.3384$ to four digits.
+
+\heading{05 \quad What the local material trace contains}
+At fixed composition add a rest ion density $\epsilon_i=n\mu_e m_pc^2$
+and a local Coulomb energy $\epsilon_C=-A_C n^{4/3}$.
+Then $P_C=n\,d\epsilon_C/dn-\epsilon_C=\epsilon_C/3$;
+its trace contribution vanishes. The electron trace is positive:
+\[
+ \epsilon_e-3P_e=\frac{m_e^4c^5}{\pi^2\hbar^3}
+ \int_0^x\frac{t^2}{\sqrt{1+t^2}}dt.
+\]
+The total material trace is this term plus $\epsilon_i$.
+The Newtonian gravitational binding $-W$ is a global energy term
+rather than a local material pressure. It cannot be added to
+this EOS as if it were local stress. STO E10 concerns a solved
+static GR system and includes the pressure-lapse integral.
+
+\heading{References and audit}
+{\small\raggedright Frozen R76 plan \texttt{a5fa5ca}.
+mass-confusion \texttt{81f9c6d0}, C-0003, analysis/scales.py and
+analysis/results/scales.csv. STO \texttt{27f8d868} E9b/E10.
+Independent 50-digit quadrature, root and analytic checks in R76.
+C-0003 is a computed toy model; source status remains unchanged.
+No empirical fit or novelty claim.\par}
+\finalpage
+\end{document}

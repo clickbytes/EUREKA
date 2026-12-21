@@ -1,0 +1,72 @@
+{
+  "paper": "P029",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "mass-confusion C-0003 zero-temperature ideal electron gas and source constants",
+    "A02": "Uniform Newtonian sphere source variational energy, fixed particle number and charge-one Coulomb term",
+    "A03": "Local fixed-composition cold EOS, electron gas, ion rest energy and n^(4/3) Coulomb energy"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Cold Fermi EOS",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P023/F02"
+      ],
+      "expression": "F=3 integral t²(sqrt(1+x²t²)-1)dt; P=n m_e c² x Fprime/3",
+      "domain": "zero temperature",
+      "check": "R76"
+    },
+    {
+      "id": "F02",
+      "model": "Exact critical mass",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "A02"
+      ],
+      "expression": "finite minimum iff 0<B(N)<3 m_e c²/4; critical M=mu_e m_p Ncrit",
+      "domain": "source Newtonian toy energy",
+      "check": "R76"
+    },
+    {
+      "id": "F03",
+      "model": "Radius maximum",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "A02"
+      ],
+      "expression": "Rmax=A/sqrt(B0 D0); Nmax=(B0/D0)^(3/2)",
+      "domain": "nonrelativistic source model",
+      "check": "R76"
+    },
+    {
+      "id": "F04",
+      "model": "Virial fraction",
+      "status": "DERIVED",
+      "parents": [
+        "F02"
+      ],
+      "expression": "f_K=F/(F+x Fprime); 1/3<f_K<1/2",
+      "domain": "stationary finite radius",
+      "check": "R76"
+    },
+    {
+      "id": "F05",
+      "model": "Local trace",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "F01",
+        "P023/F03"
+      ],
+      "expression": "eps_tot-3P_tot=eps_i+(m_e^4 c^5/(pi² hbar³)) integral t²/sqrt(1+t²)dt",
+      "domain": "cold fixed-composition material, no global binding term",
+      "check": "R76"
+    }
+  ]
+}
