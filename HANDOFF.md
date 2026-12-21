@@ -1,6 +1,8 @@
 # Current checkpoint · 2026-12-21
 
-Start with [Session 09](FINDINGS/session-09.md), [P094](papers/P094/paper.pdf), [P095](papers/P095/paper.pdf) and the [next five](docs/NEXT-FIVE.md). R145 passed the full baseline. See the last section.
+Start with [Session 10](FINDINGS/session-10.md), [P096](papers/P096/paper.pdf) and the [next five](docs/NEXT-FIVE.md). See the last section for replay and the first action.
+
+Previous checkpoint [Session 09](FINDINGS/session-09.md), [P094](papers/P094/paper.pdf), [P095](papers/P095/paper.pdf) and the [next five](docs/NEXT-FIVE.md). R145 passed the full baseline. See the last section.
 
 Previous start: [Session 07](FINDINGS/session-07.md), [P093](papers/P093/paper.pdf) and the last section below. The earlier checkpoints are historical.
 
@@ -534,3 +536,47 @@ test -z "$(git status --porcelain)"
 ~~~
 
 Next freeze a new protocol on P094/F02. Bound the common rest-reading error and paired work errors jointly. Determine exactly when the two predicted rest values 2 and 535/372 remain separable after allowing the other rows to vary. Keep the four-row counterexample as a development control. No global branch or empirical calibration is established.
+
+## Session 10 · 2026-12-21 · Four works and one reference
+
+[Results](FINDINGS/session-10.md) · [P096](papers/P096/paper.pdf) · [evidence](FINDINGS/EVIDENCE.md) · [sources](FINDINGS/session-10-sources.md) · [feedback](integrations/feedback/session-10.md). Start from fccf67e75ef1f22e33cdfd82556df426aad96df9 (PR 3). The former queue is [archived](docs/session-09-priorities.json), including the five reserves retained on the board. No pins changed.
+
+Five frozen protocols R151–155 (9ecdf2f, 2560db9, 99d67b1, e984a69, 3aabfa9), five conditional outcomes E-091–095 and one four-page working paper. The first four tracks ran in parallel. Internal reviewers challenged all five. Proofs b4c9754, P096 and atlas 8892c59, queue d8776c8, added universal check and explicit curvature restriction 06cd5aa. Roughly 16 minutes from baseline through the checked research and handoff, including review and rendering. This is a single workflow observation with no speedup estimate. The author retains scientific acceptance.
+
+Baseline and post-change commands from the repository root with assertions on
+
+~~~sh
+git status --short --branch
+git fetch origin
+git submodule status
+bash experiments/R151/audit/replay.sh
+.venv/bin/python experiments/R151/graph.py --write
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+# Commit a changed queue before running B02.
+.venv/bin/python experiments/B02/check.py
+git diff --check fccf67e HEAD
+~~~
+
+[Baseline](experiments/R151/audit/baseline.txt) used the same replay wrapper from /tmp before R151 existed (16.571 s). [Clean replay](experiments/R151/audit/clean.txt) on 06cd5aa took 29.172 s. The wrapper calls [the previous script](experiments/R146/audit/replay.sh) and adds R146–155, graph checks and base diff. Python 3.12.16, SymPy 1.14.0, jsonschema 4.25.1. In a separate local single-branch clone, point submodule URLs to the original clean checkouts or use the pinned public sources. No recursive initialization. For the eight required labs do
+
+~~~sh
+git submodule update --init -- related/SEED related/time-matters related/SPECIAL-THEORY-OF-OBJECTIVITY related/SEED-G related/MATTER related/SIRA related/mass-confusion related/objectivity
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt jsonschema==4.25.1
+time bash experiments/R151/audit/replay.sh
+~~~
+
+Baseline contains all source SHAs. Clean replay checked their gitlinks and every initialized checkout. No upstream scripts. B02 initially rejected an uncommitted queue and passed after commit. Removed trailing space and reduced an overfull display on P096 page 1. Built with Tectonic and Poppler per [instructions](papers/P096/README.md), inspected pages 1–4, compared final equations and registry with the proof and sign checks. The sign certificate covers the specified small work box. General projection is procedural. No physical calibration, laboratory measurement, simulation or novelty claim. Earlier draft failures and dispositions live in each RUN-001.md and REVIEW.md.
+
+### Session 11 · next graph
+
+~~~mermaid
+graph LR
+ P096_F04 --> A[Moving response errors] --> B[Near plateau with a momentum bracket]
+ P094_F05 --> B
+ P095_F01 --> C[Cell anchors for several gaps] --> E[Joint wedge defect]
+ P095_F04 --> D[Weighted stress impulses] --> E
+ P095_F05 --> E
+~~~
+
+First action after checking free IDs and freezing a protocol. At fixed shell ratio u, derive the two coefficients multiplying the near and far moving responses in the interpolated rest value. Apply independent bounded errors before optimizing over works. Test whether D still controls both inner endpoints. Keep any shared reference error single. Follow the [ranked queue](docs/NEXT-FIVE.md) for phase, allocation, time-weighted stress and finite boundary records.

@@ -128,3 +128,8 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-088 · [R148](../experiments/R148/RUN-001.md), plan 8ce58b4, [P095/F01](../papers/P095/registry.json). Conservative biases survive zero circulation and scaling of the same exchange path.
 - E-089 · [R149](../experiments/R149/RUN-001.md), plan 2d2d7a2, [P095/F04](../papers/P095/registry.json). Transient Maxwell fields alias averaged pressure and early traction.
 - E-090 · [R150](../experiments/R150/RUN-001.md), plan cca9a7e, [P094/F05](../papers/P094/registry.json). A finite same-momentum beat separates a common tangent plateau from the strict root under independent phase controls.
+- E-091 · [R151](../experiments/R151/proof.md), plan 9ecdf2f, [P096](../papers/P096/registry.json). Four independent clipped works give a strict attainable-corner separation threshold below the fold.
+- E-092 · [R152](../experiments/R152/proof.md), plan 2560db9, P094/F05 extension. Three exact equal beats force a common contact for increasing scales.
+- E-093 · [R153](../experiments/R153/proof.md), plan 99d67b1, P095/F01 extension. A calibrated weight can miss a conservative transfer-cell allocation.
+- E-094 · [R154](../experiments/R154/proof.md), plan e984a69, P095/F04 extension. Complete pressure maps over time fix the stress integral in the empty-wall class, while local cross stress remains ambiguous.
+- E-095 · [R155](../experiments/R155/proof.md), plan 3aabfa9, P095/F05 extension. A correlated comparison channel rejects offsets admitted by its marginals.
