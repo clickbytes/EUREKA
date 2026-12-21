@@ -1,0 +1,37 @@
+\titleline{Rate norm, alternatives and error bounds}
+$U>0$ in J, $p$ in kg m/s, $c$ in m/s, $H=Uf(z)$, $z=pc/U$.
+All following variables are dimensionless. Fix $0<k=1-b\le1$,
+$x=kz\ge0$, $y=1+k(f-1)$, $s=y'=v/c$, $R=y-xs$,
+$h=\sqrt{1+x^2}$. Assume $C^1$, $y(0)=1$ and $s(0)=0$.
+\heading{F01 \quad Exact postulate}
+\[
+ \boxed{s^2+R^2=1\ \Longrightarrow\ |y|\le h,\quad
+ (s-xR)^2=h^2-y^2.}
+\]
+Where $|y|<h$, $s'=0$.
+\heading{F02 \quad All solutions}
+For a contact $a\ge0$, including no departure at $a=\infty$,
+\[
+ \boxed{y(x)=\begin{cases}h(x)&x\le a,\\
+ (1+ax)/h(a)&x>a.\end{cases}}
+\]
+The initial tangent $a=0$ is flat. No negative branch is reachable.
+\heading{F03 \quad Selection}
+An interior join fails $C^2$. Strict convexity or, on the half-line,
+$s(\infty)=1$ gives
+\[
+ \boxed{f=1+(\sqrt{1+k^2z^2}-1)/k.}
+\]
+\heading{F04 \quad Approximate norm alone}
+For $y_u=\sqrt{1+u^2x^2}$, $0<u<1$,
+\[
+ \boxed{|s^2+R^2-1|\le1-u^2,\quad \sup_{x\ge0}|h-y_u|=\infty.}
+\]
+\heading{F05 \quad Global conditional stability}
+Assume convexity, $s(\infty)=1$ and
+$\sup_{x\ge0}|s^2+R^2-1|\le\epsilon<1$. Then
+\[
+ \boxed{\|y-h\|_\infty\le2\sqrt\epsilon,\quad
+ R\ge0\ \Longrightarrow\ \|y-h\|_\infty\le\sqrt\epsilon.}
+\]
+Divide by $k$ for error in $f$. Neither constant is claimed optimal.

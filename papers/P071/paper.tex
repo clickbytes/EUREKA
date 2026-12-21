@@ -1,0 +1,84 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P071 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Where the rate norm permits a straight line}
+\heading{01 \quad The missing branch}
+For homogeneous $H=Uf(pc/U)$ let $k=1-b>0$, $x=kpc/U$ and
+$y=1+k(f-1)$. Write $s=y'=v/c$ and $R=y-xs=b+k(f-zf')$,
+$z=pc/U$. Suppose $y(0)=1$, $s(0)=0$ and $y$ is continuously
+differentiable on an interval starting at zero. What does the
+additional assumption $s^2+R^2=1$ imply without strict convexity?
+
+Set $h(x)=\sqrt{1+x^2}$. Since $y=xs+R$, Cauchy--Schwarz
+gives $|y|\le h$. On the open set $|y|<h$, solving for $s$ gives
+\[
+ s=\frac{xy\pm\sqrt{1+x^2-y^2}}{1+x^2}.
+\]
+The two branches are distinct. Continuity fixes the sign locally,
+so $s$ is differentiable there. Differentiating the norm gives
+$s'(s-xR)=0$. But $s-xR=\pm\sqrt{1+x^2-y^2}\ne0$ on this set.
+Every component of the gap is therefore a straight line.
+\heading{02 \quad A tangent cannot return}
+A gap has a left endpoint $a$ with $|y(a)|=h(a)$. Equality in
+Cauchy--Schwarz fixes $(s,R)=\pm(a,1)/h(a)$. The line through the
+contact is $\pm(1+ax)/h(a)$. Its squared separation from the two
+envelopes satisfies
+\[
+ h(x)^2-\frac{(1+ax)^2}{1+a^2}=\frac{(x-a)^2}{1+a^2}.
+\]
+Hence a gap continues to the end of the domain. Before it, continuity
+and the rest value force the positive envelope. This proves the
+classification, including the flat solution at $a=0$. A delayed
+departure from a flat start is impossible. The exact observed response
+stays positive at every finite $x$, though the unmixed $g=(R-b)/k$
+can become negative.
+
+An interior join has different one-sided curvatures,
+$(1+a^2)^{-3/2}$ and zero. Twice continuous differentiability
+leaves the flat solution and the root. Strict convexity already
+selects the root at $C^1$ regularity. Alternatively, a limiting
+speed equal to $c$ excludes every finite join.
+\newpage
+\banner{WORKING PAPER}
+\titleline{What survives measurement error?}
+\heading{03 \quad A small global residual can miss a large error}
+Let $0<u<1$. The smooth strictly convex $y_u=\sqrt{1+u^2x^2}$
+has squared-norm residual
+\[
+ s^2+R^2-1=(u^2-1)\frac{u^2x^2}{1+u^2x^2}.
+\]
+Its magnitude is at most $1-u^2$, yet $(h-y_u)/x\to1-u$.
+The worst vertical discrepancy on the half-line is infinite for
+every such $u$.
+\heading{04 \quad A limiting-speed repair}
+Assume convexity, $C^1$ regularity and $s(x)\to1$. Let the
+absolute squared-norm residual be bounded globally by
+$0\le\epsilon<1$. Every slope $s\in[0,1)$ occurs.
+Write $R_s$ for its supporting-line intercept, unique even on a
+straight segment, and $r_s=\sqrt{1-s^2}$ for the root intercept.
+Then $|R_s^2-r_s^2|\le\epsilon$. Where $R_s\ge0$, this implies
+$|R_s-r_s|\le\sqrt\epsilon$.
+
+If $R_s<0$, a zero occurred at some earlier slope $s_0\le s$.
+Thus $r_s\le r_{s_0}\le\sqrt\epsilon$. Intercepts are nonincreasing:
+evaluating a later tangent at an earlier contact $x_1$ gives
+$R_2\le R_1-x_1(s_2-s_1)$. Later intercepts stay negative, and the
+residual bound at limiting slope one gives
+$|R_s|\le\sqrt\epsilon$. The signed case therefore costs at most
+$2\sqrt\epsilon$.
+
+Both curves are suprema of their supporting lines over this common
+slope interval. If slope one occurs at a finite point its tangent is
+the limit of the preceding tangents. The intercept bound transfers
+unchanged to the vertical distance. No sharp constant is asserted.
+A finite scan cannot by itself establish either global premise.
+\heading{References and audit}
+\raggedright
+SEED, \texttt{docs/dispersion-control.md}, pin \texttt{04680c8};
+EUREKA P001/D01, P022/F03 and P046/F01--F02.
+R118 records the exact controls and scope. No microscopic clock law
+or empirical fit is assumed.
+\finalpage
+\end{document}

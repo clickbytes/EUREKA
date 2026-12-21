@@ -629,6 +629,22 @@ graph TD
     P066_A05 --> P066_F05
     P066_F01 --> P066_F05
     P066_F03 --> P066_F05
+    P071_A01 --> P071_F01
+    P071_A02 --> P071_F01
+    P071_A03 --> P071_F01
+    P022_F03 --> P071_F01
+    P071_F01 --> P071_F02
+    P071_F02 --> P071_F03
+    P001_D01 --> P071_F03
+    P071_A01 --> P071_F04
+    P071_A02 --> P071_F04
+    P071_A04 --> P071_F04
+    P071_A01 --> P071_F05
+    P071_A02 --> P071_F05
+    P071_A04 --> P071_F05
+    P071_A05 --> P071_F05
+    P046_F01 --> P071_F05
+    P046_F02 --> P071_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1413,3 +1429,19 @@ graph TD
 | F03 | History-conditioned complex fringe | CONDITIONAL | C=zeta eta exp(i[Delta S_T/hbar+phi_cal]); P(chi)=1/2[1+Re(exp(i chi) C)] | balanced coherent preparation; common readout event; declared radiation and spatial mode overlaps | R113 |
 | F04 | Gaussian spatial closure overlap | CONDITIONAL | &#124;zeta&#124;=exp(-dx^2/(8 sigma_x^2)); witness dx=13T/36 before recombination | equal-width Gaussian target packets with common output momentum and position variance sigma_x^2 | R113 |
 | F05 | Timing controls and phase alias | DERIVED | opposite equal-energy photons give identical -80/9 action rates; closed witness timing gives x=1/14 and Delta S=19/14; equal-slot witness aliases when 25T/(18 hbar) is in 2 pi Z | prescribed free-coasting segments; closed witness uses unequal emission times; phase measured modulo 2 pi with calibrated reference | R113 |
+
+## [P071](../papers/P071/paper.pdf) · revision 1
+
+- **A01** Homogeneous normalized model. 0<k<=1, x=kpc/U>=0, y=1+k(f-1), s=y', R=y-xs, h=sqrt(1+x²).
+- **A02** C1 connected domain from x=0, y(0)=1 and s(0)=0.
+- **A03** Exact observed squared norm s²+R²=1.
+- **A04** Global residual |s²+R²-1|<=epsilon<1.
+- **A05** Convex y on half-line with limiting slope one.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Contact equation | DERIVED | (s-xR)²=h²-y² and s'=0 where &#124;y&#124;<h | Exact observed norm. P022 supplies the parametrization only. | R118 |
+| F02 | C1 classification | DERIVED | y=h up to a, then y=(1+ax)/h(a) | a>=0 including flat and pure-root limits | R118 |
+| F03 | Root selection | CONDITIONAL | f=1+(sqrt(1+k²z²)-1)/k | Strict convexity or limiting slope one. P001 is the k=1 comparison. | R118 |
+| F04 | Scaled root | COUNTEREXAMPLE | y=sqrt(1+u²x²), residual magnitude <=1-u², sup &#124;y-h&#124; infinite | 0<u<1 on half-line, epsilon=1-u² | R118 |
+| F05 | Global repair | CONDITIONAL | sup &#124;y-h&#124;<=2 sqrt(epsilon), or sqrt(epsilon) for R>=0 | Half-line, common supporting slopes, no strict convexity needed | R118 |

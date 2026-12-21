@@ -1,0 +1,19 @@
+{
+  "paper": "P071",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Homogeneous normalized model. 0<k<=1, x=kpc/U>=0, y=1+k(f-1), s=y', R=y-xs, h=sqrt(1+x²).",
+    "A02": "C1 connected domain from x=0, y(0)=1 and s(0)=0.",
+    "A03": "Exact observed squared norm s²+R²=1.",
+    "A04": "Global residual |s²+R²-1|<=epsilon<1.",
+    "A05": "Convex y on half-line with limiting slope one."
+  },
+  "equations": [
+    {"id":"F01","model":"Contact equation","status":"DERIVED","parents":["A01","A02","A03","P022/F03"],"expression":"(s-xR)²=h²-y² and s'=0 where |y|<h","domain":"Exact observed norm. P022 supplies the parametrization only.","check":"R118"},
+    {"id":"F02","model":"C1 classification","status":"DERIVED","parents":["F01"],"expression":"y=h up to a, then y=(1+ax)/h(a)","domain":"a>=0 including flat and pure-root limits","check":"R118"},
+    {"id":"F03","model":"Root selection","status":"CONDITIONAL","parents":["F02","P001/D01"],"expression":"f=1+(sqrt(1+k²z²)-1)/k","domain":"Strict convexity or limiting slope one. P001 is the k=1 comparison.","check":"R118"},
+    {"id":"F04","model":"Scaled root","status":"COUNTEREXAMPLE","parents":["A01","A02","A04"],"expression":"y=sqrt(1+u²x²), residual magnitude <=1-u², sup |y-h| infinite","domain":"0<u<1 on half-line, epsilon=1-u²","check":"R118"},
+    {"id":"F05","model":"Global repair","status":"CONDITIONAL","parents":["A01","A02","A04","A05","P046/F01","P046/F02"],"expression":"sup |y-h|<=2 sqrt(epsilon), or sqrt(epsilon) for R>=0","domain":"Half-line, common supporting slopes, no strict convexity needed","check":"R118"}
+  ]
+}
