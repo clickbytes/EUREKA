@@ -143,3 +143,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-103 · [R157 §3](../experiments/R157/proof.md). Mixed derivatives constrain process coupling with calibrated heating and clock slopes.
 - E-104 · [R157 §§5,7](../experiments/R157/proof.md). Rest return and reciprocity leave two pure coupling responses distinguishable by incremental inertia.
 - E-105 · [R157 §6](../experiments/R157/proof.md), amendment af68fbd. A nonhomogeneous Legendre family preserves reciprocal heating while violating the absolute inertial relation.
+- E-106 · [R157 §8](../experiments/R157/proof.md), amendment 5315553. A reference momentum curve complements exact fixed-speed transfer data and removes the remaining integration function.

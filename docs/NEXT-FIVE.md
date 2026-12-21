@@ -14,15 +14,15 @@ flowchart TD
 
 ### [P071/F03](../papers/P071/registry.json) · 0.850
 
-Can independent center-of-energy transport remove the nonhomogeneous reciprocal family?
+Can finite reference momentum readings bound the center discrepancy on an interval?
 
-R157 gives a Legendre classification and one countermodel.
+R157 gives D_U exactly after the reference curve is anchored.
 
 ### [P070/F04](../papers/P070/registry.json) · 0.848
 
-Can finite heating and momentum increments reconstruct the hidden integration function?
+Which finite transfer observations recover the state-dependent coefficient A(U)?
 
-Measure the same closed receiver before and after a matched-speed transfer.
+Compare integrated fixed-speed momentum increments with the differential identity A=-Kg/v.
 
 ### [P022/F03](../papers/P022/registry.json) · 0.846
 

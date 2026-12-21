@@ -1,10 +1,10 @@
 {
   "P071/F03": {
-    "question": "Can independent center-of-energy transport remove the nonhomogeneous reciprocal family?",
-    "rationale": "R157 gives a Legendre classification and one countermodel.",
-    "lost": "Fixed-velocity heating preserves an arbitrary velocity contribution.",
-    "recovered": "An exact transport discrepancy diagnoses the countermodel.",
-    "failure": "Matching group velocity to the center requires a system model.",
+    "question": "Can finite reference momentum readings bound the center discrepancy on an interval?",
+    "rationale": "R157 gives D_U exactly after the reference curve is anchored.",
+    "lost": "An entire velocity integration function remains between finite readings.",
+    "recovered": "A complete reference curve and calibrated heating transfer reconstruct the shell.",
+    "failure": "A smooth bump between measured velocities can evade finite reference checks.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "SEED",
@@ -24,11 +24,11 @@
     }
   },
   "P070/F04": {
-    "question": "Can finite heating and momentum increments reconstruct the hidden integration function?",
-    "rationale": "Measure the same closed receiver before and after a matched-speed transfer.",
-    "lost": "An additive velocity-dependent energy cancels in a one-state derivative.",
-    "recovered": "R157 reciprocal countermodel leaves inertia offset J.",
-    "failure": "A common energy or momentum calibration can mimic an offset.",
+    "question": "Which finite transfer observations recover the state-dependent coefficient A(U)?",
+    "rationale": "Compare integrated fixed-speed momentum increments with the differential identity A=-Kg/v.",
+    "lost": "An increment averages the unknown coefficient along a state interval.",
+    "recovered": "An exact differential observation and a reference curve determine the Legendre family.",
+    "failure": "Interior state variations may cancel in finite differences.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "SEED",

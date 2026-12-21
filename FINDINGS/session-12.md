@@ -19,3 +19,5 @@ graph TD
 ~~~
 
 Five planned arms and two connected extensions. Analytical notes, pending physical realizability and external novelty assessment. This batch deliberately changes research priorities from small calibration improvements to the origin and observability of the energy law. The older board remains archived.
+
+The second follow-up derives an explicit repair. Measure K=p_U at fixed v and g at fixed p. At v≠0 the state-dependent coefficient is A(U)=−Kg/v. The reference curve p(v,U0) then fixes the remaining function. The exact transport residual obeys D_U=v(1+c²A)/g. This makes a reference-curve anchor plus incremental transport tests sufficient. Neither alone fixes all functions in the general family.
