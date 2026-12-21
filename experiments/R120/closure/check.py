@@ -41,5 +41,26 @@ def search():
     print("No witness inside the search box", checked)
 
 
+def family():
+    count = 0
+    for a in map(Fraction, (1, 2, 5)):
+        for e in [3*a, 3*a+Fraction(1, 7), 4*a, 6*a, Fraction(13, 2)*a, 7*a, 11*a, 101*a]:
+            b = 3*a*(e-a)/(e+a)
+            if e*e - 7*a*e + 4*a*a <= 0:
+                assert e-2*a-b <= b and b > 0
+                continue
+            assert b > a and e > 2*(a+b)
+            pair = [(-a, a, -b), (a, -b, -a)]
+            event = (e-2*a-b, b, a/(e-a))
+            matching = {p: trace(e, p)[1] for p in permutations(pair[0])
+                        if trace(e, p)[0] == event}
+            assert set(matching) == set(pair)
+            assert matching[pair[0]]-matching[pair[1]] == 2*a*(e-2*a)/(e-a)
+            assert pair[0][0] < 0 < pair[1][0]
+            count += 1
+    print("PASS", count, "rational family controls, twelve excluded controls")
+
+
 if __name__ == "__main__":
     search()
+    family()
