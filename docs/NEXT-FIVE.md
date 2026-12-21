@@ -4,72 +4,72 @@ Generated from [research priorities](research-priorities.json). Scores schedule 
 
 ~~~mermaid
 flowchart TD
-    P096_F04["P096/F04"] --> review["Independent review"]
-    P094_F05["P094/F05"] --> review["Independent review"]
-    P095_F01["P095/F01"] --> review["Independent review"]
-    P095_F04["P095/F04"] --> review["Independent review"]
-    P095_F05["P095/F05"] --> review["Independent review"]
+    P071_F03["P071/F03"] --> review["Independent review"]
+    P070_F04["P070/F04"] --> review["Independent review"]
+    P022_F03["P022/F03"] --> review["Independent review"]
+    P086_F05["P086/F05"] --> review["Independent review"]
+    P071_F05["P071/F05"] --> review["Independent review"]
     review --> next[Select next five]
 ~~~
 
-### [P096/F04](../papers/P096/registry.json) · 0.850
+### [P071/F03](../papers/P071/registry.json) · 0.850
 
-Which correlated drift patterns collapse the R156 separation margin?
+Can finite reference momentum readings bound the center discrepancy on an interval?
 
-Project one shared error vector through all readings.
+R157 gives D_U exactly after the reference curve is anchored.
 
-### [P094/F05](../papers/P094/registry.json) · 0.848
+### [P070/F04](../papers/P070/registry.json) · 0.848
+
+Which finite transfer observations recover the state-dependent coefficient A(U)?
+
+Compare integrated fixed-speed momentum increments with the differential identity A=-Kg/v.
+
+### [P022/F03](../papers/P022/registry.json) · 0.846
+
+Can the process share be inferred independently by differential recoil?
+
+Compare the mixed derivative of velocity with a measured rate slope.
+
+### [P086/F05](../papers/P086/registry.json) · 0.844
+
+Under what dynamical boundaries does the center law select the inertial shell?
+
+Combine energy transport with stress and external impulse ledgers.
+
+### [P071/F05](../papers/P071/registry.json) · 0.842
+
+What reciprocal defect bounds imply uniform shell accuracy without homogeneity?
+
+Compare Legendre integration constants and anchor data.
+
+## Reserve questions
+
+### [P094/F05](../papers/P094/registry.json) · 0.810
 
 Can noisy beats certify that both thresholds have been crossed?
 
 Remove the tail certificate from R156.
 
-### [P095/F01](../papers/P095/registry.json) · 0.846
+### [P095/F01](../papers/P095/registry.json) · 0.810
 
 Which noisy anchor paths give sharp gap intervals?
 
 Extend cell calibration to uncertain networks.
 
-### [P095/F04](../papers/P095/registry.json) · 0.844
+### [P095/F04](../papers/P095/registry.json) · 0.810
 
 Which time weight minimizes worst-case pressure error?
 
 Compare clamped weights at fixed duration.
 
-### [P095/F05](../papers/P095/registry.json) · 0.842
+### [P095/F05](../papers/P095/registry.json) · 0.810
 
 Can two boosts resolve a cap error with a known transformation law?
 
 Test the rank across two velocities.
 
-## Reserve questions
+### [P096/F04](../papers/P096/registry.json) · 0.810
 
-### [P082/F02](../papers/P082/registry.json) · 0.838
+Which correlated drift patterns collapse the R156 separation margin?
 
-Which repeated references cancel linear detector drift?
-
-A drift can imitate a shape change.
-
-### [P088/F04](../papers/P088/registry.json) · 0.838
-
-What mixture energies survive a curvature bound with pure references fixed?
-
-Turn a nonunique lift into sharp bounds.
-
-### [P091/F03](../papers/P091/registry.json) · 0.838
-
-Which premise cuts survive adding an independent calibration route?
-
-Check graph dependence explicitly.
-
-### [P073/F04](../papers/P073/registry.json) · 0.830
-
-Can three calibrated phase settings identify more than two closed histories when visibility varies?
-
-A wider gain gap aliased the two-order example. Optimize the least pair separation over a finite candidate list.
-
-### [P072/F03](../papers/P072/registry.json) · 0.797
-
-What share interval survives if every momentum sample also has an error bar?
-
-The exact chain uses fixed momentum knots. Let the same unknown knot enter both neighboring cells.
+Project one shared error vector through all readings.

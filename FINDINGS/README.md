@@ -1,5 +1,7 @@
 # Research findings
 
+[Session 12 · Reciprocal energy responses](session-12.md)
+
 [First session 11 batch · Joint detector uncertainty](session-11.md)
 
 [Session 10 · When does a measurement decide?](session-10.md) · [P096](../papers/P096/paper.pdf)
