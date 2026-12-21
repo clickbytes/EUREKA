@@ -1,0 +1,105 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P027 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Finite-sensor audit and a conditional relativistic mass enclosure}
+\heading{01 \quad Independent TOV control}
+P025 found that the empirical SIRA pressure correction can exclude
+a TOV mass for constant-ratio finite prefixes. Here we re-integrate
+the fluid independently and use the actual sampled-pressure formulas.
+In $G=c=1$ units with $P=w\epsilon$, introduce
+$z=\ln r$, $\chi=2m/r$, $q=4\pi r^2\epsilon$.
+The autonomous TOV system is
+\[
+ \chi_z=2q-\chi,\qquad
+ q_z=q\left[2-\frac{1+w}{w}\frac{\chi/2+wq}{1-\chi}\right].
+\]
+Regular centre expansion is
+$\epsilon=\epsilon_c-A_\epsilon r^2+O(r^4)$,
+$A_\epsilon=2\pi\epsilon_c^2(1+w)(1/3+w)/w$.
+Initial $\chi$ and $q$ follow by regular mass integration.
+Independent start-radius and step refinement for $w=.05$,
+$\epsilon_c=1$, $R=e^4$, returns $m=4.265841402562$,
+$\chi=.156263221372$, $P(R)=1.026652525\times10^{-7}$.
+The largest normalized endpoint change in the refinement
+is $1.198\times10^{-11}$. The finite untrapped prefix has
+positive edge pressure and agrees with P025.
+
+\heading{02 \quad Finite sensor test}
+For exact pressure samples at increasing radii and monotone
+pressure, the source SIRA discrete Newtonian bounds are
+\[
+ M_{N,l}^2=8\pi\sum_i r_i^4(P_i-P_{i+1}),\qquad
+ M_{N,u}^2=8\pi\sum_i r_{i+1}^4(P_i-P_{i+1}).
+\]
+In SI restore the factor $1/G$. The empirical widened lower
+end is $M_{N,l}/(1+2.6w_{\max})$.
+For the independently integrated $w=.05$ regular profile,
+the lower endpoint is $4.259635916$ at 1024 log-radius intervals
+and $4.287198040$ at 2048 intervals, compared with mass
+$4.265841403$. Thus higher finite sensor resolution can expose
+the failed extrapolation. At 2048 intervals, the independent
+density enclosure still extends to $4.293721339$, so pair
+overlap holds although the empirical pressure interval misses
+the true synthetic mass. Overlap alone cannot guarantee
+coverage by both routes.
+
+\newpage
+\banner{CONDITIONAL RELATIVISTIC ENCLOSURE}
+\heading{03 \quad Pressure-derived compactness cap}
+The P023/TOV identity gives $m m'=4\pi r^4(-P')/C_{\rm TOV}$,
+where $C_{\rm TOV}=(1+w)(1+\eta)/(1-\chi)\ge1$ and
+$\eta=4\pi r^3P/m$. Therefore $m(r)\le M_N(r)$,
+$\chi(r)\le\chi_N(r)=2M_N(r)/r$.
+If density is nonincreasing then $\eta\le3w$.
+An independently justified $w\le\bar w$ and $\chi_N<1$ imply
+$C_{\rm TOV}\le\bar C=(1+\bar w)(1+3\bar w)/(1-\chi_N)$.
+Integrating the reciprocal factor gives the lower enclosure.
+If $\chi_N\ge1$ this bound becomes unavailable; that does not
+establish a physical horizon. Near a regular centre, monotone
+pressure gives $\chi_N(r)\le2\sqrt{8\pi P(0)}r$, avoiding a
+division by zero.
+
+\heading{04 \quad Interval sensors and cell-integral bound}
+For pressure intervals $[l_i,u_i]$, propagate
+$\ell_i=\max_{j\ge i}l_j$, $h_i=\min_{j\le i}u_j$.
+Reject any $\ell_i>h_i$. Then the pressure drop lies between
+$d_i^-=\max(0,\ell_i-h_{i+1})$ and $d_i^+=h_i-\ell_{i+1}$.
+For nonincreasing density, a point lower bound at the
+\emph{outer} node $\epsilon_{i+1}^-$ supplies a whole-cell
+ratio bound $\bar w_i=h_i/\epsilon_{i+1}^-$.
+Compute
+$M_{N,i+1}^{u\,2}=8\pi\sum_{j\le i}r_{j+1}^4 d_j^+$ and use
+$\bar\chi_i=2M_{N,i+1}^u/r_i$ for $i>0$.
+This uses the outer-node cumulative upper mass and inner-node
+radius, so it bounds the entire cell. The centre has zero
+lower radial weight. A cell with unavailable correction has
+a valid zero lower contribution. For certified cells put
+$\bar C_i=(1+\bar w_i)(1+3\bar w_i)/(1-\bar\chi_i)$.
+Summing left radial weights and $d_i^-/\bar C_i$ gives the lower
+squared mass; summing right weights and $d_i^+$ gives the upper.
+These are conditional enclosures, not asserted sharp endpoints.
+
+\heading{05 \quad Synthetic paired records}
+For $\pm0.2\%$ pressure and density sensors of the same regular
+prefix, the empirical and corrected pressure intervals overlap
+density at 32, 64 and 128 intervals. For 128 intervals, the empirical pressure interval is
+$[3.880245,5.420165]$. The density interval is
+$[3.850371,4.759697]$ and the corrected pressure interval is
+$[3.425706,5.420165]$. All include the synthetic mass.
+This lower correction requires whole-cell ratio and compactness
+bounds, independent of the empirical policy, and is conservative.
+The fitted guard can miss mass in the exact high-resolution
+case even if overlap remains true.
+
+\heading{References and audit}
+{\small\raggedright Frozen R74 plan \texttt{a26c012}, STO
+\texttt{27f8d868} E9 TOV and SIRA \texttt{c3aba9c3} models.py
+profile\_bounds, density\_bounds and N32 guard.
+P023/F05 and P025/F02. Independent TOV, sampled pressure and
+density and enclosure checks in R74 logs. The exact numerical
+profile has a nonzero-pressure boundary; no observed data or
+vacuum matching is claimed. The source remains read-only.\par}
+\finalpage
+\end{document}

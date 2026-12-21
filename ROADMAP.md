@@ -44,3 +44,4 @@ R70 produced [P023 · Objectivity lapse, trace and relativistic pressure inversi
 R71 produced [P024 · Homogeneity, clock calibration and transfer networks](papers/P024/paper.pdf), a direct comparison of the actual D1-065 and SEED model premises.
 R72 produced [P025 · A regular-center stress test of the empirical pressure correction](papers/P025/paper.pdf), connecting STO and SIRA with a numerical counter-control.
 R73 produced [P026 · Lattice dispersion and joint clock-share calibration](papers/P026/paper.pdf), connecting time-matters native walk formulas to the SEED norm and calibration model.
+R74 produced [P027 · Finite-sensor audit and a conditional relativistic mass enclosure](papers/P027/paper.pdf), an independently reproduced pressure-guard extrapolation counterexample and explicit conditional replacement.

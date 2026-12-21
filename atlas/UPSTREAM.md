@@ -118,3 +118,23 @@ not identified by the rest rate. A continuum-calibrated affine share
 can become negative for a valid nonnegative lattice share. Two distinct
 nonzero speeds can recover gap and share jointly in the stipulated
 model, with low-speed conditioning loss. [R73 run](../experiments/R73/RUN-001.md).
+
+## R74 continuation — finite sampled correction
+
+~~~mermaid
+flowchart TD
+    P025_F02["P025/F02 regular TOV counter-control"] --> P027_F01["P027/F01 autonomous solver"]
+    SIRA_SAMPLE["SIRA profile_bounds, empirical guard"] --> P027_F02["P027/F02 finite sample guard failure"]
+    P027_F01 --> P027_F02
+    P023_F05["P023/F05 exact TOV correction"] --> P027_F03["P027/F03 pressure-derived compactness"]
+    P027_F03 --> P027_F04["P027/F04 layerwise enclosure"]
+    P027_F02 --> P027_F05["P027/F05 pair overlap witness"]
+    P027_F04 --> P027_F05
+~~~
+
+Finite sample test and independent autonomous solver reproduce the
+guard extrapolation failure. At 2048 exact intervals empirical pressure
+and density still overlap while empirical pressure excludes the
+reference mass. The alternative lower bound requires independent
+density/pressure-ratio constraints, no horizon and monotone density.
+[R74 run](../experiments/R74/RUN-001.md).

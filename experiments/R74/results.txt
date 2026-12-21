@@ -1,0 +1,27 @@
+PASS autonomous TOV and regular-center convergence
+PASS exact EOS and center/mass controls
+PASS invalid-domain controls
+r0,n_steps,endpoint_chi,m,eps,P,rel_error_vs_ref
+0.001,32768,0.156263221374185,4.2658414026251,2.05330504922052e-06,1.02665252461026e-07,1.198e-11
+0.0001,32768,0.156263221371875,4.26584140256202,2.05330504914173e-06,1.02665252457086e-07,1.687e-15
+1e-05,32768,0.156263221371875,4.26584140256202,2.05330504914171e-06,1.02665252457086e-07,1.687e-15
+0.0001,65536,0.156263221371874,4.26584140256201,2.05330504914173e-06,1.02665252457086e-07,0.000e+00
+PASS regular constant-density TOV exact samples: m= 0.1 enclosure= 0.078177392285271 0.12821583220268
+PASS widened sensor enclosure= 0.073665501819836 0.13294662112374
+PASS decreasing point-density bounds use outer-node lower values; interval= 0.077864051717734 0.12821583220268
+PASS pressure accumulator upper bound and incompatible/zero-epsilon controls
+50 dps; normalized tolerance=1e-8
+ODE refinement 64 intervals relative mass change=2.08e-15
+T02 exact intervals=32 readings=33 actual=4.26584140256 Plo=3.22957042908 Phi=7.37425888898 guard_lo=2.85802692839 gap=-1.40781447417
+T02 exact intervals=64 readings=65 actual=4.26584140256 Plo=3.96741883478 Phi=5.99507831819 guard_lo=3.51099011928 gap=-0.754851283286
+T02 exact intervals=128 readings=129 actual=4.26584140256 Plo=4.39801107205 Phi=5.40629479779 guard_lo=3.8920451965 gap=-0.373796206059
+T02 exact intervals=256 readings=257 actual=4.26584140256 Plo=4.63072087504 Phi=5.1341707301 guard_lo=4.09798307525 gap=-0.167858327308
+T02 exact intervals=512 readings=513 actual=4.26584140256 Plo=4.75170395788 Phi=5.00334242338 guard_lo=4.20504775034 gap=-0.0607936522216
+T05 exact pair intervals=1024 density=[4.21097305664,4.32190308964] empirical_overlap=True
+T02 exact intervals=1024 readings=1025 actual=4.26584140256 Plo=4.8133885852 Phi=4.93919701141 guard_lo=4.25963591611 gap=-0.00620548645608
+T05 exact pair intervals=2048 density=[4.23825979039,4.29372133948] empirical_overlap=True
+T02 exact intervals=2048 readings=2049 actual=4.26584140256 Plo=4.84453378535 Phi=4.90743664767 guard_lo=4.28719804013 gap=0.0213566375708
+T05 intervals=32 readings=33 Pedge=1.02665252457e-07 chi=0.156263221372 wmax=0.0502004008016 actual=4.26584140256 empirical=[2.85143914348,7.387839158] density=[2.96997805375,6.85156353517] overlap=True certified=[2.0197212603,7.387839158] overlap=True capped=False
+T05 intervals=64 readings=65 Pedge=1.02665252457e-07 chi=0.156263221372 wmax=0.0502004008016 actual=4.26584140256 empirical=[3.50137587514,6.00870700266] density=[3.50695659799,5.33753689313] overlap=True certified=[2.93141783559,6.00870700266] overlap=True capped=False
+T05 intervals=128 readings=129 Pedge=1.02665252457e-07 chi=0.156263221372 wmax=0.0502004008016 actual=4.26584140256 empirical=[3.88024472283,5.42016543678] density=[3.85037091574,4.75969692405] overlap=True certified=[3.42570568429,5.42016543678] overlap=True capped=False
+PASS R74/T02 sampled pressure bounds and T05 paired exact/interval sensor controls

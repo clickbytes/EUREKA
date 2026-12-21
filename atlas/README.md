@@ -139,6 +139,18 @@ graph TD
     P026_F01 --> P026_F05
     P026_F02 --> P026_F05
     P026_A02 --> P026_F05
+    P027_A01 --> P027_F01
+    P025_F02 --> P027_F01
+    P027_A01 --> P027_F02
+    P027_A02 --> P027_F02
+    P025_F02 --> P027_F02
+    P027_A03 --> P027_F03
+    P023_F05 --> P027_F03
+    P027_F03 --> P027_F04
+    P027_A02 --> P027_F04
+    P027_A04 --> P027_F05
+    P027_F02 --> P027_F05
+    P027_F04 --> P027_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -326,3 +338,18 @@ graph TD
 | F03 | Continuum limit | DERIVED | omega=lambda E-lambda³ p²m²/(6E)+O(lambda^5); D²+v²-1=-v² tan²(theta) | fixed p,m>0, small lambda | R73 |
 | F04 | Momentum map | DERIVED | R²+(v/Pprime)²=1; v=P Pprime/H | Pprime nonzero; undivided norm elsewhere | R73 |
 | F05 | Two-speed inverse | DERIVED | q1/q2=(1-sqrt(1-t u1))/(1-sqrt(1-t u2)); b=1-q1/f_t(u1) | unique admissible root; nonzero distinct speeds | R73 |
+
+## [P027](../papers/P027/paper.pdf) · revision 1
+
+- **A01** Regular static TOV constant-w finite prefix with positive pressure and no horizon
+- **A02** Exact or interval pressure nodes and monotone pressure, SIRA finite sampled route
+- **A03** Independent w cap and nonincreasing density, compactness cap from cumulative pressure
+- **A04** Synthetic same-profile pressure and density sensor records
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Autonomous TOV | DERIVED | chi_z=2q-chi; q_z=q[2-(1+w)/w*(chi/2+wq)/(1-chi)] | G=c=1, positive density and no horizon | R74 |
+| F02 | Finite sensor guard | COUNTEREXAMPLE | m_guard_lo=4.287198040>m=4.265841403 | w=.05; positive pressure at R=e^4; 2048 intervals | R74 |
+| F03 | Self compactness enclosure | DERIVED | chi<=chi_N; 8pi integral r⁴(-dP)/Cbar <= m² <= m_N² | chi_N<1 and independent pressure ratio cap | R74 |
+| F04 | Layerwise enclosure | DERIVED | lower=8pi sum r_i⁴ d_i^-/Cbar_i; upper=8pi sum r_(i+1)⁴ d_i^+ | whole-cell ratio and compactness caps; zero lower for uncapped cells | R74 |
+| F05 | Paired overlap witness | COUNTEREXAMPLE | empirical pressure interval overlaps density while excluding true synthetic mass | exact 2048-sample prefix; interval case separate | R74 |
