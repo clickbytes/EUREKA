@@ -4,43 +4,43 @@ Generated from [research priorities](research-priorities.json). Scores schedule 
 
 ~~~mermaid
 flowchart TD
-    P093_F03["P093/F03"] --> review["Independent review"]
-    P093_F05["P093/F05"] --> review["Independent review"]
-    P086_F05["P086/F05"] --> review["Independent review"]
-    P088_F05["P088/F05"] --> review["Independent review"]
-    P093_F02["P093/F02"] --> review["Independent review"]
+    P094_F02["P094/F02"] --> review["Independent review"]
+    P094_F05["P094/F05"] --> review["Independent review"]
+    P095_F01["P095/F01"] --> review["Independent review"]
+    P095_F04["P095/F04"] --> review["Independent review"]
+    P095_F05["P095/F05"] --> review["Independent review"]
     review --> next[Select next five]
 ~~~
 
-### [P093/F03](../papers/P093/registry.json) · 0.850
+### [P094/F02](../papers/P094/registry.json) · 0.850
 
-Can the two-state transfer and the process norm jointly calibrate momentum without a known native energy zero?
+What sharp tolerance on a shared rest reference preserves separation of two admissible calibrations?
 
-The homogeneous route predicts a momentum multiplier from two independent ratios.
+The exact alias predicts distinct rest readings.
 
-### [P093/F05](../papers/P093/registry.json) · 0.849
+### [P094/F05](../papers/P094/registry.json) · 0.848
 
-Which nonunit slopes survive an explicit source, wall and recoil law in two frames?
+Can a coherent finite-gap phase reject a contact that changes with internal energy?
 
-Test covariance of the whole apparatus using the radiation boundary.
+Compare the moving calorimeter derivative with a finite two-level phase.
 
-### [P086/F05](../papers/P086/registry.json) · 0.848
+### [P095/F01](../papers/P095/registry.json) · 0.846
 
-Can a measured surface traction and a changing pressure moment determine the missing wall contribution?
+Which complementary-reservoir swaps separate a conservative reference bias from true mixing energy?
 
-Extend R144 to time-dependent moment balances.
+Compare complementary charge paths with fixed target endpoints.
 
-### [P088/F05](../papers/P088/registry.json) · 0.847
+### [P095/F04](../papers/P095/registry.json) · 0.844
 
-Which exchange potentials determine an energy change under several independent conserved charges?
+Can pointwise scalar pressure and boundary traction still hide directional Maxwell stress?
 
-Link the reaction rank criterion to a measured separation path.
+Replace spatial averaging with resolved scalar data on the identical slab.
 
-### [P093/F02](../papers/P093/registry.json) · 0.846
+### [P095/F05](../papers/P095/registry.json) · 0.842
 
-What exact slope set survives a common nonlinear energy calibration across both traces?
+Can measured side fluxes bound a complementary boost defect tightly enough to reject an offset?
 
-Common scaling cancels, nonlinear calibration need not.
+Combine finite-slab momentum balance and the reaction kernel.
 
 ## Reserve questions
 

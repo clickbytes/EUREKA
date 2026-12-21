@@ -2,7 +2,11 @@
 
 **Derive what is unknown from what is already known.**
 
-[Session 07 · Two-state transfer and four related results](FINDINGS/session-07.md) · [P093](papers/P093/paper.pdf) · [Next five](docs/NEXT-FIVE.md)
+[Session 09 · Paired events and closed balances](FINDINGS/session-09.md) · [P094](papers/P094/paper.pdf) · [P095](papers/P095/paper.pdf) · [Next five](docs/NEXT-FIVE.md)
+
+[Session 08 · One record, three transfer slopes](FINDINGS/session-08.md) · [R145](experiments/R145/proof.md) · [Next five](docs/NEXT-FIVE.md)
+
+[Session 07 · Two-state transfer and four related results](FINDINGS/session-07.md) · [P093](papers/P093/paper.pdf)
 
 [Session 06 · Thirteen analytical results and their assumptions](FINDINGS/session-06.md)
 

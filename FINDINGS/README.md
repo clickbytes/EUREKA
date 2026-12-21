@@ -1,6 +1,10 @@
 # Research findings
 
-[Current checkpoint · Joint derivations and the two-state transfer test](session-07.md)
+[Current checkpoint · Paired events and closed balances](session-09.md)
+
+[Session 08 · Calibration, transfer and boundary conditions](session-08.md)
+
+[Session 07 · Joint derivations and the two-state transfer test](session-07.md)
 
 [Session 06 · A01–A12 and the kinetic-gap test](session-06.md)
 

@@ -1,107 +1,10 @@
 {
-  "P093/F03": {
-    "question": "Can the two-state transfer and the process norm jointly calibrate momentum without a known native energy zero?",
-    "rationale": "The homogeneous route predicts a momentum multiplier from two independent ratios.",
-    "lost": "A shift of U changes the horizontal coordinate.",
-    "recovered": "R143 gives t=κλ with calibrated native U.",
-    "failure": "An additive response or an unknown native offset can break the map.",
-    "units": "J, kg m/s and dimensionless ratios",
-    "labs": [
-      "SEED",
-      "time-matters",
-      "SPECIAL-THEORY-OF-OBJECTIVITY"
-    ],
-    "codes": [
-      "DER",
-      "OBS"
-    ],
-    "scores": {
-      "I": 1,
-      "T": 1,
-      "C": 1,
-      "N": 0,
-      "R": 1,
-      "F": 1.0
-    }
-  },
-  "P093/F05": {
-    "question": "Which nonunit slopes survive an explicit source, wall and recoil law in two frames?",
-    "rationale": "Test covariance of the whole apparatus using the radiation boundary.",
-    "lost": "Incoming rays alone omit support impulse.",
-    "recovered": "The fixed-speed demand determines two pulse energies.",
-    "failure": "One negative pulse excludes radiation alone. A support must also supply a consistent work term.",
-    "units": "J and kg m/s",
-    "labs": [
-      "SPECIAL-THEORY-OF-OBJECTIVITY",
-      "SEED"
-    ],
-    "codes": [
-      "DER",
-      "OBS"
-    ],
-    "scores": {
-      "I": 1,
-      "T": 1,
-      "C": 1,
-      "N": 0,
-      "R": 1,
-      "F": 0.99
-    }
-  },
-  "P086/F05": {
-    "question": "Can a measured surface traction and a changing pressure moment determine the missing wall contribution?",
-    "rationale": "Extend R144 to time-dependent moment balances.",
-    "lost": "Scalar pressure omits shear and flux.",
-    "recovered": "Stationary closure fixes the integrated total stress.",
-    "failure": "Unmeasured moment derivatives may mimic traction.",
-    "units": "Pa, J and N",
-    "labs": [
-      "SIRA",
-      "SPECIAL-THEORY-OF-OBJECTIVITY"
-    ],
-    "codes": [
-      "DER",
-      "OBS"
-    ],
-    "scores": {
-      "I": 1,
-      "T": 1,
-      "C": 1,
-      "N": 0,
-      "R": 1,
-      "F": 0.98
-    }
-  },
-  "P088/F05": {
-    "question": "Which exchange potentials determine an energy change under several independent conserved charges?",
-    "rationale": "Link the reaction rank criterion to a measured separation path.",
-    "lost": "A single composition leaves transverse directions free.",
-    "recovered": "R142 gives an integrated repair for one ratio.",
-    "failure": "A nonintegrable measured potential field would defeat a state function.",
-    "units": "J/mol and mol",
-    "labs": [
-      "MATTER",
-      "mass-confusion"
-    ],
-    "codes": [
-      "DER",
-      "OBS"
-    ],
-    "scores": {
-      "I": 1,
-      "T": 1,
-      "C": 1,
-      "N": 0,
-      "R": 1,
-      "F": 0.97
-    }
-  },
-  "P093/F02": {
-    "question": "What exact slope set survives a common nonlinear energy calibration across both traces?",
-    "rationale": "Common scaling cancels, nonlinear calibration need not.",
-    "lost": "Projecting states separately loses shared constraints.",
-    "recovered": "R140 solves independent closed boxes.",
-    "failure": "An arbitrary monotone remapping may leave only ordering.",
+  "P094/F02": {
+    "question": "What sharp tolerance on a shared rest reference preserves separation of two admissible calibrations?",
+    "rationale": "The exact alias predicts distinct rest readings.",
+    "lost": "Common rest uncertainty couples all paired losses.",
+    "recovered": "Monotonicity removes the ambiguity for exact triples.",
+    "failure": "Disjoint nominal ratios may overlap after a shared error.",
     "units": "J and detector units",
     "labs": [
       "SEED",
@@ -117,7 +20,105 @@
       "C": 1,
       "N": 0,
       "R": 1,
+      "F": 1.0
+    }
+  },
+  "P094/F05": {
+    "question": "Can a coherent finite-gap phase reject a contact that changes with internal energy?",
+    "rationale": "Compare the moving calorimeter derivative with a finite two-level phase.",
+    "lost": "A common tangent contact may fail across levels.",
+    "recovered": "Two distinct positive settings on a shared tail give equal beats.",
+    "failure": "Reference drift or a moving contact can change the beat.",
+    "units": "J and radians",
+    "labs": [
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "time-matters",
+      "SEED"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.98
+    }
+  },
+  "P095/F01": {
+    "question": "Which complementary-reservoir swaps separate a conservative reference bias from true mixing energy?",
+    "rationale": "Compare complementary charge paths with fixed target endpoints.",
+    "lost": "Loop closure cancels both unknown gradients.",
+    "recovered": "Independent work and reservoir differences fix Q.",
+    "failure": "Changing reservoir calibration at each swap restores the ambiguity.",
+    "units": "J and J/mol",
+    "labs": [
+      "MATTER",
+      "SPECIAL-THEORY-OF-OBJECTIVITY"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
       "F": 0.96
+    }
+  },
+  "P095/F04": {
+    "question": "Can pointwise scalar pressure and boundary traction still hide directional Maxwell stress?",
+    "rationale": "Replace spatial averaging with resolved scalar data on the identical slab.",
+    "lost": "The demonstrated rotation changes local energy density.",
+    "recovered": "A compact curl gives equal means before wall arrival.",
+    "failure": "Known full initial fields force identical evolutions.",
+    "units": "Pa and J s",
+    "labs": [
+      "SIRA",
+      "SPECIAL-THEORY-OF-OBJECTIVITY"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.94
+    }
+  },
+  "P095/F05": {
+    "question": "Can measured side fluxes bound a complementary boost defect tightly enough to reject an offset?",
+    "rationale": "Combine finite-slab momentum balance and the reaction kernel.",
+    "lost": "A wall cut can omit changing field momentum.",
+    "recovered": "Zero defect forces every tested offset increment to vanish.",
+    "failure": "Unobserved stress can offset the inferred violation.",
+    "units": "J and kg m/s",
+    "labs": [
+      "SEED",
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "MATTER"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 0.92
     }
   },
   "P082/F02": {

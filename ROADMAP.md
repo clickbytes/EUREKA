@@ -118,3 +118,7 @@ R107–R110 produced [P060](papers/P060/paper.pdf), [P061](papers/P061/paper.pdf
 ### 2026-12-21 · Joint derivations
 
 [P093](papers/P093/paper.pdf) combines R140 and R141. [R142–144](FINDINGS/session-07.md) are standalone analytical notes. [Next five](docs/NEXT-FIVE.md) begin with the role of the native rest-energy zero.
+
+### 2026-12-21 · Session 09
+
+R146 and R150 → P094, R147–149 → P095. [Outcomes and remaining limits](FINDINGS/session-09.md). The [archived incoming board](docs/session-08-priorities.json) is preserved. The next protocol should quantify reference errors before expanding the calibration class.

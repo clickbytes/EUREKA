@@ -1,0 +1,76 @@
+{
+  "paper": "P095",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Finite declared reaction network; vertex shifts are alpha^T n_v, with alpha in J per counted unit.",
+    "A02": "Massive root pairs obey rapidity addition. The rest balance includes the complete complement. Its ordinary boost is the zero-defect case only.",
+    "A03": "Three positive amounts share a mol basis; reversible calibrated exchange probes use a fixed declared target boundary and homogeneous differentiable potential where stated.",
+    "A04": "Write measured potential differences as target gradients plus bias. Recovering Q needs the integrated bias or an independent boundary measurement.",
+    "A05": "Vacuum in a ball. Compact radial curl initial electric data and zero magnetic field. Measure volume mean pressure and full boundary traction before wall arrival."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Exchange input",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "A04",
+        "P088/F05"
+      ],
+      "expression": "Q=n∫(p_tilde−b)·dz; p_tilde=p_T+b",
+      "domain": "n in mol; gradients and b in J/mol; Q in J; specified exchange path and target boundary",
+      "check": "R148"
+    },
+    {
+      "id": "F02",
+      "model": "Two-frame network closure",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "P070/F01",
+        "P080/F03"
+      ],
+      "expression": "q_e=alpha^T(n_w−n_v); DN alpha=0; alpha unique iff rank(DN)=k or independently anchored on the kernel",
+      "domain": "Finite tested edges under zero complement defect, nonzero boost. J per count.",
+      "check": "R147"
+    },
+    {
+      "id": "F03",
+      "model": "Composite-reaction kernel and anchor",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F02",
+        "P080/F04"
+      ],
+      "expression": "nu=[[-1,1,0],[-1,-1,1]]; ker(nu)=span{(1,1,2)}; U=M+s(1,1,2); anchor U_A fixes s",
+      "domain": "Three-state reaction offsets in J; M=(3,2,4) J and s=1 J are positive witness values; anchor is independent input",
+      "check": "R147"
+    },
+    {
+      "id": "F04",
+      "model": "Maxwell directional stress witness",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A05"
+      ],
+      "expression": "initial integral Pi_z dV=epsilon_0 A diag(0,0,1); initial integral Pi_x dV=epsilon_0 A diag(1,0,0), A>0",
+      "domain": "Initial integrated stress in J. Equal mean scalar pressure and wall traction until first possible arrival. Distinct directional time integrals for short positive times.",
+      "check": "R149"
+    },
+    {
+      "id": "F05",
+      "model": "Conditional boost residual",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "Total change under boost = J+q_e(d−Bd). Unknown defect J can cancel the shift.",
+      "domain": "Energy-momentum coordinates (E,cp) in J; q_e in J; nonzero boost; J is the unmodeled complement defect",
+      "check": "R147"
+    }
+  ]
+}

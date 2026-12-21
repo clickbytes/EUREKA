@@ -1,0 +1,131 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P094 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{What paired dial and work readings determine}
+\heading{01 \quad The same event must satisfy both laws}
+R145 found three transfer slopes in one pair of displayed work traces.
+We ask which remain when each event includes a raw momentum dial.
+One reference and two moving events in a single state already fix
+the distortion and the product of gains if consistent. Without
+references two pairs can instead yield two isolated answers.
+
+Use one inertial lab, two reproducible states and an independent
+acceleration work record at unchanged internal state. In joules let
+$M_i=m_{i,\rm inertial}c^2>0$, $pc=\rho x$ with dimensionless signed
+dial $x$, and $K$ the true work. Assume a root shell and a stable
+affine response in each state:
+\[
+ (\rho x)^2=K(K+2M_i),\quad X=\frac{rK}{1+hK},\quad
+ Y=A_i+S_i\frac{M_i}{M_i+K}.
+\]
+Here $r,\rho,S_i>0$, $r$ dimensionless, $\rho$ in J. The displayed
+range is $[0,L]$ J, $L>0$. SEED's scale derivative supplies the root
+factor. Coupling it to a process is an extra premise. A normalized
+time-matters share below one can be absorbed in offset and gain.
+
+\heading{02 \quad Construct all solutions}
+Use $t=h/r<1/L$ in inverse J, $Z=X/(1-tX)$, $m_i=rM_i$ in J and
+$C=(r\rho)^2$. Reject mismatched zeros. Within each state repeats
+of a gap must repeat $|x|,Y$, with $|x|$ strictly increasing and
+$Y$ decreasing across gaps. For each admissible $t$ solve
+\[
+ x^2C-2Zm_i=Z^2,\qquad C,m_i>0.
+\]
+At a positive gap $m_i=(Cx^2/Z-Z)/2$. Equate these expressions
+within each state. With no moving pair, any $C$ above all moving
+$Z^2/x^2$ works for the shell. Unvisited moving states leave $m_i$
+free. Set $D=m_i/(m_i+Z)$. Two distinct rows fix
+$S_i=(Y_j-Y_k)/(D_j-D_k)$ and $A_i=Y_j-S_iD_j$.
+Check every row. One row permits any positive gain. Without rows
+the offset is also free. All constraints are rational with guarded
+denominators. The inverse map on the final sheet proves sufficiency.
+\newpage
+\banner{WORKING PAPER}
+\titleline{One reference can break a discrete ambiguity}
+\heading{03 \quad Rest plus two positive gaps}
+For $0<a<b$ in one state, put $W=Y(0)-Y(X)$.
+The line $X/W=A_0(1+dX)$ has $A_0=m/S>0$ and $d=1/m-t$
+by substitution. Its two positive points suffice. Negative and
+zero $d$ are allowed. On $-d<t<1/L$ write
+$U_j=1-tj$, $V_j=2+(d-t)j=2U_j+(d+t)j$. Then the shell gives
+\[
+ R(t)=\frac{x_b^2}{x_a^2}=\frac ba\frac{V_b}{V_a}
+ \left(\frac{U_a}{U_b}\right)^2,\quad
+ \frac{d\log R}{dt}=2(b-a)
+ \left(\frac1{U_aU_b}-\frac1{V_aV_b}\right)>0.
+\]
+A nonempty domain and a ratio strictly between the one-sided limits
+give one solution for this triple. One moving row in the other state
+then fixes its energy. Equal displayed gaps across states need not
+have equal momenta.
+
+\heading{04 \quad Two moving pairs without rest}
+With no reference, subtract two shell equations after dividing by
+their respective Z. Each pair must return the same positive
+reciprocal $P_{ab}=1/C$ given on the final sheet. For $L=4$ take
+the rows $(X,x^2,Y)$ below in numerical joule units.
+\[
+ \begin{array}{c|cc|c}
+ i&\text{first}&\text{second}&P_i\\\hline
+ 1&(1,5,1)&(4,32,0)&(1-t)(1-4t)(1-9t)\\
+ 2&(1,8,1)&(2,18,0)&(1-t)(1-2t)(1-10t)
+ \end{array}
+\]
+The difference is $(1-t)t(16t-1)$. Both admissible roots have
+positive masses and permit detector interpolation:
+\[
+ (t,C,m_1,m_2)=(0,1,2,7/2),\quad
+ (1/16,1024/315,248/35,408/35).
+\]
+State 1 predicts rest readings $2$ and $535/372$. A reading of 3
+rejects both despite correct ordering. Replacing just the second
+state by $(1,8,1),(4,44,0)$ leaves only $t=0$.
+With one moving event per state required, at most three total rows
+leave a continuum whenever feasible: at most one moving pair fixes
+$C(t)$ and positive solutions persist locally, with no third detector
+point in either state. Four is therefore sharp for the first isolated
+ambiguity or identification modulo scale. See R146 for other designs.
+\newpage
+\banner{WORKING PAPER}
+\titleline{An independent test of the assumed shell}
+\heading{05 \quad What a phase comparison adds}
+P071 permits $f(s)=\sqrt{1+s^2}$ until contact $a_*$, followed
+by its tangent $(1+a_*s)/\sqrt{1+a_*^2}$. Let $H=U-M+Mf(q/M)$
+with $q=|pc|$. At fixed momentum the derivative for a probe
+with $dM/dU=\eta>0$ is $1-\eta+\eta g$, where
+$g=f-sf'=1/\sqrt{1+\min(s,a_*)^2}$. At matched speed
+$\beta c$, $\Delta(H-pv)/\delta=1-\eta+\eta\sqrt{1-\beta^2}$
+on the accessible branch. Momentum is multivalued at the terminal
+speed, outside P046's strict inverse.
+
+Instead compare two coherent levels at the same lab momentum with
+rest gap $\delta>0$ and $M'=M+\eta\delta$. Use a common contact
+and independently timed free evolution with corrected recoil and
+pulse phases, a stable local oscillator and nonzero overlap. Reset
+the relative phase and unwrap the beat $\Delta H T/\hbar$.
+A rest run sets $\delta$ independently of the work display.
+The finite ratio is
+\[
+ B(q)=1-\eta+\frac{M'f(q/M')-Mf(q/M)}{\delta}.
+\]
+Its derivative times $\delta$ is $f'(q/M')-f'(q/M)$. This is
+strictly negative for the root at positive q. With $0<a_*<\infty$
+it becomes zero for $q\ge a_*M'$. Thus two equal beats at distinct
+positive dial magnitudes reject every root scale under this protocol.
+For $M=3$, $M'=4$ J, $\eta=1$, $a_*=3/4$, at 3 and 4 J the tangent
+gives $4/5$ twice versus $5-\sqrt{18}$ and $\sqrt{32}-5$.
+No finite observations rule out a later departure. Do not calibrate
+on a challenged tail. A wrapped or incoherent signal is insufficient.
+
+\heading{Sources and checks}
+R145 (Session 08, 0fcf5b3) is prior design information.
+P044, P046, P071, P082 and P093 supply the comparison models.
+SEED 04680c8, time-matters 4ba4355 and moving calorimeter 27f8d86
+are interpreted in R146 and R150. Exact checks accompany both proofs.
+Rey Barreiro et al., arXiv 2507.19884, discuss discrete ambiguities.
+Roura, arXiv 1810.06744, treats phase references in a different
+interferometer. No priority claim or experimental validation.
+\finalpage
+\end{document}
