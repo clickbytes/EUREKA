@@ -1,0 +1,3 @@
+# R117 positive-input check
+
+21 December 2026. Supplement to 61417d0 before R117 execution. The independent coordinator controls at 3b938ca are known examples. Test whether a positive rest-energy change at fixed momentum can demand a negative lab transfer and whether the matched-speed ledger can require spacelike net input. Use λ=5/4,4/5,1 and common initial M=10 J, rest change Q=4 J, pc=0,3,100 J. Check β=3/5 and 99/100. Compare X=c²Δp/(γv) and Q under independent ±0.1 J calibration errors with known velocity. Unit, sign, photon-only feasibility and full system boundaries apply. No Lorentz transformation law assumed for alternative carriers. Same command, tolerance and budget as PLAN.md.
