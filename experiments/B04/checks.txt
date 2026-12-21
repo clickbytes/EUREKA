@@ -1,0 +1,14 @@
+B04 energy: 10 recipes, all residuals and independent controls PASS
+PASS check_contract
+PASS check_legendre_dual
+PASS check_share_reconstruction_and_curvature
+PASS check_observed_norm
+PASS check_species_gauge
+PASS check_secant_and_one_point_anchor
+PASS check_calibration_bound
+PASS check_noisy_box_projection
+PASS rates family: ten distinct primary IDs, linked first five, exact residuals, finite controls, and domain negatives
+PASS paths recipe contract, ten source IDs, connected first-five chain, and all recipe residuals
+PASS independent controls: recoil rates, phase sign, overlap factors, collision witness, disk branches, and gain alias
+PASS clock dimensions, integral, contrast, limit, expansion, propagation and exact records
+PASS frozen closures, 40 deterministic controls, 15 operation labels and negative checks

@@ -1,28 +1,4 @@
 {
-  "P074/F05": {
-    "question": "Does measuring the exact mean Lorentz factor improve the two-fifths rate?",
-    "rationale": "The diluted endpoint pair obeys a common upper budget. Its two mean values need not agree. Test exact equality with an extra compensating atom.",
-    "units": "Normalized speeds, Lorentz factor and proper time divided by lab time.",
-    "lost": "A bound allows different mean Lorentz factors in the two histories.",
-    "recovered": "With budget slack the sharp exponent is two fifths for the stipulated full scan.",
-    "failure": "The law is already unique at the least feasible budget.",
-    "labs": [
-      "SIRA",
-      "time-matters"
-    ],
-    "scores": {
-      "I": 1,
-      "T": 1,
-      "C": 1,
-      "N": 0,
-      "R": 1,
-      "F": 1
-    },
-    "codes": [
-      "BND",
-      "INV"
-    ]
-  },
   "P073/F04": {
     "question": "Can three calibrated phase settings identify more than two closed histories when visibility varies?",
     "rationale": "A wider gain gap aliased the two-order example. Optimize the least pair separation over a finite candidate list.",
@@ -231,6 +207,30 @@
       "F": 0.8
     },
     "codes": [
+      "INV"
+    ]
+  },
+  "P075/F05": {
+    "question": "What is the optimal recovery constant on an exact gamma slice?",
+    "rationale": "P075 settles the exponent. The five-speed lower construction and smoothing bound leave a coefficient gap. Deferred behind the analytical campaigns.",
+    "units": "Normalized speeds, Lorentz factor and proper time divided by lab time.",
+    "lost": "The exponent gives no minimax coefficient.",
+    "recovered": "A sharp small-noise order for a fixed triple above the minimum.",
+    "failure": "At the minimum there is no positive ambiguity.",
+    "labs": [
+      "SIRA",
+      "time-matters"
+    ],
+    "scores": {
+      "I": 0.4,
+      "T": 0.4,
+      "C": 1,
+      "N": 0,
+      "R": 1,
+      "F": 1
+    },
+    "codes": [
+      "BND",
       "INV"
     ]
   }

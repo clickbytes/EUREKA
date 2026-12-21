@@ -4,19 +4,13 @@ Generated from [research priorities](research-priorities.json). Scores schedule 
 
 ~~~mermaid
 flowchart TD
-    P074_F05["P074/F05"] --> review["Independent review"]
     P073_F04["P073/F04"] --> review["Independent review"]
     P070_F04["P070/F04"] --> review["Independent review"]
     P072_F03["P072/F03"] --> review["Independent review"]
     P065_F01["P065/F01"] --> review["Independent review"]
+    P069_F04["P069/F04"] --> review["Independent review"]
     review --> next[Select next five]
 ~~~
-
-### [P074/F05](../papers/P074/registry.json) · 0.850
-
-Does measuring the exact mean Lorentz factor improve the two-fifths rate?
-
-The diluted endpoint pair obeys a common upper budget. Its two mean values need not agree. Test exact equality with an extra compensating atom.
 
 ### [P073/F04](../papers/P073/registry.json) · 0.830
 
@@ -42,13 +36,13 @@ How accurately must the two spectral channels be calibrated relative to one anot
 
 Test whether one shared gain and one reference line can separate real directional contrast from gain mismatch.
 
-## Reserve questions
-
 ### [P069/F04](../papers/P069/registry.json) · 0.745
 
 How many speed thresholds preserve the quarter-power error guarantee?
 
 The proof uses the entire scan. Quantify discretization under moment matching.
+
+## Reserve questions
 
 ### [P071/F05](../papers/P071/registry.json) · 0.735
 
@@ -73,3 +67,9 @@ Coasting costs depend on the emitted subset. Arrival constraints also depend on 
 Can one known transition calibrate several unknown clock shares if offsets drift?
 
 Test shared versus separate nuisance offsets with more than one condition.
+
+### [P075/F05](../papers/P075/registry.json) · 0.580
+
+What is the optimal recovery constant on an exact gamma slice?
+
+P075 settles the exponent. The five-speed lower construction and smoothing bound leave a coefficient gap. Deferred behind the analytical campaigns.
