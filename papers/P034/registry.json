@@ -1,0 +1,79 @@
+{
+  "paper": "P034",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Four-dimensional GR with signature (-,+,+,+), kappa=8piG/c^4 and positive four-volume measure",
+    "A02": "Closure Lambda=kappa<T>_4/4 is conditional on the separate global premise <R>_4=0",
+    "A03": "Finite nonzero regulated history volume; exact additive cell volumes and trace integrals",
+    "A04": "Perfect-fluid sign argument assumes eps>=0 and P>=0; w bounds are history-wide",
+    "A05": "Flat dust+positive-Lambda and closed-dust cycloid are GR histories used as conditional algebra controls, not O5 solutions",
+    "A06": "Vacuum shift is T^vac_munu=-rho g_munu; varying shifts require compensating dynamics for conservation"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "History average",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A03"
+      ],
+      "expression": "<T>_4=integral(T dV4)/integral(dV4)=sum(V_i t_i)/sum(V_i); invariant under exact refinement",
+      "domain": "finite nonzero four-volume",
+      "check": "R81"
+    },
+    {
+      "id": "F02",
+      "model": "Flat dust history",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "A05"
+      ],
+      "expression": "<T>=-rho_m0 c^2 (t_f-t_i)/I; I=A^3[(sinh(2kt_f)-sinh(2kt_i))/(4k)-(t_f-t_i)/2]",
+      "domain": "flat dust+positive-Lambda GR background, fixed comoving region",
+      "check": "R81"
+    },
+    {
+      "id": "F03",
+      "model": "Closed dust cycloid",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "A05"
+      ],
+      "expression": "<T>=-(64/35)rho_max c^2; Lambda_O5=-12/(35A^2)",
+      "domain": "full closed-dust GR cycloid; closure remains conditional",
+      "check": "R81"
+    },
+    {
+      "id": "F04",
+      "model": "Vacuum shift",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "A06"
+      ],
+      "expression": "constant rho: delta(T_munu-g_munu<T>/4)=0; varying rho: deltaS_munu=-g_munu(rho-<rho>)",
+      "domain": "trace-subtracted source on finite-volume domain",
+      "check": "R81"
+    },
+    {
+      "id": "F05",
+      "model": "Conditional closure sign",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A04"
+      ],
+      "expression": "Lambda_O5=kappa<T>_4/4; Lambda>0 iff integral(3P-eps)dV4>0",
+      "domain": "global <R>_4=0 and declared history",
+      "check": "R81"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+\heading{F01 \quad Finite four-volume average}
+For finite nonzero $V_4(\Omega)=\int_\Omega dV_4$ and any exact
+partition $\Omega=\bigsqcup_i C_i$,
+\[
+ \boxed{\langle T\rangle_4=\frac{\int_\Omega T\,dV_4}{V_4(\Omega)}
+ =\frac{\sum_iV_it_i}{\sum_iV_i}},\qquad
+ V_i=\int_{C_i}dV_4,\quad t_i=V_i^{-1}\int_{C_i}T\,dV_4.
+\]
+Refinement leaves this expression invariant. Equal cell weighting
+does not. If the integral or nonzero finite-volume condition fails,
+the average and the stated closure relation are undefined.
+
+\heading{F02 \quad Flat dust history control}
+On a fixed comoving region in the flat dust+$\Lambda$ GR background,
+\[
+ \boxed{\langle T\rangle=-\rho_{m0}c^2\frac{t_f-t_i}{I},\quad
+ I=A^3\!\left[\frac{\sinh(2kt_f)-\sinh(2kt_i)}{4k}
+ -\frac{t_f-t_i}{2}\right].}
+\]
+Here $A=(\Omega_m/\Omega_\Lambda)^{1/3}$ and
+$k=3H_0\sqrt{\Omega_\Lambda}/2$. This is a conditional history
+average, not a self-consistent positive-closure solution.
+
+\heading{F03 \quad Closed dust cycloid control}
+For $a=A(1-\cos\eta)$ and $t=A(\eta-\sin\eta)/c$ over a full cycle,
+\[
+ \boxed{\langle T\rangle=-\frac{64}{35}\rho_{\max}c^2,
+ \qquad \Lambda_{\rm O5}=-\frac{12}{35A^2}.}
+\]
+The native GR history has $\Lambda=0$; the inferred closure value is
+an algebraic mismatch control.
+
+\heading{F04 \quad Constant versus varying vacuum shift}
+For $T'_{\mu\nu}=T_{\mu\nu}-\rho_vg_{\mu\nu}$ with constant $\rho_v$,
+and for a varying $\rho(x)$ respectively,
+\[
+ \boxed{T'_{\mu\nu}-\frac14g_{\mu\nu}\langle T'\rangle_4
+ =T_{\mu\nu}-\frac14g_{\mu\nu}\langle T\rangle_4,}
+\]
+\[
+ \boxed{\delta S_{\mu\nu}=-g_{\mu\nu}
+ [\rho(x)-\langle\rho\rangle_4],\qquad
+ \nabla^\mu\delta S_{\mu\nu}=-\partial_\nu\rho.}
+\]
+The first identity is exact for a constant shift. The second vanishes
+only for constant $\rho$ almost everywhere or zero deviation on the
+domain; separate conservation then requires compensating dynamics.
+
+\heading{F05 \quad Conditional closure sign}
+With $\kappa=8\pi G/c^4$, $[\kappa]=\mathrm{m/J}$,
+$[T]=\mathrm{Pa}=\mathrm{J/m^3}$, signature $(-,+,+,+)$, positive
+four-volume, and the extra premise $\langle R\rangle_4=0$,
+\[
+ \boxed{\Lambda_{\rm O5}=\frac{\kappa}{4}\langle T\rangle_4,
+ \quad T=-\epsilon+3P=\epsilon(3w-1),\quad
+ \Lambda_{\rm O5}>0\iff\int_\Omega(3P-\epsilon)dV_4>0.}
+\]
+The product has units $\mathrm{m}^{-2}$. Under $\epsilon\ge0$ and
+$0\le w\le1/3$ everywhere, $\Lambda_{\rm O5}\le0$. These relations
+are conditional on finite nonzero four-volume and the global premise.
