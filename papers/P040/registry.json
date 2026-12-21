@@ -1,0 +1,76 @@
+{
+  "paper": "P040",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Static leading-order spherical uniform interior with force-balanced thin shell, matched energies and radius",
+    "A02": "Static linearized GR and prescribed conserved source",
+    "A03": "Nonnegative pressures and interior/shell DEC caps",
+    "A04": "Stipulated weak mediator, local mass and transition sensitivities, calibrated gains"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Matched charge",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "P039/F01",
+        "P038/F04"
+      ],
+      "expression": "Q_mu=(-Ei+3pV)f+(-Es-3pV)h; Delta Q=3V Delta p(f-h)",
+      "domain": "x=mu a, f ball factor, h shell factor",
+      "check": "R87"
+    },
+    {
+      "id": "F02",
+      "model": "Weak metric",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "U_out=-GE/r; Delta U_in=2pi G Delta p(r²-a²)",
+      "domain": "first order G, complete support",
+      "check": "R87"
+    },
+    {
+      "id": "F03",
+      "model": "Pressure cap",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "F01"
+      ],
+      "expression": "p<=min(Ei/V,2Es/(3V)); abs(Delta Q)<=6E(h-f)/5",
+      "domain": "fixed E,a, endpoint split 2/5,3/5",
+      "check": "R87"
+    },
+    {
+      "id": "F04",
+      "model": "Probe response",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F01",
+        "F02",
+        "P039/F05"
+      ],
+      "expression": "A=c²(Delta s/Delta K)(mu+1/r)y",
+      "domain": "matched metric, nonzero Delta K",
+      "check": "R87"
+    },
+    {
+      "id": "F05",
+      "model": "Two-radius inverse",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F04"
+      ],
+      "expression": "mu=ln(r1 d1/(r2 d2))/(r2-r1)",
+      "domain": "nonzero same-sign reversed signals, common gain",
+      "check": "R87"
+    }
+  ]
+}

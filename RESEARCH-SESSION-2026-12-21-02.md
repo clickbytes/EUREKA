@@ -1,0 +1,30 @@
+# Coordinated formula research · 21 December 2026, second session
+
+Started 10:44:33 UTC from published main ba401df; planned stop 11:44:33 UTC. Active branch research/R85-trace-clocks. Three gpt-6-luna high agents independently execute bounded branches, with coordinator review, exact controls and publication. Inputs remain pinned in docs/pins.json. No empirical discovery or independent novelty assessment is claimed.
+
+## Dynamic dependency graph
+
+~~~mermaid
+flowchart TD
+  A["R84 equal E,P / distinct trace"] --> R85["R85 boundary cancellation & transition rank"]
+  R85 --> R86["R86 finite-range spatial form factor"]
+  R86 --> R87["R87 matched-radius pressure modulation"]
+  R87 --> R88["R88 range inversion despite residual mass and drift"]
+  R88 --> R89["R89 variational source, backreaction and universality"]
+~~~
+
+## Results reviewed so far
+
+| Study | Evidence and consequence |
+|---|---|
+| R85 / P038 | Undivided curvature trace confirms P037/F01; D=1+kappa xi(6xi−1)phi² and F zero sets differ. Full Hilbert source conserved on shell. Spectral moment bounds sharp. Complete closed static energy-matched trace contrast zero; positive spatial detector can distinguish periodic coherence, conditional response remains calibrated. |
+| R86 / P039 | Exterior Yukawa charge has hyperbolic radial weights. Equal-energy radiation-shell sources with distinct radii have different finite-range charge. Known total and two ranges leave exact four-shell null family. |
+| R87 / P040 | At same a,Ei,Es and different p, Delta Q=3V Delta p(f−h), weak metric exterior equal. DEC sharp pressure cap at split 2/5,3/5. Scalar coupling and transition response conditional. |
+| R88 / candidate P041 | Equal-spaced range inference removes nuisance mass and constant gain via differences. Paired force/clock reduces mass term with known relative sensitivity; unknown gain can hide range change. |
+| R89 / candidate P042 | Variational conformal source and clock universality, backreaction; execution in progress. |
+
+## Corrections preserved
+
+- R85 agent omitted F in the Einstein trace, then restored it and confirmed P037. The discrete spectral uncertainty envelope was corrected to [−31/50,−421/1250]. An off-shell FLRW trial profile was replaced by on-shell controls.
+- R86 agent initially omitted 1/(4pi) in exterior field and divided the radiation shell charge by three. Corrected by shell jump normalization. Two-charge null construction was extended to include known total with four shells.
+- R87 pressure form-factor expansion corrected to f−h=−x²/15−x⁴/210. Direct kernel monotonicity excludes positive roots. SymPy large-range limit initially failed due to undecidable symbolic exponent ordering; exact expanded attenuation with positive separation resolves it.

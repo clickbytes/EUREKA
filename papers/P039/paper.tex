@@ -1,0 +1,73 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P039 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Finite-range transfer of hidden stress information}
+\heading{Question and scope}
+Can calibrated finite-range scalar readings recover spatial trace information
+that total energy and momentum do not contain? We answer conditionally in the
+static linear model $(\nabla^2-\mu^2)\psi=-gT$ on prescribed flat geometry.
+The mediator and local transition laws are hypotheses, not empirical claims.
+\heading{Spherical source and shell control}
+For a compact spherical signed trace density, angular integration of the
+Yukawa Green function gives the form factor
+$Q_\mu=4\pi\int_0^R r^2T(r)\operatorname{sinhc}(\mu r)\,dr$ and exterior field
+$\psi(r)=gQ_\mu e^{-\mu r}/(4\pi r)$. The shell limit is distributional;
+no singular point source at the origin is required. Since
+$\operatorname{sinhc}(\mu r)=1+\mu^2r^2/6+O(\mu^4r^4)$, the compact-source monopole has
+no linear range correction. For a force-balanced radiation interior and
+thin shell with $\sigma=\eta=pa/2$, interior trace vanishes, shell trace
+integrates to $-E$, and $Q_\mu=-E\operatorname{sinhc}(\mu a)$. Equal-energy preparations
+at distinct radii have equal massless charge but different finite-range
+charge. This model matches energy, not radius or shell state.
+\heading{Periodic transfer and detector support}
+The R85 coherent pair has mean trace density
+$T(x)=-36[1+\cos(2kx)]$. Fourier modes transfer as
+$\psi_q=gT_q/(q^2+\mu^2)$ for $\mu>0$. A uniform detector reads
+$-36g/\mu^2$. The normalized weight $W=1+\cos(2kx)$ reads
+$-36g/\mu^2-18g/(\mu^2+4k^2)$; shifting it by half a harmonic wavelength
+flips the harmonic contribution. Randomizing relative phase erases that
+spatial signal. At $\mu=0$ the nonzero mean source violates periodic
+Poisson solvability. At fixed positive $\mu$, $k\to0$ merges the modes
+regularly. The weight is an idealized source probe, not a clock response.
+\newpage
+\banner{INVERSE LIMITS AND RESPONSE}
+\heading{Two ranges do not determine radial structure}
+For shell weights $S_i$ at radii $r_i$, each measured exterior charge is
+$Q_{\mu_j}=\sum_iS_i\operatorname{sinhc}(\mu_jr_i)$. Even if total signed trace
+$\sum_iS_i$ is known, two finite ranges add only two more linear
+constraints. Four distinct shells therefore admit a nonzero null vector
+of the $3\times4$ measurement matrix. The explicit R86 cofactor witness
+preserves total and both charges exactly. A positive baseline plus a small
+null perturbation stays positive. Mechanical admissibility of these trace
+profiles is not established. At small range, radial sensitivity first
+appears at order $\mu^2$, making moment inference poorly conditioned.
+\heading{Conditional clock and acceleration law}
+Assume $\ln(m_i/m_{i0})=s_i\psi/\psi_{ref}$ and
+$\ln(\nu_i/\nu_{i0})=K_i\psi/\psi_{ref}$. Then at matched rest,
+$\mathbf a_A-\mathbf a_B=-c^2\Delta s\,\nabla(\psi/\psi_{ref})$ and
+$\nabla\ln(\nu_A/\nu_B)=\Delta K\,\nabla(\psi/\psi_{ref})$.
+Matched sensitivities recover the cited force/frequency identity; distinct
+sensitivities leave a residual. One harmonic determines only a product of
+source coupling and transition sensitivity. Two harmonics with a common
+gain can identify finite $\mu$ from their ratio when both signals are
+nonzero, but an independent gain per harmonic restores nonidentifiability.
+These are stipulated response laws and provide no measured coefficient.
+\heading{References and audit}
+Frozen plan R86 at commit \texttt{b132bd5}; evidence
+\texttt{experiments/R86/spherical.md}, \texttt{transfer.md},
+\texttt{coupling.md}. Source pins in \texttt{docs/pins.json}:
+STO \texttt{27f8d868}, objectivity \texttt{fa10bc3c}, time-matters
+\texttt{4ba43553}; EUREKA P037 and R85 baseline. R85 spatial witness and
+P031/F05 and D3-008 are conditional comparison inputs. All symbolic and
+high-precision checks are in R86; no upstream scripts or external data
+were run. The mathematical form-factor background is also discussed in
+\emph{The Yukawa potential of a non-homogeneous sphere, with new limits on
+an ultralight boson}, arXiv:2507.02723 (2025), and \emph{Hyperbolic form
+factors for Yukawa interactions, and applications to the Earth}, Eur.
+Phys. J. C (2026), DOI 10.1140/epjc/s10052-026-15933-4. Only abstracts
+were consulted; no numerical constraints or novelty claims are imported.
+The mediator and clock couplings remain unvalidated assumptions.
+\finalpage
+\end{document}

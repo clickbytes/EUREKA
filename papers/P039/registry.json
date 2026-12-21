@@ -1,0 +1,59 @@
+{
+  "paper": "P039",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Prescribed flat geometry and static Helmholtz response (nabla^2-mu^2)psi=-gT, mu>=0, real weak g",
+    "A02": "Periodic coherent free-mode trace from R85 and ideal declared spatial detector weights",
+    "A03": "Compact spherical signed trace sources and calibrated exterior Yukawa charge measurements",
+    "A04": "Thin radiation cavity with isotropic pressure, shell tension pa/2, shell energy density equal to tension",
+    "A05": "Conditional local log-mass and transition response laws with fixed calibrated sensitivities"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Spherical Yukawa form factor",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A03"],
+      "expression": "psi(r)=g exp(-mu r) Q_mu/(4 pi r); Q_mu=4 pi integral_0^R r^2 T(r) sinhc(mu r) dr",
+      "domain": "static spherical compact source, r>=R, mu>=0; point source only distributional limit",
+      "check": "R86"
+    },
+    {
+      "id": "F02",
+      "model": "Matched-energy shell charge",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A04", "F01", "P038/F04"],
+      "expression": "Q_mu(a)=-E sinhc(mu a), Delta Q_mu=-E[sinhc(mu a1)-sinhc(mu a2)]",
+      "domain": "force-balanced radiation interior and thin shell, eta=sigma=pa/2, equal total energy",
+      "check": "R86"
+    },
+    {
+      "id": "F03",
+      "model": "Periodic spatial transfer",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "P038/F05"],
+      "expression": "psi_q=g T_q/(q^2+mu^2); <W psi>=-36g/mu^2-18g/(mu^2+4k^2), W=1+cos(2kx)",
+      "domain": "coherent periodic source, mu>0; mu=0 nonzero mean source has no periodic solution",
+      "check": "R86"
+    },
+    {
+      "id": "F04",
+      "model": "Radial inverse obstruction",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A01", "A03", "F01", "P038/F03"],
+      "expression": "rank[1;sinhc(mu1 r_i);sinhc(mu2 r_i)]_{3x4}<=3, so a nonzero four-shell null source preserves total trace and both charges",
+      "domain": "signed spherical shell measures; positive baseline admits sufficiently small perturbations",
+      "check": "R86"
+    },
+    {
+      "id": "F05",
+      "model": "Conditional differential coupling",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A05", "F01", "F03", "P031/F05", "P038/F05"],
+      "expression": "grad ln(nu_A/nu_B)=Delta K grad(psi/psi_ref); y_q=Delta K g T_q/[psi_ref(q^2+mu^2)]",
+      "domain": "declared local transition law, calibrated common gain and source; no inferred empirical coupling",
+      "check": "R86"
+    }
+  ]
+}

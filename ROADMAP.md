@@ -63,3 +63,5 @@ Trace inversion and stress conservation check the model. Spectral measurements
 and wall stresses determine the available source records. Clock comparisons
 then test identifiability under alternative response assumptions. Execution pending.
 R85 produced [P038 · From field trace to a clock response](papers/P038/paper.pdf), connecting P037, STO E6 and time-matters D3-008.
+R86 produced [P039 · Finite-range transfer of hidden stress information](papers/P039/paper.pdf), connecting P038 to a conditional trace mediator.
+R87 produced [P040 · Matched geometry pressure modulation](papers/P040/paper.pdf), comparing complete pressure-supported sources with the weak metric and finite-range probe.

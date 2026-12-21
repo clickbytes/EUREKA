@@ -1,0 +1,21 @@
+PASS uniform-ball Green integral, massless limit, and quadratic correction
+PASS thin-shell, exact radial jump, and zero-integral signed-source limits
+PASS radiation cavity force balance, positive energy, and surface DEC
+PASS equal-energy/equal-momentum different-radius charge contrast
+50-digit q1,q2,difference = -1.001667500198440258237294 -1.006680012705469938127841 0.00501251250702967989054738
+absolute, normalized residual = 0.0 0.0
+PASS periodic ODE and Fourier routes; uniform, weighted, shifted detector means
+mu=0: nonzero mean source violates periodic Poisson solvability; zero mode has no unique constant
+T04 exact shell weights: ['38.1832072457', '-33.4533515617', '4.72925671162']
+T04 60-digit max charge residual: 3.1861838e-58 normalized: 5.5143346e-61
+PASS two calibrated ranges admit a nonzero three-shell radial null source
+T04 known-total four-shell null weights: ['139.648478265', '-219.652842047', '89.4634761778', '-9.45911239558']
+T04 60-digit max total/charge residual: 2.2303287e-57 normalized: 2.9947247e-61
+T04 positive baseline/perturbation: total and two charges unchanged
+PASS known total plus two ranges admit a nonzero four-shell null source
+PASS two harmonic inverse mu²=9 for q1=2 q2=4 R=25/13
+PASS exterior ratio, fixed offset reversal, matched sensitivity and product null family
+RUN experiments/R86/spherical_check.py
+RUN experiments/R86/transfer_check.py
+RUN experiments/R86/coupling_check.py
+PASS R86 T01-T05 evidence checks

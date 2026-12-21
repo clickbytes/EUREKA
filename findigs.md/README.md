@@ -16,3 +16,4 @@ Can a transition respond differently to the two equal-energy, equal-momentum sta
 [R85 · Five planned tests from field trace to clock response](../experiments/R85/PLAN.md) · [Formula dependencies](../atlas/README.md) · [Upstream comparisons](../atlas/UPSTREAM.md)
 
 - [E-025 · Boundary cancellation and spatial trace response](trace-boundary.md)
+- [E-026/E-027 · Matched pressure geometry and finite-range charge](finite-range.md)

@@ -1,0 +1,10 @@
+PASS exact Yukawa ball/shell pressure coefficient and affine contrast
+PASS sharp p interval and maximizing fixed-energy split Ei/E=2/5, Es/E=3/5
+PASS mu=0, zero Ei/Es and small-range quadratic suppression
+50-digit sample: C(mu a=10)= -10102.9346983856296 attenuated |dpsi| at r=2a= 7.9120574156e-8
+PASS exact uniform-ball form factor, limits, and pressure charge difference
+PASS p=0/radiation shell force balance, integrated source, and DEC controls
+PASS linearized exterior matching, interior potential, and missing-wall control
+50-digit f_quad,f_closed, deltaQ, deltaU(r=a/2) = 1.0498653245083959993 1.0498653245083959993 -0.033825678119509005624 -0.375
+absolute quadrature residual = 2.6727647e-51
+PASS clock/force inverses and nuisance controls; abs range residual 1.3363824e-51 bounded error 6.29387812446e-7

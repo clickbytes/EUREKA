@@ -274,6 +274,38 @@ graph TD
     P038_F04 --> P038_F05
     P031_F05 --> P038_F05
     P035_F05 --> P038_F05
+    P039_A01 --> P039_F01
+    P039_A03 --> P039_F01
+    P039_A01 --> P039_F02
+    P039_A04 --> P039_F02
+    P039_F01 --> P039_F02
+    P038_F04 --> P039_F02
+    P039_A01 --> P039_F03
+    P039_A02 --> P039_F03
+    P038_F05 --> P039_F03
+    P039_A01 --> P039_F04
+    P039_A03 --> P039_F04
+    P039_F01 --> P039_F04
+    P038_F03 --> P039_F04
+    P039_A01 --> P039_F05
+    P039_A05 --> P039_F05
+    P039_F01 --> P039_F05
+    P039_F03 --> P039_F05
+    P031_F05 --> P039_F05
+    P038_F05 --> P039_F05
+    P040_A01 --> P040_F01
+    P039_F01 --> P040_F01
+    P038_F04 --> P040_F01
+    P040_A01 --> P040_F02
+    P040_A02 --> P040_F02
+    P040_A03 --> P040_F03
+    P040_F01 --> P040_F03
+    P040_A04 --> P040_F04
+    P040_F01 --> P040_F04
+    P040_F02 --> P040_F04
+    P039_F05 --> P040_F04
+    P040_A04 --> P040_F05
+    P040_F04 --> P040_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -645,3 +677,34 @@ graph TD
 | F03 | Spectral bounds | DERIVED | -1+mu/(1+b)<=r<=-1/(1+mu); r=-1+sum w_j v_j² | continuum x in [0,b], positive weights | R85 |
 | F04 | Boundary identity | DERIVED | L=E-Xdot.P-Gdot-B; closed static rest L=E | fixed region, signed traction B, full support tensor | R85 |
 | F05 | Transition response | CONDITIONAL | y=Delta_beta u+lambda z+b0; lambda=(y_plus-y_minus)/(2d) | same lapse, opposite nonzero contrast, fixed gain | R85 |
+
+## [P039](../papers/P039/paper.pdf) · revision 1
+
+- **A01** Prescribed flat geometry and static Helmholtz response (nabla^2-mu^2)psi=-gT, mu>=0, real weak g
+- **A02** Periodic coherent free-mode trace from R85 and ideal declared spatial detector weights
+- **A03** Compact spherical signed trace sources and calibrated exterior Yukawa charge measurements
+- **A04** Thin radiation cavity with isotropic pressure, shell tension pa/2, shell energy density equal to tension
+- **A05** Conditional local log-mass and transition response laws with fixed calibrated sensitivities
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Spherical Yukawa form factor | CONDITIONAL | psi(r)=g exp(-mu r) Q_mu/(4 pi r); Q_mu=4 pi integral_0^R r^2 T(r) sinhc(mu r) dr | static spherical compact source, r>=R, mu>=0; point source only distributional limit | R86 |
+| F02 | Matched-energy shell charge | CONDITIONAL | Q_mu(a)=-E sinhc(mu a), Delta Q_mu=-E[sinhc(mu a1)-sinhc(mu a2)] | force-balanced radiation interior and thin shell, eta=sigma=pa/2, equal total energy | R86 |
+| F03 | Periodic spatial transfer | CONDITIONAL | psi_q=g T_q/(q^2+mu^2); <W psi>=-36g/mu^2-18g/(mu^2+4k^2), W=1+cos(2kx) | coherent periodic source, mu>0; mu=0 nonzero mean source has no periodic solution | R86 |
+| F04 | Radial inverse obstruction | COUNTEREXAMPLE | rank[1;sinhc(mu1 r_i);sinhc(mu2 r_i)]_{3x4}<=3, so a nonzero four-shell null source preserves total trace and both charges | signed spherical shell measures; positive baseline admits sufficiently small perturbations | R86 |
+| F05 | Conditional differential coupling | CONDITIONAL | grad ln(nu_A/nu_B)=Delta K grad(psi/psi_ref); y_q=Delta K g T_q/[psi_ref(q^2+mu^2)] | declared local transition law, calibrated common gain and source; no inferred empirical coupling | R86 |
+
+## [P040](../papers/P040/paper.pdf) · revision 1
+
+- **A01** Static leading-order spherical uniform interior with force-balanced thin shell, matched energies and radius
+- **A02** Static linearized GR and prescribed conserved source
+- **A03** Nonnegative pressures and interior/shell DEC caps
+- **A04** Stipulated weak mediator, local mass and transition sensitivities, calibrated gains
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Matched charge | CONDITIONAL | Q_mu=(-Ei+3pV)f+(-Es-3pV)h; Delta Q=3V Delta p(f-h) | x=mu a, f ball factor, h shell factor | R87 |
+| F02 | Weak metric | DERIVED | U_out=-GE/r; Delta U_in=2pi G Delta p(r²-a²) | first order G, complete support | R87 |
+| F03 | Pressure cap | DERIVED | p<=min(Ei/V,2Es/(3V)); abs(Delta Q)<=6E(h-f)/5 | fixed E,a, endpoint split 2/5,3/5 | R87 |
+| F04 | Probe response | CONDITIONAL | A=c²(Delta s/Delta K)(mu+1/r)y | matched metric, nonzero Delta K | R87 |
+| F05 | Two-radius inverse | CONDITIONAL | mu=ln(r1 d1/(r2 d2))/(r2-r1) | nonzero same-sign reversed signals, common gain | R87 |

@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P040 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Matched geometry pressure modulation}
+\heading{01 \quad Same energy, same radius}
+Take a uniform isotropic interior with volume $V=4\pi a^3/3$,
+energy $E_i$, pressure $p$ and a supporting spherical thin shell
+of energy $E_s$. Hemisphere balance requires tension $pa/2$.
+The interior integrated trace is $-E_i+3pV$ and the shell
+trace is $-E_s-3pV$. Their sum stays $-E$ with $E=E_i+E_s$.
+For the finite-range mediator in P039, let $x=\mu a$.
+The uniform-ball and shell form factors are respectively
+$f=3(x\cosh x-\sinh x)/x^3$ and $h=\sinh x/x$.
+Their limits at zero are one. Thus pressure redistributes
+a fixed trace into components with distinct radial weights.
+At $x>0$ the kernel is strictly increasing with radius and its
+ball average $f$ is below $h$.
+\heading{02 \quad Weak metric control}
+In linearized static GR, with $g_{00}=-(1+2U)$, the Poisson
+source for $U$ is $T_{00}+\sum_iT_{ii}$. The interior active
+energy is $E_i+3pV$, the shell active energy $E_s-3pV$.
+The complete exterior $U=-GE/r$ is matched between preparations
+with the same energy. Inside, changing pressure by $\Delta p$
+changes $U$ by $2\pi G\Delta p(r^2-a^2)$.
+Omitting shell stress creates a spurious exterior pressure term.
+This calculation uses a prescribed leading-order static source.
+\heading{03 \quad Bounds on pressure redistribution}
+For nonnegative pressure the two DEC inequalities are
+$p\le E_i/V$ and $p\le 2E_s/(3V)$. The largest allowed
+pressure interval for fixed total energy is attained at
+$E_i=2E/5$ and $E_s=3E/5$. Its width is $2E/(5V)$.
+This gives a sharp model-level finite-range contrast
+$(6E/5)(h-f)$. At small $x$, $h-f=x^2/15+x^4/210+O(x^6)$.
+The exterior signal at $r>a$ decays exponentially at large $\mu$.
+A constitutive law is needed to prepare the endpoint states in an
+actual apparatus.
+\newpage
+\banner{FIELD AND MEASUREMENT}
+\heading{04 \quad Clock and force comparison}
+At matched exterior metric, let the pressure-modulated scalar
+contrast be $\delta\psi=C e^{-\mu r}/r$.
+A declared local logarithmic mass sensitivity difference
+$\Delta s$ and transition sensitivity difference $\Delta K$
+give a differential acceleration $-c^2\Delta s\,\delta\psi'/\psi_0$
+and clock contrast $y=\Delta K\,\delta\psi/\psi_0$, with
+$\psi_0>0$ a reference field. Their ratio depends on
+$\Delta s/\Delta K$. Calibrated matched sensitivities give the
+gradient relation of P031. Unknown source and probe coupling
+products remain confounded. Under a metric-only optical channel
+the matched weak exterior metric gives the same optical signal.
+\heading{05 \quad Reversal, range and residual mass}
+Pressure-state reversal at unchanged position and common gain
+offset cancels that offset. A nonzero signed clock half-difference
+$d(r)=C_K e^{-\mu r}/r$ permits the two-radius logarithmic inverse.
+A force reading adds the radial factor $(1+\mu r)/r$ and has
+a different inverse. Its logarithmic normalized ratio is monotone
+for $\mu>0$, with leading $O(\mu^2)$ near zero.
+A pressure contrast tends to zero as $\mu^2$ in this source model.
+Fixed absolute detector error therefore dominates the small-range
+parameter limit. An uncalibrated residual mass contrast adds a
+$1/r$ contribution and can confound the inferred range.
+\heading{References and audit}
+{\small R87 frozen plan \texttt{4429e3c}. P039 and P038;
+STO \texttt{27f8d868} E6/E8/E10, TC1--TC2;
+objectivity \texttt{fa10bc3c} S2/S3; time-matters \texttt{4ba43553}
+D3-008. R87 pressure, bounds and response evidence.
+Classical weak static source; conditional scalar propagation
+and response. No material preparation or empirical signal measured.}
+\finalpage
+\end{document}

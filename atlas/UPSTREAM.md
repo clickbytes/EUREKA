@@ -253,3 +253,11 @@ STO T2 / P036/F05 yields the curved nonminimal scalar trace and effective Einste
 ## R85 — Trace to transition response
 
 STO T2 / P037/F01–F02 lead to curvature compatibility and conservation; P037/F04 and P017 lead to spectral moment bounds; STO E6/E6c and P022 specify complete apparatus boundary accounting. Objectivity S2/S3, time-matters D3-008 and P035/F05 motivate a conditional transition rank control. [Five-target plan](../experiments/R85/PLAN.md) · [run](../experiments/R85/RUN-001.md).
+
+## R86 — Finite-range transfer
+
+STO E6/E6c and P038/F04–F05 motivate a stipulated Helmholtz response, with known Yukawa form factors. P038/F03 motivates radial rank obstruction with known total. Objectivity S2/S3, STO TC1–TC2, and time-matters D3-008 provide conditional calibration comparison. [Plan](../experiments/R86/PLAN.md) · [run](../experiments/R86/RUN-001.md).
+
+## R87 — Matched geometry pressure modulation
+
+P039/F01 and P038/F04 give the finite-range charge contrast at fixed radius and energies. STO E10 motivates the weak complete active-energy control; STO E8 and P039/F05 motivate optical and local probe comparisons. [Plan](../experiments/R87/PLAN.md) · [run](../experiments/R87/RUN-001.md).
