@@ -1,0 +1,86 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P066 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Interference, emission histories, and spatial closure}
+\heading{01 \quad Question and scope}
+Can an interference measurement distinguish two emission histories with equal
+initial and final target momentum? The answer is conditional: their free
+coasting actions can differ, but a fringe measures that difference only when
+the radiation and target output modes overlap and phase references are
+calibrated. Use $c=1$, metric $(+,-)$, future-timelike target states, and
+zero-duration prescribed photon emissions. The target is open at each
+emission; no physical emission law or biological prediction is assumed.
+\heading{02 \quad Action along each path}
+For target four-momentum $(E,p)$ and canonical plane-wave phase $S=px-Et$,
+Hamilton's equation gives $\dot x=p/E$. During free coasting,
+\[
+\frac{dS}{dt}=p\dot x-E=-\frac{E^2-p^2}{E}
+ =-\frac{M^2}{E}=-M\frac{d\tau}{dt}.
+\]
+The sign is fixed by the plane-wave convention. Source, emission and
+recombiner actions must also be included in the phase at a common readout
+event.
+\heading{03 \quad Unequal-energy two-photon witness}
+From $(10,0)$ emit $(1,+1)$ first or $(2,-2)$ first, then emit the remaining
+photon after a coasting interval $T$. The intermediate target momenta are
+$(9,-1)$ and $(8,+2)$; both orders end at $(7,+1)$. Their free target action
+rates are $-80/9$ and $-15/2$, so $\Delta S_T=-25T/18$. At $T=1$, $\hbar=1$,
+the phases differ by $-25/18$ rad, not zero modulo $2\pi$. At
+$T=36\pi\hbar/25$ they agree modulo $2\pi$ despite different histories.
+This is a kinematic witness, conditional on the prescribed transitions.
+\heading{04 \quad Closure and emitted modes}
+Starting at $x=0$, the branch centers before the second emission are
+$-T/9$ and $+T/4$. The separation $13T/36$ persists after the second
+emission under equal free coasting because final target momenta then agree.
+The equal-slot branches do not reach one detector event without a recombiner
+or altered timing. Any recombiner's differential action belongs in the
+calibrated phase. For complete unobserved radiation states define
+$\eta=\langle R_B|R_A\rangle$; for target output packets define their overlap
+$\zeta$. Equal final target momentum does not imply $\eta=1$.
+\heading{05 \quad Conditional fringe}
+For balanced preparation and a common calibrated readout event,
+\[
+C=\zeta\eta e^{i(\Delta S_T/\hbar+\phi_{\rm cal})},\qquad
+P(\chi)=\tfrac12[1+\operatorname{Re}(e^{i\chi}C)].
+\]
+Orthogonal emitted modes ($\eta=0$) erase the fringe; exact mode and spatial
+closure with $\eta=\zeta=1$ gives unit visibility; $\eta=1/2$ gives half
+visibility under exact spatial closure. Two calibrated quadratures recover
+the complex fringe but not phase winding. In the equal-width Gaussian output
+model, $|\zeta|=e^{-d_x^2/(8\sigma_x^2)}$; for $T=1$, $d_x=13/36$ and
+$\sigma_x=1/6$, this is $e^{-169/288}$. Unknown overlap phase or recombiner
+phase is confounded with the target action. A known nonzero overlap and
+calibrated reference permit a conditional phase discriminator modulo
+$2\pi$; several calibrated durations or phase unwrapping are needed to
+resolve aliases. Unit overlap of the complete output requires matching all
+target, radiation, and apparatus modes; coincident packet centers alone do
+not establish it. An eraser can remove a history record only under a
+calibrated model that accounts for its phase and all residual records.
+\newpage
+\heading{06 \quad Symmetric control and boundary}
+With equal-energy opposite photons $(1,+1)$ and $(1,-1)$, the orders end at
+$(8,0)$ and have intermediate states $(9,-1)$ and $(9,+1)$. The action rates
+both equal $-80/9$, giving zero differential action for equal durations;
+their centers still separate by $2T/9$, so closure remains a measurement
+condition. A separate timing of the unequal-energy witness closes the target
+positions without a recombiner: over $T=1$, A occupies the initial,
+intermediate and final states for $(1/4,9/64,39/64)$, while B uses
+$(5/7,2/7,0)$. Both end at $x=1/14$, $p=1$, with $S_A=-111/14$,
+$S_B=-65/7$, and $\Delta S_T=19/14$. The emission times now differ, so
+radiation-mode overlap still needs control. The full isolated
+target-plus-radiation momentum stays $(10,0)$
+for either history. Its centroid phase does not determine the target's
+different intermediate action rates. No target-only formula can be applied
+through emission while omitting radiation and apparatus boundary terms.
+\heading{References and audit}
+Development controls: P053 rev. 1/F01--F02 (two-photon witness), P057 rev. 1/F03--F04
+(target action and conditional phase), P061 rev. 1/F01 (common-path sign), and
+P044 rev. 1/F03 (conditional packet visibility). Source repository pins:
+STO $27f8d868$, time-matters $4ba43553$, and SEED $04680c8$ from
+\texttt{docs/pins.json}. Parent registry commits and assumptions are recorded
+in \texttt{experiments/R113/RUN-001.md}. No empirical visibility or novelty
+claim is made.
+\finalpage
+\end{document}

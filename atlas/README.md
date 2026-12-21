@@ -611,6 +611,24 @@ graph TD
     P065_F01 --> P065_F05
     P065_F03 --> P065_F05
     P050_F02 --> P065_F05
+    P066_A01 --> P066_F01
+    P057_F03 --> P066_F01
+    P061_F01 --> P066_F01
+    P066_A03 --> P066_F02
+    P053_F01 --> P066_F02
+    P053_F02 --> P066_F02
+    P066_F01 --> P066_F02
+    P066_A02 --> P066_F03
+    P066_A04 --> P066_F03
+    P044_F03 --> P066_F03
+    P057_F04 --> P066_F03
+    P066_F02 --> P066_F03
+    P066_A05 --> P066_F04
+    P066_F03 --> P066_F04
+    P066_A03 --> P066_F05
+    P066_A05 --> P066_F05
+    P066_F01 --> P066_F05
+    P066_F03 --> P066_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -1379,3 +1397,19 @@ graph TD
 | F03 | Noise and rapidity condition bound | BOUND | &#124;delta U_j(q)&#124;<=q^2(epsilon_P+epsilon_Q)/2; symmetric-window amplification <=exp(2a) | absolute channel errors in pressure units; threshold and direction fixed | R112 |
 | F04 | Equal-total and equal-count finite-window witness | COUNTEREXAMPLE | weights (5/12,1/12,1/2) and (1/4,7/12,1/6) at x=(1/10,1/5,2/5) share total 1 and count 35/6; tails coincide on q in [1/2,2] but differ at q=2/5 | normalized per-beam energy density; sharp threshold; scan &#124;eta&#124;<=ln 2 | R112 |
 | F05 | Band and smooth-acceptance recovery bounds | BOUND | mu([a,b))=U(a)-U(b); smooth target error <=(q_H^2 epsilon+L h/2) integral &#124;phi'&#124; for grid spacing h and density cap L | band endpoints inside scan; smooth acceptance derivative supported on [q_L,q_H]; no atom interpolation bound without A05 | R112 |
+
+## [P066](../papers/P066/paper.pdf) · revision 1
+
+- **A01** c=1 and metric (+,-); future-timelike target; finite future-null photon list; zero-duration emissions and free target coasting between them
+- **A02** Balanced coherent two-history preparation; canonical branch action S=integral(p dx-E dt); common detector event after any recombination; source and recombiner phase included in calibration
+- **A03** Prescribed two-photon witness and equal intermediate coasting duration; photon emissions are kinematic controls, not a material emission law
+- **A04** Complete radiation-state overlap eta and target-output overlap zeta are explicit complex mode overlaps; equal final target momentum does not imply eta=1
+- **A05** Ideal calibrated two-quadrature phase scan; phase is modulo 2 pi; Gaussian spatial overlap is used only for the stated equal-width packet example
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Coasting canonical action | DERIVED | dS/dt=p^2/E-E=-M^2/E=-M d tau/dt for xdot=p/E | c=1; future-timelike free target segment with E>0 | R113 |
+| F02 | Two-photon target-history discriminator | CONDITIONAL | P0=(10,0), qa=(1,1), qb=(2,-2); intermediate (9,-1) vs (8,2), common final (7,1); Delta S_T/T=-25/18 | normalized c=1; one equal free-coasting interval between stipulated zero-duration emissions | R113 |
+| F03 | History-conditioned complex fringe | CONDITIONAL | C=zeta eta exp(i[Delta S_T/hbar+phi_cal]); P(chi)=1/2[1+Re(exp(i chi) C)] | balanced coherent preparation; common readout event; declared radiation and spatial mode overlaps | R113 |
+| F04 | Gaussian spatial closure overlap | CONDITIONAL | &#124;zeta&#124;=exp(-dx^2/(8 sigma_x^2)); witness dx=13T/36 before recombination | equal-width Gaussian target packets with common output momentum and position variance sigma_x^2 | R113 |
+| F05 | Timing controls and phase alias | DERIVED | opposite equal-energy photons give identical -80/9 action rates; closed witness timing gives x=1/14 and Delta S=19/14; equal-slot witness aliases when 25T/(18 hbar) is in 2 pi Z | prescribed free-coasting segments; closed witness uses unequal emission times; phase measured modulo 2 pi with calibrated reference | R113 |

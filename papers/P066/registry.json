@@ -1,0 +1,59 @@
+{
+  "paper": "P066",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "c=1 and metric (+,-); future-timelike target; finite future-null photon list; zero-duration emissions and free target coasting between them",
+    "A02": "Balanced coherent two-history preparation; canonical branch action S=integral(p dx-E dt); common detector event after any recombination; source and recombiner phase included in calibration",
+    "A03": "Prescribed two-photon witness and equal intermediate coasting duration; photon emissions are kinematic controls, not a material emission law",
+    "A04": "Complete radiation-state overlap eta and target-output overlap zeta are explicit complex mode overlaps; equal final target momentum does not imply eta=1",
+    "A05": "Ideal calibrated two-quadrature phase scan; phase is modulo 2 pi; Gaussian spatial overlap is used only for the stated equal-width packet example"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Coasting canonical action",
+      "status": "DERIVED",
+      "parents": ["A01", "P057/F03", "P061/F01"],
+      "expression": "dS/dt=p^2/E-E=-M^2/E=-M d tau/dt for xdot=p/E",
+      "domain": "c=1; future-timelike free target segment with E>0",
+      "check": "R113"
+    },
+    {
+      "id": "F02",
+      "model": "Two-photon target-history discriminator",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "P053/F01", "P053/F02", "F01"],
+      "expression": "P0=(10,0), qa=(1,1), qb=(2,-2); intermediate (9,-1) vs (8,2), common final (7,1); Delta S_T/T=-25/18",
+      "domain": "normalized c=1; one equal free-coasting interval between stipulated zero-duration emissions",
+      "check": "R113"
+    },
+    {
+      "id": "F03",
+      "model": "History-conditioned complex fringe",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A04", "P044/F03", "P057/F04", "F02"],
+      "expression": "C=zeta eta exp(i[Delta S_T/hbar+phi_cal]); P(chi)=1/2[1+Re(exp(i chi) C)]",
+      "domain": "balanced coherent preparation; common readout event; declared radiation and spatial mode overlaps",
+      "check": "R113"
+    },
+    {
+      "id": "F04",
+      "model": "Gaussian spatial closure overlap",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F03"],
+      "expression": "|zeta|=exp(-dx^2/(8 sigma_x^2)); witness dx=13T/36 before recombination",
+      "domain": "equal-width Gaussian target packets with common output momentum and position variance sigma_x^2",
+      "check": "R113"
+    },
+    {
+      "id": "F05",
+      "model": "Timing controls and phase alias",
+      "status": "DERIVED",
+      "parents": ["A03", "A05", "F01", "F03"],
+      "expression": "opposite equal-energy photons give identical -80/9 action rates; closed witness timing gives x=1/14 and Delta S=19/14; equal-slot witness aliases when 25T/(18 hbar) is in 2 pi Z",
+      "domain": "prescribed free-coasting segments; closed witness uses unequal emission times; phase measured modulo 2 pi with calibrated reference",
+      "check": "R113"
+    }
+  ]
+}
