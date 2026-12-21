@@ -1,0 +1,72 @@
+{
+  "paper": "P037",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Classical smooth curved scalar with nonminimal action and Einstein equation",
+    "A02": "Classical flat four-dimensional free Proca",
+    "A03": "Orthogonal periodic modes, common positive mass, positive mean energies"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Nonminimal scalar",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "P036/F05"
+      ],
+      "expression": "T=(6xi-1)[(nabla phi)^2+xi R phi²]+6xi phi V_prime-4V",
+      "domain": "classical curved scalar on shell",
+      "check": "R84"
+    },
+    {
+      "id": "F02",
+      "model": "Effective Einstein coefficient",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "F01"
+      ],
+      "expression": "(1/kappa-xi phi²)G_mu_nu=T_can+xi(g_mu_nu box-nabla_mu nabla_nu)phi²",
+      "domain": "division only if coefficient nonzero",
+      "check": "R84"
+    },
+    {
+      "id": "F03",
+      "model": "Proca trace",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "P036/F03"
+      ],
+      "expression": "T=-m² A_mu A^mu",
+      "domain": "flat 4D free Proca; local vector norm",
+      "check": "R84"
+    },
+    {
+      "id": "F04",
+      "model": "Mode mixture",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "P036/F02"
+      ],
+      "expression": "T_int/E=-sum(E_j/E)m²/omega_j²; sharp spectral endpoint bounds",
+      "domain": "orthogonal periodic massive modes",
+      "check": "R84"
+    },
+    {
+      "id": "F05",
+      "model": "Equal energy momentum",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F04",
+        "P016/F01"
+      ],
+      "expression": "(E,P) equal, trace/E=-1 vs -m²/(m²+k²)",
+      "domain": "rest vs counterpropagating periodic modes",
+      "check": "R84"
+    }
+  ]
+}

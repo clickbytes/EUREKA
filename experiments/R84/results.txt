@@ -1,0 +1,14 @@
+PASS Proca trace and explicit timelike/spacelike superposition, periodic trace-energy collision and weighted endpoint bounds
+PASS curved Hilbert trace and on-shell scalar equation
+PASS flat STO T2, minimal, conformal, quartic and massive limits
+PASS undivided Einstein trace and F=0 compatibility; no division at degeneracy
+F = kappa^-1 - xi*phi^2; kappa_eff = 1/F only for F != 0
+PASS spectral-speed trace/energy bound and sharp endpoint equality
+PASS equal-energy/equal-momentum records have different traces
+m,k,omega,speed, trace ratio traveling = 3.0 4.0 5.0 0.8 -0.36
+rest E,P,T; symmetric-pair E,P,T = 100 0 -100 100 0 -36
+Proca: T= -m^2 A^2; p.epsilon=0 for both modes; omega^2=k^2+m^2
+event 1: A^2=-4*a**2*k**2/(k**2 + m**2), T=4*a**2*k**2*m**2/(k**2 + m**2) > 0
+event 2: A^2=4*a**2, T=-4*a**2*m**2 < 0
+massless Maxwell: (1-n/4)F^2=0 at n=4
+PASS
