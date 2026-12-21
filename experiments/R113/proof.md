@@ -126,10 +126,7 @@ the complete output requires mode matching across all target,
 radiation, and apparatus degrees of freedom; coincident packet centers alone
 do not establish it. An eraser can remove a history record only under an
 explicitly calibrated erasure model, with the eraser phase and residual records
-accounted for. The ideal unit-overlap case therefore requires indistinguishable
-emitted modes and closed output packets, or a calibrated eraser/recombiner
-with the erasure phase and residual records accounted for. If $\eta=0$ or
-$\zeta=0$, a two-quadrature scan cannot recover
+accounted for. If $\eta=0$ or $\zeta=0$, a two-quadrature scan cannot recover
 the history phase. If the complex overlaps or $\phi_{\rm cal}$ are unknown,
 their argument is exactly confounded with $\Delta S_T/\hbar$. A known
 nonzero overlap and calibrated phase reference permit a conditional

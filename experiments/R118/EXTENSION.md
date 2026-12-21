@@ -1,0 +1,3 @@
+# R118 stability supplement
+
+21 December 2026, following 61417d0, before any R118 checks. Baseline a5e826b. Test whether convexity plus asymptotic slope one repairs the uniform norm-residual problem. Use the same normalized model, squared residual ≤ ε in (0,1), signed observed response, dimensionless vertical errors. Work via tangent support over slopes, compare a nonnegative branch with a sign change. Verify a scaled root and finite tangent by substitution and a shifted smooth asymptotically unit-slope example. No claim of optimal constants. Exact or absolute 1e-10, same checker and budget as PLAN.md.
