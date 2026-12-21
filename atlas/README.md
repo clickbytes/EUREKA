@@ -984,6 +984,31 @@ graph TD
     P070_F04 --> P093_F04
     P093_F04 --> P093_F05
     P093_A05 --> P093_F05
+    P094_A01 --> P094_F01
+    P094_A02 --> P094_F01
+    P070_F01 --> P094_F01
+    P093_F01 --> P094_F01
+    P094_F01 --> P094_F02
+    P082_F02 --> P094_F02
+    P094_F01 --> P094_F03
+    P094_F01 --> P094_F04
+    P094_A03 --> P094_F04
+    P093_F03 --> P094_F04
+    P094_A04 --> P094_F05
+    P071_F02 --> P094_F05
+    P044_F01 --> P094_F05
+    P095_A03 --> P095_F01
+    P095_A04 --> P095_F01
+    P088_F05 --> P095_F01
+    P095_A01 --> P095_F02
+    P095_A02 --> P095_F02
+    P070_F01 --> P095_F02
+    P080_F03 --> P095_F02
+    P095_F02 --> P095_F03
+    P080_F04 --> P095_F03
+    P095_A05 --> P095_F04
+    P095_A01 --> P095_F05
+    P095_A02 --> P095_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2136,3 +2161,34 @@ graph TD
 | F03 | Transfer | CONDITIONAL | (N₂B₁−N₁B₂)/(QB₁B₂)=λ in {1/k_H,1,k_A} for H, SR, A respectively | 0<k_H,k_A≤1. Common energy scale. | R141 |
 | F04 | Independent routes | DERIVED | ΔH_p=Q[1−λ+λ(M₁+M₂)/(F₁+F₂)], ΔH_v=Q[1+λ(γ−1)], cΔp_v=γβλQ | F_i positive roots at same p for first path. Second holds v fixed below c in magnitude. | R141 |
 | F05 | Pulse obstruction | DERIVED | ΔH≥c abs(Δp) for net incoming light. At fixed β=4/5, λ=2 requires −Q/6 backward. | Support-corrected energy and impulse. Necessary for incoming rays alone. | R141 |
+
+## [P094](../papers/P094/paper.pdf) · revision 1
+
+- **A01** Same lab, pc=ρx with one positive raw gain. Independent work K in J and root shell on the calibration segment.
+- **A02** X=rK/(1+hK), t=h/r<1/L on displayed [0,L], positive r, L. Stable per-state affine response to M/(M+K), positive detector gain.
+- **A03** Independent net Q>0. If displayed, Q′ is a gap through the same map.
+- **A04** Separate coherent phase channel at shared lab momentum. Positive rest probe δ, M′=M+ηδ, η>0, same contact, nonzero visibility and unwrapped reference.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Event shell | DERIVED | Z=X/(1−tX), m_i=rM_i, C=(rρ)², Cx²=Z(Z+2m_i) | m_i in J, C in J². Check affine detector interpolation in every row. | R146 |
+| F02 | One reference | DERIVED | X/W=A₀(1+dX), x_b²/x_a²=(b/a)[2+(d−t)b]/[2+(d−t)a] [(1−ta)/(1−tb)]² | 0<a<b, A₀>0, −d<t<1/L. Strictly increasing ratio. | R146 |
+| F03 | Moving pair | DERIVED | 1/C=(1−ta)(1−tb)[x_b²/b−x_a²/a−t(x_b²−x_a²)]/(b−a) | 0<a<b in one state. Require positive common value and positive m_i. | R146 |
+| F04 | Slope | CONDITIONAL | λ=(m₂−m₁)(1−tQ′)/Q′ or (m₂−m₁)/(rQ) | 0<Q′≤L or independently measured true Q>0. | R146 |
+| F05 | Independent beat | CONDITIONAL | B=ΔH/δ. Root derivative negative at q>0. Tangent B=1−η+η/sqrt(1+a²) for q≥aM′ | q=abs(pc) in J, dimensionless contact a>0. Same contact for both levels. | R150 |
+
+## [P095](../papers/P095/paper.pdf) · revision 1
+
+- **A01** Finite declared reaction network; vertex shifts are alpha^T n_v, with alpha in J per counted unit.
+- **A02** Massive root pairs obey rapidity addition. The rest balance includes the complete complement. Its ordinary boost is the zero-defect case only.
+- **A03** Three positive amounts share a mol basis; reversible calibrated exchange probes use a fixed declared target boundary and homogeneous differentiable potential where stated.
+- **A04** Write measured potential differences as target gradients plus bias. Recovering Q needs the integrated bias or an independent boundary measurement.
+- **A05** Vacuum in a ball. Compact radial curl initial electric data and zero magnetic field. Measure volume mean pressure and full boundary traction before wall arrival.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Exchange input | CONDITIONAL | Q=n∫(p_tilde−b)·dz; p_tilde=p_T+b | n in mol; gradients and beta in J/mol; Q in J; specified exchange path and target boundary | R148 |
+| F02 | Two-frame network closure | DERIVED | q_e=alpha^T(n_w−n_v); DN alpha=0; alpha unique iff rank(DN)=k or independently anchored on the kernel | Finite tested edges under zero complement defect, nonzero boost. J per count. | R147 |
+| F03 | Composite-reaction kernel and anchor | COUNTEREXAMPLE | nu=[[-1,1,0],[-1,-1,1]]; ker(nu)=span{(1,1,2)}; U=M+s(1,1,2); anchor U_A fixes s | Three-state reaction offsets in J; M=(3,2,4) J and s=1 J are positive witness values; anchor is independent input | R147 |
+| F04 | Maxwell directional stress witness | COUNTEREXAMPLE | initial integral Pi_z dV=epsilon_0 A diag(0,0,1); initial integral Pi_x dV=epsilon_0 A diag(1,0,0), A>0 | Initial integrated stress in J. Equal mean scalar pressure and wall traction until first possible arrival. Distinct directional time integrals for short positive times. | R149 |
+| F05 | Conditional boost residual | DERIVED | Total change under boost = J+q_e(d−Bd). Unknown defect J can cancel the shift. | Energy-momentum coordinates (E,cp) in J; q_e in J; nonzero boost; J is the unmodeled complement defect | R147 |

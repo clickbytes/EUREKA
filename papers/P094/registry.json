@@ -1,0 +1,76 @@
+{
+  "paper": "P094",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Same lab, pc=ρx with one positive raw gain. Independent work K in J and root shell on the calibration segment.",
+    "A02": "X=rK/(1+hK), t=h/r<1/L on displayed [0,L], positive r, L. Stable per-state affine response to M/(M+K), positive detector gain.",
+    "A03": "Independent net Q>0. If displayed, Q′ is a gap through the same map.",
+    "A04": "Separate coherent phase channel at shared lab momentum. Positive rest probe δ, M′=M+ηδ, η>0, same contact, nonzero visibility and unwrapped reference."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Event shell",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "A02",
+        "P070/F01",
+        "P093/F01"
+      ],
+      "expression": "Z=X/(1−tX), m_i=rM_i, C=(rρ)², Cx²=Z(Z+2m_i)",
+      "domain": "m_i in J, C in J². Check affine detector interpolation in every row.",
+      "check": "R146"
+    },
+    {
+      "id": "F02",
+      "model": "One reference",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "P082/F02"
+      ],
+      "expression": "X/W=A₀(1+dX), x_b²/x_a²=(b/a)[2+(d−t)b]/[2+(d−t)a] [(1−ta)/(1−tb)]²",
+      "domain": "0<a<b, A₀>0, −d<t<1/L. Strictly increasing ratio.",
+      "check": "R146"
+    },
+    {
+      "id": "F03",
+      "model": "Moving pair",
+      "status": "DERIVED",
+      "parents": [
+        "F01"
+      ],
+      "expression": "1/C=(1−ta)(1−tb)[x_b²/b−x_a²/a−t(x_b²−x_a²)]/(b−a)",
+      "domain": "0<a<b in one state. Require positive common value and positive m_i.",
+      "check": "R146"
+    },
+    {
+      "id": "F04",
+      "model": "Slope",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A03",
+        "P093/F03"
+      ],
+      "expression": "λ=(m₂−m₁)(1−tQ′)/Q′ or (m₂−m₁)/(rQ)",
+      "domain": "0<Q′≤L or independently measured true Q>0.",
+      "check": "R146"
+    },
+    {
+      "id": "F05",
+      "model": "Independent beat",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "P071/F02",
+        "P044/F01"
+      ],
+      "expression": "B=ΔH/δ. Root derivative negative at q>0. Tangent B=1−η+η/sqrt(1+a²) for q≥aM′",
+      "domain": "q=abs(pc) in J, dimensionless contact a>0. Same contact for both levels.",
+      "check": "R150"
+    }
+  ]
+}
