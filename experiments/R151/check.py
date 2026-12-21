@@ -146,3 +146,12 @@ for bounds in (p,q):
         assert abs(value-R('1.66383792276'))<R('.034')
 assert gap(F.subs(bad).subs(w,R('.001')),R1.subs(bad).subs(w,R('.001')))[0]>R('.033')
 print('PASS common record and nominal third response')
+# Universal reconstruction via the ratio, independent of polynomial root selection.
+za=s.Symbol('za', positive=True)
+m=za*(u*u-y)/(2*(y-u))
+S=(m+za)*(m+u*za)/(m*za*(u-1))
+zero(u*(u*za+2*m)-y*(za+2*m))
+zero(rest-S*za/(m+za)-1)
+zero(rest-S*u*za/(m+u*za))
+zero(pair(a,b,5,32)-(32*(1-t*b)/b-5*(1-t*a)/a)/(b/(1-t*b)-a/(1-t*a)))
+print('PASS universal ratio reconstruction and original detector equations')
