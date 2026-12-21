@@ -1,0 +1,31 @@
+\titleline{Moving absorber directional inverse}
+$E$ in J/m$^3$, $|\beta|<1$, $dw$ normalized lab angular energy measure.
+\heading{F01 \quad Boosted force}
+$\mu'=(\mu-\beta)/(1-\beta\mu)$, $\gamma=(1-\beta^2)^{-1/2}$:
+\[
+ \boxed{F_{\rm rest}=E\gamma^2 K(\beta),\quad
+ K=\int(\mu-\beta)|\mu-\beta|\,dw}.
+\]
+Ideal two-sided absorber, normal rest-frame force per area.
+\heading{F02 \quad Exact scan recovery}
+\[
+ K'=-2\int|\mu-\beta|dw,\quad K''=2(1-2C),\quad
+ \boxed{K'''=-4w}.
+\]
+Second derivative off atoms; distributional third derivative.
+\heading{F03 \quad Finite resolution}
+Second difference $D_h^2K=[K(\beta+h)-2K(\beta)+K(\beta-h)]/h^2$
+is triangular average of $K''$. Error $\le4\epsilon/h^2$.
+CDF average $(2-D_h^2K)/4$; adjacent stencils enclose local CDF.
+\heading{F04 \quad Force-free roots}
+For zero-flux mirror extremizers, $m_2=s\in(0,1)$:
+\[
+ \boxed{\beta_*=\pm\frac{\sqrt{s}-s}{1+\sqrt{s}}}.
+\]
+Both identical lab tensors; transformed flux nonzero at these speeds.
+\heading{F05 \quad Finite measurement fibre}
+In an unsampled open interval, each $K(\beta_j)$ kernel is
+$\pm(\mu-\beta_j)^2$. Equal first two moments there
+give identical all finite sampled records. Restricted known-node
+matrix $M_{ji}=(\mu_i-\beta_j)|\mu_i-\beta_j|$ permits recovery
+only with sufficient rank and calibrated data.

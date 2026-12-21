@@ -1,0 +1,52 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P048 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Warm pressure, caloric information and lapse}
+\heading{01 \quad Warm pressure ambiguity}
+For a warm homogeneous fluid with Helmholtz free density $F(n,T)$,
+reversible compression at fixed temperature gives $P=nF_n-F$.
+A full pressure curve leaves an arbitrary function in
+$F=n[C(T)+\int P(u,T)/u^2\,du]$. This alters chemical potential,
+entropy and energy without changing pressure. Explicit positive
+models share $P=n^2$ and a zero-temperature entropy limit but
+different caloric responses.
+\heading{02 \quad Caloric calibration}
+Adding $nC(T)$ changes entropy by $-n C'$ and heat capacity
+at fixed density by $-nT C''$. Continuous entropy data recover
+$C$ up to a constant; heat capacity data recover it up to
+an affine function. A zero-temperature entropy condition can
+fix the slope where derivatives exist, and absolute energy
+fixes the intercept. Finite derivative readings leave smooth
+hidden perturbations between samples.
+\heading{03 \quad Static thermal equilibrium}
+Use $dP=s\,dT+n\,d\mu_{\rm ch}$ and
+$\epsilon+P=Ts+\mu_{\rm ch} n$. Tolman and Klein equilibrium
+relations $TN$ and $\mu_{\rm ch}N$ constant imply hydrostatic
+lapse. Conversely hydrostatics plus Tolman gives Klein for
+$n>0$; hydrostatics plus Klein gives Tolman where $s\ne0$.
+Temperature ratio calibrates lapse under thermal equilibrium.
+STO E9b is the cold limit; SIRA R74's matter-derived lapse
+uses the isotropic path.
+\heading{04 \quad Directional stress}
+Static spherical anisotropy adds $2(p_t-p_r)/r$ to the radial
+pressure equation. For fixed $\epsilon=1$, $p_r=P_0$ and
+$p_t=P_0+\lambda r^2$, conservation permits
+$\ln[N(R)/N(0)]=\lambda R^2/(1+P_0)$, unlike the zero result
+under isotropy. This regular-center control uses conservation
+in a prescribed geometry; the full Einstein solution remains open.
+\heading{05 \quad Warm composition}
+The pressure-null family is $nC(T,x)$ with composition $x$.
+Residual entropy per particle is $-C_T$ and residual chemical
+potential difference $C_x$. Independently measured derivatives
+must have vanishing circulation; a compatible continuous
+record determines $C$ up to an absolute energy calibration.
+\heading{References and audit}
+{\small R95 plan \texttt{c9a1e31}; P047/P045; STO \texttt{27f8d868}
+E9b/E10, SIRA \texttt{c3aba9c3} R74, MATTER \texttt{bd4b4f2}.
+Tolman--Ehrenfest (1930), DOI 10.1103/PhysRev.36.1791 and
+Klein (1949), DOI 10.1103/RevModPhys.21.531 (abstracts).
+Exact and 50-digit development checks. No empirical EOS.}
+\finalpage
+\end{document}

@@ -1,0 +1,21 @@
+5bb7995c78201dc5d294c72897ed751d626144bc
+Python 3.12.16
+1.14.0
+-fb888a556e69a1855760a2a24c5664bac6628328 related/ASAP
+-d0c3abf0d28dc68f0f5ee1108fb281f089aaf7ba related/AVED
+-77cd3e758222e66d3e1054685f5a5da842d38fd9 related/DFID
+ bd4b4f2ed3e8a3b8c352ec05f1108e9a30c46323 related/MATTER (v0.33.0-14-gbd4b4f2)
+ 04680c8c23ed664c83dd51f4ec4219f6e90e0322 related/SEED (v0.26-117-g04680c8)
+ 82e26171e497316cfe1476108a5b18db5456cf46 related/SEED-G (heads/main)
+ c3aba9c3d5674c2bb3574b4199a6ba1ce8501b3f related/SIRA (heads/main)
+ 27f8d868ed16cc121bd908dd641cb5859611d6a4 related/SPECIAL-THEORY-OF-OBJECTIVITY (v0.2.0-808-g27f8d868ed)
+ 81f9c6d0a154d31adfbe349c9c9fe3fd56e9613f related/mass-confusion (heads/main)
+ fa10bc3c638e98bb2607ba72ccc7e8e1f99a477d related/objectivity (heads/main)
+-a657f62f5a3dab6330f0fcdb10c5bbfc7311594f related/research-boilerplate
+ 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 related/time-matters (hrcm-0.10.66-22-g4ba4355)
+fd52523ab6efea7e2cb7a7e1eaab53430623fb0a3d239d82f1ce5f9722beee8d  related/SPECIAL-THEORY-OF-OBJECTIVITY/proofs/correspondence.py
+89f21f644105f902f3f83d7fdf337ac76b9d568d0af5f7c29a6a500e7c187353  related/SIRA/research/notes/R74-rate.md
+337d4ec597b8ffe896d58ac615ed57570c5339fb6126ce9c568dfbfd5b4ae091  related/SIRA/research/notes/N13-no-scalar.md
+a5f638f8987be56e2e8aa6553dea987b2ff39cb4b6a73f36ee15836e97128664  related/MATTER/docs/PHYSICS.md
+eaf89a7a26d1a358de5b27710918f1502f5b8ebd3bd649ac6152991d47563065  related/MATTER/docs/physical-sector-separation.md
+c0842218dcb42e4b886f2283978073e90b1f75b9f0e7930801bf400ae2b28748  related/SIRA/models.py

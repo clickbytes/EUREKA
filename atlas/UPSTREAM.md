@@ -285,3 +285,11 @@ time-matters D1-065/D1-078 and SEED dispersion, P024/F03–F04, P044/F01–F04. 
 ## R93 — Dispersion inverse
 
 SEED root/logcosh and norm control, time-matters affine rate calibration, P045/F02–F05 and P016/F01. Matched-speed dual, sparse reconstruction and finite derivative-free consistency. [Plan](../experiments/R93/PLAN.md) · [run](../experiments/R93/RUN-001.md).
+
+## R94–R95 — Thermodynamic pressure and lapse inverse
+
+STO E9b/E10 and SIRA R74, MATTER thermodynamic composition context; P046 inverse and P045 loop applied to cold/warm potential reconstruction, anisotropic conservation and calibrated sensors. [R94](../experiments/R94/PLAN.md) · [R95](../experiments/R95/PLAN.md).
+
+## R96–R98 — Directional and spectral radiation records
+
+SIRA N13 and MATTER PSS motivate sharp force envelope and identical full stress tensor collision. Lorentz boost yields moving absorber kernel, ideal velocity-continuous scan and finite measurement fibres. Joint spectral-directional response and recoil controls link to P001/R01 and P033. [R96](../experiments/R96/PLAN.md) · [R97](../experiments/R97/PLAN.md) · [R98](../experiments/R98/PLAN.md).

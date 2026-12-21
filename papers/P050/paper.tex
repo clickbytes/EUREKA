@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P050 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Moving absorbers and directional recovery}
+\heading{01 \quad Detector-frame force}
+Let a lab energy measure $E\,dw(\mu)$ describe axial radiation,
+where $\mu$ is the direction cosine and $E>0$ the energy
+density. A normal Lorentz boost with $\beta=v/c$ transforms
+each beam contribution to $\gamma^2(1-\beta\mu)^2E\,dw$,
+with aberrated cosine $(\mu-\beta)/(1-\beta\mu)$.
+The stipulated two-sided stationary absorber in its own
+instantaneous frame therefore measures the kernel on the
+final sheet. The normalization uses lab $E$. In particular,
+a full stress tensor transforms linearly, while the
+hemisphere factor depends on the detector rest frame.
+\heading{02 \quad Distribution recovery from a scan}
+For $K(\beta)=F_{\rm rest}/(E\gamma^2)$,
+$K'=-2\int|\mu-\beta|dw$ and $K''=2(1-2C)$ off atoms,
+with $C$ the angular cumulative distribution. At atoms the
+one-sided derivatives differ by minus four times the atom
+weight. In the distributional sense $K'''=-4w$.
+An exact calibrated continuous scan on the open speed interval,
+with appropriate boundary limits, determines the angular
+measure including endpoint masses. This inverse is conditional
+on the ideal absorber law.
+\heading{03 \quad Finite differences}
+A centered second difference of $K$ equals the triangularly
+smoothed $K''$. The inferred CDF average lies between CDF
+values at the two neighboring positions. For uniform absolute
+error $\epsilon$ in $K$, the error of the second difference
+is at most $4\epsilon/h^2$. Adjacent stencils give an
+enclosure for a CDF value, requiring all velocities in the
+calibrated domain. With a bounded density, smoothing bias
+is bounded by a constant times $h$; noise grows as $h^{-2}$.
+An atom can be localized only within finite resolution.
+\newpage
+\banner{FRAMES AND FINITE MEASUREMENTS}
+\heading{04 \quad Force-free and flux-free frames}
+The P049 extremizers at zero lab flux, with $m_2=s$,
+are the distributions at $+1,-s$ with masses
+$s/(1+s),1/(1+s)$ and their mirrors.
+They have the same complete local stress tensor.
+The absorber force-free roots are opposite nonzero
+speeds $\pm(\sqrt{s}-s)/(1+\sqrt{s})$ for $0<s<1$.
+At these roots the transformed net radiation flux is
+generally nonzero. The flux-free frame of the stress tensor
+is the lab frame, but it does not force the ideal absorber
+to have zero normal force. The comparison concerns imposed
+constant speed; a body that absorbs energy can also change
+its mass and trajectory.
+\heading{05 \quad Arbitrary finite scans}
+Between any two neighboring sampled velocities, all
+the sampled kernels are fixed-sign quadratics in $\mu$.
+Two distinct distributions in that interval with identical
+first two moments give identical measured forces and tensors.
+An extra separating probe may resolve a chosen pair but
+cannot universally reconstruct arbitrary measures with a
+finite number of samples. If the support is a calibrated
+finite grid, an invertible response matrix gives a restricted
+reconstruction; a four-node rational control has nonzero
+determinant.
+\heading{References and audit}
+{\small R97 frozen plan \texttt{89c7d01}; P049 and P016.
+SIRA \texttt{c3aba9c3} N13 and physical-sector-separation;
+MATTER \texttt{bd4b4f2} PSS, STO \texttt{27f8d868} E6c/T1.
+R97 scan, noise, frame and finite evidence. Exact and
+high-precision controls. No empirical radiation record.}
+\finalpage
+\end{document}

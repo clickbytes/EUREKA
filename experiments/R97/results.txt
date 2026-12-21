@@ -1,0 +1,17 @@
+PASS arbitrary finite-probe null example; added contrast 1/1024; restricted known-node determinant 14975/41472
+s= 0.333333333333 beta_plus= 0.15470053837925152902 beta_mirror= -0.15470053837925152902 K residuals= -3.8893845e-62 3.8893845e-62 Tprime0z/E= -0.21132486540518711775 0.21132486540518711775
+s= 0.5 beta_plus= 0.1213203435596425732 beta_mirror= -0.1213203435596425732 K residuals= 3.8893845e-62 -3.8893845e-62 Tprime0z/E= -0.18469903125906463937 0.18469903125906463937
+s=0 and s=1 endpoint root beta=0; symmetric two-beam law K=-2 beta
+single beam at mu=+1/-1 has zero only at beta=+1/-1 boundary
+PASS unique force-free roots, mirrored contrast, transformed stress flux and boundary controls
+two-atom center= 0.0 h= 0.2 Fbar= 0.333333333333333333 abs identity residual= 6.6819118e-51
+two-atom center= 0.4 h= 0.2 Fbar= 0.416666666666666667 abs identity residual= 3.9423279e-50
+two-atom center= 0.5 h= 0.1 Fbar= 0.666666666666666667 abs identity residual= 8.0182941e-50
+uniform exact triangular CDF: Fbar=F; atom-centered CDF enclosure = 0.333333333333 1.0 true= 1.0
+noise coefficient test: observed= 0.01 bound= 0.01
+density-bound balance h= 0.0584803547643 width bound= 0.175441064293
+PASS derivative kernel, triangular smoothing, atom and uniform controls
+PASS Lorentz stress transform, aberration energy, and signed absorber kernel
+PASS atomic K'' jumps recover weights; K(0)=1/6 for R96 witness
+PASS uniform exact K/K'/K'' and beam endpoint controls
+50-digit uniform angular integral residual = 0.0 K(.37)= -0.38688433333333333333

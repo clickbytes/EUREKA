@@ -1,0 +1,12 @@
+PASS warm composition pressure-null potential, calibrated finite loop and hidden between-sample perturbation
+PASS warm Gibbs–Duhem/Euler identities and Tolman–Klein hydrostatic recovery
+PASS anisotropic lapse inversion and regular-center conservative bound
+50-digit anisotropic log lapse, bound, residual = 0.96333333333333333333 0.96333333333333333333 0.0
+PASS positive-T lapse/temperature ratio control and isotropic zero
+PASS exact pressure null, entropy/energy/chemical-potential/cV transformations
+PASS two positive caloric models: common P=n^2, s_A/n=aT, s_B/n=(a+b)T, cV shifts positive
+PASS hidden cubic-root perturbation preserves C,C',C'' at T=0,1,2 and changes between
+60-digit minimum sampled s/n and cV/n on T in (0,2]: 0.000199999051467320812 0.000199998114349403914
+analytic perturbation bounds: |delta s|/n<=192 eta T, |delta cV|/n<=2208 eta T; a=0.1>2208 eta
+50-digit pressure integral= 0.7 linear exact= 0.7 absolute residual= 0.0
+PASS positive finite-domain controls and pressure-integral reconstruction

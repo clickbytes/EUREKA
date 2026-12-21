@@ -1,0 +1,82 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P047 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Cold pressure and missing rest energy}
+\textbf{Abstract.} A cold pressure curve fixes the energy density only up to
+a per-particle constant. Under cold hydrostatic equilibrium, two distinct
+density and lapse readings can identify that constant; pressure alone cannot.
+For a declared polytropic family, causal and energy conditions bound it, and
+a local TOV inverse can recover it only when geometry and pressure gradient
+are independently known. With variable composition the null becomes an
+arbitrary function. These are conditional thermodynamic and equilibrium
+results, not a measured equation of state or stellar inference.
+\heading{01 \quad Pressure ambiguity}
+For a homogeneous cold system of fixed particle count,
+vary $E=\epsilon(n)V$, $n=N_{\rm part}/V$.
+The reversible pressure is $P=n\epsilon'-\epsilon$.
+Integration determines $\epsilon/n$ up to an additive
+per-particle constant $C$. This changes the energy density,
+chemical potential and stress trace even when the pressure
+curve is fully measured. P001's free-motion energy-origin
+ambiguity has a related derivative structure, with different
+physical system boundaries.
+\heading{02 \quad Calibrated equilibrium lapse}
+In a static cold perfect fluid with positive enthalpy,
+$dP=n\,d\mu_{\rm ch}$, $\epsilon+P=n\mu_{\rm ch}$.
+Hydrostatic conservation implies $N\mu_{\rm ch}=$ constant,
+the Klein relation used in STO E9b. Write
+$\mu_{\rm ch}=C+q(n)$ with $q$ known from the pressure curve.
+Two calibrated lapse/density readings identify $C$ when their
+lapse ratio differs from one. Equal-density or constant-pressure
+controls give no identification. The inverse error grows as
+the ratio approaches one; an independent chemical potential
+at one state fixes the constant directly.
+\heading{03 \quad Admissibility and sound}
+For $P=Kn^\Gamma$, $\Gamma>1$, the energy is
+$Cn+P/(\Gamma-1)$. DEC and causal sound speed give two lower
+bounds on $C$. For $1<\Gamma<2$ the stronger bound is at the
+lowest available density; for $\Gamma>2$ it is the causal
+bound at the highest. The $\Gamma=2$ case requires $C\ge0$.
+A calibrated sound speed at one finite positive density
+determines $C$ within this known family. Physical source
+stability and stellar solutions require additional constraints.
+\newpage
+\banner{GEOMETRIC AND COMPOSITION DATA}
+\heading{04 \quad Independent TOV calibration}
+In a static isotropic spherical geometry with $G=c=1$,
+use the TOV equation to invert the local energy density from
+$r,m,P,P'$ if $r>2m>0$ and the active coefficient is nonzero.
+A calibrated density $n$ then determines $C$ for the
+known pressure law. This requires an independent mass/geometry
+record. The pressure derivative alone omits that information.
+Near the horizon the forward gradient can diverge, and
+compactness uncertainty is important despite the small
+pressure-gradient coefficient in the algebraic inversion.
+SIRA R74's matter lapse route and its mass route have
+distinct data requirements.
+\heading{05 \quad Composition null direction}
+For two species with $n=n_1+n_2$ and $x=n_1/n$,
+pressure along each fixed-composition ray determines
+$\epsilon/n$ up to an arbitrary function $C(x)$.
+The homogeneous density term $nC(x)$ is invisible to
+pressure and changes chemical-potential difference by $C'(x)$.
+Two energy models $Kn^2+n[m+\lambda(x-x_j)^2]$ with
+$x_j=1/4,3/4$ share the entire pressure curve yet give
+distinct favored compositions when interconversion at fixed
+total number is allowed. With separately conserved species,
+composition is a preparation input. Chemical-potential
+differences over composition and one absolute energy
+calibration recover the null function within the stated class.
+\heading{References and audit}
+{\small R94 plan frozen at \texttt{911bad0}. STO E9b/E10:
+\texttt{27f8d868ed16}; SIRA R74: \texttt{c3aba9c3d567};
+MATTER thermodynamic sector notes: \texttt{bd4b4f2ed3e8};
+mass-confusion C-0003: \texttt{81f9c6d0a154}.
+P001 energy-origin comparison and P016 information-fibre context.
+The Klein relation is cited by STO E9b (Klein 1949, DOI
+10.1103/RevModPhys.21.531). Exact local controls are in R94; no measured
+EOS, material realization or full stellar solution is asserted.}
+\finalpage
+\end{document}

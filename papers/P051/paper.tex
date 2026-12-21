@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P051 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Spectral correlation, selective force and recoil}
+\heading{01 \quad Direction and frequency}
+Extend P050 with lab energy probability measure $w(\mu,\nu)$.
+The detector rest frequency is $\nu'=\gamma(1-\beta\mu)\nu$.
+For declared absorption fraction $a(\nu')$ the signed force,
+energy flux and photon-count flux have distinct integrands.
+Energy and momentum are related by $h\nu$ and $h\nu/c$;
+a count measurement is not equivalent to an energy moment.
+The grey absorber limit reduces to P050.
+\heading{02 \quad Equal marginals, unequal response}
+Prepare two opposing beams of energy $E/2$ each at
+frequencies $\nu_0$ and $2\nu_0$, and swap their frequency
+assignments between directions. The full stress tensor,
+angular and spectral energy marginals, photon count and
+grey force are identical. A threshold above $\nu_0$ and
+below $2\nu_0$ absorbs only one beam. At rest the two
+signed forces are $+E/2$ and $-E/2$.
+The missing datum is the directional-spectral correlation.
+\heading{03 \quad Joint measurement rank}
+For a full finite $n\times m$ nonnegative energy array
+with fixed marginals, all zero-row/column perturbations
+have dimension $(n-1)(m-1)$. Their basis consists of
+elementary checkerboards. A linear measurement is constant
+on the marginal fibres iff its response matrix is a sum
+of row and column terms. A product of distinct directional
+and spectral sensitivities violates this condition.
+In a two-by-two equal-marginal setup, a single resolved
+joint energy fraction determines the selective contrast.
+\newpage
+\banner{DOPPLER AND ENERGY TRANSFER}
+\heading{04 \quad Selective scan}
+For collinear beams and rapidity $\eta$, the frequencies
+transform by $e^{\mp\eta}$.
+Sign-resolved threshold measurements recover the upper
+spectral tails $U_\pm$ at thresholds $\nu_c e^{\pm\eta}$,
+after dividing by the known energy Doppler factors squared.
+A finite scan only covers a bounded frequency window.
+A combined signed scan can leave distinct joint spectra:
+a compact smooth perturbation of one tail and a compensating
+weighted perturbation of the other cancels the entire
+scan while preserving total beam energies. Positive baseline
+spectra admit small such perturbations. Independent directional
+or unsigned energy readouts can separate them in this collinear model.
+\heading{05 \quad Recoil and energy accounting}
+An initially resting mass $M$ absorbs a photon of energy $e$.
+Its final rest energy is
+$\sqrt{(Mc^2)^2+2Mc^2e}$. The excess total energy is recoil
+kinetic energy, starting at $e^2/(2Mc^2)$.
+For a completely isolated process with several incoming photons,
+the final invariant energy follows from total four-momentum,
+independent of how that momentum is partitioned. A reset
+between absorption events changes the system boundary and
+requires export of momentum and energy. Fixed-mass per-event
+recoil is strictly convex in photon energy, so separate reset
+histories with the same incident energy can give different
+recoil sums. The closed final system path and the reset protocol
+therefore require distinct accounting.
+\heading{References and audit}
+{\small R98 frozen plan \texttt{dd79b29}; P050, P049, R01/P001
+and P033. MATTER \texttt{bd4b4f2} PSS, SIRA \texttt{c3aba9c3}
+N13, STO \texttt{27f8d868} E3/E6c. Exact and numerical
+R98 checks. Prescribed absorber law and exact isolated
+kinematic recoil; no empirical detector claim.}
+\finalpage
+\end{document}

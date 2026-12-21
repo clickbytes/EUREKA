@@ -1,0 +1,36 @@
+\titleline{Spectral and directional responses}
+$\nu$ cycles/s, photon energy $h\nu$; $E$ in J/m$^3$.
+\heading{F01 \quad Selective absorber}
+$\nu'=\gamma(1-\beta\mu)\nu$, $0\le a(\nu')\le1$:
+\[
+ \boxed{F=E\gamma^2\int a(\nu')(\mu-\beta)|\mu-\beta|\,dw}.
+\]
+Normal force per area, ideal absorption at fixed detector speed.
+\heading{F02 \quad Marginal collision}
+Equal opposing beams of lab energy $E/2$ at $\nu_0,2\nu_0$,
+swapped by direction; threshold between lines:
+\[
+ \boxed{F_A=+E/2,\quad F_B=-E/2}.
+\]
+Full stress tensor, angular/spectral marginals and count identical.
+\heading{F03 \quad Joint rank}
+For a full $n\times m$ array with fixed positive marginals,
+\[
+ \dim\ker(\text{marginals})=(n-1)(m-1).
+\]
+Invariance of response on every fibre iff $R_{ij}=r_i+c_j$.
+\heading{F04 \quad Doppler scan}
+For rapidity $\eta=\operatorname{atanh}\beta$, collinear beams:
+\[
+ \boxed{F=e^{-2\eta}U_+(\nu_c e^\eta)-
+ e^{2\eta}U_-(\nu_c e^{-\eta})}.
+\]
+Combined scan is nonunique in general; resolved signs identify
+each upper tail over the scanned thresholds.
+\heading{F05 \quad Isolated recoil}
+\[
+ \boxed{M'c^2=\sqrt{(Mc^2)^2+2Mc^2 e}},\quad
+ K=Mc^2+e-M'c^2.
+\]
+Fixed-mass reset per-event $K(e)$ is strictly convex; isolated
+multiple absorption final mass follows from total four-momentum.

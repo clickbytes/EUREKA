@@ -1,0 +1,50 @@
+\footnotesize
+\titleline{Cold pressure, lapse and composition}
+\textbf{Definitions.} $n$ density, $\epsilon$ energy density, $P$ pressure,
+$\mu_{ch}=d\epsilon/dn$, $N$ static lapse; cold one-species fluid unless noted.
+\heading{F01 \quad Pressure null}
+\[
+ \boxed{P=n\epsilon'-\epsilon,\qquad
+ \epsilon=n\left[C+\int_{n_*}^{n}\frac{P(s)}{s^2}\,ds\right]}
+\]
+Pressure fixes the density dependence, not the per-particle constant $C$.
+\heading{F02 \quad Klein lapse inverse}
+\[
+ \boxed{\begin{gathered}
+ N\mu_{ch}=\mathrm{constant},\qquad \mu_{ch}=C+q(n),\\
+ C=\frac{\lambda q(n_2)-q(n_1)}{1-\lambda},\qquad
+ \lambda=N_2/N_1\ne1
+ \end{gathered}}
+\]
+Requires cold hydrostatic equilibrium and calibrated density/lapse readings.
+Equal-lapse controls do not identify $C$.
+\heading{F03 \quad Polytrope admissibility}
+For $P=Kn^\Gamma$, $K>0$, $\Gamma>1$, $n\in[n_-,n_+]$:
+\[
+ \boxed{\epsilon=Cn+\frac{P}{\Gamma-1},\quad
+ C\ge\begin{cases}
+ K n_-^{\Gamma-1}(\Gamma-2)/(\Gamma-1),&1<\Gamma<2,\\
+ 0,&\Gamma=2,\\
+ \Gamma K n_+^{\Gamma-1}(\Gamma-2)/(\Gamma-1),&\Gamma>2.
+ \end{cases}}
+\]
+This is the joint DEC and $0\le dP/d\epsilon\le1$ bound on the stated
+finite density interval.
+\heading{F04 \quad Local TOV calibration}
+In $G=c=1$, $r>2m$, $A=m+4\pi r^3P\ne0$:
+\[
+ \boxed{\begin{gathered}
+ \epsilon=-P'\frac{r(r-2m)}{m+4\pi r^3P}-P,\\
+ C=\frac{\epsilon-P/(\Gamma-1)}n
+ \end{gathered}}
+\]
+Requires independent local $m,r,P'$ and density calibration; it does not
+infer enclosed mass from pressure and density alone.
+\heading{F05 \quad Composition null}
+For fixed composition $x=n_1/(n_1+n_2)$:
+\[
+ \boxed{\epsilon(n,x)=n\left[C(x)+\int_{n_*}^{n}
+ \frac{P(s,x)}{s^2}\,ds\right]}
+\]
+Arbitrary $C(x)$ leaves pressure invariant. Calibrating one absolute energy
+per composition is needed to remove this null family.

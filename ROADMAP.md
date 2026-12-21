@@ -71,3 +71,8 @@ R90 produced [P043 · Transition phase and operational clock records](papers/P04
 R91 produced [P044 · Moving-carrier phase and coherence](papers/P044/paper.pdf), connecting P024/P026 with native time-matters finite-gap phase.
 R92 produced [P045 · Exact common rates and finite integrability](papers/P045/paper.pdf), connecting P044 with P001/P024 and D1-078.
 R93 produced [P046 · Dispersion reconstruction from phase rates](papers/P046/paper.pdf), connecting P045 with P016 and SEED norm controls.
+R94 produced [P047 · Cold pressure and missing rest energy](papers/P047/paper.pdf), connecting STO E9b and SIRA/MATTER inverse context.
+R95 produced [P048 · Warm pressure, caloric information and lapse](papers/P048/paper.pdf), connecting cold inversion to warm composition and anisotropy.
+R96 produced [P049 · Directional radiation moments and absorber force](papers/P049/paper.pdf), extending SIRA N13 and MATTER PSS.
+R97 produced [P050 · Moving absorbers and directional recovery](papers/P050/paper.pdf), connecting radiation moments with Lorentz detector-frame observables.
+R98 produced [P051 · Spectral correlation, selective force and recoil](papers/P051/paper.pdf), connecting MATTER's spectral reduction test to R01 energy-momentum accounting.

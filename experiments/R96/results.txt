@@ -1,0 +1,18 @@
+PASS N13 convex/concave hull tangency and linear minimax equioscillation
+PASS sharp zero-flux fixed-second-moment two-atom family and mirror
+PASS endpoints, global maximum and rational control m,s,h = 0 1/2 1/6
+50-digit max h at s=sqrt(2)-1 = 0.1715728752538099023966226 N13 error= 0.1715728752538099023966226
+PASS exact piecewise split inequalities and sharp h endpoint formula
+PASS at-most-three-atom reconstructions for dense rational feasible (m,s) grid
+zero-flux (m,s)=(0,1/2): h interval [-1/6,1/6]
+nonzero (m,s)=(1/2,1/2): h interval [3/10,1/2]
+s= 0.33333333 h_max= 0.166666666666666667 force extrema/E= -0.166666666666666667 0.166666666666666667 force difference/E= 0.333333333333333333
+s= 0.5 h_max= 0.166666666666666667 force extrema/E= -0.166666666666666667 0.166666666666666667 force difference/E= 0.333333333333333333
+global T02 worst |h|= 0.171572875253809902 at s= 0.414213562373095049 N13 m1-only minimax= 0.171572875253809902
+PASS sharp moment envelope, extremal two-atom laws, axial full-tensor lift and boost equality
+PASS m0,m1,m2,m3 collision with h ±1/135; exact cubic error bound sqrt(3)/54; hemisphere identity
+RUN experiments/R96/sharp_check.py
+RUN experiments/R96/feasibility_check.py
+RUN experiments/R96/tensor_check.py
+RUN experiments/R96/higher_check.py
+PASS R96 T01-T05 evidence checks

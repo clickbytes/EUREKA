@@ -1,0 +1,59 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P049 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Directional radiation moments and absorber force}
+\heading{Question and scope}
+For a normalized nonnegative angular measure $w(\mu)$ on $[-1,1]$, define
+$m_j=\int\mu^jdw$ and $h=\int\mu|\mu|dw$. Under the declared ideal
+two-sided absorption law, incident energy density $E>0$ gives force per
+area $Eh$. The results concern this detector and its boundary condition;
+they do not infer a universal force from a scalar pressure.
+\heading{Sharp moment information}
+At fixed mean $m=m_1$, the attainable $h$ interval is the lower convex
+and upper concave envelope of $x|x|$. Set $t=1-\sqrt2$,
+$c_*=2(\sqrt2-1)$ and $e_*=3-2\sqrt2$. The upper envelope is $-m^2$
+for $m\le t$ and $c_*m+e_*$ for $m\ge t$; the lower is its reflected
+negative. The exact minimax error from $m_1$ alone is $e_*$, attained
+already at $m=0$. SIRA N13's rounded value is slightly conservative.
+With zero flux and known $s=m_2$, a sharper conditional interval is
+$[-s(1-s)/(1+s),s(1-s)/(1+s)]$. Two atoms at $+1,-s$ with weights
+$s/(1+s),1/(1+s)$ attain the upper end; reflection attains the lower.
+The global maximum over $s$ is again $e_*$ at $s=\sqrt2-1$.
+For general $(m,s)$, feasibility is $m^2\le s\le1$. Splitting the
+second moment between the positive and negative hemispheres gives sharp
+directional bounds attained with at most three atoms; the R96 evidence
+records the piecewise split and boundary controls.
+\heading{Same stress tensor, different boundary force}
+Lift each direction-cosine atom with uniform azimuth. The axial radiation
+tensor has $T^{00}=E$, $T^{0z}=Em_1$, $T^{zz}=Em_2$, and
+$T^{xx}=T^{yy}=E(1-m_2)/2$. At $m_1=0$ the two T02 extremizers and
+mirrors have the same complete local tensor but opposite absorber forces.
+At both $s=1/3$ and $s=1/2$, the force separation is $E/3$. The $s=1/3$
+second-moment tensor is isotropic although its hemisphere distribution is
+not. This is compatible with the trace-free Maxwell tensor: the force
+uses the detector's side-sensitive momentum transfer, not only local
+second moments.
+\newpage
+\banner{SENSORS AND LIMITS}
+\heading{Additional odd moments and direct readout}
+At directions $\pm1/3,\pm2/3,\pm1$, a positive six-atom pair has the same
+$m_0,m_1,m_2,m_3$ but different $h$. Thus those four moments do not
+generally identify the force. A certified cubic estimate is
+$\hat h=m_1/3+2m_3/3$, with uniform error $\sqrt3/54$; this is a
+certificate for that estimator, not a higher-moment minimax claim.
+Direct hemisphere second-moment readings
+$P_+=E\int_{\mu>0}\mu^2dw$ and
+$P_-=E\int_{\mu<0}\mu^2dw$ give $P_+-P_-=Eh$ exactly under the ideal
+absorber model. Bounded reading errors add by the triangle inequality.
+\heading{References and audit}
+Frozen plan R96 at commit \texttt{1cd5c4c}; evidence
+\texttt{experiments/R96/sharp.md}, \texttt{feasibility.md},
+\texttt{tensor.md}, and \texttt{higher.md}. SIRA N13 read at pin
+\texttt{c3aba9c3d5674c2bb3574b4199a6ba1ce8501b3f}; its upstream check
+was not run. STO trace and MATTER pressure caveats are contextual pinned
+inputs. All local rational controls pass. No empirical detector claim,
+emission law, or unrestricted sensor minimality is asserted.
+\finalpage
+\end{document}

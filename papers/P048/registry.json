@@ -1,0 +1,75 @@
+{
+  "paper": "P048",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Warm differentiable Helmholtz free density, fixed-T compression",
+    "A02": "Static equilibrium with thermodynamic sensors",
+    "A03": "Static spherical anisotropic conservation with positive enthalpy",
+    "A04": "Warm composition ray and calibrated residual derivatives"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Warm pressure null",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P047/F01"
+      ],
+      "expression": "F=n[C(T)+integral P(n,T)/n² dn]",
+      "domain": "fixed T n>0",
+      "check": "R95"
+    },
+    {
+      "id": "F02",
+      "model": "Caloric response",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "F01"
+      ],
+      "expression": "delta s=-n C_prime; delta cV=-nT C_doubleprime",
+      "domain": "differentiable warm EOS",
+      "check": "R95"
+    },
+    {
+      "id": "F03",
+      "model": "Warm equilibrium",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "P047/F02"
+      ],
+      "expression": "TN constant and mu_ch N constant imply hydrostatic lapse",
+      "domain": "static perfect fluid, positive enthalpy",
+      "check": "R95"
+    },
+    {
+      "id": "F04",
+      "model": "Anisotropic lapse",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "F03"
+      ],
+      "expression": "(ln N)_prime=-p_r_prime/w+2Delta/(r w)",
+      "domain": "static spherical conservation, positive enthalpy",
+      "check": "R95"
+    },
+    {
+      "id": "F05",
+      "model": "Composition loop",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "F01",
+        "P047/F05",
+        "P045/F05"
+      ],
+      "expression": "A=C_T; B=C_x; loop(A dT+B dx)=0",
+      "domain": "compatible smooth potential on simply connected domain",
+      "check": "R95"
+    }
+  ]
+}

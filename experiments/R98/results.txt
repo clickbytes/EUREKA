@@ -1,0 +1,7 @@
+beta -0.5 positive Doppler 1.73205080756888 negative Doppler 0.577350269189626
+beta 0.0 positive Doppler 1.0 negative Doppler 1.0
+beta 0.5 positive Doppler 0.577350269189626 negative Doppler 1.73205080756888
+PASS joint marginal null, cross-difference response and combined Doppler-scan null
+PASS invariant mass and expansion; reset convexity; isolated total four-momentum invariance
+50-digit recoil one, two collinear, fixed-mass reset pair 0.045548849896677730861 0.16784043380076791487 0.091097699793355461721
+PASS boosted spectral energy/count/force kernel and same-marginal selective force collision

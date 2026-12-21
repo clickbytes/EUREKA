@@ -380,6 +380,71 @@ graph TD
     P046_A01 --> P046_F05
     P046_F01 --> P046_F05
     P045_F05 --> P046_F05
+    P047_A01 --> P047_F01
+    P001_F01 --> P047_F01
+    P047_A01 --> P047_F02
+    P047_A02 --> P047_F02
+    P047_F01 --> P047_F02
+    P047_A03 --> P047_F03
+    P047_F01 --> P047_F03
+    P047_A04 --> P047_F04
+    P047_F03 --> P047_F04
+    P027_F01 --> P047_F04
+    P047_A05 --> P047_F05
+    P047_F01 --> P047_F05
+    P016_F01 --> P047_F05
+    P048_A01 --> P048_F01
+    P047_F01 --> P048_F01
+    P048_A01 --> P048_F02
+    P048_F01 --> P048_F02
+    P048_A02 --> P048_F03
+    P047_F02 --> P048_F03
+    P048_A03 --> P048_F04
+    P048_F03 --> P048_F04
+    P048_A04 --> P048_F05
+    P048_F01 --> P048_F05
+    P047_F05 --> P048_F05
+    P045_F05 --> P048_F05
+    P049_A01 --> P049_F01
+    P049_A02 --> P049_F01
+    P049_A01 --> P049_F02
+    P049_A02 --> P049_F02
+    P049_F01 --> P049_F02
+    P049_A01 --> P049_F03
+    P049_F02 --> P049_F03
+    P049_A01 --> P049_F04
+    P049_A02 --> P049_F04
+    P049_A03 --> P049_F04
+    P049_F02 --> P049_F04
+    P049_A01 --> P049_F05
+    P049_A02 --> P049_F05
+    P049_F01 --> P049_F05
+    P049_F02 --> P049_F05
+    P049_F03 --> P049_F05
+    P049_F04 --> P049_F05
+    P050_A01 --> P050_F01
+    P049_F04 --> P050_F01
+    P050_A01 --> P050_F02
+    P050_F01 --> P050_F02
+    P050_A02 --> P050_F03
+    P050_F02 --> P050_F03
+    P050_A03 --> P050_F04
+    P050_F01 --> P050_F04
+    P049_F04 --> P050_F04
+    P050_A04 --> P050_F05
+    P050_F01 --> P050_F05
+    P016_F01 --> P050_F05
+    P051_A01 --> P051_F01
+    P050_F01 --> P051_F01
+    P051_A02 --> P051_F02
+    P051_F01 --> P051_F02
+    P049_F04 --> P051_F02
+    P051_A03 --> P051_F03
+    P051_F02 --> P051_F03
+    P051_A04 --> P051_F04
+    P051_F01 --> P051_F04
+    P051_A05 --> P051_F05
+    P001_F01 --> P051_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -874,3 +939,80 @@ graph TD
 | F03 | Unknown share | CONDITIONAL | R_doubleprime(0)=-(1-b)/f_doubleprime(0) | calibrated origin curvature for b inverse | R93 |
 | F04 | Mixture | CONDITIONAL | g_lambda=(1-lambda)g_root+lambda g_logcosh; endpoint lambda(1-ln2) | lambda in [0,1]; strict interior; norm residual positive for lambda>0 | R93 |
 | F05 | Finite secant check | DERIVED | z1<=-(g2-g1)/(beta2-beta1)<=z2 | monotone z, exact speed calibration | R93 |
+
+## [P047](../papers/P047/paper.pdf) · revision 1
+
+- **A01** Cold one-species reversible fluid at fixed composition and particle number; n>0
+- **A02** Static hydrostatic perfect-fluid equilibrium, positive enthalpy, calibrated lapse and density
+- **A03** Polytropic P=K n^Gamma on a finite positive density interval; DEC and causal stable sound speed
+- **A04** Static isotropic TOV model in G=c=1 and independent local geometry/pressure-gradient inputs
+- **A05** Cold two-species mixture with fixed-composition volume variation; composition x is a state input
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Cold pressure-energy reconstruction | DERIVED | P=n epsilon_prime-epsilon; epsilon/n=C+integral(P/n^2)dn | n>0, fixed composition, cold reversible fluid | R94 |
+| F02 | Klein lapse recovery of pressure null constant | CONDITIONAL | N mu_ch=constant; C=(lambda q2-q1)/(1-lambda) | lambda=N2/N1 != 1, positive mu_ch, calibrated density and lapse ratio | R94 |
+| F03 | Polytrope DEC and causal sound bound | DERIVED | C lower bound: DEC endpoint for Gamma<2; C>=0 at Gamma=2; causal endpoint for Gamma>2 | K>0, Gamma>1, n in [n_min,n_max] with n_min>0 | R94 |
+| F04 | Local TOV energy-density inversion | CONDITIONAL | epsilon=-P' r(r-2m)/(m+4 pi r^3 P)-P | r>2m, active coefficient nonzero; calibrated local m,r,P' | R94 |
+| F05 | Composition-dependent pressure null family | CONDITIONAL | epsilon(n,x)=n[C(x)+integral(P(s,x)/s^2)ds] | n>0, differentiable composition domain; fixed-composition volume variation | R94 |
+
+## [P048](../papers/P048/paper.pdf) · revision 1
+
+- **A01** Warm differentiable Helmholtz free density, fixed-T compression
+- **A02** Static equilibrium with thermodynamic sensors
+- **A03** Static spherical anisotropic conservation with positive enthalpy
+- **A04** Warm composition ray and calibrated residual derivatives
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Warm pressure null | DERIVED | F=n[C(T)+integral P(n,T)/n² dn] | fixed T n>0 | R95 |
+| F02 | Caloric response | DERIVED | delta s=-n C_prime; delta cV=-nT C_doubleprime | differentiable warm EOS | R95 |
+| F03 | Warm equilibrium | DERIVED | TN constant and mu_ch N constant imply hydrostatic lapse | static perfect fluid, positive enthalpy | R95 |
+| F04 | Anisotropic lapse | DERIVED | (ln N)_prime=-p_r_prime/w+2Delta/(r w) | static spherical conservation, positive enthalpy | R95 |
+| F05 | Composition loop | DERIVED | A=C_T; B=C_x; loop(A dT+B dx)=0 | compatible smooth potential on simply connected domain | R95 |
+
+## [P049](../papers/P049/paper.pdf) · revision 1
+
+- **A01** Normalized nonnegative direction-cosine probability measure on [-1,1] with known incident energy density E>0
+- **A02** Ideal stationary two-sided absorber with perfect absorption, no re-emission, and signed incident momentum transfer
+- **A03** Axially symmetric massless radiation lift with uniform azimuth and Minkowski signature (-,+,+,+)
+- **A04** Finite moment sensors are exact unless explicit bounded errors are stated
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | First-moment force envelope | DERIVED | h=E_w[mu&#124;mu&#124;]; h in [L(m),U(m)], U(m)=-m^2 for m<=1-sqrt(2), else c_*m+e_*, L(m)=-U(-m) | m=E_w[mu] in [-1,1], c_*=2(sqrt(2)-1), e_*=3-2sqrt(2) | R96 |
+| F02 | Zero-flux second-moment envelope | DERIVED | m_1=0, m_2=s implies -s(1-s)/(1+s)<=h<=s(1-s)/(1+s) | 0<=s=E_w[mu^2]<=1; endpoints attained by two atoms and mirrors | R96 |
+| F03 | Feasible first-second-directional moment interval | DERIVED | m^2<=s<=1; a_-=(&#124;m&#124;+s)^2/(1+2&#124;m&#124;+s), a_+ as split feasibility upper endpoint, h=sgn(m)(2a-s) | -1<=m<=1; m=0 uses signed positive-side split; at most three atoms attain endpoints | R96 |
+| F04 | Full-tensor force degeneracy | COUNTEREXAMPLE | T/E=diag(1,(1-s)/2,(1-s)/2,s), T^{0z}=0, while absorber force/E=h can be +/-s(1-s)/(1+s) | axial 3D massless radiation with uniform azimuth and the declared stationary absorber boundary | R96 |
+| F05 | Higher-moment collision and sensor | CONDITIONAL | h_hat=m_1/3+2m_3/3 with error<=sqrt(3)/54; P_+-P_-=E h exactly | normalized nonnegative angular measure; stated direct hemisphere sensor assumes ideal absorption | R96 |
+
+## [P050](../papers/P050/paper.pdf) · revision 1
+
+- **A01** Classical nonnegative radiation measure, ideal two-sided absorber, known normal Lorentz boost
+- **A02** Calibrated continuous or finite velocity scan and normalized force error
+- **A03** R96 zero-flux extremal direction distributions
+- **A04** Finite probe set or restricted calibrated angular grid
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Moving force | DERIVED | F_rest=E gamma² K(beta); K=integral (mu-beta)&#124;mu-beta&#124; dw | ideal instantaneous detector rest frame | R97 |
+| F02 | Scan inverse | DERIVED | K_prime=-2 E_w&#124;mu-beta&#124;; K_doubleprime=2(1-2CDF); K_tripleprime=-4w | distributional derivative; endpoint limits | R97 |
+| F03 | Noisy scan | DERIVED | second difference triangular CDF average; error<=4eps/h² | calibrated stencil positions | R97 |
+| F04 | Force-free frame | COUNTEREXAMPLE | beta_star=±(sqrt(s)-s)/(1+sqrt(s)) | 0<s<1, identical full lab tensor | R97 |
+| F05 | Finite probe null | COUNTEREXAMPLE | kernels quadratic between probe speeds; equal m0,m1,m2 records collide | arbitrary finite sample set, unrestricted angular measure | R97 |
+
+## [P051](../papers/P051/paper.pdf) · revision 1
+
+- **A01** Classical lab spectral-directional energy measure, ideal frequency-dependent absorption
+- **A02** Equal opposing beams with calibrated distinct frequencies
+- **A03** Finite joint grid with fixed marginals and positive baseline
+- **A04** Collinear beams and ideal threshold rapidity scan
+- **A05** Special relativistic isolated absorption conserving four-momentum
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Selective moving force | DERIVED | F=E gamma² integral a(nu_prime)(mu-beta)&#124;mu-beta&#124; dw | ideal absorption; calibrated nu_prime | R98 |
+| F02 | Joint marginal collision | COUNTEREXAMPLE | F_A=E/2, F_B=-E/2 under selective threshold | same full tensor and spectral/count marginals | R98 |
+| F03 | Joint rank | DERIVED | marginal null dimension (n-1)(m-1); response invariant iff R_ij=r_i+c_j | full finite grid, positive marginals | R98 |
+| F04 | Doppler spectral scan | DERIVED | F=exp(-2eta) U_plus(nuc exp eta)-exp(2eta) U_minus(nuc exp(-eta)) | collinear threshold; combined scan nonunique | R98 |
+| F05 | Recoil | DERIVED | M_prime c²=sqrt((Mc²)²+2Mc² e); K=Mc²+e-M_prime c² | initial resting target; one fully absorbed photon | R98 |

@@ -1,0 +1,77 @@
+{
+  "paper": "P047",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Cold one-species reversible fluid at fixed composition and particle number; n>0",
+    "A02": "Static hydrostatic perfect-fluid equilibrium, positive enthalpy, calibrated lapse and density",
+    "A03": "Polytropic P=K n^Gamma on a finite positive density interval; DEC and causal stable sound speed",
+    "A04": "Static isotropic TOV model in G=c=1 and independent local geometry/pressure-gradient inputs",
+    "A05": "Cold two-species mixture with fixed-composition volume variation; composition x is a state input"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Cold pressure-energy reconstruction",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P001/F01"
+      ],
+      "expression": "P=n epsilon_prime-epsilon; epsilon/n=C+integral(P/n^2)dn",
+      "domain": "n>0, fixed composition, cold reversible fluid",
+      "check": "R94"
+    },
+    {
+      "id": "F02",
+      "model": "Klein lapse recovery of pressure null constant",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "F01"
+      ],
+      "expression": "N mu_ch=constant; C=(lambda q2-q1)/(1-lambda)",
+      "domain": "lambda=N2/N1 != 1, positive mu_ch, calibrated density and lapse ratio",
+      "check": "R94"
+    },
+    {
+      "id": "F03",
+      "model": "Polytrope DEC and causal sound bound",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "F01"
+      ],
+      "expression": "C lower bound: DEC endpoint for Gamma<2; C>=0 at Gamma=2; causal endpoint for Gamma>2",
+      "domain": "K>0, Gamma>1, n in [n_min,n_max] with n_min>0",
+      "check": "R94"
+    },
+    {
+      "id": "F04",
+      "model": "Local TOV energy-density inversion",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F03",
+        "P027/F01"
+      ],
+      "expression": "epsilon=-P' r(r-2m)/(m+4 pi r^3 P)-P",
+      "domain": "r>2m, active coefficient nonzero; calibrated local m,r,P'",
+      "check": "R94"
+    },
+    {
+      "id": "F05",
+      "model": "Composition-dependent pressure null family",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A05",
+        "F01",
+        "P016/F01"
+      ],
+      "expression": "epsilon(n,x)=n[C(x)+integral(P(s,x)/s^2)ds]",
+      "domain": "n>0, differentiable composition domain; fixed-composition volume variation",
+      "check": "R94"
+    }
+  ]
+}

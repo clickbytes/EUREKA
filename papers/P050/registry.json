@@ -1,0 +1,75 @@
+{
+  "paper": "P050",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Classical nonnegative radiation measure, ideal two-sided absorber, known normal Lorentz boost",
+    "A02": "Calibrated continuous or finite velocity scan and normalized force error",
+    "A03": "R96 zero-flux extremal direction distributions",
+    "A04": "Finite probe set or restricted calibrated angular grid"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Moving force",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P049/F04"
+      ],
+      "expression": "F_rest=E gamma² K(beta); K=integral (mu-beta)|mu-beta| dw",
+      "domain": "ideal instantaneous detector rest frame",
+      "check": "R97"
+    },
+    {
+      "id": "F02",
+      "model": "Scan inverse",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "F01"
+      ],
+      "expression": "K_prime=-2 E_w|mu-beta|; K_doubleprime=2(1-2CDF); K_tripleprime=-4w",
+      "domain": "distributional derivative; endpoint limits",
+      "check": "R97"
+    },
+    {
+      "id": "F03",
+      "model": "Noisy scan",
+      "status": "DERIVED",
+      "parents": [
+        "A02",
+        "F02"
+      ],
+      "expression": "second difference triangular CDF average; error<=4eps/h²",
+      "domain": "calibrated stencil positions",
+      "check": "R97"
+    },
+    {
+      "id": "F04",
+      "model": "Force-free frame",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A03",
+        "F01",
+        "P049/F04"
+      ],
+      "expression": "beta_star=±(sqrt(s)-s)/(1+sqrt(s))",
+      "domain": "0<s<1, identical full lab tensor",
+      "check": "R97"
+    },
+    {
+      "id": "F05",
+      "model": "Finite probe null",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A04",
+        "F01",
+        "P016/F01"
+      ],
+      "expression": "kernels quadratic between probe speeds; equal m0,m1,m2 records collide",
+      "domain": "arbitrary finite sample set, unrestricted angular measure",
+      "check": "R97"
+    }
+  ]
+}

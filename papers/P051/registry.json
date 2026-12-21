@@ -1,0 +1,75 @@
+{
+  "paper": "P051",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Classical lab spectral-directional energy measure, ideal frequency-dependent absorption",
+    "A02": "Equal opposing beams with calibrated distinct frequencies",
+    "A03": "Finite joint grid with fixed marginals and positive baseline",
+    "A04": "Collinear beams and ideal threshold rapidity scan",
+    "A05": "Special relativistic isolated absorption conserving four-momentum"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Selective moving force",
+      "status": "DERIVED",
+      "parents": [
+        "A01",
+        "P050/F01"
+      ],
+      "expression": "F=E gamma² integral a(nu_prime)(mu-beta)|mu-beta| dw",
+      "domain": "ideal absorption; calibrated nu_prime",
+      "check": "R98"
+    },
+    {
+      "id": "F02",
+      "model": "Joint marginal collision",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "A02",
+        "F01",
+        "P049/F04"
+      ],
+      "expression": "F_A=E/2, F_B=-E/2 under selective threshold",
+      "domain": "same full tensor and spectral/count marginals",
+      "check": "R98"
+    },
+    {
+      "id": "F03",
+      "model": "Joint rank",
+      "status": "DERIVED",
+      "parents": [
+        "A03",
+        "F02"
+      ],
+      "expression": "marginal null dimension (n-1)(m-1); response invariant iff R_ij=r_i+c_j",
+      "domain": "full finite grid, positive marginals",
+      "check": "R98"
+    },
+    {
+      "id": "F04",
+      "model": "Doppler spectral scan",
+      "status": "DERIVED",
+      "parents": [
+        "A04",
+        "F01"
+      ],
+      "expression": "F=exp(-2eta) U_plus(nuc exp eta)-exp(2eta) U_minus(nuc exp(-eta))",
+      "domain": "collinear threshold; combined scan nonunique",
+      "check": "R98"
+    },
+    {
+      "id": "F05",
+      "model": "Recoil",
+      "status": "DERIVED",
+      "parents": [
+        "A05",
+        "P001/F01"
+      ],
+      "expression": "M_prime c²=sqrt((Mc²)²+2Mc² e); K=Mc²+e-M_prime c²",
+      "domain": "initial resting target; one fully absorbed photon",
+      "check": "R98"
+    }
+  ]
+}
