@@ -1,0 +1,11 @@
+PASS papers/P064 3 pages, both exports match
+PASS papers/P065 3 pages, both exports match
+PASS papers/P066 3 pages, both exports match
+PASS papers/P067 3 pages, both exports match
+PASS papers/P068 2 pages, both exports match
+PASS papers/P069 4 pages, both exports match
+PASS papers/P070 3 pages, both exports match
+PASS papers/P071 3 pages, both exports match
+PASS papers/P072 3 pages, both exports match
+PASS papers/P073 3 pages, both exports match
+PASS papers/P074 3 pages, both exports match

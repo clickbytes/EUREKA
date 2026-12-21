@@ -1,0 +1,18 @@
+P057 direct permutations 13108/255 18052/323 2.952551750121355 2.996882394917153
+P066 common event, variable durations (Fraction(1, 14), Fraction(7, 1), Fraction(1, 1)) positive action gap 19/14
+P065 inclusive threshold and right limit PASS
+P070 matched initial inertia, P071 tangent norm PASS
+P072 shared noisy sample contradiction PASS
+P073 rotation grid 8192 max discretization allowance 0.0003834951969714103
+P068 interior contrast -2.356194490192345e-06 P069 worst radius 3
+R111 61b8302 P064 3 pages, five IDs, PNG+SVG PASS
+R112 61b8302 P065 3 pages, five IDs, PNG+SVG PASS
+R113 61b8302 P066 3 pages, five IDs, PNG+SVG PASS
+R114 d7436e6 P067 3 pages, five IDs, PNG+SVG PASS
+R115 d7436e6 P068 2 pages, five IDs, PNG+SVG PASS
+R116 d7436e6 P069 4 pages, five IDs, PNG+SVG PASS
+R117 61417d0 P070 3 pages, five IDs, PNG+SVG PASS
+R118 61417d0 P071 3 pages, five IDs, PNG+SVG PASS
+R119 61417d0 P072 3 pages, five IDs, PNG+SVG PASS
+R120 61417d0 P073 3 pages, five IDs, PNG+SVG PASS
+R121 05e58ac P074 3 pages, five IDs, PNG+SVG PASS

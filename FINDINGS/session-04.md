@@ -113,3 +113,17 @@ flowchart TD
 **First independent question.** Can two laws match the exact mean Lorentz factor above its feasible minimum, match both speed moments and still attain the two-fifths obstruction? The current common-budget construction does not force the two means to agree. Test that equality before treating the budget result as a theorem about an exact measurement.
 
 [Five ranked starts and five reserves](../docs/NEXT-FIVE.md). Scores express scheduling judgment. No novelty score was assigned beyond the zero placeholder.
+
+## 7. Verification and commits
+
+The scientific and scheduling snapshot was 9bdd8aa. Both integrated runs passed all 70 groups with [identical output](../experiments/R120/audit/integrated.txt). [The audit](../experiments/R120/audit/RUN-001.md) contains the baseline, independent controls, negative fixtures, pinned references and reproduction commands. All 11 new working papers have five formula records each. Each final sheet matches its PDF export in PNG and SVG. The [atlas](../atlas/README.md) contains the dependency graph.
+
+| Work | Local commits |
+|---|---|
+| Protocols, extensions and independent controls | 61b8302, d7436e6, 61417d0, 6b59bb8, 3b938ca, aa2fae7, 60ab9c8, 36a7e6b, 3c069c6, 10e3eb3, 0fb3148, 05e58ac |
+| Emission, spectrum and phase | 36ebcab, a1856e8, 1ed53b7, 0643b51, 5e00fa0, cfd43a1, 73d9f4a |
+| Clock, pressure and transfer | 4d20cfe, 8db7a7a, 4c588d3, 898b87f, 73fd987 |
+| Sharp moduli | fcd6dfe, bc5eb11 |
+| Editorial, scheduling and session index | 66f7ebd, 566a0df, 9bdd8aa, 1833262 |
+
+For the complete history, including later audit and handoff commits, use `git log --oneline a5e826b..HEAD` on this session's merged revision. Source laboratories remain at [their existing pins](../docs/pins.json).
