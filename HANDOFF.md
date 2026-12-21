@@ -1,6 +1,6 @@
 # Current checkpoint · 2026-12-21
 
-Start with [the analytical framework](docs/ANALYTICAL.md), [session 05](FINDINGS/session-05.md) and the final handoff below. A01–A12 take priority over reconstruction.
+Start with [session 06](FINDINGS/session-06.md), [the next five](docs/NEXT-FIVE.md) and the last section below.
 
 Historical work through R121 and P074 follows. Start with [the fourth session](FINDINGS/session-04.md), [its validation record](experiments/R120/audit/RUN-001.md) and [the next five questions](docs/NEXT-FIVE.md). Earlier session notes below are retained as history. The last section gives the current handoff.
 
@@ -399,3 +399,20 @@ flowchart LR
 ~~~
 
 Next action is to freeze A01 on P001/F08 and F09. Separate energy differences from the absolute normalization and classify which derivations share premises. Leave scientific acceptance to the author. Manual source mapping, calibration, novelty review and formal verification remain open. No upstream writes or live SEED-G synchronization.
+
+## Session 06 · 2026-12-21 · research/A01-analytical
+
+Baseline b74aa41. Python 3.12.16 and SymPy 1.14.0. [E-063–075](FINDINGS/EVIDENCE.md) list plan and result commits for R127–139 and P080–092. B06 plan 38b7ce0 and export dd03646. Campaign links c30cd57 and board 4acb25a. The [session report](FINDINGS/session-06.md) links individual logs, corrections and source boundaries. See [pins](docs/pins.json) for full SHAs. Initialized ASAP fb888a5, AVED d0c3abf and DFID 77cd3e7 at gitlinks. Eleven physics checkouts available. Optional research-boilerplate absent.
+
+~~~sh
+git status --short --branch
+git submodule status
+.venv/bin/python -u tools/check.py --analytical --pins
+PYTHONPATH=/tmp/a01-jsonschema .venv/bin/python experiments/B06/check.py
+.venv/bin/python tools/research.py board
+.venv/bin/python experiments/B02/check.py
+~~~
+
+All passed. [B06](experiments/B06/RUN-001.md) gives the temporary dependency install. The analytical switch excludes legacy simulation paths. Reviewed 36 rendered pages across 13 working papers with 65 equation records. For each paper run Tectonic on paper.tex from its directory, then use Poppler to render the last page as PNG and SVG. Registry and TeX correspondence still requires review. Earlier proposed statuses are historical. The five displaced questions remain in docs/deferred-priorities.json.
+
+Next freeze a new protocol for P092/F04. Keep one shared uncertain rest reading across all losses and derive the feasible inertia interval with bounded energy and detector errors. Whether a finite upper bound survives near the lower ratio endpoint is open here.

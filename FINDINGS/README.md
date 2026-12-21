@@ -1,6 +1,8 @@
 # Research findings
 
-[Current checkpoint · Analytical framework, E-062 and the paused queue](session-05.md) · [Parameter atlas](../atlas/parameter-c.md)
+[Current checkpoint · A01–A12 and the kinetic-gap test](session-06.md)
+
+[Previous checkpoint · Analytical framework, E-062 and the paused queue](session-05.md) · [Parameter atlas](../atlas/parameter-c.md)
 
 [How to speed up verified formula transformations · B03](formula-throughput.md)
 

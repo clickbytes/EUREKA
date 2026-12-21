@@ -110,3 +110,7 @@ R107–R110 produced [P060](papers/P060/paper.pdf), [P061](papers/P061/paper.pdf
 - [R122](experiments/R122/RUN-001.md) completed [P075](papers/P075/paper.pdf) on exact common mean Lorentz factor before the workflow change.
 - [B04](experiments/B04/RUN-001.md) archived the known transformation controls. R123–R126 and P076–P079 remain reserved, with no trials or publications.
 - [B05](docs/ANALYTICAL.md) introduces an analytical workflow shared across the pinned laboratories. [A01–A12](docs/ANALYTICAL-PROGRAM.md) precede further reconstruction work. Each campaign will require a publication or documented negative conclusion. The supplied examples remain development controls.
+
+### 2026-12-21 · First analytical pass
+
+[A01–A12](FINDINGS/session-06.md) each have one checked subproblem. P092 joins A03 and A05. Broader claims remain open. See [the next five](docs/NEXT-FIVE.md).

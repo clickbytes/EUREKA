@@ -2,13 +2,15 @@
 
 **Derive what is unknown from what is already known.**
 
+[Session 06 · Thirteen analytical results and their assumptions](FINDINGS/session-06.md)
+
 [Analytical research framework](docs/ANALYTICAL.md) · [A01–A12 program](docs/ANALYTICAL-PROGRAM.md) · [Parameter atlas for c](atlas/parameter-c.md)
 
 New research uses exact derivations and comparisons with existing evidence. Simulations are disabled in the analytical workflow. Start with `.venv/bin/python tools/check.py --analytical --pins` after the [three source inputs](docs/ANALYTICAL.md#first-run) are available.
 
 [Research findings and reproducible examples](FINDINGS/README.md)
 
-[Compare formulas](docs/RESEARCH.md) · [Deferred reconstruction board](docs/NEXT-FIVE.md)
+[Compare formulas](docs/RESEARCH.md) · [Next five analytical questions](docs/NEXT-FIVE.md)
 
 [Run formula batches](docs/BATCHES.md) · [Original candidate pool](docs/FORMULA-BOARD.md) · [Pilot results](experiments/B01/RUN-001.md)
 
