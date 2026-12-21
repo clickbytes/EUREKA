@@ -592,6 +592,27 @@ graph TD
     P063_A01 --> P063_F04
     P063_F01 --> P063_F05
     P063_F04 --> P063_F05
+    P064_A01 --> P064_F01
+    P064_A02 --> P064_F01
+    P064_A03 --> P064_F01
+    P057_F01 --> P064_F01
+    P064_A02 --> P064_F02
+    P064_A03 --> P064_F02
+    P064_F01 --> P064_F02
+    P057_F02 --> P064_F02
+    P064_A01 --> P064_F03
+    P064_A02 --> P064_F03
+    P064_A03 --> P064_F03
+    P064_F02 --> P064_F03
+    P064_A01 --> P064_F04
+    P064_A02 --> P064_F04
+    P064_A04 --> P064_F04
+    P064_F01 --> P064_F04
+    P064_F03 --> P064_F04
+    P064_A03 --> P064_F05
+    P064_A05 --> P064_F05
+    P064_F03 --> P064_F05
+    P053_F03 --> P064_F05
     P065_A01 --> P065_F01
     P065_A02 --> P065_F01
     P065_A03 --> P065_F01
@@ -1397,6 +1418,22 @@ graph TD
 | F03 | Transport comparison | BOUND | &#124;p_nu-p_rho&#124;<=min(1,2 sqrt(2 L W1(nu,rho))) | both densities bounded by L | R110 |
 | F04 | Moment-preserving lower witness | COUNTEREXAMPLE | four-cell signed bump annihilates moments 0,1,2; band contrast 4 lambda h, scan difference<=256 lambda h^3 | L>1/2, 0<3lambda<=min(1/2,L-1/2), 0<h<=1/2 | R110 |
 | F05 | Optimized noise exponent and stencil | DERIVED | h=(6 epsilon/L)^(1/3), error O(epsilon^(1/3)); lower witness matches exponent | 0<h<1; centered stencil speeds legal | R110 |
+
+## [P064](../papers/P064/paper.pdf) · revision 1
+
+- **A01** c=1; 1+1 dimensions with metric (+,-); a fixed finite list of positive-energy future-null photons; initial and final target four-momenta strictly future timelike
+- **A02** Free coasting between emissions with known nonnegative pre-event lab-time slots w_0,...,w_(n-1); initial state included and final post-event slot excluded
+- **A03** Compared observables are r_tau=sqrt(E^2-p^2)/E and the stipulated mass-proper-time action rate r_phi=(E^2-p^2)/E
+- **A04** Precedence constraints define allowed linear extensions; uncertain slots are independent closed intervals when rectangular endpoint bounds are used
+- **A05** Noiseless scalar signed target momentum is sampled after each pulse with event timestamps and a known finite photon list
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Subset extrema for pre-event objective | DERIVED | V_g^±(S)=w_&#124;S&#124; r_g(P(S)) + ext_{i not in S, B_i subset S} V_g^±(S union {i}); V_g^±(N)=0; O(n 2^n) | finite future-null photon list; future-timelike final target; fixed nonnegative pre-event slots; feasible precedence relation; g in {proper time, mass-proper-time action} | R111 T01 |
+| F02 | Adjacent order exchange | DERIVED | J_g(...ab...)-J_g(...ba...)=w_(k+1)[r_g(P-q_a)-r_g(P-q_b)] | adjacent emissions after the same prefix; same fixed slots; future-timelike intervening states | R111 T02 |
+| F03 | Counterexample to minimum-next-rate greedy policy | COUNTEREXAMPLE | P0=(21,-2); qa=(4,-4), qb=(6,-6), qc=(5,5); w=(5,1,6); global min J_phi(bac)=172178/1155, best c-first J_phi(cba)=296327/1680 | the stated three-photon list and slots; conclusion applies only to choosing each next photon by minimum immediate phase-action rate | R111 T03 |
+| F04 | Partial-order and independent slot-interval extrema | DERIVED | under a before c, J_phi in [172178/1155,134455/714]; with independent slots w_k±1/10, enclosure [239381/1650,919607/4760] | F03 photon list; stated precedence and slot intervals; exact extrema over allowed orders and independent rectangular slot uncertainty | R111 T04 |
+| F05 | One-channel order-sensitive observable | CONDITIONAL | endpoint Pf=(6,3) is common; one time-stamped signed p(t) channel after every pulse resolves recoil changes +4,+6,-5 and hence the order in the noiseless declared class | F03 list; known initial state and distinct photon recoils; ideal signed channel and resolved event times; operational phase interpretation remains conditional | R111 T05 |
 
 ## [P065](../papers/P065/paper.pdf) · revision 1
 

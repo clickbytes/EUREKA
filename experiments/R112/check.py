@@ -16,7 +16,22 @@ assert (flux_over_c + pressure) / 2 == ap
 assert (flux_over_c - pressure) / 2 == am
 q = F(3, 2)
 assert q**2 * (q**-2 * F(7, 9)) == F(7, 9)
-assert flux_over_c >= abs(pressure)
+def separate(force, flux):
+    if flux < abs(force):
+        raise ValueError("negative directional contribution")
+    return (flux+force)/2, (flux-force)/2
+
+
+assert separate(pressure, flux_over_c) == (ap, am)
+for force in (F(-2), F(2)):
+    try:
+        separate(force, F(1))
+        raise AssertionError("inconsistent channels accepted")
+    except ValueError:
+        pass
+for weight in (F(2), F(3)):
+    assert tail([(F(1), weight)], F(1)) == weight
+    assert tail([(F(1), weight)], F(101,100)) == 0
 print("T01 exact channel sum/difference and Doppler inversion: PASS")
 
 # T02: line threshold is inclusive; mixed lines superpose; domain endpoints.

@@ -1,0 +1,59 @@
+{
+  "paper": "P064",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "c=1; 1+1 dimensions with metric (+,-); a fixed finite list of positive-energy future-null photons; initial and final target four-momenta strictly future timelike",
+    "A02": "Free coasting between emissions with known nonnegative pre-event lab-time slots w_0,...,w_(n-1); initial state included and final post-event slot excluded",
+    "A03": "Compared observables are r_tau=sqrt(E^2-p^2)/E and the stipulated mass-proper-time action rate r_phi=(E^2-p^2)/E",
+    "A04": "Precedence constraints define allowed linear extensions; uncertain slots are independent closed intervals when rectangular endpoint bounds are used",
+    "A05": "Noiseless scalar signed target momentum is sampled after each pulse with event timestamps and a known finite photon list"
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Subset extrema for pre-event objective",
+      "status": "DERIVED",
+      "parents": ["A01", "A02", "A03", "P057/F01"],
+      "expression": "V_g^±(S)=w_|S| r_g(P(S)) + ext_{i not in S, B_i subset S} V_g^±(S union {i}); V_g^±(N)=0; O(n 2^n)",
+      "domain": "finite future-null photon list; future-timelike final target; fixed nonnegative pre-event slots; feasible precedence relation; g in {proper time, mass-proper-time action}",
+      "check": "R111 T01"
+    },
+    {
+      "id": "F02",
+      "model": "Adjacent order exchange",
+      "status": "DERIVED",
+      "parents": ["A02", "A03", "F01", "P057/F02"],
+      "expression": "J_g(...ab...)-J_g(...ba...)=w_(k+1)[r_g(P-q_a)-r_g(P-q_b)]",
+      "domain": "adjacent emissions after the same prefix; same fixed slots; future-timelike intervening states",
+      "check": "R111 T02"
+    },
+    {
+      "id": "F03",
+      "model": "Counterexample to minimum-next-rate greedy policy",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A01", "A02", "A03", "F02"],
+      "expression": "P0=(21,-2); qa=(4,-4), qb=(6,-6), qc=(5,5); w=(5,1,6); global min J_phi(bac)=172178/1155, best c-first J_phi(cba)=296327/1680",
+      "domain": "the stated three-photon list and slots; conclusion applies only to choosing each next photon by minimum immediate phase-action rate",
+      "check": "R111 T03"
+    },
+    {
+      "id": "F04",
+      "model": "Partial-order and independent slot-interval extrema",
+      "status": "DERIVED",
+      "parents": ["A01", "A02", "A04", "F01", "F03"],
+      "expression": "under a before c, J_phi in [172178/1155,134455/714]; with independent slots w_k±1/10, enclosure [239381/1650,919607/4760]",
+      "domain": "F03 photon list; stated precedence and slot intervals; exact extrema over allowed orders and independent rectangular slot uncertainty",
+      "check": "R111 T04"
+    },
+    {
+      "id": "F05",
+      "model": "One-channel order-sensitive observable",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "A05", "F03", "P053/F03"],
+      "expression": "endpoint Pf=(6,3) is common; one time-stamped signed p(t) channel after every pulse resolves recoil changes +4,+6,-5 and hence the order in the noiseless declared class",
+      "domain": "F03 list; known initial state and distinct photon recoils; ideal signed channel and resolved event times; operational phase interpretation remains conditional",
+      "check": "R111 T05"
+    }
+  ]
+}

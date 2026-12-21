@@ -1,0 +1,103 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P064 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Finite photon order and phase observables}
+\heading{01 \quad Question}
+For a fixed finite list of emitted photons, which emission orders are
+kinematically feasible, and how can the extrema of target proper time or
+mass-proper-time action be found when the pre-event waiting slots are fixed?
+Can a local ordering rule replace full optimization?
+\heading{02 \quad Definitions and assumptions}
+Use $c=\hbar=1$, metric $(+,-)$, a freely coasting target between emissions,
+and positive-energy future-null photons $q_i=(\epsilon_i,s_i\epsilon_i)$.
+The list is fixed; only its order changes. The initial and final target
+four-momenta are future timelike. Slot $w_k\ge0$ is the lab time after
+exactly $k$ emissions and before the next one. The initial state is included
+at $k=0$; no post-final slot is counted. No emission preparation or detector
+dynamics is assumed.
+\heading{03 \quad Two distinct observables}
+For $P=(E,p)$ define the dimensionless proper-time rate
+$r_\tau=\sqrt{E^2-p^2}/E=d\tau/dt$ and the energy-valued
+mass-action rate $r_\phi=(E^2-p^2)/E=M^2/E$. The finite sums are
+$J_g(\pi)=\sum_{k=0}^{n-1}w_k r_g(P(S_k))$ for $g=\tau,\phi$.
+The first is elapsed target proper time. The second is the mass-proper-time
+action in the stated units; phase requires the separately stipulated
+interpretation $J_\phi/\hbar$ when units are restored.
+\heading{04 \quad Prefix feasibility and subset dynamic program}
+For each emitted subset $S$, $P(S)=P_f+\sum_{j\notin S}q_j$. A future
+timelike final vector plus any remaining future-null photons is future
+timelike, so every order is admissible. For precedence sets $B_i$, the
+minimum continuation satisfies
+$V^-(S)=w_{|S|}r_g(P(S))+\min_{i\notin S,\ B_i\subseteq S}V^-(S\cup\{i\})$;
+replace min with max for $V^+$ and set $V^\pm(N)=0$. An empty candidate
+set rejects infeasible precedence constraints. The complexity is
+$O(n2^n)$ time; compact values and backpointers use $O(2^n)$ space.
+\heading{05 \quad Adjacent exchanges}
+At prefix $P$ and adjacent slots $k,k+1$, swapping photons $a,b$ changes
+the sum by
+$w_{k+1}[r_g(P-q_a)-r_g(P-q_b)]$. This is an exact local criterion for
+that pair and prefix. It makes no global greedy claim.
+\heading{06 \quad Exhaustive counterexample to one greedy rule}
+Let $P_0=(21,-2)$, $q_a=(4,-4)$, $q_b=(6,-6)$, $q_c=(5,5)$ and
+$(w_0,w_1,w_2)=(5,1,6)$. All six permutations end at $(6,3)$, future
+timelike. Exact enumeration gives
+\[
+\begin{array}{c|rrrrrr}
+\pi&abc&acb&bac&bca&cab&cba\\ \hline
+J_\phi&596524/3927&134455/714&172178/1155&3725/21&61987/336&296327/1680
+\end{array}
+\]
+The global minimum is $bac$. A policy that greedily minimizes the next
+phase-action rate chooses $c$, since the three post-first rates are
+$285/17$, $209/15$, and $207/16$ for $a,b,c$. Its best completion is $cba$.
+The excess is exactly $72107/2640$. This is a counterexample for this
+particular greedy policy and instance, not a theorem about all policies.
+\heading{07 \quad Partial order and timing uncertainty}
+Adding $a\prec c$ leaves $abc,acb,bac$, with exact phase-action range
+$[172178/1155,134455/714]$. For independent slot intervals
+$w_k\in[w_k^-,w_k^+]$, positivity gives the exact outer extrema by
+optimizing the lower slot endpoints for the minimum and upper endpoints
+for the maximum. With each slot uncertain by $1/10$, this example gives
+$[239381/1650,919607/4760]$. Coupled timing constraints need a joint
+feasible set. A zero final four-vector is not future timelike and is
+rejected; no null-limit target is treated as massive.
+\heading{08 \quad Measurement and limits}
+Every ordering has identical final momentum, while the six phase-action
+values differ. One noiseless scalar signed target-momentum channel $p(t)$,
+sampled with event timestamps after each emission, recovers the sequence
+from the three distinct target recoil changes $+4,+6,-5$. One such channel
+is minimal in this declared channel-count class: endpoint-only momentum
+does not identify the order. Detector resolution, missed pulses, and
+uncertain photon labels are outside the model.
+\heading{09 \quad Independent verification}
+The checker compares subset extrema against independent full permutation
+enumeration for 3- and 4-photon lists with equal and unequal slots. Phase
+actions use exact rational arithmetic; proper-time comparisons use 50-digit
+arithmetic and tolerance $10^{-10}$. It also checks the adjacent-swap
+identity, order feasibility, partial-order bounds, timing intervals, a
+cyclic-order rejection and the non-timelike final control.
+\heading{10 \quad Scope and sources}
+These are mathematical implications under the declared kinematic model.
+The mass-action functional is conditional as an operational phase. No
+empirical clock calibration, emission dynamics, or physical preparation
+follows. Development parents are P057 rev. 1/F01--F02 and P053 rev. 1/F03.
+EUREKA freeze commit:
+\begin{center}\small\ttfamily
+61b8302108ac64046e8a39bc8e849ce86cfa6119
+\end{center}
+Context-only pinned sources from docs/pins.json:
+\begin{center}\small\ttfamily
+SPECIAL-THEORY-OF-OBJECTIVITY\\
+27f8d868ed16cc121bd908dd641cb5859611d6a4\\[2pt]
+time-matters\\
+4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1\\[2pt]
+mass-confusion\\
+81f9c6d0a154d31adfbe349c9c9fe3fd56e9613f
+\end{center}
+They motivate boundary, calibration, and measurement questions; their
+claims are not inputs to this finite-list proof.
+\newpage
+\input{final-equations.tex}
+\end{document}

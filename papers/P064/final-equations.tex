@@ -1,0 +1,41 @@
+\titleline{Final equations \textperiodcentered\ P064}
+Units $c=\hbar=1$, metric $(+,-)$; $q_i=(\epsilon_i,s_i\epsilon_i)$,
+$P(S)=P_0-\sum_{i\in S}q_i$, and $P_f$ future timelike.
+\heading{F01 \quad Feasible subset extrema}
+\[
+\boxed{V_g^\pm(S)=w_{|S|}r_g(P(S))
++\mathop{\mathrm{ext}}_{i\notin S,\ B_i\subseteq S}
+V_g^\pm(S\cup\{i\}),\quad V_g^\pm(N)=0}
+\]
+where ext is min for $-$, max for $+$, and
+$r_\tau=\sqrt{E^2-p^2}/E$, $r_\phi=(E^2-p^2)/E$.
+Every prefix is future timelike; complexity $O(n2^n)$.
+\heading{F02 \quad Adjacent swap}
+For adjacent $a,b$ after prefix $P$ at slots $k,k+1$:
+\[
+\boxed{J_g(\ldots ab\ldots)-J_g(\ldots ba\ldots)
+=w_{k+1}\left[r_g(P-q_a)-r_g(P-q_b)\right].}
+\]
+\heading{F03 \quad Greedy counterexample}
+For $P_0=(21,-2)$, $q_a=(4,-4)$, $q_b=(6,-6)$,
+$q_c=(5,5)$, $w=(5,1,6)$:
+\[
+\boxed{\min_\pi J_\phi=J_\phi(bac)=\frac{172178}{1155}
+<J_\phi(cba)=\frac{296327}{1680}}
+\]
+The minimum-next-rate policy selects $c$ first; its excess is $72107/2640$.
+All six orders end at $(6,3)$.
+\heading{F04 \quad Partial-order and timing bounds}
+Under $a\prec c$:
+\[
+\boxed{J_\phi\in\left[\frac{172178}{1155},\frac{134455}{714}\right].}
+\]
+For independent slot uncertainty $w_k\pm1/10$:
+\[
+\boxed{J_\phi\in\left[\frac{239381}{1650},\frac{919607}{4760}\right].}
+\]
+\heading{F05 \quad Minimal declared sensor}
+For the F03 list, final $P_f=(6,3)$ is order-independent.
+One time-stamped scalar target-momentum channel $p(t)$ sampled after each
+pulse resolves the distinct recoil changes $+4,+6,-5$; endpoint momentum
+alone does not.
