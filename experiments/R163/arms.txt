@@ -1,0 +1,4 @@
+PASS tilted divergence, Fourier slice sign, fixed-speed kernel and oscillation
+PASS odd spatial parity and finite-axis projection null structure (polynomial control)
+PASS symmetric compact-potential kernel, exact divergence cancellation, and zero energy/three-momentum charges
+PASS source-moment identity, central-difference K h^2/6 and noise eta/h
