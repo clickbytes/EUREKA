@@ -1,0 +1,3 @@
+# Critical weak closure · 2026-12-22
+
+Arms 2, 4 and 5 leave a square-root numerator when B=J/2. Test the presence or absence of a strictly positive uniform gap for both longitudinal channels on one axis by superposing compact profiles translated along that axis. Let their widths shrink with the remaining speed margin. Allow the total density profile to vary across competing smooth worlds with the same finite W,R. Control the cost of the static pointwise envelope, convergence, the role of the two channels and the distinction from one fixed density or all directions. Use exact integral bounds and a symbolic identity. Stop at a proof or precise obstruction. No measurement of hidden exchange density presumed.

@@ -1020,6 +1020,38 @@ graph TD
     P096_F03 --> P096_F04
     P096_F01 --> P096_F05
     P094_F04 --> P096_F05
+    P097_A01 --> P097_F01
+    P097_F01 --> P097_F02
+    P097_A02 --> P097_F02
+    P097_F01 --> P097_F03
+    P097_A02 --> P097_F03
+    P097_A03 --> P097_F03
+    P097_A03 --> P097_F04
+    P097_F01 --> P097_F05
+    P097_F04 --> P097_F05
+    P097_A04 --> P097_F05
+    P097_F05 --> P097_F06
+    P097_A02 --> P097_F06
+    P098_A01 --> P098_F01
+    P098_A02 --> P098_F01
+    P097_F01 --> P098_F01
+    P098_F01 --> P098_F02
+    P098_A03 --> P098_F02
+    P098_F02 --> P098_F03
+    P098_A01 --> P098_F04
+    P098_A02 --> P098_F04
+    P098_A03 --> P098_F04
+    P097_F03 --> P098_F04
+    P098_A04 --> P098_F05
+    P098_F02 --> P098_F05
+    P098_A04 --> P098_F06
+    P098_F02 --> P098_F06
+    P098_A05 --> P098_F07
+    P098_F03 --> P098_F07
+    P098_A01 --> P098_F08
+    P098_A02 --> P098_F08
+    P098_A03 --> P098_F08
+    P097_F05 --> P098_F08
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2217,3 +2249,38 @@ graph TD
 | F03 | First fold | CONDITIONAL | min_t F(D,t)=0 at w*≈0.00101534918 J | F=P_ab−P_cd, D=(1+w,4−w,1−w,2+w), −.02≤t≤.09 inverse J. | R151 |
 | F04 | Sharp separation | CONDITIONAL | 2ε<R₁(D,t₋)−R₁(D,t₊) | 0≤w<w*. Both fits may choose different latent works. Equality admits the midpoint. | R151 |
 | F05 | Transfer | CONDITIONAL | λ=(m₂−m₁)(1−tQ′)/Q′ or (m₂−m₁)/(rQ) | Net displayed gap 0<Q′≤4 J or true Q>0. Free r>0. | R151 |
+
+## [P097](../papers/P097/paper.pdf) · revision 1
+
+- **A01** Flat spacetime. Matched signed boosts of a symmetric selected tensor on common laboratory time slices. Positive boost sign.
+- **A02** R159 candidate E=M/r+B+Jβ²/2, cp=β(M/r+J), U=M+B in J. Fixed state and r=√(1−β²).
+- **A03** Static smooth compact dust total w. Both parts dominant, with unrestricted local opposite exchange.
+- **A04** One history, averaged over center times [0,T], T≥2R/c. Paired signs on one axis. Radius R, τ_w=∫abs(x)w dV/c in J s.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Tilted slice | CONDITIONAL | Y=E−vp=rA, A=∫(u+β S_n/c) dV | Signed longitudinal p. Subluminal. Integrate at t=s−βx/c. | R160 |
+| F02 | Stationary obstruction | CONDITIONAL | Y_even=rU requires (1−r)[B−J(1+r)/2]=0 | Stationary part. Two distinct nonzero magnitudes force B=J=0. | R160 |
+| F03 | Two-shell reproduction | CONDITIONAL | A=M+(B−Jβ²/2)/r, G=β[J(1−β²/2)−B]/r | One center event. Compact speed range. Large enough M,W. Constant integrated rest tensor. | R161 |
+| F04 | Projected current | CONDITIONAL | abs(S_n)/c≤min(u,w−u,w/4) | Density u in [0,w]. Longitudinal stress free within both dominance constraints. | R162 |
+| F05 | Shared time window | CONDITIONAL | sup abs(Σd_i D_i)=(τ_w/T)ΣΔb_k max(abs(P_k),(abs(P_k)+abs(Q_k))/2) | D_i=mean(Y_even)/r_i−mean(U). Increasing speeds b from b₀=0. P,Q tail sums of d and bd. | R162 |
+| F06 | Apparent curvature | CONDITIONAL | abs(J_app)≤(776/135)τ_w/T | One selected state. β magnitudes 3/5,4/5,12/13. Curvature through averaged Y vs r. | R162 |
+
+## [P098](../papers/P098/paper.pdf) · revision 1
+
+- **A01** Flat spacetime. One common history. Smooth dominant parts of static dust, total energy W, support radius R. Free local exchange.
+- **A02** Opposite boosts on one axis. A_e=even[(E−vp)/r], r=√(1−β²). Open interval of speed ratios with supremum 0<b<1. D=cT/(2R).
+- **A03** Candidate A_e=H(t)+(B−Jβ²/2)/r in J. Matched B,J at all center times over T. Compensation means B=J.
+- **A04** Weighted integrals over time with exact speed labels, fixed W, separately bounded normalized errors.
+- **A05** One axis. For closure the static profile may vary between histories at fixed W,R. No bound on source rates.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Exchange moments | CONDITIONAL | j! a_j=(−1/c)^j G_j^(j−1) | Signed tilt coefficients at zero. G_j is the effective axial power moment. Seconds, j≥1. | R164 |
+| F02 | Endpoint projection | CONDITIONAL | abs(d_j) D^j ≤ W(4+j²D/2) | Taylor coefficients at b. Smooth joint history. Faster than any power after scaling for a fixed smooth history. | R165 |
+| F03 | Exact threshold | CONDITIONAL | b+D≥1 implies B=J=0 | Exact candidate agreement for all centers. Endpoint b need not be sampled. | R165 |
+| F04 | Short windows | CONDITIONAL | A=M+(B−Jβ²/2)/r, G=β[J(1−β²/2)−B]/r | b+D<1. H=M. Full channels realized for sufficiently large budgets or small amplitudes. | R164 |
+| F05 | Strict finite test | CONDITIONAL | abs(L)≤W(2V_k+k²V_{k−1}/4) | Chebyshev contrast, derivative L1 norms of compact time weight. Finite separation if b+D>1 and nonzero pair. | R166 |
+| F06 | Critical finite test | CONDITIONAL | norm(L_k,k≥3)₂ ≤ √2(4+D)W | Adjacent Chebyshev difference. At b+D=1 finite separation for B≠J/2. | R167 |
+| F07 | Exceptional limit | CONDITIONAL | A→M+Jr/2, G→βJr/2 | B=J/2, b+D=1, sufficiently small fixed J. Uniform approximation, exact agreement excluded for J nonzero. | R167 |
+| F08 | Two averaged settings | CONDITIONAL | abs(C)≤28W/325 vs 35W/325 | D=1. Magnitudes 4/5 and 12/13. Candidate B=J=3W/10. | R165 |

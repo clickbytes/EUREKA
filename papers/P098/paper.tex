@@ -1,0 +1,301 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P098 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{How long can exchange imitate inertia?}
+\heading{01 \quad An exact trade between speed and duration}
+A measurement of part of a device can include an energy change
+across a tilted slice of simultaneity. P097 reproduced a proposed
+inertial response at one instant. Here we determine how long the
+same imitation can last. For a ball of radius $R$, an open interval
+of boost magnitudes ending at $b<1$ and a common duration $T$, the
+critical combination is
+\[
+                         \boxed{b+cT/(2R)=1.}
+\]
+At and above this value no nonzero pair of proposed coefficients
+can persist exactly. Below it a smooth split can imitate both energy
+and momentum, even in every direction, for suitable energy budgets.
+We also distinguish exact impossibility from separation by noisy data.
+
+\heading{02 \quad The two explanations}
+Use a common material rest history in flat spacetime. The total is
+static dust of smooth density $w$ supported in the ball, of energy
+$W$. Select a smooth symmetric tensor with density $u$ and signed
+longitudinal energy flux divided by $c$ denoted by $f$. Both parts obey
+the dominant energy condition. Opposite local exchange is unrestricted.
+The projection in P097 implies $|f|\le\min(u,w-u,w/4)$.
+
+Put $y=\mathbf n\cdot\mathbf x/R$, $t=cs/R$ for center time $s$,
+$D=cT/(2R)$, $r=\sqrt{1-\beta^2}$ and $v=c\beta$. In energy units
+the signed channel from P097 is
+\[
+ A=(E'-vp'_\parallel)/r=\int (u+\beta f)(t-\beta y,\mathbf x)\,dV .
+\]
+The mean $A_e$ of opposite signs is obtained by averaging the
+fields with their reflection across $y=0$, reversing the reflected
+flux. This preserves the assumptions including $W$.
+We test the response in joules
+\[
+ A_e(\beta,t)=H(t)+F(\beta),\qquad
+ F(\beta)=\frac{B-J\beta^2/2}{\sqrt{1-\beta^2}}. \tag{1}
+\]
+The R159 model has $H=M$, rest energy $M+B$ and compensated
+case $B=J$. A common baseline in $A_e$ may vary with time.
+Unknown gains or a baseline in raw $E'$ require separate treatment.
+
+\newpage\banner{EXCLUSION}
+\titleline{The endpoint controls all orders}
+\heading{03 \quad Displace the tilt}
+Assume (1) at all $|t|\le D$ and all magnitudes in an open interval
+of supremum $0<b<1$. After reflection set
+$u_b=(u+bf)(t-by,\mathbf x)$ and $f_b=f(t-by,\mathbf x)$.
+At $\beta=b+\delta$ the integrand is exactly
+$(u_b+\delta f_b)(t-\delta y,\mathbf x)$.
+Still $0\le u_b\le w$ and $|f_b|\le w/4$, with $w$ now reflected
+and averaged. Smoothness fixes the left derivatives at $b$ even
+when that endpoint is unobserved. Write $d_j=F^{(j)}(b)/j!$.
+
+For a polynomial $P$ with zero constant term define
+\[
+ L[P](t)=\int\left[P(y)u_b(t,\mathbf x)-
+ P'(y)\int_0^t f_b(q,\mathbf x)\,dq\right]dV .
+\]
+Differentiating $A_e$ in tilt $j$ times at $b$ gives
+$L[y^j]^{(j)}=(-1)^j j!d_j$. Hence $L[y^j]$ is polynomial in
+time of degree at most $j$ with coefficient $(-1)^j d_j$ at
+order $j$. All orders, including odd ones, are available here.
+
+\heading{04 \quad Project in space and time}
+Write $C_j(\cos\theta)=\cos(j\theta)$ and take
+$P=C_j-C_j(0)$. Its leading coefficient is $2^{j-1}$.
+Comparing leading powers in $L[P](Dz)$ and expanding in $C_j(z)$ gives
+\[
+ (-D)^j d_j=\frac2\pi\int_0^\pi L[P](D\cos\theta)
+                                  \cos(j\theta)\,d\theta. \tag{2}
+\]
+Since $|P|\le2$, $|P'|\le j^2$, the right side is bounded by
+$W(4+Dj^2/2)$. More strongly, the first factor extends to a smooth
+even periodic function of $\theta$. Its $m$th derivative is bounded
+by $K_m(1+j^2)$ on this fixed history. Integrating by parts around
+the circle bounds (2) by $O_m((1+j^2)/j^m)$ for every $m$.
+
+If $D\ge1-b$, the candidate Taylor series and its first derivative
+therefore converge absolutely at $\beta=1$. For $B\ne J/2$ the
+function diverges there. For $B=J/2$ the remaining square root has
+unbounded slope unless $J=0$. Only the candidate was analytically
+continued. No measurement at light speed is assumed.
+
+\newpage\banner{CONSTRUCTION}
+\titleline{A common history below the threshold}
+\heading{05 \quad Translated density profiles}
+Use dimensionless space $\mathbf X=\mathbf x/R$ on this page and
+restore $R^{-3}$ to normalized densities in SI. For $b+D<1$ choose
+$d>0$ and $D+b<t_0<t_1<1-d$. Take a smooth normalized bump $\rho$
+in the ball of radius $d$, and a smooth time cutoff $\chi$ equal
+to one for $|t|\le t_0$ and zero beyond $t_1$. For a unit direction
+$\mathbf e$ and $-1\le z\le1$ let
+\[
+ K_z(t,\mathbf X)=\chi(t)\rho(\mathbf X-zt\mathbf e).
+\]
+On every measured slice the cutoff is redundant. Inside the ball
+this follows from $D+b<t_0$. Outside, a nonzero translated bump
+would require $|\mathbf X|\le d+D+b|\mathbf X|$, impossible.
+The affine Jacobian on the slice is $1+z\beta\mathbf n\cdot\mathbf e$.
+Thus the integral of $K_z$ is its reciprocal.
+
+Average over isotropic $\mathbf e$ and apply $1+z\partial_z$ to get
+a profile $L_z$. Its integral over the tilted slice is
+\[
+ (1+z\partial_z)\sum_{\ell\ge0}\frac{(z\beta)^{2\ell}}{2\ell+1}
+                   =\frac{1}{1-z^2\beta^2}.
+\]
+The series converges uniformly. Average over
+$z$ with probability $dz/(\pi\sqrt{1-z^2})$. The even moments
+$\binom{2\ell}{\ell}/4^\ell$ give the following correspondence
+between profiles and their integrals,
+\[
+ P=\langle L_z\rangle\longmapsto 1/r,\qquad
+ Q=\left\langle(L_z-L_0)/z^2\right\rangle\longmapsto\beta^2/r .
+\]
+Evenness removes the singularity at zero. Choose a smooth normalized
+static $\rho_0$ positive on the common compact support. Set
+\[
+ u=M\rho_0+BP-JQ/2,\qquad f=0,\qquad
+ p_{\rm isotropic}=(J-B)P-JQ/2 .
+\]
+This gives (1) with $H=M$ and longitudinal cap momentum times $c$
+equal to $\beta[J(1-\beta^2/2)-B]/r$, as in P097. Take total
+$W\rho_0$ and assign opposite pressure to the complement. For
+large enough $M$, then $W$, each density dominates its pressure
+in magnitude. These patterns prescribe local exchanges. They do
+not describe particles traveling at the pattern speeds.
+
+\newpage\banner{FINITE RECORDS}
+\titleline{What survives measurement error?}
+\heading{06 \quad A time integral at each setting}
+An exact derivative test can be replaced by weighted integrals when
+$b+D>1$. Choose an interior $a$ with $1-a<D$. Write
+$P=C_k-C_k(0)=\sum_{j=1}^k p_j y^j$. On $[-D,D]$ normalize
+$\phi(t)\propto(1-t^2/D^2)^{k+1}$ to integral one and extend by
+zero. Put $V_j=\|\phi^{(j)}\|_1$. Consider
+\[
+ L=\sum_j p_j\int\phi^{(k-j)}(t)\,\partial_a^j A_e(a,t)\,dt .
+\]
+A tilt derivative acts as $-y\partial_t$, with one extra term when
+it hits the flux multiplier. Integration by parts gives
+\[
+ L=\iint [\phi^{(k)}P u_a+\phi^{(k-1)}P'f_a]\,dt\,dV,\qquad
+ |L|\le W(2V_k+k^2 V_{k-1}/4)=K_k .
+\]
+For (1) only $j=k$ survives and $L=2^{k-1}F^{(k)}(a)$.
+Put $n=k+1$, $q=(1-x^2)^n$, $I=\int_{-1}^1q\,dx\ge2/(n+1)$.
+Integrating by parts $n$ times gives
+$\int_{-1}^1(q^{(n)})^2dx=(2n)!\,I$. Consequently
+$V_n\le \sqrt{n+1}\,2^n n!/D^n$ and $V_j\le2DV_{j+1}$ for $j<n$.
+The exponential rate of $K_k/(2^{k-1}k!)$ is at most $1/D$.
+For $(B,J)\ne(0,0)$ the candidate Taylor coefficients have
+limsup root $1/(1-a)>1/D$. Some finite order separates them.
+
+\heading{07 \quad Taking a finite difference}
+Replace each derivative by a backward difference divided by $h^j$.
+The quotient averages the derivative at shifts of mean $jh/2$.
+The same integration by parts at every shifted tilt bounds the
+resulting bias in the split by
+\[
+ hW\sum_j |p_j|(j/2)\,[V_{k+1}+(j+1)V_k/4].
+\]
+The candidate bias also tends to zero by smoothness near $a$.
+Choose $h>0$ small enough to preserve a strict gap, then choose
+positive errors small enough after the finite amplification.
+This gives a finite test for fixed $W,B,J$. It makes no promise
+that the precision or order is practical.
+
+\newpage\banner{CRITICAL APERTURE}
+\titleline{A joint bound on many orders}
+\heading{08 \quad Orthogonality at $b+D=1$}
+The constants $K_m$ in (2) depend on the unknown history. To obtain
+a uniform bound let $k\ge3$ and choose
+$P_k=C_k-C_{k-2}-C_k(0)+C_{k-2}(0)$. Its leading coefficient is
+unchanged. The cosine difference gives $|P_k|\le4$ and
+$|P_k'|\le4(k-1)$, using $|\sin(l\theta)|\le l|\sin\theta|$.
+
+Put $h_k(t)=2C_k(t/D)/(\pi\sqrt{D^2-t^2})$ on the window and zero
+outside. Its moments through degree $k-1$ vanish, and the next is
+$D^k/2^{k-1}$. Its $j$-fold primitive $H_{kj}$ from $-\infty$ is
+therefore supported in the window for $1\le j\le k$.
+For $a$ in the aperture use the functional of section 06 with
+$P_k$ and weights $H_{kj}$ replacing $\phi^{(k-j)}$.
+Writing $L_k$ for its value, integration by parts gives
+\[
+ L_k=\iint(h_k P_k u_a+ H_{k1} P'_k f_a)\,dt\,dV,
+ \qquad L_k^{\rm candidate}=\frac{(-D)^k}{k!} F^{(k)}(a).
+\]
+Since $H_{k1}(D\cos\theta)=-2\sin(k\theta)/(\pi k)$, the time integrals
+are cosine coefficients of $u_a$ and sine coefficients of
+$\sin\theta\, f_a$ with factors $P_k$ and $-DP'_k/k$. Bessel's
+inequality at each position and the triangle inequality give
+\[
+          \boxed{\left(\sum_{k\ge3}|L_k|^2\right)^{1/2}
+                         \le\sqrt2(4+D)W.}\tag{3}
+\]
+
+At $a=b$ the candidate coefficients, up to sign, are those of
+$F(b+Dz)$ about zero. For $B\ne J/2$ its squared modulus near
+$z=1$ is bounded below by a positive constant times $1/|1-z|$.
+The mean square on circles inside the unit disk diverges
+logarithmically as their radii increase to one. Orthogonality rules
+out square summability. Some finite partial sum violates (3), also
+at an accessible nearby $a$ by continuity. Finite differences preserve
+the gap since translating the integrable $h_k,H_{k1}$ is continuous
+in $L^1$ and the fields are uniformly bounded by $w$. R167 gives
+the error estimate. Only bounded primitives enter the measurements.
+
+\newpage\banner{CRITICAL APERTURE}
+\titleline{A square root with no uniform gap}
+\heading{09 \quad The exceptional numerator}
+Let $D+b=1$ and $B=J/2\ne0$. At one fixed axis the desired cap
+energy and momentum times $c$ are $M+Jr/2$ and $\beta Jr/2$.
+We approximate both uniformly at a fixed small amplitude. We allow
+the static spatial profile to vary between histories while retaining
+the same $W,R$.
+
+Use dimensionless space as in section 05. For $|z|<1$ put
+$d_z=(1-z^2)/16$. Translate a normalized bump of radius $d_z$
+along the chosen axis at pattern speed $zc$, with smooth time cutoff
+one on $|t|\le1$ and zero beyond $1+d_z$. The support lies in the
+unit ball since $|z|+2d_z<1$. On the measured slices the cutoff again
+leaves the integral unchanged since $d_z+|z|<1$. Let $N_z$ be the
+average of the two opposite translations. Its slice integral is
+$1/(1-z^2\beta^2)$.
+
+With the arcsine probability measure of section 05 put
+\[
+ V_z=N_z-(N_z-N_0)/z^2,\quad
+ V_\epsilon=\int_{|z|\le1-\epsilon}V_z\,d\mu+
+             \mu(|z|>1-\epsilon)N_0 .
+\]
+Evenness removes the singularity at zero. The integral of $V_z$ on
+a slice is $(1-\beta^2)/(1-z^2\beta^2)$, between zero and one.
+Consequently $V_\epsilon$ has integral converging uniformly to $r$.
+At zero tilt it is exactly normalized.
+
+\heading{10 \quad The static budget}
+Near $|z|=1$, $|V_z|\le4|N_0|+4(1-z^2)|N_z|$. An envelope of
+$N_z$ has height $O(d_z^{-3})$ on a tube of length at most two and
+radius $2d_z$. Smooth margins fit since $|z|+5d_z<1$.
+Its cost $O(1/d_z)$ is cancelled by $1-z^2$. Away from the ends use
+a common smooth majorant. Thus $|V_\epsilon|\le C\rho_\epsilon$
+for normalized smooth static densities and one finite $C$.
+
+Take $u=M\rho_\epsilon+JV_\epsilon/2$, isotropic pressure
+$JV_\epsilon/2$, zero flux and total $W\rho_\epsilon$.
+For $|J|C<\min(M,W-M)$ both parts obey dominance. This proves
+arbitrary approximation at fixed nonzero $J$ despite exact
+impossibility. A prescribed density profile or simultaneous angular
+coverage imposes further constraints.
+
+\newpage\banner{MEASUREMENT TEST}
+\titleline{Two integrals versus many instants}
+\heading{11 \quad A small set of measurements}
+For $T=2R/c$ take the difference $C$ of mean paired $A$ at
+$q=12/13$ and $p=4/5$. P097, equation (3), gives
+\[
+ |C|\le(q-p)(1+p/2)\frac{WR}{cT}=\frac{28W}{325}.
+\]
+For $B=J=3W/10$ the predicted contrast is $7W/65$. The excess is
+$7W/325$ even though the two individual shifts $W/25$ and $48W/325$
+pass the separate radius bounds. Independent errors below
+$7W/1300$ per final reading guarantee disjoint observations. A common
+additive offset in $A$ cancels. A common zero in $E'$ generally
+survives division by $r$. These are constructed examples.
+
+\heading{12 \quad Sampling can miss an exchange}
+A separate control in R166 uses $W=1$ J, $M=2/5$ J,
+$B=J=1/10$ J and magnitudes $0.957,0.958,0.959,0.960$.
+The third-order test of sections 06--07 separates the curves with
+six paired weighted readings at $10^{-8}$ J error each after weight
+normalization. In contrast any finite list of instantaneous planes
+up to speed $0.960c$ admits an exact imitation at this amplitude.
+
+Start with equal static shares. On each plane mask out narrow
+neighborhoods of intersections with the other distinct planes,
+keeping over $3/4$ of the normalized mass. Extend each retained
+mask to a disjoint smooth spacetime neighborhood. With $r$ from
+that plane, add energy and isotropic pressure coefficients
+$J(1-r)^2/(2r)$ and $-J\beta^2/(2r)$ times the normalized spatial
+density and mask divided by its retained fraction. The sum of
+absolute coefficients before normalization is at most $9/35$ J.
+After normalization it remains below $1/2$ J, preserving dominance
+for both parts. Flux is zero. Each cap has exactly the required
+energy and momentum. No uniform bound on exchange rates was imposed.
+
+\heading{References and scope}
+{\small EUREKA P097 and R163--R167, proofs and exact controls in the
+accompanying record. D. Giulini, arXiv:1808.09320v1, Thm.~1
+(stationary comparison). J. Boman, arXiv:1910.01725v1, pp.~6--7
+(Radon moment background). No detector mechanism, experimental
+validation or claim of priority is supplied.}
+\finalpage
+\end{document}

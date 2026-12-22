@@ -1,0 +1,3 @@
+# Short-interval realization · 2026-12-22
+
+Under AMEND-001 try an explicit smooth exchange profile made from translated compact spatial densities, with signed coefficients and a compensating static offset. Test angular averaging and derivatives in the translation speed to match the even analytic curve near zero tilt for any direction and both channels. Check normalization, smoothness at the velocity endpoints, timing margins, dominance, time units and finite energy. A moving density pattern need not transport material. No equation of state assumed. Contrast against the long-window obstruction with the same observation definition. Stop at an explicit witness or the precise gap.

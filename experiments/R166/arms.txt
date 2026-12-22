@@ -1,0 +1,3 @@
+PASS temporal weights, k=3 paired finite record, gap > 5800 J in scaled contrast
+PASS exact compensated cap shifts, opposite-sign vector channels, strict small-amplitude cone margin, and isolating plane points
+PASS uniform finite-plane budget and tilted pressure counterexample

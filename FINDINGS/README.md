@@ -1,5 +1,7 @@
 # Research findings
 
+[Session 15 · Duration, aperture and phase anchors](session-15.md)
+
 [Session 14 · Testing compensated inertia](session-14.md)
 
 [Session 13 · Inertia and finite transfer](session-13.md)

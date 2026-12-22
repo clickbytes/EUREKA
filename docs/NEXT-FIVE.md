@@ -4,43 +4,43 @@ Generated from [research priorities](research-priorities.json). Scores schedule 
 
 ~~~mermaid
 flowchart TD
+    P098_F08["P098/F08"] --> review["Independent review"]
     P071_F03["P071/F03"] --> review["Independent review"]
-    P070_F04["P070/F04"] --> review["Independent review"]
-    P022_F03["P022/F03"] --> review["Independent review"]
-    P086_F05["P086/F05"] --> review["Independent review"]
-    P071_F05["P071/F05"] --> review["Independent review"]
+    P098_F07["P098/F07"] --> review["Independent review"]
+    P097_F04["P097/F04"] --> review["Independent review"]
+    P098_F06["P098/F06"] --> review["Independent review"]
     review --> next[Select next five]
 ~~~
 
-### [P071/F03](../papers/P071/registry.json) · 0.850
+### [P098/F08](../papers/P098/registry.json) · 0.850
 
-Can opposite velocities remove a momentum zero from the three-speed polynomial?
+Can two transfers at different speeds distinguish the phase anchor when raw impulse and timing share an error?
 
-Separate odd and even parts before taking divided differences.
+Join R169 with the finite R168 budget using raw channels.
 
-### [P070/F04](../papers/P070/registry.json) · 0.848
+### [P071/F03](../papers/P071/registry.json) · 0.848
 
-Can finite error bars distinguish compensated transfer at two speeds?
+Can three calibrated beats rule out the two-beat fold globally?
 
-Propagate timing uncertainty through the paired observations.
+Use the fixed-momentum Jacobian with ordered states.
 
-### [P022/F03](../papers/P022/registry.json) · 0.846
+### [P098/F07](../papers/P098/registry.json) · 0.846
 
-Which clock coupling is compatible with J changing across the transition?
+Does a known smooth density with a slow spatial tail admit the critical square-root limit?
 
-Compare the derivative of the Legendre model with the normalized process.
+Test the unclassified end layers in R168.
 
-### [P086/F05](../papers/P086/registry.json) · 0.844
+### [P097/F04](../papers/P097/registry.json) · 0.844
 
-Which finite boundary terms cancel in energy minus velocity times impulse?
+Which exchange aliases survive a causal equation of state and measured side power?
 
-Extend the stationary P086 cancellation to matched spacetime cuts.
+Replace an assigned stress by constrained material transport.
 
-### [P071/F05](../papers/P071/registry.json) · 0.842
+### [P098/F06](../papers/P098/registry.json) · 0.842
 
-What assumptions bound nonquadratic contributions to the paired transfer?
+Can simultaneous direction coverage exclude the axial critical limit at fixed energy?
 
-Use a fourth speed to challenge the J family.
+Test the inverse problem without local source measurements.
 
 ## Reserve questions
 

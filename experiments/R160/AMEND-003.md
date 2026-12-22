@@ -1,0 +1,3 @@
+# Follow-up · Exact timing propagation and a phase cross-check
+
+Internal reviews flagged a timing witness that varied only one coordinate, an impulse normalization ambiguity, and a finite phase path error. Repair in new text, retaining the review reports. Derive a joint propagation bound at the declared speeds for measured energy, impulse and speed, using the same speed uncertainty in both coordinates. Test whether a purely kinematic error cancels at first order in the Legendre model and which boundary assumption controls it. Compare equal-momentum phase with the matched-velocity transfer using convexity, retaining modulo ambiguities and independent reference time. Keep endpoints and paths explicit.

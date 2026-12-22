@@ -1,4 +1,6 @@
-# Current checkpoint · 2026-12-21
+# Current checkpoint · 2026-12-22
+
+[Session 15 · Duration, aperture and phase anchors](FINDINGS/session-15.md)
 
 [Session 14 · Compensated inertia](FINDINGS/session-14.md)
 
@@ -606,3 +608,31 @@ R158, E-107–111. [Results and graph](FINDINGS/session-13.md), [review and pins
 ## Session 14 · 2026-12-22
 
 R159, E-112–116, five analytical arms, three follow-ups and two internal reviewers. [Graph and proofs](FINDINGS/session-14.md). [Commands, source revisions and limitations](experiments/R159/RUN-001.md). Prior queue archived in docs/session-13-priorities.json. Run bash experiments/R151/audit/replay.sh and .venv/bin/python experiments/R159/check.py. Regenerate with .venv/bin/python tools/research.py board > docs/NEXT-FIVE.md then run .venv/bin/python experiments/B02/check.py after committing. First next action is to freeze paired opposite velocities and derive the conditions under which reversing the apparatus removes a momentum zero. Preserve unknown timing and transverse boundary terms. Test fourth-speed residuals before interpreting a fitted curvature.
+
+## Session 15 · 2026-12-22 UTC
+
+Start with [the synthesis](FINDINGS/session-15.md), [P097](papers/P097/README.md) and [P098](papers/P098/README.md). Work started 07:31:51 UTC on research/session-15 at 2c476d3433fe888184279cbb9afbaa1fa399c2cd. Ten protocols R160–R169, E-117–E-126 and two working papers reached the clean replay by 08:25:51 (54 minutes including reviews and rendering). These are not ten independent discoveries or evidence of a speedup. Remote verification and final checks follow the measured research interval. The [incoming queue](docs/session-14-priorities.json) and five deferred rows are preserved.
+
+### What changes the inference
+
+One history and a bound on local exchange matter as much as speed. P098 excludes a nonzero exact apparent B,J when b+cT/(2R)≥1 in the smooth static-total class. Critical finite separation fails for sufficiently small B=J/2 along one axis with freely varying total profile. [R168](experiments/R168/speed.md) adds an independent exchange budget. Its 300 midpoint times include nominal speed normalization and the expanded slab. [R169](experiments/R169/anchor.md) finds a two-beat fold. A calibrated transfer plus one beat can instead be strictly monotone. This last result assumes a canonical Hamiltonian and a phase generator, neither implied by tensor data. No experiment or priority claim.
+
+### Verification
+
+From the repository root with Python assertions enabled use
+
+~~~sh
+git status --short --branch
+git submodule status
+bash experiments/R160/audit/replay.sh
+.venv/bin/python tools/research.py board | diff -u docs/NEXT-FIVE.md -
+git diff --check 2c476d3433fe888184279cbb9afbaa1fa399c2cd HEAD
+~~~
+
+The replay wraps the R151 and R146 audit commands including tools/check.py --analytical --pins, B02, B06, all three older graph checks and the R162 graph. The analytical runner executes R160–R169. No recursive initialization or upstream code. Python 3.12.16, SymPy 1.14.0, jsonschema 4.25.1. See [baseline](experiments/R160/audit/baseline.txt) and [clean run](experiments/R160/audit/clean.txt). The initial B02 board update failed its committed-priorities guard. Commit 462131f fixed the prerequisite. The initial local clone hit a cross-device hardlink failure. A second attempt was stopped before the 16 GB source checkout exhausted tmpfs. The successful clone used the home filesystem, the current environment via an untracked .venv symlink, and eight local pinned clones. The only untracked path after replay was that symlink. The full run at 81bed8f took 50.631 s. Source pins are in both logs. All changes to other labs are excluded.
+
+Core commits include ab1f479 (channels), c539b99 (shells), 2f3ff80 (support), 0083c4a (P097), e1ecec3 (source), b44f9e3 (moment hierarchy), d5bc7d9 (threshold), cd737af (finite weights), 7471afa (critical closure), a0a13a1 (P098), 81bed8f (calibrated midpoint test) and f7a01b3 (phase). The [graph](integrations/feedback/session-15.seed-g.json) compares SEED 04680c8c23ed664c83dd51f4ec4219f6e90e0322 with SPECIAL-THEORY-OF-OBJECTIVITY 27f8d868ed16cc121bd908dd641cb5859611d6a4. R160 and R169 use time-matters 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1.
+
+### First action for session 16
+
+Read the [ranked graph](docs/NEXT-FIVE.md). Verify identifiers before freezing a new protocol. Start with the R169 pair at U₁=81/70 J, U₂=151/70 J. Use one raw momentum zero, one speed calibration and an independent unwrapped beat. Derive a joint admissible interval for the absolute anchor at two transfer speeds. Do not import a zero stress correction or a phase coupling by default. Keep the three-beat global question, slow spatial tails, material dynamics and simultaneous angular coverage open.

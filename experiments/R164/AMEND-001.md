@@ -1,0 +1,3 @@
+# R164 extension · All orders, 2026-12-22
+
+Arms 1–3 suggest testing a stronger obstruction before computing high-order controls. Suppose the entire even curve agrees at every center in an interval and on a neighborhood of zero tilt (or exact derivatives of every even order). Determine whether spatial compactness and dominance bound the radius of its common Taylor series, even with circulating energy flux. Compare the nearest singularity of the R159 curve. Seek a finite time threshold independent of amplitude or give a counterexample. Retain equality cases, distinguish smooth from analytic data, and give a constructive shorter-duration test if feasible. No assumption of exact continuation from a finite set.

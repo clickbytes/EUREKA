@@ -1,0 +1,8 @@
+PASS even profiles, dilation tail, Jacobian, angular average and both boosted readings
+PASS oriented cap windows, sharp temporal-slope bound, periodic identity, Y=rA, paired O(1/T) edge coefficient, and steady-flux cancellation
+PASS finite signed tilted-cap null, overlap, zero-speed control, and nonzero off-cap witness
+nodes: [1/3, 17/30, 4/5]
+curvature weights: [900/49, -1800/49, 900/49]
+L1 gain: 3600/49
+arbitrary-estimator lower bound: 3600*eta/49
+PASS exact three-node optimum and universal fourth-node lower bound

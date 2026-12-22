@@ -1,0 +1,114 @@
+{
+  "paper": "P098",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Flat spacetime. One common history. Smooth dominant parts of static dust, total energy W, support radius R. Free local exchange.",
+    "A02": "Opposite boosts on one axis. A_e=even[(E−vp)/r], r=√(1−β²). Open interval of speed ratios with supremum 0<b<1. D=cT/(2R).",
+    "A03": "Candidate A_e=H(t)+(B−Jβ²/2)/r in J. Matched B,J at all center times over T. Compensation means B=J.",
+    "A04": "Weighted integrals over time with exact speed labels, fixed W, separately bounded normalized errors.",
+    "A05": "One axis. For closure the static profile may vary between histories at fixed W,R. No bound on source rates."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Exchange moments",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "P097/F01"
+      ],
+      "expression": "j! a_j=(−1/c)^j G_j^(j−1)",
+      "domain": "Signed tilt coefficients at zero. G_j is the effective axial power moment. Seconds, j≥1.",
+      "check": "R164"
+    },
+    {
+      "id": "F02",
+      "model": "Endpoint projection",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A03"
+      ],
+      "expression": "abs(d_j) D^j ≤ W(4+j²D/2)",
+      "domain": "Taylor coefficients at b. Smooth joint history. Faster than any power after scaling for a fixed smooth history.",
+      "check": "R165"
+    },
+    {
+      "id": "F03",
+      "model": "Exact threshold",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F02"
+      ],
+      "expression": "b+D≥1 implies B=J=0",
+      "domain": "Exact candidate agreement for all centers. Endpoint b need not be sampled.",
+      "check": "R165"
+    },
+    {
+      "id": "F04",
+      "model": "Short windows",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A03",
+        "P097/F03"
+      ],
+      "expression": "A=M+(B−Jβ²/2)/r, G=β[J(1−β²/2)−B]/r",
+      "domain": "b+D<1. H=M. Full channels realized for sufficiently large budgets or small amplitudes.",
+      "check": "R164"
+    },
+    {
+      "id": "F05",
+      "model": "Strict finite test",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F02"
+      ],
+      "expression": "abs(L)≤W(2V_k+k²V_{k−1}/4)",
+      "domain": "Chebyshev contrast, derivative L1 norms of compact time weight. Finite separation if b+D>1 and nonzero pair.",
+      "check": "R166"
+    },
+    {
+      "id": "F06",
+      "model": "Critical finite test",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F02"
+      ],
+      "expression": "norm(L_k,k≥3)₂ ≤ √2(4+D)W",
+      "domain": "Adjacent Chebyshev difference. At b+D=1 finite separation for B≠J/2.",
+      "check": "R167"
+    },
+    {
+      "id": "F07",
+      "model": "Exceptional limit",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A05",
+        "F03"
+      ],
+      "expression": "A→M+Jr/2, G→βJr/2",
+      "domain": "B=J/2, b+D=1, sufficiently small fixed J. Uniform approximation, exact agreement excluded for J nonzero.",
+      "check": "R167"
+    },
+    {
+      "id": "F08",
+      "model": "Two averaged settings",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A03",
+        "P097/F05"
+      ],
+      "expression": "abs(C)≤28W/325 vs 35W/325",
+      "domain": "D=1. Magnitudes 4/5 and 12/13. Candidate B=J=3W/10.",
+      "check": "R165"
+    }
+  ]
+}

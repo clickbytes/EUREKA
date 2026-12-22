@@ -1,0 +1,3 @@
+# Follow-up · Both components of four-momentum
+
+The scalar alias has zero G. Can both individual channels of R159 be mimicked on a finite velocity interval by a symmetric stress-energy split with separately causal energy flow, a conserved total and explicit exchange four-force? Test a prescribed profile in the local tilt variable. Characterize the barrier at the light cone, velocity reversal and whether a shared definition of the selected body's speed survives. Try to exclude the construction by forbidding rest momentum transfer, or imposing a measured center velocity. This concerns conditional continuum ledgers, not a microscopic particle theory.

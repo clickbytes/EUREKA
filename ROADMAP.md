@@ -122,3 +122,7 @@ R107–R110 produced [P060](papers/P060/paper.pdf), [P061](papers/P061/paper.pdf
 ### 2026-12-21 · Session 09
 
 R146 and R150 → P094, R147–149 → P095. [Outcomes and remaining limits](FINDINGS/session-09.md). The [archived incoming board](docs/session-08-priorities.json) is preserved. The next protocol should quantify reference errors before expanding the calibration class.
+
+## Session 15 · Exact separation and measurement limits
+
+[P097](papers/P097/paper.pdf) joins R160–162. [P098](papers/P098/paper.pdf) joins R164–167. R163 treats source recovery. R168 and R169 address measurement budgets and independent transfer calibration. See [the synthesis](FINDINGS/session-15.md) and [next five](docs/NEXT-FIVE.md). P099 is not allocated by this session.

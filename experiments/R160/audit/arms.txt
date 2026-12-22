@@ -1,0 +1,10 @@
+curvature error rows (3 settings): [[100/3, -100, 200/3, 0]]
+curvature error rows (four leave-one-out triples): [[100/3, -100, 200/3, 0], [25, -50, 0, 25], [50/3, 0, -200/3, 50], [0, 100, -200, 100]]
+three node error L1 gain: 200
+PASS exact quadratic recovery, shared-error cancellation, timing derivative
+PASS independent ordinate witness: -16/3
+four-node triple L1 gains: [200, 100, 400/3, 400]
+PASS joint signed timing residual, exact alias and stress-sensitive bound
+PASS compensated derivative, Hessian, double zeros, phase winding and two convex gaps
+PASS four-speed divided difference, exact cubic witness, Legendre finite-data alias, and regularity bound K*7/2025 J
+PASS stationary paired flux, dynamic boost, exceptional ratio and exchange forces

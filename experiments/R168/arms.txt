@@ -1,0 +1,10 @@
+PASS spatial compression, endpoint slope and tail exponents
+PASS tilted chain rule, source-ridge focusing, spacetime shear scaling, and TV quadrature factor
+PASS common-offset cancellation, shared-budget midpoint bound, N=120, margin 17*W/19500
+split upper / W: 0.0875225769231
+candidate lower (J=0.3 W, W=1): 0.105283819872
+wrong-normalized constant-A control (J): 0.00422169074151
+r deviations: 0.001335653308 0.002408843284
+contrast error bound, wrong divisor only / W: 0.0103817273946
+extra bound if nominal beta also forms numerator / W: 0.00958657981606
+PASS shared raw-speed and midpoint budgets, N=300, gap > 17/30000 times W
