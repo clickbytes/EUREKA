@@ -1,5 +1,7 @@
 # Research findings
 
+[Session 14 · Testing compensated inertia](session-14.md)
+
 [Session 13 · Inertia and finite transfer](session-13.md)
 
 [Session 12 · Reciprocal energy responses](session-12.md)
