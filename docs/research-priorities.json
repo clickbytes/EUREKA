@@ -1,14 +1,15 @@
 {
-  "P071/F03": {
-    "question": "Can opposite velocities remove a momentum zero from the three-speed polynomial?",
-    "rationale": "Separate odd and even parts before taking divided differences.",
-    "lost": "An additive momentum offset leaks into Y.",
-    "recovered": "A common energy offset cancels in curvature.",
-    "failure": "Reversal can alter the endpoint preparation.",
-    "units": "J, m/s and dimensionless responses",
+  "P098/F08": {
+    "question": "Can two transfers at different speeds distinguish the phase anchor when raw impulse and timing share an error?",
+    "rationale": "Join R169 with the finite R168 budget using raw channels.",
+    "lost": "A common normalized error need not be common in raw energy.",
+    "recovered": "A beat plus a calibrated transfer fixes the anchor.",
+    "failure": "The normalized record may require the speed being tested.",
+    "units": "J, m, s and dimensionless speed ratios",
     "labs": [
       "SEED",
-      "SPECIAL-THEORY-OF-OBJECTIVITY"
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "time-matters"
     ],
     "codes": [
       "DER",
@@ -23,16 +24,16 @@
       "F": 1.0
     }
   },
-  "P070/F04": {
-    "question": "Can finite error bars distinguish compensated transfer at two speeds?",
-    "rationale": "Propagate timing uncertainty through the paired observations.",
-    "lost": "The same speed error enters both axes.",
-    "recovered": "Z removes paired stationary stress.",
-    "failure": "Loose timing intervals admit coincident speeds.",
-    "units": "J, m/s and dimensionless responses",
+  "P071/F03": {
+    "question": "Can three calibrated beats rule out the two-beat fold globally?",
+    "rationale": "Use the fixed-momentum Jacobian with ordered states.",
+    "lost": "Two gaps may have two admissible preimages.",
+    "recovered": "R169 gives a fold and a monotone alternative.",
+    "failure": "The third level curve may intersect both branches.",
+    "units": "J, m, s and dimensionless speed ratios",
     "labs": [
       "SEED",
-      "SPECIAL-THEORY-OF-OBJECTIVITY"
+      "time-matters"
     ],
     "codes": [
       "DER",
@@ -47,37 +48,13 @@
       "F": 0.98
     }
   },
-  "P022/F03": {
-    "question": "Which clock coupling is compatible with J changing across the transition?",
-    "rationale": "Compare the derivative of the Legendre model with the normalized process.",
-    "lost": "A velocity correction shifts the fixed-p rate.",
-    "recovered": "The original rate and compensation select zero share when equated.",
-    "failure": "Process-dependent readout can absorb a slope.",
-    "units": "J, m/s and dimensionless responses",
-    "labs": [
-      "SEED",
-      "time-matters"
-    ],
-    "codes": [
-      "DER",
-      "OBS"
-    ],
-    "scores": {
-      "I": 1,
-      "T": 1,
-      "C": 1,
-      "N": 0,
-      "R": 1,
-      "F": 0.96
-    }
-  },
-  "P086/F05": {
-    "question": "Which finite boundary terms cancel in energy minus velocity times impulse?",
-    "rationale": "Extend the stationary P086 cancellation to matched spacetime cuts.",
-    "lost": "Unpaired side fluxes contaminate the residual.",
-    "recovered": "Stationary longitudinal stress drops out.",
-    "failure": "A source crossing only one cut leaves a term.",
-    "units": "J, m/s and dimensionless responses",
+  "P098/F07": {
+    "question": "Does a known smooth density with a slow spatial tail admit the critical square-root limit?",
+    "rationale": "Test the unclassified end layers in R168.",
+    "lost": "The axial approximants can change total profile.",
+    "recovered": "Fast spatial decay forces separation.",
+    "failure": "A fixed total may defeat the tube construction.",
+    "units": "J, m, s and dimensionless speed ratios",
     "labs": [
       "MATTER",
       "SPECIAL-THEORY-OF-OBJECTIVITY"
@@ -92,19 +69,43 @@
       "C": 1,
       "N": 0,
       "R": 1,
+      "F": 0.96
+    }
+  },
+  "P097/F04": {
+    "question": "Which exchange aliases survive a causal equation of state and measured side power?",
+    "rationale": "Replace an assigned stress by constrained material transport.",
+    "lost": "Dominance leaves the divergence free to choose.",
+    "recovered": "P097 bounds a larger class of histories.",
+    "failure": "A prescribed pressure law may be inconsistent with static total dust.",
+    "units": "J, m, s and dimensionless speed ratios",
+    "labs": [
+      "SIRA",
+      "MATTER"
+    ],
+    "codes": [
+      "DER",
+      "OBS"
+    ],
+    "scores": {
+      "I": 1,
+      "T": 1,
+      "C": 1,
+      "N": 0,
+      "R": 1,
       "F": 0.94
     }
   },
-  "P071/F05": {
-    "question": "What assumptions bound nonquadratic contributions to the paired transfer?",
-    "rationale": "Use a fourth speed to challenge the J family.",
-    "lost": "Three settings always fit a quadratic.",
-    "recovered": "The curvature gives the offset increment in the restricted family.",
-    "failure": "Arbitrary calibration drift mimics curvature.",
-    "units": "J, m/s and dimensionless responses",
+  "P098/F06": {
+    "question": "Can simultaneous direction coverage exclude the axial critical limit at fixed energy?",
+    "rationale": "Test the inverse problem without local source measurements.",
+    "lost": "The exceptional construction is axial.",
+    "recovered": "One direction suffices away from the exceptional ratio.",
+    "failure": "Boosting a different preparation per direction spoils the test.",
+    "units": "J, m, s and dimensionless speed ratios",
     "labs": [
-      "SEED",
-      "time-matters"
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "SEED"
     ],
     "codes": [
       "DER",
