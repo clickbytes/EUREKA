@@ -1,0 +1,4 @@
+PASS pointwise DEC flux bound, exact signed two-positive-edge coefficient, zero/rest and large-T limits
+PASS projected cone bounds, balanced and asymmetric DEC lifts, total static dust, and zero-flux endpoint
+PASS paired curvature coefficient 776/135 flux-free 928/189 versus independent 376/9
+PASS exact paired edge identity, nonzero single-flux negative control, and sharp time-varying positive control
