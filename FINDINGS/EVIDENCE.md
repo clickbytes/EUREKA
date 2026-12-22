@@ -154,3 +154,16 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-114 · [R159 §4](../experiments/R159/proof.md). Paired longitudinal stress cancels in the energy and impulse combination.
 - E-115 · [R159 §5](../experiments/R159/proof.md). Full boost compatibility excludes both extra terms under the stated model.
 - E-116 · [R159 §6](../experiments/R159/proof.md). Three magnitudes isolate the offset increment even with a common energy bias.
+
+## Session 15 · 2026-12-22
+
+- E-117 · [R160](../experiments/R160/RUN-001.md). Paired tilted slices, joint timing residual and stationary obstruction.
+- E-118 · [R161](../experiments/R161/RUN-001.md). Two spherical shells and the minimax three-speed design.
+- E-119 · [R162](../experiments/R162/RUN-001.md). Sharp contrast from joint current bounds on four time edges.
+- E-120 · [R163](../experiments/R163/RUN-001.md). Identifiable power, unstable recovery and an invisible conserved tensor.
+- E-121 · [R164](../experiments/R164/RUN-001.md). Multipole hierarchy and translated-profile realization.
+- E-122 · [R165](../experiments/R165/RUN-001.md). Exact speed-duration threshold and two-setting test.
+- E-123 · [R166](../experiments/R166/RUN-001.md). Finite weighted separation and uniform instantaneous alias.
+- E-124 · [R167](../experiments/R167/RUN-001.md). Critical order bound and axial square-root closure.
+- E-125 · [R168](../experiments/R168/RUN-001.md). Spatial tail, exchange variation and correlated raw-speed correction.
+- E-126 · [R169](../experiments/R169/RUN-001.md). Monotone phase anchor and a two-beat fold.

@@ -1,5 +1,7 @@
 # EUREKA
 
+[Session 15 · Duration, aperture and phase anchors](FINDINGS/session-15.md)
+
 **Derive what is unknown from what is already known.**
 
 [Session 10 · When does a measurement decide?](FINDINGS/session-10.md) · [P096](papers/P096/paper.pdf) · [Next five](docs/NEXT-FIVE.md)
