@@ -1020,6 +1020,18 @@ graph TD
     P096_F03 --> P096_F04
     P096_F01 --> P096_F05
     P094_F04 --> P096_F05
+    P097_A01 --> P097_F01
+    P097_F01 --> P097_F02
+    P097_A02 --> P097_F02
+    P097_F01 --> P097_F03
+    P097_A02 --> P097_F03
+    P097_A03 --> P097_F03
+    P097_A03 --> P097_F04
+    P097_F01 --> P097_F05
+    P097_F04 --> P097_F05
+    P097_A04 --> P097_F05
+    P097_F05 --> P097_F06
+    P097_A02 --> P097_F06
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2217,3 +2229,19 @@ graph TD
 | F03 | First fold | CONDITIONAL | min_t F(D,t)=0 at w*≈0.00101534918 J | F=P_ab−P_cd, D=(1+w,4−w,1−w,2+w), −.02≤t≤.09 inverse J. | R151 |
 | F04 | Sharp separation | CONDITIONAL | 2ε<R₁(D,t₋)−R₁(D,t₊) | 0≤w<w*. Both fits may choose different latent works. Equality admits the midpoint. | R151 |
 | F05 | Transfer | CONDITIONAL | λ=(m₂−m₁)(1−tQ′)/Q′ or (m₂−m₁)/(rQ) | Net displayed gap 0<Q′≤4 J or true Q>0. Free r>0. | R151 |
+
+## [P097](../papers/P097/paper.pdf) · revision 1
+
+- **A01** Flat spacetime. Matched signed boosts of a symmetric selected tensor on common laboratory time slices. Positive boost sign.
+- **A02** R159 candidate E=M/r+B+Jβ²/2, cp=β(M/r+J), U=M+B in J. Fixed state and r=√(1−β²).
+- **A03** Static smooth compact dust total w. Both parts dominant, with unrestricted local opposite exchange.
+- **A04** One history, averaged over center times [0,T], T≥2R/c. Paired signs on one axis. Radius R, τ_w=∫abs(x)w dV/c in J s.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Tilted slice | CONDITIONAL | Y=E−vp=rA, A=∫(u+β S_n/c) dV | Signed longitudinal p. Subluminal. Integrate at t=s−βx/c. | R160 |
+| F02 | Stationary obstruction | CONDITIONAL | Y_even=rU requires (1−r)[B−J(1+r)/2]=0 | Stationary part. Two distinct nonzero magnitudes force B=J=0. | R160 |
+| F03 | Two-shell reproduction | CONDITIONAL | A=M+(B−Jβ²/2)/r, G=β[J(1−β²/2)−B]/r | One center event. Compact speed range. Large enough M,W. Constant integrated rest tensor. | R161 |
+| F04 | Projected current | CONDITIONAL | abs(S_n)/c≤min(u,w−u,w/4) | Density u in [0,w]. Longitudinal stress free within both dominance constraints. | R162 |
+| F05 | Shared time window | CONDITIONAL | sup abs(Σd_i D_i)=(τ_w/T)ΣΔb_k max(abs(P_k),(abs(P_k)+abs(Q_k))/2) | D_i=mean(Y_even)/r_i−mean(U). Increasing speeds b from b₀=0. P,Q tail sums of d and bd. | R162 |
+| F06 | Apparent curvature | CONDITIONAL | abs(J_app)≤(776/135)τ_w/T | One selected state. β magnitudes 3/5,4/5,12/13. Curvature through averaged Y vs r. | R162 |

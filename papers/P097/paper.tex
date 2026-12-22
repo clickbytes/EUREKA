@@ -1,0 +1,178 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P097 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Can internal exchange imitate inertia?}
+\heading{01 \quad The observable}
+A moving observer samples different parts of a device at different
+rest times. We construct a split of a closed device that reproduces
+both channels of a proposed dispersion law for every direction, even
+though the integrated rest tensor never changes. We then bound the
+imitation by varying the time of observation. The bound is sharp
+for a specified linear combination of readings.
+
+In a material rest frame write $x=\mathbf n\cdot\mathbf X$ along the
+boost, $x^0=ct$, $r=\sqrt{1-\beta^2}$ and $v=c\beta$. A symmetric
+selected tensor has components $(T^{00},T^{0n},T^{nn})=(u,f,p)$
+in energy density units, with $f=S_n/c$ and $p$ momentum flux.
+Use a positive off-diagonal boost. On the slice of simultaneity through
+the central event at rest time $s$, set $t=s-\beta x/c$ and integrate
+over fixed rest coordinates,
+\[
+ A=\int(u+\beta f)\,dV,\qquad G=\int(f+\beta p)\,dV .
+\]
+The boosted volume is $r\,dV$. Transforming both indices gives
+\[
+ E'=(A+\beta G)/r,\qquad cp'_{\parallel}=(G+\beta A)/r,
+ \qquad \boxed{Y=E'-vp'_{\parallel}=rA}.\tag{1}
+\]
+All integrated quantities here are in joules, including $cp'_{\parallel}$.
+Longitudinal stress cancels from $Y$. Local conservation gives a second
+route. For $\partial_t u+\nabla\cdot\mathbf S=g$, integrate from
+$s$ to $s-\beta x/c$ at each position. The variable endpoint supplies
+the flux correction in $A$. Hence $A-U(s)$ equals the oriented source
+integral less the outward side energy, where $U(s)=\int u(s)\,dV$.
+
+\heading{02 \quad A stationary obstruction}
+For a stationary part, pairing opposite velocities gives
+$Y_{\rm even}=rU$ even with a steady current. Compare R159's conditional
+ansatz with $U=M+B$ and $M,B,J$ in joules,
+\[
+ E'=M/r+B+J\beta^2/2,\qquad cp'_{\parallel}=\beta(M/r+J).
+\]
+Equality requires $(1-r)[B-J(1+r)/2]=0$. Two distinct nonzero
+magnitudes force $B=J=0$. Replacing stationarity by constant
+integrated rest components alone breaks the argument.
+\newpage\banner{COUNTEREXAMPLE}
+\titleline{Two shells with the same rest history}
+\heading{03 \quad Inverting the measurements}
+Work at $s=0$, with $|\beta|\le b_*<1$. Inverting the two boost
+equations gives the required $A$ and $Z=G/\beta$, extended at zero,
+\[
+ A=M+\frac{B-J\beta^2/2}{r},\qquad
+ Z=\frac{J(1-\beta^2/2)-B}{r}.\tag{2}
+\]
+For a spherical shell let $y=-ct/|\mathbf X|$. On a tilted slice
+$y=\beta\mu$ where $\mu$ is the direction cosine. The angular
+average of an even profile $a$ is $\beta^{-1}\int_0^\beta a(y)\,dy$.
+Thus for either $F=A,Z$ a profile $(yF(y))'$ has the required average.
+A single shell can reveal itself through a variable rest energy.
+
+\heading{04 \quad Cancelling the horizontal record}
+Take a smooth radial density $\rho$ of integral one supported in a
+thin shell away from the origin. Put a second copy at $k\mathbf X$
+with density $k^{-3}\rho(\mathbf X)$, $0<k<1$, disjoint from the
+first. For both corresponding points use the outer radius in $y$.
+Define
+\[
+ D_F(y)=(yF(y))'-F(0),\qquad d_F(y)=\sum_{l=0}^\infty D_F(k^l y).
+\]
+Evenness gives $D_F=O(y^2)$. Terms and first derivatives are
+$O(k^{2l})$ on compact subsets of $(-1,1)$, and higher derivatives
+of order $j$ carry $k^{jl}$. Cut off the smooth sum outside a slightly
+larger compact interval, retaining $d_F(y)-d_F(ky)=D_F(y)$ on the
+observed range. Use zero flux. Multiply the following coefficients by
+the respective shell densities, with upper signs outside,
+\[
+ u:\ U/2\pm d_A(y),\qquad p_{\rm isotropic}:\ Z(0)/2\pm d_Z(y).
+\]
+At every horizontal time the two corrections cancel. On the tilted
+slice their arguments are $\beta\mu$ and $k\beta\mu$. Subtraction
+and angular averaging recover (2) in every direction. For $B=J$
+all integrated rest stresses vanish, yet $A-U=J(1-r)^2/(2r)$.
+
+Take total dust energy $W/2$ per shell. The complement receives
+the balance and opposite pressure. The corrections are independent of
+$M$, so large enough $M$, then $W$, make each energy density dominate
+the absolute pressure. The two divergences cancel locally. These are
+assigned exchanges. No material law or canonical momentum follows.
+\newpage\banner{FINITE OBSERVATION}
+\titleline{A limit from one shared history}
+\heading{05 \quad The allowed local currents}
+Assume total static dust of smooth density $w$ supported in a ball
+of radius $R$. Each part satisfies the dominant energy condition,
+so its energy current for any future timelike observer is future
+causal or zero. Testing the two limiting longitudinal null directions
+gives $u-p\ge0$, $u+p\ge2|f|$. Apply the same inequalities to
+$(w-u,-f,-p)$. A longitudinal stress exists precisely when
+\[
+ \max(2|f|-u,u-w)\le p\le\min(u,w-u-2|f|).
+\]
+Equivalently $0\le u\le w$ and $|f|\le\min(u,w-u,w/4)$.
+These conditions suffice by setting all transverse entries to zero,
+since the projection of a future causal vector onto the time and
+longitudinal plane remains future causal.
+
+\heading{06 \quad Four time intervals per layer}
+Average (1) over $0\le s\le T$, $T\ge2R/c$, pairing both signs
+at each magnitude $0<b_1<\cdots<b_N<1$ on the same history.
+Write $D_i=\overline{Y_{i,\rm even}}/r_i-\bar U$.
+For any real weights $d_i$ set $P_k=\sum_{i\ge k}d_i$ and
+$Q_k=\sum_{i\ge k}b_i d_i$. Put $b_0=0$ and $l=|x|/c$.
+At distances $b_{k-1}l<z<b_k l$ from an edge, only shifts of
+index $i\ge k$ survive subtraction. The four integrands of
+$2T\sum d_i D_i$ at times $-z,z,T-z,T+z$ are, with $F=\mathrm{sgn}(x) f$,
+\[
+ P_k u+Q_k F,\quad -P_k u+Q_k F,\quad
+ -P_k u-Q_k F,\quad P_k u-Q_k F .
+\]
+Center $u$ at $w/2$. In units of $w$ the feasible polygon has vertices
+$(\pm1/2,0)$ and $(\pm1/4,\pm1/4)$. Maximizing over the four regions
+and writing $\mathcal T=\int l w\,dV$ gives
+\[
+ \sup\left|\sum_i d_i D_i\right|=
+ \frac{\mathcal T}{T}\sum_k (b_k-b_{k-1})
+ \max\left(|P_k|,\frac{|P_k|+|Q_k|}{2}\right).\tag{3}
+\]
+For sharpness choose maximizing tensors at unit density region by
+region. Smooth by positive convolution before multiplying by $w$.
+Convexity preserves both dominance constraints. The interfaces have
+zero measure, so dominated convergence gives the supremum. Local
+exchange rates are unrestricted. Smooth attainment is not assumed.
+\newpage\banner{MEASUREMENT TEST}
+\titleline{What would rule out the split?}
+\heading{07 \quad Curvature from three speed magnitudes}
+Use $b=(3/5,4/5,12/13)$, so $r=(4/5,3/5,5/13)$. Interpolate
+the three averaged even $Y$ readings by a quadratic in $r$. Its
+second derivative is $J_{\rm app}$. For the candidate law it equals
+$J$ since $Y=B+Mr-J(1-r^2)/2$. For the dynamic split use
+$d_i=2r_i/\prod_{j\ne i}(r_i-r_j)$. Since $\sum_i d_i=0$, the
+horizontal baseline drops out of $J_{\rm app}=\sum_i d_iD_i$.
+Equation (3) then gives
+\[
+\begin{array}{c|rrr|r}
+ k&d_k&P_k&Q_k&\text{term in (3)}\\\hline
+1&520/27&0&-176/63&88/105\\
+2&-195/7&-520/27&-904/63&104/27\\
+3&1625/189&1625/189&500/63&200/189
+\end{array}
+\]
+The three terms sum to $776/135$. Treating the records separately
+would give $376/9$. If flux vanishes, only $|P_k|$ contributes and
+the sum is $928/189$. For total energy $W=100$ J and $T=600R/c$,
+$\mathcal T\le WR/c$ limits the apparent signal to $388/405$ J.
+An exact 1 J curvature would exclude the entire declared split class.
+With ordinate errors bounded by $\eta_i$ add
+$\sum_i |d_i|\eta_i/r_i$. Timing and shared channel errors require
+the coupled propagation in R160. These are constructed controls.
+
+\heading{08 \quad Scope and verification}
+Full-period averaging of a periodic history cancels both shifted
+energy and paired flux corrections exactly. Sampling once per cycle
+can repeat a nonzero anomaly. A general time-dependent total,
+unmatched histories and a microscopic exchange law remain open.
+The bound is for one selected state. For endpoint differences
+sum both error budgets unless their dependence is known.
+Run the exact controls in R160--R162. They check algebra and rational
+coefficients. The limit and conservation arguments are analytical.
+No measured device, external review or priority finding is claimed.
+
+\heading{References}
+{\small D. Giulini, \emph{Laue's Theorem Revisited}, arXiv:1808.09320v1,
+Theorem 1 (stationary comparison).
+H. Maeda and C. Mart\'inez, \emph{Energy conditions in arbitrary
+dimensions}, arXiv:1810.02487v5, pp.~7--8 (causal currents).
+EUREKA P086, R155, R159--R162. See the accompanying source log.}
+\finalpage
+\end{document}

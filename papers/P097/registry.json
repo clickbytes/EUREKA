@@ -1,0 +1,85 @@
+{
+  "paper": "P097",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Flat spacetime. Matched signed boosts of a symmetric selected tensor on common laboratory time slices. Positive boost sign.",
+    "A02": "R159 candidate E=M/r+B+Jβ²/2, cp=β(M/r+J), U=M+B in J. Fixed state and r=√(1−β²).",
+    "A03": "Static smooth compact dust total w. Both parts dominant, with unrestricted local opposite exchange.",
+    "A04": "One history, averaged over center times [0,T], T≥2R/c. Paired signs on one axis. Radius R, τ_w=∫abs(x)w dV/c in J s."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Tilted slice",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "Y=E−vp=rA, A=∫(u+β S_n/c) dV",
+      "domain": "Signed longitudinal p. Subluminal. Integrate at t=s−βx/c.",
+      "check": "R160"
+    },
+    {
+      "id": "F02",
+      "model": "Stationary obstruction",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A02"
+      ],
+      "expression": "Y_even=rU requires (1−r)[B−J(1+r)/2]=0",
+      "domain": "Stationary part. Two distinct nonzero magnitudes force B=J=0.",
+      "check": "R160"
+    },
+    {
+      "id": "F03",
+      "model": "Two-shell reproduction",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A02",
+        "A03"
+      ],
+      "expression": "A=M+(B−Jβ²/2)/r, G=β[J(1−β²/2)−B]/r",
+      "domain": "One center event. Compact speed range. Large enough M,W. Constant integrated rest tensor.",
+      "check": "R161"
+    },
+    {
+      "id": "F04",
+      "model": "Projected current",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03"
+      ],
+      "expression": "abs(S_n)/c≤min(u,w−u,w/4)",
+      "domain": "Density u in [0,w]. Longitudinal stress free within both dominance constraints.",
+      "check": "R162"
+    },
+    {
+      "id": "F05",
+      "model": "Shared time window",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "F04",
+        "A04"
+      ],
+      "expression": "sup abs(Σd_i D_i)=(τ_w/T)ΣΔb_k max(abs(P_k),(abs(P_k)+abs(Q_k))/2)",
+      "domain": "D_i=mean(Y_even)/r_i−mean(U). Increasing speeds b from b₀=0. P,Q tail sums of d and bd.",
+      "check": "R162"
+    },
+    {
+      "id": "F06",
+      "model": "Apparent curvature",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F05",
+        "A02"
+      ],
+      "expression": "abs(J_app)≤(776/135)τ_w/T",
+      "domain": "One selected state. β magnitudes 3/5,4/5,12/13. Curvature through averaged Y vs r.",
+      "check": "R162"
+    }
+  ]
+}

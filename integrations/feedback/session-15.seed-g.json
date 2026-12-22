@@ -1,0 +1,330 @@
+{
+  "schema_version": "seed-g.graph/1",
+  "id": "eureka.slices",
+  "title": "P097 paired curvature",
+  "purpose": "research_case",
+  "description": "Local extension. Provenance cites inputs. New statements are in R162.",
+  "contexts": [
+    {
+      "id": "context.paired",
+      "description": "One rest frame. Energies in J. r is inverse Lorentz factor."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "law.root",
+      "kind": "law",
+      "label": "Root law",
+      "meaning": "Root law",
+      "expression": "g=r at fixed p given the norm and strict convexity",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.seed",
+          "locator": "Root law"
+        }
+      ]
+    },
+    {
+      "id": "law.transfer",
+      "kind": "law",
+      "label": "Matched velocity",
+      "meaning": "Matched velocity",
+      "expression": "ΔE=γQ, cΔp=γβQ",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.sto",
+          "locator": "Matched velocity"
+        }
+      ]
+    },
+    {
+      "id": "condition.align",
+      "kind": "condition",
+      "label": "Independent channel alignment",
+      "meaning": "Independent channel alignment",
+      "expression": "Root law adopted, Q=ΔU, fixed β, identical system boundaries",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Independent channel alignment"
+        }
+      ]
+    },
+    {
+      "id": "law.baseline",
+      "kind": "law",
+      "label": "Closure comparison",
+      "meaning": "Closure comparison",
+      "expression": "ΔE−vΔp=rQ=gQ",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.cap",
+          "locator": "Closure comparison"
+        }
+      ]
+    },
+    {
+      "id": "law.cap",
+      "kind": "law",
+      "label": "Selected part",
+      "meaning": "Selected part",
+      "expression": "Y=rA on a tilted slice",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.cap",
+          "locator": "Selected part"
+        }
+      ]
+    },
+    {
+      "id": "law.curvature",
+      "kind": "law",
+      "label": "Quadratic coefficient",
+      "meaning": "Quadratic coefficient",
+      "expression": "J=2 sum Y_i/product(r_i-r_k), k distinct from i",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.curvature",
+          "locator": "Quadratic coefficient"
+        }
+      ]
+    },
+    {
+      "id": "condition.split",
+      "kind": "condition",
+      "label": "Shared history",
+      "meaning": "Shared history",
+      "expression": "Dominant split of static dust, matched ±β at 3/5,4/5,12/13 and T≥2R/c",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Shared history"
+        }
+      ]
+    },
+    {
+      "id": "law.bound",
+      "kind": "law",
+      "label": "Projection bound",
+      "meaning": "Projection bound",
+      "expression": "abs(J_app)≤(776/135) τ_w/T for one selected state",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Projection bound"
+        }
+      ]
+    },
+    {
+      "id": "law.test",
+      "kind": "law",
+      "label": "Transfer comparison",
+      "meaning": "Transfer comparison",
+      "expression": "Root reference curvature zero, exchange-only contrast bounded by sum of both endpoint budgets",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "mass_energy"
+      ],
+      "context": "context.paired",
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Transfer comparison"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation.baseline",
+      "kind": "derivation",
+      "label": "Compare fixed-speed transfer residual with the fixed-p root factor",
+      "context": "context.paired",
+      "inputs": [
+        "law.root",
+        "law.transfer"
+      ],
+      "outputs": [
+        "law.baseline"
+      ],
+      "conditions": [
+        "condition.align"
+      ],
+      "statement": "Compare fixed-speed transfer residual with the fixed-p root factor",
+      "scope": "Conditional receiver test in R162",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R162 proof and exact controls",
+        "evidence": [
+          "experiments/R162/joint.md",
+          "experiments/R162/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Input to R162 baseline"
+        }
+      ]
+    },
+    {
+      "id": "relation.bound",
+      "kind": "derivation",
+      "label": "Maximize paired time-edge contrasts with a common tensor history",
+      "context": "context.paired",
+      "inputs": [
+        "law.cap",
+        "law.curvature"
+      ],
+      "outputs": [
+        "law.bound"
+      ],
+      "conditions": [
+        "condition.split"
+      ],
+      "statement": "Maximize paired time-edge contrasts with a common tensor history",
+      "scope": "Conditional receiver test in R162",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R162 proof and exact controls",
+        "evidence": [
+          "experiments/R162/joint.md",
+          "experiments/R162/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Input to R162 bound"
+        }
+      ]
+    },
+    {
+      "id": "relation.test",
+      "kind": "derivation",
+      "label": "Subtract two state readings under the same channel definitions",
+      "context": "context.paired",
+      "inputs": [
+        "law.baseline",
+        "law.bound"
+      ],
+      "outputs": [
+        "law.test"
+      ],
+      "conditions": [
+        "condition.split"
+      ],
+      "statement": "Subtract two state readings under the same channel definitions",
+      "scope": "Conditional receiver test in R162",
+      "verification": {
+        "status": "manual_checked",
+        "method": "R162 proof and exact controls",
+        "evidence": [
+          "experiments/R162/joint.md",
+          "experiments/R162/check.py"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.paired",
+          "locator": "Input to R162 test"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "source.seed",
+      "title": "SEED",
+      "locator": "Root response under the norm postulate",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/SEED/blob/04680c8c23ed664c83dd51f4ec4219f6e90e0322/docs/dispersion-control.md"
+    },
+    {
+      "id": "source.sto",
+      "title": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "locator": "Matched speed absorption",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/moving-calorimeter.md"
+    },
+    {
+      "id": "source.paired",
+      "title": "EUREKA",
+      "locator": "Joint support",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/EUREKA/blob/2f3ff80f59625b193ce853fd73efb5bfc2cb18d8/experiments/R162/joint.md"
+    },
+    {
+      "id": "source.cap",
+      "title": "EUREKA",
+      "locator": "Tilted rest cap",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/EUREKA/blob/2f3ff80f59625b193ce853fd73efb5bfc2cb18d8/experiments/R160/dynamic.md"
+    },
+    {
+      "id": "source.curvature",
+      "title": "EUREKA",
+      "locator": "Three speed curvature",
+      "reading_level": "extract",
+      "uri": "https://github.com/clickbytes/EUREKA/blob/2f3ff80f59625b193ce853fd73efb5bfc2cb18d8/experiments/R159/proof.md"
+    }
+  ]
+}
