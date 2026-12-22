@@ -14,33 +14,33 @@ flowchart TD
 
 ### [P071/F03](../papers/P071/registry.json) · 0.850
 
-Can bounded timing errors fake the three-work curvature?
+Can opposite velocities remove a momentum zero from the three-speed polynomial?
 
-R158 eliminates the momentum dial.
+Separate odd and even parts before taking divided differences.
 
 ### [P070/F04](../papers/P070/registry.json) · 0.848
 
-How wide is the one-speed chord gap for a bounded state derivative?
+Can finite error bars distinguish compensated transfer at two speeds?
 
-Quantify how rapidly reciprocal channels can switch.
+Propagate timing uncertainty through the paired observations.
 
 ### [P022/F03](../papers/P022/registry.json) · 0.846
 
-Which interior pulses distinguish partial sharing from alternating pure coupling?
+Which clock coupling is compatible with J changing across the transition?
 
-Compare the same retained interval with an interior split.
+Compare the derivative of the Legendre model with the normalized process.
 
 ### [P086/F05](../papers/P086/registry.json) · 0.844
 
-Can measured wall tractions bound changes in stress between speed settings?
+Which finite boundary terms cancel in energy minus velocity times impulse?
 
-Test the stationary subsystem assumption of the work estimator.
+Extend the stationary P086 cancellation to matched spacetime cuts.
 
 ### [P071/F05](../papers/P071/registry.json) · 0.842
 
-What reference regularity controls departures from quadratic work between probes?
+What assumptions bound nonquadratic contributions to the paired transfer?
 
-Extend the R158 finite bump obstruction.
+Use a fourth speed to challenge the J family.
 
 ## Reserve questions
 

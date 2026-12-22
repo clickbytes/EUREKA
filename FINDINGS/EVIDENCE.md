@@ -149,3 +149,8 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-109 · [R158 C](../experiments/R158/proof.md). Momentum transfer identifies the mean process share.
 - E-110 · [R158 D–E](../experiments/R158/proof.md). Three accounted works separate constant stress from quadratic curvature. The primary record lacks matched endpoints.
 - E-111 · [R158 F–G](../experiments/R158/proof.md). Two speeds test a binary reciprocal profile, with a persistent endpoint alias.
+- E-112 · [R159 §1](../experiments/R159/proof.md). Incremental equivalence leaves a constant J−B.
+- E-113 · [R159 §§2–3](../experiments/R159/proof.md). Matched-speed impulses reveal compensated changes at cubic order.
+- E-114 · [R159 §4](../experiments/R159/proof.md). Paired longitudinal stress cancels in the energy and impulse combination.
+- E-115 · [R159 §5](../experiments/R159/proof.md). Full boost compatibility excludes both extra terms under the stated model.
+- E-116 · [R159 §6](../experiments/R159/proof.md). Three magnitudes isolate the offset increment even with a common energy bias.

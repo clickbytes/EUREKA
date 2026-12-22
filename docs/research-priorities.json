@@ -1,10 +1,10 @@
 {
   "P071/F03": {
-    "question": "Can bounded timing errors fake the three-work curvature?",
-    "rationale": "R158 eliminates the momentum dial.",
-    "lost": "An error in r moves both axes.",
-    "recovered": "At exact speeds a common gain preserves the zero test.",
-    "failure": "Close speeds amplify response errors.",
+    "question": "Can opposite velocities remove a momentum zero from the three-speed polynomial?",
+    "rationale": "Separate odd and even parts before taking divided differences.",
+    "lost": "An additive momentum offset leaks into Y.",
+    "recovered": "A common energy offset cancels in curvature.",
+    "failure": "Reversal can alter the endpoint preparation.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "SEED",
@@ -24,11 +24,11 @@
     }
   },
   "P070/F04": {
-    "question": "How wide is the one-speed chord gap for a bounded state derivative?",
-    "rationale": "Quantify how rapidly reciprocal channels can switch.",
-    "lost": "An arbitrarily narrow transition mimics a jump.",
-    "recovered": "R158 excludes a continuous exact binary alias.",
-    "failure": "Unbounded derivatives erase the separation margin.",
+    "question": "Can finite error bars distinguish compensated transfer at two speeds?",
+    "rationale": "Propagate timing uncertainty through the paired observations.",
+    "lost": "The same speed error enters both axes.",
+    "recovered": "Z removes paired stationary stress.",
+    "failure": "Loose timing intervals admit coincident speeds.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "SEED",
@@ -48,11 +48,11 @@
     }
   },
   "P022/F03": {
-    "question": "Which interior pulses distinguish partial sharing from alternating pure coupling?",
-    "rationale": "Compare the same retained interval with an interior split.",
-    "lost": "Endpoint Hamiltonians can coincide.",
-    "recovered": "An interior pure phase has a distinctive impulse.",
-    "failure": "Unknown ordering can hide the chosen split.",
+    "question": "Which clock coupling is compatible with J changing across the transition?",
+    "rationale": "Compare the derivative of the Legendre model with the normalized process.",
+    "lost": "A velocity correction shifts the fixed-p rate.",
+    "recovered": "The original rate and compensation select zero share when equated.",
+    "failure": "Process-dependent readout can absorb a slope.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "SEED",
@@ -72,11 +72,11 @@
     }
   },
   "P086/F05": {
-    "question": "Can measured wall tractions bound changes in stress between speed settings?",
-    "rationale": "Test the stationary subsystem assumption of the work estimator.",
-    "lost": "Variable stress creates apparent curvature.",
-    "recovered": "Constant stress drops out of second differences.",
-    "failure": "Changing support state changes the coefficient.",
+    "question": "Which finite boundary terms cancel in energy minus velocity times impulse?",
+    "rationale": "Extend the stationary P086 cancellation to matched spacetime cuts.",
+    "lost": "Unpaired side fluxes contaminate the residual.",
+    "recovered": "Stationary longitudinal stress drops out.",
+    "failure": "A source crossing only one cut leaves a term.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "MATTER",
@@ -96,11 +96,11 @@
     }
   },
   "P071/F05": {
-    "question": "What reference regularity controls departures from quadratic work between probes?",
-    "rationale": "Extend the R158 finite bump obstruction.",
-    "lost": "Finite samples miss smooth perturbations.",
-    "recovered": "Momentum curvature bounds control interpolation.",
-    "failure": "A free velocity integration function defeats extrapolation.",
+    "question": "What assumptions bound nonquadratic contributions to the paired transfer?",
+    "rationale": "Use a fourth speed to challenge the J family.",
+    "lost": "Three settings always fit a quadratic.",
+    "recovered": "The curvature gives the offset increment in the restricted family.",
+    "failure": "Arbitrary calibration drift mimics curvature.",
     "units": "J, m/s and dimensionless responses",
     "labs": [
       "SEED",

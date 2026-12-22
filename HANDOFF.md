@@ -1,5 +1,7 @@
 # Current checkpoint · 2026-12-21
 
+[Session 14 · Compensated inertia](FINDINGS/session-14.md)
+
 [Session 13 · Inertia and finite transfer](FINDINGS/session-13.md)
 
 [Session 12 · Fundamental energy response](FINDINGS/session-12.md) · [Ranked follow-up](docs/NEXT-FIVE.md)
@@ -600,3 +602,7 @@ Second follow-up 5315553 (plan), 1c0326f (proof), E-106. The reference curve plu
 ## Session 13 · 2026-12-22
 
 R158, E-107–111. [Results and graph](FINDINGS/session-13.md), [review and pins](experiments/R158/RUN-001.md). Five arms plus three amendments in one analytical batch. Previous priorities in docs/session-12-priorities.json. Run bash experiments/R151/audit/replay.sh and .venv/bin/python experiments/R158/check.py. Regenerate with .venv/bin/python tools/research.py board > docs/NEXT-FIVE.md and run .venv/bin/python experiments/B02/check.py after commit. First action is to bound the effect of correlated timing errors on both coordinates of the three-work estimator. Then bound the two-speed chord gap for a regularity-limited transition. Physical realization of the additive stress ledger and empirical limits on J remain open.
+
+## Session 14 · 2026-12-22
+
+R159, E-112–116, five analytical arms, three follow-ups and two internal reviewers. [Graph and proofs](FINDINGS/session-14.md). [Commands, source revisions and limitations](experiments/R159/RUN-001.md). Prior queue archived in docs/session-13-priorities.json. Run bash experiments/R151/audit/replay.sh and .venv/bin/python experiments/R159/check.py. Regenerate with .venv/bin/python tools/research.py board > docs/NEXT-FIVE.md then run .venv/bin/python experiments/B02/check.py after committing. First next action is to freeze paired opposite velocities and derive the conditions under which reversing the apparatus removes a momentum zero. Preserve unknown timing and transverse boundary terms. Test fourth-speed residuals before interpreting a fitted curvature.
