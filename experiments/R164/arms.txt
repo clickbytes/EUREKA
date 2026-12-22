@@ -1,0 +1,4 @@
+PASS multipoles, Chebyshev normalization, translation Jacobian and arcsine moments
+PASS cubic-time annihilation, source-moment coefficient, and |J| bound: 7*R**3*W*(32*R*(sqrt(5) + 5) + 13*T*c)/(T**4*c**4)
+PASS quartic coefficient, finite contrast, Taylor remainder and matched-error gains
+PASS compensated local rate, fixed-v transfer, same-p endpoint phase, and distinct readings
