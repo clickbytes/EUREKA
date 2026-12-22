@@ -1,0 +1,3 @@
+# Dynamic branch · Can time-dependent exchanges imitate a curvature?
+
+After the stationary cancellation, retain the tilted constant-time slice and allow sources or side power between it and the reference cap. Derive the exact even residual with oriented terms. Test a closed two-component example in which local energy is reassigned at fixed positions with explicitly opposite source terms. Challenge equality for all subluminal boosts, including an unseen neighborhood of rest. Seek minimal information that removes the alias, and bound a false inertia increment under a signed power budget. No assumed microscopic implementation. Compare against R155 and R159. Exact controls only.
