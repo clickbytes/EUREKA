@@ -765,3 +765,5 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+R178 replay amendment — a late exact control triggered the clean-tree guard. Full verification at 2ad4a88 passed using the same commands and is recorded in [final.txt](experiments/R178/final.txt).
