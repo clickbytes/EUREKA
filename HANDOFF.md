@@ -887,3 +887,15 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 20 complete
+
+[R189 / E-146](experiments/R189/RUN-001.md), plan 13b9ba4, checked 361f957. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 147 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze a gap law. Endpoint temperatures → transition ratios → cumulative phase → missing history → independent clock test.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R189/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```
