@@ -1498,9 +1498,9 @@ graph TD
 | F04 | Probe response | CONDITIONAL | A=c²(Delta s/Delta K)(mu+1/r)y | matched metric, nonzero Delta K | R87 |
 | F05 | Two-radius inverse | CONDITIONAL | mu=ln(r1 d1/(r2 d2))/(r2-r1) | a<r1<r2, nonzero same-sign reversed signals, common gain, physical inverse mu>=0 | R87 |
 
-## [P041](../papers/P041/paper.pdf) · revision 1
+## [P041](../papers/P041/paper.pdf) · revision 2
 
-- **A01** Static exterior signed readout y=(A exp(-mu r)+B)/r+b with fixed nuisance coefficients
+- **A01** Static exterior signed readout y=(A exp(-mu r)+B)/r+b with fixed nuisance coefficients and common nonzero gain absorbed in observed units
 - **A02** Calibrated radii, bounded absolute readout errors
 - **A03** Calibrated force as negative radial derivative plus fixed offset
 - **A04** Pressure-modulated amplitude from P040 and finite grid budget
@@ -1508,10 +1508,10 @@ graph TD
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | Difference inverse | DERIVED | q=d_(j+1)/d_j=c_(j+1)/c_j=exp(-mu h); mu=-ln q/h | nonzero A, mu>0, equally spaced radii; known vs unknown offset | R88 |
-| F02 | Error intervals | DERIVED | e_j=eps(r_j+r_j+1); f_j=eps(r_j+2r_j+1+r_j+2) | deterministic conservative ratio interval | R88 |
+| F02 | Error intervals | DERIVED | e_j=eps(r_j+r_(j+1)); f_j=eps(r_j+2r_(j+1)+r_(j+2)) | denominator interval excludes zero, 0<q<1, sharp for one minimal record with independent closed reading boxes and unrestricted coefficients | R88 |
 | F03 | Force transform | CONDITIONAL | rJ-y=mu A exp(-mu r)+dr-b | known relative derivative calibration | R88 |
 | F04 | Distinct radii | DERIVED | four distinct radii identify nonzero exponential plus affine record | mu>0, A!=0 | R88 |
-| F05 | Small-range design | DERIVED | A=O(mu²) implies first difference O(mu³), second O(mu⁴) | fixed spacings, pressure source; declared finite grid | R88 |
+| F05 | Small inverse-range design | DERIVED | A=O(mu²) implies first difference O(mu³), second O(mu⁴) | fixed spacings, pressure source; declared finite grid | R88 |
 
 ## [P042](../papers/P042/paper.pdf) · revision 1
 
@@ -1544,20 +1544,20 @@ graph TD
 | F04 | History phase | CONDITIONAL | Phi_i=Delta_i0/hbar integral A_i N_i sqrt(1-v_i²/c²)dt | prescribed trajectory and diagonal response | R90 |
 | F05 | Alias interval | DERIVED | tau lies in intersection of periodic phase intervals | finite duration, known frequencies, chord error | R90 |
 
-## [P044](../papers/P044/paper.pdf) · revision 1
+## [P044](../papers/P044/paper.pdf) · revision 2
 
-- **A01** Affine-share continuum carrier with positive endpoint energies
+- **A01** Affine-share continuum carrier, 0<=b<=1, d>0, positive endpoint energies
 - **A02** Coherent two-branch common Gaussian momentum density, diagonal unitary
 - **A03** Native central-zone positive lattice dispersion and calibrated speed
-- **A04** Stipulated affine offset and known coin interval
+- **A04** Stipulated offset b d_lat and coin increment theta2-theta1=(1-b)d_lat with d_lat>0
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Fixed momentum secant | DERIVED | Delta H/d=b+(1-b)(M_prime+M)/(E_prime+E) | positive endpoints | R91 |
+| F01 | Fixed momentum secant | DERIVED | Delta H/d=b+(1-b)(M_prime+M)/(E_prime+E) | fixed signed p, positive endpoints. Speeds differ only for p!=0 and b<1. | R91 |
 | F02 | Matched-speed phase | DERIVED | Delta(H-pv)/d=b+(1-b)/gamma | common coordinate speed and specified path | R91 |
 | F03 | Packet visibility | CONDITIONAL | C=integral rho exp(-i DeltaH t/hbar) dp; linear visibility=exp(-(sigma_p Delta_v t/hbar)²/2) | Gaussian and Taylor bound | R91 |
 | F04 | Native lattice secant | DERIVED | Dbar=(theta2-theta1)^-1 integral sqrt(1-v²/cos²theta) dtheta | strict central branch, matched speed | R91 |
-| F05 | Share calibration | CONDITIONAL | b=(R-Dbar)/(1-Dbar); b_hat=b+(1-b)(Dbar-h)/(1-h) | nonzero speed, calibrated finite gap | R91 |
+| F05 | Share calibration | CONDITIONAL | b=(R-Dbar)/(1-Dbar); b_hat=b+(1-b)(Dbar-h)/(1-h) | nonzero matched speed, positive coin increment, 0<=b<1. Known total and moving gaps also fix b. At b=1 use R=1 with zero increment directly. | R91 |
 
 ## [P045](../papers/P045/paper.pdf) · revision 1
 
