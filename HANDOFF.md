@@ -1,6 +1,8 @@
 # Current checkpoint · 2026-12-24
 
-[Next 30 minutes · R214](docs/STO-R214-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
+[Next 30 minutes · R216](docs/STO-R216-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
+
+[Session 23 · Sharing patterns and finite-window clocks](FINDINGS/session-23.md) · [P105](papers/P105/paper.pdf) · [S4 note](docs/STO-S4-TRANSFER.md) · [R216 plan](experiments/R216/PLAN.md)
 
 [Session 22 · Overlapping windows](FINDINGS/session-22.md) · [P103](papers/P103/paper.pdf) · [P104](papers/P104/paper.pdf) · [R214 plan](experiments/R214/PLAN.md)
 
@@ -1216,3 +1218,26 @@ git diff --check
 ~~~
 
 Next graph under d9307c3. Start with the incidence rows for the six pair-arm pieces. F01 and independent F03 run alongside the F05 interval check. Compare F02 and F03 before attempting F04. Resolve the first disagreement before publication. Throughput this planning session was zero new research targets.
+
+## 2026-12-24 · Session 23 · R214 and R215
+
+[Reader summary](FINDINGS/session-23.md) · [Release guide](FINDINGS/sto-v0.6.0/README.md) · [Full verification](experiments/R214/verification.txt) · [Next graph](docs/STO-R216-30-MIN.md)
+
+Base 2aa4dcc05eb86702732e5453d5c31498927f5589. R214 plan d9307c3 with audit detail 9f4ebc2, R215 protocol 02e1c15. Examples visible. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4 read only. Execution 8e1e664, priorities board ef4e8ac, separate R216 plan 2579454. This 30-minute slot produced five new linked steps R214/F01–F05 (P105, chapter 34, E-170) and five scoped reviews R215/F01–F05 (E-171 reviewing E-154). Five worker assignments ran in waves with up to three concurrent workers. No speedup estimate. Both conclusions remain conditional. Acceptance of the proposed S4 note stays with the STO author.
+
+Free column gains give nested ratio ranges, while known gains permit incomparable share vectors. The exact u=5/2 witness excludes pairs. The separate review distinguishes a weighted mean from a constant local history. See the [retained corrections](FINDINGS/session-23.md#corrections-and-reproduction), [piece audit](experiments/R214/box-audit.txt), [registry replay](papers/P105/registry-replay.txt) and [browser checks](FINDINGS/sto-v0.6.0/atlas-checks.txt). The reader guide gives exact rendering and browser commands. The legacy numerical regression remains separate.
+
+~~~sh
+.venv/bin/python experiments/R214/check.py
+.venv/bin/python experiments/R214/box-audit.py
+.venv/bin/python experiments/R215/check.py
+.venv/bin/python tools/check.py --analytical --write
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python tools/atlas_coverage.py
+NODE_PATH=/tmp/r212/node_modules node tools/atlas_math.cjs
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff 2aa4dcc HEAD --check
+~~~
+
+Next action — execute [R216/F01](experiments/R216/PLAN.md) under 2579454. Normalize both channels using the same reciprocal gain per window. How much gain uncertainty removes separation, and does a shared reference change the threshold? No R216 result is asserted.

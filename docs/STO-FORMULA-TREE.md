@@ -1,6 +1,6 @@
 # Special Theory of Objectivity · derivation tree
 
-[Next 30 minutes](STO-R214-30-MIN.md) · [R214 protocol](../experiments/R214/PLAN.md) · [Session 22 · R212 and R213](../FINDINGS/session-22.md) · [Earlier work graph](STO-45-MIN.md)
+[Next 30 minutes](STO-R216-30-MIN.md) · [R216 protocol](../experiments/R216/PLAN.md) · [Session 23 · R214 and R215](../FINDINGS/session-23.md) · [Earlier work graph](STO-45-MIN.md)
 
 Original design, 2026-12-23. The [chapter index](#chapter-index) tracks execution. The original graph below records proposed dependencies. Start with A12 (shared premises), A10 (constants), A09 (mass) and A08 (rates). Keep the [ranked queue](NEXT-FIVE.md) available for later comparison.
 
@@ -79,7 +79,8 @@ flowchart TD
  R199 --> R200["31 · Two windows and their union"]
  R200 --> R212["32 · Overlapping windows"]
  R212 --> R213["33 · Many windows with one common part"]
- R213 -. different incidence .-> R214["Plan · Pairwise overlaps"]
+ R213 -. different incidence .-> R214["34 · Sharing patterns"]
+ R214 -. bounded gains .-> R216["Plan · Relative calibration"]
 ~~~
 
 ## Subject areas
@@ -91,7 +92,7 @@ flowchart TD
 | [III · Radiation and cavities](../atlas/sto.html#part-cavities) | 11–16 | How do boundaries and stresses determine equilibrium? |
 | [IV · Photon transport](../atlas/sto.html#part-transfer) | 17–19 | How do direction and recoil affect energy transfer? |
 | [V · Thermometry](../atlas/sto.html#part-temperature) | 20–25 | Which thermal histories fit the readings? |
-| [VI · Clock models and inference](../atlas/sto.html#part-inference) | 26–33 | What can calibrated or uncertain data exclude? |
+| [VI · Clock models and inference](../atlas/sto.html#part-inference) | 26–34 | What can calibrated or uncertain data exclude? |
 
 ## Chapter index
 
@@ -132,3 +133,4 @@ Each row links to the run record with assumptions, exact controls, source pins a
 | 31 · Two windows and their union | [R200](../experiments/R200/RUN-001.md) | 28, 29, 30 | Joint ratio intervals reduce to affine constraints. Incompatible nominal order has an exact log-graph threshold. |
 | 32 · Overlapping windows | [R212](../experiments/R212/RUN-001.md) | 31 | A common reading sharpens the admissible action fraction or excludes the model. |
 | 33 · Many windows with one common part | [R213](../experiments/R213/RUN-001.md) | 32 | For one shared piece the nominal-line threshold needs at most a quadratic on each branch. |
+| 34 · Sharing patterns | [R214](../experiments/R214/RUN-001.md) | 32, 33 | With free gains a union ratio can exclude pairs while allowing a common overlap. |

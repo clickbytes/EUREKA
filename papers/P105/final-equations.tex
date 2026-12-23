@@ -1,0 +1,47 @@
+\titleline{Three gated windows and their union}
+\small
+Each exclusive piece and every specified shared piece has positive
+corrected action in both channels. One column gain after integration,
+one positive line $C=\alpha A+\beta B$ and common sampling.
+Local ratios $x_i=B_i/A_i$, union ratio $u=B_U/A_U$, all positive.
+No separate intersection reading.
+
+\heading{F01 \quad Incidence by channel}
+Let $w_i$ be each corrected window count divided by its corrected
+union count, $s=\sum_iw_i$. Apply separately to A and B, with
+$w_i^B=x_i w_i^A/u$.
+\[
+ \begin{aligned}
+ k=2 &: \quad 0<w_i<1,\quad 1<s<2,\\
+ k=3 &: \quad r=(s-1)/2>0,\quad w_i>r.
+ \end{aligned}
+\]
+\heading{F02--03 \quad Exact ratios with free gains}
+Let $M_k(x)$ sum the $k$ largest entries, sorting the reciprocal
+vector separately.
+\[
+ \boxed{\quad 1/M_k(1/x)<u<M_k(x).\quad}
+\]
+\begin{center}
+\begin{tabular}{l|ccc}
+Arm & Shared masks & $x=(1,1,1)$ & $u=5/2$ for these $x$\\ \hline
+$k=2$ & $12,13,23$ & $(1/2,2)$ & Excluded\\
+$k=3$ & $123$ & $(1/3,3)$ & Admitted
+\end{tabular}
+\end{center}
+\heading{F04 \quad Independent errors}
+For nonempty projected intervals $[l_i,H_i]$ and $[l_U,H_U]$
+at fixed calibration require
+\[
+ l_U<M_k(H),\qquad H_U>1/M_k(1/l).
+\]
+For nominal columns on the same line and uniform natural-log
+half-width $\varepsilon\ge0$ this becomes
+\[
+ \boxed{e^{4\varepsilon}>\max\left(\frac{u}{M_k(x)},\frac{1}{uM_k(1/x)}\right).}
+\]
+\heading{F05 \quad One proper-time axis}
+Counting connected components by window for freely placed gates,
+\[
+ \boxed{\min\sum_{i=1}^3 \#\mathrm{components}(W_i)=4\quad\text{in either arm}.}
+\]

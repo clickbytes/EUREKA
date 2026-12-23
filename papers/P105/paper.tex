@@ -1,0 +1,260 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P105 / REV 1}
+\input{../style.tex}
+\newcommand{\page}[1]{\newpage\banner{WORKING PAPER / R214}\titleline{#1}}
+\newcommand{\eps}{\varepsilon}
+\begin{document}
+\banner{WORKING PAPER / R214}
+\titleline{Which observations shared the same events?}
+
+Three gated recordings can agree exactly in channel ratio while their
+union has a different ratio. How far can it move? For two specified
+patterns the answer is the sum of the $k$ largest local ratios in one
+direction and a reciprocal sum in the other. Here $k=2$ for three
+pairwise overlaps without a triple, and $k=3$ for one triple without
+pairwise-only pieces. Every interior value has a constructive witness.
+The test can exclude the pair pattern while admitting the triple.
+A single interruption in just one recording suffices to realize either
+pattern on a proper-time line.
+
+\heading{F01 \quad Put each event in exactly one piece}
+Use three recordings $W_i$ and their union $U$ on one proper-time
+history. A mask $S$ lists exactly the recordings containing a piece.
+Every listed piece has strictly positive finite duration. There are no
+other pieces inside the union. No separate intersection reading is used.
+
+\begin{center}
+\begin{tabular}{lll}
+Arm & Exclusive masks & Shared masks\\ \hline
+Pair, $k=2$ & $1,\ 2,\ 3$ & $12,\ 13,\ 23$\\
+Common, $k=3$ & $1,\ 2,\ 3$ & $123$
+\end{tabular}
+\end{center}
+
+Integrate positive energies $\Lambda,v$ in joules on each piece.
+The letter $v$ here denotes energy. With stable positive species
+factors in Hz/J, write its corrected pure cycle counts as
+\[
+ A_S=\rho_A\int_S\Lambda\,d\tau,\qquad
+ B_S=\rho_B\int_S v\,d\tau .
+\]
+The third response has energy $\Lambda+v$, so corrected
+$C_S=\alpha A_S+\beta B_S$ with $\alpha=\rho_C/\rho_A$,
+$\beta=\rho_C/\rho_B$. Each measured column is its sum of corrected
+piece triples times one free positive dimensionless gain $g_j$.
+The union counts each piece once. All channels use the same local
+events and unwrapped cycles.
+
+Require the same positive calibration line in every observed column.
+Let $x_i=B_i/A_i$ and $u=B_U/A_U$, unchanged by the gains. The
+calibration is fixed across the two arms. Any positive corrected pairs
+can be realized with constant energies on freely chosen positive
+durations. These assumptions extend the clock model of P103 and P104.
+
+\page{Window shares and their two different domains}
+Normalize one corrected channel to unit union. Denote the local shares
+by $w_i$, their sum by $s$, and exclusive weights by $e_i$. This
+normalization is repeated independently for the second channel.
+The two window-share vectors must be related by $z_i=x_iw_i/u$.
+
+\heading{Common arm}
+For common weight $r$ the local shares are $w_i=e_i+r$, and
+$1=\sum e_i+r$. Subtracting gives the inverse
+\[
+ r=(s-1)/2,\qquad e_i=w_i-r.
+\]
+Thus $r>0$ and all $w_i>r$ are necessary and sufficient. In particular
+$w_i<1$ follows from the positive exclusive weights of the other windows.
+
+\heading{Pair arm}
+Write $p_i$ for the weight of the pair opposite window $i$. With
+$P=\sum p_i$, the equations read
+\[
+ w_i=e_i+P-p_i,\qquad 1=\sum e_i+P,\qquad P=s-1.
+\]
+Necessarily $0<w_i<1$ and $1<s<2$. Conversely let
+\[
+ b_i=\max(0,P-w_i),\qquad
+ p_i=b_i+\frac{P-\sum_j b_j}{3},\qquad e_i=w_i-P+p_i.
+\]
+To see that $\sum b_i<P$, consider the number of positive $b_i$.
+Zero or one gives the strict inequality directly. Two require
+$P<w_i+w_j$, since the remaining window share is below one. Three
+require $2P<s$, which is just $s<2$. Thus every weight is positive
+and the union adds to one.
+
+\heading{An important distinction}
+The two domains of shares are incomparable. The vector
+$(4/5,4/5,4/5)$ admits a common piece but exceeds the pair sum bound.
+The vector $(1/10,4/5,4/5)$ admits pairs but its smallest share is
+below the required common weight $7/20$. Even $s=2$ can occur in
+the common arm, for instance with each share $2/3$. The next result
+shows that after eliminating the unknown shares the two domains of
+ratios are nested.
+
+\page{Eliminate all unobserved positive weights}
+\heading{F02 \quad The sharp range}
+For a positive vector $x$ let $M_k(x)$ sum its $k$ largest entries.
+Ties leave this sum unchanged. Write $1/x$ componentwise. The exact
+range is
+\[
+ \boxed{\quad \frac1{M_k(1/x)}<u<M_k(x).\quad}
+\]
+For a mask $S$ let $d_S=\sum_{i\in S}x_i-u$. Then
+\[
+ \sum_S d_S A_S
+ =\sum_i x_i A_i-uA_U
+ =\sum_i B_i-B_U=(k-1)\sum_{|S|=k} B_S>0 .
+\]
+Thus some $d_S>0$. The largest mask sum is $M_k(x)$, proving the upper
+bound. Exchanging the pure channels proves the other bound. Both are
+strict, even in a tie. Every pair-arm range is strictly inside the
+corresponding common-arm range.
+
+\heading{A direct positive inverse}
+First suppose $u>\min x$. A singleton has negative slope $d_-$ and
+a shared mask has positive slope $d_+$. In numerical cycle units start
+with $A_S=1$ on every piece. Target the excess
+$\delta=\min x$ in these units. Compute $D=\delta-\sum_S d_S$.
+If $D\ge0$ increase the positive-slope weight by $D/d_+$, otherwise
+increase the negative-slope weight by $D/d_-$. Thus no weight decreases
+and $\sum_S d_S A_S=\delta$.
+
+Divide a total $B$ of $\delta/(k-1)$ equally among the shared masks.
+Each window receives $2\delta/3$ for pairs or $\delta/2$ for the triple.
+Set each exclusive $B$ equal to $x_i A_i$ less that window's shared
+contribution. It stays positive since $A_i\ge1$ and $x_i\ge\delta$.
+The excess identity now gives $B_U=uA_U$ exactly.
+
+If $u\le\min x$ and some $x_i>u$, repeat with reciprocal data and
+exchange the result back. When every $x_i=u$, set every $A_S=1$ and
+$B_S=u$. Finally choose $g_j$ as measured A divided by corrected A.
+All B readings follow by ratio, and all C readings by calibration.
+
+\page{Three equal window ratios can separate the arms}
+\heading{F03 \quad A count table with a strict decision}
+Take observed local columns $(1,1,2)$ and union $(1,u,1+u)$ in
+cycles, with $\alpha=\beta=1$. The pair arm admits $(1/2,2)$,
+while the common arm admits $(1/3,3)$.
+
+\begin{center}
+\begin{tabular}{c|ccccc}
+$u$ & $2/5$ & $1/2$ & $1$ & $2$ & $5/2$ \\ \hline
+Pair & no & no & yes & no & no\\
+Common & yes & yes & yes & yes & yes
+\end{tabular}
+\end{center}
+
+An independent rejection follows without the full inverse. Each
+local $B-A$ is zero. Summing these three differences double counts
+the pairs. Hence
+\[
+ B_U-A_U=\sum_{|S|=2}(A_S-B_S)
+       <\sum_{|S|=2}A_S<A_U.
+\]
+Exchange A and B to exclude $u\le1/2$ as well.
+
+\heading{Explicit histories for the common arm}
+The following are corrected cycle pairs. C is always their sum.
+\begin{center}
+\begin{tabular}{c|cccc}
+$u$ & Each exclusive & Common & Each window & Union\\ \hline
+$1$ & $(1,1)$ & $(1,1)$ & $(2,2)$ & $(4,4)$\\
+$2$ & $(1/4,9/8)$ & $(1,1/8)$ & $(5/4,5/4)$ & $(7/4,7/2)$\\
+$5/2$ & $(1/18,67/72)$ & $(1,1/8)$ & $(19/18,19/18)$ & $(7/6,35/12)$
+\end{tabular}
+\end{center}
+
+For the last row choose local gains $18/19$ and union gain $6/7$.
+For any row, divide by the corrected A of each column to recover the
+nominal readings. Swap A and B before that operation for reciprocal
+controls. At $u=1$ the pair arm can instead place $(1,1)$ on all six
+pieces and use gains $1/3$ locally and $1/6$ in the union. Identical
+observations then leave the event structure ambiguous.
+
+A reading of $5/2$ selects the common arm only within this two-arm
+comparison. Other masks, different gains by channel or a nonlinear
+response would require a separate test.
+
+\page{When does the distinction disappear?}
+\heading{F04 \quad Closed count boxes at fixed calibration}
+For each column and prospective ratio $x$, intersect the three positive
+intervals for A given by the A box, the B box divided by $x$ and the C
+box divided by $\alpha+\beta x$. The admissible ratios form a closed
+interval: they are the continuous image of a compact convex slice of
+the positive count box. Reject an empty slice. Otherwise write the
+projected local intervals as $[l_i,H_i]$ and the union interval as
+$[l_U,H_U]$. The columns have independent boxes.
+\[
+ \boxed{\quad l_U<M_k(H),\qquad H_U>1/M_k(1/l).\quad}
+\]
+Indeed both limiting functions are continuous and nondecreasing in
+each coordinate. The union of the open ranges over the local box
+is connected: it is the image of the box times $(0,1)$ under linear
+interpolation between the two limits. It is open, with infimum and
+supremum given by the indicated corners. Intersect with the union box.
+This argument permits different corners for the two tests.
+
+\heading{Uniform log errors on a nominal common line}
+Let every nominal count $z$ vary independently within $[z/t,zt]$,
+$t=e^\eps\ge1$. Since nominal C equals $\alpha A+\beta B$ with
+positive coefficients, all allowed pure counts generate a C within
+its box. Every nominal ratio $x$ ranges over $[x/t^2,xt^2]$. Thus
+for $K=t^4$ the exact decision is
+\[
+ K>\max\left(\frac{u}{M_k(x)},\frac{1}{uM_k(1/x)}\right),\quad K\ge1.
+\]
+A threshold below one admits zero error. At or above one, contact
+is excluded. For $x=(1,1,1)$ and $u=5/2$ the pair arm needs
+$\eps>\ln(5/4)/4$. At $u=2$ any positive error suffices, but zero fails.
+The common arm already fits both examples at zero.
+
+At $t=6/5$ take each local triple $(5/6,6/5,61/30)$ and union
+$(6/5,25/12,197/60)$. Each satisfies $C=A+B$, lies in the boxes
+for $u=5/2$, and the six-piece construction applies. The local triple
+$(5/6,6/5,2)$ also lies in the box but fails calibration. A general
+off-line tolerance needs another argument.
+
+\page{One interruption suffices}
+\heading{F05 \quad What a continuous recording rules out}
+Consider three connected intervals of positive duration on a single
+proper-time axis. Endpoints of zero measure do not contribute action.
+
+In the pair arm every two intervals must overlap in positive length.
+Take the latest start and earliest end. If they belong to different
+intervals their pair overlaps, so the latest start is strictly before
+the earliest end. If they belong to one interval, that interval has
+positive length. Either way a positive triple intersection is forced.
+
+In the common arm a positive triple intersection is required. Only a
+unique earliest start can give a window an exclusive part on the left,
+and only a unique latest end can give one on the right. At most two
+windows can have positive exclusive parts. Both arms are therefore
+impossible for three uninterrupted recordings.
+
+\heading{Minimum number of connected components}
+Use consecutive half-open slots $[j,j+1)$ in seconds, starting at zero.
+Each entry names the recordings open in that slot.
+\begin{center}
+\begin{tabular}{l|cccccc|c}
+Arm & 0 & 1 & 2 & 3 & 4 & 5 & Components by window\\ \hline
+Pair & 1 & 12 & 2 & 23 & 3 & 13 & $(2,1,1)$\\
+Common & 1 & 123 & 2 & 3 & & & $(1,1,2)$
+\end{tabular}
+\end{center}
+Adjacent active slots merge. Each pattern needs exactly four connected
+components in total at minimum. With known gains one can also test the
+share constraints on page 2 directly for both channels. A separately
+identified positive triple intersection rejects pair-only incidence.
+A null reading requires an independent sensitivity and coverage check.
+
+\heading{Sources, checks and scope}
+{\small EUREKA P103 at 4efbc8a and P104 at 6498ee3. STO comparison
+27f8d86, S4 concerns rates. R214 plan d9307c3 and audit 9f4ebc2.
+See experiments/R214/check.py and box-audit.py. Exact piece
+inequalities agreed in 2200 projected box systems per arm on the grid
+$\{1,2,3,4\}$. These finite controls supplement the proof. There are
+no experimental data or novelty claims. Other incidence patterns
+and bounds under shared gain uncertainty remain open.}
+\finalpage
+\end{document}

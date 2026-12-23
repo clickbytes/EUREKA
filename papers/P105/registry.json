@@ -1,0 +1,43 @@
+{
+  "paper": "P105",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Three gated windows and their union. All three singleton pieces and either all three pair-only pieces (k=2) or one triple (k=3). Each has positive finite proper duration and two positive actions.",
+    "A02": "P103 responses in J with stable positive coefficients in Hz/J. Unwrapped counts, free positive gains after integration, a shared positive calibration C=αA+βB. No measured intersection.",
+    "A03": "Independent closed positive count boxes at fixed calibration. For the scalar threshold all nominal columns lie on the line and have the same log half-width ε.",
+    "A04": "Freely placed gates on one proper-time line. Endpoints carry zero action."
+  },
+  "equations": [
+    {
+      "id": "F01", "model": "Shares by channel", "status": "CONDITIONAL",
+      "parents": ["A01","A02","P104/F01"],
+      "expression": "s=Σwᵢ. Pair iff 0<wᵢ<1 and 1<s<2. Common iff wᵢ>(s−1)/2>0.",
+      "domain": "wᵢ is each corrected local count divided by union count in the same channel. Apply separately to A and B.", "check": "R214"
+    },
+    {
+      "id": "F02", "model": "Sharp mask bounds", "status": "CONDITIONAL",
+      "parents": ["F01","P104/F02"],
+      "expression": "1/Mₖ(1/x)<u<Mₖ(x), where Mₖ sums the k largest entries.",
+      "domain": "xᵢ and u are B/A in each window and the union. Re-sort reciprocals. All limits are strict.", "check": "R214"
+    },
+    {
+      "id": "F03", "model": "One-way separation", "status": "CONDITIONAL",
+      "parents": ["F02"],
+      "expression": "x=(1,1,1) gives pair range (1/2,2) and common range (1/3,3).",
+      "domain": "At u=5/2 the pair arm fails. At u=1 both arms admit the same raw triples with different gains.", "check": "R214"
+    },
+    {
+      "id": "F04", "model": "Box decision and tolerance", "status": "CONDITIONAL",
+      "parents": ["F02","A03","P102/F03"],
+      "expression": "lᵤ<Mₖ(H) and Hᵤ>1/Mₖ(1/l). Nominal line fit iff exp(4ε)>max(u/Mₖ(x),1/(u Mₖ(1/x))).",
+      "domain": "Require nonempty projected intervals [l,H]. For F03 at u=5/2 the pair arm requires ε>ln(5/4)/4.", "check": "R214"
+    },
+    {
+      "id": "F05", "model": "Minimum gate complexity", "status": "CONDITIONAL",
+      "parents": ["A01","A04","F01"],
+      "expression": "Minimum sum of connected components across the three windows equals four in either arm.",
+      "domain": "One interrupted recording suffices. Three unbroken intervals realize neither arm. No inference of elapsed time.", "check": "R214"
+    }
+  ]
+}
