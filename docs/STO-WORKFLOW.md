@@ -1,7 +1,7 @@
 # Working on the STO formula atlas
 
-**Ready to run · [R171 · Multiple clocks and constants](../experiments/R171/PLAN.md)**
-Start at [chapter 01, node N](../atlas/sto.html#N). Can three transitions distinguish two changing parameters? The plan is frozen at ff6c51e. No chapter 02 results have been accepted yet.
+**Completed · [R171 · Multiple clocks and constants](../experiments/R171/PLAN.md)**
+Start at [chapter 01, node N](../atlas/sto.html#N). Can three transitions distinguish two changing parameters? The plan is frozen at ff6c51e. [Chapter 02 results](../experiments/R171/RUN-001.md) are available. Next consider a calibrated fourth transition. The prompts below are examples for replay.
 
 ## Start a session
 

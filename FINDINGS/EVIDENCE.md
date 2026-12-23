@@ -168,3 +168,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-125 · [R168](../experiments/R168/RUN-001.md). Spatial tail, exchange variation and correlated raw-speed correction.
 - E-126 · [R169](../experiments/R169/RUN-001.md). Monotone phase anchor and a two-beat fold.
 - E-127 · [R170](../experiments/R170/RUN-001.md). Conditional clock and mass sensitivities, finite counterexample and rank loss.
+- E-128 · [R171](../experiments/R171/RUN-001.md). Three clocks, local recovery and a reciprocal pair of indistinguishable states.

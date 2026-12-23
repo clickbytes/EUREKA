@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mass &amp; clocks · STO formula atlas</title>
+<title>STO formula atlas · Clocks and scales</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#192f34;background:#f8f6ef;font:17px/1.6 system-ui,sans-serif}
 header,footer{background:#122f35;color:#fcf9ef}header>div,main,footer>div{max-width:1180px;margin:auto;padding:28px 5%}
@@ -25,15 +25,24 @@ summary{cursor:pointer;color:#11685d;font-weight:600}details{margin:20px 0}
 footer a{color:#ace5d7}footer{font-size:15px}a{overflow-wrap:anywhere}nav p{font-size:14px;color:#516963}
 @media(max-width:760px){main{display:block;padding-top:24px}nav{position:static;margin-bottom:32px}nav a{padding:6px}nav a strong{display:inline;margin-right:8px}svg{height:20px}}
 @media print{nav,button{display:none}main{display:block}section{break-before:page}section:first-child{break-before:auto}header,footer,small,header p,footer a{color:black;background:white}body{font-size:12pt}.eq{font-size:15pt}}
+nav{max-height:calc(100vh - 48px);overflow:auto;padding-right:6px}
+nav details{margin:0 0 12px}nav summary{font:normal 19px/1.5 Georgia,serif;padding:10px 0;border-top:1px solid #b7c6bf}
+nav details>a{width:85%;margin:auto}nav .step{margin:0 auto 6px}
+.chapters{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.chapters a{color:#bcefe1;border-bottom:1px solid #619486;text-decoration:none}
+@media(max-width:760px){nav{max-height:none}footer code{overflow-wrap:anywhere}}
+@media print{.chapters{display:none}}
 </style>
 <header><div>
-<div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas &nbsp; 01</small><button onclick="window.print()">Print atlas</button></div>
-<h1>Mass &amp; clocks</h1>
-<p>Special Theory of Objectivity &nbsp; · &nbsp; Can a mass ratio predict a clock ratio?</p>
+<div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
+<h1>Clocks &amp; scales</h1>
+<p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a></div>
 </div></header>
 <main>
 <nav aria-label="Derivation map">
-<h3>Derivation map · R170</h3>
+<h3>Derivation map</h3>
+<details open><summary>01 · Mass &amp; clocks</summary>
 <a href="#X"><strong>X</strong>Scale ratio</a>
 <svg viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V14H25V28 M50 14H75V28"/></svg>
 <div class="fork"><a href="#M"><strong>M</strong>Masses</a><a href="#C"><strong>C</strong>Clocks</a></div>
@@ -42,11 +51,19 @@ footer a{color:#ace5d7}footer{font-size:15px}a{overflow-wrap:anywhere}nav p{font
 <svg viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V28"/></svg>
 <a href="#N"><strong>N</strong>Elimination</a>
 <p>Select a node to jump to its derivation. The two middle branches use independent physical assumptions.</p>
+</details>
+<details open><summary>02 · Three clocks</summary>
+<a class="step" href="#R171-F01">01 · Ratios</a>
+<a class="step" href="#R171-F02">02 · Sensitivities</a>
+<div class="fork"><a href="#R171-F03">03 · Inverse</a><a href="#R171-F04">04 · Hidden</a></div>
+<svg viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M25 0V14H75V0 M50 14V28"/></svg>
+<a href="#R171-F05">05 · Two states</a>
+</details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
 <article>
 <section id="X">
-<b>01 &nbsp; / &nbsp; Definition · STO S1</b>
+<b>Chapter 01 · Mass &amp; clocks &nbsp; / &nbsp; Definition · STO S1</b>
 <h2>What survives a change of scale?</h2>
 <p>Compare two systems A and B side by side at each of two events. Keep the environment and measurement convention fixed. Let L denote the QCD scale and v the Higgs scale, both positive energies in joules.</p>
 <div class="eq">x = v / L<br>(λv) / (λL) = x &nbsp; for λ &gt; 0</div>
@@ -101,13 +118,64 @@ The finite changes are factors of 3/2 and 3. Agreement at one point cannot justi
 <p>Let a second positive parameter y contribute α d ln y and β d ln y to the mass and clock responses respectively. Substitution changes the left side to</p>
 <div class="eq">(κα − μβ) d ln y</div>
 <p>Parallel response vectors hide the second parameter. For example, r = xy and s = (xy)² satisfy the null relation for any y. A vanishing residual cannot identify a unique cause.</p></details>
-<div class="note"><b>Next question</b><br>Can a third transition separate two independent changes? Its response must add a direction missing from the first two measurements.</div>
+<div class="note"><b>Next question</b><br>Can a third transition separate two independent changes? Follow the <a href="#R171-F01">three-clock derivation</a> to see which responses suffice.</div>
+</section>
+<section id="R171-F01">
+<b>Chapter 02 &nbsp; / &nbsp; R171 · F01 · Ratios</b>
+<h2>Can three clocks distinguish two changes?</h2>
+<p>Two independent responses suffice for first-order recovery. Three distinct frequencies alone give no such guarantee. This chapter tests what the <em>ratios</em> tell us when the transition laws are known.</p>
+<p>Place A, B and C together in one local rest frame. Compare the same events, preparation and environment. As in <a href="#C">chapter 01</a>, let L be the QCD energy in J, x = v/L and h the Planck constant in J s. Introduce a hypothetical second positive dimensionless parameter y. Assume known, positive, continuously differentiable Fᵢ on an open domain.</p>
+<div class="eq">hνᵢ = L Fᵢ(x,y)<br>r = ν<sub>A</sub>/ν<sub>C</sub> = F<sub>A</sub>/F<sub>C</sub><br>s = ν<sub>B</sub>/ν<sub>C</sub> = F<sub>B</sub>/F<sub>C</sub></div>
+<p>The factor L/h cancels. Here r and s denote the two clock ratios in this chapter. The remaining comparison A/B equals r/s, so (A/B)(B/C)(C/A) = 1 for the same readings. This is a closure check. It cannot provide a third independent measurement.</p>
+<details open><summary>What changes if A sets the reference?</summary>
+<p>The pair (C/A, B/A) becomes (1/r, s/r). In log coordinates the transformation is (R,S) ↦ (−R,S−R), where R = ln r and S = ln s. Applying it twice recovers the original pair.</p></details>
+</section>
+<section id="R171-F02">
+<b>R171 · F02 &nbsp; / &nbsp; From F01</b>
+<h2>Subtract the reference response</h2>
+<p>For each transition define a row Kᵢ. Hold y fixed in the first derivative and x fixed in the second. The other dimensionless inputs stay fixed throughout.</p>
+<div class="eq">Kᵢ = (x ∂ₓFᵢ/Fᵢ, y ∂ᵧFᵢ/Fᵢ)<br>(a, b) = K<sub>A</sub> − K<sub>C</sub><br>(c, d) = K<sub>B</sub> − K<sub>C</sub></div>
+<p>Set u = d ln x and w = d ln y. Differentiate ln r = ln F<sub>A</sub> − ln F<sub>C</sub> and likewise for s. All entries are dimensionless. The letter c here is a matrix entry.</p>
+<div class="eq">p = d ln r = au + bw<br>q = d ln s = cu + dw</div>
+<p>The two rows form the Jacobian J. Multiplying all Fᵢ by any common positive smooth function adds the same logarithmic gradient to every Kᵢ. It cancels in J. Setting K<sub>C</sub> to zero just because C supplies the reference would generally give the wrong answer.</p>
+</section>
+<section id="R171-F03">
+<b>R171 · F03 &nbsp; / &nbsp; Inverse from F02</b>
+<h2>Recover two small changes</h2>
+<p>Multiply the first equation by d and subtract b times the second to remove w. To remove u, subtract c times the first equation from a times the second.</p>
+<div class="eq">Δ = ad − bc<br>Δu = dp − bq<br>Δw = aq − cp</div>
+<p>Divide only when Δ ≠ 0. Substitution gives (adp − abq + abq − bcp)/Δ = p and (cdp − bcq + adq − cdp)/Δ = q. For (F<sub>A</sub>, F<sub>B</sub>, F<sub>C</sub>) = (x,y,1) we recover u = p and w = q. Changing reference as in F01 negates the first row and subtracts the old first row from the second. The determinant changes sign, preserving rank.</p>
+<div class="note"><b>Regular but fragile</b>
+<p>Take rows (1,1) and (1,1+ε), realized by xy and xy<sup>1+ε</sup> relative to 1. Then w = (q−p)/ε and u = p−w. An additive error δ in q alone shifts w by δ/ε and u by −δ/ε. The linear amplification has no finite bound as ε approaches zero. At zero, q must equal p.</p></div>
+</section>
+<section id="R171-F04">
+<b>R171 · F04 &nbsp; / &nbsp; Singular cases from F02</b>
+<h2>Which changes disappear?</h2>
+<p>At rank one, take any nonzero row (g,h). Both rows annihilate (h,−g), so compatible measurements admit infinitely many differential inputs. If the second row is λ times the first, require q = λp. If the first row vanishes and the second does not, require p = 0.</p>
+<div class="eq">F = (xy, (xy)², 1)<br>p = u + w &nbsp; · &nbsp; q = 2p</div>
+<p>For every t &gt; 0 the substitution (tx,y/t) preserves xy exactly. Even finite changes along that curve disappear. A record (p,q) = (0,1) is incompatible with this differential model.</p>
+<p>At rank zero both rows vanish. Only (0,0) is compatible and every input gives that differential. For F = (x,x,x) both ratios are identically one. Zero input gives zero output at every rank. A zero output forces zero input only at full rank in the linear system.</p>
+<details open><summary>What does the original STO assumption allow?</summary>
+<p>With Fᵢ = Qᵢ(aᵢ + bᵢx), fixed Qᵢ &gt; 0 and nonnegative coefficients giving positive gaps, Kᵢ = (xbᵢ/(aᵢ+bᵢx),0). The y column is zero. Rank is one if the x sensitivities differ, zero if they all agree. Adding more clocks of this form cannot reveal y. The two-parameter model above changes the source assumption.</p></details>
+</section>
+<section id="R171-F05">
+<b>R171 · F05 &nbsp; / &nbsp; F03 meets F04</b>
+<h2>Two states, the same readings</h2>
+<p>A nonzero determinant gives a local inverse by the inverse function theorem. Test the stronger claim of a unique finite state with F = (x, y + 1/y, 1).</p>
+<div class="eq">r = x &nbsp; · &nbsp; s = y + 1/y<br>Δ = (y² − 1)/(y² + 1)</div>
+<p>At fixed x, both y = 2 and y = ½ give s = 5/2. Their determinants are +3/5 and −3/5. Each state is locally regular. The ratios cannot tell which state produced them.</p>
+<div class="eq">y² − sy + 1 = 0<br>y = (s ± √(s² − 4))/2</div>
+<p>For s &gt; 2 the positive roots are reciprocal. An independent restriction to y ≥ 1 or y ≤ 1 selects one. At s = 2 they coincide at y = 1 with a singular derivative. No positive state gives s &lt; 2.</p>
+<p>Conversely, s = exp((ln y)³) has zero log slope at y = 1, yet ln y is the unique real cube root of ln s. Loss of linear recovery alone cannot establish finite ambiguity.</p>
+<div class="note"><b>Next question</b><br>Which additional comparison can separate the two branches, and when does its own calibration erase that information?</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R171/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-128</a></p>
 </section>
 </article></main>
 <footer id="sources"><div>
-<small>Source record · R170 / E-127</small>
+<small>Source records · R170 / E-127 · R171 / E-128</small>
 <p><a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L66-L69">Special Theory of Objectivity · S1–S4 · 27f8d86</a> supplies the linear model and the minor. S3 requires dynamics and is outside this chapter. The independent gap functions are a conditional extension.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R170">Plan and exact checks</a> · Run <code>.venv/bin/python experiments/R170/check.py</code> in EUREKA. The checks cover selected identities. Physical validity and novelty remain open.</p>
+<p>Chapter 02 extends the gap laws by one hypothetical parameter. <a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R171">R171 source and hand controls</a> · <code>.venv/bin/python experiments/R171/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];

@@ -665,3 +665,15 @@ python3 -c 'import pathlib,re; p=pathlib.Path("docs/STO-FORMULA-TREE.md"); asser
 [Workflow](docs/STO-WORKFLOW.md) · [R171 plan](experiments/R171/PLAN.md) ff6c51e · [full baseline](experiments/R171/baseline.txt) at 7d852a6. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Planning only, zero of five targets executed, no evidence or ranking change. Independent design review flagged redundant pairwise ratios. Open question — can two independent ratios separate two parameter changes locally and over finite intervals?
 
 Replay with `.venv/bin/python experiments/B02/check.py` and `.venv/bin/python tools/check.py --analytical --pins`. Both passed before execution. Next action — begin R171/F01 from R170/N on a new branch, record the plan commit, form A/C and B/C and change the reference. Graph F01 → F02 → (F03, F04) → F05.
+
+### 2026-12-23 · Chapter 02 complete
+
+[R171 / E-128](experiments/R171/RUN-001.md), plan ff6c51e, checked ad95d3a, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in about 2.5 minutes from 10:39 UTC to verification, including three parallel assignments. No serial benchmark. Playwright checked 11 links at 390 and 1280 px without overflow. The next question is whether a calibrated fourth ratio distinguishes reciprocal states. Freeze the graph pair → extra ratio → bounded calibration → common gain → failure witness.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R171/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```

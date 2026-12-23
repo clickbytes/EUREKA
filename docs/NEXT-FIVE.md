@@ -22,7 +22,7 @@ Join R169 with the finite R168 budget using raw channels.
 
 Can three calibrated beats rule out the two-beat fold globally?
 
-Use the fixed-momentum Jacobian with ordered states. Specify transition gaps independently of total mass as in R170.
+Use the fixed-momentum Jacobian with ordered states. Specify transition gaps independently of total mass as in R170. Test finite branch intersections separately from local rank as in R171.
 
 ### [P098/F07](../papers/P098/registry.json) · 0.846
 
