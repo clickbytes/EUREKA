@@ -3264,11 +3264,19 @@ const entries=sections.map(section=>{
  const visible=section.cloneNode(true);
  for(const annotation of visible.querySelectorAll('annotation'))annotation.remove();
  const words=[code,id,domain,chapter,visible.textContent, ...Array.from(section.querySelectorAll('annotation'),node=>node.textContent)].join(' ').normalize('NFKC').toLowerCase();
- const symbols=new Set(visible.textContent.match(/(?<![A-Za-z])[A-Za-z](?![A-Za-z])|[Α-ω]/gu));
- for(const eq of section.querySelectorAll('math')){
-  const expression=[...eq.querySelectorAll("semantics > :first-child")].map(node=>node.textContent).join(" ").replace(/[a-zA-Z]{3,}/g,'');
-  for(const letter of expression.match(/[A-Za-zΑ-ω]/gu)||[]) symbols.add(letter);
+ // Flattening m_i c^2 to "mic2" loses all three identifiers.
+ // Index the MathML tokens before matching isolated symbols in prose.
+ const symbols=new Set();
+ for(const token of visible.querySelectorAll('math mi')){
+  const letter=token.textContent.normalize('NFKC');
+  if(!/^[A-Za-zΑ-ω]$/u.test(letter))continue;
+  if(token.getAttribute('mathvariant')==='normal' &&
+    [token.previousElementSibling,token.nextElementSibling].some(node=>
+     node?.matches('mi[mathvariant="normal"]') && /^[A-Za-z]$/.test(node.textContent)))continue;
+  symbols.add(letter);
  }
+ for(const eq of visible.querySelectorAll('math'))eq.replaceWith(' ');
+ for(const letter of visible.textContent.match(/(?<![A-Za-z])[A-Za-z](?![A-Za-z])|[Α-ω]/gu)||[])symbols.add(letter);
  return {id,code,title,chapter,domain,words,symbols,section};
 });
 function find(){
