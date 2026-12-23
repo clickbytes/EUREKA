@@ -137,6 +137,14 @@ scripts = {
     "R166": "R166",
     "R167": "R167",
     "R190": "R190",
+    "R191": "R191",
+    "R192": "R192",
+    "R193": "R193",
+    "R194": "R194",
+    "R195": "R195",
+    "R196": "R196",
+    "R197": "R197",
+    "R198": "R198",
 
 }
 checks = {row["check"] for paper in papers.values() for row in paper["equations"]}
@@ -147,7 +155,7 @@ if not set(tests) <= pilot or checks - tests.keys() - scripts.keys():
 path = ROOT / "atlas/README.md"
 if "--write" in sys.argv:
     path.write_text(atlas, encoding="utf-8")
-analytical_checks = {"R127", "R128", "R129", "R130", "R131", "R132", "R133", "R134", "R135", "R136", "R137", "R138", "R139", "R140", "R141", "R146", "R147", "R148", "R149", "R150", "R151", "R160", "R161", "R162", "R164", "R165", "R166", "R167", "R190"}
+analytical_checks = {"R127", "R128", "R129", "R130", "R131", "R132", "R133", "R134", "R135", "R136", "R137", "R138", "R139", "R140", "R141", "R146", "R147", "R148", "R149", "R150", "R151", "R160", "R161", "R162", "R164", "R165", "R166", "R167", "R190", "R191", "R192", "R193", "R194", "R195", "R196", "R197", "R198"}
 if analytical:
     subprocess.run([sys.executable, ROOT/"experiments/B05/check.py"], check=True, cwd=ROOT)
     print("PASS analytical workflow (legacy scripts skipped)")
@@ -158,7 +166,7 @@ for name, folder in scripts.items():
         print("PASS", name)
 if analytical:
     # These studies have proofs and tests but no separate paper registry.
-    for study in ("R142", "R143", "R144", "R145", "R152", "R153", "R154", "R155", "R156", "R157", "R158", "R159", "R163", "R168", "R169", "R170", "R171", "R172", "R173", "R174", "R175", "R176", "R177", "R178", "R179", "R180", "R181", "R182", "R183", "R184", "R185", "R186", "R187", "R188", "R189", "R191", "R192", "R193", "R194", "R195", "R196", "R197", "R198"):
+    for study in ("R142", "R143", "R144", "R145", "R152", "R153", "R154", "R155", "R156", "R157", "R158", "R159", "R163", "R168", "R169", "R170", "R171", "R172", "R173", "R174", "R175", "R176", "R177", "R178", "R179", "R180", "R181", "R182", "R183", "R184", "R185", "R186", "R187", "R188", "R189"):
         subprocess.run([sys.executable, ROOT/"experiments"/study/"check.py"], check=True, cwd=ROOT)
         print("PASS", study)
 verify(path, atlas)

@@ -1475,7 +1475,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <b>R191 · F04 · Least span</b>
 <h2>When is the lower bound a minimum?</h2>
 <p>Let A = μ − ℓ, B = u − μ be the available distances from the mean. Let a and b be the distances the endpoints already require below and above μ, using zero for an absent side. Assume 0 &lt; V &lt; AB. We need a ≤ L ≤ A, b ≤ R ≤ B and LR &gt; V.</p>
-<p>If ab &gt; V the endpoints already give a feasible minimum a + b. Otherwise first allow equality LR = V. On this boundary the width L + V/L decreases until √V and then increases.</p>
+<p>If ab &gt; V the endpoints already give a minimum span θ₀(a + b) in kelvin. Otherwise first allow equality LR = V. On this boundary the width L + V/L decreases until √V and then increases.</p>
 <div class="eq">L<sub>lo</sub> = max(a,V/B)<br>L<sub>hi</sub> = min(A,V/b)<br>L<sub>∗</sub> = min(L<sub>hi</sub>,max(L<sub>lo</sub>,√V))</div>
 <p>Omit V/b when b = 0. The infimum in kelvin is θ₀(L<sub>∗</sub> + V/L<sub>∗</sub>). Moving even a little toward the full band restores strict feasibility. The limiting pair itself fails, including when ab = V.</p>
 <figure class="inference" id="span-plot" hidden>
@@ -1626,9 +1626,9 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <section id="R194-F03">
 <b>R194 · F03 · Resolution</b>
 <h2>How far can a bin mean miss the local value?</h2>
-<p>Suppose x changes by at most D per proper second. In a bin [a,b] of length Δ &gt; 0 seconds let m be its mean. Average the distance bound D|t − s| over s in the bin.</p>
+<p>Suppose x changes by at most D per proper second. In a bin [a,b] of length Δ &gt; 0 seconds let m be its mean. Average the distance bound D|t − r| over proper times r in the bin.</p>
 <div class="eq">|x(t) − m| ≤ D[(t − a)² + (b − t)²]/(2Δ)<br>≤ DΔ/2</div>
-<p>A positive linear ramp attains the endpoint bound. A V-shaped profile c + D|s − t| with c &gt; 0 attains the local one. At the midpoint the error is at most DΔ/4. Zero slope forces a constant.</p>
+<p>A positive linear ramp attains the endpoint bound. A V-shaped profile c + D|r − t| with c &gt; 0 attains the local one. At the midpoint the error is at most DΔ/4. Zero slope forces a constant.</p>
 </section>
 <section id="R194-F04">
 <b>R194 · F04 · Dense record</b>
@@ -1694,14 +1694,14 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <section id="R196-F02">
 <b>R196 · F02 · Same totals</b>
 <h2>Which test still works?</h2>
-<p>Mark fractional time by s = ∫₀<sup>τ</sup> λ(t) dt/(TM). Replaying the states in this new order of time marks with constant multiplier M gives exactly the same total counts for every local response. The durations assigned to states may have changed.</p>
+<p>Let T be the proper duration here. Mark fractional time by s = ∫₀<sup>τ</sup> λ(τ′) dτ′/(TM). Replaying the states at those fractional times with constant multiplier M gives exactly the same total counts for every local response. The durations assigned to states may have changed.</p>
 <div class="eq">n<sub>C</sub>/n<sub>A</sub> − m² = ⟨λ(x − m)²⟩/M</div>
 <p>With positive weighting this vanishes only for a constant state almost everywhere. If x is continuous, that means everywhere. An isolated change of zero duration is invisible.</p>
 </section>
 <section id="R196-F03">
 <b>R196 · F03 · Sharp bound</b>
 <h2>How much can the mean shift?</h2>
-<p>Let x range from a to b and the multiplier from ℓ to u. If either band collapses the shift is zero. Otherwise scale x to [0,1]. Its strongest positive association with λ puts all high states above M and all low states below. Bound the positive part of λ − M by the line through its endpoint values.</p>
+<p>Let x range from a to b and the multiplier from ℓ to u. If either band collapses the shift is zero. Otherwise scale x to [0,1]. For the largest positive shift choose x = b wherever λ &gt; M and x = a wherever λ &lt; M. Bound the positive part of λ − M by the line through its endpoint values.</p>
 <div class="eq">|m − ⟨x⟩|/(b − a) ≤ (u − M)(M − ℓ)/[M(u − ℓ)]<br>≤ (√u − √ℓ)/(√u + √ℓ)</div>
 <p>Use M + uℓ/M ≥ 2√(uℓ). Equality occurs at M = √(uℓ), with the upper multiplier used for fraction √ℓ/(√u + √ℓ) and the lower one otherwise. Pair the two state extremes with the two multiplier extremes in either order.</p>
 </section>

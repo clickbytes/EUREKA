@@ -1,0 +1,448 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P100 / REV 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{How much history survives a clock count?}
+A thermometer returns to its starting value. Three ideal clocks
+suggest that the temperature changed. How large an excursion did
+they require? Could a fourth clock reveal when it happened?
+
+We derive exact answers for prescribed rate laws. A variance can
+force a minimum scale of variation, yet no finite set of windows
+guarantees the order of events. A separate fixed-energy example
+converts moment information into sharp bounds on elapsed proper
+time. Finally we ask when a change shared by all clocks cancels
+and which comparisons survive uncertain calibration.
+
+\heading{An example to follow through the paper}
+Take one proper second, $s=\tau/(1\,\mathrm{s})$, and a dimensionless
+temperature $x=1+\tfrac12\sin(2\pi n s)$ for integer $n\ge1$.
+For response powers $0,1,2,3$, dividing each unwrapped count by
+its reference frequency gives, in seconds,
+\[
+ \left(1,\quad 1,\quad \frac98,\quad\frac{11}8\right).
+\]
+Average the sine and its cube over full periods to get zero, and
+its square to get $1/2$. This supplies the data without fitting
+a history. All $n$ agree. We use this constructed example to test
+what can be deduced without knowing its generating waveform.
+
+\heading{Reading guide}
+\begin{center}
+\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{@{}lll@{}}
+\hline
+Pages & Question & Atlas chapters\\
+\hline
+2--3 & How large and how asymmetric? & 22--23\\
+4--5 & Can uncertainty or sampling hide a difference? & 24--25\\
+6 & Which measure gives elapsed time? & 26\\
+7 & When can common drift matter? & 27\\
+8--9 & What can multiple species distinguish? & 28--29\\
+10 & Equations and obstructions & Summary\\
+\hline
+\end{tabular}
+\end{center}
+
+\heading{Status of the premises}
+Only clocks sharing the specified events are compared. Each page
+states what drives its transitions. A mass ratio, a temperature
+ratio and a ratio of two energy scales may have the same algebra
+and different physical meanings. We give conditional results and
+exact counterexamples. No data are fitted, and no proposed
+transition law is established by these calculations.
+\newpage
+\banner{R191 / TEMPERATURE SPAN}
+\titleline{How small could the excursion have been?}
+\heading{From two ratios to a strict bound}
+Let $x=\theta/\theta_0$ be a continuous local temperature ratio on
+a proper-time window $[0,T]$, with $T>0$ s, $\theta_0>0$ K and
+$0<\ell\le x\le u<\infty$. Prescribe compatible endpoints.
+Angle brackets denote a uniform proper-time mean. Assume reversible
+rates $\nu_j=\nu_{j0}f_j(x)$ in Hz and real unwrapped cycles
+$N_j=\int_0^T\nu_j\,d\tau$. Define $n_j=N_j/\nu_{j0}$ in seconds.
+For $(f_A,f_B,f_C)=(1,x,x^2)$ put $X=n_A/n_B$, $Y=n_C/n_B$.
+Then P099 gives
+\[
+  \mu=\langle x\rangle=1/X,\qquad
+  V=\langle(x-\mu)^2\rangle=(XY-1)/X^2.
+\]
+At $V=0$ only the constant $\mu$ fits, subject to band and endpoints.
+Reject negative variance. For $V>0$ any containing interval $[m,M]$
+has $L=\mu-m>0$, $R=M-\mu>0$. By expansion,
+\[
+  \langle(x-m)(M-x)\rangle=LR-V>0.
+\]
+Equality would require a continuous varying path to take just two
+values. Every excursion between them spends positive time inside.
+
+\heading{A construction that matches the moments exactly}
+When $LR>V$ and the endpoints lie in $[m,M]$, the waits at
+$m,\mu,M$ initially have fractions
+\[
+   \frac{V}{L(L+R)},\qquad 1-\frac{V}{LR},\qquad
+   \frac{V}{R(L+R)} .
+\]
+They reproduce duration, mean and variance. Insert short smooth
+ramps visiting those levels from the initial to final temperature.
+Subtract their exact moment contributions and solve again for the
+waits. The centered moment matrix has determinant $LR(L+R)$.
+For sufficiently short ramps every wait stays positive. No derivative
+bound is imposed.
+
+\heading{Infimum versus minimum}
+Write $A=\mu-\ell$, $B=u-\mu$. For $V>0$ feasibility requires $A,B>0$ and
+$V<AB$. The endpoints impose lower bounds $a,b$ on $L,R$, given
+by their furthest distances below and above $\mu$ respectively,
+or zero on an absent side. If $ab>V$, the endpoint span
+$\theta_0(a+b)$ is a minimum. Otherwise the closed relaxation has
+$LR=V$. Minimize $L+V/L$ by clipping $\sqrt V$ to
+\[
+ [\max(a,V/B),\,\min(A,V/b)]\qquad
+ \text{(omit $V/b$ if $b=0$).}
+\]
+For the resulting $L_*$ the infimum is $\theta_0(L_*+V/L_*)$.
+It is excluded. Moving slightly toward $(A,B)$ gives strict
+feasibility and arbitrarily close spans. Thus unit endpoints, band
+$[1/5,9/5]$ and $(X,Y)=(1,9/8)$ give the unattained limit
+$\theta_0/\sqrt 2$.
+\newpage
+\banner{R192 / THIRD MOMENT}
+\titleline{A fourth response can resolve an asymmetry}
+\heading{A sharp interval for an added count}
+Keep the R191 temperature and sampling assumptions. Add a fourth
+transition with $f_D=x^3$ and put $Z=n_D/n_B$. With $y=x-\mu$,
+\[
+ K=\langle y^3\rangle=Z/X-\mu^3-3\mu V,
+ \qquad Z=\mu^2+3V+K/\mu.
+\]
+For $V=0$ require $Z=\mu^2$. Here let $L=\mu-\ell$ and $R=u-\mu$. For $0<V<LR$ and $L,R>0$,
+average the nonnegative polynomials
+$(y+L)(y-t)^2$ and $(R-y)(y+s)^2$ to get
+\begin{align*}
+ K+(L-2t)V+Lt^2 &\ge 0,\\
+ -K+(R-2s)V+Rs^2 &\ge 0.
+\end{align*}
+Set $t=V/L$ and $s=V/R$. Each polynomial then has only two
+zeros, so equality is impossible for a continuous varying path.
+\[
+ \boxed{V^2/L-LV<K<RV-V^2/R.}
+\]
+
+\heading{No gaps between the limiting laws}
+A centered pair at $-c,d$ with positive $c,d$ and respective
+weights $d/(c+d),c/(c+d)$ has variance $cd$ and third moment
+$cd(d-c)$. Choose the pairs $(-L,V/L)$ and $(-V/R,R)$ to reach
+the limiting moments as atomic laws. For each interior $K$, mixing
+them gives positive weights at all four distinct levels.
+The four-node moment matrix through degree three has a nonzero
+Vandermonde determinant. As on the previous page, the four waits
+can absorb the contribution of sufficiently short ramps, including
+the two endpoint joins. This gives exact continuous witnesses.
+
+\heading{Two different operations on a history}
+For $\mu=1$, $V=1/8$ and band $[1/2,3/2]$, one needs
+$43/32<Z<45/32$. Take normalized time $\tau/T$. Move $y$ from
+0 to $-1/2$, then to $1/2$, then back to 0 at speed 8 whenever
+moving. On the ascent wait at the following four levels.
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}lcccc@{}}
+\hline
+Level & $-1/2$ & $-1/4$ & $1/4$ & $1/2$\\
+Fraction of the window & $7/72$ & $24/72$ & $8/72$ & $15/72$\\
+\hline
+\end{tabular}
+\end{center}
+Ramps occupy the remaining quarter and visit every interior level
+twice. The centered moments are $0,1/8,1/96$. Reflecting $y$ to
+$-y$ changes $Z$ from $133/96$ to $131/96$. Reversing time
+instead leaves every count unchanged. A redundant response
+$f_D=(1+x^2)/2$ would give $Z=(X+Y)/2=17/16$ in both cases.
+\newpage
+\banner{R193 / CALIBRATION}
+\titleline{How much error can hide a constant?}
+\heading{Fit the raw channels together}
+Let $g>0$ be one unconstrained common gain. Divide each count by its
+reference frequency, then by one second, before taking natural logs.
+Let $[l_j,u_j]$ bound each true log reading. These closed intervals
+form a product set. A constant $x=z$ with response powers $k_j$
+requires
+\[
+ t=\ln z\in[\alpha,\beta],\quad h=\ln(gT/(1\,\mathrm{s})),\qquad
+ \max_j(l_j-k_jt)\le h\le\min_j(u_j-k_jt).
+\]
+Intersect the log band with any prescribed endpoints first. If empty,
+stop. For each $d=k_j-k_i>0$ the two opposite comparisons give
+\[
+ (l_j-u_i)/d\le t\le(u_j-l_i)/d.
+\]
+Tied powers require overlapping intervals. If every test holds at
+a common $t$, the first display supplies an admissible offset.
+
+\heading{An exact deterministic threshold}
+For symmetric log errors $\pm\epsilon$ around $y_j$ and fixed $t$,
+the smallest $2\epsilon$ is the range of $y_j-k_jt$. When $t$ is
+free, use all pairs $(d,n)$ with $d>0$ and $n=y_j-y_i$. Writing
+$\delta=2\epsilon$, their allowed intervals are
+$[(n-\delta)/d,(n+\delta)/d]$. Pairwise overlap with the band and
+each other suffices on the line. Taking all applicable terms,
+\[
+ \delta_{\min}=\max\left\{0,\ |y_j-y_i|_{\text{ties}},\
+ n-d\beta,\ d\alpha-n,\ \frac{|nd'-n'd|}{d+d'}\right\}.
+\]
+\heading{What the endpoints add}
+Take powers $0,1,2,3$, band $[1/2,3/2]$ and normalized readings
+$(1,1,9/8,11/8)$ seconds. Put $H=\ln(11/8)$, $J=\ln(9/8)$.
+Unit endpoints fix $t=0$, so $\epsilon_{\min}=H/2$.
+Omitting them, pairs $(1,0),(2,H)$ force $\delta\ge H/3$.
+At $t=H/3$ the offset candidates are
+$(0,-H/3,J-2H/3,0)$. Since $H/3<J<2H/3$, choosing $h=-H/6$
+attains $\epsilon_{\min}=H/6$.
+
+Restore unit endpoints. With $n_A=1$, $n_C=9/8$ and $n_B\in[1,9/8]$ seconds, both
+ratios against B separately admit unity. They require incompatible
+values of B. Conversely, unrestricted separate gains could match
+any positive data at any permitted constant. Calibration matters
+even for this narrow exclusion.
+\newpage
+\banner{R194 / TIME ORDER}
+\titleline{What survives a finite set of windows?}
+\heading{An exact ambiguity}
+Let $s=\tau/T$, $0<d<1$ and choose a positive integer $K$. Compare
+$x_n(s)=1+d\sin(2\pi ns)$ at $n=K$ and $2K$. At $s=1/(4K)$
+the values differ. In each of $K$ equal bins, every continuous
+local response gives the same normalized count for the two paths.
+Indeed $v=ns$ gives
+\[
+ \frac{T}{n}\int_{nj/K}^{n(j+1)/K} f(1+d\sin(2\pi v))\,dv
+ =\frac{T}{K}\int_0^1 f(1+d\sin(2\pi v))\,dv.
+\]
+Even overlapping windows leave a gap between consecutive distinct
+boundaries. Inside that gap insert one loop or two compressed
+copies with the same end values, leaving the exterior unchanged.
+Every window contains all or none of the change. The profiles may
+depend on the design. This argument assumes instantaneous responses.
+
+\heading{A useful exception to a tempting shortcut}
+The first bin alone may miss a difference that other bins detect.
+For two and four cycles, $d=1/2$ and eight equal bins, integrating
+the sine gives the following means.
+\begin{center}
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{@{}lcc@{}}
+\hline
+Cycles & First bin & Second bin\\
+\hline
+Two & $1+1/\pi$ & $1+1/\pi$\\
+Four & $1+1/\pi$ & $1-1/\pi$\\
+\hline
+\end{tabular}
+\end{center}
+\heading{A resolution limit and an exact inverse}
+Let $D$ bound the change of $x$ per proper second. In a bin
+$[a,b]$ of width $\Delta>0$ with mean $m$, average
+$|x(t)-x(r)|\le D|t-r|$ over $r$ to get
+\[
+ |x(t)-m|\le D[(t-a)^2+(b-t)^2]/(2\Delta)\le D\Delta/2.
+\]
+The cone $x(r)=c_0+D|r-t|$, $c_0>0$, attains the first bound.
+At a bin edge this also attains the second. With exact cumulative
+pairs $A=\tau$, $B=\int_0^\tau x(r)\,dr$ on a dense set,
+continuity supplies the graph and $x=dB/dA$ including one-sided
+limits. A shared gain leaves the slope unchanged. Known $T$ fixes
+the time axis. Replacing $x$ by the response $1+(x-1)^2$ hides
+the sign of every excursion, even with dense observations.
+\newpage
+\banner{R195 / FIXED LAB ENERGY}
+\titleline{A duration interval from two ratios}
+\heading{A different physical variable}
+Allow the point mass $m>0$ to change while $E=\gamma mc^2$ stays fixed in one laboratory. Define a fixed mass standard $m_0=E/c^2$
+and $z=m/m_0\in[a,b]\subset(0,1]$. Assume three transitions with
+responses $1,z,z^2$. The temperature hypothesis is dropped. Use
+only the ratios $X,Y$ of R191. Proper averages give
+$\mu=1/X$, $V=Y/X-\mu^2$. With lab duration $T$,
+\[
+ z=\frac{d\tau}{dt},\quad r=\frac{\tau_f}{T},\quad
+ H=\langle 1/z\rangle_\tau=\frac1r,\quad
+ q=\frac{\int mc^2\,d\tau}{ET}=r\mu=\langle z^2\rangle_t.
+\]
+We allow external switches, finite constant segments and free
+displacement. No closed-system dynamics is asserted.
+
+\heading{A sharp reciprocal bound}
+Averaging $(z-a)(b-z)\ge0$ requires $a\le\mu\le b$ and
+$0\le V\le(\mu-a)(b-\mu)$. Zero variance gives $r=\mu$.
+For $V>0$ put
+\[
+ u=\mu+\frac{V}{\mu-a},\qquad v=\mu-\frac{V}{b-\mu}.
+\]
+The supports $(a,u)$ and $(v,b)$ both fit. On either pair $(i,j)$
+use lower weight $(j-\mu)/(j-i)$, so the variance is
+$(\mu-i)(j-\mu)$. Both reduce to the endpoints at maximal variance.
+Define a quadratic by cancelling the constant term in the numerator,
+\[
+ Q_{p,w}(z)=\frac{1+(z-p)(z-w)^2/(pw^2)}{z}.
+\]
+It bounds $1/z$ above for $(p,w)=(a,u)$ and below for $(b,v)$.
+Its average is fixed by the moments. On the matching support,
+$Q=1/z=(i+j-z)/(ij)$. Invert the positive bounds on $H$ to obtain
+\[
+ \boxed{\frac{au}{a+u-\mu}\le r\le\frac{vb}{v+b-\mu}.}
+\]
+Mix the two proper laws to interpolate $H$. Convert each proper
+weight $p_i$ to lab fraction $p_i/(z_iH)$ to realize every value.
+
+\heading{Selecting a value}
+For $[a,b]=[1/4,1]$, $X=8/5$, $Y=29/40$ we get $\mu=5/8$,
+$V=1/16$ and $19/40\le r\le11/20$. An extra response $1/z$ gives
+$n_D/n_A=H$, or a measured $q$ yields $r=q/\mu$. Without fixed
+energy the same mass at rest and at $\gamma=2$ keeps all ratios
+but changes $r$ from 1 to $1/2$.
+\newpage
+\banner{R196 / COMMON SCALING}
+\titleline{When a shared scale changes the mean}
+\heading{An instantaneous cancellation}
+Assume dimensionless responses $\lambda,\lambda x,\lambda x^2$,
+with $0<a\le x\le b$, $0<\ell\le\lambda\le u$, and allow jumps.
+Here $T$ is proper duration. Use uniform proper-time averages and write $M=\langle\lambda\rangle$.
+At one event the normalized B to A rate ratio is $x$. Over a window,
+\[
+ m=\frac{n_B}{n_A}=\frac{\langle\lambda x\rangle}{M},
+ \quad m-\langle x\rangle=\frac{\operatorname{Cov}(\lambda,x)}{M},
+ \quad \frac{n_C}{n_A}-m^2=\frac{\langle\lambda(x-m)^2\rangle}{M}.
+\]
+Thus zero variance still detects constancy almost everywhere.
+Yet all totals can be reproduced by a different schedule. Write
+$s(\tau)=\int_0^\tau\lambda(\tau')\,d\tau'/(TM)$. Replay the same states
+at fractional times $s$ with a constant multiplier $M$. The change
+of variable preserves every integral of the form $\int\lambda f(x)\,d\tau$.
+
+\heading{A sharp bias bound}
+If either band collapses the bias is zero. Otherwise set
+$y=(x-a)/(b-a)\in[0,1]$. The positive and negative parts of
+$\lambda-M$ have equal means. Bound the positive part by its chord
+through the two band edges to obtain
+\begin{align*}
+ \frac{|m-\langle x\rangle|}{b-a}
+ &\le\frac{\langle(\lambda-M)_+\rangle}{M}
+ \le\frac{(u-M)(M-\ell)}{M(u-\ell)}\\
+ &=\frac{u+\ell-M-u\ell/M}{u-\ell}
+ \le \frac{\sqrt u-\sqrt\ell}{\sqrt u+\sqrt\ell}.
+\end{align*}
+Equality requires $M=\sqrt{u\ell}$. Use $\lambda=u$ for fraction
+$\sqrt\ell/(\sqrt u+\sqrt\ell)$, otherwise $\ell$. Assign $x=b$
+to the high multiplier and $a$ to the low one, or reverse the
+association for the negative extreme.
+
+\heading{Two ways to lose information}
+Take $x\in[1/2,3/2]$, $\lambda\in[1,4]$. The largest shift is
+$1/3$. With $\lambda=4$ on the first fifth and 1 thereafter,
+put $x=3/2$ first and $1/2$ thereafter. Swapping the two states
+leaves every weighted total unchanged. The ordinary means are
+$7/10$ and $13/10$, while $m=1$. Even knowing the multiplier
+history leaves the pairing unknown.
+
+Independent factors can also erase variation. For varying
+$x\in[1/2,1]$ use $(1,1/x,1/x^2)$ to keep all rates at their
+reference values. Conversely $(1,1,5/4)$ at $x=1$ fakes variance $1/4$.
+\newpage
+\banner{R197 / TWO ENERGY SCALES}
+\titleline{What survives unknown calibration?}
+\heading{A restricted response law}
+Take positive energies $\Lambda,v$ in J. Assume transition rates
+$\kappa_i(a_i\Lambda+b_i v)$, with $\kappa_i$ in Hz/J and
+nonnegative coefficients, never both zero. Each window $j$ is
+shared by every species. Include $\kappa_i$ in a positive row
+factor $\rho_i$ and allow a positive window gain $g_j$. Define
+\[
+ L_j=\int_j\Lambda\,d\tau,\quad V_j=\int_j v\,d\tau,\quad
+ s_j=V_j/L_j,\qquad C_{ij}=\rho_i g_j L_j(a_i+b_i s_j).
+\]
+Here $s_j$ averages $v/\Lambda$ with weight $\Lambda$. For constant
+$\Lambda$, equal waits at ratios $1/2,3/2$ give the same $s_j$
+as a constant ratio of 1.
+
+\heading{A factorization and an inverse}
+Put $D=a_i b_k-a_k b_i$. Subtraction gives
+\[
+ C_{ij}C_{kh}-C_{ih}C_{kj}
+ =\rho_i\rho_k g_jg_h L_jL_h D(s_h-s_j).
+\]
+The cross ratio $W=C_{ij}C_{kh}/(C_{ih}C_{kj})$ cancels both gains.
+Rank is one exactly when all compositions are proportional or all
+$s_j$ agree. Every three-row, three-column determinant vanishes.
+
+With known relative row factors set $y_{ij}=C_{ij}/\rho_i$. For
+$D\ne0$ solve
+\[
+ P_j=\frac{b_k y_{ij}-b_i y_{kj}}D,\qquad
+ Q_j=\frac{a_i y_{kj}-a_k y_{ij}}D.
+\]
+Require $P_j,Q_j>0$ and $y_{tj}=a_tP_j+b_tQ_j$ for all other rows.
+Then $s_j=Q_j/P_j$. Independent windows realize this solution
+with constant scales. Overlaps can require further constraints.
+With only proportional rows require the same proportions in $y$.
+Every positive ratio then fits.
+
+\heading{Two failed inferences}
+For rows $(1,0),(0,1),(1,1)$ take readings $(1,1),(1,2),(2,3)$.
+The pure rows give $W=2$. Replacing $(2,3)$ with $(2,5)$ preserves
+rank two but violates the positive mixture requirement. Its ratio
+$5/2$ lies outside $(1,2)$ even allowing unknown row and column gains.
+
+Conversely, change the last response to one proportional to
+$v^2/\Lambda$. At fixed ratios $1,2,3$ on three separate windows
+the scaled columns $(1,s,s^2)$ have determinant 2. Two underlying
+scales can produce rank three through a nonlinear response.
+\newpage
+\banner{R198 / JOINT COMPATIBILITY}
+\titleline{When separate comparisons disagree}
+\heading{A null model for fixed relative rates}
+Fixed species rates times a common modulation, with free positive
+row and window gains, give counts $C_{ij}=A_iB_j$. Every $W=1$.
+Conversely $C_{ij}=C_{i1}C_{1j}/C_{11}$ supplies the factors.
+Let $y_{ij}$ be log counts in units of one cycle, each with a closed
+independent error interval of half-width $\epsilon$. For two rows
+and two columns, subtract $\ln(W)/4$ on the log diagonal and add
+it off the diagonal. This zeros the contrast and is optimal since
+four errors can change it by at most $4\epsilon$. Rows $(1,1)$
+and $(1,2)$ require $\ln(2)/4$. Known equal effective row factors
+instead require half the largest column spread in logs, $\ln(2)/2$.
+
+\heading{One fit for the entire table}
+Write predicted log counts as $r_i-c_j$. Draw directed edges
+$c_j\to r_i$ of length $y_{ij}+\epsilon$ and $r_i\to c_j$ of
+length $-y_{ij}+\epsilon$. Each length bounds the increase in
+potential across that edge. Every closed walk must have nonnegative
+length. For both orientations of a simple alternating cycle this gives
+\[
+ \epsilon_*=\max_{\rm cycles}
+ \frac{\left|\sum_{d=1}^k(y_{i_dj_d}-y_{i_dj_{d+1}})\right|}{2k},
+ \qquad j_{k+1}=j_1.
+\]
+Use zero if there is no nontrivial cycle. For $\epsilon\ge\epsilon_*$
+every closed walk splits into nonnegative cycles. Add a source
+with zero-length edges to all vertices. Removing loops never
+increases length. Finite shortest distances exist and satisfy all
+edge inequalities. Exponentiating $r_i$ and $-c_j$ gives a fit.
+
+\heading{A six-cell obstruction}
+\[
+ Y=\begin{pmatrix}1&-1&0\\0&1&-1\\-1&0&1\end{pmatrix}.
+\]
+Each log row difference has range 3. Every rectangle fits separately
+at $3/4$, yet the diagonal minus the three negative entries totals 6.
+The joint threshold is 1, attained by zero predicted logs.
+The count determinant $e^3+e^{-3}-2>0$ excludes exact R197 as well.
+Conversely the two pure scale rows can give $(1,1),(1,2)$ exactly.
+Assigning the same variable rates along ordinary proper time leaves
+every count unchanged. A response test alone cannot decide kinematics.
+
+\heading{Sources and scope}
+{\small EUREKA P099, R178--179 and R191--198. STO \texttt{27f8d86},
+\texttt{proofs/scale.py} S1--S4. The linked study records give full
+pins, independent checks, protocol changes and limitations.}
+\finalpage
+\end{document}
