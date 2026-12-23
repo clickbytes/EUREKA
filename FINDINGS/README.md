@@ -1,5 +1,7 @@
 # Research findings
 
+[R182 · Sphere rigidity](../atlas/sto.html#R182-F01) · [Verification](../experiments/R182/RUN-001.md)
+
 [R181 · Wall energy](../atlas/sto.html#R181-F01) · [Verification](../experiments/R181/RUN-001.md)
 
 [R180 · Moving boundaries](../atlas/sto.html#R180-F01) · [Verification](../experiments/R180/RUN-001.md)

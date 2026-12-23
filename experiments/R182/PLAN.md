@@ -1,0 +1,11 @@
+# R182 · Does the wall-energy minimum force a sphere?
+
+2026-12-23 · coordinator · Atlas 13. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Visible design controls.
+Base 3228141. A06/A09/A12. R181/F04–05, R85 and R86. Source STO docs/pressure-radiation-stress.md and E6 in proofs/correspondence.py. The P097 material question is separate. Use the same static weak equilibrium and energy inequality as R181. Restrict to a compact connected embedded smooth closed strictly star-shaped surface in Euclidean 3-space with outward unit normal ν and supporting function s=r·ν>0 relative to a chosen interior origin. p>0. Define B=dν on tangents with positive curvature for a sphere, H=tr(B)/2 and K=det B. Distinguish the role of the positivity condition, dimensions and zero branches.
+1. F01 derive the first surface moment identity using tangential position. Relate area and volume via the divergence theorem.
+2. F02 independently derive the next identity via the divergence-free tensor tr(B)I−B. Justify the required symmetry from the embedding. No reliance on a global shape theorem.
+3. F03 independently derive how saturation forces constant H and determine its normalization. Combine the two identities to get a nonnegative curvature defect and a quantitative integral control for a nonconstant H with known oscillation.
+4. F04 prove or obstruct sphere rigidity, track the center, radius, total energy and all null branches. Test the p=0, disconnected and open-surface failure modes. No unproved classification outside scope.
+5. F05 test whether small energy excess implies uniformly small curvature variation under star-shapedness, using R181 cap with exact area and scaling controls where possible. Distinguish near equality in geometry from near equality in energy. Next ask what changes for a prescribed nonspherical family.
+
+One analytical batch. F01 → (F02,F03 independently) → F04 → F05. Separate hand reviewer. Stop per target at proof, counterexample or scoped obstruction. Preserve failures and amendments. No simulation, fit, experimental or novelty claim. Exact symbolic tolerance zero. Replay .venv/bin/python experiments/R182/check.py, .venv/bin/python experiments/B02/check.py and .venv/bin/python tools/check.py --analytical --pins.
