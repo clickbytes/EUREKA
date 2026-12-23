@@ -737,3 +737,7 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Atlas navigation and scope review
+
+R170–R176 navigation, no new evidence. Reviewed the seven chapters against the linked proofs. Clarified K>0 in the R174 chord counterexample, changed the R175 acceleration symbol and separated mass derivatives from clock derivatives. Search works offline by ID and text. Initial browser tests used a wrong URL pattern and uncovered an Escape key conflict, both corrected. Replayed all 36 map targets, search and Escape at 390 and 1280 px in system Chromium with Playwright, serving locally via `python3 -m http.server 8792 --bind 127.0.0.1 --directory atlas`. Ran `git diff --check`. The open question remains the next E2 metric substitution under a separate plan.

@@ -1,8 +1,10 @@
 # EUREKA
 
-[STO formula atlas · Offline HTML](atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
+[STO formula atlas · Offline HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
-[Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#atlas-extensions--three-and-four-clocks)
+Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.
+
+[Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
 
 [Session 15 · Duration, aperture and phase anchors](FINDINGS/session-15.md)
 
