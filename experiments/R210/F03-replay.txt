@@ -1,0 +1,14 @@
++ git rev-parse HEAD
+e3e96a21b5b34909e1219909ab3e19cecadc4ecb
++ for repo in related/{SPECIAL-THEORY-OF-OBJECTIVITY,time-matters}
++ git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
+27f8d868ed16cc121bd908dd641cb5859611d6a4
++ for repo in related/{SPECIAL-THEORY-OF-OBJECTIVITY,time-matters}
++ git -C related/time-matters rev-parse HEAD
+4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -B -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R210/F03.py
+PASS F03 impulse orders, event shifts, symmetric reversal, null exclusion, G endpoint and interval
