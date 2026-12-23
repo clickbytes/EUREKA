@@ -1,5 +1,7 @@
 # EUREKA
 
+[Download v0.1.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.1.0) · [STO findings report](FINDINGS/sto-v0.1.0/findings.pdf) · [Release guide](FINDINGS/sto-v0.1.0/README.md)
+
 [STO formula atlas · Offline HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
 The atlas contains 21 chapters and 105 derivation steps. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.

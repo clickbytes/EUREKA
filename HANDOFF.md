@@ -967,3 +967,17 @@ git diff 50081f0 --check
 [Design only · R191](experiments/R191/PLAN.md) 7ef5f8a. Which minimum temperature span in kelvin could yield the quadratic readings? Compare the affine alternative without borrowing the quadratic second moment. Graph calibrated moments → (necessary bounds, independent construction) → infimum and attainment → alternate law. No R191 result was collected.
 
 Next action — start R191/F01 on a fresh research branch and invert X,Y for the available moments under each law.
+
+## 2026-12-23 · STO release v0.1.0
+
+[Release guide and PDF](FINDINGS/sto-v0.1.0/README.md) · [GitHub assets](https://github.com/clickbytes/EUREKA/releases/tag/v0.1.0). Distribution of the R170–R190 results through f1c8c8f, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. No new research IDs. The first digest layout overflowed on the source pin. Moving the pin to its own line resolved the warning. All three pages were rendered and inspected. Keep the report distinct from P099, distributed as paper.pdf.
+
+~~~sh
+(cd FINDINGS/sto-v0.1.0 && tectonic --only-cached findings.tex && pdftoppm -scale-to 700 -png findings.pdf /tmp/sto-release/page)
+.venv/bin/python experiments/R190/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff f1c8c8f --check
+~~~
+
+Next action — execute R191/F01 under plan 7ef5f8a. The minimum admissible temperature span remains open.

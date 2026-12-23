@@ -1,5 +1,7 @@
 # Research findings
 
+[Download v0.1.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.1.0) · [STO findings report](sto-v0.1.0/findings.pdf) · [Release guide](sto-v0.1.0/README.md)
+
 [Session 17 · Thermal clocks](session-17.md) · [P099](../papers/P099/paper.pdf) · [Equation sheet](../papers/P099/final-equations.png)
 
 [Session 16 · STO formula atlas](session-16.md) · [Chapter index](../docs/STO-FORMULA-TREE.md#chapter-index)

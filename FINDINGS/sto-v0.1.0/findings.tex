@@ -1,0 +1,158 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{STO ATLAS / v0.1.0}
+\input{../../papers/style.tex}
+\begin{document}
+\banner{FINDINGS / 23 DEC 2026}
+\titleline{What can three clocks tell us about temperature?}
+
+A thermometer reads the same value at the start and end of an
+experiment. Could the system have heated and cooled in between?
+Two clocks can count exactly as many cycles as they would at constant
+temperature. A third can reveal the excursion, provided its response
+to temperature supplies independent information.
+
+\heading{01 \quad An experiment on paper \hfill R190/F05}
+Assume three ideal transitions traveling together for a known proper
+time $T>0$ in seconds. Write $s=\tau/T$ and $x=\theta/\theta_0$,
+where both temperatures are measured in kelvin. Consider
+\[
+   x=1+d\sin(2\pi s),\qquad |d|\le 4/5.
+\]
+Let each clock's rate in Hz be its calibrated rate at $x=1$ times
+a factor in the table. Divide each real cycle count by its calibrated
+rate times $T$. The resulting number is the time average of the
+factor. At $d=1/2$ the predictions are
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}llcc@{}}
+\hline
+Clock & Rate factor & Constant $x=1$ & Excursion\\
+\hline
+A & $1$ & 1 & 1\\
+B & $x$ & 1 & 1\\
+C, quadratic & $x^2$ & 1 & $9/8$\\
+C, affine alternative & $(1+x)/2$ & 1 & 1\\
+\hline
+\end{tabular}
+\end{center}
+The mean sine is zero and the mean of its square is $1/2$. This
+leaves the first two counts unchanged. The quadratic response adds
+$d^2/2=1/8$ to the third normalized count. Reversing the sign of
+$d$ reverses the order of heating and cooling but preserves every
+count. Even a successful detection leaves the time order unknown.
+
+\heading{How to inspect the result}
+Open \texttt{atlas/sto.html} offline and search for
+\texttt{R190/F05}. Set the slider to $0.5$, change the response of C,
+then try $-0.5$. The graph uses the chosen waveform. The test on
+page 3 works for any continuous profile in a finite positive band.
+
+\heading{Scope of this release}
+This report summarizes 21 chapters and 105 derivation steps from
+the Special Theory of Objectivity atlas. These include conditional
+derivations, counterexamples and controls. The clock laws are
+hypotheses. No experimental sensitivity, observed excursion or
+claim of novelty follows from the examples.
+
+\newpage
+\banner{EVIDENCE MAP / R170 TO R189}
+\titleline{Which assumptions change the answer?}
+\heading{Chapters 01 to 05 \quad What a ratio can hide}
+A ratio cancels any common multiplier. Even two locally independent
+ratios need not identify a unique state. In the example $r=x$,
+$s=y+1/y$ with $x,y>0$, both $y=2$ and $y=1/2$ give $s=5/2$.
+The derivative $1-1/y^2$ is nonzero at both candidates. Restricting
+$y$ to one side of 1 resolves the ambiguity. Calibration and errors
+shared by several readings must also be tested jointly. See
+R171/F05 and R172 to R174.
+
+\heading{Chapters 06 to 10 \quad Equal action, unequal durations}
+For one classical point contribution at fixed lab energy $E$ over
+lab duration $T_{\rm lab}$, put $z=mc^2/E$. The rest action
+magnitude $I$ and elapsed proper time $\tau$ obey
+\[
+ \frac{I}{ET_{\rm lab}}=\langle z^2\rangle_{\rm lab},\qquad
+ \frac{\tau}{T_{\rm lab}}=\langle z\rangle_{\rm lab}.
+\]
+A constant $z=5/7$ and equal times at $z=1/7,1$ both give a second
+moment $25/49$. Their proper-time fractions are $5/7$ and $4/7$.
+Opposite directions on equal portions of each moving segment give
+zero net displacement. R179/F05 prescribes the changes externally
+and excludes the driving apparatus from this contribution.
+
+\heading{Chapters 11 to 16 \quad Radiation needs a wall}
+For uniform radiation pressure $p$ in volume $V$, write $U=3pV$.
+For a closed unsupported thin membrane in static balance the two
+principal tensions integrate in sum to $3pV$. If wall energy per
+area dominates the magnitude of each tension, their sum is bounded
+above by twice that energy density. Hence wall energy $W$ satisfies
+\[
+                         W\ge U/2 .
+\]
+Under the smooth strictly star-shaped hypotheses of R182, equality
+at positive pressure forces a sphere. R183/F03 gives a sharper
+shape-dependent bound. Its graph distinguishes a minimum from an
+infimum that smooth walls can only approach.
+
+\heading{Chapters 17 to 20 \quad Energy gain can accompany cooling}
+Recoil can carry off part of the donor's loss. For a freely balanced
+sphere with wall energy proportional to area, compare two equilibria
+after absorption. If total receiver rest energy rises by $5/4$,
+the radius grows by $\sqrt{5/4}$ and the temperature ratio is
+$(5/4)^{-1/8}<1$. Fixing the volume and putting the gain into
+radiation instead raises temperature. R188 and R189 give no
+intermediate temperature path or transition law.
+
+\newpage
+\banner{CHAPTER 21 / E-147}
+\titleline{A test that does not assume a waveform}
+\heading{Sources and verification}
+The record spans R170 to R190, evidence E-127 to E-147, in EUREKA
+revision \texttt{f1c8c8f}. Start with \texttt{FINDINGS/session-16.md}
+and \texttt{session-17.md}. The pinned STO input is\\
+\texttt{27f8d868ed16cc121bd908dd641cb5859611d6a4}.
+P099 provides the full proof, controls and source audit for the
+thermal comparison. R191 is a plan for bounding the temperature
+span. It contributes no result to this release.
+
+The exact checks cover selected identities. They cannot establish
+that an actual clock has the proposed coupling. With the environment
+and pinned inputs prepared as described in the repository, run
+\begin{quote}\small\ttfamily
+.venv/bin/python experiments/R190/check.py\\
+.venv/bin/python tools/check.py -{}-analytical -{}-pins
+\end{quote}
+
+\heading{Final test \quad Independent power responses}
+Assume co-located transitions on a single proper-time interval
+$[0,T]$, with $T>0$. Let $x=\theta/\theta_0$ be continuous in
+$0<\ell\le x\le u<\infty$. Let $\nu_j=\nu_{j0}x^{k_j}$ with known
+positive reference rates in Hz and three distinct real powers.
+Use ideal real cycle counts from unwrapped phase increments,
+$N_j=\Delta\Phi_j/(2\pi)=\int_0^T\nu_j\,d\tau$.
+
+Set $a=k_A-k_B$, $b=k_C-k_B$ and $p=b/a$. Each interval is
+weighted by its share of cycles of B, $dP=\nu_B\,d\tau/N_B$.
+Then the two calibrated ratios are
+\[
+ X=\frac{\nu_{B0}N_A}{\nu_{A0}N_B}=\int x^a\,dP,\qquad
+ Y=\frac{\nu_{B0}N_C}{\nu_{C0}N_B}=\int x^b\,dP .
+\]
+For $w=x^a$, the curve $w^p$ has second derivative
+$p(p-1)w^{p-2}$. Its tangent at $X$ averages to $X^p$. The gap has
+one strict sign away from $X$, and every open interval has positive
+weight. Consequently, for compatible observations,
+\[
+ \boxed{p(p-1)(Y-X^p)\ge0,\qquad
+     Y=X^p\ \Longleftrightarrow\ x(\tau)\equiv X^{1/a}.}
+\]
+Check the candidate against the band and both endpoints. A wrong
+sign contradicts the assumptions. For the two alternatives on page 1,
+with mean and variance in uniform proper time, the distinction is
+\[
+ \boxed{\begin{aligned}
+ 1,x,x^2 &: \quad XY-1=\operatorname{Var}(x)/\langle x\rangle^2,\\
+ 1,x,(1+x)/2 &: \quad Y=(1+X)/2 \quad\text{for every profile}.
+ \end{aligned}}
+\]
+\end{document}
