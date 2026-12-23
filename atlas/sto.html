@@ -61,7 +61,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a><a href="#R185-F01">16 · Thermal contact</a><a href="#R186-F01">17 · Photon transfer</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a><a href="#R185-F01">16 · Thermal contact</a><a href="#R186-F01">17 · Photon transfer</a><a href="#R187-F01">18 · Tilted cap</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -197,6 +197,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R186-F03">03 · Momentum</a>
 <a class="step" href="#R186-F04">04 · Inverse</a>
 <a class="step" href="#R186-F05">05 · Four costs</a>
+</details>
+<details><summary>18 · Tilted cap</summary>
+<a class="step" href="#R187-F01">01 · Mean disk</a>
+<a class="step" href="#R187-F02">02 · One ray</a>
+<a class="step" href="#R187-F03">03 · Projection</a>
+<a class="step" href="#R187-F04">04 · Inverse</a>
+<a class="step" href="#R187-F05">05 · Oblique example</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1008,6 +1015,50 @@ The extra comparison must supply a separation larger than the admissible variati
 <div class="note"><b>Choose the system boundary</b><br>As in the <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/moving-calorimeter.md#L5-L21">STO moving calorimeter</a>, a battery inside a larger isolated apparatus can supply the receiver’s four-momentum while losing that amount itself. The whole apparatus then retains its invariant mass. Q measures the receiver’s rest-energy gain without specifying its thermal share.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R186/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-143</a></p>
 </section>
+<section id="R187-F01">
+<b>Chapter 18 &nbsp; / &nbsp; R187 · F01 · Tilted incidence</b>
+<h2>What changes when the receiver moves across the photon cap?</h2>
+<p>Keep the <a href="#R186-F01">complete absorption model</a> in one inertial laboratory. Write <strong>P</strong> for initial receiver momentum multiplied by c, P = |<strong>P</strong>|, U &gt; 0 for rest energy and E = √(U² + P²). All three energies are in joules. Fix a unit axis a and require every photon direction n to satisfy n·a ≥ μ, with −1 ≤ μ ≤ 1.</p>
+<div class="eq">A = <strong>P</strong>·a &nbsp; · &nbsp; B = |<strong>P</strong> − Aa| &nbsp; · &nbsp; h = √(1 − μ²)<br>m = Σ Wᵢnᵢ/W &nbsp; · &nbsp; t = m·a ≥ μ &nbsp; · &nbsp; |m| ≤ 1</div>
+<p>Every such mean is attainable. Put ρ = |m − ta| and l = √(1 − t²). Choose opposite transverse directions ±e along the transverse mean, arbitrary if it vanishes. Use rays ta ± le with energy shares (1 ± ρ/l)/2. At l = 0 use the axial ray alone.</p>
+<div class="eq">D = Q(2U + Q) = (E + W)² − U² − |<strong>P</strong> + Wm|²</div>
+<p>For W &gt; 0 maximizing rest gain Q means finding the feasible mean nearest to −<strong>P</strong>/W. Minimizing Q means finding the farthest one. D has units J².</p>
+</section>
+<section id="R187-F02">
+<b>R187 · F02 &nbsp; / &nbsp; Single rays</b>
+<h2>Which direction gives the smallest gain?</h2>
+<p>Let L and H denote the least and greatest projections <strong>P</strong>·n among allowed rays. At fixed t the extremes are At ± B√(1 − t²). For P &gt; 0 the upper expression peaks at A/P and the lower reaches its minimum at −A/P. Restricting to t ≥ μ moves an excluded optimum to the rim.</p>
+<div class="eq">H = P if A ≥ μP, otherwise μA + hB<br>L = −P if −A ≥ μP, otherwise μA − hB</div>
+<p>For B = 0 the expressions are linear, giving the same tests. For P = 0 set H = L = 0. Every mean satisfies <strong>P</strong>·m ≤ H by averaging, and the packet term W²(1 − |m|²) is nonnegative. Thus the minimum requires a unit mean attaining H, realized by one ray.</p>
+<div class="eq">D<sub>min</sub> = 2W(E − H)<br>Single ray possible exactly when 2W(E − H) ≤ D ≤ 2W(E − L)</div>
+<p>The cap is connected, so every intermediate projection occurs. At fixed W a smaller projection gives a larger gain. Equal projections tie. At fixed positive Q a smaller projection requires less energy. Packets exceeding the single-ray upper limit require angular spread.</p>
+</section>
+<section id="R187-F03">
+<b>R187 · F03 &nbsp; / &nbsp; Nearest mean</b>
+<h2>Can transverse momentum be cancelled?</h2>
+<p>First project −<strong>P</strong>/W onto the full unit ball. Keep the result if it meets the cap. The following tests include their boundaries.</p>
+<div class="eq">Stop &nbsp; · &nbsp; W ≥ P and −A ≥ μW<br>m = −<strong>P</strong>/W &nbsp; · &nbsp; D<sub>max</sub> = (E + W)² − U²<br>Sphere &nbsp; · &nbsp; W &lt; P and −A ≥ μP<br>m = −<strong>P</strong>/P &nbsp; · &nbsp; D<sub>max</sub> = 2W(E + P)</div>
+<p>If both tests fail, the closest point lies on t = μ. From any point with t &gt; μ a short step toward the rejected ball projection stays feasible and decreases squared distance. The plane section is a disk of radius h. Clamp the desired transverse length B/W to this radius, pointing opposite the transverse momentum.</p>
+<div class="eq">Disk &nbsp; · &nbsp; B ≤ hW<br>D<sub>max</sub> = B² + 2W(E − μA) + h²W²<br>Rim &nbsp; · &nbsp; B &gt; hW<br>D<sub>max</sub> = 2W(E − μA + hB)</div>
+<p>The disk cancels the transverse component. The rim leaves B − hW. At B = 0 use zero transverse mean on the disk. Interpolating between minimizing and maximizing means fills the full gain interval by continuity.</p>
+</section>
+<section id="R187-F04">
+<b>R187 · F04 &nbsp; / &nbsp; Inverse bounds</b>
+<h2>Which laboratory energies deliver a specified Q?</h2>
+<p>For each fixed mean the derivative of D with respect to W is 2(E − <strong>P</strong>·m) + 2W(1 − |m|²) ≥ 2(E − P) &gt; 0. Thus both envelopes increase strictly from zero without bound. Adjacent projection formulas agree at contact. For Q &gt; 0 the largest allowed W is D/[2(E − H)].</p>
+<p>To find the smallest W, evaluate each candidate below and retain only a positive value passing its own F03 tests. Both disk and rim require failure of the stop and sphere tests. Write C = E − μA &gt; 0.</p>
+<div class="eq">Stop &nbsp; · &nbsp; U + Q − E<br>Sphere &nbsp; · &nbsp; D/[2(E + P)]<br>Disk &nbsp; · &nbsp; (D − B²)/[C + √(C² + h²(D − B²))]<br>Rim &nbsp; · &nbsp; D/[2(C + hB)]</div>
+<p>The disk requires D &gt; B² before taking the square root. Rationalization also covers h = 0. The other quadratic root is negative when h &gt; 0. At μ = 1 the only ray is a, so both costs equal D/[2(E − A)]. At μ = −1 the full ball permits the opposing ray through W = P and stopping thereafter. For P = 0 the optimum stops for μ ≤ 0 and uses the disk otherwise. Only zero input yields Q = 0.</p>
+</section>
+<section id="R187-F05">
+<b>R187 · F05 &nbsp; / &nbsp; Oblique checks</b>
+<h2>From one rim ray to two beams</h2>
+<p>Set A = 3 J, B = 4 J, U = 12 J and E = 13 J. Then P = 5 J. Take μ = 0 and let e point along the transverse momentum. The opposing ray is excluded, H = 5 J and L = −4 J.</p>
+<div class="eq">W = 3 J &nbsp; · &nbsp; m = −e &nbsp; · &nbsp; D<sub>max</sub> = 102 J²<br>W = 5 J &nbsp; · &nbsp; m = −(4/5)e &nbsp; · &nbsp; D<sub>max</sub> = 171 J²</div>
+<p>In the first case transverse recoil is 1 J in momentum times c. In the second, send 9/2 J along −e and 1/2 J along +e. The transverse recoil vanishes. The best single ray gives only 170 J². The disk inverse recovers (171 − 16)/(13 + 18) = 5 in joules.</p>
+<p>When A = P and B = 0 the minimum uses the forward ray and the smallest final momentum times c is max(0,P + μW), recovering <a href="#R186-F03">chapter 17</a>. These kinematic bounds leave the donor and its available energy unspecified.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R187/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-144</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -1029,6 +1080,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R184">Chapter 15 · Radial equilibrium · R184</a> · <code>.venv/bin/python experiments/R184/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R185">Chapter 16 · Thermal contact · R185</a> · <code>.venv/bin/python experiments/R185/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R186">Chapter 17 · Photon transfer · R186</a> · <code>.venv/bin/python experiments/R186/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R187">Chapter 18 · Tilted cap · R187</a> · <code>.venv/bin/python experiments/R187/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
