@@ -4,9 +4,9 @@
 
 [STO formula atlas · Offline HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
-The atlas contains 29 chapters and 145 derivation steps. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.
+The atlas groups 29 chapters and 145 derivation steps into six subject areas. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.
 
-[Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
+[Next 45 minutes · R199](docs/STO-R199-45-MIN.md) · [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
 
 [Session 18 · How much history survives a clock count?](FINDINGS/session-18.md) · [P100](papers/P100/paper.pdf) · [Next derivation](experiments/R199/PLAN.md)
 

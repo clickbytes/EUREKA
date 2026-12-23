@@ -1,6 +1,6 @@
 # Special Theory of Objectivity · derivation tree
 
-[Next graph · R199](../experiments/R199/PLAN.md) · [Latest studies · R191–R198](../FINDINGS/session-18.md) · [Earlier work graph](STO-45-MIN.md)
+[Next 45 minutes](STO-R199-45-MIN.md) · [R199 protocol](../experiments/R199/PLAN.md) · [Latest studies · R191–R198](../FINDINGS/session-18.md) · [Earlier work graph](STO-45-MIN.md)
 
 Original design, 2026-12-23. The [chapter index](#chapter-index) tracks execution. The original graph below records proposed dependencies. Start with A12 (shared premises), A10 (constants), A09 (mass) and A08 (rates). Keep the [ranked queue](NEXT-FIVE.md) available for later comparison.
 
@@ -77,6 +77,17 @@ flowchart TD
  R197 -. prescribed composition .-> R199["Plan · Mixed channel with errors"]
  R198 -. log intervals .-> R199
 ~~~
+
+## Subject areas
+
+| Part | Chapters | Main question |
+|---|---|---|
+| [I · Clock metrology](../atlas/sto.html#part-clocks) | 01–05 | Which frequency ratios reveal a change? |
+| [II · Relativistic mechanics](../atlas/sto.html#part-motion) | 06–10 | How do motion and energy constrain proper time? |
+| [III · Radiation and cavities](../atlas/sto.html#part-cavities) | 11–16 | How do boundaries and stresses determine equilibrium? |
+| [IV · Photon transport](../atlas/sto.html#part-transfer) | 17–19 | How do direction and recoil affect energy transfer? |
+| [V · Thermometry](../atlas/sto.html#part-temperature) | 20–25 | Which thermal histories fit the readings? |
+| [VI · Clock models and inference](../atlas/sto.html#part-inference) | 26–29 | What can calibrated or uncertain data exclude? |
 
 ## Chapter index
 
