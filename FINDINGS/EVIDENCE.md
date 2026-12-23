@@ -173,3 +173,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-130 · [R173](../experiments/R173/RUN-001.md). Exact joint compatibility and a counterexample to separate ratio error bars.
 - E-131 · [R174](../experiments/R174/RUN-001.md). Exact interval decision, unequal-magnitude counterexample and open-edge strictness.
 - E-132 · [R175](../experiments/R175/RUN-001.md). Initial differential fall, indistinguishable histories on one path and the two-path gradient.
+- E-133 · [R176](../experiments/R176/RUN-001.md). Two actions agree at release but differ in motion at the first omitted inertia correction.
