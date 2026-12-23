@@ -636,3 +636,15 @@ Core commits include ab1f479 (channels), c539b99 (shells), 2f3ff80 (support), 00
 ### First action for session 16
 
 Read the [ranked graph](docs/NEXT-FIVE.md). Verify identifiers before freezing a new protocol. Start with the R169 pair at U₁=81/70 J, U₂=151/70 J. Use one raw momentum zero, one speed calibration and an independent unwrapped beat. Derive a joint admissible interval for the absolute anchor at two transfer speeds. Do not import a zero stress correction or a phase coupling by default. Keep the three-beat global question, slow spatial tails, material dynamics and simultaneous angular coverage open.
+
+### 2026-12-23 · Planning only
+
+[Draft STO formula tree](docs/STO-FORMULA-TREE.md) at EUREKA base 5da082d203f21982810a5dfd20c126dfd6e72bc3, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. No research IDs changed, no execution or throughput measurement. Session 16 remains queued. Open question — when can a mass ratio predict a transition ratio? Proposed next action — freeze X → (M, C) → B → N separately if selected.
+
+Commands for source and link verification from the repository root
+
+```sh
+git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
+git diff --check
+python3 -c 'import pathlib,re; p=pathlib.Path("docs/STO-FORMULA-TREE.md"); assert all((p.parent/s).is_file() for s in re.findall(r"\]\(([^)]+)\)",p.read_text()))'
+```
