@@ -65,3 +65,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R174](../experiments/R174/RUN-001.md) replaces known magnitudes with independent intervals. F01 cross-pair → (F02 endpoint rule, F03 unequal pair) → F04 capped test → F05 open boundary. This closes the reciprocal example for the prescribed domains. Return to F and G for the physical clock premise.
 
 [R175](../experiments/R175/RUN-001.md) · Clock histories and differential fall. Next freeze the moving-probe graph. Action → momentum → acceleration → low-speed limit → disagreement witness.
+
+[R176](../experiments/R176/RUN-001.md) · Moving probes and kinetic truncation. Next freeze E2. Timelike action → conformal metric → two-body condition → history restriction → phase.

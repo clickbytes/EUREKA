@@ -725,3 +725,15 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 07 complete
+
+[R176 / E-133](experiments/R176/RUN-001.md), plan 4b901a1, checked b0f2055. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 98 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze E2. Timelike action → conformal metric → two-body condition → history restriction → phase.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R176/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```
