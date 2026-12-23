@@ -219,7 +219,7 @@
   },
   "P095/F05": {
     "question": "Can two boosts resolve a cap error with a known transformation law?",
-    "rationale": "Test rank across velocities. Separate changes of frame, path sampling (R175) and moving-probe dynamics (R176).",
+    "rationale": "Test rank across velocities. Separate frame changes, path sampling (R175), moving probes (R176) and metric replacement (R177).",
     "lost": "Free cap terms imitate shifts.",
     "recovered": "Known complete projections fix one amplitude.",
     "failure": "Independent cap changes defeat identification.",

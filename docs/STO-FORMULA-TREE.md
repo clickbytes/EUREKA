@@ -69,3 +69,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R175](../experiments/R175/RUN-001.md) · Clock histories and differential fall. Moving-probe graph. Action → momentum → acceleration → low-speed limit → disagreement witness.
 
 [R176](../experiments/R176/RUN-001.md) · Moving probes and kinetic truncation. Conformal comparison proposed. Timelike action → conformal metric → two-body condition → history restriction → phase.
+
+[R177](../experiments/R177/RUN-001.md) · One metric for several probes. Next freeze P1–P3 in SI. Point trace → phase → clock reading → null limit → duration bounds.

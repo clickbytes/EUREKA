@@ -741,3 +741,15 @@ git diff main --check
 ### 2026-12-23 · Atlas navigation and scope review
 
 R170–R176 navigation, no new evidence. Reviewed the seven chapters against the linked proofs. Clarified K>0 in the R174 chord counterexample, changed the R175 acceleration symbol and separated mass derivatives from clock derivatives. Search works offline by ID and text. Initial browser tests used a wrong URL pattern and uncovered an Escape key conflict, both corrected. Replayed all 36 map targets, search and Escape at 390 and 1280 px in system Chromium with Playwright, serving locally via `python3 -m http.server 8792 --bind 127.0.0.1 --directory atlas`. Ran `git diff --check`. The open question remains the next E2 metric substitution under a separate plan.
+
+### 2026-12-23 · Chapter 08 complete
+
+[R177 / E-134](experiments/R177/RUN-001.md), plan 84766f5, checked 3cd33a2. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 128 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze P1–P3 in SI. Point trace → phase → clock reading → null limit → duration bounds.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R177/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```

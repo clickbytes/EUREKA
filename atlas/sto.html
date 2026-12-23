@@ -55,7 +55,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -121,6 +121,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R176-F03">03 · Expansion</a>
 <a class="step" href="#R176-F04">04 · Reversal</a>
 <a class="step" href="#R176-F05">05 · Exact comparison</a>
+</details>
+<details><summary>08 · One metric</summary>
+<a class="step" href="#R177-F01">01 · Proper time</a>
+<a class="step" href="#R177-F02">02 · Common metric</a>
+<a class="step" href="#R177-F03">03 · Worldline force</a>
+<a class="step" href="#R177-F04">04 · Clock phase</a>
+<a class="step" href="#R177-F05">05 · Trajectory scope</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -462,6 +469,51 @@ The extra comparison must supply a separation larger than the admissible variati
 <div class="note"><b>Speed boundary</b><br>At fixed finite gradients the timelike coordinate acceleration tends to zero as |U| approaches c. The boundary is excluded. This limit says nothing by itself about proper acceleration. The truncated model has no justified high-speed prediction.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R176/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-133</a></p>
 </section>
+<section id="R177-F01">
+<b>Chapter 08 &nbsp; / &nbsp; R177 · F01 · STO E2</b>
+<h2>When can one metric absorb several mass profiles?</h2>
+<p>Take the <a href="#R176-F01">timelike action</a> into a connected open region with a smooth dimensionless metric g of signature (−,+,+,+). All coordinates x, including ct, are in metres. Let Ω be a positive smooth dimensionless function. For timelike displacements take the positive proper-time increment in seconds.</p>
+<div class="eq">dτ = √[−g(dx,dx)]/c<br>ĝ = Ω²g &nbsp; ⇒ &nbsp; dτ̃ = Ω dτ</div>
+<p>If the mass in kg is m(x) = MΩ(x) for a positive constant M, the two expressions for the action increment in J s coincide.</p>
+<div class="eq">−m(x)c² dτ = −Mc² dτ̃</div>
+<p>This is the point-probe substitution in <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L18-L24">STO E2</a>. It makes no claim about the field equations or additional interactions.</p>
+</section>
+<section id="R177-F02">
+<b>R177 · F02 &nbsp; / &nbsp; One metric for all species</b>
+<h2>Can a different metric reproduce the same increments?</h2>
+<p>Fix positive reference masses Mᵢ. Require equality of the bare action increments at each event for every g-timelike direction V. Squaring the positive magnitudes gives</p>
+<div class="eq">[ĝ − (mᵢ/Mᵢ)²g](V,V) = 0.</div>
+<p>The left side is a quadratic polynomial in V. It vanishes on an open cone, hence its Hessian, twice the bracketed symmetric tensor, vanishes there. That tensor is independent of V. Thus equality forces the entire metric and requires the same positive mᵢ/Mᵢ for every species. F01 proves sufficiency.</p>
+<div class="eq">Fixed Mᵢ &nbsp; · &nbsp; mᵢ/Mᵢ = Ω for all i<br>Free Mᵢ &nbsp; · &nbsp; all ratios mᵢ/mⱼ are constant</div>
+<p>For the free case choose Mᵢ = mᵢ(x₀) at one common event. Constant ratios give the same normalized profile everywhere. Replacing all Mᵢ by λMᵢ divides Ω by λ and ĝ by λ² for λ &gt; 0. For example, masses 2m and 3m fit references in ratio 2:3 but fail with equal references.</p>
+</section>
+<section id="R177-F03">
+<b>R177 · F03 &nbsp; / &nbsp; Worldline variation</b>
+<h2>Where does the force go?</h2>
+<p>Here U = dx/dτ is the four-velocity, g(U,U) = −c². Use ∇ for the metric connection and write W = grad<sub>g</sub> ln(m/M). Vary the path by a vector ξ vanishing at its endpoints. Differentiating the proper-time root gives δ(dτ) = −g(U,∇<sub>U</sub>ξ)dτ/c². Integrating the velocity variation by parts yields</p>
+<div class="eq">∇<sub>U</sub>(mU) = −c² grad<sub>g</sub> m<br>∇<sub>U</sub>U = −c²W − g(U,W)U</div>
+<p>Contracting the second line with U gives zero. The acceleration is orthogonal to U even when the mass changes along the path. For Ω = m/M, differentiating ĝ = Ω²g in the connection formula adds 2g(U,W)U − g(U,U)W to ∇<sub>U</sub>U. Rescale the tangent too.</p>
+<div class="eq">Û = U/Ω<br>∇̃<sub>Û</sub>Û = Ω<sup>−2</sup>[∇<sub>U</sub>U + g(U,W)U + c²W] = 0</div>
+<p>In one flat spatial dimension write w = dz/dt, U = γ(c,w). The spatial acceleration component is γ⁴ dw/dt. Substitution gives γ⁴ dw/dt = −γ²(c²∂<sub>z</sub>m + w∂<sub>t</sub>m)/m, recovering <a href="#R176-F02">chapter 07</a>.</p>
+</section>
+<section id="R177-F04">
+<b>R177 · F04 &nbsp; / &nbsp; Clocks and phase</b>
+<h2>What can one history establish?</h2>
+<p>For a prescribed positive gap ΔEᵢ, assume accumulated phase Φᵢ = ∫ΔEᵢ dτ/ℏ in radians. A constant gap in the new metric reproduces every increment exactly when ΔEᵢ/Ω is constant. A gap qᵢmᵢc² with fixed qᵢ &gt; 0 meets this condition under F02. An independent transition law needs its own check.</p>
+<div class="eq">m<sub>A</sub>/M<sub>A</sub> = exp(λz)<br>m<sub>B</sub>/M<sub>B</sub> = exp(−λz)</div>
+<p>For λ &gt; 0 in m⁻¹ the normalized profiles agree along the controlled history z = 0. Proportional clocks there accumulate exactly their reference phases, yet the spatial log gradients have opposite signs. One history misses the discrepancy. On a null direction both conformal line elements vanish for any Ω. This supplies no scale calibration or massive probe at light speed.</p>
+</section>
+<section id="R177-F05">
+<b>R177 · F05 &nbsp; / &nbsp; Paths without clock readings</b>
+<h2>Do identical paths still require constant mass ratios?</h2>
+<p>Suppose two species in the same g trace identical unparameterized paths for every timelike initial direction. Parametrize each shared path by g-proper time with the same orientation. Their accelerations agree. Subtract the equations in F03 with Z = grad<sub>g</sub> ln(m<sub>A</sub>/m<sub>B</sub>).</p>
+<div class="eq">c²Z + g(U,Z)U = 0</div>
+<p>Z must be parallel to every timelike U. Two nonparallel choices force Z = 0. Connectedness makes the ratio constant, which also suffices by F02 with free reference masses.</p>
+<div class="note"><b>What the paths leave open</b><br>Consider constant masses and two constant metrics in the same coordinates, diag(−1,1,1,1) and diag(−2,1,1,1). Both have zero connection coefficients, so each initial direction timelike for the first gives the same straight line for the second. The metrics are not proportional. Their full timelike cones differ. The comparison uses the original timelike inputs and does not assume equality of the two cones.</div>
+<details open><summary>If the full timelike path sets agree in both directions</summary>
+<p>Initial tangents now recover the same timelike cones and hence the same null boundaries. In a g-orthonormal basis the target metric vanishes on (1,n) for every unit spatial vector n. Comparing n with −n kills all time-space entries. Its spatial quadratic form is constant on the unit sphere, forcing the spatial block to be a scalar identity with coefficient opposite to the time entry. Thus the target is Ψ²g with Ψ positive. F03 turns its geodesics into the g-probe paths for mass MΨ. The parallel-vector argument then forces Ψ/Ω constant. The remaining freedom is a global positive metric factor.</p></details>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R177/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-134</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -473,6 +525,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R174">Chapter 05 · Unknown magnitude · R174</a> · <code>.venv/bin/python experiments/R174/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R175">Chapter 06 · Differential fall · R175</a> · <code>.venv/bin/python experiments/R175/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R176">Chapter 07 · Moving probes · R176</a> · <code>.venv/bin/python experiments/R176/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R177">Chapter 08 · One metric · R177</a> · <code>.venv/bin/python experiments/R177/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
