@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>STO formula atlas · Clocks and scales</title>
+<title>STO formula atlas · EUREKA</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#192f34;background:#f8f6ef;font:17px/1.6 system-ui,sans-serif}
 header,footer{background:#122f35;color:#fcf9ef}header>div,main,footer>div{max-width:1180px;margin:auto;padding:28px 5%}
@@ -56,12 +56,26 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 #wall-plot output{color:#11685d;font-weight:bold}
 #wall-plot p{margin-bottom:0}
 @media print{figure{break-inside:avoid}#wall-plot input,#wall-plot label{display:none}}
+.chapters{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.chapters a{color:white;border-top:1px solid #619486;border-bottom:0;padding:12px 0 0;font:21px/1.3 Georgia,serif}
+.chapters small{display:block;color:#9fe1ce;margin-bottom:4px}
+.path{margin:18px 0;padding:12px 0;border-block:1px solid #bdcdc6;font-size:15px}
+.path a{display:inline-block;margin-right:12px}
+#where{font-variant-numeric:tabular-nums}
+@media(max-width:850px){.chapters{grid-template-columns:repeat(2,1fr);gap:14px}.chapters a{font-size:18px}}
+@media(max-width:520px){header .row small{font-size:10px;letter-spacing:1px}.chapters a{font-size:16px}.chapters small{font-size:11px}}
+@media print{.chapters,.path{display:none}}
 </style>
 <header><div>
-<div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
-<h1>Clocks &amp; scales</h1>
-<p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a><a href="#R185-F01">16 · Thermal contact</a><a href="#R186-F01">17 · Photon transfer</a><a href="#R187-F01">18 · Tilted cap</a><a href="#R188-F01">19 · Donor and receiver</a><a href="#R189-F01">20 · Thermal endpoints</a></div>
+<div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
+<h1>STO formula atlas</h1>
+<p>20 chapters · 100 derivation steps · Conditional models and counterexamples</p>
+<div class="chapters">
+<a href="#X"><small>01–05</small>Clocks &amp; ratios</a>
+<a href="#R175-F01"><small>06–10</small>Motion &amp; duration</a>
+<a href="#R180-F01"><small>11–16</small>Radiation &amp; walls</a>
+<a href="#R186-F01"><small>17–20</small>Energy transfer</a>
+</div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -75,7 +89,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 </dialog>
 <main>
 <nav id="index" aria-label="Derivation map">
-<h3>Derivation map</h3>
+<h3>Chapter index</h3>
 <details><summary>01 · Mass &amp; clocks</summary>
 <a href="#X"><strong>X</strong>Scale ratio</a>
 <svg viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V14H25V28 M50 14H75V28"/></svg>
@@ -225,6 +239,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <section id="X">
 <b>Chapter 01 · Mass &amp; clocks &nbsp; / &nbsp; Definition · STO S1</b>
 <h2>What survives a change of scale?</h2>
+<div class="path">Start with STO S1–S4. <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R170/RUN-001.md">Evidence E-127</a></div>
 <p>Compare two systems A and B side by side at each of two events. Keep the environment and measurement convention fixed. Let L denote the QCD scale and v the Higgs scale, both positive energies in joules.</p>
 <div class="eq">x = v / L<br>(λv) / (λL) = x &nbsp; for λ &gt; 0</div>
 <p>A common multiplier disappears from the ratio. To tell whether either scale has changed relative to a third standard, we would need a further ratio.</p>
@@ -283,6 +298,7 @@ The finite changes are factors of 3/2 and 3. Agreement at one point cannot justi
 <section id="R171-F01">
 <b>Chapter 02 &nbsp; / &nbsp; R171 · F01 · Ratios</b>
 <h2>Can three clocks distinguish two changes?</h2>
+<div class="path">Builds on <a href="#X">Chapter 01</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R171/RUN-001.md">Evidence E-128</a></div>
 <p>Two independent responses suffice for first-order recovery. Three distinct frequencies alone give no such guarantee. This chapter tests what the <em>ratios</em> tell us when the transition laws are known.</p>
 <p>Place A, B and C together in one local rest frame. Compare the same events, preparation and environment. As in <a href="#C">chapter 01</a>, let L be the QCD energy in J, x = v/L and h the Planck constant in J s. Introduce a hypothetical second positive dimensionless parameter y. Assume known, positive, continuously differentiable Fᵢ on an open domain.</p>
 <div class="eq">hνᵢ = L Fᵢ(x,y)<br>r = ν<sub>A</sub>/ν<sub>C</sub> = F<sub>A</sub>/F<sub>C</sub><br>s = ν<sub>B</sub>/ν<sub>C</sub> = F<sub>B</sub>/F<sub>C</sub></div>
@@ -333,6 +349,7 @@ The finite changes are factors of 3/2 and 3. Agreement at one point cannot justi
 <section id="R172-F01">
 <b>Chapter 03 &nbsp; / &nbsp; R172 · F01 · Fourth clock</b>
 <h2>Which comparison separates the two states?</h2>
+<div class="path">Builds on <a href="#R171-F01">Chapter 02</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R172/RUN-001.md">Evidence E-129</a></div>
 <p>Keep the <a href="#R171-F05">reciprocal example</a> in the same local frame. Treat r = x and s = y + 1/y as exact. For s &gt; 2 put Y = (s + √(s²−4))/2. The candidates are Y and 1/Y. At s = 2 only y = 1 remains. Reject s &lt; 2.</p>
 <p>A fourth transition D provides a positive ratio H = ν<sub>D</sub>/ν<sub>C</sub>. All ratios are dimensionless. Assume the instrument reports</p>
 <div class="eq">z = g H(x,y) exp(e)<br>g &gt; 0 &nbsp; · &nbsp; |e| ≤ η</div>
@@ -385,6 +402,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R173-F01">
 <b>Chapter 04 &nbsp; / &nbsp; R173 · F01 · Raw channels</b>
 <h2>One reference, one error</h2>
+<div class="path">Builds on <a href="#R171-F01">Chapter 02</a><a href="#R172-F01">Chapter 03</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R173/RUN-001.md">Evidence E-130</a></div>
 <p>In <a href="#R172-F03">chapter 03</a> a difference removed a common gain. Here the denominator of several ratios is itself an uncertain reading. Can every individually permissible ratio occur in a single record?</p>
 <p>Take n ≥ 2 co-located transitions at one event, with fixed environment and preparation. The model gives a known positive dimensionless pattern Fᵢ. Only ratios of readings Zᵢ in Hz are observed. Let Ω &gt; 0 in Hz absorb the common scale and gain.</p>
 <div class="eq">Zᵢ = Ω Fᵢ exp(eᵢ) &nbsp; · &nbsp; |eᵢ| ≤ bᵢ<br>dᵢ = ln[(Zᵢ/Z<sub>C</sub>)/(Fᵢ/F<sub>C</sub>)] = eᵢ − e<sub>C</sub></div>
@@ -426,6 +444,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R174-F01">
 <b>Chapter 05 &nbsp; / &nbsp; R174 · F01 · Families</b>
 <h2>What if the magnitude is unknown?</h2>
+<div class="path">Builds on <a href="#R173-F01">Chapter 04</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R174/RUN-001.md">Evidence E-131</a></div>
 <p>Keep the <a href="#R173-F05">four-channel pattern</a> F = (x, y + 1/y, 1, y<sup>k</sup>) and the same raw log bounds. Now compare y = exp(u) against y = exp(−v), where u and v may differ. Both magnitudes lie in a prescribed interval [a,b] with 0 &lt; a ≤ b. The interval must be justified independently of the record being tested.</p>
 <p>For a particular record, apply the one-record test to each possible candidate. For guaranteed separation, <em>no</em> opposite pair may share a record. With x fixed across candidates and f(t) = ln cosh t, the four log changes are</p>
 <div class="eq">0, f(u) − f(v), 0, k(u + v)</div>
@@ -474,6 +493,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R175-F01">
 <b>Chapter 06 &nbsp; / &nbsp; R175 · F01 · STO S2</b>
 <h2>Do clock histories determine differential fall?</h2>
+<div class="path">Builds on <a href="#X">Chapter 01</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R175/RUN-001.md">Evidence E-132</a></div>
 <p>Return to the <a href="#M">mass law</a>. In one flat laboratory, let the QCD and Higgs energies L and v vary smoothly with position z in metres and time t in seconds. Write x = v/L. Here v denotes an energy. Use U for a signed velocity.</p>
 <div class="eq">mᵢc² = L(aᵢ + bᵢx) &gt; 0<br>fᵢ = bᵢx/(aᵢ + bᵢx) &nbsp; · &nbsp; μ = f<sub>A</sub> − f<sub>B</sub></div>
 <p>For either partial derivative ∂, hold the other coordinate fixed. Divide the differentiated mass law by itself, then subtract species. Log derivatives of dimensional quantities mean fractional derivatives in fixed units.</p>
@@ -519,6 +539,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R176-F01">
 <b>Chapter 07 &nbsp; / &nbsp; R176 · F01 · Action assumed for E2</b>
 <h2>Does a release from rest select the action?</h2>
+<div class="path">Builds on <a href="#R175-F01">Chapter 06</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R176/RUN-001.md">Evidence E-133</a></div>
 <p>Keep the <a href="#R175-F02">flat laboratory</a> and prescribe a positive differentiable scalar mass m(z,t) in kg. Change the kinetic law. For a probe with signed speed U = dz/dt, take the timelike action S = −∫mc² dτ. Laboratory time t and proper time τ are measured in seconds.</p>
 <div class="eq">β = U/c &nbsp; · &nbsp; γ = (1 − β²)<sup>−1/2</sup> &nbsp; · &nbsp; |U| &lt; c<br>dτ = dt/γ &nbsp; · &nbsp; ℒ = −mc²/γ</div>
 <p>Differentiate at fixed position and time, then form the energy.</p>
@@ -562,6 +583,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R177-F01">
 <b>Chapter 08 &nbsp; / &nbsp; R177 · F01 · STO E2</b>
 <h2>When can one metric absorb several mass profiles?</h2>
+<div class="path">Builds on <a href="#R176-F01">Chapter 07</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R177/RUN-001.md">Evidence E-134</a></div>
 <p>Take the <a href="#R176-F01">timelike action</a> into a connected open region with a smooth dimensionless metric g of signature (−,+,+,+). All coordinates x, including ct, are in metres. Let Ω be a positive smooth dimensionless function. For timelike displacements take the positive proper-time increment in seconds.</p>
 <div class="eq">dτ = √[−g(dx,dx)]/c<br>ĝ = Ω²g &nbsp; ⇒ &nbsp; dτ̃ = Ω dτ</div>
 <p>If the mass in kg is m(x) = MΩ(x) for a positive constant M, the two expressions for the action increment in J s coincide.</p>
@@ -607,6 +629,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R178-F01">
 <b>Chapter 09 &nbsp; / &nbsp; R178 · F01 · STO P1</b>
 <h2>What duration does a point trace determine?</h2>
+<div class="path">Builds on <a href="#R177-F01">Chapter 08</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R178/RUN-001.md">Evidence E-135</a></div>
 <p>Return to one flat laboratory with coordinates (ct,r) in metres and signature (−,+,+,+). Follow a prescribed classical point particle of positive mass m in kg. Write V for its velocity, γ = (1 − |V|²/c²)<sup>−1/2</sup>, U = γ(c,V) and δ³ for the spatial delta distribution at the particle. Restore SI units in <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/duration.py#L3-L16">STO P1–P3</a>.</p>
 <div class="eq">T<sup>μν</sup> = mc U<sup>μ</sup>U<sup>ν</sup> δ³/U⁰<br>∫ T⁰⁰ d³r = γmc²<br>∫ (−T<sup>μ</sup><sub>μ</sub>) d³r = mc²/γ</div>
 <p>The tensor has units J/m³. The complete spatial slice integrates δ³ to one. Contracting U with itself gives −c², fixing the sign. At rest both integrals equal mc². In motion the spatial stresses subtract from the energy in the negative trace. This point contribution excludes any agent driving the motion or changing the mass.</p>
@@ -650,6 +673,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R179-F01">
 <b>Chapter 10 &nbsp; / &nbsp; R179 · F01 · Fixed energy</b>
 <h2>Does a fixed energy determine the duration?</h2>
+<div class="path">Builds on <a href="#R178-F01">Chapter 09</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R179/RUN-001.md">Evidence E-136</a></div>
 <p>Keep the <a href="#R178-F01">classical point trace</a> in a flat three-dimensional laboratory. During T seconds impose the same energy E = γmc² in joules on every segment. Permit finitely many instantaneous changes of mass, speed or direction with continuous position. The assigned point term excludes the apparatus and any impulses.</p>
 <div class="eq">X = mc²/E = 1/γ &nbsp; · &nbsp; 0 &lt; a ≤ X ≤ b ≤ 1<br>r = τ/T = ⟨X⟩ &nbsp; · &nbsp; q = I/(ET) = ⟨X²⟩</div>
 <p>Brackets mean averages in laboratory time. Indeed dτ = X dt and <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/duration.py#L3-L16">the point trace</a> gives dI = mc² dτ = EX² dt in J s. Both moments are dimensionless. Require a² ≤ q ≤ b². Constant mass gives X = √q and τ = √(IT/E). Holding energy fixed alone lets X vary.</p>
@@ -696,6 +720,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R180-F01">
 <b>Chapter 11 &nbsp; / &nbsp; R180 · F01 · Moving boundaries</b>
 <h2>Which terms restore the integrated trace?</h2>
+<div class="path">Builds on <a href="#R178-F01">Chapter 09</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R180/RUN-001.md">Evidence E-137</a></div>
 <p>Replace the <a href="#R179-F01">point contribution</a> by a region in a flat laboratory with x⁰ = ct and signature (−,+,+,+). For a symmetric stress tensor let e = T⁰⁰ in J/m³, gᵢ = T⁰ⁱ/c in kg/(m² s), S = c²g in W/m² and Π the spatial momentum flux in Pa. Write E = ∫e dV and P = ∫g dV. Allow energy input s in W/m³ and force density f in N/m³.</p>
 <div class="eq">∂<sub>t</sub>e + div S = s<br>∂<sub>t</sub>g + div Π = f</div>
 <p>Use outward unit normal n and signed outward boundary speed w. Differentiating a moving volume integral adds the surface integral of w times its density. Applying the divergence theorem gives the relative outward fluxes j and J.</p>
@@ -740,6 +765,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R181-F01">
 <b>Chapter 12 &nbsp; / &nbsp; R181 · F01 · Membrane balance</b>
 <h2>How much energy must a radiation wall carry?</h2>
+<div class="path">Builds on <a href="#R180-F01">Chapter 11</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R181/RUN-001.md">Evidence E-138</a></div>
 <p>Keep the <a href="#R180-F05">stationary cavity</a> in a flat rest frame. Let V be the enclosed volume and S its smooth connected closed surface with outward normal ν. Radiation has uniform pressure p ≥ 0 in Pa and energy density 3p in J/m³. The only support is a thin membrane with symmetric tangential tension tensor N, extended by zero in the normal direction. Positive tension contributes negative spatial stress.</p>
 <div class="eq">Π = p I χ<sub>V</sub> − N δ<sub>S</sub></div>
 <p>Here I is the spatial identity, χ marks the interior and the surface delta integrates against area. With no bending or external reactions, static balance tested against any smooth displacement u gives</p>
@@ -786,6 +812,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R182-F01">
 <b>Chapter 13 &nbsp; / &nbsp; R182 · F01 · Surface geometry</b>
 <h2>Does the wall-energy minimum force a sphere?</h2>
+<div class="path">Builds on <a href="#R181-F01">Chapter 12</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R182/RUN-001.md">Evidence E-139</a></div>
 <p>Keep the <a href="#R181-F01">static membrane model</a> with p &gt; 0. Take a smooth compact connected embedded surface without boundary, enclosing volume V with area A. Choose an interior origin so the support function s = r·ν is strictly positive everywhere. Here r is position in metres and ν the outward unit normal.</p>
 <p>Let B = dν on tangent vectors, with principal curvatures κ₁, κ₂ positive for a sphere. Mean curvature H = tr B/2 has units m⁻¹ and Gaussian curvature K = det B has units m⁻². For the tangential position Y = r − sν, differentiation and tangential projection give ∇<sub>S</sub>Y = I − sB, with I the tangent identity.</p>
 <div class="eq">∫ s dA = 3V<br>∫ sH dA = A</div>
@@ -833,6 +860,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R183-F01">
 <b>Chapter 14 &nbsp; / &nbsp; R183 · F01 · Prescribed shape</b>
 <h2>How much extra energy does a spheroid require?</h2>
+<div class="path">Builds on <a href="#R181-F01">Chapter 12</a><a href="#R182-F01">Chapter 13</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R183/RUN-001.md">Evidence E-140</a></div>
 <p>Keep the <a href="#R181-F01">isolated membrane</a> at uniform pressure p &gt; 0 in a flat rest frame. Revolve ρ = a sin θ, z = b cos θ about the z axis, with equatorial and polar radii a,b in metres. Define λ = b/a, x = cos θ and D = a²x² + b²(1 − x²).</p>
 <div class="eq">dℓ = √D dθ &nbsp; · &nbsp; dA = ρ dℓ dφ<br>V = 4πa²b/3 &nbsp; · &nbsp; U = 3pV</div>
 <p>The meridional arc element follows by squaring the two coordinate derivatives. Integrating disks of area πa²(1 − z²/b²) gives V. The outward unit normal has radial and vertical components (b sin θ, a cos θ)/√D. Differentiate along the meridian and divide the radial component by ρ along a parallel to obtain the principal curvatures in m⁻¹.</p>
@@ -901,6 +929,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R184-F01">
 <b>Chapter 15 &nbsp; / &nbsp; R184 · F01 · Radial work</b>
 <h2>Does a balanced sphere resist a change in radius?</h2>
+<div class="path">Builds on <a href="#R181-F01">Chapter 12</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R184/RUN-001.md">Evidence E-141</a></div>
 <p>Keep the <a href="#R181-F04">spherical membrane</a> but now specify how its energy changes. Let R &gt; 0 be the radius in metres, A = 4πR² and V = 4πR³/3. Uniform radiation has energy U &gt; 0 in joules and pressure p = U/(3V) in Pa. Along reversible changes without heat exchange, dU = −p dV. Since dV/V = 3 dR/R,</p>
 <div class="eq">dU/U = −dR/R &nbsp; · &nbsp; U = K/R &nbsp; · &nbsp; K &gt; 0</div>
 <p>Fix K in J m and the amount and properties of wall material. Assume a smooth wall energy W(A) in joules, tension σ = W′(A) in N/m and surface density η = W/A ≥ |σ|. Let E(R) = U(R) + W(A(R)).</p>
@@ -944,6 +973,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R185-F01">
 <b>Chapter 16 &nbsp; / &nbsp; R185 · F01 · Thermal preparation</b>
 <h2>Can a heat bath reverse radial stability?</h2>
+<div class="path">Builds on <a href="#R184-F01">Chapter 15</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R185/RUN-001.md">Evidence E-142</a></div>
 <p>Keep the <a href="#R184-F01">spherical wall</a> with A = 4πR², V = 4πR³/3, σ = W′(A) and W/A ≥ |σ|. Assume no wall entropy or temperature dependence. At absolute temperature θ &gt; 0 in kelvin, prescribe homogeneous radiation with U = αVθ⁴ and p = αθ⁴/3. Here α has units J/(m³ K⁴).</p>
 <div class="eq">dS<sub>r</sub> = (dU + p dV)/θ = 4αVθ² dθ + (4αθ³/3) dV<br>S<sub>r</sub> = 4αVθ³/3 &nbsp; · &nbsp; C<sub>r</sub> = (∂U/∂θ)<sub>V</sub> = 4αVθ³</div>
 <p>Entropy up to a constant and heat capacity both have units J/K. Add a rigid bath at the same temperature with C<sub>b</sub> = dE<sub>b</sub>/dθ ≥ 0 and dS<sub>b</sub> = C<sub>b</sub> dθ/θ. It exerts no mechanical force. At fixed total entropy the heat terms cancel.</p>
@@ -988,6 +1018,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R186-F01">
 <b>Chapter 17 &nbsp; / &nbsp; R186 · F01 · External absorption</b>
 <h2>Which rest-energy gains can a photon cap supply?</h2>
+<div class="path">Builds on <a href="#R176-F01">Chapter 07</a><a href="#R180-F01">Chapter 11</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R186/RUN-001.md">Evidence E-143</a></div>
 <p>Take the receiver and its walls as one body in a flat laboratory. Here U = Mc² &gt; 0 is its entire initial rest energy. Let E = γU and P = cp<sub>z</sub> = βE ≥ 0, with velocity along +z. These three quantities are in joules. The body absorbs photons of total laboratory energy W &gt; 0, without any other work or losses.</p>
 <div class="eq">m = Σ Wᵢnᵢ/W &nbsp; · &nbsp; t = m<sub>z</sub><br>(U + Q)² = (E + W)² − |Pẑ + Wm|²</div>
 <p>Each nᵢ is a unit propagation direction. Subtract the initial invariant E² − P² = U². The packet momentum is Wm/c, so the packet’s own squared rest energy contributes to the gain.</p>
@@ -1008,17 +1039,17 @@ The extra comparison must supply a separation larger than the admissible variati
 <h2>How much momentum can the packet cancel?</h2>
 <p>At fixed W maximize final rest energy by minimizing the squared final momentum times c², (P + Wt)² + W²ρ². Set ρ = 0 with equal transverse shares in F02. The nearest admissible t to −P/W is t<sub>*</sub> = max(μ, −P/W).</p>
 <div class="eq">D<sub>max</sub> = (E + W)² − U² − [max(0,P + μW)]²</div>
-<p>If P + μW &gt; 0, the optimum lies on the rim and gives 2W(E − Pμ) + (1 − μ²)W². Otherwise the receiver stops and Q<sub>max</sub> = E + W − U. With μ = −1 a head-on ray is optimal up to W = P. Above that value the optimum avoids reversing the receiver.</p>
+<p>If P + μW &gt; 0, the optimal mean is the center of the disk at t = μ. Two equal rays on opposite sides of its rim realize it when |μ| &lt; 1. The resulting maximum of D is 2W(E − Pμ) + (1 − μ²)W². Otherwise the receiver stops and Q<sub>max</sub> = E + W − U. With μ = −1 a head-on ray is optimal up to W = P. Above that value the optimum avoids reversing the receiver.</p>
 <p>Interpolate the mean along the line from ẑ to t<sub>*</sub>ẑ. It stays admissible. Continuity gives every gain between the extremes using at most two rays per mean.</p>
 </section>
 <section id="R186-F04">
 <b>R186 · F04 &nbsp; / &nbsp; Inverse interval</b>
 <h2>How much laboratory energy supplies a chosen gain?</h2>
-<p>Fix Q &gt; 0 and D = Q(2U + Q). Both envelopes increase strictly with W. The rim derivative is 2(E − Pμ) + 2(1 − μ²)W &gt; 0 and the stopping derivative is 2(E + W) &gt; 0. They agree where P + μW = 0. Inverting the lower envelope gives the largest allowed W.</p>
+<p>Fix Q &gt; 0 and D = Q(2U + Q). Both envelopes increase strictly with W. The disk-center derivative is 2(E − Pμ) + 2(1 − μ²)W &gt; 0 and the stopping derivative is 2(E + W) &gt; 0. They agree where P + μW = 0. Inverting the lower envelope gives the largest allowed W.</p>
 <div class="eq">W<sub>max</sub> = D/[2(E − P)]<br>W<sub>stop</sub> = U + Q − E</div>
-<p>Use W<sub>min</sub> = W<sub>stop</sub> only if W<sub>stop</sub> &gt; 0 and P + μW<sub>stop</sub> ≤ 0. Otherwise solve the rim quadratic. With B = E − Pμ, its positive root in rationalized form is</p>
+<p>Use W<sub>min</sub> = W<sub>stop</sub> only if W<sub>stop</sub> &gt; 0 and P + μW<sub>stop</sub> ≤ 0. Otherwise solve the disk-center equation. With B = E − Pμ, its positive root in rationalized form is</p>
 <div class="eq">W<sub>min</sub> = D/[B + √(B² + (1 − μ²)D)]</div>
-<p>Every W between the endpoints works. For μ = 1 only the forward ray remains. For μ = −1 the rim root is D/[2(E + P)] until stopping becomes feasible. At P = 0 and μ ≤ 0 a balanced packet gives W<sub>min</sub> = Q. For μ &gt; 0 use the rim. Only W = 0 gives Q = 0.</p>
+<p>Every W between the endpoints works. For μ = 1 only the forward ray remains. For μ = −1 the opposing-ray root is D/[2(E + P)] until stopping becomes feasible. At P = 0 and μ ≤ 0 a balanced packet gives W<sub>min</sub> = Q. For μ &gt; 0 use the disk center. Only W = 0 gives Q = 0.</p>
 </section>
 <section id="R186-F05">
 <b>R186 · F05 &nbsp; / &nbsp; Matched preparations</b>
@@ -1026,12 +1057,13 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>Use U = 4 J, P = 3 J, E = 5 J and Q = 1 J. Then D = 9 J². Keeping momentum fixed requires m = 0. Keeping velocity fixed scales the initial four-momentum by (U + Q)/U, requiring m = βẑ. These are endpoint conditions achieved by photon input alone.</p>
 <div class="eq">Fixed momentum &nbsp; · &nbsp; W = √(E² + D) − E = (√34 − 5) J &nbsp; · &nbsp; μ ≤ 0<br>Fixed velocity &nbsp; · &nbsp; W = γQ = 5/4 J &nbsp; · &nbsp; μ ≤ 3/5<br>Head-on ray &nbsp; · &nbsp; W = 9/16 J &nbsp; · &nbsp; μ = −1<br>Forward ray &nbsp; · &nbsp; W = 9/4 J &nbsp; · &nbsp; all μ</div>
 <p>With unrestricted incidence the fixed-velocity packet can use forward and backward energies 1 J and 1/4 J. Their difference gives cΔp<sub>z</sub> = 3/4 J. The head-on ray costs less than Q because the receiver loses bulk kinetic energy, ΔK = W − Q.</p>
-<div class="note"><b>Choose the system boundary</b><br>As in the <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/moving-calorimeter.md#L5-L21">STO moving calorimeter</a>, a battery inside a larger isolated apparatus can supply the receiver’s four-momentum while losing that amount itself. The whole apparatus then retains its invariant mass. Q measures the receiver’s rest-energy gain without specifying its thermal share.</div>
+<div class="note"><b>Choose the system boundary</b><br>As in the <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/moving-calorimeter.md#L5-L21">STO moving calorimeter</a>, a co-moving battery in a larger isolated apparatus can supply the change in the receiver’s four-momentum in an ideal recoil-free transfer. Its own four-momentum changes by the opposite amount. The whole apparatus then retains its invariant mass. Q measures the receiver’s rest-energy gain without specifying its thermal share.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R186/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-143</a></p>
 </section>
 <section id="R187-F01">
 <b>Chapter 18 &nbsp; / &nbsp; R187 · F01 · Tilted incidence</b>
 <h2>What changes when the receiver moves across the photon cap?</h2>
+<div class="path">Builds on <a href="#R186-F01">Chapter 17</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R187/RUN-001.md">Evidence E-144</a></div>
 <p>Keep the <a href="#R186-F01">complete absorption model</a> in one inertial laboratory. Write <strong>P</strong> for initial receiver momentum multiplied by c, P = |<strong>P</strong>|, U &gt; 0 for rest energy and E = √(U² + P²). All three energies are in joules. Fix a unit axis a and require every photon direction n to satisfy n·a ≥ μ, with −1 ≤ μ ≤ 1.</p>
 <div class="eq">A = <strong>P</strong>·a &nbsp; · &nbsp; B = |<strong>P</strong> − Aa| &nbsp; · &nbsp; h = √(1 − μ²)<br>m = Σ Wᵢnᵢ/W &nbsp; · &nbsp; t = m·a ≥ μ &nbsp; · &nbsp; |m| ≤ 1</div>
 <p>Every such mean is attainable. Put ρ = |m − ta| and l = √(1 − t²). Choose opposite transverse directions ±e along the transverse mean, arbitrary if it vanishes. Use rays ta ± le with energy shares (1 ± ρ/l)/2. At l = 0 use the axial ray alone.</p>
@@ -1076,6 +1108,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R188-F01">
 <b>Chapter 19 &nbsp; / &nbsp; R188 · F01 · Closed transfer</b>
 <h2>How much donor loss reaches the receiver?</h2>
+<div class="path">Builds on <a href="#R186-F01">Chapter 17</a><a href="#R187-F01">Chapter 18</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R188/RUN-001.md">Evidence E-145</a></div>
 <p>Start both complete objects at rest in one laboratory. Let V and U be their initial rest energies in joules. The donor loses rest energy D with 0 &lt; D &lt; V. The receiver gains Q. A photon packet carries laboratory energy W &gt; 0 and momentum Wm/c between them. Put r = |m| and k = 1 − r². No external work or escaping radiation enters the balance.</p>
 <div class="eq">(V − D)² = (V − W)² − r²W²<br>(U + Q)² = (U + W)² − r²W²</div>
 <p>The final momenta are opposite. Positive timelike donor energy requires V − W &gt; rW. The receiver is automatically future timelike. Expand both equations with A = D(2V − D) and B = Q(2U + Q), each in J².</p>
@@ -1124,6 +1157,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <section id="R189-F01">
 <b>Chapter 20 &nbsp; / &nbsp; R189 · F01 · Equilibrated endpoints</b>
 <h2>Must a gain in rest energy raise the temperature?</h2>
+<div class="path">Builds on <a href="#R184-F01">Chapter 15</a><a href="#R185-F01">Chapter 16</a><a href="#R188-F01">Chapter 19</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R189/RUN-001.md">Evidence E-146</a></div>
 <p>Compare two stationary spherical cavities in their respective rest frames. The same wall has energy W = W₀(A/A₀)<sup>α</sup> with fixed material parameters, 0 &lt; α ≤ 1 and no wall entropy. Write A = 4πR² and V = 4πR³/3. Radiation has energy U = κVθ⁴ and pressure p = U/(3V), where κ is positive in J/(m³ K⁴) and θ is in kelvin. The entire receiver has rest energy E = U + W in joules.</p>
 <div class="eq">σ = W′(A) = αW/A ≤ W/A<br>pR = 2σ &nbsp; ⇒ &nbsp; U = 2αW &nbsp; · &nbsp; E = (1 + 2α)W</div>
 <p>Tension σ has units N/m. Balance follows from <a href="#R184-F01">radial virtual work</a>. At each endpoint the isolated radial stiffness (1 + 2α)U/R² is positive. Along the family of equilibria U scales as R<sup>2α</sup>. Dividing by volume and taking the fourth root gives the temperature. The radiation entropy S = 4U/(3θ) in J/K then follows.</p>
@@ -1147,7 +1181,7 @@ The extra comparison must supply a separation larger than the admissible variati
 </section>
 <section id="R189-F04">
 <b>R189 · F04 &nbsp; / &nbsp; Recoil before equilibration</b>
-<h2>Which temperatures can a donor reach?</h2>
+<h2>Which receiver temperatures can the donor produce?</h2>
 <p>In <a href="#R188-F03">chapter 19</a> replace the initial receiver rest energy U by E₀. Here denote the donor rest energy by V<sub>d</sub> and the laboratory packet energy by w to avoid confusion with volume and wall energy. Both objects start at rest. For donor loss 0 &lt; D &lt; V<sub>d</sub>, put J = D(2V<sub>d</sub> − D) in J². Let r be the photon mean length.</p>
 <div class="eq">w = J/[V<sub>d</sub> + √((V<sub>d</sub> − D)² + r²J)]<br>E₁ = √[E₀² + 2(E₀ + V<sub>d</sub>)w − J]</div>
 <p>For a directional cap of cosine μ, z ranges from its value at r = 1 to its value at r = max(0,μ). The temperature bounds reverse this order. The kinematics alone determines E₁. Converting it to θ₁ assumes the stated equilibration.</p>
@@ -1166,6 +1200,8 @@ The extra comparison must supply a separation larger than the admissible variati
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
+<p>Read each result with its stated assumptions. The source proposal, conditional extensions and exact checks have different roles. Neither a symbolic identity nor an example establishes experimental agreement or novelty.</p>
+<p>The derivations, search and graph work offline. Evidence links open the corresponding EUREKA records online. See the <a href="https://github.com/clickbytes/EUREKA/blob/main/docs/STO-FORMULA-TREE.md#chapter-index">chapter index</a> for the full reading order.</p>
 <p><a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L66-L69">Special Theory of Objectivity · S1–S4 · 27f8d86</a> supplies the linear model and the minor. Chapter 06 adds the S3 dynamics. Chapter 07 uses the timelike action underlying <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L18-L24">STO E2</a>. The independent gap functions are a conditional extension.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R170">Plan and exact checks</a> · Run <code>.venv/bin/python experiments/R170/check.py</code> in EUREKA. The checks cover selected identities. Physical validity and novelty remain open.</p>
 <p>Chapter 02 extends the gap laws by one hypothetical parameter. <a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R171">R171 source and hand controls</a> · <code>.venv/bin/python experiments/R171/check.py</code></p>

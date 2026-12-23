@@ -58,40 +58,27 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 
 ## Chapter index
 
-[R170](../experiments/R170/RUN-001.md) · Mass and clocks. X → (M,C) → B → N. Open the [standalone HTML](../atlas/sto.html) locally to follow the graph.
+Each row links to the run record with assumptions, exact controls, source pins and review. For a chapter in the [standalone HTML](../atlas/sto.html), enter the run ID in Search. A row is a conditional calculation or a limit to an inference. No experimental validation is implied.
 
-[R171](../experiments/R171/RUN-001.md) follows N into two-parameter recovery. F01 → F02 → (F03 inverse, F04 rank loss) → F05 reciprocal pair. [R172](../experiments/R172/RUN-001.md) follows this pair into F01 additional law → (F02 bounded gain, F03 reference) → F04 two unanchored events → F05 gain drift. These branches assume hypothetical transition functions beyond STO's proportional-rate premise.
-
-[R173](../experiments/R173/RUN-001.md) replaces separate error bars with one raw reference. F01 residuals → (F02 interval intersection, F04 marginal failure) → F03 two-pattern test → F05 best comparison.
-
-[R174](../experiments/R174/RUN-001.md) replaces known magnitudes with independent intervals. F01 cross-pair → (F02 endpoint rule, F03 unequal pair) → F04 capped test → F05 open boundary. This closes the reciprocal example for the prescribed domains. Return to F and G for the physical clock premise.
-
-[R175](../experiments/R175/RUN-001.md) · Clock histories and differential fall. Moving-probe graph. Action → momentum → acceleration → low-speed limit → disagreement witness.
-
-[R176](../experiments/R176/RUN-001.md) · Moving probes and kinetic truncation. Conformal comparison proposed. Timelike action → conformal metric → two-body condition → history restriction → phase.
-
-[R177](../experiments/R177/RUN-001.md) · One metric for several probes. Next freeze P1–P3 in SI. Point trace → phase → clock reading → null limit → duration bounds.
-
-[R178](../experiments/R178/RUN-001.md) · Trace and duration. Next freeze fixed laboratory energy. Mass fraction → second moment → duration → displacement bound → attaining paths. Extended systems remain open.
-
-[R179](../experiments/R179/RUN-001.md) · Fixed energy and admissible proper time. Next freeze the stress boundary graph. Local tensor → moving surface → virial → closed system → cavity.
-
-[R180](../experiments/R180/RUN-001.md) · Moving boundaries and integrated trace. Next freeze the surface energy question. Stress balance → wall energy → slack → saturation → local counterexample.
-
-[R181](../experiments/R181/RUN-001.md) · Radiation wall energy and anisotropy. Next freeze the star-shaped saturation test. Surface moments → curvature defect → rigidity → cap obstruction.
-
-[R182](../experiments/R182/RUN-001.md) · Sphere rigidity under exact saturation. Next freeze spheroidal walls. Curvature → equilibrium → energy minimum → smoothness → shape penalty.
-
-[R183](../experiments/R183/RUN-001.md) · Spheroidal wall energy and compression. Next freeze radial thermodynamics. Adiabatic work → equilibrium → stiffness → saturation → zero stiffness. First integrated run interrupted, unchanged replay passed.
-
-[R184](../experiments/R184/RUN-001.md) · Radial equilibrium and zero stiffness. Next freeze thermal boundary conditions. Entropy → pressure response → stiffness → capacity threshold → marginal case.
-
-[R185](../experiments/R185/RUN-001.md) · Thermal contact and the marginal sphere. Next freeze photon transfer. Invariant gain → angular cap → recoil → inversion → boundary.
-
-[R186](../experiments/R186/RUN-001.md) · Photon transfer under angular limits. Next freeze misaligned caps. Mean disk → projected recoil → extrema → inverse bounds → oblique control.
-
-[R187](../experiments/R187/RUN-001.md) · Tilted photon caps and recoil. Next freeze the donor. Two mass shells → packet cost → recoil loss → inverse → small transfer.
-
-[R188](../experiments/R188/RUN-001.md) · Donor and receiver recoil. Next freeze the endpoint comparison. Force balance → energy fractions → heat capacity → donor range → thermal response.
-
-[R189](../experiments/R189/RUN-001.md) · Thermal endpoints of a moving receiver. Next freeze a gap law. Endpoint temperatures → transition ratios → cumulative phase → missing history → independent clock test.
+| Chapter | Run | Start from | Main result |
+|---|---|---|---|
+| 01 · Mass & clocks | [R170](../experiments/R170/RUN-001.md) | STO S1–S4 | Agreement of slopes at one point cannot identify the gap law. |
+| 02 · Three clocks | [R171](../experiments/R171/RUN-001.md) | 01 | Two independent sensitivities recover small changes. Reciprocal states can still agree. |
+| 03 · Fourth clock | [R172](../experiments/R172/RUN-001.md) | 02 | Disjoint intervals in log readings decide whether calibration can hide a branch. |
+| 04 · Shared reference | [R173](../experiments/R173/RUN-001.md) | 02, 03 | A single denominator error must satisfy every comparison. |
+| 05 · Unknown magnitude | [R174](../experiments/R174/RUN-001.md) | 04 | Two endpoint values decide the specified family of reciprocal alternatives. |
+| 06 · Differential fall | [R175](../experiments/R175/RUN-001.md) | 01, STO S3 | Two crossing paths can separate a spatial gradient from a temporal change. |
+| 07 · Moving probes | [R176](../experiments/R176/RUN-001.md) | 06 | Rest agreement does not determine the kinetic action. |
+| 08 · One metric | [R177](../experiments/R177/RUN-001.md) | 07, STO E2 | Constant mass ratios characterize a common rescaling with free reference masses. |
+| 09 · Trace and duration | [R178](../experiments/R178/RUN-001.md) | 08, STO P1–P3 | A mass interval and endpoints give sharp proper-time limits. |
+| 10 · Fixed energy | [R179](../experiments/R179/RUN-001.md) | 09 | The trace determines a second moment while duration depends on the first. |
+| 11 · Moving boundaries | [R180](../experiments/R180/RUN-001.md) | 09, STO E6 | Surface movement changes both the centroid and the moment correction. |
+| 12 · Wall energy | [R181](../experiments/R181/RUN-001.md) | 11 | A surface energy inequality requires at least half the radiation energy in the wall. |
+| 13 · Sphere rigidity | [R182](../experiments/R182/RUN-001.md) | 12 | Exact saturation forces a sphere under the star-shaped hypotheses. |
+| 14 · Spheroidal walls | [R183](../experiments/R183/RUN-001.md) | 12, 13 | Compression and the energy switch occur at different axis ratios. Explore the graph at R183/F03. |
+| 15 · Radial equilibrium | [R184](../experiments/R184/RUN-001.md) | 12 | The second area derivative of the wall energy enters radial stiffness. |
+| 16 · Thermal contact | [R185](../experiments/R185/RUN-001.md) | 15 | A finite reservoir changes the stability threshold. |
+| 17 · Photon transfer | [R186](../experiments/R186/RUN-001.md) | 07, 11 | Beam directions bound the incident energy for a chosen rest-energy gain. |
+| 18 · Tilted cap | [R187](../experiments/R187/RUN-001.md) | 17 | A projection onto a clipped ball gives the sharp oblique limit. |
+| 19 · Donor and receiver | [R188](../experiments/R188/RUN-001.md) | 17, 18 | Donor loss minus receiver gain equals the combined recoil energy in their initial rest frame. |
+| 20 · Thermal endpoints | [R189](../experiments/R189/RUN-001.md) | 15, 16, 19 | A specified expanding wall law links the invariant gain to the final temperature. |
