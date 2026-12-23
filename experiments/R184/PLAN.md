@@ -1,0 +1,11 @@
+# R184 · Can static force balance decide radial stability?
+
+2026-12-23 · coordinator · Atlas 15. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Visible design controls.
+Base 42355e6. A06/A09/A12. R181 membrane balance, R182 sphere and STO docs/pressure-radiation-stress.md as a scope comparison to P097 material constraints. Restrict to a family of spheres of radius R>0 in m at rest, A=4πR², V=4πR³/3, uniform radiation U(R)>0 in J, p=U/(3V) in Pa. Quasistatic isolated radiation obeys dU=−p dV. Wall energy W(A)>0 in J depends smoothly on area alone with fixed material parameters and amount of matter. Assume reversible virtual work σ=W′(A) in N/m, isotropic tension, η=W/A≥|σ| on the stated domain. No heat bath, shell kinetics, inertia or self-gravity. Classify local energetic equilibrium in this one radial degree only.
+1. F01 derive U(R), sign of net pressure and radial energy derivative. Compare pressure balance with R181.
+2. F02 independently derive the local quadratic stiffness and sign test, and distinguish restorative force from an asserted dynamic oscillation frequency.
+3. F03 independently derive the consequences of equality W=U/2 for a material satisfying the bound in a two-sided neighborhood. Check what fails when the inequality is known only at equilibrium.
+4. F04 classify power laws W(A)=W₀(A/A₀)^α for real α. Existence, uniqueness, energy ratio, admissible α and exact stiffness. Give stable and unstable local laws with the same equilibrium energy and tension while respecting the local surface energy bound strictly.
+5. F05 test zero stiffness. Construct distinct higher-order outcomes at matched energy, pressure and stiffness under the local inequality or prove an obstruction. Explicit signs and domains. Relate to the source warning on finite radius perturbations. Next compare an alternative preparation with held temperature or a gas of massive particles.
+
+One analytical batch. F01 → (F02,F03 independently) → F04 → F05. Separate hand reviewer. Stop per target at proof, counterexample or scoped obstruction. Preserve failures and amendments. No simulation, fit, experimental or novelty claim. Exact symbolic tolerance zero. Replay .venv/bin/python experiments/R184/check.py, .venv/bin/python experiments/B02/check.py and .venv/bin/python tools/check.py --analytical --pins.

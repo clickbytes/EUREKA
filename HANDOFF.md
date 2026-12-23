@@ -827,3 +827,15 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 15 complete
+
+[R184 / E-141](experiments/R184/RUN-001.md), plan 0253884, checked d6db0d8. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 130 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze thermal boundary conditions. Entropy → pressure response → stiffness → capacity threshold → marginal case.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R184/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```

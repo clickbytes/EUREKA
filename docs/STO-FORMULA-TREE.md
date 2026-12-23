@@ -83,3 +83,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R182](../experiments/R182/RUN-001.md) · Sphere rigidity under exact saturation. Next freeze spheroidal walls. Curvature → equilibrium → energy minimum → smoothness → shape penalty.
 
 [R183](../experiments/R183/RUN-001.md) · Spheroidal wall energy and compression. Next freeze radial thermodynamics. Adiabatic work → equilibrium → stiffness → saturation → zero stiffness. First integrated run interrupted, unchanged replay passed.
+
+[R184](../experiments/R184/RUN-001.md) · Radial equilibrium and zero stiffness. Next freeze thermal boundary conditions. Entropy → pressure response → stiffness → capacity threshold → marginal case.
