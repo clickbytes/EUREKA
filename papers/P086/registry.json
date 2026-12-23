@@ -1,6 +1,6 @@
 {
   "paper": "P086",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "Flat Minkowski spacetime with signature (-,+,+,+), x^0=ct, symmetric stationary stress-energy, zero rest energy flux T^{0i}=0, and finite integrated energy and stress.",
@@ -43,7 +43,7 @@
       "status": "DERIVED",
       "parents": ["F01"],
       "expression": "Longitudinal residual=gamma*beta*n^T*Sigma*n; six unisolvent directions determine symmetric Sigma; three independent full-vector boosts determine its columns",
-      "domain": "Arbitrary symmetric 3x3 integrated stress, nonzero boost speeds; finite directional data only",
+      "domain": "Arbitrary symmetric 3x3 integrated stress, known E0 and calibrated nonzero boosts; finite momentum data only",
       "check": "R133"
     },
     {

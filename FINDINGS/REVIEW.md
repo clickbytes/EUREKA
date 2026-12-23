@@ -1,0 +1,173 @@
+# Findings review index
+
+[Evidence ledger](EVIDENCE.md) · [Baseline audit](../experiments/R201/audit/baseline-review.md) · [R201 review](../experiments/R201/RUN-001.md)
+
+Every numbered entry has a recorded study, plan and check. Review status applies to the specific statement cited by the review. The underlying scientific status remains in each source registry.
+
+Review states used by this audit.
+
+- **CONDITIONAL** — the linked review established the stated implication with explicit premises. Other claims in the same evidence record can still require review.
+- **NEEDS_REVIEW** — a record exists and structural coverage has been checked. The present campaign has not adjudicated every mathematical implication.
+- **REFUTED** — a specific claim has a recorded counterexample. Retain the original and the corrected domain.
+- **CONJECTURE** — the proposed implication awaits proof. No record becomes a conjecture automatically because its review is pending.
+- **PROVEN** — a mathematical deduction with explicit axioms and domain, after a reviewed proof. Apply only to the precise mathematical statement. Physical model assumptions retain their conditional status.
+
+| Evidence | Review state | Research records | Review or issue |
+|---|---|---|---|
+| E-001 | NEEDS_REVIEW | [reproduction](../experiments/R00/reproduction/RUN-001.md) · [plan](../experiments/R00/reproduction/PLAN.md) · [check](../experiments/R00/reproduction/check.py) / [R01](../experiments/R01/RUN-001.md) · [plan](../experiments/R01/PLAN.md) · [check](../experiments/R01/check.py) | Pending mathematical review |
+| E-002 | NEEDS_REVIEW | [R60](../experiments/R60/RUN-001.md) · [plan](../experiments/R60/PLAN.md) · [check](../experiments/R60/check.py) | Pending mathematical review |
+| E-003 | NEEDS_REVIEW | [R61](../experiments/R61/RUN-001.md) · [plan](../experiments/R61/PLAN.md) · [check](../experiments/R61/check.py) / [extension](../experiments/R61/extension/RUN-001.md) · [plan](../experiments/R61/extension/PLAN.md) · [check](../experiments/R61/extension/check.py) | Pending mathematical review |
+| E-004 | NEEDS_REVIEW | [R62](../experiments/R62/RUN-001.md) · [plan](../experiments/R62/PLAN.md) · [check](../experiments/R62/check.py) / [R63](../experiments/R63/RUN-001.md) · [plan](../experiments/R63/PLAN.md) · [check](../experiments/R63/check.py) | Pending mathematical review |
+| E-005 | NEEDS_REVIEW | [R64](../experiments/R64/RUN-001.md) · [plan](../experiments/R64/PLAN.md) · [check](../experiments/R64/check.py) | Pending mathematical review |
+| E-006 | NEEDS_REVIEW | [R66](../experiments/R66/RUN-001.md) · [plan](../experiments/R66/PLAN.md) · [check](../experiments/R66/check.py) | Pending mathematical review |
+| E-007 | NEEDS_REVIEW | [R67](../experiments/R67/RUN-001.md) · [plan](../experiments/R67/PLAN.md) · [check](../experiments/R67/check.py) | Pending mathematical review |
+| E-008 | NEEDS_REVIEW | [R68](../experiments/R68/RUN-001.md) · [plan](../experiments/R68/PLAN.md) · [check](../experiments/R68/check.py) | Pending mathematical review |
+| E-009 | NEEDS_REVIEW | [R69](../experiments/R69/RUN-001.md) · [plan](../experiments/R69/PLAN.md) · [check](../experiments/R69/check.py) | Pending mathematical review |
+| E-010 | NEEDS_REVIEW | [R70](../experiments/R70/RUN-001.md) · [plan](../experiments/R70/PLAN.md) · [check](../experiments/R70/check.py) | [Flagged in baseline](../experiments/R201/audit/baseline-review.md) |
+| E-011 | NEEDS_REVIEW | [R71](../experiments/R71/RUN-001.md) · [plan](../experiments/R71/PLAN.md) · [check](../experiments/R71/check.py) | Pending mathematical review |
+| E-012 | NEEDS_REVIEW | [R72](../experiments/R72/RUN-001.md) · [plan](../experiments/R72/PLAN.md) · [check](../experiments/R72/check.py) | Pending mathematical review |
+| E-013 | NEEDS_REVIEW | [R73](../experiments/R73/RUN-001.md) · [plan](../experiments/R73/PLAN.md) · [check](../experiments/R73/check.py) | Pending mathematical review |
+| E-014 | NEEDS_REVIEW | [R74](../experiments/R74/RUN-001.md) · [plan](../experiments/R74/PLAN.md) · [check](../experiments/R74/check.py) | Pending mathematical review |
+| E-015 | NEEDS_REVIEW | [R75](../experiments/R75/RUN-001.md) · [plan](../experiments/R75/PLAN.md) · [check](../experiments/R75/check.py) | Pending mathematical review |
+| E-016 | NEEDS_REVIEW | [R76](../experiments/R76/RUN-001.md) · [plan](../experiments/R76/PLAN.md) · [check](../experiments/R76/check.py) | Pending mathematical review |
+| E-017 | NEEDS_REVIEW | [R77](../experiments/R77/RUN-001.md) · [plan](../experiments/R77/PLAN.md) · [check](../experiments/R77/check.py) | Pending mathematical review |
+| E-018 | NEEDS_REVIEW | [R78](../experiments/R78/RUN-001.md) · [plan](../experiments/R78/PLAN.md) · [check](../experiments/R78/check.py) | Pending mathematical review |
+| E-019 | NEEDS_REVIEW | [R79](../experiments/R79/RUN-001.md) · [plan](../experiments/R79/PLAN.md) · [check](../experiments/R79/check.py) | Pending mathematical review |
+| E-020 | NEEDS_REVIEW | [R80](../experiments/R80/RUN-001.md) · [plan](../experiments/R80/PLAN.md) · [check](../experiments/R80/check.py) | Pending mathematical review |
+| E-021 | NEEDS_REVIEW | [R81](../experiments/R81/RUN-001.md) · [plan](../experiments/R81/PLAN.md) · [check](../experiments/R81/check.py) | Pending mathematical review |
+| E-022 | NEEDS_REVIEW | [R82](../experiments/R82/RUN-001.md) · [plan](../experiments/R82/PLAN.md) · [check](../experiments/R82/check.py) | Pending mathematical review |
+| E-023 | NEEDS_REVIEW | [R83](../experiments/R83/RUN-001.md) · [plan](../experiments/R83/PLAN.md) · [check](../experiments/R83/check.py) | Pending mathematical review |
+| E-024 | NEEDS_REVIEW | [R84](../experiments/R84/RUN-001.md) · [plan](../experiments/R84/PLAN.md) · [check](../experiments/R84/check.py) | Pending mathematical review |
+| E-025 | NEEDS_REVIEW | [R85](../experiments/R85/RUN-001.md) · [plan](../experiments/R85/PLAN.md) · [check](../experiments/R85/check.py) | Pending mathematical review |
+| E-026 | NEEDS_REVIEW | [R86](../experiments/R86/RUN-001.md) · [plan](../experiments/R86/PLAN.md) · [check](../experiments/R86/check.py) | Pending mathematical review |
+| E-027 | NEEDS_REVIEW | [R87](../experiments/R87/RUN-001.md) · [plan](../experiments/R87/PLAN.md) · [check](../experiments/R87/check.py) | Pending mathematical review |
+| E-028 | NEEDS_REVIEW | [R88](../experiments/R88/RUN-001.md) · [plan](../experiments/R88/PLAN.md) · [check](../experiments/R88/check.py) | Pending mathematical review |
+| E-029 | NEEDS_REVIEW | [R89](../experiments/R89/RUN-001.md) · [plan](../experiments/R89/PLAN.md) · [check](../experiments/R89/check.py) | Pending mathematical review |
+| E-030 | NEEDS_REVIEW | [R90](../experiments/R90/RUN-001.md) · [plan](../experiments/R90/PLAN.md) · [check](../experiments/R90/check.py) | Pending mathematical review |
+| E-031 | NEEDS_REVIEW | [R91](../experiments/R91/RUN-001.md) · [plan](../experiments/R91/PLAN.md) · [check](../experiments/R91/check.py) | Pending mathematical review |
+| E-032 | NEEDS_REVIEW | [R92](../experiments/R92/RUN-001.md) · [plan](../experiments/R92/PLAN.md) · [check](../experiments/R92/check.py) | Pending mathematical review |
+| E-033 | NEEDS_REVIEW | [R93](../experiments/R93/RUN-001.md) · [plan](../experiments/R93/PLAN.md) · [check](../experiments/R93/check.py) | Pending mathematical review |
+| E-034 | NEEDS_REVIEW | [R94](../experiments/R94/RUN-001.md) · [plan](../experiments/R94/PLAN.md) · [check](../experiments/R94/check.py) | Pending mathematical review |
+| E-035 | NEEDS_REVIEW | [R95](../experiments/R95/RUN-001.md) · [plan](../experiments/R95/PLAN.md) · [check](../experiments/R95/check.py) | Pending mathematical review |
+| E-036 | NEEDS_REVIEW | [R96](../experiments/R96/RUN-001.md) · [plan](../experiments/R96/PLAN.md) · [check](../experiments/R96/check.py) | Pending mathematical review |
+| E-037 | NEEDS_REVIEW | [R97](../experiments/R97/RUN-001.md) · [plan](../experiments/R97/PLAN.md) · [check](../experiments/R97/check.py) | Pending mathematical review |
+| E-038 | NEEDS_REVIEW | [R98](../experiments/R98/RUN-001.md) · [plan](../experiments/R98/PLAN.md) · [check](../experiments/R98/check.py) | Pending mathematical review |
+| E-039 | NEEDS_REVIEW | [R99](../experiments/R99/RUN-001.md) · [plan](../experiments/R99/PLAN.md) · [check](../experiments/R99/check.py) | Pending mathematical review |
+| E-040 | NEEDS_REVIEW | [R100](../experiments/R100/RUN-001.md) · [plan](../experiments/R100/PLAN.md) · [check](../experiments/R100/check.py) | Pending mathematical review |
+| E-041 | NEEDS_REVIEW | [R102](../experiments/R102/RUN-001.md) · [plan](../experiments/R102/PLAN.md) · [check](../experiments/R102/check.py) | Pending mathematical review |
+| E-042 | NEEDS_REVIEW | [R103](../experiments/R103/RUN-001.md) · [plan](../experiments/R103/PLAN.md) · [check](../experiments/R103/check.py) | Pending mathematical review |
+| E-043 | NEEDS_REVIEW | [R104](../experiments/R104/RUN-001.md) · [plan](../experiments/R104/PLAN.md) · [check](../experiments/R104/check.py) | Pending mathematical review |
+| E-044 | NEEDS_REVIEW | [R101](../experiments/R101/RUN-001.md) · [plan](../experiments/R101/PLAN.md) · [check](../experiments/R101/check.py) | [Flagged in baseline](../experiments/R201/audit/baseline-review.md) |
+| E-045 | NEEDS_REVIEW | [R105](../experiments/R105/RUN-001.md) · [plan](../experiments/R105/PLAN.md) · [check](../experiments/R105/check.py) | Pending mathematical review |
+| E-046 | NEEDS_REVIEW | [R106](../experiments/R106/RUN-001.md) · [plan](../experiments/R106/PLAN.md) · [check](../experiments/R106/check.py) | Pending mathematical review |
+| E-047 | NEEDS_REVIEW | [R107](../experiments/R107/RUN-001.md) · [plan](../experiments/R107/PLAN.md) · [check](../experiments/R107/check.py) | Pending mathematical review |
+| E-048 | NEEDS_REVIEW | [R108](../experiments/R108/RUN-001.md) · [plan](../experiments/R108/PLAN.md) · [check](../experiments/R108/check.py) | Pending mathematical review |
+| E-049 | NEEDS_REVIEW | [R109](../experiments/R109/RUN-001.md) · [plan](../experiments/R109/PLAN.md) · [check](../experiments/R109/check.py) | Pending mathematical review |
+| E-050 | NEEDS_REVIEW | [R110](../experiments/R110/RUN-001.md) · [plan](../experiments/R110/PLAN.md) · [check](../experiments/R110/check.py) | Pending mathematical review |
+| E-051 | NEEDS_REVIEW | [R111](../experiments/R111/RUN-001.md) · [plan](../experiments/R111/PLAN.md) · [check](../experiments/R111/check.py) | Pending mathematical review |
+| E-052 | NEEDS_REVIEW | [R112](../experiments/R112/RUN-001.md) · [plan](../experiments/R112/PLAN.md) · [check](../experiments/R112/check.py) | Pending mathematical review |
+| E-053 | NEEDS_REVIEW | [R113](../experiments/R113/RUN-001.md) · [plan](../experiments/R113/PLAN.md) · [check](../experiments/R113/check.py) | Pending mathematical review |
+| E-054 | NEEDS_REVIEW | [R114](../experiments/R114/RUN-001.md) · [plan](../experiments/R114/PLAN.md) · [check](../experiments/R114/check.py) | Pending mathematical review |
+| E-055 | NEEDS_REVIEW | [R115](../experiments/R115/RUN-001.md) · [plan](../experiments/R115/PLAN.md) · [check](../experiments/R115/check.py) | Pending mathematical review |
+| E-056 | CONDITIONAL | [R116](../experiments/R116/RUN-001.md) · [plan](../experiments/R116/PLAN.md) · [check](../experiments/R116/check.py) / [direct](../experiments/R116/direct/RUN-001.md) · [plan](../experiments/R116/direct/PLAN.md) · [check](../experiments/R116/direct/check.py) | [F01](../experiments/R201/F01.md) |
+| E-057 | NEEDS_REVIEW | [R117](../experiments/R117/RUN-001.md) · [plan](../experiments/R117/PLAN.md) · [check](../experiments/R117/check.py) | Pending mathematical review |
+| E-058 | NEEDS_REVIEW | [R118](../experiments/R118/RUN-001.md) · [plan](../experiments/R118/PLAN.md) · [check](../experiments/R118/check.py) | Pending mathematical review |
+| E-059 | NEEDS_REVIEW | [R119](../experiments/R119/RUN-001.md) · [plan](../experiments/R119/PLAN.md) · [check](../experiments/R119/check.py) | Pending mathematical review |
+| E-060 | NEEDS_REVIEW | [R120](../experiments/R120/RUN-001.md) · [plan](../experiments/R120/PLAN.md) · [check](../experiments/R120/check.py) | Pending mathematical review |
+| E-061 | NEEDS_REVIEW | [R121](../experiments/R121/RUN-001.md) · [plan](../experiments/R121/PLAN.md) · [check](../experiments/R121/check.py) | Pending mathematical review |
+| E-062 | NEEDS_REVIEW | [R122](../experiments/R122/RUN-001.md) · [plan](../experiments/R122/PLAN.md) · [check](../experiments/R122/check.py) | [Flagged in baseline](../experiments/R201/audit/baseline-review.md) |
+| E-063 | NEEDS_REVIEW | [R127](../experiments/R127/RUN-001.md) · [plan](../experiments/R127/PLAN.md) · [check](../experiments/R127/check.py) | Pending mathematical review |
+| E-064 | NEEDS_REVIEW | [R128](../experiments/R128/RUN-001.md) · [plan](../experiments/R128/PLAN.md) · [check](../experiments/R128/check.py) | Pending mathematical review |
+| E-065 | NEEDS_REVIEW | [R129](../experiments/R129/RUN-001.md) · [plan](../experiments/R129/PLAN.md) · [check](../experiments/R129/check.py) | Pending mathematical review |
+| E-066 | NEEDS_REVIEW | [R130](../experiments/R130/RUN-001.md) · [plan](../experiments/R130/PLAN.md) · [check](../experiments/R130/check.py) | Pending mathematical review |
+| E-067 | NEEDS_REVIEW | [R131](../experiments/R131/RUN-001.md) · [plan](../experiments/R131/PLAN.md) · [check](../experiments/R131/check.py) | Pending mathematical review |
+| E-068 | NEEDS_REVIEW | [R132](../experiments/R132/RUN-001.md) · [plan](../experiments/R132/PLAN.md) · [check](../experiments/R132/check.py) | Pending mathematical review |
+| E-069 | CONDITIONAL | [R133](../experiments/R133/RUN-001.md) · [plan](../experiments/R133/PLAN.md) · [check](../experiments/R133/check.py) | [F02](../experiments/R201/F02.md) |
+| E-070 | NEEDS_REVIEW | [R134](../experiments/R134/RUN-001.md) · [plan](../experiments/R134/PLAN.md) · [check](../experiments/R134/check.py) | Pending mathematical review |
+| E-071 | NEEDS_REVIEW | [R135](../experiments/R135/RUN-001.md) · [plan](../experiments/R135/PLAN.md) · [check](../experiments/R135/check.py) | Pending mathematical review |
+| E-072 | NEEDS_REVIEW | [R136](../experiments/R136/RUN-001.md) · [plan](../experiments/R136/PLAN.md) · [check](../experiments/R136/check.py) | Pending mathematical review |
+| E-073 | NEEDS_REVIEW | [R137](../experiments/R137/RUN-001.md) · [plan](../experiments/R137/PLAN.md) · [check](../experiments/R137/check.py) | Pending mathematical review |
+| E-074 | NEEDS_REVIEW | [R138](../experiments/R138/RUN-001.md) · [plan](../experiments/R138/PLAN.md) · [check](../experiments/R138/check.py) | Pending mathematical review |
+| E-075 | NEEDS_REVIEW | [R139](../experiments/R139/RUN-001.md) · [plan](../experiments/R139/PLAN.md) · [check](../experiments/R139/check.py) | Pending mathematical review |
+| E-076 | NEEDS_REVIEW | [R140](../experiments/R140/RUN-001.md) · [plan](../experiments/R140/PLAN.md) · [check](../experiments/R140/check.py) | Pending mathematical review |
+| E-077 | NEEDS_REVIEW | [R141](../experiments/R141/RUN-001.md) · [plan](../experiments/R141/PLAN.md) · [check](../experiments/R141/check.py) | Pending mathematical review |
+| E-078 | NEEDS_REVIEW | [R142](../experiments/R142/RUN-001.md) · [plan](../experiments/R142/PLAN.md) · [check](../experiments/R142/check.py) | Pending mathematical review |
+| E-079 | NEEDS_REVIEW | [R143](../experiments/R143/RUN-001.md) · [plan](../experiments/R143/PLAN.md) · [check](../experiments/R143/check.py) | Pending mathematical review |
+| E-080 | NEEDS_REVIEW | [R144](../experiments/R144/RUN-001.md) · [plan](../experiments/R144/PLAN.md) · [check](../experiments/R144/check.py) | Pending mathematical review |
+| E-081 | NEEDS_REVIEW | [R145](../experiments/R145/proof.md) · [plan](../experiments/R145/PLAN.md) · [check](../experiments/R145/check.py) | Pending mathematical review |
+| E-082 | NEEDS_REVIEW | [R145](../experiments/R145/proof.md) · [plan](../experiments/R145/PLAN.md) · [check](../experiments/R145/check.py) | Pending mathematical review |
+| E-083 | NEEDS_REVIEW | [R145](../experiments/R145/proof.md) · [plan](../experiments/R145/PLAN.md) · [check](../experiments/R145/check.py) | Pending mathematical review |
+| E-084 | NEEDS_REVIEW | [R145](../experiments/R145/proof.md) · [plan](../experiments/R145/PLAN.md) · [check](../experiments/R145/check.py) | Pending mathematical review |
+| E-085 | NEEDS_REVIEW | [R145](../experiments/R145/proof.md) · [plan](../experiments/R145/PLAN.md) · [check](../experiments/R145/check.py) | Pending mathematical review |
+| E-086 | NEEDS_REVIEW | [R146](../experiments/R146/RUN-001.md) · [plan](../experiments/R146/PLAN.md) · [check](../experiments/R146/check.py) | Pending mathematical review |
+| E-087 | NEEDS_REVIEW | [R147](../experiments/R147/RUN-001.md) · [plan](../experiments/R147/PLAN.md) · [check](../experiments/R147/check.py) | Pending mathematical review |
+| E-088 | NEEDS_REVIEW | [R148](../experiments/R148/RUN-001.md) · [plan](../experiments/R148/PLAN.md) · [check](../experiments/R148/check.py) | Pending mathematical review |
+| E-089 | NEEDS_REVIEW | [R149](../experiments/R149/RUN-001.md) · [plan](../experiments/R149/PLAN.md) · [check](../experiments/R149/check.py) | [Flagged in baseline](../experiments/R201/audit/baseline-review.md) |
+| E-090 | NEEDS_REVIEW | [R150](../experiments/R150/RUN-001.md) · [plan](../experiments/R150/PLAN.md) · [check](../experiments/R150/check.py) | Pending mathematical review |
+| E-091 | NEEDS_REVIEW | [R151](../experiments/R151/proof.md) · [plan](../experiments/R151/PLAN.md) · [check](../experiments/R151/check.py) | Pending mathematical review |
+| E-092 | CONDITIONAL | [R152](../experiments/R152/proof.md) · [plan](../experiments/R152/PLAN.md) · [check](../experiments/R152/check.py) | [F03](../experiments/R201/F03.md) |
+| E-093 | NEEDS_REVIEW | [R153](../experiments/R153/proof.md) · [plan](../experiments/R153/PLAN.md) · [check](../experiments/R153/check.py) | Pending mathematical review |
+| E-094 | NEEDS_REVIEW | [R154](../experiments/R154/proof.md) · [plan](../experiments/R154/PLAN.md) · [check](../experiments/R154/check.py) | Pending mathematical review |
+| E-095 | NEEDS_REVIEW | [R155](../experiments/R155/proof.md) · [plan](../experiments/R155/PLAN.md) · [check](../experiments/R155/check.py) | Pending mathematical review |
+| E-096 | NEEDS_REVIEW | [R156](../experiments/R156/proof.md) · [plan](../experiments/R156/PLAN.md) · [check](../experiments/R156/check.py) | Pending mathematical review |
+| E-097 | NEEDS_REVIEW | [R156](../experiments/R156/proof.md) · [plan](../experiments/R156/PLAN.md) · [check](../experiments/R156/check.py) | Pending mathematical review |
+| E-098 | NEEDS_REVIEW | [R156](../experiments/R156/proof.md) · [plan](../experiments/R156/PLAN.md) · [check](../experiments/R156/check.py) | Pending mathematical review |
+| E-099 | NEEDS_REVIEW | [R156](../experiments/R156/proof.md) · [plan](../experiments/R156/PLAN.md) · [check](../experiments/R156/check.py) | Pending mathematical review |
+| E-100 | NEEDS_REVIEW | [R156](../experiments/R156/proof.md) · [plan](../experiments/R156/PLAN.md) · [check](../experiments/R156/check.py) | Pending mathematical review |
+| E-101 | NEEDS_REVIEW | [R157](../experiments/R157/proof.md) · [plan](../experiments/R157/PLAN.md) · [check](../experiments/R157/check.py) | Pending mathematical review |
+| E-102 | NEEDS_REVIEW | [R157](../experiments/R157/proof.md) · [plan](../experiments/R157/PLAN.md) · [check](../experiments/R157/check.py) | Pending mathematical review |
+| E-103 | NEEDS_REVIEW | [R157](../experiments/R157/proof.md) · [plan](../experiments/R157/PLAN.md) · [check](../experiments/R157/check.py) | Pending mathematical review |
+| E-104 | NEEDS_REVIEW | [R157](../experiments/R157/proof.md) · [plan](../experiments/R157/PLAN.md) · [check](../experiments/R157/check.py) | Pending mathematical review |
+| E-105 | NEEDS_REVIEW | [R157](../experiments/R157/proof.md) · [plan](../experiments/R157/PLAN.md) · [check](../experiments/R157/check.py) | Pending mathematical review |
+| E-106 | NEEDS_REVIEW | [R157](../experiments/R157/proof.md) · [plan](../experiments/R157/PLAN.md) · [check](../experiments/R157/check.py) | Pending mathematical review |
+| E-107 | NEEDS_REVIEW | [R158](../experiments/R158/proof.md) · [plan](../experiments/R158/PLAN.md) · [check](../experiments/R158/check.py) | Pending mathematical review |
+| E-108 | NEEDS_REVIEW | [R158](../experiments/R158/proof.md) · [plan](../experiments/R158/PLAN.md) · [check](../experiments/R158/check.py) | Pending mathematical review |
+| E-109 | NEEDS_REVIEW | [R158](../experiments/R158/proof.md) · [plan](../experiments/R158/PLAN.md) · [check](../experiments/R158/check.py) | Pending mathematical review |
+| E-110 | NEEDS_REVIEW | [R158](../experiments/R158/proof.md) · [plan](../experiments/R158/PLAN.md) · [check](../experiments/R158/check.py) | Pending mathematical review |
+| E-111 | NEEDS_REVIEW | [R158](../experiments/R158/proof.md) · [plan](../experiments/R158/PLAN.md) · [check](../experiments/R158/check.py) | Pending mathematical review |
+| E-112 | NEEDS_REVIEW | [R159](../experiments/R159/proof.md) · [plan](../experiments/R159/PLAN.md) · [check](../experiments/R159/check.py) | Pending mathematical review |
+| E-113 | NEEDS_REVIEW | [R159](../experiments/R159/proof.md) · [plan](../experiments/R159/PLAN.md) · [check](../experiments/R159/check.py) | Pending mathematical review |
+| E-114 | NEEDS_REVIEW | [R159](../experiments/R159/proof.md) · [plan](../experiments/R159/PLAN.md) · [check](../experiments/R159/check.py) | Pending mathematical review |
+| E-115 | NEEDS_REVIEW | [R159](../experiments/R159/proof.md) · [plan](../experiments/R159/PLAN.md) · [check](../experiments/R159/check.py) | Pending mathematical review |
+| E-116 | NEEDS_REVIEW | [R159](../experiments/R159/proof.md) · [plan](../experiments/R159/PLAN.md) · [check](../experiments/R159/check.py) | Pending mathematical review |
+| E-117 | CONDITIONAL | [R160](../experiments/R160/RUN-001.md) · [plan](../experiments/R160/PLAN.md) · [check](../experiments/R160/check.py) | [F04](../experiments/R201/F04.md) |
+| E-118 | NEEDS_REVIEW | [R161](../experiments/R161/RUN-001.md) · [plan](../experiments/R161/PLAN.md) · [check](../experiments/R161/check.py) | Pending mathematical review |
+| E-119 | NEEDS_REVIEW | [R162](../experiments/R162/RUN-001.md) · [plan](../experiments/R162/PLAN.md) · [check](../experiments/R162/check.py) | Pending mathematical review |
+| E-120 | NEEDS_REVIEW | [R163](../experiments/R163/RUN-001.md) · [plan](../experiments/R163/PLAN.md) · [check](../experiments/R163/check.py) | Pending mathematical review |
+| E-121 | NEEDS_REVIEW | [R164](../experiments/R164/RUN-001.md) · [plan](../experiments/R164/PLAN.md) · [check](../experiments/R164/check.py) | Pending mathematical review |
+| E-122 | NEEDS_REVIEW | [R165](../experiments/R165/RUN-001.md) · [plan](../experiments/R165/PLAN.md) · [check](../experiments/R165/check.py) | Pending mathematical review |
+| E-123 | NEEDS_REVIEW | [R166](../experiments/R166/RUN-001.md) · [plan](../experiments/R166/PLAN.md) · [check](../experiments/R166/check.py) | Pending mathematical review |
+| E-124 | NEEDS_REVIEW | [R167](../experiments/R167/RUN-001.md) · [plan](../experiments/R167/PLAN.md) · [check](../experiments/R167/check.py) | Pending mathematical review |
+| E-125 | NEEDS_REVIEW | [R168](../experiments/R168/RUN-001.md) · [plan](../experiments/R168/PLAN.md) · [check](../experiments/R168/check.py) | Pending mathematical review |
+| E-126 | NEEDS_REVIEW | [R169](../experiments/R169/RUN-001.md) · [plan](../experiments/R169/PLAN.md) · [check](../experiments/R169/check.py) | [Flagged in baseline](../experiments/R201/audit/baseline-review.md) |
+| E-127 | NEEDS_REVIEW | [R170](../experiments/R170/RUN-001.md) · [plan](../experiments/R170/PLAN.md) · [check](../experiments/R170/check.py) | Pending mathematical review |
+| E-128 | NEEDS_REVIEW | [R171](../experiments/R171/RUN-001.md) · [plan](../experiments/R171/PLAN.md) · [check](../experiments/R171/check.py) | Pending mathematical review |
+| E-129 | NEEDS_REVIEW | [R172](../experiments/R172/RUN-001.md) · [plan](../experiments/R172/PLAN.md) · [check](../experiments/R172/check.py) | Pending mathematical review |
+| E-130 | NEEDS_REVIEW | [R173](../experiments/R173/RUN-001.md) · [plan](../experiments/R173/PLAN.md) · [check](../experiments/R173/check.py) | Pending mathematical review |
+| E-131 | NEEDS_REVIEW | [R174](../experiments/R174/RUN-001.md) · [plan](../experiments/R174/PLAN.md) · [check](../experiments/R174/check.py) | Pending mathematical review |
+| E-132 | NEEDS_REVIEW | [R175](../experiments/R175/RUN-001.md) · [plan](../experiments/R175/PLAN.md) · [check](../experiments/R175/check.py) | Pending mathematical review |
+| E-133 | NEEDS_REVIEW | [R176](../experiments/R176/RUN-001.md) · [plan](../experiments/R176/PLAN.md) · [check](../experiments/R176/check.py) | Pending mathematical review |
+| E-134 | NEEDS_REVIEW | [R177](../experiments/R177/RUN-001.md) · [plan](../experiments/R177/PLAN.md) · [check](../experiments/R177/check.py) | Pending mathematical review |
+| E-135 | NEEDS_REVIEW | [R178](../experiments/R178/RUN-001.md) · [plan](../experiments/R178/PLAN.md) · [check](../experiments/R178/check.py) | Pending mathematical review |
+| E-136 | NEEDS_REVIEW | [R179](../experiments/R179/RUN-001.md) · [plan](../experiments/R179/PLAN.md) · [check](../experiments/R179/check.py) | Pending mathematical review |
+| E-137 | NEEDS_REVIEW | [R180](../experiments/R180/RUN-001.md) · [plan](../experiments/R180/PLAN.md) · [check](../experiments/R180/check.py) | Pending mathematical review |
+| E-138 | NEEDS_REVIEW | [R181](../experiments/R181/RUN-001.md) · [plan](../experiments/R181/PLAN.md) · [check](../experiments/R181/check.py) | Pending mathematical review |
+| E-139 | NEEDS_REVIEW | [R182](../experiments/R182/RUN-001.md) · [plan](../experiments/R182/PLAN.md) · [check](../experiments/R182/check.py) | Pending mathematical review |
+| E-140 | NEEDS_REVIEW | [R183](../experiments/R183/RUN-001.md) · [plan](../experiments/R183/PLAN.md) · [check](../experiments/R183/check.py) | Pending mathematical review |
+| E-141 | NEEDS_REVIEW | [R184](../experiments/R184/RUN-001.md) · [plan](../experiments/R184/PLAN.md) · [check](../experiments/R184/check.py) | Pending mathematical review |
+| E-142 | NEEDS_REVIEW | [R185](../experiments/R185/RUN-001.md) · [plan](../experiments/R185/PLAN.md) · [check](../experiments/R185/check.py) | [Flagged in baseline](../experiments/R201/audit/baseline-review.md) |
+| E-143 | NEEDS_REVIEW | [R186](../experiments/R186/RUN-001.md) · [plan](../experiments/R186/PLAN.md) · [check](../experiments/R186/check.py) | Pending mathematical review |
+| E-144 | NEEDS_REVIEW | [R187](../experiments/R187/RUN-001.md) · [plan](../experiments/R187/PLAN.md) · [check](../experiments/R187/check.py) | Pending mathematical review |
+| E-145 | NEEDS_REVIEW | [R188](../experiments/R188/RUN-001.md) · [plan](../experiments/R188/PLAN.md) · [check](../experiments/R188/check.py) | Pending mathematical review |
+| E-146 | NEEDS_REVIEW | [R189](../experiments/R189/RUN-001.md) · [plan](../experiments/R189/PLAN.md) · [check](../experiments/R189/check.py) | Pending mathematical review |
+| E-147 | NEEDS_REVIEW | [R190](../experiments/R190/RUN-001.md) · [plan](../experiments/R190/PLAN.md) · [check](../experiments/R190/check.py) | Pending mathematical review |
+| E-148 | NEEDS_REVIEW | [R191](../experiments/R191/RUN-001.md) · [plan](../experiments/R191/PLAN.md) · [check](../experiments/R191/check.py) | Pending mathematical review |
+| E-149 | NEEDS_REVIEW | [R192](../experiments/R192/RUN-001.md) · [plan](../experiments/R192/PLAN.md) · [check](../experiments/R192/check.py) | Pending mathematical review |
+| E-150 | NEEDS_REVIEW | [R193](../experiments/R193/RUN-001.md) · [plan](../experiments/R193/PLAN.md) · [check](../experiments/R193/check.py) | Pending mathematical review |
+| E-151 | NEEDS_REVIEW | [R194](../experiments/R194/RUN-001.md) · [plan](../experiments/R194/PLAN.md) · [check](../experiments/R194/check.py) | Pending mathematical review |
+| E-152 | CONDITIONAL | [R195](../experiments/R195/RUN-001.md) · [plan](../experiments/R195/PLAN.md) · [check](../experiments/R195/check.py) | [F05](../experiments/R201/F05.md) |
+| E-153 | CONDITIONAL | [R196](../experiments/R196/RUN-001.md) · [plan](../experiments/R196/PLAN.md) · [check](../experiments/R196/check.py) | [F05](../experiments/R201/F05.md) |
+| E-154 | NEEDS_REVIEW | [R197](../experiments/R197/RUN-001.md) · [plan](../experiments/R197/PLAN.md) · [check](../experiments/R197/check.py) | Pending mathematical review |
+| E-155 | NEEDS_REVIEW | [R198](../experiments/R198/RUN-001.md) · [plan](../experiments/R198/PLAN.md) · [check](../experiments/R198/check.py) | Pending mathematical review |
+| E-156 | CONDITIONAL | [R199](../experiments/R199/RUN-001.md) · [plan](../experiments/R199/PLAN.md) · [check](../experiments/R199/check.py) | [R199 independent review](../experiments/R199/review.md) · [F03 supplement](../experiments/R199/direct-review.md) |
+| E-157 | CONDITIONAL | [R201](../experiments/R201/RUN-001.md) · [plan](../experiments/R201/PLAN.md) · [check](../experiments/R201/check.py) | [F01–F05](../experiments/R201/RUN-001.md) |

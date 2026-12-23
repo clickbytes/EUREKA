@@ -1,0 +1,68 @@
++ git rev-parse HEAD
+7927be25ea336e032ff320b3f212b491a4e68ce2
++ .venv/bin/python -VV
+Python 3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]
++ tectonic --version
+Tectonic 0.17.0
++ pdfinfo -v
+pdfinfo version 26.05.0
+Copyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ .venv/bin/python -B experiments/R201/F01.py
+R201/F01 compact image controls and failure of exactness PASS
+R201/F01 scalar contact and vector obstruction in sup norm PASS
++ .venv/bin/python -B experiments/R116/check.py
+T01 compactness conditions and bounded noncompact counterexample: PASS
+T02 deterministic minimax, factor two, strict and empty cases: PASS
+T03 composition: actual=0.0001, composed_bound=0.0141421356237: PASS
+T04 smooth target=0.0555555555556, scan sup=0.0833333333333; density band bound=0.00908560296416; unrestricted witness scan<=0.000533351111704, contrast=0.333344444815; proper-time composed bound=0.346410161514: PASS
+T05 added-channel monotonicity and strict finite improvement: PASS
+all R116 checks passed (exact identities and tolerance <= 1e-10)
+PASS record rescaling and bounded scalar offset
+PASS signed third derivative and L1 identity
+limit contrast / sqrt(d) 0.016436083505890188
+d 1/8 delta 3/256 contrast / sqrt(d) 0.017212194858822437
+d 1/16 delta 3/1024 contrast / sqrt(d) 0.01693773746289979
+d 1/64 delta 3/16384 contrast / sqrt(d) 0.01657509961833813
+d 1/256 delta 3/262144 contrast / sqrt(d) 0.016471500124566923
+d 1/1024 delta 3/4194304 contrast / sqrt(d) 0.01644497656130755
+PASS exact extrema, fixed moments and zero-scan control
++ mkdir -p tmp/pdfs/R201-F01
++ cd papers/P069
++ tectonic --only-cached paper.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (56.2255859375 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
++ pdfinfo paper.pdf
+Creator:         tectonic
+Producer:        xdvipdfmx (0.1)
+CreationDate:    Wed Dec 23 17:46:07 2026 CET
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           4
+Encrypted:       no
+Page size:       595.28 x 841.89 pts (A4)
+Page rot:        0
+File size:       57575 bytes
+Optimized:       no
+PDF version:     1.5
++ pdftocairo -f 4 -l 4 -singlefile -png -r 180 paper.pdf final-equations
++ pdftocairo -f 4 -l 4 -svg paper.pdf final-equations.svg
++ pdftoppm -scale-to 880 -png papers/P069/paper.pdf tmp/pdfs/R201-F01/replay
++ for i in 1 2 3 4
++ cmp tmp/pdfs/R201-F01/page-1.png tmp/pdfs/R201-F01/replay-1.png
++ for i in 1 2 3 4
++ cmp tmp/pdfs/R201-F01/page-2.png tmp/pdfs/R201-F01/replay-2.png
++ for i in 1 2 3 4
++ cmp tmp/pdfs/R201-F01/page-3.png tmp/pdfs/R201-F01/replay-3.png
++ for i in 1 2 3 4
++ cmp tmp/pdfs/R201-F01/page-4.png tmp/pdfs/R201-F01/replay-4.png
++ git diff --check -- experiments/R116/proof.md papers/P069

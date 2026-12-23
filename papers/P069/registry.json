@@ -1,13 +1,14 @@
 {
   "paper": "P069",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
-    "A01": "Compact state space and continuous record/target maps, with exact targets constant on record fibres; explicitly dropped for the noncompact control",
+    "A01": "Nonempty compact state space, continuous record and target maps, target constant on each record fibre. Compactness is dropped for the noncompact control.",
     "A02": "Bounded scalar target, deterministic absolute record error, nonempty feasible set, and midpoint-compatible record balls for sharp factor-two result",
     "A03": "Composition maps share compatible metric domains and codomains and have stated moduli on actual ranges",
     "A04": "P054 ideal calibrated angular scan, P059 matched-moment full scan, P062 proper-time law, and P063 density-capped band class are conditional mathematical premises",
-    "A05": "Additional deterministic channel refines the feasible record fibre"
+    "A05": "Additional deterministic channel refines the feasible record fibre",
+    "A06": "Offset extension only. Real scalar records with absolute distance and a free additive offset per candidate in [−B,B], B≥0."
   },
   "equations": [
     {
@@ -16,10 +17,11 @@
       "status": "DERIVED",
       "parents": [
         "A01",
+        "A06",
         "P016/F01"
       ],
-      "expression": "compact X, continuous R,Y and Y constant on R fibres imply omega(delta)=sup{|Y(x)-Y(x')|:d(Rx,Rx')<=delta}->0",
-      "domain": "compact state space; bounded real target; metric record",
+      "expression": "compact X, continuous R,Y and Y constant on R fibres imply omega(delta)=sup{|Y(x)-Y(x')|:d(Rx,Rx')<=delta}->0; for the scalar offset extension omega_B(delta)=omega(delta+2B)",
+      "domain": "For the continuity conclusion use A01 and a metric record. Only the offset extension requires A06. It can fail for a scalar shift applied across vector components.",
       "check": "R116"
     },
     {

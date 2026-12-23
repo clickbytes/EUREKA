@@ -14,8 +14,8 @@ For X = 1 and Y = 9/8 the variance is 1/8. A continuous path must visit intermed
 | E-149 | [R192 · Asymmetry](../experiments/R192/RUN-001.md) | A cubic response distinguishes two reflected histories through 133/96 versus 131/96 seconds in a one-second window. Reversing time preserves all totals. |
 | E-150 | [R193 · Calibration](../experiments/R193/RUN-001.md) | With one unknown shared gain and powers 0–3 the readings (1,1,9/8,11/8) seconds require log tolerance ln(11/8)/2 for a constant with unit endpoints. Withhold the endpoints and ln(11/8)/6 suffices on [1/2,3/2]. |
 | E-151 | [R194 · Order](../experiments/R194/RUN-001.md) | Every prescribed finite family of windows admits distinct histories with equal totals. With slope bound D per proper second, a bin mean misses the local value by at most DΔ/2. Dense paired cumulative readings can restore the path. |
-| E-152 | [R195 · Duration](../experiments/R195/RUN-001.md) | For mass-sensitive transitions at fixed lab energy, band [1/4,1] and ratios 8/5, 29/40, the exact proper-to-lab duration interval is [19/40,11/20]. A reciprocal response selects one fraction. |
-| E-153 | [R196 · Shared scale](../experiments/R196/RUN-001.md) | A positive common weight preserves the constancy test almost everywhere but can shift the mean. With multiplier in [1,4] and state in [1/2,3/2], the largest shift is 1/3. |
+| E-152 | [R195 · Duration](../experiments/R195/RUN-001.md) | For mass-sensitive powers 0, 1, 2 at fixed lab energy, band [1/4,1] and ratios 8/5, 29/40, the proper-to-lab duration interval is [19/40,11/20] with permitted jumps. Continuous mass histories give the open interval. A reciprocal response selects one fraction. |
+| E-153 | [R196 · Shared scale](../experiments/R196/RUN-001.md) | A positive common weight preserves the constancy test almost everywhere but can shift the mean. With multiplier in [1,4] and state in [1/2,3/2], the largest absolute shift is 1/3 with jumps. Continuity of either profile excludes equality. |
 | E-154 | [R197 · Two scales](../experiments/R197/RUN-001.md) | A determinant factors into composition and integrated ratio differences. The rank bound alone cannot guarantee a positive fit for known compositions. |
 | E-155 | [R198 · Joint test](../experiments/R198/RUN-001.md) | Every rectangle in a three-clock example fits separately at log tolerance 3/4. The table requires 1. Alternating cycles give the exact general threshold for free row and column factors. |
 
@@ -29,6 +29,7 @@ For clocks sharing a proper-time path, prescribing identical variable rates on t
 
 The [eight records and controls](../papers/P100/README.md#evidence-and-controls) link to the plans, source audits and independent reviews. The research base was EUREKA 1b7d8999a86cd5a2ed80749880470a30a9e3ecb6. The comparison input was [STO 27f8d86](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/scale.py). The response functions are stated separately in each record. Source labs remained read-only.
 
+- [R201/F05](../experiments/R201/F05.md) restores the jump assumptions omitted from the original R195 and R196 summaries. The comparison with continuous profiles assumes no rate limit or additional endpoint data.
 - R194 initially compared only the first bin. At eight bins the first means coincide and the second ones differ. The corrected graph and exact check preserve this exception.
 - R195's full rational expansion stalled. The revised check proves the two contact cases and the mixture identity separately.
 - The [first R196 verification](../experiments/R196/verification-interrupted.txt) stopped with exit 143. The [complete replay](../experiments/R196/verification.txt) on the same research commit passed.
@@ -47,4 +48,4 @@ done
 
 [Full pinned replay](../papers/P100/verification.txt) · [Reader guide](sto-v0.2.0/README.md) · [Evidence ledger](EVIDENCE.md) · [Next five targets](../experiments/R199/PLAN.md).
 
-**Next question.** Can bounded count errors rescue one prescribed mixed clock response when the species gains are positive, stable and unknown? R199 is a frozen plan. It supplies no evidence yet.
+**Next question.** Can bounded count errors rescue one prescribed mixed clock response when the species gains are positive, stable and unknown? At the end of session 18, R199 was a frozen plan. [Session 19](session-19.md) records the subsequent result.
