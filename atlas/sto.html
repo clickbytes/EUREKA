@@ -55,7 +55,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -142,6 +142,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R179-F03">03 · Speed envelope</a>
 <a class="step" href="#R179-F04">04 · Displacement</a>
 <a class="step" href="#R179-F05">05 · Equal records</a>
+</details>
+<details><summary>11 · Moving boundaries</summary>
+<a class="step" href="#R180-F01">01 · Surface motion</a>
+<a class="step" href="#R180-F02">02 · Virial</a>
+<a class="step" href="#R180-F03">03 · Centroid</a>
+<a class="step" href="#R180-F04">04 · Time window</a>
+<a class="step" href="#R180-F05">05 · Cavity</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -617,6 +624,50 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>The new lower duration lies strictly between 4T/7 and 5T/7. Even this nonzero displacement leaves a continuum of durations. The argument concerns only the assigned point contribution. An extended apparatus would require its supporting stresses.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R179/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-136</a></p>
 </section>
+<section id="R180-F01">
+<b>Chapter 11 &nbsp; / &nbsp; R180 · F01 · Moving boundaries</b>
+<h2>Which terms restore the integrated trace?</h2>
+<p>Replace the <a href="#R179-F01">point contribution</a> by a region in a flat laboratory with x⁰ = ct and signature (−,+,+,+). For a symmetric stress tensor let e = T⁰⁰ in J/m³, gᵢ = T⁰ⁱ/c in kg/(m² s), S = c²g in W/m² and Π the spatial momentum flux in Pa. Write E = ∫e dV and P = ∫g dV. Allow energy input s in W/m³ and force density f in N/m³.</p>
+<div class="eq">∂<sub>t</sub>e + div S = s<br>∂<sub>t</sub>g + div Π = f</div>
+<p>Use outward unit normal n and signed outward boundary speed w. Differentiating a moving volume integral adds the surface integral of w times its density. Applying the divergence theorem gives the relative outward fluxes j and J.</p>
+<div class="eq">j = S·n − we &nbsp; · &nbsp; J = Πn − wg<br>dE/dt = ∫s dV − ∮j dA<br>dP/dt = ∫f dV − ∮J dA</div>
+<p>Positive j removes energy. An expanding cut can bring stationary matter into the region even when S vanishes.</p>
+</section>
+<section id="R180-F02">
+<b>R180 · F02 &nbsp; / &nbsp; Momentum moment</b>
+<h2>Why does the origin cancel?</h2>
+<p>Choose any translating origin X(t). Set ρ = r − X, G = ∫ρ·g dV in J s and L = ∫(e − tr Π) dV in joules. Differentiating G gives −Ẋ·P from the origin. Integrating −ρ·div Π by parts gives ∫tr Π dV − ∮ρ·Πn dA since the spatial derivative of ρ is the identity.</p>
+<div class="eq">F = ∫ρ·f dV &nbsp; · &nbsp; B = ∮ρ·J dA<br>Ġ = ∫tr Π dV − Ẋ·P + F − B<br>L = E − Ẋ·P − Ġ + F − B</div>
+<p>Both moments F and B are in joules. With w = 0 and no sources this gives the <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R85/boundary.md">fixed-volume law</a> with the outward traction moment subtracted.</p>
+<details open><summary>Translate X by an arbitrary vector Y(t)</summary>
+<p>G changes by −Y·P. The change in −Ẋ·P − Ġ is Y·dP/dt. Meanwhile F − B changes by −Y·(∫f dV − ∮J dA). F01 cancels them exactly.</p></details>
+</section>
+<section id="R180-F03">
+<b>R180 · F03 &nbsp; / &nbsp; Energy centroid</b>
+<h2>Can a centroid move with zero momentum?</h2>
+<p>For E &gt; 0 define C = ∫r e dV/E. Differentiate EC. Integration by parts of −r div S yields the volume term ∫S dV = c²P. Subtract C times the energy balance.</p>
+<div class="eq">E dC/dt = c²P + ∫(r − C)s dV<br>− ∮(r − C)j dA</div>
+<p>Take a uniform stationary medium with e &gt; 0, g = 0, Π = 0 and no sources. Select a slab of fixed cross section A between z = 0 and z = ℓ(t), with ℓ increasing. Only the advancing face has j = −eℓ̇. The energy grows at eAℓ̇. Its axial centroid ℓ/2 moves at ℓ̇/2 despite P = 0. Here G = 0 and L = E throughout.</p>
+</section>
+<section id="R180-F04">
+<b>R180 · F04 &nbsp; / &nbsp; Finite windows</b>
+<h2>When does the trace measure centroid duration?</h2>
+<p>Integrate F02 over a laboratory interval of length Δt. Keep ΔG = G₂ − G₁.</p>
+<div class="eq">∫L dt + ΔG = ∫(E − Ẋ·P + F − B) dt</div>
+<p>For the isolated whole assume zero sources and vanishing fluxes including their first moments. Choose X = C. Then E and P are constant, V = dC/dt = c²P/E and M²c⁴ = E² − c²|P|². For positive E and timelike total momentum,</p>
+<div class="eq">E − V·P = M²c⁴/E = Mc²/γ<sub>V</sub><br>∫L dt + ΔG = Mc² Δτ<sub>C</sub></div>
+<p>Matching endpoints remove the correction even without stationarity. A stationary isolated body at rest has L = E = Mc², recovering <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L303-L310">STO E6</a>. For M = 0 and E &gt; 0 the centroid speed is c and the corrected integral vanishes. Division by Mc² cannot recover a timelike duration.</p>
+</section>
+<section id="R180-F05">
+<b>R180 · F05 &nbsp; / &nbsp; Two boundary checks</b>
+<h2>A moving cut and a supported cavity</h2>
+<p>Send a steady uniform beam along +z through the slab from F03. Take g<sub>z</sub> = e/c, S<sub>z</sub> = ce and Π<sub>zz</sub> = e with all transverse components zero. Fix the origin on the entrance face. Let 0 &lt; ℓ̇ &lt; c. At the exit the relative axial momentum flux is e(1 − ℓ̇/c), while the entrance contributes −e.</p>
+<div class="eq">E = eAℓ &nbsp; · &nbsp; dP<sub>z</sub>/dt = eAℓ̇/c<br>G = eAℓ²/(2c) &nbsp; · &nbsp; Ġ = Eℓ̇/c<br>B = E(1 − ℓ̇/c) &nbsp; · &nbsp; L = E − Ġ − B = 0</div>
+<p>Omitting transport in B would give the spurious negative trace integral −Eℓ̇/c.</p>
+<p>Now isolate the radiation inside a stationary sphere of radius R, area A and volume V. With e = 3p and Π = p times the identity, the wall exerts inward traction −pn. The outward moment B = pRA = 3pV equals the radiation energy, giving L = 0 for the contents.</p>
+<div class="note"><b>Include the wall</b><br>For a thin spherical membrane, hemisphere balance gives 2πRσ = πR²p. Each tangential direction contributes surface stress −σ in N/m. Together they integrate to −2σA = −3pV, cancelling the radiation stress. The stationary isolated whole has L = E<sub>radiation</sub> + E<sub>wall</sub>. The external traction on the radiation is now internal. Force balance alone supplies no wall energy law.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R180/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-137</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -631,6 +682,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R177">Chapter 08 · One metric · R177</a> · <code>.venv/bin/python experiments/R177/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R178">Chapter 09 · Trace and duration · R178</a> · <code>.venv/bin/python experiments/R178/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R179">Chapter 10 · Fixed energy · R179</a> · <code>.venv/bin/python experiments/R179/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R180">Chapter 11 · Moving boundaries · R180</a> · <code>.venv/bin/python experiments/R180/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];

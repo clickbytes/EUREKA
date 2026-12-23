@@ -74,7 +74,7 @@
   },
   "P097/F04": {
     "question": "Which exchange aliases survive a causal equation of state and measured side power?",
-    "rationale": "Replace an assigned stress by constrained material transport.",
+    "rationale": "Replace an assigned stress by constrained material transport. Track signed flux relative to a moving boundary (R180).",
     "lost": "Dominance leaves the divergence free to choose.",
     "recovered": "P097 bounds a larger class of histories.",
     "failure": "A prescribed pressure law may be inconsistent with static total dust.",
