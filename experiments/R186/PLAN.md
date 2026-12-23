@@ -1,0 +1,11 @@
+# R186 · Which rest-energy gains can a photon cap supply?
+
+2026-12-23 · coordinator · Atlas 17. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Visible design controls.
+Base 1893a41. A01/A05/A09. R176, R180, R185 and STO docs/moving-calorimeter.md first transfer section. P098/F08 raw transfer context only. Treat receiver including walls as one body with timelike isolated initial and final states, no internal source counted as incoming energy. Flat laboratory. E=γU in J, U=Mc²>0, P=cp_z=βE≥0 along +z. Complete absorption of finite photons of total lab energy W>0, energy-weighted mean direction m with t=m_z. No other work, losses, secondary outgoing momenta or constraints on impact geometry. Photon directions n unit with n_z≥μ, −1≤μ≤1. Take net rest-energy gain Q independently defined by the invariant of the final state. Do not equate it with energy confined to thermal modes.
+1. F01 derive the exact invariant gain including the packet norm in J². Check same lab pulse energy for a single ray versus a balanced packet, positive and zero branches.
+2. F02 independently characterize every attainable mean under the cap, minimum gain, and controls for rays of opposite directions.
+3. F03 independently derive the sharp maximum gain versus W with direction and recoil constraints. Include the transition between stopping and nonzero final momentum. Explicit finite beams for all extrema and intermediate gains.
+4. F04 invert the gain envelope for the sharp lab energy interval at prescribed Q. Check sign choices, monotonicity and continuity at switches. Test P=0, μ=±1 and Q=0.
+5. F05 compare fixed momentum, matched velocity and a single head-on ray when feasible. Exhibit an exact rational control and compare internal battery transfer to external absorption. Scope excludes an applied force beyond photon momentum. Next ask what a tilted acceptance cone changes.
+
+One analytical batch. F01 → (F02,F03 independently) → F04 → F05. Separate hand reviewer. Stop per target at proof, counterexample or scoped obstruction. Preserve failures and amendments. No simulation, fit, experimental or novelty claim. Exact symbolic tolerance zero. Replay .venv/bin/python experiments/R186/check.py, .venv/bin/python experiments/B02/check.py and .venv/bin/python tools/check.py --analytical --pins.
