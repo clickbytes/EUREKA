@@ -767,3 +767,15 @@ git diff main --check
 ```
 
 R178 replay amendment — a late exact control triggered the clean-tree guard. Full verification at 2ad4a88 passed using the same commands and is recorded in [final.txt](experiments/R178/final.txt).
+
+### 2026-12-23 · Chapter 10 complete
+
+[R179 / E-136](experiments/R179/RUN-001.md), plan 14953b2, checked 2304c1f. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 130 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze the stress boundary graph. Local tensor → moving surface → virial → closed system → cavity.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R179/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```
