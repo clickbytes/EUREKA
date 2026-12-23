@@ -60,7 +60,7 @@ Extend cell calibration to uncertain networks.
 
 Which time weight minimizes worst-case pressure error?
 
-Compare clamped weights at fixed duration. Keep laboratory duration distinct from mass-weighted proper time (R178).
+Compare clamped weights at fixed duration. Keep lab time distinct from mass-weighted proper time (R178) and specify whether energy is fixed on each segment (R179).
 
 ### [P095/F05](../papers/P095/registry.json) · 0.810
 

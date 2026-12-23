@@ -1,5 +1,7 @@
 # Research findings
 
+[R179 · Fixed energy](../atlas/sto.html#R179-F01) · [Verification](../experiments/R179/RUN-001.md)
+
 [R178 · Trace and duration](../atlas/sto.html#R178-F01) · [Verification](../experiments/R178/RUN-001.md)
 
 [R177 · One metric](../atlas/sto.html#R177-F01) · [Verification](../experiments/R177/RUN-001.md)

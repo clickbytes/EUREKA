@@ -55,7 +55,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -135,6 +135,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R178-F03">03 · Null limit</a>
 <a class="step" href="#R178-F04">04 · Mass band</a>
 <a class="step" href="#R178-F05">05 · Endpoints</a>
+</details>
+<details><summary>10 · Fixed energy</summary>
+<a class="step" href="#R179-F01">01 · Moments</a>
+<a class="step" href="#R179-F02">02 · Duration interval</a>
+<a class="step" href="#R179-F03">03 · Speed envelope</a>
+<a class="step" href="#R179-F04">04 · Displacement</a>
+<a class="step" href="#R179-F05">05 · Equal records</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -564,6 +571,52 @@ The extra comparison must supply a separation larger than the admissible variati
 <div class="note"><b>Same trace, different times</b><br>For R = 0 and masses allowed from M to 2M, rest at M gives τ = T. Opposite half-trip velocities of magnitude √3 c/2 at 2M give τ = T/2. Both yield I = Mc²T. Their laboratory energies are Mc² and 4Mc². If E is also fixed throughout and mass is constant, F03 instead gives τ = √(IT/E). That inversion requires both extra conditions.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R178/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-135</a></p>
 </section>
+<section id="R179-F01">
+<b>Chapter 10 &nbsp; / &nbsp; R179 · F01 · Fixed energy</b>
+<h2>Does a fixed energy determine the duration?</h2>
+<p>Keep the <a href="#R178-F01">classical point trace</a> in a flat three-dimensional laboratory. During T seconds impose the same energy E = γmc² in joules on every segment. Permit finitely many instantaneous changes of mass, speed or direction with continuous position. The assigned point term excludes the apparatus and any impulses.</p>
+<div class="eq">X = mc²/E = 1/γ &nbsp; · &nbsp; 0 &lt; a ≤ X ≤ b ≤ 1<br>r = τ/T = ⟨X⟩ &nbsp; · &nbsp; q = I/(ET) = ⟨X²⟩</div>
+<p>Brackets mean averages in laboratory time. Indeed dτ = X dt and <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/duration.py#L3-L16">the point trace</a> gives dI = mc² dτ = EX² dt in J s. Both moments are dimensionless. Require a² ≤ q ≤ b². Constant mass gives X = √q and τ = √(IT/E). Holding energy fixed alone lets X vary.</p>
+</section>
+<section id="R179-F02">
+<b>R179 · F02 &nbsp; / &nbsp; Sharp time interval</b>
+<h2>Which histories attain the endpoints?</h2>
+<p>For now leave the displacement free. Average the nonnegative quantities (X − r)² and (X − a)(b − X). They give q − r² ≥ 0 and (a + b)r − ab − q ≥ 0.</p>
+<div class="eq">(q + ab)/(a + b) ≤ r ≤ √q</div>
+<p>The upper endpoint requires constant X. The lower requires only a and b, with fraction (q − a²)/(b² − a²) of laboratory time at b when a &lt; b. If q equals either squared endpoint, X is fixed there. This includes a collapsed band.</p>
+<p>For a² &lt; q &lt; b² use two values a and t. Let p be the time fraction at t. Eliminate p from r − a = p(t − a) and q − a² = p(t² − a²).</p>
+<div class="eq">t = (q − ar)/(r − a) &nbsp; · &nbsp; p = (q − a²)/(t² − a²)<br>r = (q + at)/(a + t)</div>
+<p>As t increases from √q to b, r decreases continuously from the upper to the lower endpoint. Every intermediate duration uses at most two masses EX/c².</p>
+</section>
+<section id="R179-F03">
+<b>R179 · F03 &nbsp; / &nbsp; Maximum mean speed</b>
+<h2>How far can the probe travel?</h2>
+<p>Let h(X) = √(1 − X²) be speed in units of c. Concavity of √(1 − z) in z = X² gives ⟨h⟩ ≤ √(1 − q). Equality requires constant X. With both moments fixed, the two values from F02 maximize mean speed.</p>
+<details open><summary>Why a quadratic bounds every other history</summary>
+<p>For t &lt; 1 let P be the quadratic matching h at a and t and matching h′ at t. For X &lt; 1 away from the contacts, the repeated-node interpolation remainder gives an intermediate ξ with</p>
+<div class="eq">h(X) − P(X) = h‴(ξ)(X − a)(X − t)²/6<br>h‴(ξ) = −3ξ/(1 − ξ²)<sup>5/2</sup> &lt; 0</div>
+<p>Thus P ≥ h, also at X = 1 by continuity. Its average depends only on 1, r and q. The two-value history attains that average. If t = 1, then b = 1 and equality at the lower F02 endpoint already forces support on a and 1.</p></details>
+<p>Average the two speeds and rationalize h(a) − h(t).</p>
+<div class="eq">H(t) = (1 − p)h(a) + p h(t)<br>= h(a) − (q − a²)/(h(a) + h(t))</div>
+</section>
+<section id="R179-F04">
+<b>R179 · F04 &nbsp; / &nbsp; Displacement</b>
+<h2>Invert the speed bound</h2>
+<p>For net displacement R put d = |R|/(cT). The triangle inequality requires d ≤ H(t). Conversely, aim each moving segment along and against R in fractions (1 ± d/H(t))/2. This gives the required vector without changing the moments. At d = 0 choose any axis. If X is fixed, simply require d ≤ h(X), allowing only zero displacement at rest.</p>
+<p>For interior q, H(t) decreases from √(1 − q) to H(b). Reject d &gt; √(1 − q). For d ≤ H(b) the full F02 interval survives. Otherwise solve H(t) = d for the largest permitted t.</p>
+<div class="eq">s = (q − a²)/(h(a) − d) − h(a)<br>t<sub>*</sub> = √(1 − s²)<br>(q + at<sub>*</sub>)/(a + t<sub>*</sub>) ≤ r ≤ √q</div>
+<p>In this branch d &lt; h(a) and h(b) &lt; s ≤ h(√q). These checks enforce s = h(t<sub>*</sub>) before squaring. Equality at the greatest displacement leaves only constant mass.</p>
+</section>
+<section id="R179-F05">
+<b>R179 · F05 &nbsp; / &nbsp; Exact witnesses</b>
+<h2>Same energy, trace and endpoints, different durations</h2>
+<p>Set a = 1/7 and b = 1. Compare X = 5/7 throughout with X = 1/7 and X = 1 for equal times. Each moving portion can reverse halfway to return to the start.</p>
+<div class="eq">q = 25/49 = (1/49 + 1)/2<br>r = 5/7 &nbsp; or &nbsp; r = 4/7</div>
+<p>Both have identical E, T, I and zero displacement. Now require d = 4/7. The second history can reach only 2√3/7, while the first can reach 2√6/7. Thus part of the interval disappears. The inversion gives</p>
+<div class="eq">s = (3 − √3)/7<br>t<sub>*</sub> = √(1 − s²) &nbsp; · &nbsp; 5/7 &lt; t<sub>*</sub> &lt; 1</div>
+<p>The new lower duration lies strictly between 4T/7 and 5T/7. Even this nonzero displacement leaves a continuum of durations. The argument concerns only the assigned point contribution. An extended apparatus would require its supporting stresses.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R179/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-136</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -577,6 +630,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R176">Chapter 07 · Moving probes · R176</a> · <code>.venv/bin/python experiments/R176/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R177">Chapter 08 · One metric · R177</a> · <code>.venv/bin/python experiments/R177/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R178">Chapter 09 · Trace and duration · R178</a> · <code>.venv/bin/python experiments/R178/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R179">Chapter 10 · Fixed energy · R179</a> · <code>.venv/bin/python experiments/R179/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];

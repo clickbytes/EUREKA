@@ -176,3 +176,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-133 · [R176](../experiments/R176/RUN-001.md). Two actions agree at release but differ in motion at the first omitted inertia correction.
 - E-134 · [R177](../experiments/R177/RUN-001.md). Common conformal action, direction tests and a wider-cone control.
 - E-135 · [R178](../experiments/R178/RUN-001.md). Sharp proper-time bounds from the point trace with endpoint displacement.
+- E-136 · [R179](../experiments/R179/RUN-001.md). Sharp proper-time range at fixed energy, trace and net displacement.
