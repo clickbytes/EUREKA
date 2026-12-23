@@ -1,6 +1,6 @@
 # P101 · Can one calibration explain every window?
 
-[Working paper](paper.pdf) · [LaTeX source](paper.tex) · [Final equations](final-equations.tex) · [PNG](final-equations.png) · [SVG](final-equations.svg) · [Registry](registry.json) · [Combined graph](../../atlas/README.md#p101--revision-1)
+[Working paper](paper.pdf) · [LaTeX source](paper.tex) · [Final equations](final-equations.tex) · [PNG](final-equations.png) · [SVG](final-equations.svg) · [Registry](registry.json) · [Combined graph](../../atlas/README.md#p101--revision-2)
 
 [Chapter 30](../../atlas/sto.html#R199-F01) · [R199 run](../../experiments/R199/RUN-001.md) · [E-156](../../FINDINGS/EVIDENCE.md) · [Reader summary](../../FINDINGS/session-19.md)
 
@@ -12,10 +12,12 @@ The question is whether one calibration can fit three observed count rows across
 |---|---|---|
 | F01 | 1 | Which scales cancel and which two positive weights must remain? |
 | F02 | 2 | How can we produce true counts inside the stated bounds? |
-| F03 | 3–5 | Can a finite interval test decide all windows? How many windows can prove failure? |
-| F04 | 4–5 | Which common log-error thresholds are attained? |
-| F05 | 6 | Which conclusions depend on calibration and independent exposures? |
-| All | 7 | Equations, conditions and comparison table |
+| F03 | 3–6 | Can a finite interval test decide all windows? How many windows can prove failure? |
+| F04 | 4–6 | Which common log-error thresholds are attained? |
+| F05 | 7 | Which conclusions depend on calibration and independent exposures? |
+| All | 8 | Equations, conditions and comparison table |
+
+Revision 2 adds a direct expression on page 6 under [supplement cf8393f](../../experiments/R199/PLAN-F03.md). The [independent derivation](../../experiments/R199/direct-review.md) checks both directions of the chord comparison and tied bounds. Revision 1 is preserved at 7c7951b.
 
 The five IDs correspond to the [frozen protocol](../../experiments/R199/PLAN.md) ac57612dca9c144007e4d5378950c43b8f7a6c5b. The EUREKA baseline was 64332c6897b6a259f5c44f9e35a42936bd876edd. The [source audit](../../experiments/R199/sources.md) records the STO comparison at 27f8d868ed16cc121bd908dd641cb5859611d6a4. The three-window control and the narrower count interval were introduced during review.
 
@@ -41,8 +43,8 @@ Run from the root with the [analytical environment](../../docs/ANALYTICAL.md#fir
 .venv/bin/python tools/check.py --analytical --pins
 cd papers/P101
 tectonic --only-cached paper.tex
-pdftocairo -f 7 -l 7 -singlefile -png -r 180 paper.pdf final-equations
-pdftocairo -f 7 -l 7 -svg paper.pdf final-equations.svg
+pdftocairo -f 8 -l 8 -singlefile -png -r 180 paper.pdf final-equations
+pdftocairo -f 8 -l 8 -svg paper.pdf final-equations.svg
 ~~~
 
 [Exact controls](../../experiments/R199/check.py) · [Independent construction](../../experiments/R199/construction.md) · [Review](../../experiments/R199/review.md) · [Render log](render.txt) · [Registry regeneration](registry-replay.txt) · [Pinned replay](../../experiments/R199/verification.txt)

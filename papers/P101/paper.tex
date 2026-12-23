@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P101 / REV 1}
+\newcommand{\paperid}{P101 / REV 2}
 \input{../style.tex}
 \definecolor{clay}{HTML}{984518}
 \definecolor{mist}{HTML}{E3EFE8}
@@ -262,9 +262,66 @@ for $\eps\ge\ln(12/11)/4$. The optimum has $t=3/8$, strictly
 between 0 and 1. The test on page 4 reaches the
 same result by intersecting the two outer lines $d_1$ and $d_3$.}
 \newpage
+\banner{DIRECT FORMULA / R199}
+\titleline{Read the limit from pairs and triples}
+\heading{06 \quad A second route to the threshold \hfill F03--F04}
+For the common log half-width on page 4 put
+$x_i=\hb_i/\ha_i$ and $y_i=\hc_i/\ha_i$. These are ratios
+of observations. Divide the already derived constraint on
+$\alpha\ha_i+\beta\hb_i$ by $\ha_i$ to obtain the closed strip
+\[
+ S_i:\quad y_i/q\le\alpha+\beta x_i\le q y_i .
+\]
+This introduces no independent errors on the two ratios. For
+$R(u,v)=\max(u/v,v/u)$, form two lists of budget bounds.
+\begin{description}
+\item[Strict.] For every $x_i<x_j$ include both numbers
+\[
+ y_i/y_j,\qquad x_i y_j/(x_j y_i).
+\]
+\item[Weak.] Include $1$. For $x_i=x_j$ include $R(y_i,y_j)$.
+For every $x_i<x_j<x_k$ include $R(y_j,m)$, where
+\[
+ m=\frac{(x_k-x_j)y_i+(x_j-x_i)y_k}{x_k-x_i}.
+\]
+\end{description}
+Let $U$ be the largest strict bound, or zero for an empty list.
+Let $W$ be the largest weak bound. Then
+\[
+ \boxed{K>U,\quad K\ge W\qquad
+ \eps_{\inf}=\tfrac14\ln\max(U,W).}
+\]
+Equality at the infimum is allowed precisely when $W>U$.
+
+\heading{Why these comparisons suffice}
+Treat the open positive quadrant as one more convex set beside
+the closed strips. The argument on page 5 applies unchanged to
+this family, so only subfamilies of at most three sets matter.
+Outside the quadrant the strips are auxiliary sets only.
+
+With the quadrant and two distinct abscissae, the ratio of
+line heights must lie in $(1,x_j/x_i)$. Every such ratio gives
+a line with positive intercept and slope. The strips allow the
+closed range $[y_j/(K y_i),K y_j/y_i]$. Intersection gives the
+strict list. At a repeated abscissa the heights must coincide,
+giving the weak pair test. A single strip always meets the quadrant.
+
+For three strips alone the slope and intercept are unrestricted.
+The outer heights interpolate to the interval $[m/q,qm]$ at
+$x_j$. It meets the middle interval exactly when $K\ge R(y_j,m)$.
+With repeated abscissae, pairwise overlap of intervals gives a
+common height at each distinct coordinate. At most two such
+heights remain, so an unrestricted line exists.
+
+\guide{\small\textbf{A tie can reject.} For $x=(1,2,3)$ and $y=(2,3,2)$
+the middle height exceeds the chord by a factor $3/2$.
+The last pair gives the same strict bound. At contact the second
+height is at least $3/q$ and the third at most $2q=3/q$.
+A positive slope is impossible.}
+\newpage
 \banner{COMPARISON AND SCOPE / R199}
 \titleline{Which assumption makes exclusion possible?}
-\heading{06 \quad Known weights \hfill F05}
+\heading{07 \quad Known weights \hfill F05}
 Suppose relative calibration fixes both weights at known positive
 values. Let $H_j=\alpha\ha_j+\beta\hb_j$. The common log budget
 must allow $1/q\le H_j/\hc_j\le q$ for every window, giving
@@ -305,8 +362,8 @@ STO \texttt{27f8d86}, \texttt{proofs/scale.py} S1--S4, supplies
 the two-scale comparison. Its linear model is specialized here to
 two pure transitions and one sum. R199 at plan \texttt{ac57612}
 records the assumptions, source pins, exact controls, amendments
-and independent review. The extra three-window example was developed
-during review. The calculation uses no fit to observations.
+and independent review. The triple was added in review. Plan \texttt{cf8393f}
+adds the direct formula in revision 2. No observations were fitted.
 Checks cover selected identities and witnesses. General claims rely
 on the proofs. No experimental validation or priority claim.}
 \finalpage

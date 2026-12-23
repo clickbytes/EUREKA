@@ -1,6 +1,6 @@
 {
   "paper": "P101",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "Three species share the same events within each of finitely many nonempty, independently realizable windows. True readings A,B,C are positive unwrapped counts in cycles.",
@@ -42,7 +42,7 @@
       "model": "Common log half-width",
       "status": "CONDITIONAL",
       "parents": ["F03", "A04"],
-      "expression": "dⱼ=((1−t)Âⱼ+tB̂ⱼ)/Ĉⱼ. ε_inf=ln(min_[0,1] maxⱼ dⱼ/minⱼ dⱼ)/4. Attained iff an interior minimizer exists.",
+      "expression": "dⱼ=((1−t)Âⱼ+tB̂ⱼ)/Ĉⱼ. ε_inf=ln(min_[0,1] maxⱼ dⱼ/minⱼ dⱼ)/4. Attained iff an interior minimizer exists. Equivalently ε_inf=ln(max(U,W))/4 for strict pair maximum U and weak pair and chord maximum W on page 6. Equality iff W>U.",
       "domain": "Observed positive counts carry hats. Rows (1,1),(1,2),(2,5) need ε>ln(5/4)/4. Rows (1,1,1),(1,2,3),(2,3,7/2) need ε≥ln(12/11)/4.",
       "check": "R199"
     },

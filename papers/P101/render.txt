@@ -1,6 +1,6 @@
 P101 render
-Wed Dec 23 16:04:37 UTC 2026
-37b9ea47536e4c6120aa85038f2179a3a74ccf9b
+Wed Dec 23 16:18:51 UTC 2026
+25ea16fb2cea9000a3a20e6705ddfed249d8360a
 Tectonic 0.17.0
 pdftocairo version 25.03.0
 Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
@@ -14,18 +14,18 @@ note: using only cached resource files
 note: Running TeX ...
 note: Rerunning TeX because "paper.aux" changed ...
 note: Running xdvipdfmx ...
-note: Writing `paper.pdf` (71.2900390625 KiB)
+note: Writing `paper.pdf` (76.5625 KiB)
 note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
 ++ /usr/bin/pdfinfo paper.pdf
 ++ awk '/^Pages:/ {print $2}'
-+ N=7
-+ test 7 = 7
-+ /usr/bin/pdftocairo -f 7 -l 7 -singlefile -png -r 180 paper.pdf final-equations
-+ /usr/bin/pdftocairo -f 7 -l 7 -svg paper.pdf final-equations.svg
++ N=8
++ test 8 = 8
++ /usr/bin/pdftocairo -f 8 -l 8 -singlefile -png -r 180 paper.pdf final-equations
++ /usr/bin/pdftocairo -f 8 -l 8 -svg paper.pdf final-equations.svg
 + /usr/bin/pdftoppm -scale-to 820 -png paper.pdf /tmp/sto199/render/page
 + /usr/bin/pdftotext -layout paper.pdf /tmp/sto199/render/printed.txt
 + du -h paper.pdf final-equations.png final-equations.svg final-equations.tex
-72K	paper.pdf
+80K	paper.pdf
 300K	final-equations.png
 264K	final-equations.svg
 4.0K	final-equations.tex

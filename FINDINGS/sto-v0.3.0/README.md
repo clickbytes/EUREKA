@@ -18,7 +18,7 @@ Read [session 19](../session-19.md) for the assumptions and proof. Part VI of th
 
 ## Contents and verification
 
-The ZIP includes tracked EUREKA files, all 83 working-paper PDFs, the atlas, proofs, checks and recorded corrections. It excludes external lab checkouts, Git history and the Python environment. The standalone paper.pdf is the seven-page P101 with the last page also available as PNG and SVG. The three-page findings.pdf is the short guide.
+The ZIP includes tracked EUREKA files, all 83 working-paper PDFs, the atlas, proofs, checks and recorded corrections. It excludes external lab checkouts, Git history and the Python environment. The standalone paper.pdf is the eight-page P101 with the last page also available as PNG and SVG. The three-page findings.pdf is the short guide.
 
 Download all eight release assets to one directory. Run `sha256sum -c SHA256SUMS`. To replay the latest example with the project environment, run `.venv/bin/python experiments/R199/check.py` from the extracted root. For full verification, use a checkout at tag `v0.3.0` with the [analytical setup](../../docs/ANALYTICAL.md#first-run) and run `.venv/bin/python tools/check.py --analytical --pins`.
 
