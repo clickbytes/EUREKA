@@ -50,12 +50,18 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 :focus-visible{outline:3px solid #c4742d;outline-offset:2px}
 @media(max-width:760px){nav:not(:target){display:none}nav{max-height:none;overflow:visible}nav details{margin-bottom:0}nav>a{margin-top:8px}.jump button{font-size:11px;padding:7px 10px}.jump a{font-size:13px}#where{font-size:13px}.chapters{gap:7px 14px;font-size:15px}header>div{padding-bottom:22px}#key{display:none}}
 @media print{dialog,.jump{display:none}.eq,.note{break-inside:avoid}h2{break-after:avoid}}
+#wall-plot{margin:24px 0;padding:16px;background:#fffefa;border:1px solid #b7c6bf;border-radius:8px;font-size:15px}
+#wall-plot svg{height:auto;max-height:340px;margin:12px auto}
+#wall-plot input{display:block;width:100%;margin:12px 0;accent-color:#12695e}
+#wall-plot output{color:#11685d;font-weight:bold}
+#wall-plot p{margin-bottom:0}
+@media print{figure{break-inside:avoid}#wall-plot input,#wall-plot label{display:none}}
 </style>
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -163,6 +169,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R182-F03">03 · Defect</a>
 <a class="step" href="#R182-F04">04 · Sphere</a>
 <a class="step" href="#R182-F05">05 · Near equality</a>
+</details>
+<details><summary>14 · Spheroidal walls</summary>
+<a class="step" href="#R183-F01">01 · Geometry</a>
+<a class="step" href="#R183-F02">02 · Tensions</a>
+<a class="step" href="#R183-F03">03 · Energy curve</a>
+<a class="step" href="#R183-F04">04 · Attainment</a>
+<a class="step" href="#R183-F05">05 · Limits</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -775,6 +788,74 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>The balanced tension difference is bounded by a constant times pR, with zero slack. Also ρk′ = uχ′(u)/R stays bounded for a fixed cutoff and s is of order R on the cap. The integrands vanish elsewhere. Both integrated errors tend to zero while the curvature contrast persists. Rescaling to restore the original volume multiplies lengths and tensions by a factor tending to one and preserves this conclusion.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R182/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-139</a></p>
 </section>
+<section id="R183-F01">
+<b>Chapter 14 &nbsp; / &nbsp; R183 · F01 · Prescribed shape</b>
+<h2>How much extra energy does a spheroid require?</h2>
+<p>Keep the <a href="#R181-F01">isolated membrane</a> at uniform pressure p &gt; 0 in a flat rest frame. Revolve ρ = a sin θ, z = b cos θ about the z axis, with equatorial and polar radii a,b in metres. Define λ = b/a, x = cos θ and D = a²x² + b²(1 − x²).</p>
+<div class="eq">dℓ = √D dθ &nbsp; · &nbsp; dA = ρ dℓ dφ<br>V = 4πa²b/3 &nbsp; · &nbsp; U = 3pV</div>
+<p>The meridional arc element follows by squaring the two coordinate derivatives. Integrating disks of area πa²(1 − z²/b²) gives V. The outward unit normal has radial and vertical components (b sin θ, a cos θ)/√D. Differentiate along the meridian and divide the radial component by ρ along a parallel to obtain the principal curvatures in m⁻¹.</p>
+<div class="eq">κ<sub>s</sub> = ab/D<sup>3/2</sup> &nbsp; · &nbsp; κ<sub>φ</sub> = b/(a√D)</div>
+<p>Both tend to b/a² at the poles and equal 1/a throughout a sphere.</p>
+<details open><summary>Why a symmetric calculation bounds every wall</summary>
+<p>Transport the tension tensor N and surface energy density η by rotations about the axis and reflections through meridian planes, then average. The pressure and linear balance equations are invariant. Total wall energy stays fixed. Convexity of the operator norm preserves η ≥ ‖N‖, the largest absolute principal tension. Averaging also preserves positive semidefiniteness if compression is forbidden. Reflections cancel the meridional shear.</p></details>
+</section>
+<section id="R183-F02">
+<b>R183 · F02 &nbsp; / &nbsp; Membrane equilibrium</b>
+<h2>Where is compression unavoidable?</h2>
+<p>Write N<sub>s</sub> and N<sub>φ</sub> for meridional and hoop tensions in N/m. Primes denote arc derivatives. Tangential balance of a narrow ring gives (ρN<sub>s</sub>)′ = ρ′N<sub>φ</sub>. Normal balance gives κ<sub>s</sub>N<sub>s</sub> + κ<sub>φ</sub>N<sub>φ</sub> = p. The radial normal component ρκ<sub>φ</sub> has derivative ρ′κ<sub>s</sub>. Multiply the two ring factors and differentiate.</p>
+<div class="eq">(ρ²κ<sub>φ</sub>N<sub>s</sub>)′ = pρρ′<br>ρ²κ<sub>φ</sub>N<sub>s</sub> = pρ²/2 + C</div>
+<p>Bounded tension at a pole forces C = 0. No division by ρ′ is needed at the equator. With d = D/a² = λ² + (1 − λ²)x², normal balance now fixes the second tension.</p>
+<div class="eq">N<sub>s</sub> = pa√d/(2λ)<br>N<sub>φ</sub> = N<sub>s</sub>(2 − 1/d)</div>
+<p>The difference vanishes as ρ² at either pole, giving a smooth tensor there. A tension-only solution exists exactly for λ ≥ 1/√2. Below this threshold the symmetric hoop tension is negative near the equator. Any everywhere tension-only pattern would average to a tension-only solution, contradicting uniqueness of the symmetric result.</p>
+</section>
+<section id="R183-F03">
+<b>R183 · F03 &nbsp; / &nbsp; Energy integral</b>
+<h2>Which tension sets the energy cost?</h2>
+<p>Let W be wall energy and J the infimum of W/U. Multiply the larger absolute tension by the area of a latitude strip, 2πa²√d |dx|. Use symmetry about the equator and divide by U = 4πpa²b. The resulting lower bound is sharp by F04.</p>
+<div class="eq">J = [1/(2λ²)] ∫₀¹ max(d, |2d − 1|) dx</div>
+<p>For d ≥ 1 the maximum is 2d − 1. For 1/3 ≤ d ≤ 1 it is d. Below 1/3 the compressed hoop dominates with 1 − 2d. The hoop changes sign at d = 1/2, before it controls the energy. Since ∫₀¹ d dx = (1 + 2λ²)/3,</p>
+<div class="eq">λ ≥ 1 &nbsp; · &nbsp; J = (4λ² − 1)/(6λ²)<br>1/√3 ≤ λ ≤ 1 &nbsp; · &nbsp; J = (1 + 2λ²)/(6λ²)</div>
+<p>For 0 &lt; λ &lt; 1/√3 the crossing is at x₀ = √[(1 − 3λ²)/(3(1 − λ²))]. Add the integral of 1 − 3d from zero to x₀, which equals 2(1 − 3λ²)x₀/3 before normalization.</p>
+<div class="eq">J = (1 + 2λ²)/(6λ²) + (1 − 3λ²)x₀/(3λ²)</div>
+<figure id="wall-plot" hidden>
+<figcaption><b>Explore the wall-energy bound</b><br>Change the aspect ratio to evaluate the formula above. The vertical scale gives the infimum J of wall energy divided by radiation energy.</figcaption>
+<svg viewBox="0 0 480 236" role="img" aria-labelledby="wall-plot-title wall-plot-desc">
+<title id="wall-plot-title">Wall energy ratio as a function of polar to equatorial radius</title>
+<desc id="wall-plot-desc">The minimum is one half at the sphere. The wall cost rises sharply for very flat shapes. Compression is allowed on the plotted curve.</desc>
+<g stroke="#c1d3cb"><path d="M46 20H466 M46 80H466 M46 140H466 M46 200H466"/></g>
+<g stroke="#9b6642" stroke-dasharray="3 4"><path d="M81.47 20V200 M107.42 20V200"/></g>
+<g fill="#234549" stroke="none" font-family="system-ui,sans-serif" font-size="16">
+<text x="10" y="25">2.0</text><text x="10" y="85">1.5</text><text x="10" y="145">1.0</text><text x="10" y="205">0.5</text>
+<text x="52" y="226">0.5</text><text x="154" y="226">1.0</text><text x="254" y="226">1.5</text><text x="354" y="226">2.0</text><text x="443" y="226">2.5</text>
+<text x="305" y="40">J</text><text x="305" y="65">λ = b/a</text>
+</g>
+<path id="wall-curve" stroke="#12695e" stroke-width="3" fill="none"/>
+<line id="wall-guide" stroke="#a95725" stroke-dasharray="3 3" y1="20" y2="200"/>
+<circle id="wall-dot" r="6" fill="#ae4d21" stroke="#fffefa" stroke-width="2"/>
+</svg>
+<label for="aspect">Aspect ratio λ</label>
+<input id="aspect" type="range" min="0.4" max="2.5" step="0.01" value="1">
+<output for="aspect" id="wall-value"></output>
+<p>Dashed boundaries mark the change in the energy formula at 1/√3 and the onset of compression below 1/√2. Displayed values are rounded.</p>
+</figure>
+</section>
+<section id="R183-F04">
+<b>R183 · F04 &nbsp; / &nbsp; Attainment</b>
+<h2>When is the lower bound only an infimum?</h2>
+<p>Continuous η can equal the symmetric norm everywhere. For λ ≥ 1/√3 a single smooth branch suffices, including contact at the equator. Below that threshold, the slopes of d and 1 − 2d differ at x₀ &gt; 0. The positive smooth area factor cannot remove the corner.</p>
+<p>If a smooth asymmetric minimizer existed, its smooth average would attain the same energy with the unique symmetric stress. The nonnegative continuous difference between averaged density and the required norm would have zero integral. It would vanish everywhere, contradicting the corner.</p>
+<div class="note"><b>Smooth approximation</b><br>For the flattened branch take u = N<sub>s</sub>, v = −N<sub>φ</sub>. Replace max(u,v) by (u + v + √[(u − v)² + ε²])/2 with ε &gt; 0 in J/m². This leaves balance unchanged and adds at most ε/2 per unit area. On a wall of area A the energy excess is at most Aε/2.</div>
+</section>
+<section id="R183-F05">
+<b>R183 · F05 &nbsp; / &nbsp; Shape limits</b>
+<h2>Does a nearly minimal ratio select a nearly round shape?</h2>
+<p>Direct substitution gives these dimensionless wall-to-radiation ratios. The corresponding total-to-radiation ratio is 1 + J.</p>
+<div class="eq">J(2) = 5/8 &nbsp; · &nbsp; J(1) = 1/2<br>J(1/√2) = 2/3 &nbsp; · &nbsp; J(1/√3) = 5/6<br>J(1/2) = 1 + 1/9 = 10/9</div>
+<p>As λ grows without bound, J tends to 2/3. As λ tends to zero, λ²J tends to 1/6 + 1/(3√3). Neither degenerate limit is an admissible spheroid. Near the sphere the one-sided slopes are −1/3 from below and +1/3 from above.</p>
+<div class="eq">W/U − 1/2 ≥ J − 1/2 ≥ |1 − λ<sup>−2</sup>|/6</div>
+<p>Thus a ratio approaching 1/2 forces λ toward one within this family. The <a href="#R182-F05">localized cap example</a> permits more general shapes. No material law or stability conclusion follows from this static energy calculation.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R183/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-140</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -792,6 +873,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R180">Chapter 11 · Moving boundaries · R180</a> · <code>.venv/bin/python experiments/R180/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R181">Chapter 12 · Wall energy · R181</a> · <code>.venv/bin/python experiments/R181/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R182">Chapter 13 · Sphere rigidity · R182</a> · <code>.venv/bin/python experiments/R182/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R183">Chapter 14 · Spheroidal walls · R183</a> · <code>.venv/bin/python experiments/R183/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
@@ -859,5 +941,36 @@ addEventListener('scroll',mark);mark();
 let folded=[];
 onbeforeprint=()=>{folded=[...document.querySelectorAll('article details:not([open])')];folded.forEach(d=>d.open=true)};
 onafterprint=()=>folded.forEach(d=>d.open=false);
+// Display evaluations of the explicit R183 bound only.
+function wallRatio(lambda){
+ const z=lambda*lambda;
+ if(z>=1) return (4-1/z)/6;
+ const base=(2+1/z)/6;
+ if(3*z>=1) return base;
+ return base+(1/z-3)*Math.sqrt((1-3*z)/(3*(1-z)))/3;
+}
+function wallPoint(lambda){
+ return [46+200*(lambda-.4),260-120*wallRatio(lambda)];
+}
+const aspect=document.getElementById('aspect');
+function showWall(){
+ const value=Number(aspect.value);
+ const [x,y]=wallPoint(value);
+ const dot=document.getElementById('wall-dot');
+ dot.setAttribute('cx',x);
+ dot.setAttribute('cy',y);
+ const guide=document.getElementById('wall-guide');
+ guide.setAttribute('x1',x);
+ guide.setAttribute('x2',x);
+ const scope=value<1/Math.sqrt(3) ? 'Compression required. Smooth infimum only.' :
+  value<1/Math.sqrt(2) ? 'Compression required. Smooth minimum.' :
+  'Tension alone suffices. Smooth minimum.';
+ document.getElementById('wall-value').textContent='λ = '+value.toFixed(2)+' · J = '+wallRatio(value).toFixed(4)+' · '+scope;
+}
+const curve=Array.from({length:421},(_,i)=>wallPoint((80+i)/200));
+document.getElementById('wall-curve').setAttribute('d','M'+curve.join('L'));
+aspect.addEventListener('input',showWall);
+showWall();
+document.getElementById('wall-plot').hidden=false;
 </script>
 </html>
