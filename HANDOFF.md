@@ -791,3 +791,15 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 12 complete
+
+[R181 / E-138](experiments/R181/RUN-001.md), plan 49c6de6, checked 84e128a. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 134 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze the star-shaped saturation test. Surface moments → curvature defect → rigidity → cap obstruction.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R181/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```
