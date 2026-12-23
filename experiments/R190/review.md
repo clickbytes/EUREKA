@@ -33,3 +33,9 @@ Before the synthesis the reviewer derived the weighted curvature test from the p
 The first equal-endpoint example proposed for (2,1,1) was [5+2 cos(2πs)+4 sin(2πs)]/7 on [1/2,3/2]. Its minimum (5−2√5)/7 is below 1/2. Reject it for this band. The worker replaced the profile by [13+cos(2πs)+5 sin(2πs)]/14. Its extrema are (13±√26)/14, both inside the band. The exact check and independent reviewer verified M(1) = M(2) = 13/14. This example preserves the ratios but changes the counts.
 
 The reviewer checked the sign and equality branches, the ratio-only versus endpoint tests, the incompatible pair with product 8/9 and the arbitrary-law controls. The source worker independently checked the variance identity and the time reversal ambiguity. The slider parameter is supplied by the reader. Nothing in the two measured ratios by themselves establishes a sine wave or its peak.
+
+## Manuscript and offline chapter review
+
+All three workers compared the staged chapter or paper with the run record. The independent reviewer signed off F01–F05 and the alternate log-moment proof. The source audit confirmed that no later formula inherits the common receiver assumption. The registry now scopes edge rigidity to a ≠ 0 and the diagram includes the direct F02 to F05 dependence. The monotone exception is explicit.
+
+Early HTML mentioned two clocks before defining the third count, and an example swapped A and C without actually changing the reference. The text now names all three clocks and includes the A and B exchange. The first graph verdict said a constant gives Y = 1 without stating the observation X = 1. In general a constant x = z gives Y = z for the quadratic demonstration. The corrected verdict first uses X = 1 to fix z = 1. The print view now includes both the amplitude and response instead of hiding those settings.

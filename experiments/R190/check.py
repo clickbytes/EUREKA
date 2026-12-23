@@ -160,6 +160,12 @@ equal(score, f1/((i-j)*(i-k))+f2/((j-i)*(j-k))+f3/((k-i)*(k-j)))
 equal(score.subs({f1: i, f2: j, f3: k}), 0)  # calibration shift
 require(sp.Rational(2, 3)*sp.Rational(4, 3) < 1)  # forbidden reciprocal pair
 
+# Independent log-moment proof. Differentiation under the integral is
+# justified in the paper by boundedness, separate from this identity.
+moment = sp.Function("M", positive=True)(k)
+equal(sp.log(moment).diff(k, 2),
+      moment.diff(k, 2)/moment-(moment.diff(k)/moment)**2)
+
 # With only two exponents the pulse ratios coincide with those of x=X.
 for exponents in [(2, 1, 1), (2, 1, 2), (1, 1, 2), (2, 2, 2)]:
     first, ref, third = exponents
