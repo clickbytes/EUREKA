@@ -1,8 +1,10 @@
 # Research findings
 
-[Download v0.3.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.3.0) · [STO findings report](sto-v0.3.0/findings.pdf) · [Release guide](sto-v0.3.0/README.md)
+[Download v0.3.1](https://github.com/clickbytes/EUREKA/releases/tag/v0.3.1) · [STO findings report](sto-v0.3.1/findings.pdf) · [Release guide](sto-v0.3.1/README.md)
 
 [Findings review index](REVIEW.md)
+
+[Session 20 · Findings review](session-20.md)
 
 [Session 19 · Can one calibration explain every window?](session-19.md) · [P101](../papers/P101/paper.pdf) · [Next derivation](../experiments/R200/PLAN.md)
 

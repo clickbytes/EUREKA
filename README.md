@@ -1,14 +1,16 @@
 # EUREKA
 
-[Download v0.3.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.3.0) · [STO findings report](FINDINGS/sto-v0.3.0/findings.pdf) · [Release guide](FINDINGS/sto-v0.3.0/README.md)
+[Download v0.3.1](https://github.com/clickbytes/EUREKA/releases/tag/v0.3.1) · [STO findings report](FINDINGS/sto-v0.3.1/findings.pdf) · [Release guide](FINDINGS/sto-v0.3.1/README.md)
 
 [STO formula atlas · Offline HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
 The atlas groups 30 chapters and 150 derivation steps into six subject areas. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.
 
-[Next 45 minutes · R200](docs/STO-R200-45-MIN.md) · [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
+[Next 45 minutes · Findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Queued STO derivation · R200](docs/STO-R200-45-MIN.md) · [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
 
 [Findings review index](FINDINGS/REVIEW.md)
+
+[Session 20 · Findings review](FINDINGS/session-20.md)
 
 [Session 19 · Can one calibration explain every window?](FINDINGS/session-19.md) · [P101](papers/P101/paper.pdf) · [Next derivation](experiments/R200/PLAN.md)
 
