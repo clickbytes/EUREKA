@@ -25,3 +25,11 @@ The source audit also checked the paper's first three sections. F01 compares A02
 ## F04 · Sharp range
 
 The coordinator used a continuity argument and the algebra worker independently solved for the lower wait. The reviewer verified the inverse, ε bound, both derivative signs, units, endpoint restrictions and the smooth monotone family. An early monotone paragraph omitted a ≠ 0 on the open interval claim. The text now excludes a = 0 there. That branch gives the singleton {1} even for distinct endpoints. The reviewer's negative-exponent witness hits 2/3 with waits T/3 and 5T/12. Its exact replay is in check.py.
+
+## F05 · Distinguishing a constant
+
+Before the synthesis the reviewer derived the weighted curvature test from the plan and checked the pulse. The algebra worker separately permuted the three readings. The coordinator used a symmetric divided difference to remove the dependence of the sign convention on the reference. The reviewer confirmed that a change in temperature standard cancels. Coincident exponents make the expression undefined. Taking a formal limit there would require a derivative that duplicate readings do not supply.
+
+The first equal-endpoint example proposed for (2,1,1) was [5+2 cos(2πs)+4 sin(2πs)]/7 on [1/2,3/2]. Its minimum (5−2√5)/7 is below 1/2. Reject it for this band. The worker replaced the profile by [13+cos(2πs)+5 sin(2πs)]/14. Its extrema are (13±√26)/14, both inside the band. The exact check and independent reviewer verified M(1) = M(2) = 13/14. This example preserves the ratios but changes the counts.
+
+The reviewer checked the sign and equality branches, the ratio-only versus endpoint tests, the incompatible pair with product 8/9 and the arbitrary-law controls. The source worker independently checked the variance identity and the time reversal ambiguity. The slider parameter is supplied by the reader. Nothing in the two measured ratios by themselves establishes a sine wave or its peak.

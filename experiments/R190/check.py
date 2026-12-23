@@ -1,5 +1,7 @@
 """R190. Exact controls on prescribed paths, with no numerical quadrature."""
 
+from itertools import permutations
+
 import sympy as sp
 
 
@@ -141,11 +143,37 @@ y = sp.symbols("y", positive=True)
 equal((y**k).diff(y, 2), k*(k-1)*y**(k-2))
 equal((x**(i-j))**((k-j)/(i-j)), x**(k-j))  # i != j
 equal(mean(x**3)/mean(x)-(mean(x**2)/mean(x))**2, 0)  # uniform
+# Permuting the same three readings changes curvature, never the verdict.
+moments = {1: mean(pulse), 2: mean(pulse**2), 3: mean(pulse**3)}
+for ka, kb, kc in permutations(moments):
+    U, V = moments[ka]/moments[kb], moments[kc]/moments[kb]
+    p = sp.Rational(kc-kb, ka-kb)
+    require(sp.sign(p*(p-1)*(V-U**p)) == 1)
+equal(X**2-Y, -sp.Rational(13, 2450))  # concave after exchanging A and C
+equal(Y/X**2-1, sp.Rational(13, 3362))  # reciprocal after exchanging A and B
+
+# Coefficients of the three log moments give a symmetric divided difference.
+f1, f2, f3 = sp.symbols("f1 f2 f3", real=True)
+a, b = i-j, k-j
+score = ((f3-f2)-(b/a)*(f1-f2))/(b*(b-a))
+equal(score, f1/((i-j)*(i-k))+f2/((j-i)*(j-k))+f3/((k-i)*(k-j)))
+equal(score.subs({f1: i, f2: j, f3: k}), 0)  # calibration shift
+require(sp.Rational(2, 3)*sp.Rational(4, 3) < 1)  # forbidden reciprocal pair
+
 # With only two exponents the pulse ratios coincide with those of x=X.
 for exponents in [(2, 1, 1), (2, 1, 2), (1, 1, 2), (2, 2, 2)]:
     first, ref, third = exponents
     for degree in (first, third):
         equal(mean(pulse**degree)/mean(pulse**ref), X**(degree-ref))
+# Repeated exponents (2,1,1) and identical endpoints. Absolute counts differ.
+duplicate = (13+sp.cos(2*sp.pi*s)+5*sp.sin(2*sp.pi*s))/14
+equal(duplicate.subs(s, 0), 1)
+equal(duplicate.subs(s, 1), 1)
+require(13-sp.sqrt(26) > 7)
+require(13+sp.sqrt(26) < 21)
+equal(mean(duplicate), sp.Rational(13, 14))
+equal(mean(duplicate**2), mean(duplicate))
+
 # An affine law can hide a nonconstant history even with known endpoints.
 # |s(1-s)(2s-1)| <= 1/4, so all three normalized rates stay positive.
 swing = 1+s*(1-s)*(2*s-1)
