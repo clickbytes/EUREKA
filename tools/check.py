@@ -147,6 +147,8 @@ scripts = {
     "R198": "R198",
     "R199": "R199",
     "R200": "R200",
+    "R212": "R212",
+    "R213": "R213",
 
 }
 checks = {row["check"] for paper in papers.values() for row in paper["equations"]}
@@ -157,7 +159,7 @@ if not set(tests) <= pilot or checks - tests.keys() - scripts.keys():
 path = ROOT / "atlas/README.md"
 if "--write" in sys.argv:
     path.write_text(atlas, encoding="utf-8")
-analytical_checks = {"R127", "R128", "R129", "R130", "R131", "R132", "R133", "R134", "R135", "R136", "R137", "R138", "R139", "R140", "R141", "R146", "R147", "R148", "R149", "R150", "R151", "R160", "R161", "R162", "R164", "R165", "R166", "R167", "R190", "R191", "R192", "R193", "R194", "R195", "R196", "R197", "R198", "R199", "R200"}
+analytical_checks = {"R127", "R128", "R129", "R130", "R131", "R132", "R133", "R134", "R135", "R136", "R137", "R138", "R139", "R140", "R141", "R146", "R147", "R148", "R149", "R150", "R151", "R160", "R161", "R162", "R164", "R165", "R166", "R167", "R190", "R191", "R192", "R193", "R194", "R195", "R196", "R197", "R198", "R199", "R200", "R212", "R213"}
 if analytical:
     subprocess.run([sys.executable, ROOT/"tools/atlas_coverage.py"], check=True, cwd=ROOT)
     subprocess.run([sys.executable, ROOT/"experiments/B05/check.py"], check=True, cwd=ROOT)

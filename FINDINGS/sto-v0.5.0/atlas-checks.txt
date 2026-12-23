@@ -1,0 +1,42 @@
+Wed Dec 23 22:16:59 UTC 2026
+555e454dcdffa38c2ecaac0d7abdb3f20ed95bcd
+Working tree includes the search correction. Exact HTML identity and tool versions follow.
+4ae0bfd3da861c654dc2fb684877033f659d81b9f716427ed55e9151258d3e90  atlas/sto.html
+v22.23.3
+KaTeX 0.16.22
+Chromium 155.0.8059.79 built on Debian GNU/Linux 13 (trixie)
+0.1.27
+Earlier compiler diagnostics, selected failures
+error: all.tex:745: Font OT1/cmr/m/it/10=cmti10 at 10.0pt not loadable: Metric (TFM) file or installed font not found
+error: something bad happened inside XeTeX; its output follows:
+error: the XeTeX engine had an unrecoverable error
+warning: Tectonic unable to generate PK font "cmex7.pfb" (dpi 600) on-the-fly
+error: something bad happened inside xdvipdfmx; its output follows:
+error: the xdvipdfmx engine had an unrecoverable error
+Rebuild and compile as in docs/STO-WORKFLOW.md with cached Tectonic 0.17.0
+PASS 249 blocks, 598 display lines, 77 inline expressions
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "atlas-source.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `/tmp/r212/atlas-source.pdf` (118.69921875 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+Playwright CLI run-code browser.js on the local HTML with network disabled
+### Result
+{"steps":165,"widths":[320,390,768,1280],"symbolHits":1355}
+Additional controls for symbol search, IDs, new widgets, navigation, local loading and print
+tokens
+{"symbols":70,"tests":1355,"gaps":[]}
+search
+{"steps":165,"issues":[],"chapters":[]}
+root-test
+[[320,675,249,77],[390,675,249,77],[768,675,249,77],[1280,675,249,77]]
+share-test
+[[320,675,249,77],[390,675,249,77],[768,675,249,77],[1280,675,249,77]]
+nav
+[[166,390,390],[166,1280,1280]]
+file-test
+["file:///tmp/r212/site/sto.html#R194-F01",[],[]]
+print
+[{"width":320,"wide":[],"broken":0,"scroll":320},{"width":390,"wide":[],"broken":0,"scroll":390},{"width":768,"wide":[],"broken":0,"scroll":768},{"width":1280,"wide":[],"broken":0,"scroll":1280}]
+Pages:           196

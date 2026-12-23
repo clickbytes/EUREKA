@@ -1,0 +1,45 @@
+\titleline{One common part, many positive exclusive pieces}
+\small
+Unwrapped counts with free positive column gains $g_j$, a common positive
+line $C/A=\alpha+\beta B/A$ and strictly positive pure actions on every
+piece. $X_j=N_j/g_j$, and $x_i,u,h$ denote $B/A$ in the windows, union
+and intersection respectively.
+
+\heading{F01--02 \quad Exact ratios}
+\[
+ X_U=\sum_i X_i-(n-1)X_I,\quad X_i>X_I,\quad
+ D=1+\sum_i(h/x_i-1)_+ .
+\]
+\[
+ \boxed{v_*=\frac{h+\sum_i(x_i-h)_+}{D},\quad
+ \min(v_*,\min_i x_i)<u<\max(v_*,\max_i x_i).}
+\]
+Also admit full coincidence $x_i=h=u$ for every $i$.
+\heading{F03 \quad Nominal common line and uniform log half-width}
+Set $K=e^{4\eps}\ge1$, $P(K)=K\max(\max_i x_i,v_*(x,h/K))$.
+Use $P^{\rm inv}$ on reciprocal inputs. Let $J$ be the nominal spread
+(largest divided by smallest including $u,h$).
+\[
+ \boxed{[P(K)>u\ \text{and}\ P^{\rm inv}(K)>1/u]\quad\text{or}\quad K\ge J.}
+\]
+On each branch the vertex root solves
+$SK^2+[(1-p)h+(k-1)u]K-uhT=0$, with $S$ the sum of the $p$ ratios
+at or above $h/K$, $T$ the sum of reciprocals of the $k$ below.
+\heading{F04--05 \quad Recovering the common action fraction}
+At fixed calibration let $[l_i,H_i]$ be the projected ratios, $r$ the
+corrected common $A$ divided by corrected union $A$. The sharp range
+is the projection onto $r$ of
+\[
+\boxed{\begin{aligned}
+ &0<r<1,\quad w_i>r,\qquad \sum_iw_i=1+(n-1)r,\\
+ &z_i>c>0,\quad l_iw_i\le z_i\le H_iw_i,\quad u=\sum_i z_i-(n-1)c.
+\end{aligned}}
+\]
+\begin{center}
+\begin{tabular}{lll}
+Common ratio & Extra condition & $x=(1,4,4),\ u=6$\\ \hline
+Unmeasured & None & $2/5<r<7/8$\\
+Measured $[d,e]$ & $rd\le c\le re$ & $2/3<r<5/6$ at $d=e=1$\\
+Measured $h=2$ & $c=2r$ & Empty
+\end{tabular}
+\end{center}

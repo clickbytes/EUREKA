@@ -1,0 +1,14 @@
+Wed Dec 23 22:13:23 UTC 2026
+d9307c3a874703fef37ae5711e5b295773f8b00f
+Tectonic 0.17.0
++ tectonic --only-cached findings.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "findings.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `findings.pdf` (43.484375 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
++ pdfinfo findings.pdf
++ grep Pages
+Pages:           3
++ pdftoppm -scale-to 810 -png findings.pdf /tmp/r213/report

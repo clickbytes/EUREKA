@@ -1,0 +1,101 @@
+First attempt, repeated font diagnostics omitted
+Wed Dec 23 22:03:29 UTC 2026
+391383180ada744e0d996dc0c4d168468e70014f
+Tectonic 0.17.0
+pdftocairo version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ cd papers/P104
++ tectonic --only-cached paper.tex
+note: using only cached resource files
+error: final-equations.tex:1: Font OT1/cmr/m/n/17.28=cmr17 at 17.28pt not loadable: Metric (TFM) file or installed font not found
+error: something bad happened inside XeTeX; its output follows:
+error: the XeTeX engine had an unrecoverable error
+Discarded, missing threshold page
+Wed Dec 23 22:03:37 UTC 2026
+391383180ada744e0d996dc0c4d168468e70014f
+Tectonic 0.17.0
+pdftocairo version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ cd papers/P104
++ tectonic --only-cached paper.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (66.1884765625 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+++ pdfinfo paper.pdf
+++ awk '/^Pages:/{print $2}'
++ pages=7
++ pdftocairo -f 7 -l 7 -singlefile -png -r 180 paper.pdf final-equations
++ pdftocairo -f 7 -l 7 -svg paper.pdf final-equations.svg
++ pdftoppm -scale-to 790 -png paper.pdf /tmp/r212/P104/page
++ pdftotext -layout paper.pdf /tmp/r212/P104/text
+Restored page but table too close to footer
+Wed Dec 23 22:03:57 UTC 2026
+391383180ada744e0d996dc0c4d168468e70014f
+Tectonic 0.17.0
+pdftocairo version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ cd papers/P104
++ tectonic --only-cached paper.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (69.900390625 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+++ pdfinfo paper.pdf
+++ awk '/^Pages:/{print $2}'
++ pages=8
++ pdftocairo -f 8 -l 8 -singlefile -png -r 180 paper.pdf final-equations
++ pdftocairo -f 8 -l 8 -svg paper.pdf final-equations.svg
++ pdftoppm -scale-to 790 -png paper.pdf /tmp/r212/P104/page
++ pdftotext -layout paper.pdf /tmp/r212/P104/text
+Discarded literal small from escaping error
+Wed Dec 23 22:07:33 UTC 2026
+391383180ada744e0d996dc0c4d168468e70014f
+Tectonic 0.17.0
+pdftocairo version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ cd papers/P104
++ tectonic --only-cached paper.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (69.8974609375 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+++ pdfinfo paper.pdf
+++ awk '/^Pages:/{print $2}'
++ pages=8
++ pdftocairo -f 8 -l 8 -singlefile -png -r 180 paper.pdf final-equations
++ pdftocairo -f 8 -l 8 -svg paper.pdf final-equations.svg
++ pdftoppm -scale-to 790 -png paper.pdf /tmp/r212/P104/page
++ pdftotext -layout paper.pdf /tmp/r212/P104/text
+Final build
+Wed Dec 23 22:07:45 UTC 2026
+391383180ada744e0d996dc0c4d168468e70014f
+Tectonic 0.17.0
+pdftocairo version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ cd papers/P104
++ tectonic --only-cached paper.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (73.5537109375 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+++ awk '/^Pages:/{print $2}'
+++ pdfinfo paper.pdf
++ pages=8
++ pdftocairo -f 8 -l 8 -singlefile -png -r 180 paper.pdf final-equations
++ pdftocairo -f 8 -l 8 -svg paper.pdf final-equations.svg
++ pdftoppm -scale-to 790 -png paper.pdf /tmp/r212/P104/page
++ pdftotext -layout paper.pdf /tmp/r212/P104/text

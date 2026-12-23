@@ -23,3 +23,11 @@ flowchart LR
 ~~~
 
 Use analytical proofs, exact symbolic controls and an independent reviewer. No simulation, fit, measurement, or novelty claim. A model exclusion or explicit remaining obstruction suffices. Source labs are read-only. This is a plan only. Record the executed baseline commit and any visible development examples before conclusions.
+
+## 2026-12-23 · Execution scope and visible controls
+
+Frozen protocol 5a7cd98. Baseline 18bbf7c5da0abae38ad538a722e7d72a1445703e. P103, chapter 32. The owner expanded the session to one hour, with five Luna High workers in waves, including a parallel editorial repair of the existing HTML displays. Separate mathematical review from typesetting checks. No change to source pins.
+
+Visible during planning were the normalized overlap construction with m_i=max(1,h/x_i), the open hull candidate, the example (2,3,13/4,1), and the conjecture that a nominal common line admits a closed threshold by combining the direct and reciprocal inequalities. The (2,3,9/2,1) and (2,3,5,1) examples are development controls. Preserve failures. Allow arbitrary positive clock factors, common gain per column and closed product boxes, exclude zero exclusive actions, correlated errors, wrapped counts and replacements of actions by durations. Use P102 ratio projections. Compare with disjoint windows and known gains. Give a finite general certificate even if only one subfamily has an explicit threshold. Test a nontrivial equality contact or its exclusion. For the unmeasured intersection seek the inverse set and a limit on recoverable information. Further generalizations require their own protocol.
+
+Run python experiments/R212/check.py and python tools/check.py --analytical --pins. Exact rational or symbolic witnesses only. Stop with a conditional proof, a counterexample or an explicit obstruction. The display work should preserve searchable IDs, mathematical content and offline use. Inspect narrow and wide layouts, the TeX source view, print rendering and the final public artifact.

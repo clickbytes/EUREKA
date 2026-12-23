@@ -1,0 +1,48 @@
+\titleline{Overlap, contact and the shared signal}
+Windows 1 and 2 have positive exclusive pieces and a positive intersection
+4. Window 3 is their union. Counts are positive unwrapped cycles.
+$X_j=N_j/g_j$ removes a common positive gain per column.
+\heading{F01--02 \quad Exact counts with free gains}
+\[
+ C_j=\alpha A_j+\beta B_j,\quad \alpha,\beta>0,\quad
+ X_1+X_2=X_3+X_4,\quad X_i>X_4\ (i=1,2).
+\]
+Set $(a,b,u,h)=(x_1,x_2,x_3,x_4)$, $x=B/A$. Require a common
+positive line as above. Write $M(a,b,h)=\max(a,b,a+b-h)$.
+\[
+ \boxed{a=b=u=h\quad\text{or}\quad
+ u<M(a,b,h),\quad 1/u<M(1/a,1/b,1/h).}
+\]
+\heading{F03 \quad Closed projected ratio boxes}
+At one positive calibration require nonempty $[L_j,H_j]$ from page 3.
+Accept a common point or both strict comparisons
+\[
+ L_3<M(H_1,H_2,L_4),\quad
+ 1/H_3<M(1/L_1,1/L_2,1/H_4).
+\]
+\heading{F04 \quad Nominal common line and uniform log half-width}
+Set $K=e^{4\eps}\ge1$ and $T=\max(a,b,u,h)/\min(a,b,u,h)$.
+\[
+ P(a,b,u,h)=\min\left(\frac{u}{\max(a,b)},\frac{u+h}{a+b}\right),
+\]
+\[
+ S=\max(P(a,b,u,h),P(1/a,1/b,1/u,1/h)).
+\]
+\[
+ \boxed{K>S\ \text{or}\ K\ge T,\quad \eps_{\inf}=\tfrac14\ln\max(1,S).}
+\]
+\heading{F05 \quad Unmeasured intersection at fixed calibration}
+For $r=(A_4/g_4)/(A_3/g_3)$, the fraction of total first-channel action,
+\[
+ \boxed{\max\left(0,\frac{L_3-\max(H_1,H_2)}{\min(H_1,H_2)}\right)
+ < r <
+ \min(1,H_3/L_1)+\min(1,H_3/L_2)-1.}
+\]
+\begin{center}
+\begin{tabular}{ll}
+$(a,b,u)=(2,3,9/2)$ & Admissible $r$\\ \hline
+No fourth reading & $(3/4,1)$\\
+$h=1/4$ & $(6/7,10/11)$\\
+$h=1$ & Empty
+\end{tabular}
+\end{center}

@@ -1,0 +1,44 @@
+{
+  "paper": "P104",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "For n≥2 each window consists of the same common part I and its own exclusive part. All n+1 pieces are disjoint with positive durations and strictly positive actions.",
+    "A02": "P103 responses Λ, v, Λ+v with stable positive factors, positive counts and free positive gains after integration per column.",
+    "A03": "Independent closed positive finite count boxes. Project onto ratios at one fixed positive calibration C/A=α+βB/A.",
+    "A04": "Nominal columns on one positive calibration line and uniform natural-log half-width ε≥0.",
+    "A05": "The common part is either unmeasured or has projected ratio in [d,e]."
+  },
+  "equations": [
+    {
+      "id": "F01", "model": "Corrected counts", "status": "CONDITIONAL",
+      "parents": ["A01","A02","P103/F01"],
+      "expression": "X=N/g, Xᵢ>Xᵢₙₜ, Xᵤ=ΣXᵢ−(n−1)Xᵢₙₜ.",
+      "domain": "Componentwise. Subscripts int and u denote intersection and union. Any positive piece durations are possible.", "check": "R213"
+    },
+    {
+      "id": "F02", "model": "Positive action hull", "status": "CONDITIONAL",
+      "parents": ["F01","A03","P103/F02","P103/F03"],
+      "expression": "v*=[h+Σ(xᵢ−h)₊]/[1+Σ(h/xᵢ−1)₊]. Require min(v*,min x)<u<max(v*,max x) or all xᵢ=h=u.",
+      "domain": "xᵢ,h,u are local, common and union B/A. For boxes use both directional extrema or a common tie.", "check": "R213"
+    },
+    {
+      "id": "F03", "model": "Piecewise quadratic boundary", "status": "CONDITIONAL",
+      "parents": ["F02","A04","P103/F04"],
+      "expression": "K=exp(4ε), P=K max(max x,v*(x,h/K)). Fit iff P>u and reciprocal P>1/u, or K≥max(x,h,u)/min(x,h,u). Vertex contact SK²+[(1−p)h+(k−1)u]K−uhT=0.",
+      "domain": "p terms xᵢ≥h/K sum to S. The other k terms have reciprocal sum T. Check branch and strictness.", "check": "R213"
+    },
+    {
+      "id": "F04", "model": "Hidden common action", "status": "CONDITIONAL",
+      "parents": ["F01","A03","A05","P103/F05"],
+      "expression": "0<r<1, Σwᵢ=1+(n−1)r, wᵢ>r, zᵢ>c>0, lᵢwᵢ≤zᵢ≤Hᵢwᵢ, u=Σzᵢ−(n−1)c.",
+      "domain": "Normalize union A to one after gain correction. w,z are local A,B and r,c common A,B. At (1,4,4), u=6 the range is (2/5,7/8).", "check": "R213"
+    },
+    {
+      "id": "F05", "model": "Measured common action", "status": "CONDITIONAL",
+      "parents": ["F04","F02"],
+      "expression": "Add rd≤c≤re. If all xᵢ=x≠h then r=(u−x)/[(n−1)(x−h)] when feasible.",
+      "domain": "At (1,4,4), u=6 and h=1 the sharp range is (2/3,5/6). A unique action fraction need not identify time.", "check": "R213"
+    }
+  ]
+}

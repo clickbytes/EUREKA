@@ -1,6 +1,8 @@
 # Current checkpoint · 2026-12-23
 
-[Next 30 minutes · R212](docs/STO-R212-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
+[Next 30 minutes · R214](docs/STO-R214-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
+
+[Session 22 · Overlapping windows](FINDINGS/session-22.md) · [P103](papers/P103/paper.pdf) · [P104](papers/P104/paper.pdf) · [R214 plan](experiments/R214/PLAN.md)
 
 [Session 21 · Two windows and their union](FINDINGS/session-21.md) · [P102](papers/P102/paper.pdf) · [R212 plan](experiments/R212/PLAN.md)
 
@@ -1158,3 +1160,32 @@ Throughput is five reviewed formula targets in one scheduled 30-minute slot, ten
 ## Atlas documentation release v0.4.1
 
 Baseline 2072189, editorial plan eb8ab67. [Coverage and five proposed directions](docs/STO-COVERAGE.md). Initial classification of 84 papers into ten primary subjects, 431 registry entries, 23 matching chapter run IDs, 155 steps and 5/31 chapters with scoped reviews. Playwright checked the expandable inventory at 320, 390 and 1280 pixels, 84 registry links and the R200 jump. Run `python tools/atlas_coverage.py --write`, `python tools/atlas_coverage.py`, `python experiments/B02/check.py` and `python tools/check.py --analytical --pins`. The release verification file records the replay. Editorial work only, zero new evidence IDs. The P102 paper and findings report describe the previous scientific batch. Formula-level crosswalks remain open. Next action follows the R212/F01 graph above.
+
+## Session 22 · Overlapping observations and LaTeX · v0.5.0
+
+2026-12-23. [Results and controls](FINDINGS/session-22.md) · [Reader guide](FINDINGS/sto-v0.5.0/README.md) · [Coverage](docs/STO-COVERAGE.md). Baseline 18bbf7c, STO comparison 27f8d868ed16cc121bd908dd641cb5859611d6a4 and EUREKA P102 at 22f17e2. Five Luna High workers coordinated in waves of at most three. Ten linked analytical targets reviewed within one scheduled hour including the atlas conversion and release work. This is a count per scheduled hour, with no established 10× benchmark.
+
+- R212/F01–F05, P103, E-168, chapter 32. Plan 5a7cd98 amended b781418, execution 4efbc8a. Strict overlap hull, common calibration and corrected first-channel action share for two windows. [Run](experiments/R212/RUN-001.md) · [Final checks](experiments/R212/verification.txt). The precommit B02 rejection of an uncommitted registry is retained in [the failed log](experiments/R212/precommit-failure.txt).
+- R213/F01–F05, P104, E-169, chapter 33. Plan 3913831, execution 6498ee3, board 4f502d5. [Run and corrections](experiments/R213/RUN-001.md) · [Checks](experiments/R213/verification.txt). The check started at 4f502d5 and the separate next-plan commit d9307c3 landed during that run. Replay the exact final release revision using verification.txt. The first coverage write stopped on the missing run, and the first registry replay was terminated during R206. [Rerun](papers/P104/registry-replay.txt) passed. [Paper history](papers/P104/render.txt) includes discarded builds. Full-interval amendments 4b04d9b and fde0d01, audit 555e454. The first endpoint grid lacked closed examples. The expanded set gave 24200 systems and 127370 exact feasibility queries with no discrepancies. The initial arithmetic error for (17/5,4,4) and the actual counterexample are in [the hull review](experiments/R213/hull-review.md).
+- HTML 9f27868, updated chapters 4efbc8a and 6498ee3, identifier search ea5dfff. 249 display blocks, 598 display lines, 77 inline expressions. Cached TeX font failures and narrow-screen overflows prompted revisions. Print adjustments preserve the selected case and bars. [Atlas checks](FINDINGS/sto-v0.5.0/atlas-checks.txt) · [Rebuild](docs/STO-WORKFLOW.md#equation-typography). Registry entries 431→441, chapter run links 23→33, steps 155→165 and scoped chapter reviews 5/31→7/33. Review index now has 169 numbered entries, 65 conditional and 104 awaiting review. R211 remains a separate audit.
+
+Reproduction from the configured repository root. Regenerate the board only after committing priorities. The Z3 audit is optional. For paper builds use the commands in [P103](papers/P103/README.md) and [P104](papers/P104/README.md).
+
+~~~sh
+.venv/bin/python tools/atlas_coverage.py --write
+.venv/bin/python tools/check.py --analytical --write
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python tools/atlas_coverage.py
+.venv/bin/python experiments/R212/check.py
+.venv/bin/python experiments/R213/check.py
+.venv/bin/python experiments/R213/extra-review.py
+.venv/bin/python experiments/R213/box-audit.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+NODE_PATH=/tmp/r212/node_modules node tools/atlas_math.cjs
+NODE_PATH=/tmp/r212/node_modules node tools/atlas_math.cjs --tex > /tmp/r212/atlas-source.tex
+tectonic --only-cached /tmp/r212/atlas-source.tex
+git diff 18bbf7c HEAD --check
+~~~
+
+**Next graph.** P104 → [R214 protocol d9307c3](experiments/R214/PLAN.md) → F01 incidence → F02 exact elimination and F03 independent witness → F04 tolerance and F05 connected intervals → review. [Schedule](docs/STO-R214-30-MIN.md). Start by writing the six positive disjoint pairs of actions in the pair-only arm and normalizing union A and B separately. Arbitrary incidence, general off-line thresholds and recovery of duration without a signal law remain open. No new empirical status.
