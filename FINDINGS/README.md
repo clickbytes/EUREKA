@@ -1,5 +1,7 @@
 # Research findings
 
+[R178 · Trace and duration](../atlas/sto.html#R178-F01) · [Verification](../experiments/R178/RUN-001.md)
+
 [R177 · One metric](../atlas/sto.html#R177-F01) · [Verification](../experiments/R177/RUN-001.md)
 
 [R176 · Moving probes](../atlas/sto.html#R176-F01) · [Verification](../experiments/R176/RUN-001.md)

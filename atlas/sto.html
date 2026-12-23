@@ -55,7 +55,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -128,6 +128,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R177-F03">03 · Worldline force</a>
 <a class="step" href="#R177-F04">04 · Clock phase</a>
 <a class="step" href="#R177-F05">05 · Trajectory scope</a>
+</details>
+<details><summary>09 · Trace and duration</summary>
+<a class="step" href="#R178-F01">01 · Point stress</a>
+<a class="step" href="#R178-F02">02 · Phase</a>
+<a class="step" href="#R178-F03">03 · Null limit</a>
+<a class="step" href="#R178-F04">04 · Mass band</a>
+<a class="step" href="#R178-F05">05 · Endpoints</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -514,6 +521,49 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>Initial tangents now recover the same timelike cones and hence the same null boundaries. In a g-orthonormal basis the target metric vanishes on (1,n) for every unit spatial vector n. Comparing n with −n kills all time-space entries. Its spatial quadratic form is constant on the unit sphere, forcing the spatial block to be a scalar identity with coefficient opposite to the time entry. Thus the target is Ψ²g with Ψ positive. F03 turns its geodesics into the g-probe paths for mass MΨ. The parallel-vector argument then forces Ψ/Ω constant. The remaining freedom is a global positive metric factor.</p></details>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R177/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-134</a></p>
 </section>
+<section id="R178-F01">
+<b>Chapter 09 &nbsp; / &nbsp; R178 · F01 · STO P1</b>
+<h2>What duration does a point trace determine?</h2>
+<p>Return to one flat laboratory with coordinates (ct,r) in metres and signature (−,+,+,+). Follow a prescribed classical point particle of positive mass m in kg. Write V for its velocity, γ = (1 − |V|²/c²)<sup>−1/2</sup>, U = γ(c,V) and δ³ for the spatial delta distribution at the particle. Restore SI units in <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/duration.py#L3-L16">STO P1–P3</a>.</p>
+<div class="eq">T<sup>μν</sup> = mc U<sup>μ</sup>U<sup>ν</sup> δ³/U⁰<br>∫ T⁰⁰ d³r = γmc²<br>∫ (−T<sup>μ</sup><sub>μ</sub>) d³r = mc²/γ</div>
+<p>The tensor has units J/m³. The complete spatial slice integrates δ³ to one. Contracting U with itself gives −c², fixing the sign. At rest both integrals equal mc². In motion the spatial stresses subtract from the energy in the negative trace. This point contribution excludes any agent driving the motion or changing the mass.</p>
+</section>
+<section id="R178-F02">
+<b>R178 · F02 &nbsp; / &nbsp; Weighted duration and phase</b>
+<h2>How many cycles correspond to the integral?</h2>
+<p>Integrate over the laboratory interval. Since d⁴x = c dt d³r and dτ = dt/γ,</p>
+<div class="eq">I = (1/c) ∫ (−T<sup>μ</sup><sub>μ</sub>) d⁴x<br>= ∫ mc² dτ = −S</div>
+<p>This positive action magnitude in J s is invariant for the same worldline segment and scalar mass profile. Changing the bounding events changes the question. With the <a href="#R177-F04">positive phase convention</a> and h = 2πℏ, the angular rest phase and continuous cycle count are</p>
+<div class="eq">Φ = I/ℏ &nbsp; · &nbsp; N = I/h = Φ/(2π)<br>τ = ℏΦ/(mc²) &nbsp; for known constant m</div>
+<p>For a separate clock assume a comoving frequency ν = ΔE/h and additive unwrapped phase. Its cycles equal qN on every subinterval exactly when the continuous gap satisfies ΔE = qmc² along the path for fixed q &gt; 0. Differentiate the two accumulated counts to see necessity. Agreement of one total is weaker.</p>
+<p>For a sum of point tensors, I sums over all segments. With constant masses this gives Σ mᵢc²τᵢ. Two equal masses with durations (1 s, 3 s) or (2 s, 2 s) give the same total. The sum cannot identify each duration.</p>
+</section>
+<section id="R178-F03">
+<b>R178 · F03 &nbsp; / &nbsp; STO P3</b>
+<h2>Which quantity stays fixed as mass vanishes?</h2>
+<p>Take constant-mass probes with the same finite positive laboratory energy E = γmc² over a fixed duration T. Substitution gives</p>
+<div class="eq">τ/T = mc²/E &nbsp; · &nbsp; I/T = m²c⁴/E</div>
+<p>As m approaches zero, speed approaches c and both quantities vanish. At fixed subluminal speed instead, τ/T stays positive while E and I vanish linearly with m.</p>
+<p>At zero mass there is no timelike four-velocity. Use the point tensor c p<sup>μ</sup>p<sup>ν</sup>δ³/p⁰ with p⁰ = E/c. Its trace vanishes for null momentum. A light ray has zero proper-time increment. This calculation supplies no massive rest clock on the ray and does not rule out optical oscillations measured by an observer.</p>
+</section>
+<section id="R178-F04">
+<b>R178 · F04 &nbsp; / &nbsp; Sharp time bounds</b>
+<h2>Recover an interval from mass limits</h2>
+<p>Suppose I &gt; 0 and 0 &lt; m<sub>min</sub> ≤ m ≤ m<sub>max</sub>. Integrating the mass inequalities against positive c² dτ bounds proper time in seconds.</p>
+<div class="eq">L = I/(m<sub>max</sub>c²) &nbsp; · &nbsp; H = I/(m<sub>min</sub>c²)<br>L ≤ τ ≤ H</div>
+<p>Every value works with constant m = I/(c²τ) at rest for that long. The endpoints use the largest and smallest allowed masses respectively. A known laboratory duration T &gt; 0 further requires τ ≤ T. Reject L &gt; T. Otherwise each τ up to min(H,T) and at least L is attained with that same mass prescription and speed c√[1 − (τ/T)²]. No displacement has been imposed.</p>
+</section>
+<section id="R178-F05">
+<b>R178 · F05 &nbsp; / &nbsp; Known endpoints</b>
+<h2>What changes when the displacement is known?</h2>
+<p>Let R be the net displacement over T &gt; 0. For |R| &lt; cT, strict concavity of √(1 − |V|²/c²) bounds its time average by its value at the mean velocity R/T. Equality requires constant velocity almost everywhere.</p>
+<div class="eq">D = √(T² − |R|²/c²)<br>L ≤ τ ≤ min(H,D)</div>
+<p>Reject L &gt; D. Otherwise use two equal lab-time legs with velocities R/T ± W. Choose W perpendicular to R and set</p>
+<div class="eq">|W|² = c²[1 − (τ/T)²] − |R|²/T².</div>
+<p>This is nonnegative. Both legs are timelike with identical speed and together realize τ at constant mass I/(c²τ). The turn is unrestricted. A null separation would require D = 0, incompatible with positive I and bounded mass. Spacelike separation admits no causal path.</p>
+<div class="note"><b>Same trace, different times</b><br>For R = 0 and masses allowed from M to 2M, rest at M gives τ = T. Opposite half-trip velocities of magnitude √3 c/2 at 2M give τ = T/2. Both yield I = Mc²T. Their laboratory energies are Mc² and 4Mc². If E is also fixed throughout and mass is constant, F03 instead gives τ = √(IT/E). That inversion requires both extra conditions.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R178/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-135</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -526,6 +576,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R175">Chapter 06 · Differential fall · R175</a> · <code>.venv/bin/python experiments/R175/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R176">Chapter 07 · Moving probes · R176</a> · <code>.venv/bin/python experiments/R176/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R177">Chapter 08 · One metric · R177</a> · <code>.venv/bin/python experiments/R177/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R178">Chapter 09 · Trace and duration · R178</a> · <code>.venv/bin/python experiments/R178/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
