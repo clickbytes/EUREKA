@@ -91,3 +91,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R186](../experiments/R186/RUN-001.md) · Photon transfer under angular limits. Next freeze misaligned caps. Mean disk → projected recoil → extrema → inverse bounds → oblique control.
 
 [R187](../experiments/R187/RUN-001.md) · Tilted photon caps and recoil. Next freeze the donor. Two mass shells → packet cost → recoil loss → inverse → small transfer.
+
+[R188](../experiments/R188/RUN-001.md) · Donor and receiver recoil. Next freeze the endpoint comparison. Force balance → energy fractions → heat capacity → donor range → thermal response.
