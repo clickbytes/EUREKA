@@ -24,3 +24,7 @@ flowchart LR
  F03 --> F05
  F04 --> F05
 ~~~
+
+## Supplemental verification amendment · 2026-12-23
+
+After 6498ee3, before the additional box comparison, the coordinator adds a bounded cross-check of F04–F05. Existing exact and mixed-box results are visible. This changes neither the physical assumptions nor the analytical claims. Compare the returned **whole interval** against direct positive disjoint actions for every three-window multiset of closed boxes with endpoints from {1,2,4}, every such union box, and an absent or similarly bounded common reading. This gives 56×6×7=2352 cases. Check emptiness, existence at a midpoint, absence beyond the reported bounds, existence at the bounds in the nonnegative relaxation, and exact endpoint flags with strict positivity. Convex interpolation justifies the interior check. Use exact linear rational arithmetic with local Z3 as an optional audit, with no simulation or upstream scripts. Preserve any discrepancy and reopen the affected claim before publication.
