@@ -1,0 +1,28 @@
+Rebuild from archived sources
+2f67e6225c4f7fc1e72873457d480d73985ffc74
+Wed Dec 23 14:39:43 UTC 2026
+Tectonic 0.17.0
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (89.40625 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+PASS: paper text and all page rasters agree at 120 dpi
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "findings.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `findings.pdf` (47.435546875 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+PASS: findings text and all page rasters agree at 120 dpi
+R191 F01–F05: ratios, strict support, corrected dwells and span controls PASS
+R192 F01–F05: cubic moments, bounds, interpolation, mirrored histories and redundancy PASS
+R193 F01–F05: common gain, elimination, tolerance, band and reference controls PASS
+R194 F01–F05: grid ambiguity, compressed copies, sharp error and dense data PASS
+R194 F01 eight-bin correction PASS
+R195 F01–F05: reciprocal bounds, dwell conversion and point trace controls PASS
+R196 F01–F05: common weighting, sharp bias, opposite signs and false variance PASS
+R197 F01–F05: weighting, minors, calibrated inverse and rank counterexamples PASS
+R198 F01–F05: products, free and fixed rows, cycle thresholds and rank controls PASS
+Wed Dec 23 14:39:54 UTC 2026

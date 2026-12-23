@@ -22,3 +22,5 @@ The ZIP includes the tracked EUREKA files, all 82 working-paper PDFs, the atlas,
 Download the seven release payloads and SHA256SUMS to one directory. Run `sha256sum -c SHA256SUMS`. To replay the latest example with the project environment, run `.venv/bin/python experiments/R198/check.py` from the extracted root. For full verification, use a checkout at tag `v0.2.0` with the [analytical setup](../../docs/ANALYTICAL.md#first-run) and run `.venv/bin/python tools/check.py --analytical --pins`.
 
 Rebuild the report here with `tectonic findings.tex`. The paper has [separate build instructions](../../papers/P100/README.md#reproduction). The previous [v0.1.0 report](../sto-v0.1.0/findings.pdf) and [P099](../../papers/P099/paper.pdf) remain available.
+
+See the [verification record](verification.md) for the separate checkout, PDF rebuild and interactive controls.
