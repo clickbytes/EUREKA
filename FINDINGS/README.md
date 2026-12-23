@@ -8,6 +8,8 @@
 
 On GitHub the HTML links show source. For interactive navigation, [download the HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) and search by run ID locally.
 
+[R196 · Shared scaling](../atlas/sto.html#R196-F01) · [Verification](../experiments/R196/RUN-001.md)
+
 [R195 · Fixed-energy clocks](../atlas/sto.html#R195-F01) · [Verification](../experiments/R195/RUN-001.md)
 
 [R194 · Order in time](../atlas/sto.html#R194-F01) · [Verification](../experiments/R194/RUN-001.md)
