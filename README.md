@@ -1,5 +1,7 @@
 # EUREKA
 
+[STO formula atlas · Offline HTML](atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
+
 [Session 15 · Duration, aperture and phase anchors](FINDINGS/session-15.md)
 
 **Derive what is unknown from what is already known.**

@@ -21,6 +21,7 @@ def slope(ratio):
 equal((scale*v)/(scale*L), v/L)
 gA, gB = a + b*x, c + d*x
 mass = gA/gB
+equal((a-mass*c)/(mass*d-b), x)  # D != 0, admissible ratio only
 equal(((a*L + b*v)/(c*L + d*v)).subs(v, L*x), mass)
 
 # M. Species are rows and events are columns in the S4 minor.
