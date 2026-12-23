@@ -34,7 +34,7 @@ Test the unclassified end layers in R168.
 
 Which exchange aliases survive a causal equation of state and measured side power?
 
-Replace an assigned stress by constrained material transport. Track moving boundary flux (R180) and distinguish mechanical balance, local energy bounds (R181) and geometric rigidity (R182).
+Replace an assigned stress by constrained material transport. Track moving boundary flux (R180) and distinguish local stress bounds (R181), rigidity (R182) and smooth attainability (R183).
 
 ### [P098/F06](../papers/P098/registry.json) · 0.842
 

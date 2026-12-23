@@ -180,3 +180,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-137 · [R180](../experiments/R180/RUN-001.md). Centroid and trace corrections for moving surfaces with sources and stresses.
 - E-138 · [R181](../experiments/R181/RUN-001.md). Lower bound for a radiation membrane with a surface energy inequality and localized anisotropy controls.
 - E-139 · [R182](../experiments/R182/RUN-001.md). Exact spherical equality for strictly star-shaped walls versus persistent curvature variation.
+- E-140 · [R183](../experiments/R183/RUN-001.md). Exact shape penalty, compression threshold and smooth infimum for a radiation spheroid.
