@@ -1,7 +1,7 @@
 {
   "P098/F08": {
     "question": "Can two transfers at different speeds distinguish the phase anchor when raw impulse and timing share an error?",
-    "rationale": "Join R169 with the finite R168 budget using raw channels. Specify the photon support and orientation (R186–187) and include donor recoil (R188). Separate common errors from independently bounded errors as in R172. Test joint raw feasibility before marginal envelopes as in R173. R193 and R198 show how separate marginal fits can miss a shared offset or calibration conflict. Rebuild the joint error set in the actual transfer units before using either test. R199 distinguishes closed count intervals from strictly positive common factors. Do not copy its mixture threshold into an impulse model without deriving the exposure and gain constraints.",
+    "rationale": "Join R169 with the finite R168 budget using raw channels. Specify the photon support and orientation (R186–187) and include donor recoil (R188). Separate common errors from independently bounded errors as in R172. Test joint raw feasibility before marginal envelopes as in R173. R193 and R198 show how separate marginal fits can miss a shared offset or calibration conflict. Rebuild the joint error set in the actual transfer units before using either test. R199 distinguishes closed count intervals from strictly positive common factors. Do not copy its mixture threshold into an impulse model without deriving the exposure and gain constraints. R202/F03 requires nonzero common matched speed and separate beat calibration, with divergent inverse sensitivity near rest and strict resource edge.",
     "lost": "A common normalized error need not be common in raw energy.",
     "recovered": "A beat plus a calibrated transfer fixes the anchor.",
     "failure": "The normalized record may require the speed being tested.",
@@ -26,7 +26,7 @@
   },
   "P071/F03": {
     "question": "Can three calibrated beats rule out the two-beat fold globally?",
-    "rationale": "Use the fixed-momentum Jacobian with ordered states. Specify transition gaps independently of total mass as in R170. Test finite intersections separately from local rank (R171), including unequal magnitudes on the two branches (R174). R190 uses a third calibrated transition on one thermal path. Its curvature test does not transfer to fixed-momentum beats without deriving the common weighting and response laws. R191–192 supply moment and asymmetry controls for prescribed powers. R196 shows why common instantaneous scaling alone cannot justify integrated cancellation. R197–198 require matched windows and a specified response law. In R199 even exact fits on every pair can fail jointly. Establish the admissible shared parameters before inferring identifiability from local comparisons.",
+    "rationale": "Use the fixed-momentum Jacobian with ordered states. Specify transition gaps independently of total mass as in R170. Test finite intersections separately from local rank (R171), including unequal magnitudes on the two branches (R174). R190 uses a third calibrated transition on one thermal path. Its curvature test does not transfer to fixed-momentum beats without deriving the common weighting and response laws. R191–192 supply moment and asymmetry controls for prescribed powers. R196 shows why common instantaneous scaling alone cannot justify integrated cancellation. R197–198 require matched windows and a specified response law. In R199 even exact fits on every pair can fail jointly. Establish the admissible shared parameters before inferring identifiability from local comparisons. R201/F03 requires three distinct positive momentum magnitudes and a shared affine normalized readout with nonzero gain. R202/F05 excludes flat or increasing triples and shows the horizontal-scale alias.",
     "lost": "Two gaps may have two admissible preimages.",
     "recovered": "R169 gives a fold and a monotone alternative.",
     "failure": "The third level curve may intersect both branches.",
@@ -50,7 +50,7 @@
   },
   "P098/F07": {
     "question": "Does a known smooth density with a slow spatial tail admit the critical square-root limit?",
-    "rationale": "Test the unclassified end layers in R168.",
+    "rationale": "Test the unclassified end layers in R168. R201/F04 retains the rest relation in the two-speed stationary exclusion. Without it a free baseline fits nonzero coefficients.",
     "lost": "The axial approximants can change total profile.",
     "recovered": "Fast spatial decay forces separation.",
     "failure": "A fixed total may defeat the tube construction.",
@@ -74,7 +74,7 @@
   },
   "P097/F04": {
     "question": "Which exchange aliases survive a causal equation of state and measured side power?",
-    "rationale": "Replace an assigned stress by constrained material transport. Track moving boundary flux (R180) and distinguish stress bounds and shape constraints (R181–183) from radial work, thermal contact and endpoint equilibration (R184–185, R189).",
+    "rationale": "Replace an assigned stress by constrained material transport. Track moving boundary flux (R180) and distinguish stress bounds and shape constraints (R181–183) from radial work, thermal contact and endpoint equilibration (R184–185, R189). R201/F02 requires the independently known rest energy and a spanning set of boost directions for symmetric integrated stress. The review concerns the stationary model only.",
     "lost": "Dominance leaves the divergence free to choose.",
     "recovered": "P097 bounds a larger class of histories.",
     "failure": "A prescribed pressure law may be inconsistent with static total dust.",
