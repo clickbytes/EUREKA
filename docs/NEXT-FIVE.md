@@ -34,7 +34,7 @@ Test the unclassified end layers in R168.
 
 Which exchange aliases survive a causal equation of state and measured side power?
 
-Replace an assigned stress by constrained material transport.
+Replace an assigned stress by constrained material transport. Track signed flux relative to a moving boundary (R180).
 
 ### [P098/F06](../papers/P098/registry.json) · 0.842
 

@@ -75,3 +75,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R178](../experiments/R178/RUN-001.md) · Trace and duration. Next freeze fixed laboratory energy. Mass fraction → second moment → duration → displacement bound → attaining paths. Extended systems remain open.
 
 [R179](../experiments/R179/RUN-001.md) · Fixed energy and admissible proper time. Next freeze the stress boundary graph. Local tensor → moving surface → virial → closed system → cavity.
+
+[R180](../experiments/R180/RUN-001.md) · Moving boundaries and integrated trace. Next freeze the surface energy question. Stress balance → wall energy → slack → saturation → local counterexample.
