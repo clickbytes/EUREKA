@@ -95,11 +95,21 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 @media(max-width:420px){#thermal-plot{padding:12px}#thermal-plot .legend{font-size:13px;column-gap:12px}}
 #thermal-print{display:none}
 @media print{#thermal-plot .excursion,#thermal-plot fieldset,#thermal-hint{display:none}#thermal-print{display:inline}}
+.inference{margin:24px 0;padding:16px;border:1px solid #b7c6bf;border-radius:8px;background:#fffefa;font-size:15px}
+.inference figcaption strong{font:normal 25px/1.2 Georgia,serif}
+.inference .slide{display:grid;grid-template-columns:1fr auto;margin:16px 0 8px;align-items:center}
+.inference output{font-weight:bold;font-variant-numeric:tabular-nums;color:#07584e}
+.inference input[type="range"]{accent-color:#006862;cursor:pointer;grid-column:1/-1;width:100%;margin:4px 0;min-height:26px}
+.inference svg{height:auto;max-height:340px;margin:6px auto 16px}
+.inference .answer{background:#e3efe8;padding:12px 14px}
+.inference .answer strong{font:normal 22px/1.3 Georgia,serif;color:#07584e}
+.inference .answer p{margin:5px 0 0}
+@media print{.inference input[type="range"]{display:none}}
 </style>
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>21 chapters · 105 derivation steps · Conditional models and counterexamples</p>
+<p>22 chapters · 110 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#X"><small>01–05</small>Clocks &amp; ratios</a>
 <a href="#R175-F01"><small>06–10</small>Motion &amp; duration</a>
@@ -270,6 +280,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R190-F03">03 · Two histories</a>
 <a class="step" href="#R190-F04">04 · Sharp bounds</a>
 <a class="step" href="#R190-F05">05 · Third clock</a>
+</details>
+<details><summary>22 · Temperature span</summary>
+<a class="step" href="#R191-F01">01 · Invert the ratios</a>
+<a class="step" href="#R191-F02">02 · Strict bound</a>
+<a class="step" href="#R191-F03">03 · Three waits</a>
+<a class="step" href="#R191-F04">04 · Least span</a>
+<a class="step" href="#R191-F05">05 · Alternate law</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1374,6 +1391,68 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <div class="note"><b>What remains open</b><br>These tests assume calibrated response laws and exact unwrapped phase increments. No actual clock sensitivity or measurement precision has been supplied. If variation is established, how small could the temperature range have been?</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P099/paper.pdf">P099 · Paper and equations</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R190/RUN-001.md">Run record and review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-147</a></p>
 </section>
+<section id="R191-F01">
+<b>Chapter 22 &nbsp; / &nbsp; R191 · F01 · Invert the ratios</b>
+<h2>How large must the excursion have been?</h2>
+<div class="path">Builds on <a href="#R190-F02">R190/F02</a><a href="#R190-F05">R190/F05</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R191/RUN-001.md">Evidence E-148</a></div>
+<p>Three co-located clocks travel together for T &gt; 0 seconds of proper time. Their rates divided by their calibrated rates in Hz are 1, x and x², where x = θ/θ₀ is a ratio of temperatures in kelvin. Let x be continuous in a known band 0 &lt; ℓ ≤ x ≤ u. Keep both endpoint readings fixed.</p>
+<p>Divide each unwrapped cycle count by its reference frequency. Take the ratios A/B and C/B of those durations and call them X and Y. Both must be positive. With angle brackets denoting a uniform mean in proper time, divide <em>after</em> integration.</p>
+<div class="eq">X = 1/⟨x⟩ &nbsp; · &nbsp; Y = ⟨x²⟩/⟨x⟩<br>μ = 1/X &nbsp; · &nbsp; V = (XY − 1)/X²</div>
+<p>The mean μ and variance V have no information about time order. V &lt; 0 contradicts the law. At V = 0 the only profile is x ≡ μ, which must fit the band and both endpoints.</p>
+</section>
+<section id="R191-F02">
+<b>R191 · F02 · Strict bound</b>
+<h2>Why does continuity matter?</h2>
+<p>For V &gt; 0, try a containing interval [m,M]. The mean must lie strictly inside it. Write L = μ − m and R = M − μ. Expand the product below. Its term linear in x − μ averages to zero.</p>
+<div class="eq">⟨(x − m)(M − x)⟩ = LR − V &gt; 0</div>
+<p>The integrand is nonnegative. Any continuous nonconstant path spends positive time inside the interval. Equality would require jumping between the edges. In particular, V must be strictly less than (μ − ℓ)(u − μ).</p>
+</section>
+<section id="R191-F03">
+<b>R191 · F03 · Three waits</b>
+<h2>Can a smooth profile match both moments exactly?</h2>
+<p>Yes, if LR &gt; V &gt; 0 and the interval contains the endpoints. Start with waits at m, μ and M. Require their time fractions to sum to one, their centered mean to vanish and their centered second moment to equal V. Solving gives</p>
+<div class="eq">w₋ = V/[L(L + R)]<br>w₀ = 1 − V/(LR)<br>w₊ = V/[R(L + R)]</div>
+<p>All three are positive. Insert four short <a href="#R190-F03">smooth ramps</a> visiting those nodes between the prescribed endpoints. Subtract the ramps’ contributions to duration and both moments, then solve for the waits again. The determinant LR(L + R) stays positive. For sufficiently short ramps every wait remains positive and both extrema are visited.</p>
+<details><summary>A check with finite ramps</summary>
+<p>Take μ = 1, V = 1/8, and initial and final values 1. Follow 1 → 1/2 → 1 → 3/2 → 1 with four linear ramps, each lasting T/16. Insert waits of 5T/24, T/3 and 5T/24. The centered second moment from the ramps is 1/48 and the waits add 5/48, totaling 1/8.</p></details>
+</section>
+<section id="R191-F04">
+<b>R191 · F04 · Least span</b>
+<h2>When is the lower bound a minimum?</h2>
+<p>Let A = μ − ℓ, B = u − μ be the available distances from the mean. Let a and b be the distances the endpoints already require below and above μ, using zero for an absent side. Assume 0 &lt; V &lt; AB. We need a ≤ L ≤ A, b ≤ R ≤ B and LR &gt; V.</p>
+<p>If ab &gt; V the endpoints already give a feasible minimum a + b. Otherwise first allow equality LR = V. On this boundary the width L + V/L decreases until √V and then increases.</p>
+<div class="eq">L<sub>lo</sub> = max(a,V/B)<br>L<sub>hi</sub> = min(A,V/b)<br>L<sub>∗</sub> = min(L<sub>hi</sub>,max(L<sub>lo</sub>,√V))</div>
+<p>Omit V/b when b = 0. The infimum in kelvin is θ₀(L<sub>∗</sub> + V/L<sub>∗</sub>). Moving even a little toward the full band restores strict feasibility. The limiting pair itself fails, including when ab = V.</p>
+<figure class="inference" id="span-plot" hidden>
+<figcaption><strong>When the lower edge gets in the way</strong><br>Fix both endpoints and μ at 1. Set the allowed band to [1/2,2]. Change the dimensionless variance to see the smallest limiting width.</figcaption>
+<div class="slide"><label for="span-v">Variance V</label><output id="span-reading" for="span-v"></output><input id="span-v" type="range" min="0" max="0.55" step="0.005" value="0.125"></div>
+<svg viewBox="0 0 360 236" role="img" aria-labelledby="span-title span-desc">
+<title id="span-title">Lower limit on temperature span divided by the calibration temperature</title>
+<desc id="span-desc">The graph follows twice the square root of the variance up to 0.25. It then follows 0.5 plus twice the variance, stopping at an open circle at 0.5. No profiles exist at or beyond this variance.</desc>
+<rect x="310" y="24" width="27" height="162" fill="#fae8d8" stroke="none"/>
+<g stroke="#c6d1cc"><path d="M40 24H337 M40 78H337 M40 132H337 M40 24V186H337"/><path d="M175 186V24" stroke-dasharray="4 4"/></g>
+<g fill="#385356" stroke="none" font-family="system-ui,sans-serif" font-size="12">
+<g text-anchor="end"><text x="32" y="28">1.5</text><text x="32" y="82">1</text><text x="32" y="136">0.5</text><text x="32" y="190">0</text></g>
+<g text-anchor="middle"><text x="40" y="204">0</text><text x="175" y="204">0.25</text><text x="310" y="204">0.5</text><text x="185" y="228">Variance V</text></g>
+<text x="40" y="15">Limiting span / θ₀</text>
+<text x="135" y="117" fill="#006862">2√V</text><text x="195" y="42" fill="#9c441d">½ + 2V</text></g>
+<path d="M40 186 Q40 132 175 78" stroke="#006862" stroke-width="3"/>
+<path d="M175 78L310 24" stroke="#a74925" stroke-width="3"/>
+<circle cx="310" cy="24" r="4" fill="#fffefa" stroke="#a74925" stroke-width="2"/>
+<path id="span-guide" stroke="#233d4c" stroke-dasharray="3 3"/>
+<circle id="span-dot" r="5" stroke="#fffefa" stroke-width="2" fill="#192f34"/>
+</svg>
+<div class="answer" id="span-answer" aria-live="polite"></div>
+</figure>
+<p>In this example the symmetric pair of distances √V fits up to V = 1/4. Beyond that point the lower edge caps L at 1/2, so the upper distance must approach 2V. At V = 1/2 the open circle marks an excluded value.</p>
+</section>
+<section id="R191-F05">
+<b>R191 · F05 · Alternate law</b>
+<h2>What if the third clock is affine?</h2>
+<p>Switch C to (1 + x)/2. Now Y must equal (1 + X)/2. Only μ = 1/X survives. Reject a mean outside the band. A mean at a band edge forces a constant. For an interior mean the span infimum in kelvin is θ₀(a + b). It is attained if both sides are required, or if both endpoints equal μ. If exactly one side is required, the path must cross μ by some positive but arbitrarily small amount.</p>
+<div class="note"><b>Two readings from Chapter 21</b><br>For unit endpoints and band [1/5,9/5], the pair (1,9/8) excludes the affine law and gives an unattained quadratic span infimum θ₀/√2. At (1,1) the quadratic law forces constancy. The affine law permits an excursion.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R191">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-148</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -1401,6 +1480,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R188">Chapter 19 · Donor and receiver · R188</a> · <code>.venv/bin/python experiments/R188/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R189">Chapter 20 · Thermal endpoints · R189</a> · <code>.venv/bin/python experiments/R189/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R190">Chapter 21 · Thermal clocks · R190</a> · <code>.venv/bin/python experiments/R190/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R191">Chapter 22 · Temperature span · R191</a> · <code>.venv/bin/python experiments/R191/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
@@ -1550,5 +1630,26 @@ function showThermal(){
 thermal.addEventListener('input',showThermal);
 showThermal();
 thermal.hidden=false;
+// R191/F04. The graph uses a closed-form quadratic Bézier and a straight line.
+function showSpan(){
+ const v=Number(document.getElementById('span-v').value);
+ const width=v<=0.25 ? 2*Math.sqrt(v) : 0.5+2*v;
+ const x=40+540*v, y=186-108*width;
+ const dot=document.getElementById('span-dot');
+ dot.setAttribute('visibility',v<0.5?'visible':'hidden');
+ dot.setAttribute('cx',x);
+ dot.setAttribute('cy',y);
+ document.getElementById('span-guide').setAttribute('d','M'+x+' 186V'+(v<0.5?y:24));
+ document.getElementById('span-reading').textContent=v.toFixed(3);
+ const headline=document.createElement('strong');
+ const detail=document.createElement('p');
+ headline.textContent=v>=0.5?'No compatible history':v===0?'Minimum = 0':'Infimum ≈ '+width.toFixed(4)+' θ₀';
+ detail.textContent=v>=0.5?'Continuity requires V < 1/2 in this band.':v===0?'Only the constant temperature fits.':
+  (v<=0.25?'The limiting interval is symmetric.':'The lower edge fixes one side.')+' Every compatible path has a strictly larger span than the exact limit.';
+ document.getElementById('span-answer').replaceChildren(headline,detail);
+}
+document.getElementById('span-v').addEventListener('input',showSpan);
+showSpan();
+document.getElementById('span-plot').hidden=false;
 </script>
 </html>

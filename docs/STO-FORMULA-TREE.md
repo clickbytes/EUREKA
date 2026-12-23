@@ -85,3 +85,4 @@ Each row links to the run record with assumptions, exact controls, source pins a
 | 19 · Donor and receiver | [R188](../experiments/R188/RUN-001.md) | 17, 18 | Donor loss minus receiver gain equals the combined recoil energy in their initial rest frame. |
 | 20 · Thermal endpoints | [R189](../experiments/R189/RUN-001.md) | 15, 16, 19 | A specified expanding wall law links the invariant gain to the final temperature. |
 | 21 · Thermal clocks | [R190](../experiments/R190/RUN-001.md) | 01, 02, 09, 20 | Two calibrated count ratios test constancy for three distinct power laws. Switch the third response in R190/F05. |
+| 22 · Temperature span | [R191](../experiments/R191/RUN-001.md) | 21 | Two moments give a sharp span infimum. Continuity excludes two-edge saturation for a varying temperature. |
