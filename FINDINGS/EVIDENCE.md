@@ -174,3 +174,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-131 · [R174](../experiments/R174/RUN-001.md). Exact interval decision, unequal-magnitude counterexample and open-edge strictness.
 - E-132 · [R175](../experiments/R175/RUN-001.md). Initial differential fall, indistinguishable histories on one path and the two-path gradient.
 - E-133 · [R176](../experiments/R176/RUN-001.md). Two actions agree at release but differ in motion at the first omitted inertia correction.
+- E-134 · [R177](../experiments/R177/RUN-001.md). Common conformal action, direction tests and a wider-cone control.
