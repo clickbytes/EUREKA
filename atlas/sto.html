@@ -109,7 +109,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>27 chapters · 135 derivation steps · Conditional models and counterexamples</p>
+<p>28 chapters · 140 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#X"><small>01–05</small>Clocks &amp; ratios</a>
 <a href="#R175-F01"><small>06–10</small>Motion &amp; duration</a>
@@ -322,6 +322,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R196-F03">03 · Sharp bound</a>
 <a class="step" href="#R196-F04">04 · Two allocations</a>
 <a class="step" href="#R196-F05">05 · Separate factors</a>
+</details>
+<details><summary>28 · Two energy scales</summary>
+<a class="step" href="#R197-F01">01 · From rates to counts</a>
+<a class="step" href="#R197-F02">02 · Four readings</a>
+<a class="step" href="#R197-F03">03 · Calibrated inverse</a>
+<a class="step" href="#R197-F04">04 · A failed fit</a>
+<a class="step" href="#R197-F05">05 · Nonlinear response</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1712,6 +1719,45 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p class="note">A duration and a multiplier record alone can miss how states and weights were paired. Calibrated synchronous B increments divided by their local multiplier recover the ordinary integral.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R196">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-153</a></p>
 </section>
+<section id="R197-F01">
+<b>Chapter 28 &nbsp; / &nbsp; R197 · F01 · From rates to counts</b>
+<h2>What would two underlying scales look like?</h2>
+<div class="path">Builds on <a href="#X">X</a><a href="#R196-F01">R196/F01</a><a href="#R196-F02">R196/F02</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R197/RUN-001.md">Evidence E-154</a></div>
+<p>Assume a clock law νᵢ = κᵢ(aᵢΛ + bᵢv), with positive energy scales Λ and v in joules, κᵢ in Hz/J and nonnegative composition coefficients, never both zero. Here v denotes energy. All species share each observation window j.</p>
+<div class="eq">Lⱼ = ∫ⱼ Λ dτ &nbsp; · &nbsp; Vⱼ = ∫ⱼ v dτ<br>sⱼ = Vⱼ/Lⱼ = ∫ⱼ Λ(v/Λ) dτ / Lⱼ</div>
+<p>The scale ratio is averaged with weight Λ. Include κᵢ and any positive species gain in ρᵢ. Let gⱼ be a shared positive gain for window j. The recorded counts obey</p>
+<div class="eq">Cᵢⱼ = ρᵢ gⱼ Lⱼ (aᵢ + bᵢsⱼ)</div>
+</section>
+<section id="R197-F02">
+<b>R197 · F02 · Four readings</b>
+<h2>What survives unknown calibration?</h2>
+<p>Compare rows i,k and windows j,h. Put D = aᵢbₖ − aₖbᵢ. The determinant of the selected square factors into a composition difference and a window difference, multiplied by positive scales.</p>
+<div class="eq">Cᵢⱼ Cₖₕ − Cᵢₕ Cₖⱼ = ρᵢρₖ gⱼgₕ LⱼLₕ D(sₕ − sⱼ)<br>W = Cᵢⱼ Cₖₕ / (Cᵢₕ Cₖⱼ)</div>
+<p>W cancels both sets of gains. Every W equals one exactly when all compositions are proportional or all integrated ratios agree. All columns lie in a space of dimension at most two, so every three-by-three determinant must vanish.</p>
+</section>
+<section id="R197-F03">
+<b>R197 · F03 · Calibrated inverse</b>
+<h2>Can the window ratios be recovered?</h2>
+<p>With known relative row factors set yᵢⱼ = Cᵢⱼ/ρᵢ. Choose two rows with D ≠ 0 and solve the two linear equations.</p>
+<div class="eq">Pⱼ = (bₖ yᵢⱼ − bᵢ yₖⱼ)/D<br>Qⱼ = (aᵢ yₖⱼ − aₖ yᵢⱼ)/D<br>sⱼ = Qⱼ/Pⱼ</div>
+<p>Require Pⱼ,Qⱼ &gt; 0 and yₜⱼ = aₜPⱼ + bₜQⱼ for every extra row. A zero Pⱼ is inadmissible. With only proportional rows the calibrated counts must have those proportions, but any positive sⱼ fits. Independent windows can realize the solution with constant scales. Overlapping windows on a shared history can impose extra constraints.</p>
+</section>
+<section id="R197-F04">
+<b>R197 · F04 · A failed fit</b>
+<h2>Why is the rank test insufficient?</h2>
+<p>Use pure rows (1,0) and (0,1), then the mixed row (1,1). With unit factors and integrated ratios 1 and 2, the three rows can read (1,1), (1,2), (2,3). The first two give W = 2.</p>
+<div class="eq">Replace (2,3) by (2,5)<br>5/2 lies outside (1,2)</div>
+<p>The rank stays two. Yet the mixed row must be a positive linear combination of the pure rows, even with arbitrary positive row and window gains. Its second reading divided by its first must lie strictly between 1 and 2.</p>
+<p>Equal integrated ratios can hide variation. With constant Λ, equal dwells at v/Λ = 1/2 and 3/2 give the same s as a constant ratio of 1.</p>
+</section>
+<section id="R197-F05">
+<b>R197 · F05 · Nonlinear response</b>
+<h2>Would rank three imply a third energy scale?</h2>
+<p>Keep the pure rows but give the third transition a rate proportional to v²/Λ. With equal L and ratios s = 1, 2, 3 constant within separate windows, the normalized columns become (1,s,s²).</p>
+<div class="eq">det = (2 − 1)(3 − 1)(3 − 2) = 2</div>
+<p class="note">Two energy scales still suffice. A nonzero determinant excludes the stated linear response under common sampling and separable gains. It cannot count the fundamental scales by itself.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R197">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-154</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -1745,6 +1791,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Chapter 25 · Order in time · R194</a> · <code>.venv/bin/python experiments/R194/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R195">Chapter 26 · Fixed-energy clocks · R195</a> · <code>.venv/bin/python experiments/R195/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R196">Chapter 27 · Shared scaling · R196</a> · <code>.venv/bin/python experiments/R196/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R197">Chapter 28 · Two energy scales · R197</a> · <code>.venv/bin/python experiments/R197/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
