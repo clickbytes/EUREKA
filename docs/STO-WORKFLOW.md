@@ -59,3 +59,22 @@ Capture full output, versions, plan and execution commits, failures, reviewer fi
 ## Coverage at every release
 
 Follow the [coverage gate and five research directions](STO-COVERAGE.md). Update the inventory after the chapter, reviews and paper registry are in place. Record changes in registered entries, shared run IDs, HTML steps and scoped chapter reviews separately. Regenerate with `python tools/atlas_coverage.py --write` before the final analytical check.
+
+## Equation typography
+
+The standalone HTML uses native MathML. Select **LaTeX** in the sticky bar to display the source of each typeset formula. Select again to return to mathematical notation. The page carries its own source annotations and works offline.
+
+Edit the TeX in the relevant `annotation` element. To add a display, place one `<code>…</code>` element per line in a `<div class="eq">`. For a mathematical expression in prose use `<code class="tex">…</code>`. Write math-mode source without delimiters, escaping HTML characters. Keep each display line short enough for the narrow layout. Use a single shared label when breaking an equality across rows.
+
+The optional publishing tool uses KaTeX 0.16.22 at build time. From the repository root, with Node and npm available, use a temporary dependency directory.
+
+~~~sh
+math_build=$(mktemp -d)
+npm install --prefix "$math_build" --ignore-scripts --no-audit --no-fund katex@0.16.22
+NODE_PATH="$math_build/node_modules" node tools/atlas_math.cjs --write
+NODE_PATH="$math_build/node_modules" node tools/atlas_math.cjs
+NODE_PATH="$math_build/node_modules" node tools/atlas_math.cjs --tex > "$math_build/equations.tex"
+tectonic "$math_build/equations.tex"
+~~~
+
+The last command checks TeX syntax on a temporary compilation sheet. Inspect both mathematical meaning and rendered layout separately. Check the original article or run before changing a derivative, sign, symbol, operator, domain or unit. Preserve the chapter and step anchors used by search.
