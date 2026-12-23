@@ -4,7 +4,7 @@
 
 [Chapter 30](../../atlas/sto.html#R199-F01) · [R199 run](../../experiments/R199/RUN-001.md) · [E-156](../../FINDINGS/EVIDENCE.md) · [Reader summary](../../FINDINGS/session-19.md)
 
-The question is whether one calibration can fit three observed count rows across a finite set of independently realizable windows. A variable calibration per window is a separate comparison. The presupposed clock laws do not follow from a mass formula alone.
+The question is whether one calibration can fit three observed count rows across a finite set of independently realizable windows. An independently varying mixed-channel gain is a separate comparison. The presupposed clock laws do not follow from a mass formula alone.
 
 ## Reading guide
 

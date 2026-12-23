@@ -1,6 +1,8 @@
 # Chapter 30 · A 45-minute plan for R199
 
-[Start from the frozen plan](../experiments/R199/PLAN.md) · [Atlas part VI](../atlas/sto.html#part-inference) · [Previous session](../FINDINGS/session-18.md)
+[Outcome · Session 19](../FINDINGS/session-19.md) · [Next schedule](STO-R200-45-MIN.md)
+
+[Frozen plan](../experiments/R199/PLAN.md) · [Atlas part VI](../atlas/sto.html#part-inference) · [Previous session](../FINDINGS/session-18.md)
 
 **Decision to reach.** Can a single pair of stable positive calibration factors explain all three clock rows across independent windows within a common log-error budget? If the best bound forces one coefficient to zero, decide whether any physical fit attains it.
 
@@ -46,4 +48,4 @@ For a reviewed chapter, add R199/F01–F05 to **Part VI · Clock models and infe
 git diff --check
 ~~~
 
-The R199 check is to be created during execution. No new measurement, simulation or theory comparison is scheduled.
+The [exact check](../experiments/R199/check.py) was created during execution. The [completed run](../experiments/R199/RUN-001.md) uses constructed counts and records the calibration comparisons.
