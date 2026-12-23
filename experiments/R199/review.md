@@ -29,3 +29,7 @@ Known unit weights need q ≥ 5/3, attained by scaling both second-window pure c
 ## Replay
 
 From the repository root, `.venv/bin/python -B experiments/R199/check.py` exited 0 with `R199 F01–F05: count boxes, strict and attained thresholds, triple and union PASS`. These are exact checks of selected controls. The general claims rely on the arguments above. No unresolved mathematical issue found.
+
+## F02 follow-up · Corner correction
+
+The earlier control admits (1,5,6) at the upper end of [5,6]. My initial review checked the diagonal witness and missed the script comment overstating its necessity. The revised run, exact test and P101 page 2 agree. Under the forced unit weights the four pure corner sums 2, 4, 6, 8 all miss [5,11/2], while λ = 1/2 still yields (2,3,5). The edge choice (1,4,5) also fits. This excludes a test restricted to pure corners and leaves the interval proof unchanged. The revised `.venv/bin/python -B experiments/R199/check.py` passed again.

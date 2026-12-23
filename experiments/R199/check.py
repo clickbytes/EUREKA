@@ -87,12 +87,23 @@ for t in (0, 1):
     require(solve(endpoint) is None)
 
 # Nonuniform boxes force s>=2 and both 2 alpha+beta, alpha+2 beta <=3.
-# The last window requires interpolation strictly inside the pure intervals.
+# The diagonal reconstruction interpolates inside the last pair of pure intervals.
 boxes = [((1, 2), (1, 2), (4, 5)), ((2, 3), (1, 3), (1, 3)),
          ((1, 3), (2, 3), (1, 3)), ((1, 3), (1, 5), (5, 6))]
 require(interval(boxes) == (sp.S.Half, sp.S.Half))
 require(solve(boxes) == (1, 1))
 require(replay(boxes, 1, 1) == [(2, 2, 4), (2, 1, 3), (1, 2, 3), (2, 3, 5)])
+
+# Original C=[5,6] also admits the corner (1,5,6). Narrowing C removes
+# every pure corner while preserving the original diagonal witness.
+require(1+5 == boxes[-1][2][1])
+narrow = boxes[:-1]+[((1, 3), (1, 5), (5, sp.Rational(11, 2)))]
+require(solve(narrow) == (1, 1))
+require(replay(narrow, 1, 1)[-1] == (2, 3, 5))
+(xlow, xhigh), (ylow, yhigh), (clow, chigh) = narrow[-1]
+for x in (xlow, xhigh):
+    for y in (ylow, yhigh):
+        require(not clow <= x+y <= chigh)
 
 # F04. Equal ranks, opposite verdicts. The positive control has a nonzero
 # pure-row rectangle determinant, so free rank-one factors would fail.
