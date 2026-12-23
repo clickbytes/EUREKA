@@ -43,3 +43,5 @@ Early HTML mentioned two clocks before defining the third count, and an example 
 ## Integrating P099
 
 The [PDF build](render.txt) used Tectonic and Poppler with the existing EUREKA paper style. All seven rendered pages were inspected. The first [registry check](registry-failure.txt) failed because R190 was still registered as a study without a paper. Register it in the paper check map and analytical set instead. The [next replay](stale-atlas.txt) found a real ordering problem. With a changed registry B05 validates the graph before the old write step could update it. Move the explicit write after registry and check coverage validation, before B05. Keep the final consistency check and all B05 assertions. The [regeneration](regenerate.txt) passed and added only the thirteen P099 edges and its registry section. The ordinary analytical replay runs without writing.
+
+[Post-regeneration replay](paper-check.txt) at df201e4 passed without a write flag. The command `.venv/bin/python tools/research.py graph P099/F05` returns the three premises A01, A02 and A04 through the calibrated-count and attainable-range branches. The F01 alternative A03 does not enter F05.
