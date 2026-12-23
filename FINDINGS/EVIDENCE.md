@@ -170,3 +170,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-127 · [R170](../experiments/R170/RUN-001.md). Conditional clock and mass sensitivities, finite counterexample and rank loss.
 - E-128 · [R171](../experiments/R171/RUN-001.md). Three clocks, local recovery and a reciprocal pair of indistinguishable states.
 - E-129 · [R172](../experiments/R172/RUN-001.md). Exact separation of reciprocal states with bounded calibration, common gain and drift.
+- E-130 · [R173](../experiments/R173/RUN-001.md). Exact joint compatibility and a counterexample to separate ratio error bars.

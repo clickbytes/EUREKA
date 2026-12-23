@@ -37,7 +37,7 @@ nav details>a{width:85%;margin:auto}nav .step{margin:0 auto 6px}
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a></div>
 </div></header>
 <main>
 <nav aria-label="Derivation map">
@@ -65,6 +65,13 @@ nav details>a{width:85%;margin:auto}nav .step{margin:0 auto 6px}
 <a class="step" href="#R172-F03">03 · Reference event</a>
 <a class="step" href="#R172-F04">04 · Two events</a>
 <a class="step" href="#R172-F05">05 · Drift</a>
+</details>
+<details open><summary>04 · Shared reference</summary>
+<a class="step" href="#R173-F01">01 · Raw errors</a>
+<a class="step" href="#R173-F02">02 · One record</a>
+<a class="step" href="#R173-F03">03 · Two models</a>
+<a class="step" href="#R173-F04">04 · False overlap</a>
+<a class="step" href="#R173-F05">05 · Best contrast</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -229,6 +236,47 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><b>Next question</b><br>What changes if the first three readings also have bounded errors and share the same reference?</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R172/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-129</a></p>
 </section>
+<section id="R173-F01">
+<b>Chapter 04 &nbsp; / &nbsp; R173 · F01 · Raw channels</b>
+<h2>One reference, one error</h2>
+<p>In <a href="#R172-F03">chapter 03</a> a difference removed a common gain. Here the denominator of several ratios is itself an uncertain reading. Can every individually permissible ratio occur in a single record?</p>
+<p>Take n ≥ 2 co-located transitions at one event, with fixed environment and preparation. The model gives a known positive dimensionless pattern Fᵢ. Only ratios of readings Zᵢ in Hz are observed. Let Ω &gt; 0 in Hz absorb the common scale and gain.</p>
+<div class="eq">Zᵢ = Ω Fᵢ exp(eᵢ) &nbsp; · &nbsp; |eᵢ| ≤ bᵢ<br>dᵢ = ln[(Zᵢ/Z<sub>C</sub>)/(Fᵢ/F<sub>C</sub>)] = eᵢ − e<sub>C</sub></div>
+<p>All combinations within the finite nonnegative bounds are allowed. Include d<sub>C</sub> = 0. Changing reference to j subtracts dⱼ from every dᵢ, leaving every pairwise difference unchanged.</p>
+</section>
+<section id="R173-F02">
+<b>R173 · F02 &nbsp; / &nbsp; Exact feasibility</b>
+<h2>Test a single record</h2>
+<p>Let t be the actual error of C. Since eᵢ = dᵢ + t, each channel confines the same t to a closed interval. Their intersection is</p>
+<div class="eq">maxᵢ(−bᵢ − dᵢ) ≤ t ≤ minᵢ(bᵢ − dᵢ)</div>
+<p>Compare every lower endpoint to every upper endpoint and swap the indices. The entire test reduces to</p>
+<div class="eq">|dᵢ − dⱼ| ≤ bᵢ + bⱼ &nbsp; for every i,j</div>
+<p>Any t in the intersection reconstructs all errors. If one channel has bᵢ = 0, it fixes t = −dᵢ. Two noiseless channels must impose the same value. Rescaling F by one positive constant never changes the test.</p>
+</section>
+<section id="R173-F03">
+<b>R173 · F03 &nbsp; / &nbsp; Uniform separation</b>
+<h2>Can two models share any record?</h2>
+<p>Let ℓᵢ = ln(Gᵢ/Fᵢ) compare two positive candidate patterns with identical error budgets. Equality of their recorded ratios requires ℓᵢ plus a common shift to equal the difference of two admissible errors. Each difference ranges over [−2bᵢ,2bᵢ]. Apply F02 with doubled bounds.</p>
+<div class="eq">Overlap ⇔ |ℓᵢ − ℓⱼ| ≤ 2(bᵢ + bⱼ) for all i,j</div>
+<p>To construct a shared record, choose t with |ℓᵢ + t| ≤ 2bᵢ. Assign the F errors (ℓᵢ+t)/2 and the G errors their negatives. The two resulting arrays differ by a single factor exp(t), so their ratios match. Equality in one constraint is compatible if the others hold. A single strict violation separates the models uniformly.</p>
+</section>
+<section id="R173-F04">
+<b>R173 · F04 &nbsp; / &nbsp; Rejected shortcut</b>
+<h2>Why individual error bars can mislead</h2>
+<p>Set b<sub>A</sub> = b<sub>B</sub> = b<sub>C</sub> = 1. Both log residuals relative to C can separately range from −2 to 2. Compare two corners.</p>
+<div class="eq">(2, 2) → e = (1, 1, −1)<br>(2, −2) → |d<sub>A</sub> − d<sub>B</sub>| = 4 &gt; 2</div>
+<p>The second corner would require e<sub>C</sub> to be both −1 and +1. It is impossible. Likewise, candidate log-ratio centers (0,0) and (3,−3) have overlapping marginal boxes, yet the A–B displacement 6 exceeds the joint overlap threshold 4.</p>
+<p>For two channels there is only one ratio. With a noiseless reference there is no moving denominator. Marginal tests suffice in either case. Otherwise, opposite marginal extremes on two numerator channels exceed their pairwise bound by 2b<sub>C</sub>.</p>
+</section>
+<section id="R173-F05">
+<b>R173 · F05 &nbsp; / &nbsp; Back to four clocks</b>
+<h2>Which channel should we compare?</h2>
+<p>Test the fixed candidates y = Y and 1/Y with Y &gt; 1, the same known x, and F = (x, y + 1/y, 1, y<sup>k</sup>). The first three entries do not change between candidates. Only the fourth contributes a log difference of magnitude 2|k| ln Y. F03 gives the exact separation criterion</p>
+<div class="eq">|k| ln Y &gt; b<sub>D</sub> + min(b<sub>A</sub>, b<sub>B</sub>, b<sub>C</sub>)</div>
+<p>One may reconstruct the best contrast even when a different clock supplied the original denominator. A noiseless comparison channel removes only its own budget. At k = 0 no separation is possible. Clocks restricted to the STO proportional-rate law depend on x alone and lack this y response.</p>
+<div class="note"><b>Scope</b><br>These are two specified candidate states. When the magnitudes themselves must be inferred from uncertain readings, the test must cover a family of candidate pairs.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R173/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-130</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records · R170 / E-127 · R171 / E-128</small>
@@ -236,6 +284,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R170">Plan and exact checks</a> · Run <code>.venv/bin/python experiments/R170/check.py</code> in EUREKA. The checks cover selected identities. Physical validity and novelty remain open.</p>
 <p>Chapter 02 extends the gap laws by one hypothetical parameter. <a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R171">R171 source and hand controls</a> · <code>.venv/bin/python experiments/R171/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R172">Chapter 03 · Fourth clock · R172</a> · <code>.venv/bin/python experiments/R172/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R173">Chapter 04 · Shared reference · R173</a> · <code>.venv/bin/python experiments/R173/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
