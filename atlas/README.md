@@ -1138,6 +1138,18 @@ graph TD
     P103_F05 --> P104_F04
     P104_F04 --> P104_F05
     P104_F02 --> P104_F05
+    P105_A01 --> P105_F01
+    P105_A02 --> P105_F01
+    P104_F01 --> P105_F01
+    P105_F01 --> P105_F02
+    P104_F02 --> P105_F02
+    P105_F02 --> P105_F03
+    P105_F02 --> P105_F04
+    P105_A03 --> P105_F04
+    P102_F03 --> P105_F04
+    P105_A01 --> P105_F05
+    P105_A04 --> P105_F05
+    P105_F01 --> P105_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2475,3 +2487,18 @@ graph TD
 | F03 | Piecewise quadratic boundary | CONDITIONAL | K=exp(4ε), P=K max(max x,v*(x,h/K)). Fit iff P>u and reciprocal P>1/u, or K≥max(x,h,u)/min(x,h,u). Vertex contact SK²+[(1−p)h+(k−1)u]K−uhT=0. | p terms xᵢ≥h/K sum to S. The other k terms have reciprocal sum T. Check branch and strictness. | R213 |
 | F04 | Hidden common action | CONDITIONAL | 0<r<1, Σwᵢ=1+(n−1)r, wᵢ>r, zᵢ>c>0, lᵢwᵢ≤zᵢ≤Hᵢwᵢ, u=Σzᵢ−(n−1)c. | Normalize union A to one after gain correction. w,z are local A,B and r,c common A,B. At (1,4,4), u=6 the range is (2/5,7/8). | R213 |
 | F05 | Measured common action | CONDITIONAL | Add rd≤c≤re. If all xᵢ=x≠h then r=(u−x)/[(n−1)(x−h)] when feasible. | At (1,4,4), u=6 and h=1 the sharp range is (2/3,5/6). A unique action fraction need not identify time. | R213 |
+
+## [P105](../papers/P105/paper.pdf) · revision 1
+
+- **A01** Three gated windows and their union. All three singleton pieces and either all three pair-only pieces (k=2) or one triple (k=3). Each has positive finite proper duration and two positive actions.
+- **A02** P103 responses in J with stable positive coefficients in Hz/J. Unwrapped counts, free positive gains after integration, a shared positive calibration C=αA+βB. No measured intersection.
+- **A03** Independent closed positive count boxes at fixed calibration. For the scalar threshold all nominal columns lie on the line and have the same log half-width ε.
+- **A04** Freely placed gates on one proper-time line. Endpoints carry zero action.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Shares by channel | CONDITIONAL | s=Σwᵢ. Pair iff 0<wᵢ<1 and 1<s<2. Common iff wᵢ>(s−1)/2>0. | wᵢ is each corrected local count divided by union count in the same channel. Apply separately to A and B. | R214 |
+| F02 | Sharp mask bounds | CONDITIONAL | 1/Mₖ(1/x)<u<Mₖ(x), where Mₖ sums the k largest entries. | xᵢ and u are B/A in each window and the union. Re-sort reciprocals. All limits are strict. | R214 |
+| F03 | One-way separation | CONDITIONAL | x=(1,1,1) gives pair range (1/2,2) and common range (1/3,3). | At u=5/2 the pair arm fails. At u=1 both arms admit the same raw triples with different gains. | R214 |
+| F04 | Box decision and tolerance | CONDITIONAL | lᵤ<Mₖ(H) and Hᵤ>1/Mₖ(1/l). Nominal line fit iff exp(4ε)>max(u/Mₖ(x),1/(u Mₖ(1/x))). | Require nonempty projected intervals [l,H]. For F03 at u=5/2 the pair arm requires ε>ln(5/4)/4. | R214 |
+| F05 | Minimum gate complexity | CONDITIONAL | Minimum sum of connected components across the three windows equals four in either arm. | One interrupted recording suffices. Three unbroken intervals realize neither arm. No inference of elapsed time. | R214 |

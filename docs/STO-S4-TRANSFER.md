@@ -8,7 +8,7 @@
 
 > At constant positive Λ, compare a window with v/Λ fixed at 1 to an equally long window with equal dwell times at 1/2 and 3/2. Both give the same integrated ratio. Even clocks of different compositions can produce proportional count columns while the local ratio varies inside one window. A rank-one count table alone cannot establish pointwise constancy.
 
-This caveat could accompany S4 now as a **linked example under added assumptions**. Keep the S4 rate statement intact. The direct source is [R197](../experiments/R197/RUN-001.md), with an [independent hand review](../experiments/R197/review.md). Its register entry E-154 still says NEEDS_REVIEW in the [scoped index](../FINDINGS/REVIEW.md). A native proposition requires a separate review.
+This caveat could accompany S4 now as a **linked example under added assumptions**. Keep the S4 rate statement intact. The direct source is [R197](../experiments/R197/RUN-001.md), with an [independent hand review](../experiments/R197/review.md). The [R215 review](../experiments/R215/RUN-001.md) now supports a scoped CONDITIONAL classification of E-154 in the [index](../FINDINGS/REVIEW.md). A native proposition requires a separate review.
 
 ## Formula to reconstruct before adoption
 
@@ -39,8 +39,8 @@ With a known nonproportional row pair, unit cross ratio means equality of the tw
 
 STO already discusses calibration in [MG10](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/material-time/clock-volume-tomography-readout.md) and [MG2-08](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/material-time/mg-next/MG2-08/READOUT.md). MG10 studies the Jacobian of a specified tomography design. S4 concerns a rate matrix. Comparing their numerical ranks directly would mix different observables and parameter spaces. This review covers the cited scope and makes no priority claim.
 
-## Proposed handoff after review
+## Proposed handoff after the EUREKA review
 
-1. Replay EUREKA with `.venv/bin/python experiments/R197/check.py` and compare the nonunit, equal-mean, incompatible-row and nonlinear controls against the [source assumptions](../experiments/R197/sources.md).
+1. The [standalone candidate](../experiments/R215/s4_windows.py) and [independent review](../experiments/R215/review.md) have passed in EUREKA. Replay EUREKA with `.venv/bin/python experiments/R197/check.py` and compare the nonunit, equal-mean, incompatible-row and nonlinear controls against the [source assumptions](../experiments/R197/sources.md).
 2. In a separate STO session, reconstruct the determinant from the integral definitions. Include the equal-mean control and a cell-specific gain that breaks the implication. A candidate check could follow the existing [scale.ALL test registration](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/tests/test_proofs.py#L24-L26). Keep the tests independent of EUREKA code.
 3. If the author accepts the scope, link the note beside S4 and record the source revision, assumptions, tests and remaining limitations in STO's native findings register. No change to O6, clock bounds or the experimental status follows from the count identity.

@@ -14,7 +14,7 @@ SHELVES = {
     "Radiation and cavities": [49, 50, 51, 52, 86, 87, 97],
     "Photon transport": [53, 54, 55, 56, 57, 58, 59, 60, 62, 63, 64, 65, 73, 98],
     "Thermometry": [99, 100],
-    "Clock models and inference": [67, 83, 92, 93, 96, 101, 102, 103, 104],
+    "Clock models and inference": [67, 83, 92, 93, 96, 101, 102, 103, 104, 105],
     "Gravity and compact stars": [23, 24, 25, 26, 27, 28, 29, 31, 32, 68],
     "Fields and sources": [35, 36, 37, 38, 39, 40, 41, 42, 88, 95],
     "Matter and equations of state": [46, 47, 48],
@@ -85,7 +85,7 @@ def panel(html):
 <p>Steps follow the chapter subject. A review covers the specific claim in the <a href="{BASE}FINDINGS/REVIEW.md">review index</a>. A dash means no dedicated chapter. This inventory measures EUREKA’s documentation. <a href="{BASE}docs/STO-COVERAGE.md">Counting rules and research plan</a></p>
 <h3>Five directions for new derivations</h3>
 <ol>
-<li>Shared events · Can pairwise overlaps be distinguished from one common part? Start at <a href="#R213-F02">R213/F02</a>.</li>
+<li>Shared events · How accurately must the gains be known to select the pair pattern? Start at <a href="#R214-F03">R214/F03</a>.</li>
 <li>Photon transfer · Can two speeds separate phase models under correlated errors? See R168, R169 and <a href="#R188-F05">R188/F05</a>.</li>
 <li>Clock spectroscopy · Can a third beat separate two candidate states? See R169 and <a href="#R171-F05">R171/F05</a>.</li>
 <li>Gravity · Can two field readings separate source strength from interaction range? See P039 and P040.</li>
