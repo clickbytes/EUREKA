@@ -164,7 +164,7 @@ nav .domain:last-of-type{margin-bottom:20px}
 #tex-mode{text-transform:none;letter-spacing:0}
 #tex-mode[aria-pressed=true]{color:white;background:#11685d}
 @media screen and (max-width:600px){.eq{padding:8px}.eq math{font-size:16px}}
-@media print{.eq math{font-size:13pt}.eq{overflow:visible}}
+@media print{#root-choices,#share-choices{display:block}#root-choices button[aria-pressed=true],#share-choices button[aria-pressed=true]{display:inline-block;background:white;color:black;border:0;padding:0}#root-choices button[aria-pressed=true]::before,#share-choices button[aria-pressed=true]::before{content:"Selected · "}.root-row,.root-row span,.share-track,#share-band,#share-band:before,#share-band:after{-webkit-print-color-adjust:exact;print-color-adjust:exact}.eq math{font-size:13pt}.eq{overflow:visible}}
 #share-choices button{letter-spacing:normal;text-transform:none;padding-inline:5px}
 .share-axis{margin:28px 14px 18px;font:14px/1.5 system-ui}
 .share-track{height:12px;background:#dce7df;border-radius:8px;position:relative}
@@ -172,30 +172,37 @@ nav .domain:last-of-type{margin-bottom:20px}
 #share-band:before,#share-band:after{content:"";position:absolute;top:-2px;border-radius:50%;width:10px;height:10px;border:3px solid #11685d;background:#fffefa}
 #share-band:before{left:-8px}#share-band:after{right:-8px}
 .share-labels{display:flex;justify-content:space-between;margin:9px -13px}
+#root-choices button{letter-spacing:normal;text-transform:none;padding-inline:5px}
+.root-bars{position:relative;margin:32px 0 12px}
+.root-row{height:18px;background:#edf1eb;border-radius:4px;margin:9px 0}
+.root-row span{display:block;height:100%;border-radius:4px;background:#55888c}
+#root-quadratic{background:#09695e}
+.root-target{position:absolute;left:85.7142857%;top:-23px;bottom:-4px;border-left:2px solid #94491c;padding-left:4px;font-size:14px;color:#94491c}
+#root-values{font-variant-numeric:tabular-nums}
 </style>
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>6 parts · 32 chapters · 160 derivation steps · Conditional models and counterexamples</p>
+<p>6 parts · 33 chapters · 165 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#part-clocks"><small>Part 01 · 01–05</small>Clock metrology</a>
 <a href="#part-motion"><small>Part 02 · 06–10</small>Relativistic mechanics</a>
 <a href="#part-cavities"><small>Part 03 · 11–16</small>Radiation and cavities</a>
 <a href="#part-transfer"><small>Part 04 · 17–19</small>Photon transport</a>
 <a href="#part-temperature"><small>Part 05 · 20–25</small>Thermometry</a>
-<a href="#part-inference"><small>Part 06 · 26–32</small>Clock models and inference</a>
+<a href="#part-inference"><small>Part 06 · 26–33</small>Clock models and inference</a>
 </div>
 <!-- coverage:start -->
 <details id="coverage">
-<summary>Coverage · 436 registered formulas · 6/32 chapters with a scoped review</summary>
-<p>Each of the 85 papers has one primary subject. 28/436 formula records cite a check run that also appears as an atlas chapter. Earlier chapters R170–R189 have standalone derivations, so a zero link count can coexist with published steps. Expand a subject for registries and pending reviews.</p>
+<summary>Coverage · 441 registered formulas · 7/33 chapters with a scoped review</summary>
+<p>Each of the 86 papers has one primary subject. 33/441 formula records cite a check run that also appears as an atlas chapter. Earlier chapters R170–R189 have standalone derivations, so a zero link count can coexist with published steps. Expand a subject for registries and pending reviews.</p>
 <div class="coverage-head"><span>Subject</span><span>Run links</span><span>Steps</span><span>Review</span></div>
 <details><summary><span>Clock metrology</span><span>0/45</span><span>25</span><span>0/5</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P017/registry.json">P017</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P033/registry.json">P033</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P043/registry.json">P043</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P045/registry.json">P045</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P061/registry.json">P061</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P071/registry.json">P071</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P082/registry.json">P082</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P090/registry.json">P090</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P094/registry.json">P094</a></p><p>Pending chapter review · R170, R171, R172, R173, R174</p></details>
 <details><summary><span>Relativistic mechanics</span><span>0/91</span><span>25</span><span>0/5</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P001/registry.json">P001</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P018/registry.json">P018</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P019/registry.json">P019</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P020/registry.json">P020</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P021/registry.json">P021</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P022/registry.json">P022</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P034/registry.json">P034</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P044/registry.json">P044</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P066/registry.json">P066</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P070/registry.json">P070</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P072/registry.json">P072</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P074/registry.json">P074</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P075/registry.json">P075</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P080/registry.json">P080</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P081/registry.json">P081</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P084/registry.json">P084</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P085/registry.json">P085</a></p><p>Pending chapter review · R175, R176, R177, R178, R179</p></details>
 <details><summary><span>Radiation and cavities</span><span>0/36</span><span>30</span><span>1/6</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P049/registry.json">P049</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P050/registry.json">P050</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P051/registry.json">P051</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P052/registry.json">P052</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P086/registry.json">P086</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P087/registry.json">P087</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P097/registry.json">P097</a></p><p>Pending chapter review · R180, R181, R182, R183, R184</p></details>
 <details><summary><span>Photon transport</span><span>0/73</span><span>15</span><span>0/3</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P053/registry.json">P053</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P054/registry.json">P054</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P055/registry.json">P055</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P056/registry.json">P056</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P057/registry.json">P057</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P058/registry.json">P058</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P059/registry.json">P059</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P060/registry.json">P060</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P062/registry.json">P062</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P063/registry.json">P063</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P064/registry.json">P064</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P065/registry.json">P065</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P073/registry.json">P073</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P098/registry.json">P098</a></p><p>Pending chapter review · R186, R187, R188</p></details>
 <details><summary><span>Thermometry</span><span>13/13</span><span>30</span><span>0/6</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P099/registry.json">P099</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P100/registry.json">P100</a></p><p>Pending chapter review · R189, R190, R191, R192, R193, R194</p></details>
-<details><summary><span>Clock models and inference</span><span>15/40</span><span>35</span><span>5/7</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P067/registry.json">P067</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P083/registry.json">P083</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P092/registry.json">P092</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P093/registry.json">P093</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P096/registry.json">P096</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P101/registry.json">P101</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P102/registry.json">P102</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P103/registry.json">P103</a></p><p>Pending chapter review · R197, R198</p></details>
+<details><summary><span>Clock models and inference</span><span>20/45</span><span>40</span><span>6/8</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P067/registry.json">P067</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P083/registry.json">P083</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P092/registry.json">P092</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P093/registry.json">P093</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P096/registry.json">P096</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P101/registry.json">P101</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P102/registry.json">P102</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P103/registry.json">P103</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P104/registry.json">P104</a></p><p>Pending chapter review · R197, R198</p></details>
 <details><summary><span>Gravity and compact stars</span><span>0/50</span><span>0</span><span>—</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P023/registry.json">P023</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P024/registry.json">P024</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P025/registry.json">P025</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P026/registry.json">P026</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P027/registry.json">P027</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P028/registry.json">P028</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P029/registry.json">P029</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P031/registry.json">P031</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P032/registry.json">P032</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P068/registry.json">P068</a></p><p>Pending chapter review · —</p></details>
 <details><summary><span>Fields and sources</span><span>0/50</span><span>0</span><span>—</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P035/registry.json">P035</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P036/registry.json">P036</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P037/registry.json">P037</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P038/registry.json">P038</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P039/registry.json">P039</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P040/registry.json">P040</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P041/registry.json">P041</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P042/registry.json">P042</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P088/registry.json">P088</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P095/registry.json">P095</a></p><p>Pending chapter review · —</p></details>
 <details><summary><span>Matter and equations of state</span><span>0/15</span><span>0</span><span>—</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P046/registry.json">P046</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P047/registry.json">P047</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P048/registry.json">P048</a></p><p>Pending chapter review · —</p></details>
@@ -203,9 +210,9 @@ nav .domain:last-of-type{margin-bottom:20px}
 <p>Steps follow the chapter subject. A review covers the specific claim in the <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/REVIEW.md">review index</a>. A dash means no dedicated chapter. This inventory measures EUREKA’s documentation. <a href="https://github.com/clickbytes/EUREKA/blob/main/docs/STO-COVERAGE.md">Counting rules and research plan</a></p>
 <h3>Five directions for new derivations</h3>
 <ol>
-<li>Shared events · Can overlapping windows use one calibration? Start at <a href="#R200-F04">R200/F04</a>.</li>
-<li>Photon transfer · Can two speeds separate phase models under correlated errors? Start at <a href="#R188-F05">R188/F05</a>.</li>
-<li>Clock spectroscopy · Can a third beat separate two candidate states? Start at <a href="#R171-F05">R171/F05</a>.</li>
+<li>Shared events · Can pairwise overlaps be distinguished from one common part? Start at <a href="#R213-F02">R213/F02</a>.</li>
+<li>Photon transfer · Can two speeds separate phase models under correlated errors? See R168, R169 and <a href="#R188-F05">R188/F05</a>.</li>
+<li>Clock spectroscopy · Can a third beat separate two candidate states? See R169 and <a href="#R171-F05">R171/F05</a>.</li>
 <li>Gravity · Can two field readings separate source strength from interaction range? See P039 and P040.</li>
 <li>Thermodynamics · How much can a causal material law constrain hidden energy exchange? See P097 and <a href="#R189-F01">R189/F01</a>.</li>
 </ol>
@@ -415,7 +422,7 @@ nav .domain:last-of-type{margin-bottom:20px}
 <a class="step" href="#R194-F05">05 · Lost sign</a>
 </details>
 </details>
-<details class="domain" name="domains"><summary><small>Part 06 · 26–32</small>Clock models and inference</summary>
+<details class="domain" name="domains"><summary><small>Part 06 · 26–33</small>Clock models and inference</summary>
 <details name="chapters"><summary>26 · Fixed-energy clocks</summary>
 <a class="step" href="#R195-F01">01 · Change of measure</a>
 <a class="step" href="#R195-F02">02 · Allowed moments</a>
@@ -464,6 +471,13 @@ nav .domain:last-of-type{margin-bottom:20px}
 <a class="step" href="#R212-F03">03 · Ratio intervals</a>
 <a class="step" href="#R212-F04">04 · Exact tolerance</a>
 <a class="step" href="#R212-F05">05 · Shared fraction</a>
+</details>
+<details name="chapters"><summary>33 · One common intersection</summary>
+<a class="step" href="#R213-F01">01 · Count shared events</a>
+<a class="step" href="#R213-F02">02 · Limiting vertex</a>
+<a class="step" href="#R213-F03">03 · Quadratic threshold</a>
+<a class="step" href="#R213-F04">04 · Hidden fraction</a>
+<a class="step" href="#R213-F05">05 · Measured fraction</a>
 </details>
 </details>
 <a href="#sources">Sources &amp; checks</a>
@@ -2455,7 +2469,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-151</a></p>
 </section>
 <div class="part" id="part-inference" role="region" aria-labelledby="heading-inference">
-<b>Part 06 &nbsp; / &nbsp; Chapters 26–32</b>
+<b>Part 06 &nbsp; / &nbsp; Chapters 26–33</b>
 <h2 id="heading-inference">Clock models and inference</h2>
 <p>Which durations and scale ratios can we recover when calibration is incomplete or changes during a measurement?</p>
 <div><a href="#R195-F01"><b>26</b> Fixed-energy clocks</a>
@@ -2465,6 +2479,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <a href="#R199-F01"><b>30</b> One calibration</a>
 <a href="#R200-F01"><b>31</b> Two windows and their union</a>
 <a href="#R212-F01"><b>32</b> Overlapping windows</a>
+<a href="#R213-F01"><b>33</b> One common intersection</a>
 </div>
 </div>
 <section id="R195-F01">
@@ -3056,11 +3071,111 @@ The extra comparison must supply a separation larger than the admissible variati
 <div class="note"><b>Gain check</b><br>Known equal gains force the signed addition on the counts themselves. With free gains a valid action history can still violate that raw sum. The predicted fraction concerns a stipulated clock model.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P103/paper.pdf">P103 · Full derivation</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R212/RUN-001.md">Evidence E-168 and exact controls</a></p>
 </section>
+<section id="R213-F01">
+<b>R213 · F01 · One common part</b>
+<h2>How many copies of the shared events must be removed?</h2>
+<p>Take n ≥ 2 windows. Each contains the same positive common piece I and a separate positive piece Eᵢ. All those pieces are pairwise disjoint. Keep the <a href="#R212-F01">three response laws</a>. Let U be the union and X the count column after dividing by its own positive gain.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>W</mi><mi>i</mi></msub><mo>=</mo><msub><mi>E</mi><mi>i</mi></msub><mo>∪</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">W_i=E_i\cup I</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mi>U</mi></msub><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mo stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><msub><mi>X</mi><mi>I</mi></msub></mrow><annotation encoding="application/x-tex">X_U=\sum_{i=1}^{n}X_i-(n-1)X_I</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mi>i</mi></msub><mo>&gt;</mo><msub><mi>X</mi><mi>I</mi></msub></mrow><annotation encoding="application/x-tex">X_i&gt;X_I</annotation></semantics></math>
+</div>
+<p>The sum contains n copies of the common piece. Subtract n − 1 copies to leave one. The two pure differences must be strictly positive. Recover actions by dividing by stable species factors. Any chosen positive piece durations allow constant energy witnesses.</p>
+<p>The structure matters. If only two of three windows share an additional event, it receives the wrong weight in this sum. That geometry needs a different decomposition.</p>
+</section>
+<section id="R213-F02">
+<b>R213 · F02 · The limiting vertex</b>
+<h2>Where does the two-window shortcut break?</h2>
+<p>Write xᵢ, u and h for the B/A ratios of each window, the union and the intersection. Check a single positive calibration line as in chapter 32. Normalize the corrected A reading of I to one. The minimum limiting A weight is mᵢ. Add a positive excess tᵢ for every window.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>m</mi><mi>i</mi></msub><mo>=</mo><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>1</mn><mo separator="true">,</mo><mi>h</mi><mi mathvariant="normal">/</mi><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">m_i=\max(1,h/x_i)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>D</mi><mo>=</mo><mn>1</mn><mo>+</mo><munder><mo>∑</mo><mi>i</mi></munder><mo stretchy="false">(</mo><msub><mi>m</mi><mi>i</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">D=1+\sum_i(m_i-1)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>v</mi><mo>=</mo><mfrac><mrow><mi>h</mi><mo>+</mo><munder><mo>∑</mo><mi>i</mi></munder><mo stretchy="false">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mi>h</mi><msub><mo stretchy="false">)</mo><mo>+</mo></msub></mrow><mi>D</mi></mfrac></mrow><annotation encoding="application/x-tex">v=\frac{h+\sum_i(x_i-h)_+}{D}</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo>=</mo><mfrac><mrow><mi>D</mi><mi>v</mi><mo>+</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>t</mi><mi>i</mi></msub><msub><mi>x</mi><mi>i</mi></msub></mrow><mrow><mi>D</mi><mo>+</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>t</mi><mi>i</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">u=\frac{Dv+\sum_i t_ix_i}{D+\sum_i t_i}</annotation></semantics></math>
+</div>
+<p>Here the positive part is <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>z</mi><msub><mo stretchy="false">)</mo><mo>+</mo></msub><mo>=</mo><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>z</mi><mo separator="true">,</mo><mn>0</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(z)_+=\max(z,0)</annotation></semantics></math>. Every positive mixture rescales to the required weight D. The attainable u fill the open hull of v and the xᵢ, with a singleton only at full coincidence.</p>
+<p>Take x = (1, 4, 4), h = 2. A plain subtraction gives 5. The first window actually needs a limiting weight of 2 because its B contribution must cover the shared B. The true vertex is 3, so the union can approach 4 but cannot reach it.</p>
+<details><summary>How to check ratio intervals</summary>
+<p>The vertex grows with each xᵢ. It decreases with h. Exchanging the pure channels replaces every ratio, including v, by its reciprocal. Use the high constituent endpoints with the low h for the upper limit and the opposite corner for the lower limit. Include the constituent extremes. A union interval must intersect the open range or permit a full tie. Continuity supplies every interior point.</p></details>
+</section>
+<section id="R213-F03">
+<b>R213 · F03 · Algebraic contact</b>
+<h2>Why can a quadratic suffice for any number of windows?</h2>
+<p>Assume a positive calibration line fits the nominal data. Write aᵢ, u, h for nominal ratios. For log half-width ε the common scale is <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><msup><mi>e</mi><mrow><mn>4</mn><mi>ε</mi></mrow></msup></mrow><annotation encoding="application/x-tex">K=e^{4\varepsilon}</annotation></semantics></math>. The upper test compares u with the greater of two quantities.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>K</mi><munder><mrow><mi>max</mi><mo>⁡</mo></mrow><mi>i</mi></munder><msub><mi>a</mi><mi>i</mi></msub><mo separator="true">,</mo><mspace width="2em"/><mi>K</mi><mi>v</mi><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>h</mi><mi mathvariant="normal">/</mi><mi>K</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">K\max_i a_i,\qquad K v(a,h/K)</annotation></semantics></math>
+</div>
+<p>Sort the aᵢ. The formula changes only at K = h/aᵢ. Let k be the number below h/K and p = n − k. Let S sum the p larger values and T sum the reciprocals of the k smaller ones. Clearing the positive denominator gives the vertex contact equation.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>S</mi><msup><mi>K</mi><mn>2</mn></msup><mo>+</mo><mi>B</mi><mi>K</mi><mo>−</mo><mi>u</mi><mi>h</mi><mi>T</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">SK^2+BK-uhT=0</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>B</mi><mo>=</mo><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false">)</mo><mi>h</mi><mo>+</mo><mo stretchy="false">(</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">B=(1-p)h+(k-1)u</annotation></semantics></math>
+</div>
+<p>Keep the positive root in its branch. The first upper contact is the earlier of that root and the constituent contact. Repeat with reciprocals for the lower test. Both strict tests must pass unless all ratio intervals share a point. At K = 1 check for an existing interior fit before excluding equality.</p>
+<figure class="inference" id="root-plot" hidden>
+<figcaption><strong>When does the union become possible?</strong><br>Nominal x = (1, 4, 4), u = 6, h = 2 and C = A + B. On this branch the two upper limits are 4K and 4K² − K.</figcaption>
+<div class="cycle-switch" id="root-choices">
+<button type="button" aria-pressed="false">K = 1.30</button>
+<button type="button" aria-pressed="true">Contact</button>
+<button type="button" aria-pressed="false">K = 1.40</button>
+</div>
+<div class="root-bars" aria-hidden="true">
+<div class="root-target">6</div>
+<div class="root-row"><span id="root-linear"></span></div>
+<div class="root-row"><span id="root-quadratic"></span></div>
+</div>
+<div id="root-values"></div>
+<div class="answer" id="root-answer" aria-live="polite"></div>
+</figure>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>4</mn><msup><mi>K</mi><mn>2</mn></msup><mo>−</mo><mi>K</mi><mo>−</mo><mn>6</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4K^2-K-6=0</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>K</mi><mo>∗</mo></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msqrt><mn>97</mn></msqrt></mrow><mn>8</mn></mfrac></mrow><annotation encoding="application/x-tex">K_* = \frac{1+\sqrt{97}}8</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle><mi>ln</mi><mo>⁡</mo><msub><mi>K</mi><mo>∗</mo></msub></mrow><annotation encoding="application/x-tex">\varepsilon&gt;\tfrac14\ln K_*</annotation></semantics></math>
+</div>
+<p>At contact the limiting vertex carries all the weight. The exclusive pieces must stay positive and the common-point branch needs K ≥ 6. Hence contact itself is excluded.</p>
+</section>
+<section id="R213-F04">
+<b>R213 · F04 · Hidden intersection</b>
+<h2>How does a third window change the shared fraction?</h2>
+<p>Let r be the common fraction of corrected union A. Normalize union A to one. With exact ratios xᵢ and unknown h, the corrected windows have first-channel weights wᵢ summing to W. Write c for the common B contribution. Each wᵢ must exceed both r and c/xᵢ.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>W</mi><mo>=</mo><mn>1</mn><mo>+</mo><mo stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">W=1+(n-1)r</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><munder><mo>∑</mo><mi>i</mi></munder><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>r</mi><mo separator="true">,</mo><msub><mi>c</mi><mo>∗</mo></msub><mi mathvariant="normal">/</mi><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mi>W</mi></mrow><annotation encoding="application/x-tex">\sum_i\max(r,c_*/x_i)=W</annotation></semantics></math>
+</div>
+<p>The largest limiting c is c*. At this limit the union reaches its lower bound. For the upper limit let c tend to zero and move all spare first-channel weight to a window with the highest ratio.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi></mrow></msub><mo>=</mo><msub><mi>c</mi><mo>∗</mo></msub><mo>+</mo><munder><mo>∑</mo><mi>i</mi></munder><mo stretchy="false">(</mo><mi>r</mi><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><msub><mi>c</mi><mo>∗</mo></msub><msub><mo stretchy="false">)</mo><mo>+</mo></msub></mrow><annotation encoding="application/x-tex">u_{\rm lo}=c_*+\sum_i(rx_i-c_*)_+</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mrow><mi mathvariant="normal">h</mi><mi mathvariant="normal">i</mi></mrow></msub><mo>=</mo><mi>r</mi><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>x</mi><mi>i</mi></msub><mo>+</mo><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>r</mi><mo stretchy="false">)</mo><munder><mrow><mi>max</mi><mo>⁡</mo></mrow><mi>i</mi></munder><msub><mi>x</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">u_{\rm hi}=r\sum_i x_i+(1-r)\max_i x_i</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi></mrow></msub><mo>&lt;</mo><mi>u</mi><mo>&lt;</mo><msub><mi>u</mi><mrow><mi mathvariant="normal">h</mi><mi mathvariant="normal">i</mi></mrow></msub></mrow><annotation encoding="application/x-tex">u_{\rm lo}&lt;u&lt;u_{\rm hi}</annotation></semantics></math>
+</div>
+<p>At r = 1/10, changing the smallest reading from 1/2 to 1 in (1/2, 8, 8) lowers the union infimum from 11/10 to 24/25. With uncertain readings the lower endpoint can depend on the upper bounds as well. See the complete interval proof in P104.</p>
+</section>
+<section id="R213-F05">
+<b>R213 · F05 · Measuring the common part</b>
+<h2>How much does the intersection reading narrow the range?</h2>
+<p>For known h, the weight of the limiting vertex is rD. The remaining positive weight is shared among the constituent ratios. If those ratios differ, their average w must be strictly between the extremes.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>r</mi><mi>D</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;rD&lt;1</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo>=</mo><mi>r</mi><mi>D</mi><mi>v</mi><mo>+</mo><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>r</mi><mi>D</mi><mo stretchy="false">)</mo><mi>w</mi></mrow><annotation encoding="application/x-tex">u=rDv+(1-rD)w</annotation></semantics></math>
+</div>
+<p>For x = (1, 4, 4) and u = 6, the answer depends on what is known about the common piece.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>Unmeasured: </mtext><mspace width="1em"/><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mfrac><mn>7</mn><mn>8</mn></mfrac></mrow><annotation encoding="application/x-tex">\text{Unmeasured: }\quad \frac25&lt;r&lt;\frac78</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn><mo>:</mo><mspace width="1em"/><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mfrac><mn>5</mn><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">h=1:\quad \frac23&lt;r&lt;\frac56</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>h</mi><mo>≥</mo><mfrac><mn>8</mn><mn>7</mn></mfrac><mo>:</mo><mspace width="1em"/><mtext>no fit</mtext></mrow><annotation encoding="application/x-tex">h\ge\frac87:\quad\text{no fit}</annotation></semantics></math>
+</div>
+<p>When all xᵢ = 2, the union is 3 and h = 1, every constituent average is 2. The common fraction is then fixed by the number of records.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>r</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mspace width="2em"/><mo stretchy="false">(</mo><mi>n</mi><mo>≥</mo><mn>3</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">r=\frac1{n-1}\qquad(n\ge3)</annotation></semantics></math>
+</div>
+<p>For three records this gives 1/2. For seven it gives 1/6. The n = 2 limit would require all exclusive first-channel pieces to vanish.</p>
+<div class="note"><b>Identification boundary</b><br>Even a unique fraction of integrated A allows arbitrary positive proper durations under the assumed response laws. Additional information on the energies would be needed to convert the share into a time fraction.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P104/paper.pdf">P104 · Full proof and interval bounds</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R213/RUN-001.md">Evidence E-169 and exact controls</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/REVIEW.md">Findings review index</a> · Follow the evidence records for proof conditions, review status and exact checks.</p>
 <small>Source records and verification</small>
-<p><a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/sto-v0.4.0/findings.pdf">Read the chapter 31 findings report</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P102/paper.pdf">P102 · Full derivations</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R212/PLAN.md">Next question · R212</a></p>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/sto-v0.5.0/findings.pdf">Read the findings for chapters 32 and 33</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P103/paper.pdf">P103 · Two overlapping windows</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P104/paper.pdf">P104 · Many windows</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/docs/STO-R214-30-MIN.md">Next question · R214</a></p>
 <p>Read each result with its stated assumptions. The source proposal, conditional extensions and exact checks have different roles. Neither a symbolic identity nor an example establishes experimental agreement or novelty.</p>
 <p>The derivations, search and graphs work offline. Evidence links open the corresponding EUREKA records online. See the <a href="https://github.com/clickbytes/EUREKA/blob/main/docs/STO-FORMULA-TREE.md#chapter-index">chapter index</a> for the full reading order.</p>
 <p><a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L67-L70">Special Theory of Objectivity · S1–S4 · 27f8d86</a> supplies the linear model and the minor. Chapter 06 adds the S3 dynamics. Chapter 07 uses the timelike action underlying <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L18-L24">STO E2</a>. The independent gap functions are a conditional extension.</p>
@@ -3095,6 +3210,8 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R198">Chapter 29 · A joint clock test · R198</a> · <code>.venv/bin/python experiments/R198/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R199">Chapter 30 · One calibration · R199</a> · <code>.venv/bin/python experiments/R199/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R200">Chapter 31 · Two windows and their union · R200</a> · <code>.venv/bin/python experiments/R200/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R212">Chapter 32 · Overlapping windows · R212</a> · <code>.venv/bin/python experiments/R212/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R213">Chapter 33 · One common part · R213</a> · <code>.venv/bin/python experiments/R213/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
@@ -3586,6 +3703,27 @@ document.getElementById('cycle-plot').hidden=false;
  buttons.forEach((button,i)=>button.addEventListener('click',()=>select(i)));
  select(1);
  document.getElementById('share-plot').hidden=false;
+})();
+(()=>{
+ const cases=[
+  [1.3,'No fit. Both upper limits are below the required 6.'],
+  [(1+Math.sqrt(97))/8,'Contact is excluded. The vertex reaches 6 only in the limit of vanishing excess weights.'],
+  [1.4,'Fit exists. The vertex limit exceeds 6, and the reciprocal test also passes.']
+ ];
+ const buttons=[...document.querySelectorAll('#root-choices button')];
+ function select(index){
+  const [K,message]=cases[index];
+  const linear=4*K;
+  const quadratic=index===1 ? 6 : K*(4*K-1);
+  document.getElementById('root-linear').style.width=linear/7*100+'%';
+  document.getElementById('root-quadratic').style.width=quadratic/7*100+'%';
+  document.getElementById('root-values').textContent='Constituent limit '+linear.toFixed(3)+' · Vertex limit '+quadratic.toFixed(3);
+  document.getElementById('root-answer').textContent=message;
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+ }
+ buttons.forEach((button,i)=>button.addEventListener('click',()=>select(i)));
+ select(1);
+ document.getElementById('root-plot').hidden=false;
 })();
 </script>
 </html>

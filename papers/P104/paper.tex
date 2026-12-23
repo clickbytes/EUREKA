@@ -1,0 +1,290 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P104 / REV 1}
+\input{../style.tex}
+\newcommand{\page}[1]{\newpage\banner{WORKING PAPER / R213}\titleline{#1}}
+\newcommand{\eps}{\varepsilon}
+\begin{document}
+\banner{WORKING PAPER / R213}
+\titleline{Many records, one common exposure}
+
+How does a single shared exposure constrain an arbitrary number of
+recordings? In the three-channel model of P103 one extra vertex suffices
+for any finite number of windows. If the nominal columns share one
+positive calibration line, each directional error threshold requires at
+most a quadratic equation on each ordering branch. We also obtain sharp
+bounds on the fraction of total first-channel action supplied by the
+common events, including cases with uncertain ratios.
+
+\heading{F01 \quad Which events recur?}
+Let $n\ge2$ and $W_i=E_i\cup I$. The exclusive pieces $E_1,\ldots,E_n$
+and the common piece $I$ are pairwise disjoint, each of positive finite
+proper duration. Observe the union $U$ and, unless omitted explicitly,
+$I$. For a window $j$ let
+\[
+ L_j=\int_j\Lambda\,d\tau,\qquad V_j=\int_j v\,d\tau,\qquad
+ N_j=g_j(\rho_A L_j,\rho_B V_j,\rho_C(L_j+V_j)).
+\]
+Both energies are positive in J and sampled at the same local events.
+The actions are in J s. Stable positive factors in Hz/J give unwrapped
+cycles. The positive dimensionless gain $g_j$ acts on all three channels
+after integration. These response laws are model premises. For
+$X_j=N_j/g_j$, writing $N_j=(A_j,B_j,C_j)$, require
+\[
+ \boxed{X_U=\sum_i X_i-(n-1)X_I,\qquad X_i>X_I,}
+\]
+\[
+ C_j=\alpha A_j+\beta B_j,\qquad
+ \alpha=\rho_C/\rho_A>0,\quad\beta=\rho_C/\rho_B>0.
+\]
+There are $n$ copies of $I$ in the sum. The two pure differences are
+strict componentwise and fix the exclusive actions after division by
+their species factors. Conversely choose any $\rho_C>0$, recover the
+other two factors and assign each positive action pair any positive
+duration with constant energies. Pair-specific additional intersections
+would require a different incidence relation.
+
+\page{One extra vertex for any number of windows}
+\heading{F02 \quad Normalize by the common exposure}
+Let $x_i,u,h$ denote $B/A$ in each window, the union and the common
+part. All ratios are dimensionless. First check the same positive line
+$C/A=\alpha+\beta B/A$ throughout. Divide corrected readings by the
+corrected $A_I$. Positivity requires the normalized first coordinate
+of each window to be $m_i+t_i$ with $m_i=\max(1,h/x_i)$ and $t_i>0$.
+For $(z)_+=\max(z,0)$ define
+\[
+ D=1+\sum_i(h/x_i-1)_+,\qquad
+ N=h+\sum_i(x_i-h)_+,\qquad v_*=\frac{N}{D}.
+\]
+Here $N$ is a scalar and the star distinguishes the vertex from an energy.
+F01 now yields
+\[
+ \boxed{u=\frac{Dv_*+\sum_i t_ix_i}{D+\sum_i t_i}.}
+\]
+Every positive barycentric vector is realized. For normalized weights
+$\lambda_*,\lambda_i>0$ summing to one, set $t_i=D\lambda_i/\lambda_*$.
+Assign small positive weights to every vertex other than a minimum and
+maximum and interpolate between those two. Thus $u$ fills exactly the
+open interval between the least and greatest vertices. All vertices
+coincide only when all $x_i=h$, in which case $u=h$ is attained.
+Recover each free gain by scaling its corrected first coordinate to its
+observed value.
+
+\heading{Which way can the shortcut err?}
+When all $x_i\ge h$, $v_*=\sum_i x_i-(n-1)h$. Across a mixed ordering
+the subtractions must also account for the limiting first-channel weights.
+For $(1,4,4)$ and $h=2$ the naive vertex is 5, while $D=2$ and $N=6$
+give $v_*=3$. The upper endpoint is 4. Thus $u=9/2$ passes the naive upper and
+reciprocal tests while violating the actual bound. In general
+\[
+ \sum_i x_i-(n-1)h-v_*=\sum_i(m_i-1)(v_*-x_i).
+\]
+If $v_*$ exceeds every $x_i$, the right side is nonnegative.
+Otherwise a constituent already controls the true upper endpoint.
+Taking the maximum with the constituents, the naive upper test can only
+be too permissive. For $(17/5,4,4)$ and $h=7/2$ the naive value is
+$22/5$ and the true vertex is $153/35$. Both allow $21/5$.
+
+\page{Interval data and exact error thresholds}
+The vertex increases in every $x_i$. Below $h$ the denominator decreases,
+above $h$ the numerator increases. For fixed $x$, let $k$ ratios be
+below $h$, $p=n-k$ above or equal, $S$ the sum of the $p$ larger
+ratios and $T$ the sum of reciprocals of the $k$ smaller ratios. Then
+\[
+ v_*=\frac{S+(1-p)h}{1-k+hT}.
+\]
+The sign of the derivative in $h$ is that of $(1-p)(1-k)-ST$.
+Since $ST\ge pk$, it is at most $1-n<0$. Continuity covers ties.
+Exchanging channels reciprocates the vertex since the new numerator is
+$D/h$ and the new denominator is $N/h$.
+
+At one fixed calibration project each positive closed count box as in
+P103. Require every projection nonempty. The upper union limit uses the
+largest constituent endpoints and smallest intersection ratio. The lower
+limit uses the opposite corner. Include the constituent extremes in both.
+Continuity on the connected product of ratios and positive excesses
+fills the interior. Require the union interval to intersect that open
+range or all ratio intervals to share a point.
+
+\heading{F03 \quad Why the polynomial degree stays small}
+Assume the nominal counts lie on a common positive calibration line.
+Give each count log half-width $\eps\ge0$. Every choice in both pure
+boxes yields an allowed third count by positive linearity. With
+$q=e^{2\eps}$ and $K=q^2$, the ratio bands are exactly $[x/q,xq]$.
+Denote the nominal constituents by $a_i$. Homogeneity gives the
+directional upper capacity
+\[
+ P(K)=K\max\{\max_i a_i,v_*(a,h/K)\}.
+\]
+The upper test is $P(K)>u$. For the lower test use the very same rule
+with all inputs reciprocated. Each capacity increases strictly from zero
+to infinity as $K$ ranges over positive values. On a branch use $k,p,S,T$
+as above, now partitioning the $a_i$ at $h/K$. Then the vertex contact
+$Kv_*(a,h/K)=u$ obeys
+\[
+ \boxed{SK^2+[(1-p)h+(k-1)u]K-uhT=0.}
+\]
+Only the root on its branch is admissible. When $S=0$ solve linearly.
+When $T=0$ discard the zero root. Adjacent formulas agree at $K=h/a_i$.
+
+\page{An irrational threshold with rational readings}
+Take the minimum of the vertex root and $u/\max a_i$. Call this positive
+value $K_+$. Compute $K_-$ by reciprocal exchange and set
+$R=\max(K_+,K_-)$. Write $J$ for the largest divided by the smallest
+of the nominal ratios including $u,h$. A common point becomes possible
+when $K\ge J$. Since $R\le J$ by the constituent bounds,
+\[
+ \boxed{K\ge1,\quad (K>R\ \text{or}\ K\ge J),\qquad
+ \eps_{\inf}=\tfrac14\ln\max(1,R).}
+\]
+Contact is allowed for $R<1$ or $R=J$. A strict fit already present at
+$K=1$ survives the physical lower bound.
+
+\heading{Three constituents}
+Use nominal columns $(1,x,1+x)$, with $a=(1,4,4)$, $u=6$ and $h=2$.
+On $1\le K\le2$ the small group contains just the first ratio, with
+either adjacent expression permitted at the upper breakpoint.
+Here $S=8$, $T=1$, $k=1$ and $p=2$. Therefore
+\[
+ P(K)=\max(4K,4K^2-K),\qquad
+ K_*=\frac{1+\sqrt{97}}8 .
+\]
+At $K_*$ the quadratic term reaches 6 while $4K_*<6$.
+The reciprocal comparison already passes at one and $J=6$.
+Thus the strict requirement is $K>K_*$.
+At $K=13/10$ the vertex capacity is $273/50<6$.
+At $K=7/5$ it is $161/25>6$. The positive root is determined by the
+interaction of the mixed ordering and common log tolerance.
+
+\heading{A witness above contact}
+For $q=\sqrt{3/2}$ use $x=(q,4q,4q)$ and intersection ratio $2/q$.
+Then $D=4/3$, $v_*=5q$. Give each window the same excess
+\[
+ t_i=\frac{D(5q-5)}{15-9q}>0.
+\]
+Substitution yields a union ratio of 5 strictly between $6/q$ and $6q$.
+The nominal line ensures all count boxes can realize those ratios.
+For columns lacking a positive nominal line the test is only necessary.
+P103 gives an explicit obstruction in that larger model.
+
+\page{Recovering an action share without reading the common part}
+\heading{F04 \quad Fix the fraction before projecting}
+Normalize by corrected union $A$. Let $0<r<1$ be corrected common $A$
+in these units, $c$ the corresponding common $B$, and $(w_i,z_i)$ the
+two corrected coordinates of window $i$. Use independent projected
+ratios $x_i\in[l_i,H_i]$ at a fixed calibration. Then
+\[
+ W=1+(n-1)r=\sum_i w_i,\quad w_i>r,\quad
+ z_i>c>0,\quad l_iw_i\le z_i\le H_iw_i,\quad
+ u=\sum_i z_i-(n-1)c.
+\]
+These linear conditions at fixed $r$ suffice by F01. For a positive vector
+$X$ sorted increasingly in the capacity formula, define
+\[
+ S_X(c)=\sum_i\max(r,c/X_i),\quad
+ C_X=\min_{1\le k\le n}\frac{1+(k-1)r}{\sum_{i=1}^k 1/X_i}.
+\]
+The largest $c$ with $S_X(c)\le W$ is $C_X$: expanding the maxima gives
+one upper bound per nonempty subset, with the largest reciprocal sum
+at the $k$ smallest entries. In particular $C_l\le C_H$ and $c<C_H$.
+For exact ratios $x$ put $c_*=C_x$. The open union range is
+\[
+ \boxed{c_*+\sum_i(rx_i-c_*)_+ < u <
+ r\sum_i x_i+(1-r)\max_i x_i .}
+\]
+To see the upper limit take $c\downarrow0$ and assign the excess weight
+to a largest ratio. For a fixed $c<c_*$ the minimum in the closure puts
+each weight at $\max(r,c/x_i)$, then assigns spare weight to a smallest
+ratio. Its value decreases with $c$ by the derivative on the next page.
+At $c_*$ the entire budget is consumed. Both endpoints require at least
+one forbidden equality. Convexity fills the interior.
+
+\heading{The lower limit can decrease when a reading increases}
+At $r=1/10$ take $x=(1/2,8,8)$. Then $c_*=1/2$ and the lower limit is
+$11/10$. Increasing only the first ratio to 1 gives $c_*=24/25$ and
+the lower limit $24/25$. Using just the lower corner of uncertain
+constituent intervals would lose possible histories.
+
+\page{The sharp interval with uncertain readings}
+For a positive vector $X$ and scalar $m'$ set
+\[
+ g_X(c)=c+\sum_i (rX_i-c)_+,\qquad
+ F_X(c,m')=g_X(c)+m'[W-S_X(c)].
+\]
+Write $m=\min l_i$, $M=\max H_i$. At fixed $0<c<C_H$ the two
+limits of $u$ are
+\[
+ \boxed{\max\{g_l(c),F_l(c,m)\}\quad\text{and}\quad F_H(c,M).}
+\]
+For the upper value set $z_i=H_iw_i$, start $w_i$ at $\max(r,c/H_i)$
+and put spare weight on a maximum $H_i$. For the lower value, if
+$S_l(c)\le W$, start at $\max(r,c/l_i)$ and allocate the rest to a
+minimum $l_i$. This is optimal since excess above these starting weights
+costs at least $m$ per unit and deficits cannot reduce $z_i$ below
+$\max(c,rl_i)$. If $S_l(c)>W$, choose the weights between
+$\max(r,c/H_i)$ and $\max(r,c/l_i)$ with sum $W$ and put
+$z_i=\max(c,l_iw_i)$. Then $u=g_l(c)$. Mix each limiting profile
+with a strict one to approach it. Such a profile exists by spreading
+the positive excess $W-S_H(c)$ and taking $z_i=H_iw_i$.
+
+For either $F$ the derivative is $1-p-m'\sum_{X_i<c/r}1/X_i$,
+where $p$ counts the remaining ratios and $m'$ is the selected extreme.
+It is negative on each open branch. For $p=0$ the product exceeds one
+since the sum includes the reciprocal of the minimum and $n\ge2$.
+This also proves the monotonicity used on page 5.
+
+\heading{Unmeasured common part}
+The upper supremum is $F_H(0,M)$ and the lower infimum occurs in
+$[C_l,C_H]$, where the objective is $g_l$. Let $B_p$ be the sum of
+the $p$ largest $l_i$. Expand $g_l$ as the maximum of $c$, $rB_1$ and
+$rB_p-(p-1)c$ for $p\ge2$. The growing and decreasing terms meet the
+plateau at the two largest $rl_i$. The minimum over the interval is
+\[
+ \boxed{\max\left\{C_l,\ rB_1,\ \max_{p\ge2}
+          [rB_p-(p-1)C_H]\right\}.}
+\]
+Here $C_l$ may be replaced by $W/\sum_i(1/l_i)$. They coincide if
+$C_l\ge rB_1$, otherwise the replacement is at most $rB_1$.
+
+\page{Adding a bounded intersection reading}
+\heading{F05 \quad Sharp decision including equality}
+Let the measured common ratio lie in $[d,e]$, so that
+$c_0=rd\le c\le c_1=re$. Require $c_0<C_H$. Write
+$C=\min(c_1,C_H)$. For a proposed union ratio $u$ the remaining tests are
+\[
+ \boxed{\begin{aligned}
+ u&>\max\left(c_0,\ rB_1,\ \frac{W}{\sum_i1/l_i},
+                 \max_{p\ge2}[rB_p-(p-1)C]\right),\\
+ u&\ge F_l(c_1,m),\qquad u\le F_H(c_0,M).
+ \end{aligned}}
+\]
+The lower weak comparison is strict unless all $l_i$ coincide.
+The upper one is strict unless all $H_i$ coincide.
+
+Indeed, the strictly decreasing upper value is greatest at $c_0$.
+For the lower value, if $c_1<C_l$, the decreasing $F_l$ governs
+throughout and its smallest value is at $c_1$. Otherwise minimize $g_l$
+on $[\max(C_l,c_0),C]$ as on page 6. The displayed maximum and the
+additional $F_l$ comparison combine the two cases.
+Strictness follows from $u>c$, $u>z_i\ge l_iw_i$,
+$\sum_i w_i=W$ and $z_i>\max(c,rl_i)$.
+At the upper extreme all weights have positive excess over their
+$H$-based minima, so equality requires equal $H_i$. At the lower
+$F_l$ extreme the strict $g_l$ bound forces $c_1<C_l$.
+Positive excess at every window then requires equal $l_i$. Conversely
+equal endpoint ratios permit spreading the excess. Convexity of the
+original linear system supplies all intermediate values.
+
+For a union interval compare its high endpoint with the lower tests and
+its low endpoint with the upper test. Each bound reduces to a finite
+set of affine inequalities in $r$, since $C_H$ is a minimum of affine
+functions and $F_X(rh,m')$ is affine at fixed $h$.
+At $x=(1,4,4)$, $u=6$, the hidden share is $(2/5,7/8)$.
+At $h=1$ it becomes $(2/3,5/6)$. All $h\ge8/7$ are excluded.
+
+\heading{Scope and sources}
+{\small EUREKA P103 at 4efbc8a, P102 at 22f17e2, STO comparison
+27f8d86. R213 plan 3913831. See RUN-001 and check.py for proofs,
+controls and review. The family has exactly one common intersection.
+The first-channel share alone leaves proper durations undetermined.}
+\finalpage
+\end{document}

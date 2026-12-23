@@ -1122,6 +1122,22 @@ graph TD
     P103_F03 --> P103_F05
     P103_A05 --> P103_F05
     P102_F05 --> P103_F05
+    P104_A01 --> P104_F01
+    P104_A02 --> P104_F01
+    P103_F01 --> P104_F01
+    P104_F01 --> P104_F02
+    P104_A03 --> P104_F02
+    P103_F02 --> P104_F02
+    P103_F03 --> P104_F02
+    P104_F02 --> P104_F03
+    P104_A04 --> P104_F03
+    P103_F04 --> P104_F03
+    P104_F01 --> P104_F04
+    P104_A03 --> P104_F04
+    P104_A05 --> P104_F04
+    P103_F05 --> P104_F04
+    P104_F04 --> P104_F05
+    P104_F02 --> P104_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2443,3 +2459,19 @@ graph TD
 | F03 | Joint interval overlap | CONDITIONAL | At positive α,β require every projected [L,H] nonempty. Common tie or L₃<M(H₁,H₂,L₄) and 1/H₃<M(1/L₁,1/L₂,1/H₄). | Arbitrary boxes. Unknown calibration gives an existential test in two positive parameters. | R212 |
 | F04 | Log tolerance with a measured intersection | CONDITIONAL | P=min(u/max(a,b),(u+h)/(a+b)); S=max(P,P evaluated at reciprocal inputs); T=max(a,b,u,h)/min(a,b,u,h). Fit iff K>S or K≥T, K≥1. | Nominal common line only. At (2,3,9/2,1) K>11/10. At (1,1,4,4) K≥4. An off-line cubic obstruction survives. | R212 |
 | F05 | Fraction of first-channel action counted twice | CONDITIONAL | Unmeasured I: max(0,(L₃−max(H₁,H₂))/min(H₁,H₂)) < r < min(1,H₃/L₁)+min(1,H₃/L₂)−1. | Fixed positive calibration. r=(A₄/g₄)/(A₃/g₃). With ratios (2,3,9/2) the interval (3/4,1) narrows to (6/7,10/11) when h=1/4. Proper duration is undetermined. | R212 |
+
+## [P104](../papers/P104/paper.pdf) · revision 1
+
+- **A01** For n≥2 each window consists of the same common part I and its own exclusive part. All n+1 pieces are disjoint with positive durations and strictly positive actions.
+- **A02** P103 responses Λ, v, Λ+v with stable positive factors, positive counts and free positive gains after integration per column.
+- **A03** Independent closed positive finite count boxes. Project onto ratios at one fixed positive calibration C/A=α+βB/A.
+- **A04** Nominal columns on one positive calibration line and uniform natural-log half-width ε≥0.
+- **A05** The common part is either unmeasured or has projected ratio in [d,e].
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Corrected counts | CONDITIONAL | X=N/g, Xᵢ>Xᵢₙₜ, Xᵤ=ΣXᵢ−(n−1)Xᵢₙₜ. | Componentwise. Subscripts int and u denote intersection and union. Any positive piece durations are possible. | R213 |
+| F02 | Positive action hull | CONDITIONAL | v*=[h+Σ(xᵢ−h)₊]/[1+Σ(h/xᵢ−1)₊]. Require min(v*,min x)<u<max(v*,max x) or all xᵢ=h=u. | xᵢ,h,u are local, common and union B/A. For boxes use both directional extrema or a common tie. | R213 |
+| F03 | Piecewise quadratic boundary | CONDITIONAL | K=exp(4ε), P=K max(max x,v*(x,h/K)). Fit iff P>u and reciprocal P>1/u, or K≥max(x,h,u)/min(x,h,u). Vertex contact SK²+[(1−p)h+(k−1)u]K−uhT=0. | p terms xᵢ≥h/K sum to S. The other k terms have reciprocal sum T. Check branch and strictness. | R213 |
+| F04 | Hidden common action | CONDITIONAL | 0<r<1, Σwᵢ=1+(n−1)r, wᵢ>r, zᵢ>c>0, lᵢwᵢ≤zᵢ≤Hᵢwᵢ, u=Σzᵢ−(n−1)c. | Normalize union A to one after gain correction. w,z are local A,B and r,c common A,B. At (1,4,4), u=6 the range is (2/5,7/8). | R213 |
+| F05 | Measured common action | CONDITIONAL | Add rd≤c≤re. If all xᵢ=x≠h then r=(u−x)/[(n−1)(x−h)] when feasible. | At (1,4,4), u=6 and h=1 the sharp range is (2/3,5/6). A unique action fraction need not identify time. | R213 |
