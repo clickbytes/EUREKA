@@ -1,0 +1,247 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P103 / REV 1}
+\input{../style.tex}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\page}[1]{\newpage\banner{WORKING PAPER / R212}\titleline{#1}}
+\begin{document}
+\banner{WORKING PAPER / R212}
+\titleline{Which fraction of a signal was counted twice?}
+
+Two clock records share some of the same events. Their union is measured
+separately. Can the three records say how much signal came from the
+shared events, even when each recording has an unknown gain?
+
+\heading{Result under the stipulated response laws}
+For ratios $2,3,9/2$ of the two pure readings, the common events must supply
+strictly more than three quarters of the first channel's integrated signal.
+A fourth ratio $1/4$ on the intersection narrows the possible fraction to
+$(6/7,10/11)$. Every interior value can occur. The three proper durations
+remain arbitrary. We derive exact interval and error tests, including
+the case where an endpoint is the only attainable value.
+
+\heading{F01 \quad Define the boundary before applying the gains}
+Write $W_1=E_1\cup I$, $W_2=E_2\cup I$, $W_3=E_1\cup E_2\cup I$
+and $W_4=I$. The three pieces are pairwise disjoint, each with positive
+finite proper duration. Sample the same events locally in every channel.
+Define $L=\int\Lambda\,d\tau$ and $V=\int v\,d\tau$ in J s. Both energies
+are positive in J. The symbol $v$ here denotes energy. For stable positive
+species factors $\rho_i$ in Hz/J and a dimensionless positive gain $g_j$
+common to each column, assume the unwrapped cycle counts
+\[
+ N_j=(A_j,B_j,C_j)=g_j(\rho_A L_j,\rho_B V_j,\rho_C(L_j+V_j)).
+\]
+Write $X_j=N_j/g_j$, $\alpha=\rho_C/\rho_A$, $\beta=\rho_C/\rho_B$.
+Additivity and positivity imply
+\[
+ C_j=\alpha A_j+\beta B_j,\qquad
+ X_1+X_2=X_3+X_4,\qquad X_1,X_2>X_4
+\]
+componentwise. Conversely choose any $\rho_C>0$, recover the other
+coefficients and divide the pure corrected differences and intersection
+by their respective factors. This constructs all six positive actions.
+Dividing by any chosen positive durations gives constant energies on the
+pieces. Additional dynamical laws could restrict that construction.
+
+\page{Why the union can exceed both readings}
+\heading{F02 \quad The third vertex}
+Set $x_j=B_j/A_j$ and $y_j=C_j/A_j$. Require a common line
+$y_j=\alpha+\beta x_j$ with both coefficients positive. Two distinct
+$x$ values determine it. If all $x$ coincide, require equal $y$ and
+choose a positive split. Denote the four $x$ values by $a,b,u,h$.
+Normalize all corrected counts by the corrected $A_4$. If $p_i$ is the
+normalized first-channel count of window $i=1,2$, positivity says
+$p_i>1$ and $x_i p_i>h$. Write
+\[
+ m_i=\max(1,h/x_i),\quad p_i=m_i+t_i,\quad t_i>0,\quad D=m_1+m_2-1.
+\]
+Then the first two corrected rows give
+\[
+ v_0=\frac{m_1a+m_2b-h}{D},\qquad
+ \boxed{u=\frac{D v_0+t_1a+t_2b}{D+t_1+t_2}.}
+\]
+Every positive barycentric triple rescales to a first weight $D$.
+Assign a small positive weight to the third vertex and interpolate
+between the extremes to realize any interior point. Recover each gain
+by dividing the observed first-channel count by its corrected value.
+Only a full tie permits a singleton.
+
+\heading{Two tests with the same observations}
+For $a\le b$, the vertex equals $a+b-h$ below $a$, $ab/h$ between $a,b$,
+and $(1/a+1/b-1/h)^{-1}$ above $b$. Thus the upper bound follows from
+the first case and the lower bound follows on exchanging the pure channels.
+The exact decision is a full tie $a=b=u=h$, or both
+\[
+ u<\max(a,b,a+b-h),\qquad
+ \frac1u<\max\left(\frac1a,\frac1b,\frac1a+\frac1b-\frac1h\right).
+\]
+For $(a,b,h)=(2,3,1)$ take $p_1=p_2=3/2$. This gives $u=13/4$,
+outside the disjoint bracket of P102. The endpoint $4$ would require
+both exclusive first-channel actions to vanish.
+For $a<u<b$ any positive $h$ works. For $u\ge b$ require $h<a+b-u$,
+and for $u\le a$ require $1/h<1/a+1/b-1/u$, subject to the full tie.
+
+\page{Testing all four reading intervals}
+\heading{F03 \quad Keep the same denominator}
+Assume a product of closed finite positive count intervals. Superscripts
+$-,+$ mark endpoints. In one column define
+\[
+ l=B^-/A^+,\quad d=B^+/A^-,\quad m=C^-/A^+,\quad n=C^+/A^-,
+ \quad s=C^-/B^+,\quad t=C^+/B^- .
+\]
+The three intervals for $A$, $B/x$ and $C/y$ must share one value.
+Pairwise comparisons of their endpoints give exactly
+$l\le x\le d$, $m\le y\le n$, $sx\le y\le tx$. As in P102, at fixed
+positive $\alpha,\beta$, reject $\beta\ge t$. The remaining ratios fill
+\[
+ L=\max\left(l,\frac{m-\alpha}{\beta},\frac{\alpha}{t-\beta}\right),
+ \quad H=\min\left(d,\frac{n-\alpha}{\beta},\frac{\alpha}{s-\beta}\right).
+\]
+Omit the last upper term if $\beta\ge s$. Here $L,H$ denote ratio
+endpoints. Reject any $L_j>H_j$. A common ratio in all four intervals
+fits by the tie construction.
+
+\heading{The two extremal tests are jointly sufficient}
+Otherwise require
+\[
+ L_3<\max(H_1,H_2,H_1+H_2-L_4),
+ \quad
+ \frac1{H_3}<\max\left(\frac1{L_1},\frac1{L_2},
+ \frac1{L_1}+\frac1{L_2}-\frac1{H_4}\right).
+\]
+The right sides are the supremum of $u$ and the supremum of $1/u$
+by F02 and monotonicity. The map in the boxed equation on page 2 is
+continuous on the connected product of the three ratio intervals for
+$a,b,h$ and the two positive $t_i$ rays. Its image is an interval.
+Consequently every interior value between the extrema occurs, even
+when different tuples realize the two limits. Any attained endpoint
+would have to be a full tie by F02. This proves the test.
+
+For free calibration, quantify only $\alpha,\beta>0$ in these conditions.
+Split the finite maxima, minima and optional upper bounds and multiply
+by the positive denominators on each branch. The resulting polynomial
+comparisons form a finite existential certificate. A feasible line
+recovers counts column by column and gains by F02.
+
+\page{Exact tolerance on a common nominal line}
+\heading{F04 \quad Closed count boxes can give open thresholds}
+Allow each count to move by a factor in $[e^{-\eps},e^\eps]$,
+$\eps\ge0$. Put $q=e^{2\eps}$ and $K=q^2$. If the nominal columns
+already lie on one positive calibration line, every independent choice of
+the two pure counts in their boxes puts their positive linear combination
+in its own box. The full bands $[x/q,xq]$ are therefore simultaneously
+available. No change of calibration can enlarge these pure bands.
+
+Substituting in F03 gives $u<\max(Ka,Kb,K(a+b)-h)$ and its reciprocal
+counterpart. A common point exists exactly when the largest nominal
+ratio is at most $K$ times the smallest. Define
+\[
+ P=\min\left(\frac{u}{\max(a,b)},\frac{u+h}{a+b}\right),\quad
+ Q=\min\left(\frac{\min(a,b)}{u},\frac{1/u+1/h}{1/a+1/b}\right),
+\]
+\[
+ S=\max(P,Q),\qquad T=\frac{\max(a,b,u,h)}{\min(a,b,u,h)}.
+\]
+\[
+ \boxed{K>S\ \text{or}\ K\ge T,\quad K\ge1,\qquad
+ \eps_{\inf}=\tfrac14\ln\max(1,S).}
+\]
+Since $S\le T$, contact is admitted precisely when $S<1$ or $S=T$.
+The direct and reciprocal terms exchange under channel reversal.
+\heading{Controls with nominal columns $(1,x,1+x)$}
+\begin{center}
+\begin{tabular}{lll}
+$(a,b,u,h)$ & Allowed $K$ & Reason\\ \hline
+$(2,3,13/4,1)$ & $K\ge1$ & Interior at zero error\\
+$(2,3,4,1)$ & $K>1$ & Vanishing exclusive signal\\
+$(2,3,9/2,1)$ & $K>11/10$ & Direct sum bound\\
+$(2,3,5,1)$ & $K>6/5$ & Direct sum bound\\
+$(2,3,1,4)$ & $K>3/2$ & Reciprocal sum bound\\
+$(1,1,4,4)$ & $K\ge4$ & Common point at contact
+\end{tabular}
+\end{center}
+Moving $1/h$ to the wrong side of the reciprocal comparison in a review
+draft produced $15/7$ in the fifth row. Multiplying the reciprocal test
+by $q$ places $1/h$ with $1/u$, restoring $3/2$.
+
+\page{Measuring the shared fraction}
+\heading{F05 \quad What survives arbitrary gains?}
+Now normalize both corrected rows by the corrected $A_3$. Denote the
+first two columns by $(w_i,z_i)$, the union by $(1,u)$ and the common
+part by $(r,c)$. Then $r=L_I/L_{W_3}$ in action notation. For the ratio
+intervals of F03 the full test becomes linear:
+\[
+ 0<r<w_1<1,\quad w_2=1+r-w_1,\quad 0<c<\min(z_1,z_2),
+\]
+\[
+ L_iw_i\le z_i\le H_iw_i,\quad L_3\le z_1+z_2-c\le H_3,
+ \quad L_4r\le c\le H_4r .
+\]
+Drop the last pair if the intersection is unobserved. Pair lower and
+upper bounds on $z_1,z_2,c,w_1$ successively. A pair is strict if either
+bound is strict. This yields the exact interval of $r$, including endpoint
+flags, since any point satisfying the paired bounds admits the eliminated
+coordinate. For instance $a=b=2$, $u=3$, $h=1/2$ fixes $r=2/3$.
+
+\heading{A closed expression without the fourth measurement}
+At fixed $a\le b$ and $r$, choose $w_1$ in $(r,1)$. Then
+$\max(aw_1,bw_2)<u<aw_1+bw_2$ exactly expresses $0<c<\min(z_1,z_2)$.
+The upper supremum is $b+ra$. The two terms in the lower bound
+cross at $w_1=b(1+r)/(a+b)>r$. If that point reaches or exceeds
+one, the infimum is $rb$. Otherwise it is $(1+r)ab/(a+b)$.
+The open intervals vary continuously, giving the single range
+\[
+ \max\left(rb,\frac{(1+r)ab}{a+b}\right)<u<b+ra .
+\]
+Both boundaries increase in each constituent ratio. Over the connected
+rectangle the feasible union values again form one open interval.
+Intersect with $[L_3,H_3]$, using both lower constituent endpoints for
+the infimum and both upper endpoints for the supremum. Solving gives
+\[
+ \boxed{\max\left(0,\frac{L_3-\max(H_1,H_2)}{\min(H_1,H_2)}\right)
+ < r <
+ \min(1,H_3/L_1)+\min(1,H_3/L_2)-1.}
+\]
+A reversed or zero width interval rejects the model. For exact ratios
+some $r$ exists precisely when $ab/(a+b)<u<a+b$.
+
+\page{What a fourth record can change}
+For $a=2,b=3,u=9/2$ the preceding result gives $3/4<r<1$.
+Measuring $h=1/4$ fixes $D=1$ and $v_0=19/4$. The weight on $v_0$ in
+F02 is $Dr$, while the other two weights average to a point in $(2,3)$.
+Thus
+\[
+ 2(1-r)+19r/4<9/2<3(1-r)+19r/4,\qquad
+ \boxed{6/7<r<10/11.}
+\]
+At $r=8/9$, use $p_1=p_2=17/16$ in the normalization of page 2.
+Replacing $h$ by $1$ excludes the nominal fit. If $h$ is unmeasured
+and the positive nominal line holds, the lower limit is
+$\max(0,(u/K-b)/a)$ for ordered $a\le b$. In this example it reaches
+zero at $K=3/2$. Positivity still excludes zero itself.
+
+\heading{Changing the calibration information}
+For known gains first divide all boxes by $g_j$. Put
+$p_j=\alpha A_j/g_j$, $d_j=\beta B_j/g_j$, $s_j=C_j/g_j$. Impose
+the corresponding scaled boxes, $s_j=p_j+d_j$, addition and strict
+exclusive differences on both pure rows. These constraints remain linear
+in the unknowns including $\alpha,\beta$. The columns $(2,2,4)$,
+$(2,3,5)$, $(6,8,14)$, $(1,1,2)$ fit with gains $1,1,2,1$, while
+equal gains violate the corrected sum.
+
+\heading{Why the nominal line matters}
+Take $(1,1,3),(1,2,1),(1,8,1),(1,8,1)$. At $q=9/4$, independent
+calibration fits with $\alpha=3/2,\beta=1/16$, and the pure geometry fits
+separately. For $q^2<8$, both $u,h$ exceed $a$, so F02 forces $u<b$.
+Then $3/q\le y_1<y_3=uC_3/B_3<(2q)(q/8)$, requiring $q^3>12$.
+Conversely copy the third column of P102's strict cubic construction
+into the fourth box. The interior bracket allows this choice. Thus the
+contact is excluded. A closed threshold for arbitrary columns remains open.
+
+\heading{Sources and checks}
+{\small STO 27f8d86, S1--S4, motivates the comparison. EUREKA P102
+at 22f17e2 supplies the count projection and cubic control. R212 plan
+5a7cd98 and amendment b781418 record visible examples. See R212
+RUN-001 and check.py for reviews and exact witnesses. No observation,
+simulation or novelty assessment enters this conditional proof.}
+\finalpage
+\end{document}

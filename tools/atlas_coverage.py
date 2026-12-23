@@ -14,7 +14,7 @@ SHELVES = {
     "Radiation and cavities": [49, 50, 51, 52, 86, 87, 97],
     "Photon transport": [53, 54, 55, 56, 57, 58, 59, 60, 62, 63, 64, 65, 73, 98],
     "Thermometry": [99, 100],
-    "Clock models and inference": [67, 83, 92, 93, 96, 101, 102],
+    "Clock models and inference": [67, 83, 92, 93, 96, 101, 102, 103],
     "Gravity and compact stars": [23, 24, 25, 26, 27, 28, 29, 31, 32, 68],
     "Fields and sources": [35, 36, 37, 38, 39, 40, 41, 42, 88, 95],
     "Matter and equations of state": [46, 47, 48],

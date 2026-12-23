@@ -3,6 +3,8 @@
 [Download v0.4.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.4.0) · [STO findings report](sto-v0.4.0/findings.pdf) · [Release guide](sto-v0.4.0/README.md)
 
 [Findings review index](REVIEW.md)
+[Session 22 · Overlapping windows](../experiments/R212/RUN-001.md) · [P103](../papers/P103/paper.pdf) · [Exact share test](../experiments/R212/overlap.py)
+
 
 [Session 21 · Two windows and their union](session-21.md) · [P102](../papers/P102/paper.pdf) · [Next derivation](../experiments/R212/PLAN.md)
 

@@ -1,0 +1,44 @@
+{
+  "paper": "P103",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Three pairwise disjoint positive proper-time pieces E1, E2 and I with positive actions in both energy channels. The four windows are E1∪I, E2∪I, their union, and I.",
+    "A02": "P102 clock responses Λ, v, Λ+v with stable positive species factors in Hz/J and a common positive gain per column applied after integration. Counts are positive unwrapped cycles.",
+    "A03": "Independent closed positive finite count intervals. The calibration line is shared by all columns.",
+    "A04": "Nominal counts on one positive calibration line. Each count has common natural-log half-width ε≥0, K=exp(4ε).",
+    "A05": "Optional omission of the fourth reading. The intersection and both exclusive pieces remain strictly positive. Known relative gains form a separate comparison."
+  },
+  "equations": [
+    {
+      "id": "F01", "model": "Overlapping actions", "status": "CONDITIONAL",
+      "parents": ["A01","A02","P102/F01"],
+      "expression": "Cⱼ=αAⱼ+βBⱼ, Xⱼ=Nⱼ/gⱼ, X₁+X₂=X₃+X₄, Xᵢ>X₄ for i=1,2.",
+      "domain": "Positive α,β. Strict differences componentwise. Any positive piece durations allow constant energy witnesses.", "check": "R212"
+    },
+    {
+      "id": "F02", "model": "Third vertex and reciprocal bound", "status": "CONDITIONAL",
+      "parents": ["F01","P102/F02"],
+      "expression": "M(a,b,h)=max(a,b,a+b−h). Require u<M(a,b,h) and 1/u<M(1/a,1/b,1/h), or a=b=u=h.",
+      "domain": "a,b,u,h are B/A for the four windows on a common positive calibration line. Free positive gains.", "check": "R212"
+    },
+    {
+      "id": "F03", "model": "Joint interval overlap", "status": "CONDITIONAL",
+      "parents": ["F02","A03","P102/F03"],
+      "expression": "At positive α,β require every projected [L,H] nonempty. Common tie or L₃<M(H₁,H₂,L₄) and 1/H₃<M(1/L₁,1/L₂,1/H₄).",
+      "domain": "Arbitrary boxes. Unknown calibration gives an existential test in two positive parameters.", "check": "R212"
+    },
+    {
+      "id": "F04", "model": "Log tolerance with a measured intersection", "status": "CONDITIONAL",
+      "parents": ["F03","A04","P102/F04"],
+      "expression": "P=min(u/max(a,b),(u+h)/(a+b)); S=max(P,P evaluated at reciprocal inputs); T=max(a,b,u,h)/min(a,b,u,h). Fit iff K>S or K≥T, K≥1.",
+      "domain": "Nominal common line only. At (2,3,9/2,1) K>11/10. At (1,1,4,4) K≥4. An off-line cubic obstruction survives.", "check": "R212"
+    },
+    {
+      "id": "F05", "model": "Fraction of first-channel action counted twice", "status": "CONDITIONAL",
+      "parents": ["F01","F03","A05","P102/F05"],
+      "expression": "Unmeasured I: max(0,(L₃−max(H₁,H₂))/min(H₁,H₂)) < r < min(1,H₃/L₁)+min(1,H₃/L₂)−1.",
+      "domain": "Fixed positive calibration. r=(A₄/g₄)/(A₃/g₃). With ratios (2,3,9/2) the interval (3/4,1) narrows to (6/7,10/11) when h=1/4. Proper duration is undetermined.", "check": "R212"
+    }
+  ]
+}

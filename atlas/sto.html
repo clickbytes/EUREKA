@@ -165,30 +165,37 @@ nav .domain:last-of-type{margin-bottom:20px}
 #tex-mode[aria-pressed=true]{color:white;background:#11685d}
 @media screen and (max-width:600px){.eq{padding:8px}.eq math{font-size:16px}}
 @media print{.eq math{font-size:13pt}.eq{overflow:visible}}
+#share-choices button{letter-spacing:normal;text-transform:none;padding-inline:5px}
+.share-axis{margin:28px 14px 18px;font:14px/1.5 system-ui}
+.share-track{height:12px;background:#dce7df;border-radius:8px;position:relative}
+#share-band{position:absolute;height:100%;background:#11685d}
+#share-band:before,#share-band:after{content:"";position:absolute;top:-2px;border-radius:50%;width:10px;height:10px;border:3px solid #11685d;background:#fffefa}
+#share-band:before{left:-8px}#share-band:after{right:-8px}
+.share-labels{display:flex;justify-content:space-between;margin:9px -13px}
 </style>
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>6 parts · 31 chapters · 155 derivation steps · Conditional models and counterexamples</p>
+<p>6 parts · 32 chapters · 160 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#part-clocks"><small>Part 01 · 01–05</small>Clock metrology</a>
 <a href="#part-motion"><small>Part 02 · 06–10</small>Relativistic mechanics</a>
 <a href="#part-cavities"><small>Part 03 · 11–16</small>Radiation and cavities</a>
 <a href="#part-transfer"><small>Part 04 · 17–19</small>Photon transport</a>
 <a href="#part-temperature"><small>Part 05 · 20–25</small>Thermometry</a>
-<a href="#part-inference"><small>Part 06 · 26–31</small>Clock models and inference</a>
+<a href="#part-inference"><small>Part 06 · 26–32</small>Clock models and inference</a>
 </div>
 <!-- coverage:start -->
 <details id="coverage">
-<summary>Coverage · 431 registered formulas · 5/31 chapters with a scoped review</summary>
-<p>Each of the 84 papers has one primary subject. 23/431 formula records cite a check run that also appears as an atlas chapter. Earlier chapters R170–R189 have standalone derivations, so a zero link count can coexist with published steps. Expand a subject for registries and pending reviews.</p>
+<summary>Coverage · 436 registered formulas · 6/32 chapters with a scoped review</summary>
+<p>Each of the 85 papers has one primary subject. 28/436 formula records cite a check run that also appears as an atlas chapter. Earlier chapters R170–R189 have standalone derivations, so a zero link count can coexist with published steps. Expand a subject for registries and pending reviews.</p>
 <div class="coverage-head"><span>Subject</span><span>Run links</span><span>Steps</span><span>Review</span></div>
 <details><summary><span>Clock metrology</span><span>0/45</span><span>25</span><span>0/5</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P017/registry.json">P017</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P033/registry.json">P033</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P043/registry.json">P043</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P045/registry.json">P045</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P061/registry.json">P061</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P071/registry.json">P071</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P082/registry.json">P082</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P090/registry.json">P090</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P094/registry.json">P094</a></p><p>Pending chapter review · R170, R171, R172, R173, R174</p></details>
 <details><summary><span>Relativistic mechanics</span><span>0/91</span><span>25</span><span>0/5</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P001/registry.json">P001</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P018/registry.json">P018</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P019/registry.json">P019</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P020/registry.json">P020</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P021/registry.json">P021</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P022/registry.json">P022</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P034/registry.json">P034</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P044/registry.json">P044</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P066/registry.json">P066</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P070/registry.json">P070</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P072/registry.json">P072</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P074/registry.json">P074</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P075/registry.json">P075</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P080/registry.json">P080</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P081/registry.json">P081</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P084/registry.json">P084</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P085/registry.json">P085</a></p><p>Pending chapter review · R175, R176, R177, R178, R179</p></details>
 <details><summary><span>Radiation and cavities</span><span>0/36</span><span>30</span><span>1/6</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P049/registry.json">P049</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P050/registry.json">P050</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P051/registry.json">P051</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P052/registry.json">P052</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P086/registry.json">P086</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P087/registry.json">P087</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P097/registry.json">P097</a></p><p>Pending chapter review · R180, R181, R182, R183, R184</p></details>
 <details><summary><span>Photon transport</span><span>0/73</span><span>15</span><span>0/3</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P053/registry.json">P053</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P054/registry.json">P054</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P055/registry.json">P055</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P056/registry.json">P056</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P057/registry.json">P057</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P058/registry.json">P058</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P059/registry.json">P059</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P060/registry.json">P060</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P062/registry.json">P062</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P063/registry.json">P063</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P064/registry.json">P064</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P065/registry.json">P065</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P073/registry.json">P073</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P098/registry.json">P098</a></p><p>Pending chapter review · R186, R187, R188</p></details>
 <details><summary><span>Thermometry</span><span>13/13</span><span>30</span><span>0/6</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P099/registry.json">P099</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P100/registry.json">P100</a></p><p>Pending chapter review · R189, R190, R191, R192, R193, R194</p></details>
-<details><summary><span>Clock models and inference</span><span>10/35</span><span>30</span><span>4/6</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P067/registry.json">P067</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P083/registry.json">P083</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P092/registry.json">P092</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P093/registry.json">P093</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P096/registry.json">P096</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P101/registry.json">P101</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P102/registry.json">P102</a></p><p>Pending chapter review · R197, R198</p></details>
+<details><summary><span>Clock models and inference</span><span>15/40</span><span>35</span><span>5/7</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P067/registry.json">P067</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P083/registry.json">P083</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P092/registry.json">P092</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P093/registry.json">P093</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P096/registry.json">P096</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P101/registry.json">P101</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P102/registry.json">P102</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P103/registry.json">P103</a></p><p>Pending chapter review · R197, R198</p></details>
 <details><summary><span>Gravity and compact stars</span><span>0/50</span><span>0</span><span>—</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P023/registry.json">P023</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P024/registry.json">P024</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P025/registry.json">P025</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P026/registry.json">P026</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P027/registry.json">P027</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P028/registry.json">P028</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P029/registry.json">P029</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P031/registry.json">P031</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P032/registry.json">P032</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P068/registry.json">P068</a></p><p>Pending chapter review · —</p></details>
 <details><summary><span>Fields and sources</span><span>0/50</span><span>0</span><span>—</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P035/registry.json">P035</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P036/registry.json">P036</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P037/registry.json">P037</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P038/registry.json">P038</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P039/registry.json">P039</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P040/registry.json">P040</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P041/registry.json">P041</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P042/registry.json">P042</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P088/registry.json">P088</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P095/registry.json">P095</a></p><p>Pending chapter review · —</p></details>
 <details><summary><span>Matter and equations of state</span><span>0/15</span><span>0</span><span>—</span></summary><p>Registries · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P046/registry.json">P046</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P047/registry.json">P047</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P048/registry.json">P048</a></p><p>Pending chapter review · —</p></details>
@@ -408,7 +415,7 @@ nav .domain:last-of-type{margin-bottom:20px}
 <a class="step" href="#R194-F05">05 · Lost sign</a>
 </details>
 </details>
-<details class="domain" name="domains"><summary><small>Part 06 · 26–31</small>Clock models and inference</summary>
+<details class="domain" name="domains"><summary><small>Part 06 · 26–32</small>Clock models and inference</summary>
 <details name="chapters"><summary>26 · Fixed-energy clocks</summary>
 <a class="step" href="#R195-F01">01 · Change of measure</a>
 <a class="step" href="#R195-F02">02 · Allowed moments</a>
@@ -450,6 +457,13 @@ nav .domain:last-of-type{margin-bottom:20px}
 <a class="step" href="#R200-F03">03 · Joint count intervals</a>
 <a class="step" href="#R200-F04">04 · Graph threshold</a>
 <a class="step" href="#R200-F05">05 · Known equal gains</a>
+</details>
+<details name="chapters"><summary>32 · Overlapping windows</summary>
+<a class="step" href="#R212-F01">01 · Shared events</a>
+<a class="step" href="#R212-F02">02 · Third vertex</a>
+<a class="step" href="#R212-F03">03 · Ratio intervals</a>
+<a class="step" href="#R212-F04">04 · Exact tolerance</a>
+<a class="step" href="#R212-F05">05 · Shared fraction</a>
 </details>
 </details>
 <a href="#sources">Sources &amp; checks</a>
@@ -2441,7 +2455,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-151</a></p>
 </section>
 <div class="part" id="part-inference" role="region" aria-labelledby="heading-inference">
-<b>Part 06 &nbsp; / &nbsp; Chapters 26–31</b>
+<b>Part 06 &nbsp; / &nbsp; Chapters 26–32</b>
 <h2 id="heading-inference">Clock models and inference</h2>
 <p>Which durations and scale ratios can we recover when calibration is incomplete or changes during a measurement?</p>
 <div><a href="#R195-F01"><b>26</b> Fixed-energy clocks</a>
@@ -2450,6 +2464,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <a href="#R198-F01"><b>29</b> A joint clock test</a>
 <a href="#R199-F01"><b>30</b> One calibration</a>
 <a href="#R200-F01"><b>31</b> Two windows and their union</a>
+<a href="#R212-F01"><b>32</b> Overlapping windows</a>
 </div>
 </div>
 <section id="R195-F01">
@@ -2939,6 +2954,107 @@ The extra comparison must supply a separation larger than the admissible variati
 <div class="note"><b>Scope</b><br>These finite tests exclude combinations of the stipulated clock responses, gain laws, event sharing and uncertainty. A fit constructs possible positive histories without identifying the underlying physical dynamics. Partially overlapping windows require an additional intersection action.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P102/paper.pdf">P102 · Full proof and equation sheet</a></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R200">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-167</a></p>
+</section>
+<section id="R212-F01">
+<b>R212 · F01 · Overlapping windows</b>
+<h2>Which signal was counted twice?</h2>
+<p>Two recordings cover different events but share a positive piece I. Window 3 covers their union. A fourth reading may measure I directly. Keep the three clock responses of <a href="#R200-F01">chapter 31</a>, with positive stable species factors and one gain per recording.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>W</mi><mn>1</mn></msub><mo>=</mo><msub><mi>E</mi><mn>1</mn></msub><mo>∪</mo><mi>I</mi><mo separator="true">,</mo><mspace width="1em"/><msub><mi>W</mi><mn>2</mn></msub><mo>=</mo><msub><mi>E</mi><mn>2</mn></msub><mo>∪</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">W_1=E_1\cup I,\quad W_2=E_2\cup I</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>W</mi><mn>3</mn></msub><mo>=</mo><msub><mi>E</mi><mn>1</mn></msub><mo>∪</mo><msub><mi>E</mi><mn>2</mn></msub><mo>∪</mo><mi>I</mi><mo separator="true">,</mo><mspace width="1em"/><msub><mi>W</mi><mn>4</mn></msub><mo>=</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">W_3=E_1\cup E_2\cup I,\quad W_4=I</annotation></semantics></math>
+</div>
+<p>The three pieces E₁, E₂ and I are pairwise disjoint. Each contributes positive actions in both energy channels. For unwrapped cycle counts N and positive gains g applied after integration, use corrected columns X.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mi>j</mi></msub><mo>=</mo><msub><mi>N</mi><mi>j</mi></msub><mi mathvariant="normal">/</mi><msub><mi>g</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">X_j=N_j/g_j</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><msub><mi>X</mi><mn>2</mn></msub><mo>=</mo><msub><mi>X</mi><mn>3</mn></msub><mo>+</mo><msub><mi>X</mi><mn>4</mn></msub></mrow><annotation encoding="application/x-tex">X_1+X_2=X_3+X_4</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>&gt;</mo><msub><mi>X</mi><mn>4</mn></msub><mo separator="true">,</mo><mspace width="1em"/><msub><mi>X</mi><mn>2</mn></msub><mo>&gt;</mo><msub><mi>X</mi><mn>4</mn></msub></mrow><annotation encoding="application/x-tex">X_1&gt;X_4,\quad X_2&gt;X_4</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>C</mi><mi>j</mi></msub><mo>=</mo><mi>α</mi><msub><mi>A</mi><mi>j</mi></msub><mo>+</mo><mi>β</mi><msub><mi>B</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">C_j=\alpha A_j+\beta B_j</annotation></semantics></math>
+</div>
+<p>Both coefficients are positive. The two strict vector comparisons enforce positive exclusive pieces. The pure corrected differences determine their actions after division by the species factors. Each piece still admits any positive proper duration by adjusting its constant energies.</p>
+</section>
+<section id="R212-F02">
+<b>R212 · F02 · The extra vertex</b>
+<h2>Can the union exceed both ratios?</h2>
+<p>Yes. Let a, b, u and h be the B/A ratios of the two recordings, union and intersection. Require one positive line C/A = α + β(B/A) for all columns. Divide both corrected rows by the corrected A reading of I. For i = 1, 2 the normalized A reading must exceed both 1 and h/xᵢ. Write it as mᵢ + tᵢ.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>m</mi><mi>i</mi></msub><mo>=</mo><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>1</mn><mo separator="true">,</mo><mi>h</mi><mi mathvariant="normal">/</mi><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="1em"/><msub><mi>t</mi><mi>i</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m_i=\max(1,h/x_i),\quad t_i&gt;0</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>D</mi><mo>=</mo><msub><mi>m</mi><mn>1</mn></msub><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D=m_1+m_2-1</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>v</mi><mn>0</mn></msub><mo>=</mo><mfrac><mrow><msub><mi>m</mi><mn>1</mn></msub><mi>a</mi><mo>+</mo><msub><mi>m</mi><mn>2</mn></msub><mi>b</mi><mo>−</mo><mi>h</mi></mrow><mi>D</mi></mfrac></mrow><annotation encoding="application/x-tex">v_0=\frac{m_1a+m_2b-h}{D}</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo>=</mo><mfrac><mrow><mi>D</mi><msub><mi>v</mi><mn>0</mn></msub><mo>+</mo><msub><mi>t</mi><mn>1</mn></msub><mi>a</mi><mo>+</mo><msub><mi>t</mi><mn>2</mn></msub><mi>b</mi></mrow><mrow><mi>D</mi><mo>+</mo><msub><mi>t</mi><mn>1</mn></msub><mo>+</mo><msub><mi>t</mi><mn>2</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">u=\frac{Dv_0+t_1a+t_2b}{D+t_1+t_2}</annotation></semantics></math>
+</div>
+<p>Any positive mixture of the three vertices can be rescaled to put weight D on the first. The union fills the open interval between the extreme vertices. If all coincide only that point is possible.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>M</mi><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo separator="true">,</mo><mi>h</mi><mo stretchy="false">)</mo><mo>=</mo><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo separator="true">,</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>−</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">M(a,b,h)=\max(a,b,a+b-h)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo>&lt;</mo><mi>M</mi><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo separator="true">,</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">u&lt;M(a,b,h)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mn>1</mn><mi>u</mi></mfrac><mo>&lt;</mo><mi>M</mi><mrow><mo fence="true">(</mo><mfrac><mn>1</mn><mi>a</mi></mfrac><mo separator="true">,</mo><mfrac><mn>1</mn><mi>b</mi></mfrac><mo separator="true">,</mo><mfrac><mn>1</mn><mi>h</mi></mfrac><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\frac1u&lt;M\left(\frac1a,\frac1b,\frac1h\right)</annotation></semantics></math>
+</div>
+<p>Require both inequalities or the full tie a = b = u = h. For a = 2, b = 3 and h = 1, the interval is (2, 4). Two normalized A readings of 3/2 give u = 13/4. The value 4 would require the first channel to vanish on both exclusive pieces.</p>
+</section>
+<section id="R212-F03">
+<b>R212 · F03 · Projected boxes</b>
+<h2>Can different extreme readings certify one fit?</h2>
+<p>At one fixed positive calibration use the <a href="#R200-F03">common-denominator projection</a>. Reject any empty interval. Denote the four remaining B/A intervals by [Lᵢ, Hᵢ]. A point common to all four fits. Otherwise require both tests below.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>L</mi><mn>3</mn></msub><mo>&lt;</mo><mi>M</mi><mo stretchy="false">(</mo><msub><mi>H</mi><mn>1</mn></msub><mo separator="true">,</mo><msub><mi>H</mi><mn>2</mn></msub><mo separator="true">,</mo><msub><mi>L</mi><mn>4</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">L_3&lt;M(H_1,H_2,L_4)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mn>1</mn><msub><mi>H</mi><mn>3</mn></msub></mfrac><mo>&lt;</mo><mi>M</mi><mrow><mo fence="true">(</mo><mfrac><mn>1</mn><msub><mi>L</mi><mn>1</mn></msub></mfrac><mo separator="true">,</mo><mfrac><mn>1</mn><msub><mi>L</mi><mn>2</mn></msub></mfrac><mo separator="true">,</mo><mfrac><mn>1</mn><msub><mi>H</mi><mn>4</mn></msub></mfrac><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\frac1{H_3}&lt;M\left(\frac1{L_1},\frac1{L_2},\frac1{H_4}\right)</annotation></semantics></math>
+</div>
+<p>The ratio map is continuous as a, b and h move over their intervals and the two positive weights vary. Its image is connected. The right sides are the largest limiting union ratio and its largest limiting reciprocal. Every interior value can occur even if the two limits come from different tuples. Only a full tie can attain an extreme.</p>
+<p>With unknown calibration, ask for a single positive pair α, β satisfying this system. Splitting the finite choices of extrema and clearing positive denominators leaves polynomial comparisons in two variables.</p>
+</section>
+<section id="R212-F04">
+<b>R212 · F04 · Error threshold</b>
+<h2>How much uncertainty restores consistency?</h2>
+<p>Assume one positive calibration line already fits the nominal columns. Give each count the same natural-log half-width ε. Any pure counts inside their boxes produce a permitted C by positive addition. Thus each ratio fills its full band [x/q, xq].</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>q</mi><mo>=</mo><msup><mi>e</mi><mrow><mn>2</mn><mi>ε</mi></mrow></msup><mo separator="true">,</mo><mspace width="1em"/><mi>K</mi><mo>=</mo><msup><mi>q</mi><mn>2</mn></msup><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">q=e^{2\varepsilon},\quad K=q^2\ge1</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo separator="true">,</mo><mi>u</mi><mo separator="true">,</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P(a,b,u,h)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>=</mo><mi>min</mi><mo>⁡</mo><mrow><mo fence="true">(</mo><mfrac><mi>u</mi><mrow><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo stretchy="false">)</mo></mrow></mfrac><mo separator="true">,</mo><mfrac><mrow><mi>u</mi><mo>+</mo><mi>h</mi></mrow><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow></mfrac><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">=\min\left(\frac{u}{\max(a,b)},\frac{u+h}{a+b}\right)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>Q</mi><mo>=</mo><mi>P</mi><mo stretchy="false">(</mo><mn>1</mn><mi mathvariant="normal">/</mi><mi>a</mi><mo separator="true">,</mo><mn>1</mn><mi mathvariant="normal">/</mi><mi>b</mi><mo separator="true">,</mo><mn>1</mn><mi mathvariant="normal">/</mi><mi>u</mi><mo separator="true">,</mo><mn>1</mn><mi mathvariant="normal">/</mi><mi>h</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">Q=P(1/a,1/b,1/u,1/h)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>S</mi><mo>=</mo><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>P</mi><mo separator="true">,</mo><mi>Q</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">S=\max(P,Q)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>T</mi><mo>=</mo><mfrac><mrow><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo separator="true">,</mo><mi>u</mi><mo separator="true">,</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><mrow><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo separator="true">,</mo><mi>u</mi><mo separator="true">,</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">T=\frac{\max(a,b,u,h)}{\min(a,b,u,h)}</annotation></semantics></math>
+</div>
+<p>Substitution in the interval tests gives two ways to fit. The strict hull needs K above S. A common point needs K at least T.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>K</mi><mo>&gt;</mo><mi>S</mi><mspace width="1em"/><mtext>or</mtext><mspace width="1em"/><mi>K</mi><mo>≥</mo><mi>T</mi></mrow><annotation encoding="application/x-tex">K&gt;S\quad\text{or}\quad K\ge T</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>ε</mi><mi>inf</mi><mo>⁡</mo></msub><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mi>ln</mi><mo>⁡</mo><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>1</mn><mo separator="true">,</mo><mi>S</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\varepsilon_{\inf}=\frac14\ln\max(1,S)</annotation></semantics></math>
+</div>
+<p>For (2, 3, 9/2, 1) the answer is K &gt; 11/10. At (1, 1, 4, 4) equality at K = 4 fits. Outside the nominal-line family, separate tests can miss the <a href="#R200-F04">cubic obstruction</a>. See the four-column proof on page 6 of P103.</p>
+</section>
+<section id="R212-F05">
+<b>R212 · F05 · Inverse overlap</b>
+<h2>How much of the first signal is shared?</h2>
+<p>Let r be the fraction of total first-channel action from I. Divide all corrected readings by the corrected union A. Call the first two pairs (wᵢ, zᵢ), the union (1, u) and the intersection (r, c).</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><msub><mi>A</mi><mn>4</mn></msub><mi mathvariant="normal">/</mi><msub><mi>g</mi><mn>4</mn></msub></mrow><mrow><msub><mi>A</mi><mn>3</mn></msub><mi mathvariant="normal">/</mi><msub><mi>g</mi><mn>3</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">r=\frac{A_4/g_4}{A_3/g_3}</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>w</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo>−</mo><msub><mi>w</mi><mn>1</mn></msub><mo separator="true">,</mo><mspace width="1em"/><mi>r</mi><mo>&lt;</mo><msub><mi>w</mi><mn>1</mn></msub><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">w_2=1+r-w_1,\quad r&lt;w_1&lt;1</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>c</mi><mo>&lt;</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><msub><mi>z</mi><mn>1</mn></msub><mo separator="true">,</mo><msub><mi>z</mi><mn>2</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">0&lt;c&lt;\min(z_1,z_2)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo>=</mo><msub><mi>z</mi><mn>1</mn></msub><mo>+</mo><msub><mi>z</mi><mn>2</mn></msub><mo>−</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">u=z_1+z_2-c</annotation></semantics></math>
+</div>
+<p>Without the fourth reading, take a ≤ b and vary w₁ between r and 1. The lowest possible limit for u occurs where the two B contributions cross or when w₁ reaches its upper limit. The largest limit places weight one on b.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>max</mi><mo>⁡</mo><mrow><mo fence="true">(</mo><mi>r</mi><mi>b</mi><mo separator="true">,</mo><mfrac><mrow><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo stretchy="false">)</mo><mi>a</mi><mi>b</mi></mrow><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow></mfrac><mo fence="true">)</mo></mrow><mo>&lt;</mo><mi>u</mi><mo>&lt;</mo><mi>b</mi><mo>+</mo><mi>r</mi><mi>a</mi></mrow><annotation encoding="application/x-tex">\max\left(rb,\frac{(1+r)ab}{a+b}\right)&lt;u&lt;b+ra</annotation></semantics></math>
+</div>
+<p>For the fixed calibration of F03, use the lower ratio endpoints for the smallest limit and the upper endpoints for the largest. With no intersection reading the exact range is open. Reject if the lower end meets or exceeds the upper end.</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>r</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi></mrow></msub><mo>=</mo><mi>max</mi><mo>⁡</mo><mrow><mo fence="true">(</mo><mn>0</mn><mo separator="true">,</mo><mfrac><mrow><msub><mi>L</mi><mn>3</mn></msub><mo>−</mo><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><msub><mi>H</mi><mn>1</mn></msub><mo separator="true">,</mo><msub><mi>H</mi><mn>2</mn></msub><mo stretchy="false">)</mo></mrow><mrow><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><msub><mi>H</mi><mn>1</mn></msub><mo separator="true">,</mo><msub><mi>H</mi><mn>2</mn></msub><mo stretchy="false">)</mo></mrow></mfrac><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_{\rm lo}=\max\left(0,\frac{L_3-\max(H_1,H_2)}{\min(H_1,H_2)}\right)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>r</mi><mrow><mi mathvariant="normal">h</mi><mi mathvariant="normal">i</mi></mrow></msub><mo>=</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>1</mn><mo separator="true">,</mo><msub><mi>H</mi><mn>3</mn></msub><mi mathvariant="normal">/</mi><msub><mi>L</mi><mn>1</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">r_{\rm hi}=\min(1,H_3/L_1)</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>+</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>1</mn><mo separator="true">,</mo><msub><mi>H</mi><mn>3</mn></msub><mi mathvariant="normal">/</mi><msub><mi>L</mi><mn>2</mn></msub><mo stretchy="false">)</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">+\min(1,H_3/L_2)-1</annotation></semantics></math>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>r</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi></mrow></msub><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><msub><mi>r</mi><mrow><mi mathvariant="normal">h</mi><mi mathvariant="normal">i</mi></mrow></msub></mrow><annotation encoding="application/x-tex">r_{\rm lo}&lt;r&lt;r_{\rm hi}</annotation></semantics></math>
+</div>
+<figure class="inference" id="share-plot" hidden>
+<figcaption><strong>One union, three possible conclusions</strong><br>Exact ratios a = 2, b = 3 and u = 9/2. All columns use C = A + B. Choose the reading for the intersection.</figcaption>
+<div class="cycle-switch" id="share-choices">
+<button type="button" aria-pressed="false">Unmeasured</button>
+<button type="button" aria-pressed="true">h = 1/4</button>
+<button type="button" aria-pressed="false">h = 1</button>
+</div>
+<div class="share-axis" aria-hidden="true"><div class="share-track"><div id="share-band"></div></div><div class="share-labels"><span>70%</span><span>80%</span><span>90%</span><span>100%</span></div></div>
+<div class="answer" id="share-answer" aria-live="polite"></div>
+<p>Open circles mark excluded limits. The axis shows a fraction of integrated A, whose relation to elapsed time depends on the energy history.</p>
+</figure>
+<p>With a measured intersection impose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mn>4</mn></msub><mi>r</mi><mo>≤</mo><mi>c</mi><mo>≤</mo><msub><mi>H</mi><mn>4</mn></msub><mi>r</mi></mrow><annotation encoding="application/x-tex">L_4r\le c\le H_4r</annotation></semantics></math> as well as the two window bounds on zᵢ and the union bounds on u. Elimination of the linear variables gives the exact remaining interval. At (2, 3, 9/2) the open range (3/4, 1) narrows to (6/7, 10/11) if h = 1/4. Taking h = 1 rules out a fit.</p>
+<div class="note"><b>Gain check</b><br>Known equal gains force the signed addition on the counts themselves. With free gains a valid action history can still violate that raw sum. The predicted fraction concerns a stipulated clock model.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P103/paper.pdf">P103 · Full derivation</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R212/RUN-001.md">Evidence E-168 and exact controls</a></p>
 </section>
 </article></main>
 <footer id="sources"><div>
@@ -3450,6 +3566,26 @@ document.getElementById('cycle-plot').hidden=false;
  buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)));
  options.forEach((name,i)=>get(name).addEventListener('click',()=>show(i)));
  select(0);get('plot').hidden=false;
+})();
+(()=>{
+ const cases=[
+  [3/4,1,'3/4 < r < 1. More than 75% of A must come from the shared events.'],
+  [6/7,10/11,'6/7 < r < 10/11. The shared contribution lies between about 85.7% and 90.9%.'],
+  [0,0,'No fit. The largest limiting union ratio is 4, below the required 9/2.']
+ ];
+ const buttons=[...document.querySelectorAll('#share-choices button')];
+ const band=document.getElementById('share-band');
+ function select(index){
+  const [low,high,message]=cases[index];
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+  band.hidden=low===high;
+  band.style.left=(low-0.7)/0.3*100+'%';
+  band.style.width=(high-low)/0.3*100+'%';
+  document.getElementById('share-answer').textContent=message;
+ }
+ buttons.forEach((button,i)=>button.addEventListener('click',()=>select(i)));
+ select(1);
+ document.getElementById('share-plot').hidden=false;
 })();
 </script>
 </html>

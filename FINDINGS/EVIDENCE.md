@@ -224,3 +224,7 @@ Working-paper results under explicit assumptions. All examples are development c
 ## Session 21 · Shared exposure
 
 - E-167 · [R200](../experiments/R200/RUN-001.md), plan 1f25e00. Two disjoint windows and their measured union satisfy one positive calibration line and either strict order of the pure ratios or full coincidence. Closed count boxes admit a finite joint linear test. With common log width and incompatible nominal order, the exact limiting threshold is a minimum over eight log-difference graph branches, each computed by a maximum over simple cycles. Equality is allowed exactly when the common-point branch attains this minimum. [P102](../papers/P102/paper.pdf) · [Independent review](../experiments/R200/review.md) · [Threshold review](../experiments/R200/threshold-review.md). Conditional response laws, no observations.
+
+## Session 22 · Overlapping records
+
+- E-168 · [R212](../experiments/R212/RUN-001.md), plan 5a7cd98 and amendment b781418. For the stipulated three positive clock responses, additivity of two overlapping windows reduces to a strict ratio hull or full tie. The corrected first-channel share of the intersection is bounded even when that column is missing. For ratios (2,3,9/2) the sharp interval is (3/4,1), and observing h=1/4 narrows it to (6/7,10/11). Proper duration remains free. [P103](../papers/P103/paper.pdf) · [Checks](../experiments/R212/check.py) · [Independent projection review](../experiments/R212/projection-review.md).
