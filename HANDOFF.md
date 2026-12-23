@@ -803,3 +803,15 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 13 complete
+
+[R182 / E-139](experiments/R182/RUN-001.md), plan 0a46c89, checked 872b660. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 127 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze spheroidal walls. Curvature → equilibrium → energy minimum → smoothness → shape penalty.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R182/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```

@@ -79,3 +79,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R180](../experiments/R180/RUN-001.md) · Moving boundaries and integrated trace. Next freeze the surface energy question. Stress balance → wall energy → slack → saturation → local counterexample.
 
 [R181](../experiments/R181/RUN-001.md) · Radiation wall energy and anisotropy. Next freeze the star-shaped saturation test. Surface moments → curvature defect → rigidity → cap obstruction.
+
+[R182](../experiments/R182/RUN-001.md) · Sphere rigidity under exact saturation. Next freeze spheroidal walls. Curvature → equilibrium → energy minimum → smoothness → shape penalty.
