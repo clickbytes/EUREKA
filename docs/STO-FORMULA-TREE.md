@@ -87,3 +87,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R184](../experiments/R184/RUN-001.md) · Radial equilibrium and zero stiffness. Next freeze thermal boundary conditions. Entropy → pressure response → stiffness → capacity threshold → marginal case.
 
 [R185](../experiments/R185/RUN-001.md) · Thermal contact and the marginal sphere. Next freeze photon transfer. Invariant gain → angular cap → recoil → inversion → boundary.
+
+[R186](../experiments/R186/RUN-001.md) · Photon transfer under angular limits. Next freeze misaligned caps. Mean disk → projected recoil → extrema → inverse bounds → oblique control.
