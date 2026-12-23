@@ -863,3 +863,15 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 18 complete
+
+[R187 / E-144](experiments/R187/RUN-001.md), plan cefbfc9, checked 4378d4e. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 128 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze the donor. Two mass shells → packet cost → recoil loss → inverse → small transfer.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R187/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```

@@ -16,7 +16,7 @@ flowchart TD
 
 Can two transfers at different speeds distinguish the phase anchor when raw impulse and timing share an error?
 
-Join R169 with the finite R168 budget using raw channels. Specify angular support of any photon packet (R186). Separate common errors from independently bounded errors as in R172. Test joint raw feasibility before marginal envelopes as in R173.
+Join R169 with the finite R168 budget using raw channels. Specify the photon support and its orientation (R186–187). Separate common errors from independently bounded errors as in R172. Test joint raw feasibility before marginal envelopes as in R173.
 
 ### [P071/F03](../papers/P071/registry.json) · 0.848
 

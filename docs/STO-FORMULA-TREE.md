@@ -89,3 +89,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R185](../experiments/R185/RUN-001.md) · Thermal contact and the marginal sphere. Next freeze photon transfer. Invariant gain → angular cap → recoil → inversion → boundary.
 
 [R186](../experiments/R186/RUN-001.md) · Photon transfer under angular limits. Next freeze misaligned caps. Mean disk → projected recoil → extrema → inverse bounds → oblique control.
+
+[R187](../experiments/R187/RUN-001.md) · Tilted photon caps and recoil. Next freeze the donor. Two mass shells → packet cost → recoil loss → inverse → small transfer.
