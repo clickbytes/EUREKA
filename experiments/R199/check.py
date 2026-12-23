@@ -187,3 +187,67 @@ union_gap = 3-(w1+2*w2)/(w1+w2)
 equal(union_gap, (2*w1+w2)/(w1+w2))
 require(sp.factor(union_gap).is_positive)
 print("R199 F01–F05: count boxes, strict and attained thresholds, triple and union PASS")
+
+
+# F03 supplement. Normalize only after eliminating the original count boxes.
+def direct_budget(columns):
+    from itertools import combinations
+
+    points = sorted((sp.S(y)/x, sp.S(c)/x) for x, y, c in columns)
+    closed = sp.S.One
+    strict = sp.S.Zero
+    for (xi, yi), (xj, yj) in combinations(points, 2):
+        if xi == xj:
+            closed = max(closed, yi/yj, yj/yi)
+        else:
+            strict = max(strict, yi/yj, xi*yj/(xj*yi))
+    for (xi, yi), (xj, yj), (xk, yk) in combinations(points, 3):
+        if xi < xj < xk:
+            chord = ((xk-xj)*yi+(xj-xi)*yk)/(xk-xi)
+            closed = max(closed, yj/chord, chord/yj)
+    return max(closed, strict), closed > strict
+
+
+def check_direct(columns, expected, attained):
+    require(direct_budget(columns) == (expected, attained))
+    budget, (lo, hi) = best_spread(columns)
+    equal(budget, expected)
+    require((lo <= hi and hi > 0 and lo < 1) == attained)
+    require((solve(bands(columns, sp.sqrt(expected))) is not None) == attained)
+
+
+check_direct([(3, 5, 7)], 1, True)
+check_direct(good, 1, True)
+check_direct(bad, sp.Rational(5, 4), False)
+check_direct([(y, x, c) for x, y, c in bad], sp.Rational(5, 4), False)
+check_direct([(1, 2, 1), (2, 4, 4)], 2, True)
+check_direct([(1, 2, 4), (2, 4, 8)], 1, True)
+check_direct(triple, sp.Rational(12, 11), True)
+# Middle below its chord, with unequal spacings and permuted input.
+check_direct([(1, 4, 5), (1, 1, 2), (2, 4, 5)], sp.Rational(6, 5), True)
+# A repeated x and the chord both give 12/11. Equality survives.
+check_direct([(2, 6, 7), (4, 8, 11), (1, 1, 2), (1, 2, 3)],
+             sp.Rational(12, 11), True)
+# Ties with a strict pair exclude equality, in either sign boundary.
+check_direct([(1, 1, 2), (1, 2, 1), (1, 3, 2)], 2, False)
+check_direct([(1, 1, 1), (1, 2, 4), (1, 3, 3)], 2, False)
+check_direct([(1, 1, 2), (1, 2, 2)], 1, False)
+check_direct([(1, 1, 1), (1, 2, 2)], 1, False)
+print("R199 F03: direct pair and triple budgets, ties and attainment PASS")
+
+# Independent checks of a strict tie and the reverse direction of interpolation.
+check_direct([(1, 1, 2), (1, 2, 3), (1, 3, 2)], sp.Rational(3, 2), False)
+check_direct([(1, 1, 2), (1, 1, 3), (1, 2, 2)], sp.Rational(3, 2), False)
+reverse = [(1, 1, 2), (1, 2, sp.Rational(5, 2)), (1, 3, sp.Rational(7, 2))]
+check_direct(reverse, sp.Rational(11, 10), True)
+
+# Symmetric reconstruction stays in the original count box.
+for data, budget in [(reverse, sp.Rational(11, 10)), (triple, K)]:
+    boxes = bands(data, sp.sqrt(budget))
+    alpha, beta = solve(boxes)
+    for (x, y, c), box in zip(data, boxes):
+        r = sp.sqrt(c/(alpha*x+beta*y))
+        equal(alpha*r*x+beta*r*y, c/r)
+        for actual, (low, high) in zip((r*x, r*y, c/r), box):
+            require(low <= actual <= high)
+print("R199 F03: tied bounds, reverse chord and symmetric count reconstruction PASS")
