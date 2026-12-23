@@ -1984,6 +1984,17 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p>One factor exp(ε) comes from each side of the mixture equation. Intersecting the s intervals requires G(t) ≤ K for some 0 &lt; t &lt; 1.</p>
 <div class="eq">ε<sub>inf</sub> = ¼ ln min<sub>[0,1]</sub> G(t)</div>
 <p>For the limiting value include 0 and 1. Between crossings of the lines dⱼ, the ratio G has a derivative of fixed sign or zero. Check all crossings and endpoints. Equality fits only if some minimizing t is strictly between 0 and 1. A flat minimum can contain many such values.</p>
+<details><summary>Calculate the limit directly from pairs and triples</summary>
+<p>Use the observed ratios xᵢ = Bᵢ/Aᵢ and yᵢ = Cᵢ/Aᵢ. The error intervals apply to the original counts. Dividing the bound on the weighted sum by the observed Aᵢ gives a strip in the coefficient plane.</p>
+<div class="eq">yᵢ/q ≤ α + βxᵢ ≤ q yᵢ</div>
+<p><strong>Strict bounds.</strong> Start U at 0. For every xᵢ &lt; xⱼ, keep the maximum of U and the following two numbers. The line must have positive slope and intercept.</p>
+<div class="eq">yᵢ/yⱼ &nbsp; and &nbsp; (xᵢ yⱼ)/(xⱼ yᵢ)</div>
+<p><strong>Weak bounds.</strong> Start W at 1. Whenever xᵢ = xⱼ, include both yᵢ/yⱼ and yⱼ/yᵢ in the maximum W. For every xᵢ &lt; xⱼ &lt; xₖ take the interpolated height m of the two outer points at xⱼ. Include yⱼ/m and m/yⱼ in W.</p>
+<div class="eq">m = [(xₖ − xⱼ)yᵢ + (xⱼ − xᵢ)yₖ] / (xₖ − xᵢ)</div>
+<p>Apply the <a href="#R199-F03">three-set argument</a> to the strips and one open positive quadrant. Two strips with the quadrant give the pair bounds. Three strips alone require the middle height interval to meet [m/q, qm]. Repeated coordinates need only a common height at each distinct x. A finite family of intervals with pairwise overlap has a common point.</p>
+<div class="eq">Fit iff K &gt; U and K ≥ W<br>ε<sub>inf</sub> = ¼ ln max(U,W)<br>Equality fits iff W &gt; U</div>
+<p>For x = (1,2,3) and y = (2,3,2) both maxima equal 3/2. The chord reaches the middle interval, but the last pair would require a nonpositive slope. This tie excludes equality. <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R199/direct-review.md">Independent proof</a></p>
+</details>
 <figure class="inference" id="mix-plot" hidden>
 <figcaption><strong>Is the limiting calibration allowed?</strong><br>Compare the required ratio G(t) with the budget K. Choose a table to start at its exact threshold.</figcaption>
 <div class="cycle-switch"><button type="button" aria-pressed="true" id="mix-pair">Two windows</button><button type="button" aria-pressed="false" id="mix-triple">Three windows</button></div>

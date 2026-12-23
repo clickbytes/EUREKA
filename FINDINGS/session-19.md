@@ -35,6 +35,12 @@ Let ε be the common half-width on the natural log of each count relative to a c
 
 In the second row, H₂ < 2H₁ because α > 0. Equality at the limiting budget would require α = 0. The [construction](../experiments/R199/construction.md) proves sufficiency above the threshold. In the last row, the gains 1 and 5/3 absorb the discrepancy exactly. The atlas control at R199/F04 shows why the equality sign changes.
 
+## A direct formula for the limiting budget
+
+Page 6 of P101 gives a second calculation using only the reported ratios x = B/A and y = C/A after the original count intervals have been eliminated. Each ordered pair with increasing x gives strict bounds on K = exp(4ε). Repeated coordinates and deviations from the line joining two outer points give weak bounds.
+
+Let U be the largest strict bound or zero if none occur. Let W be the largest weak bound including 1. Then **ε infimum = ln(max(U,W))/4**. Equality works precisely when W > U. The table above has x = (1,2,3). The outer line has middle height 11/4, so the ratio of 3 to that height is 12/11. Every strict bound is smaller than one. See [supplement cf8393f](../experiments/R199/PLAN-F03.md) and [the proof](../experiments/R199/direct-review.md) for the full expression and a tie that rejects equality.
+
 ## Scope and reproducibility
 
 These are exact examples with visible inputs. They provide no experimental evidence for the proposed clock responses. The comparison uses [STO at 27f8d86](../experiments/R199/sources.md), full commit 27f8d868ed16cc121bd908dd641cb5859611d6a4, and EUREKA baseline 64332c6897b6a259f5c44f9e35a42936bd876edd. [Plan ac57612](../experiments/R199/PLAN.md) preceded execution. The three-window control and a tighter interval control were added during review.
