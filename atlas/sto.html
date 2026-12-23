@@ -61,7 +61,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a><a href="#R185-F01">16 · Thermal contact</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a><a href="#R185-F01">16 · Thermal contact</a><a href="#R186-F01">17 · Photon transfer</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -190,6 +190,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R185-F03">03 · Stiffness</a>
 <a class="step" href="#R185-F04">04 · Capacity</a>
 <a class="step" href="#R185-F05">05 · Fold</a>
+</details>
+<details><summary>17 · Photon transfer</summary>
+<a class="step" href="#R186-F01">01 · Invariant gain</a>
+<a class="step" href="#R186-F02">02 · Allowed means</a>
+<a class="step" href="#R186-F03">03 · Momentum</a>
+<a class="step" href="#R186-F04">04 · Inverse</a>
+<a class="step" href="#R186-F05">05 · Four costs</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -957,6 +964,50 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>The second log derivative of P at the peak is −9/4. Integrating −F dR gives the cubic for total energy E, with U<sub>*</sub> the cavity radiation energy alone. Force points inward on both sides. The fold is a stationary inflection. These conclusions concern quasistatic radial changes only. They leave thermalization rates, inertia and shape modes open.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R185/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-142</a></p>
 </section>
+<section id="R186-F01">
+<b>Chapter 17 &nbsp; / &nbsp; R186 · F01 · External absorption</b>
+<h2>Which rest-energy gains can a photon cap supply?</h2>
+<p>Take the receiver and its walls as one body in a flat laboratory. Here U = Mc² &gt; 0 is its entire initial rest energy. Let E = γU and P = cp<sub>z</sub> = βE ≥ 0, with velocity along +z. These three quantities are in joules. The body absorbs photons of total laboratory energy W &gt; 0, without any other work or losses.</p>
+<div class="eq">m = Σ Wᵢnᵢ/W &nbsp; · &nbsp; t = m<sub>z</sub><br>(U + Q)² = (E + W)² − |Pẑ + Wm|²</div>
+<p>Each nᵢ is a unit propagation direction. Subtract the initial invariant E² − P² = U². The packet momentum is Wm/c, so the packet’s own squared rest energy contributes to the gain.</p>
+<div class="eq">D = Q(2U + Q) = 2W(E − Pt) + W²(1 − |m|²)<br>Q = √(U² + D) − U</div>
+<p>D has units J². Since E &gt; P and |m| ≤ 1, W &gt; 0 gives Q &gt; 0. For the empty packet Q = 0 without defining m. At t = 0 a transverse ray gives D = 2EW. Two equal opposite transverse rays give 2EW + W² at the same W.</p>
+</section>
+<section id="R186-F02">
+<b>R186 · F02 &nbsp; / &nbsp; Allowed directions</b>
+<h2>Which mean directions can finite beams realize?</h2>
+<p>Require every photon to satisfy n<sub>z</sub> ≥ μ, with −1 ≤ μ ≤ 1. Averaging gives t ≥ μ and |m| ≤ 1. Both conditions together suffice. For fixed t let h = √(1 − t²) and let ρ ≤ h be the magnitude of the transverse mean. Choose a transverse unit vector e along that mean, arbitrary if it vanishes.</p>
+<div class="eq">n<sub>±</sub> = tẑ ± he &nbsp; · &nbsp; W<sub>±</sub>/W = (1 ± ρ/h)/2</div>
+<p>These nonnegative shares reproduce m. Drop any zero share. When h = 0 use the single axial ray. Since t ≤ 1, the minimum gain occurs for a forward ray.</p>
+<div class="eq">D<sub>min</sub> = 2W(E − P)</div>
+<p>At P = 0 every single ray minimizes. A head-on ray gives 2W(E + P) and requires μ = −1. Two opposite directions can both be admitted exactly when μ ≤ 0, as an equatorial pair demonstrates.</p>
+</section>
+<section id="R186-F03">
+<b>R186 · F03 &nbsp; / &nbsp; Recoil</b>
+<h2>How much momentum can the packet cancel?</h2>
+<p>At fixed W maximize final rest energy by minimizing the squared final momentum times c², (P + Wt)² + W²ρ². Set ρ = 0 with equal transverse shares in F02. The nearest admissible t to −P/W is t<sub>*</sub> = max(μ, −P/W).</p>
+<div class="eq">D<sub>max</sub> = (E + W)² − U² − [max(0,P + μW)]²</div>
+<p>If P + μW &gt; 0, the optimum lies on the rim and gives 2W(E − Pμ) + (1 − μ²)W². Otherwise the receiver stops and Q<sub>max</sub> = E + W − U. With μ = −1 a head-on ray is optimal up to W = P. Above that value the optimum avoids reversing the receiver.</p>
+<p>Interpolate the mean along the line from ẑ to t<sub>*</sub>ẑ. It stays admissible. Continuity gives every gain between the extremes using at most two rays per mean.</p>
+</section>
+<section id="R186-F04">
+<b>R186 · F04 &nbsp; / &nbsp; Inverse interval</b>
+<h2>How much laboratory energy supplies a chosen gain?</h2>
+<p>Fix Q &gt; 0 and D = Q(2U + Q). Both envelopes increase strictly with W. The rim derivative is 2(E − Pμ) + 2(1 − μ²)W &gt; 0 and the stopping derivative is 2(E + W) &gt; 0. They agree where P + μW = 0. Inverting the lower envelope gives the largest allowed W.</p>
+<div class="eq">W<sub>max</sub> = D/[2(E − P)]<br>W<sub>stop</sub> = U + Q − E</div>
+<p>Use W<sub>min</sub> = W<sub>stop</sub> only if W<sub>stop</sub> &gt; 0 and P + μW<sub>stop</sub> ≤ 0. Otherwise solve the rim quadratic. With B = E − Pμ, its positive root in rationalized form is</p>
+<div class="eq">W<sub>min</sub> = D/[B + √(B² + (1 − μ²)D)]</div>
+<p>Every W between the endpoints works. For μ = 1 only the forward ray remains. For μ = −1 the rim root is D/[2(E + P)] until stopping becomes feasible. At P = 0 and μ ≤ 0 a balanced packet gives W<sub>min</sub> = Q. For μ &gt; 0 use the rim. Only W = 0 gives Q = 0.</p>
+</section>
+<section id="R186-F05">
+<b>R186 · F05 &nbsp; / &nbsp; Matched preparations</b>
+<h2>One invariant gain, four different costs</h2>
+<p>Use U = 4 J, P = 3 J, E = 5 J and Q = 1 J. Then D = 9 J². Keeping momentum fixed requires m = 0. Keeping velocity fixed scales the initial four-momentum by (U + Q)/U, requiring m = βẑ. These are endpoint conditions achieved by photon input alone.</p>
+<div class="eq">Fixed momentum &nbsp; · &nbsp; W = √(E² + D) − E = (√34 − 5) J &nbsp; · &nbsp; μ ≤ 0<br>Fixed velocity &nbsp; · &nbsp; W = γQ = 5/4 J &nbsp; · &nbsp; μ ≤ 3/5<br>Head-on ray &nbsp; · &nbsp; W = 9/16 J &nbsp; · &nbsp; μ = −1<br>Forward ray &nbsp; · &nbsp; W = 9/4 J &nbsp; · &nbsp; all μ</div>
+<p>With unrestricted incidence the fixed-velocity packet can use forward and backward energies 1 J and 1/4 J. Their difference gives cΔp<sub>z</sub> = 3/4 J. The head-on ray costs less than Q because the receiver loses bulk kinetic energy, ΔK = W − Q.</p>
+<div class="note"><b>Choose the system boundary</b><br>As in the <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/moving-calorimeter.md#L5-L21">STO moving calorimeter</a>, a battery inside a larger isolated apparatus can supply the receiver’s four-momentum while losing that amount itself. The whole apparatus then retains its invariant mass. Q measures the receiver’s rest-energy gain without specifying its thermal share.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R186/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-143</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -977,6 +1028,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R183">Chapter 14 · Spheroidal walls · R183</a> · <code>.venv/bin/python experiments/R183/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R184">Chapter 15 · Radial equilibrium · R184</a> · <code>.venv/bin/python experiments/R184/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R185">Chapter 16 · Thermal contact · R185</a> · <code>.venv/bin/python experiments/R185/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R186">Chapter 17 · Photon transfer · R186</a> · <code>.venv/bin/python experiments/R186/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];

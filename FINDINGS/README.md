@@ -1,5 +1,7 @@
 # Research findings
 
+[R186 · Photon transfer](../atlas/sto.html#R186-F01) · [Verification](../experiments/R186/RUN-001.md)
+
 [R185 · Thermal contact](../atlas/sto.html#R185-F01) · [Verification](../experiments/R185/RUN-001.md)
 
 [R184 · Radial equilibrium](../atlas/sto.html#R184-F01) · [Verification](../experiments/R184/RUN-001.md)
