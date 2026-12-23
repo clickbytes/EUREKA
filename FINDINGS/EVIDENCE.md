@@ -188,3 +188,11 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-145 · [R188](../experiments/R188/RUN-001.md). Rest-energy deficit equals combined recoil kinetic energy in the initial common rest frame.
 - E-146 · [R189](../experiments/R189/RUN-001.md). A balanced expanding wall can cool while gaining rest energy. A different wall law reverses the sign.
 - E-147 · [R190](../experiments/R190/RUN-001.md) · [P099@1](../papers/P099/paper.pdf). Three distinct calibrated power responses give a conditional test of constant temperature from two integrated count ratios. An affine response can hide a smooth excursion even in the absolute counts.
+- E-148 · [R191](../experiments/R191/RUN-001.md). Two moments give a sharp span infimum. Continuity excludes two-edge saturation for a varying temperature.
+- E-149 · [R192](../experiments/R192/RUN-001.md). A cubic count detects a signed third moment. Smooth dwell corrections realize the entire open interval.
+- E-150 · [R193](../experiments/R193/RUN-001.md). A shared gain leads to one intersection test. Withholding unit endpoints cuts the four-channel log threshold from ln(11/8)/2 to ln(11/8)/6.
+- E-151 · [R194](../experiments/R194/RUN-001.md). Every finite window design admits indistinguishable histories. A proper-time slope cap D limits the bin error to DΔ/2.
+- E-152 · [R195](../experiments/R195/RUN-001.md). With fixed particle energy and mass-sensitive clocks, two ratios bound the proper fraction sharply. A reciprocal response selects it.
+- E-153 · [R196](../experiments/R196/RUN-001.md). Common modulation can shift the mean by exactly the state range times (√u−√ℓ)/(√u+√ℓ). Positive weighting preserves the zero-variance test.
+- E-154 · [R197](../experiments/R197/RUN-001.md). A four-count ratio cancels species and window gains. Rank two alone does not ensure the prescribed positive composition.
+- E-155 · [R198](../experiments/R198/RUN-001.md). Alternating cycles give the least log tolerance for fixed relative rates. Individual rectangles can understate it.

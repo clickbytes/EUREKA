@@ -56,7 +56,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 #wall-plot output{color:#11685d;font-weight:bold}
 #wall-plot p{margin-bottom:0}
 @media print{figure{break-inside:avoid}#wall-plot input,#wall-plot label{display:none}}
-.chapters{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .chapters a{color:white;border-top:1px solid #619486;border-bottom:0;padding:12px 0 0;font:21px/1.3 Georgia,serif}
 .chapters small{display:block;color:#9fe1ce;margin-bottom:4px}
 .path{margin:18px 0;padding:12px 0;border-block:1px solid #bdcdc6;font-size:15px}
@@ -95,16 +95,34 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 @media(max-width:420px){#thermal-plot{padding:12px}#thermal-plot .legend{font-size:13px;column-gap:12px}}
 #thermal-print{display:none}
 @media print{#thermal-plot .excursion,#thermal-plot fieldset,#thermal-hint{display:none}#thermal-print{display:inline}}
+.inference{margin:24px 0;padding:16px;border:1px solid #b7c6bf;border-radius:8px;background:#fffefa;font-size:15px}
+.inference figcaption strong{font:normal 25px/1.2 Georgia,serif}
+.inference .slide{display:grid;grid-template-columns:1fr auto;margin:16px 0 8px;align-items:center}
+.inference output{font-weight:bold;font-variant-numeric:tabular-nums;color:#07584e}
+.inference input[type="range"]{accent-color:#006862;cursor:pointer;grid-column:1/-1;width:100%;margin:4px 0;min-height:26px}
+.inference svg{height:auto;max-height:340px;margin:6px auto 16px}
+.inference .answer{background:#e3efe8;padding:12px 14px}
+.inference .answer strong{font:normal 22px/1.3 Georgia,serif;color:#07584e}
+.inference .answer p{margin:5px 0 0}
+@media print{.inference input[type="range"]{display:none}}
+.cycle-switch{display:flex;gap:4px;margin:18px 0 8px}
+.cycle-switch button{cursor:pointer;flex:1;background:#eef2ed;color:#173c3d;font:600 14px/1.3 system-ui,sans-serif;border:1px solid #879e95;padding:9px 3px;border-radius:4px}
+.cycle-switch button[aria-pressed=true]{color:white;background:#07584e;border-color:#07584e}
+.cycle-switch button:focus-visible{outline:2px solid #b0440f;outline-offset:1px}
+.eq .term{display:inline-block;max-width:100%}
+@media(max-width:420px){section:is([id^="R191-"],[id^="R192-"],[id^="R193-"],[id^="R194-"],[id^="R195-"],[id^="R196-"],[id^="R197-"],[id^="R198-"]) .eq{font-size:18px;padding:12px}}
 </style>
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>21 chapters · 105 derivation steps · Conditional models and counterexamples</p>
+<p>29 chapters · 145 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#X"><small>01–05</small>Clocks &amp; ratios</a>
 <a href="#R175-F01"><small>06–10</small>Motion &amp; duration</a>
 <a href="#R180-F01"><small>11–16</small>Radiation &amp; walls</a>
 <a href="#R186-F01"><small>17–21</small>Energy &amp; clocks</a>
+<a href="#R191-F01"><small>22–25</small>Thermal histories</a>
+<a href="#R195-F01"><small>26–29</small>Duration &amp; calibration</a>
 </div>
 </div></header>
 <div class="jump"><div>
@@ -270,6 +288,62 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R190-F03">03 · Two histories</a>
 <a class="step" href="#R190-F04">04 · Sharp bounds</a>
 <a class="step" href="#R190-F05">05 · Third clock</a>
+</details>
+<details><summary>22 · Temperature span</summary>
+<a class="step" href="#R191-F01">01 · Invert the ratios</a>
+<a class="step" href="#R191-F02">02 · Strict bound</a>
+<a class="step" href="#R191-F03">03 · Three waits</a>
+<a class="step" href="#R191-F04">04 · Least span</a>
+<a class="step" href="#R191-F05">05 · Alternate law</a>
+</details>
+<details><summary>23 · Cubic response</summary>
+<a class="step" href="#R192-F01">01 · Third moment</a>
+<a class="step" href="#R192-F02">02 · Two squares</a>
+<a class="step" href="#R192-F03">03 · Four waits</a>
+<a class="step" href="#R192-F04">04 · Mirror pair</a>
+<a class="step" href="#R192-F05">05 · Redundant response</a>
+</details>
+<details><summary>24 · Count uncertainty</summary>
+<a class="step" href="#R193-F01">01 · Common gain</a>
+<a class="step" href="#R193-F02">02 · Intersection</a>
+<a class="step" href="#R193-F03">03 · Least tolerance</a>
+<a class="step" href="#R193-F04">04 · Endpoint information</a>
+<a class="step" href="#R193-F05">05 · False agreement</a>
+</details>
+<details><summary>25 · Order in time</summary>
+<a class="step" href="#R194-F01">01 · Repeated cycles</a>
+<a class="step" href="#R194-F02">02 · Finite windows</a>
+<a class="step" href="#R194-F03">03 · Resolution</a>
+<a class="step" href="#R194-F04">04 · Dense record</a>
+<a class="step" href="#R194-F05">05 · Lost sign</a>
+</details>
+<details><summary>26 · Fixed-energy clocks</summary>
+<a class="step" href="#R195-F01">01 · Change of measure</a>
+<a class="step" href="#R195-F02">02 · Allowed moments</a>
+<a class="step" href="#R195-F03">03 · Two quadratics</a>
+<a class="step" href="#R195-F04">04 · Exact interval</a>
+<a class="step" href="#R195-F05">05 · Missing link</a>
+</details>
+<details><summary>27 · Shared scaling</summary>
+<a class="step" href="#R196-F01">01 · Weighting</a>
+<a class="step" href="#R196-F02">02 · Same totals</a>
+<a class="step" href="#R196-F03">03 · Sharp bound</a>
+<a class="step" href="#R196-F04">04 · Two allocations</a>
+<a class="step" href="#R196-F05">05 · Separate factors</a>
+</details>
+<details><summary>28 · Two energy scales</summary>
+<a class="step" href="#R197-F01">01 · From rates to counts</a>
+<a class="step" href="#R197-F02">02 · Four readings</a>
+<a class="step" href="#R197-F03">03 · Calibrated inverse</a>
+<a class="step" href="#R197-F04">04 · A failed fit</a>
+<a class="step" href="#R197-F05">05 · Nonlinear response</a>
+</details>
+<details><summary>29 · A joint clock test</summary>
+<a class="step" href="#R198-F01">01 · Fixed relative rates</a>
+<a class="step" href="#R198-F02">02 · Four errors</a>
+<a class="step" href="#R198-F03">03 · Alternating cycles</a>
+<a class="step" href="#R198-F04">04 · Six readings</a>
+<a class="step" href="#R198-F05">05 · What was excluded?</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1371,15 +1445,395 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <details open><summary>When the exponents repeat</summary>
 <p>If a = 0 then X = 1. If b = 0 then Y = 1. If a = b then X = Y. When all three powers agree, neither ratio carries temperature information. The symmetric expression is undefined in all three cases. With only one independent ratio, every feasible value fits some constant when endpoints are withheld. A band edge can force that constant. A known endpoint can also contradict it.</p>
 <p>For exponents (2, 1, 1), take x = [13 + cos(2πs) + 5 sin(2πs)]/14. It starts and ends at 1. Its first and second moments both equal 13/14. All counts drop by the same factor compared with x = 1. Both calibrated ratios remain 1.</p></details>
-<div class="note"><b>What remains open</b><br>These tests assume calibrated response laws and exact unwrapped phase increments. No actual clock sensitivity or measurement precision has been supplied. If variation is established, how small could the temperature range have been?</div>
+<div class="note"><b>What remains open</b><br>These tests assume calibrated response laws and exact unwrapped phase increments. No actual clock sensitivity or measurement precision has been supplied. If variation is established, <a href="#R191-F04">how small could the temperature range have been?</a></div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P099/paper.pdf">P099 · Paper and equations</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R190/RUN-001.md">Run record and review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-147</a></p>
+</section>
+<section id="R191-F01">
+<b>Chapter 22 &nbsp; / &nbsp; R191 · F01 · Invert the ratios</b>
+<h2>How large must the excursion have been?</h2>
+<div class="path">Builds on <a href="#R190-F02">R190/F02</a><a href="#R190-F05">R190/F05</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R191/RUN-001.md">Evidence E-148</a></div>
+<p>Three co-located clocks travel together for T &gt; 0 seconds of proper time. Their rates divided by their calibrated rates in Hz are 1, x and x², where x = θ/θ₀ is a ratio of temperatures in kelvin. Let x be continuous in a known band 0 &lt; ℓ ≤ x ≤ u. Keep both endpoint readings fixed.</p>
+<p>Divide each unwrapped cycle count by its reference frequency. Take the ratios A/B and C/B of those durations and call them X and Y. Both must be positive. With angle brackets denoting a uniform mean in proper time, divide <em>after</em> integration.</p>
+<div class="eq">X = 1/⟨x⟩ &nbsp; · &nbsp; Y = ⟨x²⟩/⟨x⟩<br>μ = 1/X &nbsp; · &nbsp; V = (XY − 1)/X²</div>
+<p>The mean μ and variance V have no information about time order. V &lt; 0 contradicts the law. At V = 0 the only profile is x ≡ μ, which must fit the band and both endpoints.</p>
+</section>
+<section id="R191-F02">
+<b>R191 · F02 · Strict bound</b>
+<h2>Why does continuity matter?</h2>
+<p>For V &gt; 0, try a containing interval [m,M]. The mean must lie strictly inside it. Write L = μ − m and R = M − μ. Expand the product below. Its term linear in x − μ averages to zero.</p>
+<div class="eq">⟨(x − m)(M − x)⟩ = LR − V &gt; 0</div>
+<p>The integrand is nonnegative. Any continuous nonconstant path spends positive time inside the interval. Equality would require jumping between the edges. In particular, V must be strictly less than (μ − ℓ)(u − μ).</p>
+</section>
+<section id="R191-F03">
+<b>R191 · F03 · Three waits</b>
+<h2>Can a smooth profile match both moments exactly?</h2>
+<p>Yes, if LR &gt; V &gt; 0 and the interval contains the endpoints. Start with waits at m, μ and M. Require their time fractions to sum to one, their centered mean to vanish and their centered second moment to equal V. Solving gives</p>
+<div class="eq">w₋ = V/[L(L + R)]<br>w₀ = 1 − V/(LR)<br>w₊ = V/[R(L + R)]</div>
+<p>All three are positive. Insert four short <a href="#R190-F03">smooth ramps</a> visiting those nodes between the prescribed endpoints. Subtract the ramps’ contributions to duration and both moments, then solve for the waits again. The determinant LR(L + R) stays positive. For sufficiently short ramps every wait remains positive and both extrema are visited.</p>
+<details><summary>A check with finite ramps</summary>
+<p>Take μ = 1, V = 1/8, and initial and final values 1. Follow 1 → 1/2 → 1 → 3/2 → 1 with four linear ramps, each lasting T/16. Insert waits of 5T/24, T/3 and 5T/24. The centered second moment from the ramps is 1/48 and the waits add 5/48, totaling 1/8.</p></details>
+</section>
+<section id="R191-F04">
+<b>R191 · F04 · Least span</b>
+<h2>When is the lower bound a minimum?</h2>
+<p>Let A = μ − ℓ, B = u − μ be the available distances from the mean. Let a and b be the distances the endpoints already require below and above μ, using zero for an absent side. Assume 0 &lt; V &lt; AB. We need a ≤ L ≤ A, b ≤ R ≤ B and LR &gt; V.</p>
+<p>If ab &gt; V the endpoints already give a minimum span θ₀(a + b) in kelvin. Otherwise first allow equality LR = V. On this boundary the width L + V/L decreases until √V and then increases.</p>
+<div class="eq">L<sub>lo</sub> = max(a,V/B)<br>L<sub>hi</sub> = min(A,V/b)<br>L<sub>∗</sub> = min(L<sub>hi</sub>,max(L<sub>lo</sub>,√V))</div>
+<p>Omit V/b when b = 0. The infimum in kelvin is θ₀(L<sub>∗</sub> + V/L<sub>∗</sub>). Moving even a little toward the full band restores strict feasibility. The limiting pair itself fails, including when ab = V.</p>
+<figure class="inference" id="span-plot" hidden>
+<figcaption><strong>When the lower edge gets in the way</strong><br>Fix both endpoints and μ at 1. Set the allowed band to [1/2,2]. Change the dimensionless variance to see the smallest limiting width.</figcaption>
+<div class="slide"><label for="span-v">Variance V</label><output id="span-reading" for="span-v"></output><input id="span-v" type="range" min="0" max="0.55" step="0.005" value="0.125"></div>
+<svg viewBox="0 0 360 236" role="img" aria-labelledby="span-title span-desc">
+<title id="span-title">Lower limit on temperature span divided by the calibration temperature</title>
+<desc id="span-desc">The graph follows twice the square root of the variance up to 0.25. It then follows 0.5 plus twice the variance, stopping at an open circle at 0.5. No profiles exist at or beyond this variance.</desc>
+<rect x="310" y="24" width="27" height="162" fill="#fae8d8" stroke="none"/>
+<g stroke="#c6d1cc"><path d="M40 24H337 M40 78H337 M40 132H337 M40 24V186H337"/><path d="M175 186V24" stroke-dasharray="4 4"/></g>
+<g fill="#385356" stroke="none" font-family="system-ui,sans-serif" font-size="12">
+<g text-anchor="end"><text x="32" y="28">1.5</text><text x="32" y="82">1</text><text x="32" y="136">0.5</text><text x="32" y="190">0</text></g>
+<g text-anchor="middle"><text x="40" y="204">0</text><text x="175" y="204">0.25</text><text x="310" y="204">0.5</text><text x="185" y="228">Variance V</text></g>
+<text x="40" y="15">Limiting span / θ₀</text>
+<text x="135" y="117" fill="#006862">2√V</text><text x="195" y="42" fill="#9c441d">½ + 2V</text></g>
+<path d="M40 186 Q40 132 175 78" stroke="#006862" stroke-width="3"/>
+<path d="M175 78L310 24" stroke="#a74925" stroke-width="3"/>
+<circle cx="310" cy="24" r="4" fill="#fffefa" stroke="#a74925" stroke-width="2"/>
+<path id="span-guide" stroke="#233d4c" stroke-dasharray="3 3"/>
+<circle id="span-dot" r="5" stroke="#fffefa" stroke-width="2" fill="#192f34"/>
+</svg>
+<div class="answer" id="span-answer" aria-live="polite"></div>
+</figure>
+<p>In this example the symmetric pair of distances √V fits up to V = 1/4. Beyond that point the lower edge caps L at 1/2, so the upper distance must approach 2V. At V = 1/2 the open circle marks an excluded value.</p>
+</section>
+<section id="R191-F05">
+<b>R191 · F05 · Alternate law</b>
+<h2>What if the third clock is affine?</h2>
+<p>Switch C to (1 + x)/2. Now Y must equal (1 + X)/2. Only μ = 1/X survives. Reject a mean outside the band. A mean at a band edge forces a constant. For an interior mean the span infimum in kelvin is θ₀(a + b). It is attained if both sides are required, or if both endpoints equal μ. If exactly one side is required, the path must cross μ by some positive but arbitrarily small amount.</p>
+<div class="note"><b>Two readings from Chapter 21</b><br>For unit endpoints and band [1/5,9/5], the pair (1,9/8) excludes the affine law and gives an unattained quadratic span infimum θ₀/√2. At (1,1) the quadratic law forces constancy. The affine law permits an excursion.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R191">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-148</a></p>
+</section>
+<section id="R192-F01">
+<b>Chapter 23 &nbsp; / &nbsp; R192 · F01 · Third moment</b>
+<h2>Does one side of the mean contribute more?</h2>
+<div class="path">Builds on <a href="#R191-F01">R191/F01</a><a href="#R191-F03">R191/F03</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R192/RUN-001.md">Evidence E-149</a></div>
+<p>Add a fourth calibrated transition D. Let the four rates divided by their reference values be 1, x, x² and x³ on the <a href="#R191-F01">same continuous thermal path</a>. Again divide unwrapped counts by their reference rates, then compare A, C and D to B. The three positive ratios are X, Y and Z.</p>
+<div class="eq">μ = 1/X &nbsp; · &nbsp; V = Y/X − μ²<br>K = ⟨(x − μ)³⟩<br>= Z/X − μ³ − 3μV</div>
+<p>The signed third central moment K emphasizes large deviations from the mean. Every average here is uniform in proper time. If V = 0 only constant x = μ fits and Z must equal μ². Check the band and endpoints first.</p>
+</section>
+<section id="R192-F02">
+<b>R192 · F02 · Two squares</b>
+<h2>How far can the third moment move?</h2>
+<p>Write y = x − μ, L = μ − ℓ and R = u − μ. For variation the previous chapter requires 0 &lt; V &lt; LR and L,R &gt; 0. Both (y + L)(y − t)² and (R − y)(y + s)² are nonnegative for any t and s.</p>
+<div class="eq">K + (L − 2t)V + Lt² ≥ 0<br>−K + (R − 2s)V + Rs² ≥ 0</div>
+<p>Minimize these averages at t = V/L and s = V/R. Equality would confine the entire profile to the two zeros of one polynomial. A continuous varying profile cannot do that.</p>
+<div class="eq">V²/L − LV &lt; K &lt; RV − V²/R</div>
+</section>
+<section id="R192-F03">
+<b>R192 · F03 · Four waits</b>
+<h2>Do the bounds leave any gaps?</h2>
+<p>Two centered levels −c and d carry mean zero when their time fractions are d/(c + d) and c/(c + d). Their variance is cd and third moment is cd(d − c).</p>
+<p>The pairs (c,d) = (L,V/L) and (V/R,R) give the lower and upper limiting moments. Any strict intermediate value comes from a mixture of the pairs. The four ordered levels are distinct, and each has a positive share.</p>
+<div class="eq">−L &lt; −V/R &lt; V/L &lt; R</div>
+<p>Connect the four levels and the endpoints with short ramps. Correct the waits to restore the moments of degrees 0, 1, 2 and 3. The four-node matrix is invertible because its determinant is the product of nonzero pairwise differences. Short enough ramps preserve positive waits.</p>
+</section>
+<section id="R192-F04">
+<b>R192 · F04 · Mirror pair</b>
+<h2>Reflection and time reversal give different tests</h2>
+<p>Use band [1/2,3/2], unit endpoints, μ = 1 and V = 1/8. The third moment lies strictly between −1/32 and 1/32, so</p>
+<div class="eq">Z = μ² + 3V + K/μ<br>43/32 &lt; Z &lt; 45/32</div>
+<details open><summary>Build a pair with Z = 133/96 and 131/96</summary>
+<p>Move y from 0 to −1/2, up to 1/2 and back to 0 at speed 8 per unit of normalized time. Pause during the ascent at −1/2, −1/4, 1/4 and 1/2 for fractions 7/72, 24/72, 8/72 and 15/72. The ramps last 1/4 of the window in total. The centered moments are 0, 1/8 and 1/96.</p>
+<p>Reflect y to −y. Only the odd moments change sign, leaving the mean at zero and the variance unchanged. Reverse the order in time instead and all integrated counts stay fixed. Equal endpoints keep both histories admissible.</p></details>
+</section>
+<section id="R192-F05">
+<b>R192 · F05 · Redundant response</b>
+<h2>When is a fourth count predictable?</h2>
+<p>Keep the first three laws but use (1 + x²)/2 for D. Its count in calibration units is the mean of the corresponding counts for A and C. Dividing by the same B reading gives</p>
+<div class="eq">Z = (X + Y)/2</div>
+<p>In the mirror example both paths now give 17/16. Any discrepancy rejects this particular response under the observation assumptions. Agreement supplies no new moment.</p>
+<div class="note"><b>What changes in a finite measurement?</b><br>Three ratios built from the same reference must share one possible B reading. Independent error bars can hide a contradiction.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R192">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-149</a></p>
+</section>
+<section id="R193-F01">
+<b>Chapter 24 &nbsp; / &nbsp; R193 · F01 · Common gain</b>
+<h2>What does a constant history predict for noisy readings?</h2>
+<div class="path">Builds on <a href="#R190-F05">R190/F05</a><a href="#R192-F05">R192/F05</a><a href="#R173-F01">R173/F01</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R193/RUN-001.md">Evidence E-150</a></div>
+<p>Let each transition respond as x<sup>kⱼ</sup> on the same proper interval T. Divide its positive unwrapped count by its reference frequency and then by one second. Take a natural logarithm. A shared unknown positive gain g shifts every log reading equally.</p>
+<div class="eq">x = z &nbsp; · &nbsp; t = ln z &nbsp; · &nbsp; h = ln(gT / 1 s)<br>predicted log reading = h + kⱼt</div>
+<p>Restrict t to a closed log band [α,β]. Intersect it with each known endpoint in log units. Different endpoints already exclude a constant. These are deterministic error bounds, with no assumed noise distribution.</p>
+</section>
+<section id="R193-F02">
+<b>R193 · F02 · Intersection</b>
+<h2>Can all channels share one duration?</h2>
+<p>Give the true log readings closed intervals [lⱼ,uⱼ]. At fixed t, the largest lower bound on h must lie below or equal to the smallest upper bound.</p>
+<div class="eq">maxⱼ(lⱼ − kⱼt) ≤ minⱼ(uⱼ − kⱼt)</div>
+<p>Compare every lower bound with every upper bound. For each pair with d = kⱼ − kᵢ &gt; 0 intersect the band with the interval below. Equal powers require overlapping readings.</p>
+<div class="eq">(lⱼ − uᵢ)/d ≤ t ≤ (uⱼ − lᵢ)/d</div>
+<p>Any surviving t gives a common h in the first interval. Comparing separately rounded ratios can lose this shared witness.</p>
+</section>
+<section id="R193-F03">
+<b>R193 · F03 · Least tolerance</b>
+<h2>How far must the readings move?</h2>
+<p>For symmetric log errors ±ε around yⱼ, twice the least tolerance at fixed t is the range of yⱼ − kⱼt. If t is unknown, collect every positive power difference d with n = yⱼ − yᵢ. Write δ = 2ε. Each pair allows [(n − δ)/d,(n + δ)/d].</p>
+<div class="eq">δ<sub>min</sub> = max { 0, |yⱼ − yᵢ| for ties,<br>n − dβ, dα − n, <span class="term">|nd′ − n′d|/(d + d′)</span> }</div>
+<p>Take all applicable pairs and pairs of pairs. These terms enforce overlap with the band and each other. For finitely many intervals on a line, pairwise overlap ensures one common point. Equality is feasible.</p>
+</section>
+<section id="R193-F04">
+<b>R193 · F04 · Endpoint information</b>
+<h2>What is the price of forgetting the endpoints?</h2>
+<p>Take powers 0 through 3, readings (1, 1, 9/8, 11/8) seconds and band [1/2,3/2]. Write H = ln(11/8) and J = ln(9/8). With unit endpoints t = 0, so ε must reach H/2.</p>
+<div class="eq">unknown endpoints &nbsp; → &nbsp; t = H/3<br>residuals before offset = <span class="term">(0, −H/3, J − 2H/3, 0)</span><br>h = −H/6 &nbsp; · &nbsp; ε<sub>min</sub> = H/6</div>
+<p>Indeed H/3 &lt; J &lt; 2H/3. Differences (d,n) = (1,0) and (2,H) require δ ≥ H/3, so this choice is optimal. The threshold falls by a factor of three.</p>
+</section>
+<section id="R193-F05">
+<b>R193 · F05 · False agreement</b>
+<h2>Can two allowed ratios demand different clocks?</h2>
+<p>With unit endpoints a constant requires A = B = C. Let A = 1 s, B range from 1 to 9/8 s and C = 9/8 s. Both A/B and C/B separately allow unity, but the first needs B = 1 s and the second B = 9/8 s.</p>
+<p class="note">With an unrestricted gain for each channel any positive readings can fit an allowed constant. Even with common gain, rejecting a constant leaves open the possibility of a wrong response law.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R193">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-150</a></p>
+</section>
+<section id="R194-F01">
+<b>Chapter 25 &nbsp; / &nbsp; R194 · F01 · Repeated cycles</b>
+<h2>Will more clock readings reveal the order?</h2>
+<div class="path">Builds on <a href="#R190-F04">R190/F04</a><a href="#R192-F05">R192/F05</a><a href="#R193-F05">R193/F05</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R194/RUN-001.md">Evidence E-151</a></div>
+<p>Write s = τ/T for fractional proper time. Divide the interval into K equal bins. Choose 0 &lt; d &lt; 1. Compare one cycle in each bin with two. Both paths begin and end at x = 1.</p>
+<div class="eq">xₙ(s) = 1 + d sin(2πns) &nbsp; · &nbsp; <span class="term">n = K or 2K</span></div>
+<p>For any continuous local response f, substitute v = ns inside a bin. Each complete period contributes the same integral. Twice as many periods at twice the speed gives exactly the same count in every bin.</p>
+<figure class="inference" id="order-plot" hidden>
+<figcaption><strong>Two histories, one set of readings?</strong><br>Keep the paths fixed at two and four cycles, with amplitude 1/2. Change only the number of bins. The lower graph shows the exact formula for the mean of x in each bin, plotted to display precision.</figcaption>
+<div class="slide"><label for="order-k">Equal bins</label><output id="order-reading" for="order-k"></output><input id="order-k" type="range" min="1" max="10" step="1" value="2"></div>
+<svg viewBox="0 0 360 292" role="img" aria-labelledby="order-title order-desc">
+<title id="order-title">Two sinusoidal paths and their measured bin averages</title>
+<desc id="order-desc">The solid green path completes two cycles, and the dashed orange path completes four. With two bins the measured means overlap at one. At eight bins their first means agree and the second means differ.</desc>
+<g fill="#385356" stroke="none" font-size="12" font-family="system-ui,sans-serif">
+<path stroke="#006862" stroke-width="2.5" d="M56 12h26"/><text x="88" y="16">2 cycles</text>
+<path stroke="#ab470e" stroke-width="2.5" stroke-dasharray="5 3" d="M200 12h26"/><text x="232" y="16">4 cycles</text>
+<text x="8" y="47">x</text><text x="8" y="174">Mean</text>
+<g text-anchor="end"><text x="38" y="87">1</text><text x="38" y="214">1</text></g>
+<text x="46" y="271">0</text><text x="340" y="271">1</text><text x="196" y="283" text-anchor="middle">Fraction of proper time</text>
+</g>
+<g fill="none">
+<path stroke="#95aaa4" d="M46 83H346 M46 210H346"/>
+<path id="order-grid" stroke="#cad6d1"/>
+<g stroke="#006862"><path id="order-low" stroke-width="2"/><path id="order-low-mean" stroke-width="4"/></g>
+<g stroke="#ab470e" stroke-dasharray="5 3"><path id="order-high" stroke-width="2"/><path id="order-high-mean" stroke-width="2.5"/></g>
+</g></svg>
+<div class="answer" id="order-answer" role="status"></div>
+</figure>
+</section>
+<section id="R194-F02">
+<b>R194 · F02 · Finite windows</b>
+<h2>Could irregular or overlapping windows solve this?</h2>
+<p>Collect every start and stop time, add the endpoints, and sort. Inside one gap insert a closed loop, or two copies compressed to half its length. Use the same exterior in both cases. Every observed window sees the whole insertion or none of it.</p>
+<p>Reversing an asymmetric loop also preserves all integrals. These examples apply to continuous paths and instantaneous responses. The hidden loop can depend on the chosen windows.</p>
+</section>
+<section id="R194-F03">
+<b>R194 · F03 · Resolution</b>
+<h2>How far can a bin mean miss the local value?</h2>
+<p>Suppose x changes by at most D per proper second. In a bin [a,b] of length Δ &gt; 0 seconds let m be its mean. Average the distance bound D|t − r| over proper times r in the bin.</p>
+<div class="eq">|x(t) − m| ≤ D[<span class="term">(t − a)² + (b − t)²</span>]/(2Δ)<br>≤ DΔ/2</div>
+<p>A positive linear ramp attains the endpoint bound. A V-shaped profile c + D|r − t| with c &gt; 0 attains the local one. At the midpoint the error is at most DΔ/4. Zero slope forces a constant.</p>
+</section>
+<section id="R194-F04">
+<b>R194 · F04 · Dense record</b>
+<h2>What data would recover the path exactly?</h2>
+<p>Assume paired, calibrated cumulative readings on a dense set with responses 1 and x. Divide the counts by their reference frequencies. A now reads elapsed proper seconds and B gives the area under x.</p>
+<div class="eq">A = τ &nbsp; · &nbsp; B = ∫₀<sup>τ</sup> x(r) dr<br>x(τ) = dB/dA</div>
+<p>Continuity fills in the graph and differentiation recovers the value, one-sided at the ends. One common constant gain cancels in the slope. A/A(end) gives fractional time, and an independent T can restore seconds. This ideal limit does not bound noise amplification.</p>
+</section>
+<section id="R194-F05">
+<b>R194 · F05 · Lost sign</b>
+<h2>Can a dense record still miss a difference?</h2>
+<p>Replace the second response by 1 + (x − 1)². Two paths x = 1 ± d sin(2πs) now agree in every instantaneous reading. Choosing a known side of x = 1 would remove this ambiguity.</p>
+<p class="note">Recovering x as a function of proper time leaves its relation to a laboratory coordinate open. The next chapter supplies a particular relation through a fixed-energy assumption.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-151</a></p>
+</section>
+<section id="R195-F01">
+<b>Chapter 26 &nbsp; / &nbsp; R195 · F01 · Change of measure</b>
+<h2>Can ratios tell us how much proper time passed?</h2>
+<div class="path">Builds on <a href="#R178-F02">R178/F02</a><a href="#R179-F01">R179/F01</a><a href="#R191-F01">R191/F01</a><a href="#R194-F05">R194/F05</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R195/RUN-001.md">Evidence E-152</a></div>
+<p>Switch to a different experiment. Hold particle energy E = γmc² fixed in one lab. Set the mass standard m₀ = E/c² once. Let calibrated rates respond as 1, z and z² to the mass ratio z = m/m₀, with 0 &lt; a ≤ z ≤ b ≤ 1. No temperature response is assumed here.</p>
+<div class="eq">z = 1/γ = dτ/dt &nbsp; · &nbsp; r = τ<sub>f</sub>/T<br>H = ⟨1/z⟩<sub>τ</sub> = 1/r</div>
+<p>T is the lab duration. Only ratios X = n<sub>A</sub>/n<sub>B</sub> and Y = n<sub>C</sub>/n<sub>B</sub> of frequency-normalized counts are supplied. They fix two moments in proper time. The trace action I = ∫mc² dτ uses the point convention of chapter 9.</p>
+<div class="eq">μ = 1/X &nbsp; · &nbsp; V = Y/X − μ²<br>q = I/(ET) = rμ = ⟨z²⟩<sub>lab</sub></div>
+</section>
+<section id="R195-F02">
+<b>R195 · F02 · Allowed moments</b>
+<h2>Why can a boundary now be reached?</h2>
+<p>Permit jumps between externally prescribed constant segments. No displacement constraint is imposed. Average (z − a)(b − z) ≥ 0 in proper time.</p>
+<div class="eq">a ≤ μ ≤ b &nbsp; · &nbsp; 0 ≤ V ≤ (μ − a)(b − μ)</div>
+<p>V = 0 gives r = μ, including a singleton band. Otherwise put u = μ + V/(μ − a) and v = μ − V/(b − μ). Both pairs (a,u) and (v,b) realize the moments. For a pair (i,j), the lower level gets fraction (j − μ)/(j − i) of proper time. At maximal variance both pairs become (a,b).</p>
+</section>
+<section id="R195-F03">
+<b>R195 · F03 · Two quadratics</b>
+<h2>What are the exact limits on duration?</h2>
+<p>Build a quadratic Q by cancelling the constant term of its numerator. For p,w positive,</p>
+<div class="eq">Q(z) = [1 + (z − p)<span class="term">(z − w)²/(pw²)]/z</span></div>
+<p>The sign of Q − 1/z is the sign of z − p away from the double root. Use (p,w) = (a,u) for an upper bound and (b,v) for a lower one. Each quadratic average is fixed by the moments. Evaluate on the matching pair where equality holds, then invert.</p>
+<div class="eq"><span class="term">au/(a + u − μ)</span> ≤ r ≤ <span class="term">vb/(v + b − μ)</span></div>
+<p>Mix the two proper-time allocations to interpolate H. Convert each proper fraction pᵢ into lab fraction pᵢ/(zᵢH). They sum to one, so every intermediate r is attainable.</p>
+</section>
+<section id="R195-F04">
+<b>R195 · F04 · Exact interval</b>
+<h2>What does a fourth clock add?</h2>
+<p>Take a = 1/4, b = 1, X = 8/5 and Y = 29/40. Then μ = 5/8 and V = 1/16. The limiting pairs are (1/4,19/24) and (11/24,1).</p>
+<div class="eq">19/40 ≤ r ≤ 11/20<br>19/64 ≤ q ≤ 11/32</div>
+<p>A fourth response 1/z gives n<sub>D</sub>/n<sub>A</sub> = H. Alternatively an independent q gives r = q/μ. Either can select one duration fraction or rule out the proposed model.</p>
+</section>
+<section id="R195-F05">
+<b>R195 · F05 · Missing link</b>
+<h2>What if the energy changes?</h2>
+<p>At fixed mass m₀ the same unit ratios arise at rest and at speed √3 c/2, but the duration fractions are 1 and 1/2. Their lab energies differ. Even at fixed energy, clocks responding only to an unrelated temperature could keep the same ratios at different masses.</p>
+<p class="note">The bound uses a particular clock response and a fixed lab energy. A closed physical system would also need a model for forces and exchanges.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R195">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-152</a></p>
+</section>
+<section id="R196-F01">
+<b>Chapter 27 &nbsp; / &nbsp; R196 · F01 · Weighting</b>
+<h2>Does a common scale always cancel?</h2>
+<div class="path">Builds on <a href="#X">X</a><a href="#R191-F01">R191/F01</a><a href="#R194-F04">R194/F04</a><a href="#R195-F01">R195/F01</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R196/RUN-001.md">Evidence E-153</a></div>
+<p>On one proper-time interval let the normalized instantaneous rates be λ, λx and λx². Here λ and x are dimensionless and positive. Write ⟨ ⟩ for the uniform proper-time mean, M = ⟨λ⟩ and n for counts divided by reference frequencies.</p>
+<div class="eq">instantaneous B/A = x<br>m = n<sub>B</sub>/n<sub>A</sub> = ⟨λx⟩/M<br>m − ⟨x⟩ = Cov(λ,x)/M</div>
+<p>A shared constant factor cancels. A varying one also cancels from the mean exactly when its covariance with x is zero.</p>
+</section>
+<section id="R196-F02">
+<b>R196 · F02 · Same totals</b>
+<h2>Which test still works?</h2>
+<p>Let T be the proper duration here. Mark fractional time by s = ∫₀<sup>τ</sup> λ(τ′) dτ′/(TM). Replaying the states at those fractional times with constant multiplier M gives exactly the same total counts for every local response. The durations assigned to states may have changed.</p>
+<div class="eq">n<sub>C</sub>/n<sub>A</sub> − m² = ⟨λ(x − m)²⟩/M</div>
+<p>With positive weighting this vanishes only for a constant state almost everywhere. If x is continuous, that means everywhere. An isolated change of zero duration is invisible.</p>
+</section>
+<section id="R196-F03">
+<b>R196 · F03 · Sharp bound</b>
+<h2>How much can the mean shift?</h2>
+<p>Let x range from a to b and the multiplier from ℓ to u. If either band collapses the shift is zero. Otherwise scale x to [0,1]. For the largest positive shift choose x = b wherever λ &gt; M and x = a wherever λ &lt; M. Bound the positive part of λ − M by the line through its endpoint values.</p>
+<div class="eq">|m − ⟨x⟩|/(b − a) ≤ <span class="term">(u − M)(M − ℓ)/[M(u − ℓ)]</span><br>≤ (√u − √ℓ)/(√u + √ℓ)</div>
+<p>Use M + uℓ/M ≥ 2√(uℓ). Equality occurs at M = √(uℓ), with the upper multiplier used for fraction √ℓ/(√u + √ℓ) and the lower one otherwise. Pair the two state extremes with the two multiplier extremes in either order.</p>
+</section>
+<section id="R196-F04">
+<b>R196 · F04 · Two allocations</b>
+<h2>How can the same record change meaning?</h2>
+<p>Set x = 3/2 at λ = 4 and x = 1/2 at λ = 1. Spend one third of proper time in the high state. Its share of normalized A counts is two thirds. The mean shifts from 5/6 to 7/6. Keeping λ = 2 throughout and doubling the high dwell time reproduces every total.</p>
+<figure class="inference" id="weight-plot" hidden>
+<figcaption><strong>Time share and clock share</strong><br>The green part represents the high state. Move its duration to see how much it contributes to clock A.</figcaption>
+<div class="slide"><label for="weight-p">High-state time in a 60 s window</label><output id="weight-reading" for="weight-p"></output><input id="weight-p" type="range" min="0" max="60" step="1" value="20"></div>
+<svg viewBox="0 0 360 150" role="img" aria-labelledby="weight-title weight-desc">
+<title id="weight-title">A high state weighted four times as strongly</title>
+<desc id="weight-desc">Two horizontal bars compare the high-state fractions of elapsed time and total clock count. At twenty seconds the shares are one third and two thirds respectively.</desc>
+<g fill="#e1e9e3" stroke="none"><rect x="6" y="30" width="348" height="22"/><rect x="6" y="99" width="348" height="22"/></g>
+<g fill="#006862" stroke="none"><rect id="weight-time" x="6" y="30" width="116" height="22"/><rect id="weight-count" x="6" y="99" width="232" height="22"/></g>
+<g fill="#183348" font-family="system-ui,sans-serif" font-size="15" stroke="none">
+<text x="6" y="21">Proper time</text><text x="6" y="90">Clock A</text>
+<text id="weight-time-text" x="354" y="21" text-anchor="end"></text><text id="weight-count-text" x="354" y="90" text-anchor="end"></text></g>
+</svg>
+<div class="answer" id="weight-answer" role="status"></div>
+</figure>
+<p>At one fifth high time the two levels contribute equal counts to A. Swap only the x values. The same multiplier history gives the same totals, with ordinary means 7/10 and 13/10. Even the sign of the bias can be ambiguous.</p>
+</section>
+<section id="R196-F05">
+<b>R196 · F05 · Separate factors</b>
+<h2>What breaks the variance test?</h2>
+<p>At x = 1, multipliers (1,1,5/4) give an apparent variance of 1/4, exactly mimicking equal dwells at 1/2 and 3/2. At varying x in [1/2,1], factors (1,1/x,1/x²) make all three normalized rates constant at 1.</p>
+<p class="note">A duration and a multiplier record alone can miss how states and weights were paired. Calibrated synchronous B increments divided by their local multiplier recover the ordinary integral.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R196">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-153</a></p>
+</section>
+<section id="R197-F01">
+<b>Chapter 28 &nbsp; / &nbsp; R197 · F01 · From rates to counts</b>
+<h2>What would two underlying scales look like?</h2>
+<div class="path">Builds on <a href="#X">X</a><a href="#R196-F01">R196/F01</a><a href="#R196-F02">R196/F02</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R197/RUN-001.md">Evidence E-154</a></div>
+<p>Assume a clock law νᵢ = κᵢ(aᵢΛ + bᵢv), with positive energy scales Λ and v in joules, κᵢ in Hz/J and nonnegative composition coefficients, never both zero. Here v denotes energy. All species share each observation window j.</p>
+<div class="eq">Lⱼ = ∫ⱼ Λ dτ &nbsp; · &nbsp; Vⱼ = ∫ⱼ v dτ<br>sⱼ = Vⱼ/Lⱼ = ∫ⱼ Λ(v/Λ) dτ / Lⱼ</div>
+<p>The scale ratio is averaged with weight Λ. Include κᵢ and any positive species gain in ρᵢ. Let gⱼ be a shared positive gain for window j. The recorded counts obey</p>
+<div class="eq">Cᵢⱼ = ρᵢ gⱼ Lⱼ (aᵢ + bᵢsⱼ)</div>
+</section>
+<section id="R197-F02">
+<b>R197 · F02 · Four readings</b>
+<h2>What survives unknown calibration?</h2>
+<p>Compare rows i,k and windows j,h. Put D = aᵢbₖ − aₖbᵢ. The determinant of the selected square factors into a composition difference and a window difference, multiplied by positive scales.</p>
+<div class="eq">Cᵢⱼ Cₖₕ − Cᵢₕ Cₖⱼ = <span class="term">ρᵢρₖ gⱼgₕ LⱼLₕ D(sₕ − sⱼ)</span><br>W = Cᵢⱼ Cₖₕ / (Cᵢₕ Cₖⱼ)</div>
+<p>W cancels both sets of gains. Every W equals one exactly when all compositions are proportional or all integrated ratios agree. All columns lie in a space of dimension at most two, so every three-by-three determinant must vanish.</p>
+</section>
+<section id="R197-F03">
+<b>R197 · F03 · Calibrated inverse</b>
+<h2>Can the window ratios be recovered?</h2>
+<p>With known relative row factors set yᵢⱼ = Cᵢⱼ/ρᵢ. Choose two rows with D ≠ 0 and solve the two linear equations.</p>
+<div class="eq">Pⱼ = (bₖ yᵢⱼ − bᵢ yₖⱼ)/D<br>Qⱼ = (aᵢ yₖⱼ − aₖ yᵢⱼ)/D<br>sⱼ = Qⱼ/Pⱼ</div>
+<p>Require Pⱼ,Qⱼ &gt; 0 and yₜⱼ = aₜPⱼ + bₜQⱼ for every extra row. A zero Pⱼ is inadmissible. With only proportional rows the calibrated counts must have those proportions, but any positive sⱼ fits. Independent windows can realize the solution with constant scales. Overlapping windows on a shared history can impose extra constraints.</p>
+</section>
+<section id="R197-F04">
+<b>R197 · F04 · A failed fit</b>
+<h2>Why is the rank test insufficient?</h2>
+<p>Use pure rows (1,0) and (0,1), then the mixed row (1,1). With unit factors and integrated ratios 1 and 2, the three rows can read (1,1), (1,2), (2,3). The first two give W = 2.</p>
+<div class="eq">Replace (2,3) by (2,5)<br>5/2 lies outside (1,2)</div>
+<p>The rank stays two. Yet the mixed row must be a positive linear combination of the pure rows, even with arbitrary positive row and window gains. Its second reading divided by its first must lie strictly between 1 and 2.</p>
+<p>Equal integrated ratios can hide variation. With constant Λ, equal dwells at v/Λ = 1/2 and 3/2 give the same s as a constant ratio of 1.</p>
+</section>
+<section id="R197-F05">
+<b>R197 · F05 · Nonlinear response</b>
+<h2>Would rank three imply a third energy scale?</h2>
+<p>Keep the pure rows but give the third transition a rate proportional to v²/Λ. With equal L and ratios s = 1, 2, 3 constant within separate windows, the normalized columns become (1,s,s²).</p>
+<div class="eq">det = (2 − 1)(3 − 1)(3 − 2) = 2</div>
+<p class="note">Two energy scales still suffice. A nonzero determinant excludes the stated linear response under common sampling and separable gains. It cannot count the fundamental scales by itself.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R197">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-154</a></p>
+</section>
+<section id="R198-F01">
+<b>Chapter 29 &nbsp; / &nbsp; R198 · F01 · Fixed relative rates</b>
+<h2>What exactly can a table of counts exclude?</h2>
+<div class="path">Builds on <a href="#R193-F03">R193/F03</a><a href="#R196-F02">R196/F02</a><a href="#R197-F02">R197/F02</a><a href="#R197-F05">R197/F05</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R198/RUN-001.md">Evidence E-155</a></div>
+<p>All clocks share each observation window. With fixed rates times one common modulation, stable positive species gains and shared window gains, the positive counts factor into one number per species and one per window.</p>
+<div class="eq">Cᵢⱼ = Aᵢ Bⱼ<br>Cᵢⱼ = Cᵢ₁ C₁ⱼ / C₁₁</div>
+<p>The second identity follows by cancelling factors. Conversely it supplies them using the first row and column. Equivalently, every four-count ratio W from the previous chapter equals one. This test takes both sets of factors to be free.</p>
+</section>
+<section id="R198-F02">
+<b>R198 · F02 · Four errors</b>
+<h2>How much uncertainty could restore agreement?</h2>
+<p>Write yᵢⱼ = ln(Cᵢⱼ / one cycle). Let each true log count move independently by at most ε in either direction. On a two-by-two table the log contrast Δ = y₁₁ + y₂₂ − y₁₂ − y₂₁ must reach zero.</p>
+<div class="eq">ε<sub>min</sub> = |Δ|/4 = |ln W|/4</div>
+<p>Subtract Δ/4 on the diagonal and add it off the diagonal. No smaller budget can remove the contrast. Count rows (1,1) and (1,2) need ln(2)/4. If the two effective species factors are known equal, fit a single log value per column instead. The threshold doubles to ln(2)/2.</p>
+</section>
+<section id="R198-F03">
+<b>R198 · F03 · Alternating cycles</b>
+<h2>How do we fit all rows and columns at once?</h2>
+<p>Write the target log counts as rᵢ − cⱼ. Draw an edge from window j to species i of length yᵢⱼ + ε, and a reverse edge of length −yᵢⱼ + ε. An edge bounds the increase in the fitted value. Around a closed route the increases must sum to zero.</p>
+<div class="eq">S = alternating sum of log counts<br>ε<sub>min</sub> = max (|S| / cycle length)</div>
+<p>For each cycle alternate plus and minus as you traverse the readings. Take the maximum over simple cycles that alternate windows and species, using zero if none exist. Both directions must have nonnegative total length. Longer closed walks split into simple cycles.</p>
+<details><summary>Why is this sufficient?</summary><p>Add a starting point with zero-length edges to all vertices. If all cycles have nonnegative length, removing any loop never increases a path length. Shortest distances exist and satisfy the bound on every edge. Use those distances for rᵢ and cⱼ, then exponentiate rᵢ and −cⱼ. This works at equality and for a single row or column.</p></details>
+</section>
+<section id="R198-F04">
+<b>R198 · F04 · Six readings</b>
+<h2>Can all rectangles fit while the table fails?</h2>
+<p>Try the following table of log counts. Every difference between two rows has range 3. Each two-by-two rectangle can therefore fit at ε = 3/4. The three diagonal values minus the three cyclic −1 entries give a contrast of 6 across six readings. That requires ε ≥ 1. Predicting zero throughout attains this bound.</p>
+<figure class="inference" id="cycle-plot" hidden>
+<figcaption><strong>One calibration for all nine cells</strong><br>Rows are species and columns are windows. Follow the marked path, adding the green cells and subtracting the orange cells.</figcaption>
+<div class="cycle-switch"><button type="button" aria-pressed="false" id="cycle-four">Rectangle</button><button type="button" aria-pressed="true" id="cycle-six">Six cells</button></div>
+<svg viewBox="0 0 360 224" role="img" aria-labelledby="cycle-title cycle-desc">
+<title id="cycle-title">A closed comparison in a three by three log-count table</title>
+<desc id="cycle-desc">The three rows are 1, minus 1, 0. Then 0, 1, minus 1. Then minus 1, 0, 1. The selected comparisons use four or six readings.</desc>
+<g font-size="13" fill="#385356" stroke="none" text-anchor="middle" font-family="system-ui,sans-serif">
+<text x="88" y="16">I</text><text x="198" y="16">II</text><text x="308" y="16">III</text>
+<text x="18" y="60">A</text><text x="18" y="124">B</text><text x="18" y="188">C</text>
+</g>
+<path d="M37 24H356 M37 87H356 M37 151H356 M37 215H356" stroke="#cfdbd6"/>
+<path id="cycle-line" stroke="#436273" stroke-width="2.5" stroke-dasharray="4 3"/>
+<g id="cycle-cells" font-family="Georgia,serif" text-anchor="middle" font-size="23" stroke="none"></g>
+</svg>
+<div class="slide"><label for="cycle-e">Log error per reading ε</label><output id="cycle-reading" for="cycle-e"></output><input id="cycle-e" type="range" min="0" max="1.25" step="0.05" value="0.75"></div>
+<div class="answer" id="cycle-answer" role="status"></div>
+</figure>
+<p>Use the actual counts for the rank test. Their determinant is e³ + e⁻³ − 2 &gt; 0. The exact two-scale linear response also fails. Its own tolerance needs a separate analysis.</p>
+</section>
+<section id="R198-F05">
+<b>R198 · F05 · What was excluded?</b>
+<h2>Does a changing ratio choose a theory of time?</h2>
+<p>The pure scale rows (1,1) and (1,2) rule out fixed relative rates at zero error. They fit the two-scale example in chapter 28. But the very same local transition laws assigned along an ordinary proper-time path reproduce every predicted count.</p>
+<p class="note">A clock response and a kinematic law are different assumptions. A disagreement can also come from unmatched sampling windows or changing gains in individual cells. A test of the response alone cannot settle the underlying kinematics.</p>
+<p><a href="#R191-F01">Return to temperature bounds</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P100/paper.pdf">Read the working paper</a></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R198">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-155</a></p>
 </section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/sto-v0.2.0/findings.pdf">Read the three-page findings report</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P100/paper.pdf">P100 · Full derivations</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R199/PLAN.md">Next question · R199</a></p>
 <p>Read each result with its stated assumptions. The source proposal, conditional extensions and exact checks have different roles. Neither a symbolic identity nor an example establishes experimental agreement or novelty.</p>
-<p>The derivations, search and graph work offline. Evidence links open the corresponding EUREKA records online. See the <a href="https://github.com/clickbytes/EUREKA/blob/main/docs/STO-FORMULA-TREE.md#chapter-index">chapter index</a> for the full reading order.</p>
-<p><a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L66-L69">Special Theory of Objectivity · S1–S4 · 27f8d86</a> supplies the linear model and the minor. Chapter 06 adds the S3 dynamics. Chapter 07 uses the timelike action underlying <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L18-L24">STO E2</a>. The independent gap functions are a conditional extension.</p>
+<p>The derivations, search and graphs work offline. Evidence links open the corresponding EUREKA records online. See the <a href="https://github.com/clickbytes/EUREKA/blob/main/docs/STO-FORMULA-TREE.md#chapter-index">chapter index</a> for the full reading order.</p>
+<p><a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L67-L70">Special Theory of Objectivity · S1–S4 · 27f8d86</a> supplies the linear model and the minor. Chapter 06 adds the S3 dynamics. Chapter 07 uses the timelike action underlying <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L18-L24">STO E2</a>. The independent gap functions are a conditional extension.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R170">Plan and exact checks</a> · Run <code>.venv/bin/python experiments/R170/check.py</code> in EUREKA. The checks cover selected identities. Physical validity and novelty remain open.</p>
 <p>Chapter 02 extends the gap laws by one hypothetical parameter. <a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R171">R171 source and hand controls</a> · <code>.venv/bin/python experiments/R171/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R172">Chapter 03 · Fourth clock · R172</a> · <code>.venv/bin/python experiments/R172/check.py</code></p>
@@ -1401,6 +1855,14 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R188">Chapter 19 · Donor and receiver · R188</a> · <code>.venv/bin/python experiments/R188/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R189">Chapter 20 · Thermal endpoints · R189</a> · <code>.venv/bin/python experiments/R189/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R190">Chapter 21 · Thermal clocks · R190</a> · <code>.venv/bin/python experiments/R190/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R191">Chapter 22 · Temperature span · R191</a> · <code>.venv/bin/python experiments/R191/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R192">Chapter 23 · Cubic response · R192</a> · <code>.venv/bin/python experiments/R192/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R193">Chapter 24 · Count uncertainty · R193</a> · <code>.venv/bin/python experiments/R193/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Chapter 25 · Order in time · R194</a> · <code>.venv/bin/python experiments/R194/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R195">Chapter 26 · Fixed-energy clocks · R195</a> · <code>.venv/bin/python experiments/R195/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R196">Chapter 27 · Shared scaling · R196</a> · <code>.venv/bin/python experiments/R196/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R197">Chapter 28 · Two energy scales · R197</a> · <code>.venv/bin/python experiments/R197/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R198">Chapter 29 · A joint clock test · R198</a> · <code>.venv/bin/python experiments/R198/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
@@ -1425,9 +1887,12 @@ const entries=sections.map(section=>{
 });
 function find(){
  const terms=query.value.normalize('NFKC').trim().split(/\s+/);
- const matches=entries.filter(item=>terms.every(t=>
-  /^[A-Za-zΑ-ω]$/u.test(t) ? item.symbols.has(t) : item.words.includes(t.toLowerCase())
- ));
+ const matches=entries.filter(item=>terms.every(t=>{
+  // A full study or step ID selects its own records, excluding cross-references.
+  if(/^R\d{3}$/i.test(t))return item.code.startsWith(t.toUpperCase()+'/');
+  if(/^R\d{3}[/-](?:F\d{2}|[A-Z])$/i.test(t))return item.code===t.toUpperCase().replace('-','/');
+  return /^[A-Za-zΑ-ω]$/u.test(t) ? item.symbols.has(t) : item.words.includes(t.toLowerCase());
+ }));
  document.getElementById('count').textContent=matches.length+' of '+entries.length+' derivations';
  results.replaceChildren();
  for(const item of matches){
@@ -1550,5 +2015,115 @@ function showThermal(){
 thermal.addEventListener('input',showThermal);
 showThermal();
 thermal.hidden=false;
+// R191/F04. The graph uses a closed-form quadratic Bézier and a straight line.
+function showSpan(){
+ const v=Number(document.getElementById('span-v').value);
+ const width=v<=0.25 ? 2*Math.sqrt(v) : 0.5+2*v;
+ const x=40+540*v, y=186-108*width;
+ const dot=document.getElementById('span-dot');
+ dot.setAttribute('visibility',v<0.5?'visible':'hidden');
+ dot.setAttribute('cx',x);
+ dot.setAttribute('cy',y);
+ document.getElementById('span-guide').setAttribute('d','M'+x+' 186V'+(v<0.5?y:24));
+ document.getElementById('span-reading').textContent=v.toFixed(3);
+ const headline=document.createElement('strong');
+ const detail=document.createElement('p');
+ headline.textContent=v>=0.5?'No compatible history':v===0?'Minimum = 0':'Infimum ≈ '+width.toFixed(4)+' θ₀';
+ detail.textContent=v>=0.5?'Continuity requires V < 1/2 in this band.':v===0?'Only the constant temperature fits.':
+  (v<=0.25?'The limiting interval is symmetric.':'The lower edge fixes one side.')+' Every compatible path has a strictly larger span than the exact limit.';
+ document.getElementById('span-answer').replaceChildren(headline,detail);
+}
+document.getElementById('span-v').addEventListener('input',showSpan);
+showSpan();
+document.getElementById('span-plot').hidden=false;
+// R194/F01. Draw the analytic waveforms. Compute means by antiderivative.
+function showOrder(){
+ const bins=Number(document.getElementById('order-k').value);
+ const width=300/bins;
+ let grid='';
+ for(let i=0;i<=bins;i++){
+  const x=46+i*width;
+  grid+='M'+x+' 37V129M'+x+' 164V256';
+ }
+ document.getElementById('order-grid').setAttribute('d',grid);
+ document.getElementById('order-reading').textContent=String(bins);
+ const values=[2,4].map(n=>{
+  const id='order-'+(n===2?'low':'high');
+  const w=2*Math.PI*n;
+  let path='', bars='';
+  for(let i=0;i<=600;i++){
+   path+=(i?'L':'M')+(46+i/2)+' '+(83-42*Math.sin(w*i/600)).toFixed(3);
+  }
+  const mean=j=>1+0.5*bins*(Math.cos(w*j/bins)-Math.cos(w*(j+1)/bins))/w;
+  for(let j=0;j<bins;j++){
+   bars+='M'+(46+j*width)+' '+(210-84*(mean(j)-1)).toFixed(3)+'h'+width;
+  }
+  document.getElementById(id).setAttribute('d',path);
+  document.getElementById(id+'-mean').setAttribute('d',bars);
+  return [mean(0).toFixed(4),mean(1).toFixed(4)];
+ });
+ const title=document.createElement('strong'), detail=document.createElement('p');
+ title.textContent=bins<=2?'Every bin agrees':bins===8?'The second bin separates them':'The first bin separates them';
+ detail.textContent='First means ≈ '+values[0][0]+' and '+values[1][0]+'.'+(bins>1?' Second means ≈ '+values[0][1]+' and '+values[1][1]+'.':'');
+ document.getElementById('order-answer').replaceChildren(title,detail);
+}
+document.getElementById('order-k').addEventListener('input',showOrder);
+showOrder();
+document.getElementById('order-plot').hidden=false;
+// R196/F04. Exact two-level duration and count shares, rounded for display.
+function showWeights(){
+ const seconds=Number(document.getElementById('weight-p').value);
+ const p=seconds/60, q=4*p/(1+3*p);
+ document.getElementById('weight-reading').textContent=seconds+' s';
+ for(const [key,fraction] of [['time',p],['count',q]]){
+  document.getElementById('weight-'+key).setAttribute('width',348*fraction);
+  document.getElementById('weight-'+key+'-text').textContent=(100*fraction).toFixed(1)+'%';
+ }
+ const title=document.createElement('strong'), detail=document.createElement('p');
+ title.textContent=seconds===20?'Maximum shift = 1/3':seconds===0||seconds===60?'No shift':'Mean shift ≈ '+(q-p).toFixed(4);
+ detail.textContent='Time mean ≈ '+(0.5+p).toFixed(4)+'. Weighted mean ≈ '+(0.5+q).toFixed(4)+'.';
+ document.getElementById('weight-answer').replaceChildren(title,detail);
+}
+document.getElementById('weight-p').addEventListener('input',showWeights);
+showWeights();
+document.getElementById('weight-plot').hidden=false;
+// R198/F04. Signed cells in the two explicit analytic witnesses.
+function showCycle(){
+ const six=document.getElementById('cycle-six').getAttribute('aria-pressed')==='true';
+ const plus=six?[0,4,8]:[0,4], minus=six?[1,5,6]:[1,3];
+ const eps=Number(document.getElementById('cycle-e').value);
+ const group=document.getElementById('cycle-cells');
+ group.replaceChildren();
+ const logs=['1','−1','0','0','1','−1','−1','0','1'];
+ const svgNode=(name,attrs)=>{
+  const element=document.createElementNS('http://www.w3.org/2000/svg',name);
+  for(const [key,value] of Object.entries(attrs))element.setAttribute(key,value);
+  group.appendChild(element);
+  return element;
+ };
+ for(let i=0;i<9;i++){
+  const x=88+110*(i%3),y=55+64*Math.floor(i/3);
+  const a=plus.includes(i),b=minus.includes(i);
+  svgNode('rect',{x:x-27,y:y-20,width:54,height:40,rx:6,fill:a?'#006862':b?'#a44717':'#e6eeea'});
+  svgNode('text',{x,y:y+8,fill:a||b?'#fff':'#435959'}).textContent=logs[i];
+  if(a||b)svgNode('text',{x:x+38,y:y-10,fill:a?'#006862':'#a44717','font-size':18}).textContent=a?'+':'−';
+ }
+ document.getElementById('cycle-line').setAttribute('d',six?'M88 55H198V119H308V183H272V210H122V183H88V154H51V84H88Z':'M88 55H198V119H88Z');
+ document.getElementById('cycle-reading').textContent=eps.toFixed(2);
+ const title=document.createElement('strong'), detail=document.createElement('p');
+ title.textContent=eps>=1?'The full table fits':eps>=0.75?'Only separate rectangles fit':'Some rectangles already fail';
+ detail.textContent=(six?'Six cells need 6/6 = 1.':'This rectangle needs 3/4 = 0.75.')+
+  (eps>=(six?1:0.75)?' The selection fits.':' The selection fails.');
+ document.getElementById('cycle-answer').replaceChildren(title,detail);
+}
+for(const name of ['four','six']){
+ document.getElementById('cycle-'+name).addEventListener('click',()=>{
+  for(const option of ['four','six'])document.getElementById('cycle-'+option).setAttribute('aria-pressed',String(option===name));
+  showCycle();
+ });
+}
+document.getElementById('cycle-e').addEventListener('input',showCycle);
+showCycle();
+document.getElementById('cycle-plot').hidden=false;
 </script>
 </html>

@@ -1,6 +1,8 @@
 # Current checkpoint · 2026-12-23
 
-[Session 17 · Thermal clocks](FINDINGS/session-17.md) · [R191 · Next plan](experiments/R191/PLAN.md) · [Replay and next action](#2026-12-23--session-17--r190-complete)
+[Session 18 · Clock histories](FINDINGS/session-18.md) · [P100](papers/P100/paper.pdf) · [R199 · Next plan](experiments/R199/PLAN.md) · [Replay and next action](#2026-12-23--session-18--r191r198)
+
+[Session 17 · Thermal clocks](FINDINGS/session-17.md)
 
 [Session 16 · STO formula atlas](FINDINGS/session-16.md)
 
@@ -981,3 +983,49 @@ git diff f1c8c8f --check
 ~~~
 
 Next action — execute R191/F01 under plan 7ef5f8a. The minimum admissible temperature span remains open.
+
+## 2026-12-23 · Session 18 · R191–R198
+
+[Results](FINDINGS/session-18.md) · [P100 revision 1](papers/P100/README.md) · [Release guide](FINDINGS/sto-v0.2.0/README.md) · [PR 37](https://github.com/clickbytes/EUREKA/pull/37). Research branch `research/R191-R198-atlas`. EUREKA release baseline 1b7d8999a86cd5a2ed80749880470a30a9e3ecb6. The read-only STO input was 27f8d868ed16cc121bd908dd641cb5859611d6a4. The comparison replay also used SEED 04680c8c23ed664c83dd51f4ec4219f6e90e0322 and time-matters 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1.
+
+The coordinator worked with three workers on eight successive five-target batches. Source and substitution checks, construction and exact controls, and independent challenge ran in parallel within the batches. Each RUN links the proof, corrections, scope, source audit and review. All forty targets are conditional analytical arguments. No simulations, measured clock couplings, adjudication of physical truth or claims of novelty. Author review remains open.
+
+| Evidence | Study | Plan | Research | Replay |
+|---|---|---|---|---|
+| E-148 | [R191](experiments/R191/RUN-001.md) | 7ef5f8a | a472e51 | [6609807](experiments/R191/verification.txt) |
+| E-149 | [R192](experiments/R192/RUN-001.md) | 2507dc0 | c37b83b | [f16677a](experiments/R192/verification.txt) |
+| E-150 | [R193](experiments/R193/RUN-001.md) | 2d3d041 | 8cbf3bc | [7dff74b](experiments/R193/verification.txt) |
+| E-151 | [R194](experiments/R194/RUN-001.md) | 80afc4a | 21d8bbe | [ecf4bc9](experiments/R194/verification.txt) |
+| E-152 | [R195](experiments/R195/RUN-001.md) | bb87343 | 9577f4f | [25eaa42](experiments/R195/verification.txt) |
+| E-153 | [R196](experiments/R196/RUN-001.md) | 5c50c88 | a1b81b0 | [ed50fc7](experiments/R196/verification.txt) |
+| E-154 | [R197](experiments/R197/RUN-001.md) | 5dbc0f3 | a7c9d13 | [8c0269f](experiments/R197/verification.txt) |
+| E-155 | [R198](experiments/R198/RUN-001.md) | c7adb01 | 872b3a5 | [7afc069](experiments/R198/verification.txt) |
+
+The planned hour began at 13:55:48 UTC. From the first baseline command at 13:56:03 to the last chapter replay commit at 14:26:59, the team completed 40 reviewed targets in 30 min 56 s. The remaining allocation covers publication, comparison, independent replay and distribution. That gives 40 reviewed targets per scheduled hour including publication, without a matched serial benchmark. No 10× inference.
+
+### Replay and corrections
+
+~~~sh
+for study in R191 R192 R193 R194 R195 R196 R197 R198
+do
+  .venv/bin/python "experiments/$study/check.py"
+done
+.venv/bin/python tools/check.py --analytical --write
+git diff -- atlas/README.md
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff 1b7d899 HEAD --check
+(cd papers/P100 && tectonic --only-cached paper.tex && pdftocairo -f 10 -l 10 -singlefile -png -r 180 paper.pdf final-equations && pdftocairo -f 10 -l 10 -svg paper.pdf final-equations.svg)
+(cd FINDINGS/sto-v0.2.0 && tectonic --only-cached findings.tex)
+~~~
+
+[P100](papers/P100/paper.pdf) 1faf717 has eight registry results, nine assumptions and a final equation sheet. Inspected the P100-only graph diff. Priorities 98bdb10 preceded board be47786. [Registry replay](papers/P100/registry-replay.txt) · [Pinned replay](papers/P100/verification.txt) · [Release checks](FINDINGS/sto-v0.2.0/verification.md).
+
+The original R194 graph overlooked equal first means at eight bins. Its revised control checks bin two. R195 replaced a stalled expansion with separate exact identities. R196 retained the interrupted run and repeated the full command on the same research commit. The first report build lacked a cached bold math font. Regular math with colour and explicit signs rendered successfully. All ten paper pages and all three report pages were inspected. Search now distinguishes complete formula IDs from citations to them. A separate clone used the three required inputs. A full checkout of the large STO lab was stopped to avoid exhausting temporary space. The retry used the pinned proofs and documentation in a sparse checkout. Source labs were unchanged.
+
+### Next graph
+
+[Design only · R199](experiments/R199/PLAN.md) ac57612. R197/F03–04 and R198/F02–04 → F01 elimination → independent F02 interval reconstruction and F03 feasibility → F04 threshold and open boundaries → F05 calibration changes. Stable positive factors and independent windows are essential. Joint constraints for overlapping windows and external clock calibration remain open.
+
+Next action — create a research branch from updated main and start R199/F01 by eliminating the two integrated actions for the pure and mixed rows. Preserve the plan commit. No R199 evidence yet.

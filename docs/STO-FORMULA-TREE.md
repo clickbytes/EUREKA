@@ -1,12 +1,12 @@
 # Special Theory of Objectivity · derivation tree
 
-[Next graph · R191](../experiments/R191/PLAN.md) · [R190 · 45-minute work graph](STO-45-MIN.md)
+[Next graph · R199](../experiments/R199/PLAN.md) · [Latest studies · R191–R198](../FINDINGS/session-18.md) · [Earlier work graph](STO-45-MIN.md)
 
 Original design, 2026-12-23. The [chapter index](#chapter-index) tracks execution. The original graph below records proposed dependencies. Start with A12 (shared premises), A10 (constants), A09 (mass) and A08 (rates). Keep the [ranked queue](NEXT-FIVE.md) available for later comparison.
 
 **First question.** If the ratio of two masses changes, what would we need to predict a change in the ratio of two clock frequencies?
 
-[STO theory, S2, S3, E6 and O6](../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md) and [upstream plan](../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/plan.md) at 27f8d868ed16cc121bd908dd641cb5859611d6a4 supply candidates for reconstruction. The separate objectivity lab supplies no premises here. EUREKA baseline 5da082d203f21982810a5dfd20c126dfd6e72bc3.
+[STO theory, S2, S3, E6 and O6](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md) and [upstream plan](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/plan.md) at 27f8d868ed16cc121bd908dd641cb5859611d6a4 supply candidates for reconstruction. The separate objectivity lab supplies no premises here. EUREKA baseline 5da082d203f21982810a5dfd20c126dfd6e72bc3.
 
 ## Dependency tree
 
@@ -58,6 +58,26 @@ Before execution, freeze one [plan](../templates/PLAN.md) separately. Derive M a
 
 Only open a measurement protocol once two alternatives predict distinguishable observables and the required independent calibrations are explicit. Use existing measurements under that separate protocol. No simulation or fitting in the derivation stage.
 
+## From counts to a joint test
+
+The arrows show which earlier question motivates a later study. Dashed arrows require a change of physical assumptions. [P100](../papers/P100/README.md) maps the eight chapters to the equation registry.
+
+~~~mermaid
+flowchart TD
+ R190["21 · Thermal clocks"] --> R191["22 · Span"]
+ R191 --> R192["23 · Asymmetry"]
+ R192 --> R193["24 · Raw errors"]
+ R192 --> R194["25 · Order"]
+ R179["10 · Fixed energy"] --> R195["26 · Duration fraction"]
+ R191 -. mass responses .-> R195
+ R194 -. shared modulation .-> R196["27 · Common weight"]
+ R196 --> R197["28 · Two scales"]
+ R197 --> R198["29 · Joint calibration"]
+ R193 --> R198
+ R197 -. prescribed composition .-> R199["Plan · Mixed channel with errors"]
+ R198 -. log intervals .-> R199
+~~~
+
 ## Chapter index
 
 Each row links to the run record with assumptions, exact controls, source pins and review. For a chapter in the [standalone HTML](../atlas/sto.html), enter the run ID in Search. A row is a conditional calculation or a limit to an inference. No experimental validation is implied.
@@ -85,3 +105,11 @@ Each row links to the run record with assumptions, exact controls, source pins a
 | 19 · Donor and receiver | [R188](../experiments/R188/RUN-001.md) | 17, 18 | Donor loss minus receiver gain equals the combined recoil energy in their initial rest frame. |
 | 20 · Thermal endpoints | [R189](../experiments/R189/RUN-001.md) | 15, 16, 19 | A specified expanding wall law links the invariant gain to the final temperature. |
 | 21 · Thermal clocks | [R190](../experiments/R190/RUN-001.md) | 01, 02, 09, 20 | Two calibrated count ratios test constancy for three distinct power laws. Switch the third response in R190/F05. |
+| 22 · Temperature span | [R191](../experiments/R191/RUN-001.md) | 21 | Two moments give a sharp span infimum. Continuity excludes two-edge saturation for a varying temperature. |
+| 23 · Cubic response | [R192](../experiments/R192/RUN-001.md) | 21, 22 | A cubic count detects a signed third moment. Smooth dwell corrections realize the entire open interval. |
+| 24 · Count uncertainty | [R193](../experiments/R193/RUN-001.md) | 03, 04, 23 | A shared gain leads to one intersection test. Withholding unit endpoints cuts the four-channel log threshold from ln(11/8)/2 to ln(11/8)/6. |
+| 25 · Order in time | [R194](../experiments/R194/RUN-001.md) | 21, 23, 24 | Every finite window design admits indistinguishable histories. A proper-time slope cap D limits the bin error to DΔ/2. |
+| 26 · Fixed-energy clocks | [R195](../experiments/R195/RUN-001.md) | 09, 10, 22, 25 | With fixed particle energy and mass-sensitive clocks, two ratios bound the proper fraction sharply. A reciprocal response selects it. |
+| 27 · Shared scaling | [R196](../experiments/R196/RUN-001.md) | 01, 22, 25, 26 | Common modulation can shift the mean by exactly the state range times (√u−√ℓ)/(√u+√ℓ). Positive weighting preserves the zero-variance test. |
+| 28 · Two energy scales | [R197](../experiments/R197/RUN-001.md) | 01, 27 | A four-count ratio cancels species and window gains. Rank two alone does not ensure the prescribed positive composition. |
+| 29 · A joint clock test | [R198](../experiments/R198/RUN-001.md) | 24, 27, 28 | Alternating cycles give the least log tolerance for fixed relative rates. Individual rectangles can understate it. |

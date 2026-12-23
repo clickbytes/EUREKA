@@ -1,0 +1,54 @@
+\titleline{What each record can decide}
+Here $n_j$ denotes the count divided by its reference frequency.
+Each row uses the premises of the indicated study. The quantities
+being averaged change between protocols.
+
+\heading{F01--02 \quad Thermal span and asymmetry \hfill R191--192}
+For continuous $x=\theta/\theta_0$ with responses $1,x,x^2,x^3$,
+let $(X,Y,Z)=(n_A,n_C,n_D)/n_B$. Then
+\[
+ \mu=1/X,\qquad V=Y/X-\mu^2,\qquad K=Z/X-\mu^3-3\mu V.
+\]
+At $V=0$ require constant $x=\mu$ in band matching the endpoints, with $Z=\mu^2$ if measured. For variation inside
+$[\mu-L,\mu+R]$ containing the endpoints, with $L,R>0$,
+\[
+ 0<V<LR,\qquad V^2/L-LV<K<RV-V^2/R.
+\]
+The first test alone applies when the cubic count is absent.
+
+\heading{F03--04 \quad Calibration and order \hfill R193--194}
+With log bands $[l_j,u_j]$ a constant fits exactly when some
+allowed $t=\ln x$ satisfies
+\[
+ \max_j(l_j-k_jt)\le\min_j(u_j-k_jt).
+\]
+No finite set of windows determines every continuous history.
+With proper slope cap $D$, bin width $\Delta>0$ and bin mean $m$,
+\[
+ |x-m|\le D\Delta/2,\qquad x=dn_B/dn_A
+ \quad\text{for exact dense pairs with responses }1,x.
+\]
+
+\heading{F05--06 \quad Two distinct changes of measure \hfill R195--196}
+For lab duration $T$, fixed energy $E$ and $z=mc^2/E\in[a,b]$ with positive feasible
+proper variance $V$ about proper mean $\mu$, let $u=\mu+V/(\mu-a)$, $v=\mu-V/(b-\mu)$.
+\[
+ \frac{au}{a+u-\mu}\le\frac{\tau_f}{T}\le\frac{vb}{v+b-\mu}.
+\]
+Separately, for $x\in[a,b]$ and positive shared
+$\lambda\in[\ell,u]$ multiplying responses $1,x$,
+\[
+ \left|n_B/n_A-\langle x\rangle_\tau\right|
+ \le(b-a)\frac{\sqrt u-\sqrt\ell}{\sqrt u+\sqrt\ell}.
+\]
+
+\heading{F07--08 \quad What a joint test excludes \hfill R197--198}
+For affine rates define $s_j=\int_j v\,d\tau/\int_j\Lambda\,d\tau$.
+For rows $i,k$ and windows $j,h$,
+\[
+ W=1\ \Longleftrightarrow\ (a_i b_k-a_k b_i)(s_h-s_j)=0.
+\]
+Fixed relative rates with free factors need
+$\epsilon\ge\max_{\rm cycles}|S|/(2k)$ for alternating log sum $S$
+on $2k$ edges. Identical variable rates on the same proper-time
+path yield identical counts. Kinematics alone is not identified.

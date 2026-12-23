@@ -1,12 +1,30 @@
 # Research findings
 
-[Download v0.1.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.1.0) · [STO findings report](sto-v0.1.0/findings.pdf) · [Release guide](sto-v0.1.0/README.md)
+[Download v0.2.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.2.0) · [STO findings report](sto-v0.2.0/findings.pdf) · [Release guide](sto-v0.2.0/README.md)
+
+[Session 18 · How much history survives a clock count?](session-18.md) · [P100](../papers/P100/paper.pdf) · [Next derivation](../experiments/R199/PLAN.md)
 
 [Session 17 · Thermal clocks](session-17.md) · [P099](../papers/P099/paper.pdf) · [Equation sheet](../papers/P099/final-equations.png)
 
 [Session 16 · STO formula atlas](session-16.md) · [Chapter index](../docs/STO-FORMULA-TREE.md#chapter-index)
 
 On GitHub the HTML links show source. For interactive navigation, [download the HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) and search by run ID locally.
+
+[R198 · A joint clock test](../atlas/sto.html#R198-F01) · [Verification](../experiments/R198/RUN-001.md)
+
+[R197 · Two energy scales](../atlas/sto.html#R197-F01) · [Verification](../experiments/R197/RUN-001.md)
+
+[R196 · Shared scaling](../atlas/sto.html#R196-F01) · [Verification](../experiments/R196/RUN-001.md)
+
+[R195 · Fixed-energy clocks](../atlas/sto.html#R195-F01) · [Verification](../experiments/R195/RUN-001.md)
+
+[R194 · Order in time](../atlas/sto.html#R194-F01) · [Verification](../experiments/R194/RUN-001.md)
+
+[R193 · Count uncertainty](../atlas/sto.html#R193-F01) · [Verification](../experiments/R193/RUN-001.md)
+
+[R192 · Cubic response](../atlas/sto.html#R192-F01) · [Verification](../experiments/R192/RUN-001.md)
+
+[R191 · Temperature span](../atlas/sto.html#R191-F01) · [Verification](../experiments/R191/RUN-001.md)
 
 [R190 · Thermal clocks](../atlas/sto.html#R190-F01) · [Verification](../experiments/R190/RUN-001.md)
 

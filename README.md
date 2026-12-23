@@ -1,14 +1,16 @@
 # EUREKA
 
-[Download v0.1.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.1.0) · [STO findings report](FINDINGS/sto-v0.1.0/findings.pdf) · [Release guide](FINDINGS/sto-v0.1.0/README.md)
+[Download v0.2.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.2.0) · [STO findings report](FINDINGS/sto-v0.2.0/findings.pdf) · [Release guide](FINDINGS/sto-v0.2.0/README.md)
 
 [STO formula atlas · Offline HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
-The atlas contains 21 chapters and 105 derivation steps. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.
+The atlas contains 29 chapters and 145 derivation steps. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.
 
 [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
 
-[Session 17 · Did the temperature change and return?](FINDINGS/session-17.md) · [P099](papers/P099/paper.pdf) · [Next derivation](experiments/R191/PLAN.md)
+[Session 18 · How much history survives a clock count?](FINDINGS/session-18.md) · [P100](papers/P100/paper.pdf) · [Next derivation](experiments/R199/PLAN.md)
+
+[Session 17 · Did the temperature change and return?](FINDINGS/session-17.md) · [P099](papers/P099/paper.pdf)
 
 [Session 16 · Clocks, motion, radiation and energy transfer](FINDINGS/session-16.md)
 
@@ -92,7 +94,7 @@ git submodule update --init -- related/mass-confusion
 python tools/check.py --pins
 ~~~
 
-On Windows use PowerShell activation via `.\.venv\Scripts\Activate.ps1`. R76 reads the pinned mass-confusion scale table. The other gitlink checks read Git metadata. R105 and R110 use NumPy. See the [fourth session audit](FINDINGS/session-04.md) for the latest integrated run. See the [third session record](FINDINGS/session-03.md) for individual runs and the tested environment. To regenerate the trip plot install Matplotlib 3.11.2 under Python 3.12 and run `python experiments/R61/plot.py`. Run `python experiments/R64/check.py` for negative registry controls. To rebuild all papers and final sheets run `sh tools/render.sh` with Tectonic and Poppler on PATH. The first TeX run may fetch packages.
+On Windows use PowerShell activation via `.\.venv\Scripts\Activate.ps1`. R76 reads the pinned mass-confusion scale table. The other gitlink checks read Git metadata. R105 and R110 use NumPy. See the [fourth session audit](FINDINGS/session-04.md) for the legacy integrated run and the [P100 replay](papers/P100/verification.txt) for the analytical checks. See the [third session record](FINDINGS/session-03.md) for individual runs and the tested environment. To regenerate the trip plot install Matplotlib 3.11.2 under Python 3.12 and run `python experiments/R61/plot.py`. Run `python experiments/R64/check.py` for negative registry controls. To rebuild all papers and final sheets run `sh tools/render.sh` with Tectonic and Poppler on PATH. The first TeX run may fetch packages.
 
 ## How a result travels
 

@@ -1,0 +1,180 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{STO ATLAS / v0.2.0}
+\input{../../papers/style.tex}
+\definecolor{clay}{HTML}{A44717}
+\definecolor{mist}{HTML}{E3EFE8}
+\newcommand{\guide}[1]{\par\medskip\begingroup\setlength{\fboxsep}{10pt}%
+\colorbox{mist}{\parbox{\dimexpr\linewidth-20pt\relax}{\small #1}}\endgroup\par}
+\newcommand{\positive}[1]{\textcolor{sea}{#1}}
+\newcommand{\negative}[1]{\textcolor{clay}{#1}}
+\begin{document}
+\banner{FINDINGS / 23 DEC 2026}
+\titleline{What survives when a clock stops counting?}
+Four clocks run for one second beside a changing sample. The
+thermometer starts and ends at the same reading. The clocks can
+still reveal a strict lower bound on the temperature span. Even
+an unlimited choice of instantaneous clock responses can leave
+the order of events undecided.
+
+\heading{01 \quad Follow one example \hfill R191--R192}
+Assume the local temperature divided by its calibration value
+is $x=1+\tfrac12\sin(2\pi n s)$, with $s$ the fraction of proper
+time elapsed and $n$ any positive integer. Each clock has an
+assumed frequency response. Divide its cycle count by its
+reference frequency to obtain the following readings in seconds.
+\begin{center}
+\renewcommand{\arraystretch}{1.48}
+\begin{tabular}{@{}llccl@{}}
+\hline
+Clock & Response & Constant $x=1$ & Any $n$ & Information\\
+\hline
+A & $1$ & 1 & 1 & Duration\\
+B & $x$ & 1 & 1 & Mean\\
+C & $x^2$ & 1 & $9/8$ & Variance with A, B\\
+D & $x^3$ & 1 & $11/8$ & Asymmetry with A, B, C\\
+\hline
+\end{tabular}
+\end{center}
+The mean is 1 and the variance $V$ is $1/8$. Now forget the
+waveform. Any continuous path with the same first three readings
+must extend a distance $L$ below the mean and $R$ above it.
+Averaging $(x-1+L)(1+R-x)$ gives $LR-V>0$. Equality would allow
+only the two extremes. A varying continuous path also visits
+intermediate values. Thus its temperature span exceeds
+$\theta_0/\sqrt2$, where $\theta_0$ is the calibration temperature.
+This is a sharp limit on the band $[1/5,9/5]$ without a slope cap.
+
+\heading{02 \quad The fourth clock has a different job}
+Two other histories with the same mean and variance can give D
+readings of $133/96$ and $131/96$ seconds. Reflecting the excursion
+about its mean flips the third central moment. Running a history
+in reverse leaves every total unchanged.
+
+\guide{\textbf{Read the evidence.} This report covers atlas chapters
+22--29. All inputs are constructed. The equations test ideal clock
+laws and their limitations. The ten-page working paper P100 contains
+the derivations. The offline atlas has 29 chapters and 145 steps.}
+
+\newpage
+\banner{FINDINGS / TIME AND CALIBRATION}
+\titleline{When do shorter readings help?}
+\heading{03 \quad A choice of windows \hfill R193--R194}
+Split one proper second into eight equal bins. Compare two and
+four temperature oscillations in the example on page 1. Each entry
+is the dimensionless mean of $x$ in its interval, obtained from
+the ratio B/A of reference-normalized readings. The first bin
+agrees and the second exposes the difference.
+\begin{center}
+\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{@{}lccc@{}}
+\hline
+Oscillations & First bin & Second bin & Whole window\\
+\hline
+Two & $1+1/\pi$ & $\positive{1+1/\pi}$ & 1\\
+Four & $1+1/\pi$ & $\negative{1-1/\pi}$ & 1\\
+\hline
+\end{tabular}
+\end{center}
+For any finite list of windows, one can still place a complete
+loop or two compressed copies between consecutive boundaries.
+Every measured total agrees. If the state changes by at most
+$D$ per proper second, however, a bin mean differs from the local
+state by at most $D\Delta/2$ for width $\Delta$. A ramp attains it.
+
+A single unknown gain must fit all four readings on page 1.
+With unit endpoints the smallest common log-error half-width
+compatible with a constant is $\ln(11/8)/2$. Withhold the endpoints
+and it falls to $\ln(11/8)/6$. These are deterministic
+thresholds for independent log intervals, without a noise distribution.
+
+\heading{04 \quad One third of the time, two thirds of the count \hfill R196}
+In a separate 60-second example, the state is $3/2$ for 20 seconds
+and $1/2$ for 40 seconds. Multiply every response by four in the high
+state only. Green shows the high state's share of each total.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.65}
+\begin{tabular}{@{}lcl@{}}
+Proper time & \textcolor{sea}{\rule{22mm}{3mm}}\textcolor{mist}{\rule{44mm}{3mm}} & $1/3$\\
+Clock A & \textcolor{sea}{\rule{44mm}{3mm}}\textcolor{mist}{\rule{22mm}{3mm}} & $2/3$\\
+\end{tabular}
+\end{center}
+Divide each rate by its reference frequency. The instantaneous
+B/A ratio stays equal to $x$. The ratio of their integrals gives
+$7/6$, while the ordinary mean is $5/6$. The difference
+$1/3$ is the largest possible for these bands. A positive common
+weight still preserves the zero-variance test up to changes of
+zero duration.
+
+\guide{\textbf{Try it offline.} In \texttt{sto.html}, press Ctrl or
+Command and K. Search for \texttt{R194/F01} and choose eight bins.
+Then open \texttt{R196/F04} and move the high-state duration from
+20 to 12 seconds. The high state now supplies half of clock A.}
+
+\newpage
+\banner{FINDINGS / WHAT CAN BE EXCLUDED}
+\titleline{When every small comparison looks right}
+\heading{05 \quad One fit across three clocks \hfill R197--R198}
+Rows represent species and columns represent shared observation
+windows. Fixed relative rates with unknown species and window
+factors give a product $C_{ij}=A_iB_j$. Taking natural logs turns
+it into a sum. Around a rectangle the two diagonal entries must
+add to the same value as the other two. Allow each log reading
+to move independently by at most $\epsilon$.
+
+\[
+ \begin{array}{c|rrr}
+  &\mathrm I&\mathrm{II}&\mathrm{III}\\ \hline
+ A &\positive{1}&\negative{-1}&0\\
+ B &0&\positive{1}&\negative{-1}\\
+ C &\negative{-1}&0&\positive{1}
+ \end{array}
+ \qquad
+ \begin{array}{ll}
+ \text{Largest rectangle contrast} &3\\
+ \text{Six-cell contrast} &6\\
+ \text{Separate rectangle threshold} &3/4\\
+ \text{Joint threshold} &1
+ \end{array}
+\]
+
+Each rectangle can fit separately at $3/4$. But adding the green
+entries and subtracting the orange ones cancels every row and
+column factor in a joint fit. The observed difference is 6.
+Each of six entries must be allowed to move by at least 1 under
+a uniform budget. Setting every fitted log to zero works at 1.
+Open \texttt{R198/F04} to compare the two tests.
+
+The STO comparison assumes that clock rates are proportional to
+$a_i\Lambda+b_i v$ for two positive energy scales. In this case a
+change in their ratio can break the product law. Every column
+still lies in a fixed two-dimensional span, so every three-by-three
+count determinant must vanish. Exponentiating the displayed log
+table gives determinant $e^3+e^{-3}-2>0$. At zero error it excludes
+this response too. A nonlinear response could still use two scales.
+
+\heading{06 \quad A distinct clock assumption \hfill R195}
+Assume instead that three transitions respond to mass ratio
+$z=mc^2/E$ as $1,z,z^2$, at fixed particle energy $E$ in one lab.
+Let $z$ range from $1/4$ to 1. Normalized A/B and C/B ratios
+of $8/5$ and $29/40$ imply a proper-time fraction between $19/40$
+and $11/20$ of lab duration. Both endpoints are attainable with
+externally prescribed switches. Removing fixed energy breaks this
+inference. It is not a prediction for the thermometer on page 1.
+
+\heading{Scope and sources}
+{\small EUREKA P099--P100, R178--R179 and R191--R198, evidence
+E-148--E-155. STO input \texttt{27f8d86}, scale propositions S1--S4.
+The release archive includes source audits, checks and corrections.
+No empirical validation or claim of novelty.}
+
+\heading{The remaining obstruction}
+For any given path, two descriptions prescribing the same local
+rates give identical counts. The response alone cannot identify
+the underlying kinematics.
+\[
+ \boxed{\nu_i^{(1)}(\tau)=\nu_i^{(2)}(\tau)
+ \quad\Longrightarrow\quad
+ \int_j\nu_i^{(1)}\,d\tau=\int_j\nu_i^{(2)}\,d\tau.}
+\]
+\end{document}
