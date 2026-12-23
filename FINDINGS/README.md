@@ -1,14 +1,18 @@
 # Research findings
 
-[Download v0.2.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.2.0) · [STO findings report](sto-v0.2.0/findings.pdf) · [Release guide](sto-v0.2.0/README.md)
+[Download v0.3.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.3.0) · [STO findings report](sto-v0.3.0/findings.pdf) · [Release guide](sto-v0.2.0/README.md)
 
-[Session 18 · How much history survives a clock count?](session-18.md) · [P100](../papers/P100/paper.pdf) · [Next derivation](../experiments/R199/PLAN.md)
+[Session 19 · Can one calibration explain every window?](session-19.md) · [P101](../papers/P101/paper.pdf) · [Next derivation](../experiments/R200/PLAN.md)
+
+[Session 18 · How much history survives a clock count?](session-18.md) · [P100](../papers/P100/paper.pdf)
 
 [Session 17 · Thermal clocks](session-17.md) · [P099](../papers/P099/paper.pdf) · [Equation sheet](../papers/P099/final-equations.png)
 
 [Session 16 · STO formula atlas](session-16.md) · [Chapter index](../docs/STO-FORMULA-TREE.md#chapter-index)
 
 On GitHub the HTML links show source. For interactive navigation, [download the HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) and search by run ID locally.
+
+[R199 · One calibration across windows](../experiments/R199/RUN-001.md) · [Independent review](../experiments/R199/review.md)
 
 [R198 · A joint clock test](../atlas/sto.html#R198-F01) · [Verification](../experiments/R198/RUN-001.md)
 

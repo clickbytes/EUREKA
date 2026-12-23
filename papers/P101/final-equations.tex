@@ -1,0 +1,56 @@
+\titleline{One calibration across independent windows}
+Positive, unwrapped cycle counts $A_j,B_j,C_j$ share each window.
+Effective responses are proportional to positive energies
+$\Lambda,v,\Lambda+v$. Relative species factors are stable.
+Window gains are positive and shared. The data intervals form a
+Cartesian product. All logarithms are natural.
+
+\heading{F01--02 \quad The positive mixture}
+With $\rho_i$ in Hz/J, eliminate both actions and each window gain,
+\[
+ C_j=\alpha A_j+\beta B_j,\qquad
+ \alpha=\rho_C/\rho_A>0,\quad\beta=\rho_C/\rho_B>0.
+\]
+Given fixed weights and closed positive count intervals, require
+\[
+ \alpha A_j^-+\beta B_j^-\le C_j^+,\qquad
+ C_j^-\le\alpha A_j^++\beta B_j^+ .
+\]
+
+\heading{F03 \quad Exact joint test}
+For unknown weights take $s=\alpha+\beta$, $t=\beta/s$ and
+$D_j^\pm(t)=(1-t)A_j^\pm+tB_j^\pm$. A fit exists exactly when
+\[
+ \boxed{\exists\,t\in(0,1)\quad
+ \max_j\frac{C_j^-}{D_j^+(t)}\le
+ \min_j\frac{C_j^+}{D_j^-(t)}.}
+\]
+Choose $s$ between those bounds. A failure has a witness of at most
+three windows. A relaxed fit only at $0$ or $1$ is excluded.
+
+\heading{F04--05 \quad Common log half-width $\eps$}
+For observed counts denoted by hats, write
+$d_j=((1-t)\ha_j+t\hb_j)/\hc_j$ and
+$G(t)=\max_j d_j/\min_j d_j$. With free stable weights,
+\[
+ \boxed{\eps_{\inf}=\tfrac14\ln\min_{0\le t\le1}G(t).}
+\]
+Equality fits exactly when a minimizing $t$ is interior. The rows
+below use observed counts $(1,1),(1,2),(2,5)$.
+\begin{center}
+\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{@{}ll@{}}
+\hline
+Calibration model & Exact condition\\
+\hline
+Free stable positive weights & $\eps>\ln(5/4)/4$\\
+Known $\alpha=\beta=1$ & $\eps\ge\ln(5/3)/2$\\
+Free mixed gain in each window & $\eps\ge0$\\
+\hline
+\end{tabular}
+\end{center}
+With free stable positive weights and the separate three-window
+rows $(1,1,1),(1,2,3),(2,3,7/2)$ the exact condition is
+\[
+ \boxed{\eps\ge\ln(12/11)/4,\qquad t_{\rm contact}=3/8.}
+\]

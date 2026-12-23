@@ -1,14 +1,16 @@
 # EUREKA
 
-[Download v0.2.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.2.0) · [STO findings report](FINDINGS/sto-v0.2.0/findings.pdf) · [Release guide](FINDINGS/sto-v0.2.0/README.md)
+[Download v0.3.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.3.0) · [STO findings report](FINDINGS/sto-v0.3.0/findings.pdf) · [Release guide](FINDINGS/sto-v0.2.0/README.md)
 
 [STO formula atlas · Offline HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
-The atlas groups 29 chapters and 145 derivation steps into six subject areas. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.
+The atlas groups 30 chapters and 150 derivation steps into six subject areas. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.
 
-[Next 45 minutes · R199](docs/STO-R199-45-MIN.md) · [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
+[Next 45 minutes · R200](docs/STO-R200-45-MIN.md) · [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
 
-[Session 18 · How much history survives a clock count?](FINDINGS/session-18.md) · [P100](papers/P100/paper.pdf) · [Next derivation](experiments/R199/PLAN.md)
+[Session 19 · Can one calibration explain every window?](FINDINGS/session-19.md) · [P101](papers/P101/paper.pdf) · [Next derivation](experiments/R200/PLAN.md)
+
+[Session 18 · How much history survives a clock count?](FINDINGS/session-18.md) · [P100](papers/P100/paper.pdf)
 
 [Session 17 · Did the temperature change and return?](FINDINGS/session-17.md) · [P099](papers/P099/paper.pdf)
 

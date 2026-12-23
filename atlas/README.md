@@ -1081,6 +1081,17 @@ graph TD
     P100_A08 --> P100_F07
     P100_A01 --> P100_F08
     P100_A09 --> P100_F08
+    P101_A01 --> P101_F01
+    P101_A02 --> P101_F01
+    P100_F07 --> P101_F01
+    P101_F01 --> P101_F02
+    P101_A03 --> P101_F02
+    P101_F02 --> P101_F03
+    P101_F03 --> P101_F04
+    P101_A04 --> P101_F04
+    P101_F02 --> P101_F05
+    P101_A04 --> P101_F05
+    P101_A05 --> P101_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2351,3 +2362,19 @@ graph TD
 | F06 | Common multiplier | CONDITIONAL | &#124;n_B/n_A−⟨x⟩&#124; ≤ (b−a)(√u−√ℓ)/(√u+√ℓ). | Uniform proper mean. Equality is possible with two levels. Constant multiplier or state gives zero shift. | R196 |
 | F07 | Integrated two-scale response | CONDITIONAL | Lⱼ=∫ⱼΛ dτ, sⱼ=∫ⱼv dτ/Lⱼ, Cᵢⱼ=ρᵢgⱼLⱼ(aᵢ+bᵢsⱼ). W=1 iff (aᵢbₖ−aₖbᵢ)(sₕ−sⱼ)=0. | W=CᵢⱼCₖₕ/(CᵢₕCₖⱼ). Every three-by-three minor vanishes. Reconstruction on overlapping windows may require additional consistency. | R197 |
 | F08 | Fixed relative response | CONDITIONAL | ε_min=max &#124;alternating log sum&#124;/(cycle length). On one rectangle this is &#124;ln W&#124;/4. | Simple alternating cycles of the log-count array. Use zero for a single row or column. Known calibrations can increase the threshold. | R198 |
+
+## [P101](../papers/P101/paper.pdf) · revision 2
+
+- **A01** Three species share the same events within each of finitely many nonempty, independently realizable windows. True readings A,B,C are positive unwrapped counts in cycles.
+- **A02** Local rates are proportional to positive energies Λ, v and Λ+v. Stable positive finite effective species factors ρ in Hz/J include calibration. Positive dimensionless window gains are common across species.
+- **A03** True counts range independently over closed intervals with positive finite endpoints, obtained by exponentiating log bounds in units of one cycle.
+- **A04** Each observed count may be multiplied by any factor in [exp(−ε),exp(ε)] for a common log half-width ε≥0.
+- **A05** Compare the stable unknown factors with known relative factors, or replace the stable mixed-channel calibration by an unrestricted positive multiplier per window. Treat a prescribed union as a separate exposure constraint.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Two pure responses and their sum | CONDITIONAL | Cⱼ=αAⱼ+βBⱼ with α=ρ_C/ρ_A>0 and β=ρ_C/ρ_B>0 for all windows. | Independent windows. If B/A is constant, C/A must also be constant and the positive split remains free. | R199 |
+| F02 | Reconstruction in one window | CONDITIONAL | αA⁻+βB⁻≤C⁺ and C⁻≤αA⁺+βB⁺. Interpolate both pure counts at a common fraction to reach the intersection. | Fixed positive weights. Zero prediction width uses the unique pure counts. Closed endpoints allow contact. | R199 |
+| F03 | Shared calibration | CONDITIONAL | Dⱼ±(t)=(1−t)Aⱼ±+tBⱼ±. For some 0<t<1 require maxⱼ Cⱼ⁻/Dⱼ⁺ ≤ minⱼ Cⱼ⁺/Dⱼ⁻. Failure has a witness of at most three windows. | t=β/(α+β). Allow interior singletons. Reject contact restricted to t=0 or t=1. | R199 |
+| F04 | Common log half-width | CONDITIONAL | dⱼ=((1−t)Âⱼ+tB̂ⱼ)/Ĉⱼ. ε_inf=ln(min_[0,1] maxⱼ dⱼ/minⱼ dⱼ)/4. Attained iff an interior minimizer exists. Equivalently ε_inf=ln(max(U,W))/4 for strict pair maximum U and weak pair and chord maximum W on page 6. Equality iff W>U. | Observed positive counts carry hats. Rows (1,1),(1,2),(2,5) need ε>ln(5/4)/4. Rows (1,1,1),(1,2,3),(2,3,7/2) need ε≥ln(12/11)/4. | R199 |
+| F05 | Calibration alternatives | CONDITIONAL | For known weights and nominal sums Hⱼ=αÂⱼ+βB̂ⱼ, ε_min=maxⱼ &#124;ln(Hⱼ/Ĉⱼ)&#124;/2. With a free mixed gain per window, Ĉⱼ/Hⱼ fits at zero error. | Known weights retain F02. A free gain replaces the stable mixed coefficient. The union example drops independent realizability and requires positive averaging of the pure ratios. | R199 |

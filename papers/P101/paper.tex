@@ -1,0 +1,370 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P101 / REV 2}
+\input{../style.tex}
+\definecolor{clay}{HTML}{984518}
+\definecolor{mist}{HTML}{E3EFE8}
+\newcommand{\guide}[1]{\par\medskip\begingroup\setlength{\fboxsep}{10pt}%
+\colorbox{mist}{\parbox{\dimexpr\linewidth-20pt\relax}{#1}}\endgroup\par}
+\newcommand{\ha}{\widehat A}
+\newcommand{\hb}{\widehat B}
+\newcommand{\hc}{\widehat C}
+\newcommand{\eps}{\varepsilon}
+\begin{document}
+\banner{WORKING PAPER / R199}
+\titleline{Can one calibration explain every window?}
+
+Three clocks respond to two positive energy scales and their sum.
+How much uncertainty in their counts would make a single calibration
+possible? We give an exact test for independent observation windows.
+Whenever the test fails, at most three windows suffice to prove the
+failure. Pairs alone can miss it. The distinction between a positive
+weight and a weight of zero decides whether the first possible
+contact is an actual fit.
+
+\heading{01 \quad The two unknowns \hfill F01}
+Let $\Lambda$ and $v$ be positive energies in joules. Here $v$ is
+an energy scale, not a velocity. Each species in window $j$ samples
+the same proper-time events. Write
+\[
+ L_j=\int_j\Lambda\,d\tau,\qquad V_j=\int_j v\,d\tau
+ \qquad [\mathrm{J\,s}].
+\]
+Assume local rates proportional to $\Lambda,v,\Lambda+v$.
+Stable effective coefficients $\rho_A,\rho_B,\rho_C>0$ in Hz/J
+include species calibration. Allow any common dimensionless window
+gain $g_j>0$. True counts in unwrapped cycles obey
+\[
+ A_j=\rho_A g_j L_j,\qquad B_j=\rho_B g_j V_j,\qquad
+ C_j=\rho_C g_j(L_j+V_j).
+\]
+Removing the actions and gain leaves one equation per window,
+\[
+ \boxed{C_j=\alpha A_j+\beta B_j,\qquad
+ \alpha=\rho_C/\rho_A>0,\quad\beta=\rho_C/\rho_B>0.}
+\]
+Conversely choose any positive $\rho_C$, recover $\rho_A,\rho_B$
+and choose any $g_j,T_j>0$. Constant energies $A_j/(\rho_A g_jT_j)$
+and $B_j/(\rho_B g_jT_j)$ realize the counts during proper duration
+$T_j$. This uses independently realizable windows. A common rescaling
+of all three $\rho$ values inversely rescales the inferred energies.
+
+\heading{At zero error}
+Put $x_j=B_j/A_j$ and $y_j=C_j/A_j$. Two distinct $x$ values fix
+the slope and intercept in $y=\alpha+\beta x$. Both must be positive
+and the line must pass through all remaining points. If every
+$x_j=k$, require every $y_j=h$ equal. Any $0<\beta<h/k$ then
+works with $\alpha=h-k\beta$. This includes a single window.
+
+\guide{\small\textbf{Scope.} The response is a hypothesis.
+All examples are constructed. We test compatibility of counts
+without identifying a field dynamics or a theory of motion.}
+\newpage
+\banner{COUNT INTERVALS / R199}
+\titleline{Recovering true counts from closed intervals}
+\heading{02 \quad Keep the readings together \hfill F02}
+Use a finite nonempty set of windows. The natural logarithm of each count normalized
+to one cycle lies in a closed finite interval. Exponentiate the bounds
+to get positive count intervals $[A_j^-,A_j^+]$ and similarly for B
+and C. Assume their Cartesian product is allowed. Separate bounds on
+$B/A$ and $C/A$ can forget that both need the same A reading.
+
+Fix positive $\alpha,\beta$. In window $j$ the mixed prediction fills
+the interval between the two opposite corner values
+\[
+ m_j^-=\alpha A_j^-+\beta B_j^-,\qquad
+ m_j^+=\alpha A_j^++\beta B_j^+.
+\]
+It intersects the allowed C interval precisely when
+\[
+ \boxed{m_j^-\le C_j^+\quad\text{and}\quad C_j^-\le m_j^+.}
+\]
+To see sufficiency, choose $c=\max(m_j^-,C_j^-)$. Both inequalities
+ensure $c\le\min(m_j^+,C_j^+)$. For a positive prediction width put
+\[
+ \lambda=\frac{c-m_j^-}{m_j^+-m_j^-},\qquad
+ A_j=A_j^-+\lambda(A_j^+-A_j^-),\quad
+ B_j=B_j^-+\lambda(B_j^+-B_j^-).
+\]
+Then $0\le\lambda\le1$ and the predicted mixed count is exactly $c$.
+When the width vanishes, positivity forces both pure intervals to
+be singletons. Use their unique values. Thus one-point contact is
+permitted in the data even though a weight of zero is forbidden.
+
+\heading{A reconstruction with unequal uncertainties}
+All entries below are counts in cycles. The last column gives one
+true triple under the common calibration $\alpha=\beta=1$.
+\begin{center}
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{@{}ccccc@{}}
+\hline
+Window & A interval & B interval & C interval & $(A,B,C)$\\
+\hline
+1 & $[1,2]$ & $[1,2]$ & $[4,5]$ & $(2,2,4)$\\
+2 & $[2,3]$ & $[1,3]$ & $[1,3]$ & $(2,1,3)$\\
+3 & $[1,3]$ & $[2,3]$ & $[1,3]$ & $(1,2,3)$\\
+4 & $[1,3]$ & $[1,5]$ & $[5,11/2]$ & $(2,3,5)$\\
+\hline
+\end{tabular}
+\end{center}
+Window 1 forces $\alpha+\beta\ge2$. Windows 2 and 3 require
+$2\alpha+\beta\le3$ and $\alpha+2\beta\le3$. Adding these bounds
+forces equality throughout, giving the unique pair $(1,1)$.
+Window 4 uses $\lambda=1/2$. Its four pure corners give sums 2, 4, 6 and 8.
+None lies in the C interval, yet the interior pair $(2,3)$ fits.
+\newpage
+\banner{JOINT FEASIBILITY / R199}
+\titleline{One interval decides the whole table}
+\heading{03 \quad Separate mixture and scale \hfill F03}
+Write $s=\alpha+\beta>0$ and $t=\beta/s\in(0,1)$, so that
+$\alpha=s(1-t)$ and $\beta=st$. The coordinate $t$ is a fraction
+of the coefficient sum. The fraction of a given mixed count
+supplied by B is instead $\beta B_j/C_j$. Define
+\[
+ D_j^\pm(t)=(1-t)A_j^\pm+tB_j^\pm.
+\]
+For any fixed $t$, F02 gives one interval for the scale $s$ per
+window. Intersecting them requires
+\[
+ \boxed{\max_j\frac{C_j^-}{D_j^+(t)}\le s\le
+ \min_j\frac{C_j^+}{D_j^-(t)}.}
+\]
+Every denominator is positive, even at the relaxed endpoints
+0 and 1. Compare every lower scale bound with every upper bound.
+Each ordered pair of windows $j,k$ imposes just one affine inequality
+\[
+ C_j^- D_k^-(t)-C_k^+D_j^+(t)=u_{jk}+w_{jk}t\le0 .
+\]
+Both coefficients have units of cycles squared. Compute $u$ at
+$t=0$ and $w$ by subtracting that value from the value at $t=1$.
+
+\heading{Cut the interval, then test its ends}
+Start with $[l,h]=[0,1]$. For every ordered pair apply the rule
+in the following table.
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}ll@{}}
+\hline
+Slope & Update\\
+\hline
+$w>0$ & $h\gets\min(h,-u/w)$\\
+$w<0$ & $l\gets\max(l,-u/w)$\\
+$w=0$ & Reject if $u>0$, otherwise keep the interval.\\
+\hline
+\end{tabular}
+\end{center}
+If no constant inequality rejects, the exact final test is
+\[
+ \boxed{l\le h,\quad h>0,\quad l<1.}
+\]
+An interior singleton works. A singleton at an endpoint forces one
+weight to vanish. When the test passes, choose $t=(l+h)/2$ and
+take the lower allowed scale. F02 then supplies counts and F01
+supplies a realization. This procedure uses a finite number of
+operations even when some readings have zero uncertainty.
+
+\guide{\small\textbf{Why the order matters.} The species calibration is fixed across windows.
+Selecting a new scale for every window would discard the
+cross-window inequalities that carry the test.}
+\newpage
+\banner{ERROR THRESHOLD / R199}
+\titleline{Where a fit first becomes possible}
+\heading{04 \quad A common error budget \hfill F03--F04}
+Use hats for observed positive counts. Each true count can lie
+between its observation times $e^{-\eps}$ and times $e^\eps$,
+independently, with $\eps\ge0$. Define
+\[
+ q=e^{2\eps},\qquad K=q^2,\qquad
+ d_j(t)=\frac{(1-t)\ha_j+t\hb_j}{\hc_j}.
+\]
+F02 becomes $1/q\le s d_j(t)\le q$. One factor $e^\eps$ comes
+from each side of the mixture equation. Writing $d_{\min}$ and
+$d_{\max}$ for the extremes over windows gives
+\[
+ \frac{1}{q d_{\min}}\le s\le\frac{q}{d_{\max}},
+ \qquad G(t)=\frac{d_{\max}}{d_{\min}}\le K .
+\]
+The smallest possible budget in the limit is therefore
+\[
+ \boxed{\eps_{\inf}=\tfrac14\ln\min_{0\le t\le1}G(t).}
+\]
+Continuity justifies using the closed interval for this infimum.
+List 0, 1 and every interior crossing of distinct lines $d_j$.
+Between successive cuts, $G$ is a ratio of two positive affine
+functions. Its derivative has constant sign or vanishes. Evaluate
+the list to find the minimum. To decide attainment, intersect
+$d_j(t)\le Kd_k(t)$ for all ordered pairs at that minimum $K$.
+The endpoint test on page 3 catches flat minima as well.
+
+\heading{Two windows with a forbidden contact}
+Take observed rows $\ha=(1,1)$, $\hb=(1,2)$, $\hc=(2,5)$.
+Then $d_1=1/2$, $d_2=(1+t)/5$ and
+\[
+ G(t)=\frac{5}{2(1+t)},\qquad
+ 2/q\le s\le 2q,\qquad 5/q\le s(1+t)\le5q .
+\]
+Because $t<1$, we need $5/q<4q$. At $q^2=5/4$ only $t=1$
+and $s=\sqrt5$ can work in the relaxation. That would give
+$\alpha=0$. Above the boundary, $s=2q$ and $t=5/(4q^2)$
+satisfy both intervals with positive coefficients.
+
+\guide{\small\textbf{Strict result.} The fit exists exactly for
+$\eps>\ln(5/4)/4$. Replacing the third row by $(2,3)$ gives
+an exact fit at $\eps=0$ with $\alpha=\beta=1$. Both tables have
+rank two and the same pure rows. Rank alone misses the distinction.}
+\newpage
+\banner{A MINIMAL CONFLICT / R199}
+\titleline{How many windows can prove failure?}
+\heading{05 \quad Three always suffice \hfill F03}
+Each window gives two linear inequalities in $(\alpha,\beta)$
+inside the open positive quadrant. Its set of admissible calibrations
+is convex. Suppose the table fails and take a smallest failing
+subfamily of windows. For each member $i$ there is a positive point
+$p_i$ satisfying all the other members of that subfamily.
+
+If there were four or more members, the augmented vectors
+$(p_i,1)$ would be linearly dependent in three dimensions. Thus
+there would be real coefficients $c_i$, not all zero, with
+\[
+ \sum_i c_i p_i=0,\qquad \sum_i c_i=0.
+\]
+There are coefficients of both signs. With $H=\sum_{c_i>0}c_i>0$,
+the following two convex combinations have disjoint index sets,
+\[
+ p=\sum_{c_i>0}\frac{c_i}{H}p_i
+   =\sum_{c_i<0}\frac{-c_i}{H}p_i .
+\]
+For each member, at least one representation omits its own
+witness. Every point in that combination satisfies the member's
+inequalities. So does $p$ by convexity. Both coordinates of $p$
+are positive. This contradicts failure and proves the bound.
+
+\heading{A case that needs all three}
+Use $\ha=(1,1,1)$, $\hb=(1,2,3)$, $\hc=(2,3,7/2)$. Each pair
+fits exactly, but the pairs require different coefficients.
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}lccc@{}}
+\hline
+Windows & 1 and 2 & 1 and 3 & 2 and 3\\
+\hline
+$(\alpha,\beta)$ & $(1,1)$ & $(5/4,3/4)$ & $(2,1/2)$\\
+\hline
+\end{tabular}
+\end{center}
+For any common calibration the nominal mixed predictions
+$H_j=\alpha+j\beta$ satisfy $2H_2=H_1+H_3$. The interval bounds
+force $6/q\le(11/2)q$. Equality is possible. Take $q^2=12/11$,
+$\alpha=5q/4$ and $\beta=3q/4$. The outer predictions are
+$2q$ and $7q/2$, and the middle one is $3/q$.
+
+\guide{\small\textbf{Attained result.} Here the fit exists exactly
+for $\eps\ge\ln(12/11)/4$. The optimum has $t=3/8$, strictly
+between 0 and 1. The test on page 4 reaches the
+same result by intersecting the two outer lines $d_1$ and $d_3$.}
+\newpage
+\banner{DIRECT FORMULA / R199}
+\titleline{Read the limit from pairs and triples}
+\heading{06 \quad A second route to the threshold \hfill F03--F04}
+For the common log half-width on page 4 put
+$x_i=\hb_i/\ha_i$ and $y_i=\hc_i/\ha_i$. These are ratios
+of observations. Divide the already derived constraint on
+$\alpha\ha_i+\beta\hb_i$ by $\ha_i$ to obtain the closed strip
+\[
+ S_i:\quad y_i/q\le\alpha+\beta x_i\le q y_i .
+\]
+This introduces no independent errors on the two ratios. For
+$R(u,v)=\max(u/v,v/u)$, form two lists of budget bounds.
+\begin{description}
+\item[Strict.] For every $x_i<x_j$ include both numbers
+\[
+ y_i/y_j,\qquad x_i y_j/(x_j y_i).
+\]
+\item[Weak.] Include $1$. For $x_i=x_j$ include $R(y_i,y_j)$.
+For every $x_i<x_j<x_k$ include $R(y_j,m)$, where
+\[
+ m=\frac{(x_k-x_j)y_i+(x_j-x_i)y_k}{x_k-x_i}.
+\]
+\end{description}
+Let $U$ be the largest strict bound, or zero for an empty list.
+Let $W$ be the largest weak bound. Then
+\[
+ \boxed{K>U,\quad K\ge W\qquad
+ \eps_{\inf}=\tfrac14\ln\max(U,W).}
+\]
+Equality at the infimum is allowed precisely when $W>U$.
+
+\heading{Why these comparisons suffice}
+Treat the open positive quadrant as one more convex set beside
+the closed strips. The argument on page 5 applies unchanged to
+this family, so only subfamilies of at most three sets matter.
+Outside the quadrant the strips are auxiliary sets only.
+
+With the quadrant and two distinct abscissae, the ratio of
+line heights must lie in $(1,x_j/x_i)$. Every such ratio gives
+a line with positive intercept and slope. The strips allow the
+closed range $[y_j/(K y_i),K y_j/y_i]$. Intersection gives the
+strict list. At a repeated abscissa the heights must coincide,
+giving the weak pair test. A single strip always meets the quadrant.
+
+For three strips alone the slope and intercept are unrestricted.
+The outer heights interpolate to the interval $[m/q,qm]$ at
+$x_j$. It meets the middle interval exactly when $K\ge R(y_j,m)$.
+With repeated abscissae, pairwise overlap of intervals gives a
+common height at each distinct coordinate. At most two such
+heights remain, so an unrestricted line exists.
+
+\guide{\small\textbf{A tie can reject.} For $x=(1,2,3)$ and $y=(2,3,2)$
+the middle height exceeds the chord by a factor $3/2$.
+The last pair gives the same strict bound. At contact the second
+height is at least $3/q$ and the third at most $2q=3/q$.
+A positive slope is impossible.}
+\newpage
+\banner{COMPARISON AND SCOPE / R199}
+\titleline{Which assumption makes exclusion possible?}
+\heading{07 \quad Known weights \hfill F05}
+Suppose relative calibration fixes both weights at known positive
+values. Let $H_j=\alpha\ha_j+\beta\hb_j$. The common log budget
+must allow $1/q\le H_j/\hc_j\le q$ for every window, giving
+\[
+ \eps_{\min}=\tfrac12\max_j|\ln(H_j/\hc_j)|.
+\]
+For the two windows on page 4 and known equal effective factors,
+$\alpha=\beta=1$ gives $H=(2,3)$. The minimum is $\ln(5/3)/2$.
+Leave the first window fixed. In the second, multiply both pure
+readings by $\sqrt{5/3}$ and divide the mixed one by that factor.
+This realizes equality.
+
+\heading{A separate gain on the mixed clock}
+Allow an unrestricted positive multiplier on C in each window.
+Choosing it to be $\hc_j/H_j$ fits every positive table exactly
+for independent windows. With the same equal factors these
+multipliers are $1,5/3$. A gain common to all species could not
+do this because it cancels from the mixture equation.
+
+\heading{When windows overlap}
+Suppose the first two windows form a disjoint partition of the third,
+up to endpoints. Additivity forces
+\[
+ \frac{B_3}{A_3}=
+ \frac{L_1}{L_1+L_2}\frac{B_1}{A_1}
+ +\frac{L_2}{L_1+L_2}\frac{B_2}{A_2}.
+\]
+Window gains cancel in each ratio. The weights involve underlying
+actions, so unknown gains prevent replacing them by observed counts.
+The exact rows $(1,1,1),(1,2,3),(2,3,4)$ satisfy $C=A+B$, yet the
+union ratio 3 is outside $[1,2]$. Even a free mixed gain cannot
+repair the pure rows. How should the union constraint be imposed
+when the counts are uncertain?
+
+\heading{Sources and verification}
+{\small EUREKA P100/F07--F08, R197/F03--04 and R198/F02--04.
+STO \texttt{27f8d86}, \texttt{proofs/scale.py} S1--S4, supplies
+the two-scale comparison. Its linear model is specialized here to
+two pure transitions and one sum. R199 at plan \texttt{ac57612}
+records the assumptions, source pins, exact controls, amendments
+and independent review. The triple was added in review. Plan \texttt{cf8393f}
+adds the direct formula in revision 2. No observations were fitted.
+Checks cover selected identities and witnesses. General claims rely
+on the proofs. No experimental validation or priority claim.}
+\finalpage
+\end{document}

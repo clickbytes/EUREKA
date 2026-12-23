@@ -1,8 +1,10 @@
 # Current checkpoint · 2026-12-23
 
-[Next 45 minutes · R199](docs/STO-R199-45-MIN.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
+[Next 45 minutes · R200](docs/STO-R200-45-MIN.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
 
-[Session 18 · Clock histories](FINDINGS/session-18.md) · [P100](papers/P100/paper.pdf) · [R199 · Next plan](experiments/R199/PLAN.md) · [Replay and next action](#2026-12-23--session-18--r191r198)
+[Session 19 · One calibration](FINDINGS/session-19.md) · [P101](papers/P101/paper.pdf) · [R200 · Next plan](experiments/R200/PLAN.md) · [Replay and next action](#2026-12-23--session-19--r199)
+
+[Session 18 · Clock histories](FINDINGS/session-18.md) · [P100](papers/P100/paper.pdf)
 
 [Session 17 · Thermal clocks](FINDINGS/session-17.md)
 
@@ -1041,3 +1043,38 @@ Next action — create a research branch from updated main and start R199/F01 by
 Checks from the repository root used `git diff 5a1fb28 HEAD --check`, `.venv/bin/python experiments/B02/check.py` and `.venv/bin/python tools/check.py --analytical --pins`. Browser checks used the Playwright CLI with Chromium at 390 and 1280 pixels. Check each part link, the nested chapter index and search by subject and ID. The first navigation harness lost quotes around a CSS class inside XPath. The corrected selector targets the outer details element by its class attribute.
 
 Next action — start R199/F01 under the existing frozen protocol. Eliminate the two window actions and identify the remaining stable positive factors.
+
+## 2026-12-23 · Session 19 · R199
+
+[Reader guide](FINDINGS/session-19.md) · [Chapter 30](atlas/sto.html#R199-F01) · [P101 revision 2](papers/P101/README.md) · [Release guide](FINDINGS/sto-v0.3.0/README.md)
+
+**E-156 · R199/F01–F05 and P101/F01–F05.** Branch research/R199-mixed-clocks, [plan](experiments/R199/PLAN.md) ac57612, EUREKA baseline 64332c6897b6a259f5c44f9e35a42936bd876edd, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Three workers independently checked input meanings, construction and objections. The coordinator reconciled the proofs. No upstream scripts, simulations or new observations. Final scientific acceptance remains with the author.
+
+For a finite table of independent windows with product count intervals, every failure of the prescribed positive mixture has a witness of at most three windows. With a common log half-width, ε > ln(5/4)/4 in the two-window control, while ε ≥ ln(12/11)/4 in the three-window control. [Supplement cf8393f](experiments/R199/PLAN-F03.md) after the first proof led to [a direct expression](experiments/R199/direct-review.md) at 25ea16f. Compute the maximum strict pair bound U and the maximum weak pair and chord bound W. Then ε_inf = ln(max(U,W))/4, attained exactly when W > U. The same count intervals apply. Normalized ratios do not get independent errors.
+
+**History and checks.** Execution 02a1fa6 and correction 37b9ea4, first manuscript 7c7951b, priorities 390dec9 before board f3559ca, offline chapter cd8639d, release guide 65bde50. Revision 2 at 78d48e3 adds page 6. The inspected registry diff at c137df1 changes only the P101 revision and F04 entry. All eight manuscript pages and three report pages were inspected. Both rebuilt from Git with identical extracted text and page images at 120 dpi. The report also matched byte for byte.
+
+[Full pinned replay](experiments/R199/verification.txt) · [Registry run](papers/P101/registry-replay.txt) · [Build log](papers/P101/render.txt) · [Rebuild](papers/P101/rebuild.txt) · [Browser checks](experiments/R199/atlas-check.md). From the root with the documented environments, Tectonic cache and separate report Python:
+
+~~~sh
+git rev-parse HEAD
+git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
+.venv/bin/python -VV
+.venv/bin/python experiments/R199/check.py
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --write
+git diff -- atlas/README.md
+.venv/bin/python tools/check.py --analytical --pins
+git diff 64332c6 HEAD --check
+(cd papers/P101 && tectonic --only-cached paper.tex && pdftocairo -f 8 -l 8 -singlefile -png -r 180 paper.pdf final-equations && pdftocairo -f 8 -l 8 -svg paper.pdf final-equations.svg)
+(cd FINDINGS/sto-v0.3.0 && python findings.py)
+~~~
+
+The [run](experiments/R199/RUN-001.md) records the floating division error and why the wider corner example was insufficient. An earlier [interrupted replay](experiments/R199/interrupted.txt) returned 143 and was [repeated successfully](experiments/R199/first-verification.txt). Browser automation initially checked a nested link before the hash event. A narrow table wrapped a count mid-row. The report draft used an unavailable glyph. Corrections and review precede publication.
+
+**Throughput.** Five reviewed targets in this 45-minute slot. From 15:55:50 UTC to the additional proof commit at 16:18:39 UTC, 22 min 49 s including the first publication draft. The supplement is part of F03, not a sixth target. The scheduled rate is 6.67 targets per hour including release work. No 10× claim.
+
+**Next graph.** P101/F05 → [R200 plan 1f25e00](experiments/R200/PLAN.md) → F01 common actions → independent F02 exact construction and F03 interval challenge → F04 unknown weights → F05 gain comparison. [45-minute schedule](docs/STO-R200-45-MIN.md). Linked exposures remain open. No R200 evidence.
+
+Next action — on a branch from updated main, start R200/F01 by writing the two constituent actions and the union before applying the three readout gains.

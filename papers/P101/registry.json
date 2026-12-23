@@ -1,0 +1,59 @@
+{
+  "paper": "P101",
+  "revision": 2,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Three species share the same events within each of finitely many nonempty, independently realizable windows. True readings A,B,C are positive unwrapped counts in cycles.",
+    "A02": "Local rates are proportional to positive energies Λ, v and Λ+v. Stable positive finite effective species factors ρ in Hz/J include calibration. Positive dimensionless window gains are common across species.",
+    "A03": "True counts range independently over closed intervals with positive finite endpoints, obtained by exponentiating log bounds in units of one cycle.",
+    "A04": "Each observed count may be multiplied by any factor in [exp(−ε),exp(ε)] for a common log half-width ε≥0.",
+    "A05": "Compare the stable unknown factors with known relative factors, or replace the stable mixed-channel calibration by an unrestricted positive multiplier per window. Treat a prescribed union as a separate exposure constraint."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Two pure responses and their sum",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "P100/F07"],
+      "expression": "Cⱼ=αAⱼ+βBⱼ with α=ρ_C/ρ_A>0 and β=ρ_C/ρ_B>0 for all windows.",
+      "domain": "Independent windows. If B/A is constant, C/A must also be constant and the positive split remains free.",
+      "check": "R199"
+    },
+    {
+      "id": "F02",
+      "model": "Reconstruction in one window",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "A03"],
+      "expression": "αA⁻+βB⁻≤C⁺ and C⁻≤αA⁺+βB⁺. Interpolate both pure counts at a common fraction to reach the intersection.",
+      "domain": "Fixed positive weights. Zero prediction width uses the unique pure counts. Closed endpoints allow contact.",
+      "check": "R199"
+    },
+    {
+      "id": "F03",
+      "model": "Shared calibration",
+      "status": "CONDITIONAL",
+      "parents": ["F02"],
+      "expression": "Dⱼ±(t)=(1−t)Aⱼ±+tBⱼ±. For some 0<t<1 require maxⱼ Cⱼ⁻/Dⱼ⁺ ≤ minⱼ Cⱼ⁺/Dⱼ⁻. Failure has a witness of at most three windows.",
+      "domain": "t=β/(α+β). Allow interior singletons. Reject contact restricted to t=0 or t=1.",
+      "check": "R199"
+    },
+    {
+      "id": "F04",
+      "model": "Common log half-width",
+      "status": "CONDITIONAL",
+      "parents": ["F03", "A04"],
+      "expression": "dⱼ=((1−t)Âⱼ+tB̂ⱼ)/Ĉⱼ. ε_inf=ln(min_[0,1] maxⱼ dⱼ/minⱼ dⱼ)/4. Attained iff an interior minimizer exists. Equivalently ε_inf=ln(max(U,W))/4 for strict pair maximum U and weak pair and chord maximum W on page 6. Equality iff W>U.",
+      "domain": "Observed positive counts carry hats. Rows (1,1),(1,2),(2,5) need ε>ln(5/4)/4. Rows (1,1,1),(1,2,3),(2,3,7/2) need ε≥ln(12/11)/4.",
+      "check": "R199"
+    },
+    {
+      "id": "F05",
+      "model": "Calibration alternatives",
+      "status": "CONDITIONAL",
+      "parents": ["F02", "A04", "A05"],
+      "expression": "For known weights and nominal sums Hⱼ=αÂⱼ+βB̂ⱼ, ε_min=maxⱼ |ln(Hⱼ/Ĉⱼ)|/2. With a free mixed gain per window, Ĉⱼ/Hⱼ fits at zero error.",
+      "domain": "Known weights retain F02. A free gain replaces the stable mixed coefficient. The union example drops independent realizability and requires positive averaging of the pure ratios.",
+      "check": "R199"
+    }
+  ]
+}

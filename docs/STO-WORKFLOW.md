@@ -1,18 +1,18 @@
 # Working on the STO formula atlas
 
-[Next 45 minutes](STO-R199-45-MIN.md) · [R199 protocol](../experiments/R199/PLAN.md) · [Latest studies · R191–R198](../FINDINGS/session-18.md) · [Earlier work graph](STO-45-MIN.md)
+[Next 45 minutes](STO-R200-45-MIN.md) · [R200 protocol](../experiments/R200/PLAN.md) · [Session 19 · R199](../FINDINGS/session-19.md) · [Earlier work graph](STO-45-MIN.md)
 
 Open the [atlas file](../atlas/sto.html) locally. On GitHub, [download the raw HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) and open it in a browser. Use Search or Ctrl/⌘ K for a symbol, a phrase or a formula ID such as R171/F05. Single letters such as v and V are case-sensitive. Press Enter for the first match and Escape to close.
 
-Use the last entry in [HANDOFF](../HANDOFF.md) for the current question and the [chapter index](STO-FORMULA-TREE.md#chapter-index) for completed work. Chapters 01–29 are complete. Try R198/F04 to compare a rectangle with a six-cell cycle. The [R199 plan](../experiments/R199/PLAN.md) asks whether bounded errors can rescue a specified mixed response with unknown stable gains. The [release guide](../FINDINGS/sto-v0.2.0/README.md) lists four interactive examples.
+Use the last entry in [HANDOFF](../HANDOFF.md) for the current question and the [chapter index](STO-FORMULA-TREE.md#chapter-index) for completed work. Chapters 01–30 are complete. In part VI, try R199/F04. Switch tables at the threshold to compare a forbidden endpoint with an allowed fraction. The [R200 plan](../experiments/R200/PLAN.md) asks how to test a pair of windows and their union. The [release guide](../FINDINGS/sto-v0.3.0/README.md) lists five interactive examples.
 
 ## Start a session
 
 Use one of these requests in the EUREKA workspace.
 
-- **One step** — “Work through R199/F01 only. Eliminate the two window actions and identify the remaining positive factors. Save the derivation for the next session.”
-- **Full chapter** — “Execute R199 under its frozen plan. Derive and challenge F01–F05, publish the reviewed chapter in atlas/sto.html and merge the verified PR.”
-- **Resume** — “Resume R199 from HANDOFF.md. Show the last verified equation and continue with the first unfinished target.”
+- **One step** — “Work through R200/F01 only. Write the two constituent actions and their union before eliminating any gains. Save the derivation for the next session.”
+- **Full chapter** — “Execute R200 under its frozen plan. Derive and challenge F01–F05, publish the reviewed chapter in atlas/sto.html and merge the verified PR.”
+- **Resume** — “Resume R200 from HANDOFF.md. Show the last verified equation and continue with the first unfinished target.”
 
 For a new chapter, replace the ID and start by freezing a [plan](../templates/PLAN.md) for one unresolved question from the previous chapter. Preserve the [tree](STO-FORMULA-TREE.md) and check the [ranked queue](NEXT-FIVE.md) for duplicate work.
 
@@ -44,10 +44,10 @@ flowchart TD
 
 Keep the derivations readable offline in [atlas/sto.html](../atlas/sto.html). Preserve old anchors. Give new nodes stable IDs such as R171-F01. Include the graph, inputs, derivations, controls, limitations, sources and one next question. Link the run record and findings in both directions. Check navigation at phone and desktop widths.
 
-After adjudication update the evidence ledger, findings index and relevant priority rationale. Commit priorities before regenerating the board. For R199 create the exact check during execution and run from the repository root with the configured environment.
+After adjudication update the evidence ledger, findings index and relevant priority rationale. Commit priorities before regenerating the board. For R200 create the exact check during execution and run from the repository root with the configured environment.
 
 ~~~sh
-.venv/bin/python experiments/R199/check.py
+.venv/bin/python experiments/R200/check.py
 .venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
 .venv/bin/python experiments/B02/check.py
 .venv/bin/python tools/check.py --analytical --pins
