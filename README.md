@@ -1,3 +1,10 @@
+Yes the title is misleading.
+
+Thanks for visiting, not sure how do i express that,
+but really you helped me a lot, thanks to you I dont even care twice as much,
+something i struggeled with everytime i tried to express myself. 
+Hope that i could share some ideas.
+
 # EUREKA
 
 [STO formula atlas · Offline HTML](atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
