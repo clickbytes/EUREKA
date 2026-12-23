@@ -37,7 +37,7 @@ nav details>a{width:85%;margin:auto}nav .step{margin:0 auto 6px}
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a></div>
 </div></header>
 <main>
 <nav aria-label="Derivation map">
@@ -86,6 +86,13 @@ nav details>a{width:85%;margin:auto}nav .step{margin:0 auto 6px}
 <a class="step" href="#R175-F03">03 · Clock law</a>
 <a class="step" href="#R175-F04">04 · Path history</a>
 <a class="step" href="#R175-F05">05 · Crossing paths</a>
+</details>
+<details open><summary>07 · Moving probes</summary>
+<a class="step" href="#R176-F01">01 · Action</a>
+<a class="step" href="#R176-F02">02 · Motion</a>
+<a class="step" href="#R176-F03">03 · Expansion</a>
+<a class="step" href="#R176-F04">04 · Reversal</a>
+<a class="step" href="#R176-F05">05 · Exact comparison</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -384,6 +391,49 @@ The extra comparison must supply a separation larger than the admissible variati
 <div class="note"><b>Sharp slope-error bound</b><br>With independently bounded additive slope errors |δDᵢ| ≤ εᵢ and exact speeds, the maximum |δG| is (ε₁+ε₂)/|U₂−U₁|. Opposite errors attain it. Multiply by c²|μ/κ| for an exactly calibrated acceleration bound. An identical slope error cancels from G. For T the maximum is (|U₂|ε₁+|U₁|ε₂)/|U₂−U₁|, attained by choosing error signs to match its coefficients. These separate maxima assume freely varying derivatives. At κ = 0 the gap model instead forces both true slopes to vanish.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R175/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-132</a></p>
 </section>
+<section id="R176-F01">
+<b>Chapter 07 &nbsp; / &nbsp; R176 · F01 · Action assumed for E2</b>
+<h2>Does a release from rest select the action?</h2>
+<p>Keep the <a href="#R175-F02">flat laboratory</a> and prescribe a positive differentiable scalar mass m(z,t) in kg. Change the kinetic law. For a probe with signed speed U = dz/dt, take the timelike action S = −∫mc² dτ. Laboratory time t and proper time τ are measured in seconds.</p>
+<div class="eq">β = U/c &nbsp; · &nbsp; γ = (1 − β²)<sup>−1/2</sup> &nbsp; · &nbsp; |U| &lt; c<br>dτ = dt/γ &nbsp; · &nbsp; ℒ = −mc²/γ</div>
+<p>Differentiate at fixed position and time, then form the energy.</p>
+<div class="eq">p = ∂ℒ/∂U = mγU<br>E = pU − ℒ = mγc²<br>E² − c²p² = m²c⁴</div>
+<p>Momentum in kg m/s has the sign of U. Energy in joules takes the positive root since m and γ are positive. The identity holds locally even when the prescribed field changes.</p>
+</section>
+<section id="R176-F02">
+<b>R176 · F02 &nbsp; / &nbsp; Motion and energy</b>
+<h2>How does a moving probe respond?</h2>
+<p>Write G = (∂<sub>z</sub>m)/m in m⁻¹ and T = (∂<sub>t</sub>m)/m in s⁻¹. Each partial derivative holds the other laboratory coordinate fixed. Along the trajectory dm/dt = m(T + UG). With no additional forces, the action gives</p>
+<div class="eq">dp/dt = ∂ℒ/∂z = −mc²G/γ<br>mγ³a + mγU(T + UG) = −mc²G/γ</div>
+<p>Here a = dU/dt is laboratory coordinate acceleration. Use d(γU)/dU = γ³ and c²/γ² + U² = c² to isolate it.</p>
+<div class="eq">a = −(1 − β²)(c²G + UT)<br>dE/dt = −∂ℒ/∂t = mc²T/γ</div>
+<p>Both terms inside the acceleration bracket have units m/s². Differentiating pU − ℒ cancels the velocity and position terms by the momentum equation. A static mass field conserves probe energy. A spatially uniform field conserves momentum, so increasing mass slows a moving probe. The system excludes the source driving the field.</p>
+</section>
+<section id="R176-F03">
+<b>R176 · F03 &nbsp; / &nbsp; Low-speed expansion</b>
+<h2>Which order survives truncation?</h2>
+<p>Expand the square root around β = 0 at fixed m and c. Keeping the first two terms recovers the action used in chapter 06.</p>
+<div class="eq">ℒ = mc²[−1 + β²/2 + β⁴/8 + O(β⁶)]<br>∂²ℒ/∂U² = m[1 + 3β²/2 + O(β⁴)]</div>
+<p>The second derivative multiplies acceleration in the momentum equation. Dropping the quartic term therefore loses a quadratic correction. For the truncated law, expand d(mU)/dt = (U²/2 − c²) ∂<sub>z</sub>m.</p>
+<div class="eq">a<sub>low</sub> = −(c² + U²/2)G − UT<br>a − a<sub>low</sub> = 3U²G/2 + U³T/c²</div>
+<p>The difference is exact between these two models. At fixed gradients the constant and linear terms agree. A quadratic prediction needs more than the quadratic action.</p>
+</section>
+<section id="R176-F04">
+<b>R176 · F04 &nbsp; / &nbsp; Opposite velocities</b>
+<h2>Separate the two derivatives</h2>
+<p>Compare probes A and B at one event with the same velocity. Write Δ for A minus B. Then ΔG and ΔT are derivatives of ln(m<sub>A</sub>/m<sub>B</sub>). Repeat at the opposite velocity at that same event. Averaging and subtracting the timelike predictions gives</p>
+<div class="eq">[Δa(U) + Δa(−U)]/2 = −c²ΔG/γ²<br>[Δa(U) − Δa(−U)]/2 = −UΔT/γ²</div>
+<p>For 0 &lt; |U| &lt; c both coefficients are nonzero. The truncated law instead gives coefficients −(c² + U²/2) and −U. At rest both recover −c²ΔG and leave ΔT undetermined. A common multiplicative mass field cancels from both differences.</p>
+</section>
+<section id="R176-F05">
+<b>R176 · F05 &nbsp; / &nbsp; Exact comparison</b>
+<h2>Two actions agree at rest and diverge in motion</h2>
+<p>Take m = m₀ exp(λz) with m₀ positive and λ &gt; 0 in m⁻¹. Then G = λ and T = 0. At U = c/10 the two laboratory accelerations are</p>
+<div class="eq">a = −99c²λ/100<br>a<sub>low</sub> = −201c²λ/200<br>a − a<sub>low</sub> = +3c²λ/200</div>
+<p>Both point toward decreasing mass. At rest they coincide, so release alone cannot select the action. Constant mass gives zero acceleration for either law.</p>
+<div class="note"><b>Speed boundary</b><br>At fixed finite gradients the timelike coordinate acceleration tends to zero as |U| approaches c. The boundary is excluded. This limit says nothing by itself about proper acceleration. The truncated model has no justified high-speed prediction.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R176/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-133</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records · R170 / E-127 · R171 / E-128</small>
@@ -394,6 +444,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R173">Chapter 04 · Shared reference · R173</a> · <code>.venv/bin/python experiments/R173/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R174">Chapter 05 · Unknown magnitude · R174</a> · <code>.venv/bin/python experiments/R174/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R175">Chapter 06 · Differential fall · R175</a> · <code>.venv/bin/python experiments/R175/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R176">Chapter 07 · Moving probes · R176</a> · <code>.venv/bin/python experiments/R176/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];

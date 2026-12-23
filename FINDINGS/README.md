@@ -1,5 +1,7 @@
 # Research findings
 
+[R176 · Moving probes](../atlas/sto.html#R176-F01) · [Verification](../experiments/R176/RUN-001.md)
+
 [R175 · Differential fall](../atlas/sto.html#R175-F01) · [Verification](../experiments/R175/RUN-001.md)
 
 [R174 · Unknown magnitude](../atlas/sto.html#R174-F01) · [Verification](../experiments/R174/RUN-001.md)
