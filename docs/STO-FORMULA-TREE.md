@@ -77,3 +77,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R179](../experiments/R179/RUN-001.md) · Fixed energy and admissible proper time. Next freeze the stress boundary graph. Local tensor → moving surface → virial → closed system → cavity.
 
 [R180](../experiments/R180/RUN-001.md) · Moving boundaries and integrated trace. Next freeze the surface energy question. Stress balance → wall energy → slack → saturation → local counterexample.
+
+[R181](../experiments/R181/RUN-001.md) · Radiation wall energy and anisotropy. Next freeze the star-shaped saturation test. Surface moments → curvature defect → rigidity → cap obstruction.

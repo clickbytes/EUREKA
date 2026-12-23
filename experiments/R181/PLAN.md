@@ -1,0 +1,12 @@
+# R181 · How much energy must a radiation wall carry?
+
+2026-12-23 · coordinator · Atlas 12. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Visible design controls.
+A06/A07/A09. Base 80a594b. R180/F05, [R85](../R85/boundary.md), [R86 sphere](../R86/spherical.md), STO E6/E6c in proofs/correspondence.py and docs/pressure-radiation-stress.md. Ranked P097 material constraints motivate this branch, without importing constitutive laws.
+Flat rest frame, static isolated body. Interior bounded region V with uniform isotropic pressure p≥0 in Pa and radiation energy density 3p in J/m³. Smooth connected closed boundary S. Only a thin membrane, no bending, no normal or external reaction. Symmetric tangential tension tensor N with principal tensions n₁,n₂ (N/m, positive tension). Stress contribution −N times surface delta. Rest surface energy density η (J/m²). Assume local bound η≥max(|n₁|,|n₂|), no rest flux. Smooth fields. No self-gravity, equation of state or stability assumptions.
+1. F01 derive the full integrated tensor identity by testing weak static force balance with affine displacements. Verify signs and trace against R180 and a sphere.
+2. F02 derive a sharp lower bound for membrane energy and for total energy at given radiation energy, identify pointwise saturation, zero pressure and controls which fail without the energy bound.
+3. F03 independently derive exact excess energy decomposition into slack and tension anisotropy. Test sign-changing stresses, mixed compression and the case excluding compression. Does near energy saturation force pointwise isotropy?
+4. F04 derive local consequences of exact saturation from weak balance, including tangential constancy and curvature sign. Do not assume a shape theorem. Include spherical extremizer, distinguish wall energy from total trace and changes across preparations.
+5. F05 test a family of smooth wall energy variations on a fixed spherical equilibrium against a claim of pointwise control, and derive any universal area estimate directly implied by the energy slack. No extrapolation to material stability. Next ask whether non-spherical smooth star-shaped walls can saturate.
+
+One analytical batch. F01 → (F02,F03 independently) → F04 → F05. Separate hand reviewer. Stop per target at proof, counterexample or scoped obstruction. Preserve failures and amendments. No simulation, fit, experimental or novelty claim. Exact symbolic tolerance zero. Replay .venv/bin/python experiments/R181/check.py, .venv/bin/python experiments/B02/check.py and .venv/bin/python tools/check.py --analytical --pins.
