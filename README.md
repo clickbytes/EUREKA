@@ -2,6 +2,8 @@
 
 [STO formula atlas · Offline HTML](atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
+[Work on the atlas](docs/STO-WORKFLOW.md) · [Chapter 02 plan · Three clocks](experiments/R171/PLAN.md)
+
 [Session 15 · Duration, aperture and phase anchors](FINDINGS/session-15.md)
 
 **Derive what is unknown from what is already known.**
