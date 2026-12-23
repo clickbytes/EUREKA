@@ -37,7 +37,7 @@ nav details>a{width:85%;margin:auto}nav .step{margin:0 auto 6px}
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a></div>
 </div></header>
 <main>
 <nav aria-label="Derivation map">
@@ -58,6 +58,13 @@ nav details>a{width:85%;margin:auto}nav .step{margin:0 auto 6px}
 <div class="fork"><a href="#R171-F03">03 · Inverse</a><a href="#R171-F04">04 · Hidden</a></div>
 <svg viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M25 0V14H75V0 M50 14V28"/></svg>
 <a href="#R171-F05">05 · Two states</a>
+</details>
+<details open><summary>03 · Fourth clock</summary>
+<a class="step" href="#R172-F01">01 · Extra ratio</a>
+<a class="step" href="#R172-F02">02 · Gain bounds</a>
+<a class="step" href="#R172-F03">03 · Reference event</a>
+<a class="step" href="#R172-F04">04 · Two events</a>
+<a class="step" href="#R172-F05">05 · Drift</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -170,12 +177,65 @@ The finite changes are factors of 3/2 and 3. Agreement at one point cannot justi
 <div class="note"><b>Next question</b><br>Which additional comparison can separate the two branches, and when does its own calibration erase that information?</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R171/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-128</a></p>
 </section>
+<section id="R172-F01">
+<b>Chapter 03 &nbsp; / &nbsp; R172 · F01 · Fourth clock</b>
+<h2>Which comparison separates the two states?</h2>
+<p>Keep the <a href="#R171-F05">reciprocal example</a> in the same local frame. Treat r = x and s = y + 1/y as exact. For s &gt; 2 put Y = (s + √(s²−4))/2. The candidates are Y and 1/Y. At s = 2 only y = 1 remains. Reject s &lt; 2.</p>
+<p>A fourth transition D provides a positive ratio H = ν<sub>D</sub>/ν<sub>C</sub>. All ratios are dimensionless. Assume the instrument reports</p>
+<div class="eq">z = g H(x,y) exp(e)<br>g &gt; 0 &nbsp; · &nbsp; |e| ≤ η</div>
+<p>Here g is a multiplicative gain and η ≥ 0 bounds the log error. With known gain and η = 0, the readings distinguish the candidates exactly when H(x,Y) and H(x,1/Y) differ. Their absolute log separation is</p>
+<div class="eq">D = |ln[H(x,Y)/H(x,1/Y)]|</div>
+<p>Any symmetric H gives D = 0. For the hypothetical H = y<sup>k</sup>, D = 2|k| ln Y. Negative k reverses the order. The case k = 0 carries no information. An added ratio depending only on x cannot sense this y distinction. Imposing the original STO proportional-rate arm on every transition would also remove the starting law s = y + 1/y.</p>
+</section>
+<section id="R172-F02">
+<b>R172 · F02 &nbsp; / &nbsp; One bounded gain</b>
+<h2>When can calibration hide the signal?</h2>
+<p>Suppose 0 &lt; gₗ ≤ g ≤ gᵤ. For any proposed H, the possible log readings span the closed interval</p>
+<div class="eq">ln H + [ln gₗ − η, ln gᵤ + η]</div>
+<p>Every intermediate value occurs because the gain and error vary over intervals with no further constraints. Both alternatives have the same interval width. They are distinguishable for every admissible observation exactly when</p>
+<div class="eq">D &gt; ln(gᵤ/gₗ) + 2η</div>
+<p>At equality, the smaller H at maximum gain and error meets the larger H at minimum gain and error. Overlap allows ambiguity for some records. For an actual reading, keep each interval containing ln z. No surviving interval means the assumptions and reading are incompatible.</p>
+<div class="note"><b>Boundary case</b><br>At Y = 2, k = 1, η = 0 and g between 1 and 4, the possible readings are [½,2] and [2,8]. Only z = 2 fits both.</div>
+</section>
+<section id="R172-F03">
+<b>R172 · F03 &nbsp; / &nbsp; A reference event</b>
+<h2>Cancel the unknown gain</h2>
+<p>Without a gain bound, one positive z fits either branch by setting e = 0 and g = z/H. Add an event with known H₀ and reading z₀ under the same unknown gain.</p>
+<div class="eq">R = H₀ z/z₀<br>ln(R/H) = e − e₀</div>
+<p>Allow each error to range freely over [−η,η]. A branch fits exactly when |ln(R/H)| ≤ 2η. To reconstruct a fit, set e to half this signed residual, e₀ = −e and g = z₀ exp(−e₀)/H₀.</p>
+<div class="eq">Uniform separation ⇔ D &gt; 4η</div>
+<p>At equality, R equal to the geometric mean of the two H values fits both. If the errors are identical instead, they cancel exactly and D &gt; 0 suffices.</p>
+</section>
+<section id="R172-F04">
+<b>R172 · F04 &nbsp; / &nbsp; Two unknown states</b>
+<h2>Can two events calibrate each other?</h2>
+<p>Drop the known reference. Take H = y<sup>k</sup> at both events with the same unbounded positive gain. For event i write ln yᵢ = σᵢ ln Yᵢ with σᵢ = ±1. The observed contrast is</p>
+<div class="eq">t = ln(z₂/z₁)<br>m = k(σ₂ ln Y₂ − σ₁ ln Y₁)<br>|t − m| ≤ 2η</div>
+<p>This is sufficient too. Split the signed residual equally between opposite errors and solve for g from z₁. Put A = |k| ln Y₁ and B = |k| ln Y₂. The four centers in increasing order with ties are</p>
+<div class="eq">−(A+B), −|A−B|, |A−B|, A+B</div>
+<p>For k ≠ 0 and two distinct roots at each event, the smallest adjacent gap is 2 min(A,B,|A−B|). Thus every pair of branch choices is distinguishable for every reading exactly when</p>
+<div class="eq">min(A,B,|A−B|) &gt; 2η</div>
+<p>At equal Y values, the two same-sign choices both give zero contrast. If just one event has Y = 1, collapse its duplicate labels. The remaining two centers are ±max(A,B) and require max(A,B) &gt; 2η. With both Y = 1 there is one state pair. With k = 0 no distinct states can be separated.</p>
+</section>
+<section id="R172-F05">
+<b>R172 · F05 &nbsp; / &nbsp; Gain drift</b>
+<h2>How much drift can the comparison tolerate?</h2>
+<p>Allow |ln(g₂/g₁)| ≤ ρ with ρ ≥ 0. Now t − m is the sum of a drift in [−ρ,ρ] and an error difference in [−2η,2η]. Every value in this sum is attainable. Allocate the residual to drift up to its bound, then split the rest between the two errors.</p>
+<div class="eq">|t − m| ≤ ρ + 2η</div>
+<p>Replace 2η by ρ + 2η in the separation tests of F04. The strict boundary matters.</p>
+<div class="note"><b>Exact failure at the boundary</b>
+<p>Take Y₁ = 2, Y₂ = 3, k = 1 and η = 0. The four ideal reading ratios are 1/6, 2/3, 3/2 and 6. The nearest centers in log space are ±ln(3/2). At ρ = ln(3/2), the record z₁ = z₂ = 1 fits both (2,3) with gains (½,⅓) and (½,⅓) with gains (2,3).</p>
+The extra comparison must supply a separation larger than the admissible variation in its calibration.</div>
+<p><b>Next question</b><br>What changes if the first three readings also have bounded errors and share the same reference?</p>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R172/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-129</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records · R170 / E-127 · R171 / E-128</small>
 <p><a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L66-L69">Special Theory of Objectivity · S1–S4 · 27f8d86</a> supplies the linear model and the minor. S3 requires dynamics and is outside this chapter. The independent gap functions are a conditional extension.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R170">Plan and exact checks</a> · Run <code>.venv/bin/python experiments/R170/check.py</code> in EUREKA. The checks cover selected identities. Physical validity and novelty remain open.</p>
 <p>Chapter 02 extends the gap laws by one hypothetical parameter. <a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R171">R171 source and hand controls</a> · <code>.venv/bin/python experiments/R171/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R172">Chapter 03 · Fourth clock · R172</a> · <code>.venv/bin/python experiments/R172/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
