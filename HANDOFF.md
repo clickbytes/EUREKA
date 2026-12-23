@@ -779,3 +779,15 @@ R178 replay amendment — a late exact control triggered the clean-tree guard. F
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 11 complete
+
+[R180 / E-137](experiments/R180/RUN-001.md), plan 0b6de72, checked 9a3c70d. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 118 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze the surface energy question. Stress balance → wall energy → slack → saturation → local counterexample.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R180/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```

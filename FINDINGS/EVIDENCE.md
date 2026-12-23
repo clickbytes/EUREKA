@@ -177,3 +177,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-134 · [R177](../experiments/R177/RUN-001.md). Common conformal action, direction tests and a wider-cone control.
 - E-135 · [R178](../experiments/R178/RUN-001.md). Sharp proper-time bounds from the point trace with endpoint displacement.
 - E-136 · [R179](../experiments/R179/RUN-001.md). Sharp proper-time range at fixed energy, trace and net displacement.
+- E-137 · [R180](../experiments/R180/RUN-001.md). Centroid and trace corrections for moving surfaces with sources and stresses.
