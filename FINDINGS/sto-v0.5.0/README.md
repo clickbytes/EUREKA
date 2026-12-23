@@ -25,4 +25,4 @@ playwright-cli run-code "$(cat FINDINGS/sto-v0.5.0/browser.js)"
 playwright-cli close
 ~~~
 
-The offline replay checks 165 step IDs, 1355 symbol-to-step matches, both new controls and the source switch at four widths. Separate checks followed all navigation links on mobile and desktop. Print previews were spot-checked for the two new diagrams. Other browser engines and font configurations remain unverified.
+The offline replay checks 165 step IDs, 1355 symbol-to-step matches, both new controls and the source switch at four widths. Separate checks followed all navigation links on mobile and desktop. Print previews were spot-checked for the two new diagrams. Firefox 153.5 ESR also passed layout checks at all four widths after the narrow-screen padding adjustment. Other browser engines and font configurations remain unverified.

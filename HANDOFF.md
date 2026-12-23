@@ -1189,3 +1189,9 @@ git diff 18bbf7c HEAD --check
 ~~~
 
 **Next graph.** P104 → [R214 protocol d9307c3](experiments/R214/PLAN.md) → F01 incidence → F02 exact elimination and F03 independent witness → F04 tolerance and F05 connected intervals → review. [Schedule](docs/STO-R214-30-MIN.md). Start by writing the six positive disjoint pairs of actions in the pair-only arm and normalizing union A and B separately. Arbitrary incidence, general off-line thresholds and recovery of duration without a signal law remain open. No new empirical status.
+
+### Narrow-screen follow-up plan · 2026-12-23
+
+Release review on 12df600 discovered a browser-specific defect in the 320 CSS pixel layout. Firefox 153.5 ESR reported internal horizontal overflow of 4, 5 and 3 pixels in zero-based blocks 165, 187 and 192 (R190/F04, R194/F03, R195/F03). Chromium had passed. Keep the content and font size fixed. Adjust the conflicting earlier mobile padding, rerun the browser checks, verify the MathML identities and preserve the analytical results. No new research target.
+
+Follow-up 8cd808e applied a 6px inline padding override through 350px. No formula changed. [Final layout log](FINDINGS/sto-v0.5.0/atlas-checks.txt). Replayed `playwright-cli run-code "$(cat FINDINGS/sto-v0.5.0/browser.js)"` and `NODE_PATH=/tmp/r212/node_modules node tools/atlas_math.cjs`. For Firefox use `firefox --headless --no-remote --profile <temporary-profile> --window-size 320,190 --screenshot check.png file:///path/to/probe.html` at each width with the same layout measurements as browser.js appended to a disposable local copy. The initial post-merge check on 12df600 overlapped this CSS follow-up. Use the complete release verification on the final merge instead. R214/F01 remains next.
