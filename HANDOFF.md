@@ -689,3 +689,15 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 04 complete
+
+[R173 / E-130](experiments/R173/RUN-001.md), plan ed4ca22, checked 9842d1e. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in about 105 seconds. A premature link check flagged the pending verification log, then passed. Next freeze a question on unknown magnitudes. Graph fixed-pair test → interval families → lower envelope → endpoint witness → open limit.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R173/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```

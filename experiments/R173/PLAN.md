@@ -1,0 +1,13 @@
+# R173 · What errors are possible when ratios share a reference?
+
+2026-12-23 · coordinator · Atlas 04 · A08/A10/A12. EUREKA 74531a7, [R171/F02](../R171/RUN-001.md), [R172/F02–F05](../R172/RUN-001.md) and [STO S4](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/proofs/scale.py) at 27f8d868ed16cc121bd908dd641cb5859611d6a4. Compare the raw-channel concern of ranked P098/F08 without importing its transfer physics. Design controls visible.
+
+One matched event, n≥2 positive local frequencies in Hz, fixed preparation and environment. Only their ratios are accessible. Predicted shape F_i positive dimensionless, known up to common frequency. Each raw reading is its ideal value times one arbitrary common positive factor and exp(e_i), |e_i|≤b_i with finite b_i≥0, full Cartesian product allowed. No independent post-division errors by default. No probabilities, fits, simulations or physical claims.
+
+1. F01 derive the exact set of log-ratio residuals for one candidate relative to C, allowing C error. Verify changing the reference. Include any noiseless channels.
+2. F02 eliminate the common shift by interval intersection. Derive pairwise necessary and sufficient inequalities for arbitrary finite n and reconstruct every feasible common shift. Distinguish testing one record from all possible records.
+3. F03 derive a sharp criterion for disjoint record sets for two candidate shapes with the same bounds. Construct a common reading at contact. Check common rescaling, equal and unequal bounds and a channel blind to the branch.
+4. F04 compare with independent marginal envelopes. Supply exact false compatibility and false overlap witnesses and an attainable endpoint. Check whether a raw bound implies or follows from marginal compatibility.
+5. F05 apply to F=(x,y+1/y,1,y^k) at known candidates (x,Y) and (x,1/Y), Y>1. Derive the sharp role of the best comparison channel, reference choice and k=0. Distinguish known candidates from estimation with uncertain x and Y. Compare STO proportional rates.
+
+One batch, F01 then F02/F04 independently, F03 then F05. Independent hand review. Exact controls in log units, b_A=b_B=b_C=1 and unequal including zero. Prove inequalities analytically and check algebra with zero symbolic tolerance. Stop per target at proof, counterexample or scoped obstruction. Keep failures in the run log. No novelty claims. Replay with .venv/bin/python experiments/R173/check.py, .venv/bin/python experiments/B02/check.py and .venv/bin/python tools/check.py --analytical --pins. Next investigate unknown candidate intervals if fixed candidates separate, or a new direction if no admissible comparison separates.
