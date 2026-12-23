@@ -109,7 +109,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>24 chapters · 120 derivation steps · Conditional models and counterexamples</p>
+<p>25 chapters · 125 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#X"><small>01–05</small>Clocks &amp; ratios</a>
 <a href="#R175-F01"><small>06–10</small>Motion &amp; duration</a>
@@ -301,6 +301,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R193-F03">03 · Least tolerance</a>
 <a class="step" href="#R193-F04">04 · Endpoint information</a>
 <a class="step" href="#R193-F05">05 · False agreement</a>
+</details>
+<details><summary>25 · Order in time</summary>
+<a class="step" href="#R194-F01">01 · Repeated cycles</a>
+<a class="step" href="#R194-F02">02 · Finite windows</a>
+<a class="step" href="#R194-F03">03 · Resolution</a>
+<a class="step" href="#R194-F04">04 · Dense record</a>
+<a class="step" href="#R194-F05">05 · Lost sign</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1547,6 +1554,62 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p class="note">With an unrestricted gain for each channel any positive readings can fit an allowed constant. Even with common gain, rejecting a constant leaves open the possibility of a wrong response law.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R193">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-150</a></p>
 </section>
+<section id="R194-F01">
+<b>Chapter 25 &nbsp; / &nbsp; R194 · F01 · Repeated cycles</b>
+<h2>Will more clock readings reveal the order?</h2>
+<div class="path">Builds on <a href="#R190-F04">R190/F04</a><a href="#R192-F05">R192/F05</a><a href="#R193-F05">R193/F05</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R194/RUN-001.md">Evidence E-151</a></div>
+<p>Write s = τ/T for fractional proper time. Divide the interval into K equal bins. Choose 0 &lt; d &lt; 1. Compare one cycle in each bin with two. Both paths begin and end at x = 1.</p>
+<div class="eq">xₙ(s) = 1 + d sin(2πns) &nbsp; · &nbsp; n = K or 2K</div>
+<p>For any continuous local response f, substitute v = ns inside a bin. Each complete period contributes the same integral. Twice as many periods at twice the speed gives exactly the same count in every bin.</p>
+<figure class="inference" id="order-plot" hidden>
+<figcaption><strong>Two histories, one set of readings?</strong><br>Keep the paths fixed at two and four cycles, with amplitude 1/2. Change only the number of bins. The lower graph shows the exact formula for the mean of x in each bin, plotted to display precision.</figcaption>
+<div class="slide"><label for="order-k">Equal bins</label><output id="order-reading" for="order-k"></output><input id="order-k" type="range" min="1" max="10" step="1" value="2"></div>
+<svg viewBox="0 0 360 292" role="img" aria-labelledby="order-title order-desc">
+<title id="order-title">Two sinusoidal paths and their measured bin averages</title>
+<desc id="order-desc">The solid green path completes two cycles, and the dashed orange path completes four. With two bins the measured means overlap at one. At eight bins their first means agree and the second means differ.</desc>
+<g fill="#385356" stroke="none" font-size="12" font-family="system-ui,sans-serif">
+<path stroke="#006862" stroke-width="2.5" d="M56 12h26"/><text x="88" y="16">2 cycles</text>
+<path stroke="#ab470e" stroke-width="2.5" stroke-dasharray="5 3" d="M200 12h26"/><text x="232" y="16">4 cycles</text>
+<text x="8" y="47">x</text><text x="8" y="174">Mean</text>
+<g text-anchor="end"><text x="38" y="87">1</text><text x="38" y="214">1</text></g>
+<text x="46" y="271">0</text><text x="340" y="271">1</text><text x="196" y="283" text-anchor="middle">Fraction of proper time</text>
+</g>
+<g fill="none">
+<path stroke="#95aaa4" d="M46 83H346 M46 210H346"/>
+<path id="order-grid" stroke="#cad6d1"/>
+<g stroke="#006862"><path id="order-low" stroke-width="2"/><path id="order-low-mean" stroke-width="4"/></g>
+<g stroke="#ab470e" stroke-dasharray="5 3"><path id="order-high" stroke-width="2"/><path id="order-high-mean" stroke-width="2.5"/></g>
+</g></svg>
+<div class="answer" id="order-answer" role="status"></div>
+</figure>
+</section>
+<section id="R194-F02">
+<b>R194 · F02 · Finite windows</b>
+<h2>Could irregular or overlapping windows solve this?</h2>
+<p>Collect every start and stop time, add the endpoints, and sort. Inside one gap insert a closed loop, or two copies compressed to half its length. Use the same exterior in both cases. Every observed window sees the whole insertion or none of it.</p>
+<p>Reversing an asymmetric loop also preserves all integrals. These examples apply to continuous paths and instantaneous responses. The hidden loop can depend on the chosen windows.</p>
+</section>
+<section id="R194-F03">
+<b>R194 · F03 · Resolution</b>
+<h2>How far can a bin mean miss the local value?</h2>
+<p>Suppose x changes by at most D per proper second. In a bin [a,b] of length Δ &gt; 0 seconds let m be its mean. Average the distance bound D|t − s| over s in the bin.</p>
+<div class="eq">|x(t) − m| ≤ D[(t − a)² + (b − t)²]/(2Δ)<br>≤ DΔ/2</div>
+<p>A positive linear ramp attains the endpoint bound. A V-shaped profile c + D|s − t| with c &gt; 0 attains the local one. At the midpoint the error is at most DΔ/4. Zero slope forces a constant.</p>
+</section>
+<section id="R194-F04">
+<b>R194 · F04 · Dense record</b>
+<h2>What data would recover the path exactly?</h2>
+<p>Assume paired, calibrated cumulative readings on a dense set with responses 1 and x. Divide the counts by their reference frequencies. A now reads elapsed proper seconds and B gives the area under x.</p>
+<div class="eq">A = τ &nbsp; · &nbsp; B = ∫₀<sup>τ</sup> x(r) dr<br>x(τ) = dB/dA</div>
+<p>Continuity fills in the graph and differentiation recovers the value, one-sided at the ends. One common constant gain cancels in the slope. A/A(end) gives fractional time, and an independent T can restore seconds. This ideal limit does not bound noise amplification.</p>
+</section>
+<section id="R194-F05">
+<b>R194 · F05 · Lost sign</b>
+<h2>Can a dense record still miss a difference?</h2>
+<p>Replace the second response by 1 + (x − 1)². Two paths x = 1 ± d sin(2πs) now agree in every instantaneous reading. Choosing a known side of x = 1 would remove this ambiguity.</p>
+<p class="note">Recovering x as a function of proper time leaves its relation to a laboratory coordinate open. The next chapter supplies a particular relation through a fixed-energy assumption.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-151</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -1577,6 +1640,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R191">Chapter 22 · Temperature span · R191</a> · <code>.venv/bin/python experiments/R191/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R192">Chapter 23 · Cubic response · R192</a> · <code>.venv/bin/python experiments/R192/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R193">Chapter 24 · Count uncertainty · R193</a> · <code>.venv/bin/python experiments/R193/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Chapter 25 · Order in time · R194</a> · <code>.venv/bin/python experiments/R194/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
@@ -1747,5 +1811,39 @@ function showSpan(){
 document.getElementById('span-v').addEventListener('input',showSpan);
 showSpan();
 document.getElementById('span-plot').hidden=false;
+// R194/F01. Draw the analytic waveforms. Compute means by antiderivative.
+function showOrder(){
+ const bins=Number(document.getElementById('order-k').value);
+ const width=300/bins;
+ let grid='';
+ for(let i=0;i<=bins;i++){
+  const x=46+i*width;
+  grid+='M'+x+' 37V129M'+x+' 164V256';
+ }
+ document.getElementById('order-grid').setAttribute('d',grid);
+ document.getElementById('order-reading').textContent=String(bins);
+ const values=[2,4].map(n=>{
+  const id='order-'+(n===2?'low':'high');
+  const w=2*Math.PI*n;
+  let path='', bars='';
+  for(let i=0;i<=600;i++){
+   path+=(i?'L':'M')+(46+i/2)+' '+(83-42*Math.sin(w*i/600)).toFixed(3);
+  }
+  const mean=j=>1+0.5*bins*(Math.cos(w*j/bins)-Math.cos(w*(j+1)/bins))/w;
+  for(let j=0;j<bins;j++){
+   bars+='M'+(46+j*width)+' '+(210-84*(mean(j)-1)).toFixed(3)+'h'+width;
+  }
+  document.getElementById(id).setAttribute('d',path);
+  document.getElementById(id+'-mean').setAttribute('d',bars);
+  return [mean(0).toFixed(4),mean(1).toFixed(4)];
+ });
+ const title=document.createElement('strong'), detail=document.createElement('p');
+ title.textContent=bins<=2?'Every bin agrees':bins===8?'The second bin separates them':'The first bin separates them';
+ detail.textContent='First means ≈ '+values[0][0]+' and '+values[1][0]+'.'+(bins>1?' Second means ≈ '+values[0][1]+' and '+values[1][1]+'.':'');
+ document.getElementById('order-answer').replaceChildren(title,detail);
+}
+document.getElementById('order-k').addEventListener('input',showOrder);
+showOrder();
+document.getElementById('order-plot').hidden=false;
 </script>
 </html>

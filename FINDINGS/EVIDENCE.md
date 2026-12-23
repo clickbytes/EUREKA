@@ -191,3 +191,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-148 · [R191](../experiments/R191/RUN-001.md). Two moments give a sharp span infimum. Continuity excludes two-edge saturation for a varying temperature.
 - E-149 · [R192](../experiments/R192/RUN-001.md). A cubic count detects a signed third moment. Smooth dwell corrections realize the entire open interval.
 - E-150 · [R193](../experiments/R193/RUN-001.md). A shared gain leads to one intersection test. Withholding unit endpoints cuts the four-channel log threshold from ln(11/8)/2 to ln(11/8)/6.
+- E-151 · [R194](../experiments/R194/RUN-001.md). Every finite window design admits indistinguishable histories. A proper-time slope cap D limits the bin error to DΔ/2.

@@ -8,6 +8,8 @@
 
 On GitHub the HTML links show source. For interactive navigation, [download the HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) and search by run ID locally.
 
+[R194 · Order in time](../atlas/sto.html#R194-F01) · [Verification](../experiments/R194/RUN-001.md)
+
 [R193 · Count uncertainty](../atlas/sto.html#R193-F01) · [Verification](../experiments/R193/RUN-001.md)
 
 [R192 · Cubic response](../atlas/sto.html#R192-F01) · [Verification](../experiments/R192/RUN-001.md)
