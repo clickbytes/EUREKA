@@ -1,0 +1,23 @@
+# R190 · Source and observable audit
+
+The [scope clarification](https://github.com/clickbytes/EUREKA/blob/cc6fe3fa06426af31abda2db3cd3dcaa7b77bde0/experiments/R190/PLAN.md?plain=1#L15-L19) fixes the observables. EUREKA inputs below use f20c01c. The STO checkout matches its gitlink at 27f8d868ed16cc121bd908dd641cb5859611d6a4. These are analytical premises and conventions. No source establishes a thermal transition law.
+
+## F01 · Two endpoint models
+
+- [STO S1–S2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/scale.py#L3-L15) assumes rates proportional to each species’ mass. R190 separately assumes two rates proportional to **one receiver energy**, νᵢ = qᵢE/h with positive dimensionless qᵢ. This yields the constant ratio q_A/q_B. [R170/C](https://github.com/clickbytes/EUREKA/blob/f20c01cfa6bf1fb0f1ef7fe2d5726907fcea292d/experiments/R170/RUN-001.md?plain=1#L5) permits independent transition gaps hνᵢ in joules. Equal fractional responses alone do not identify the coupling.
+- [R189 assumptions](https://github.com/clickbytes/EUREKA/blob/f20c01cfa6bf1fb0f1ef7fe2d5726907fcea292d/experiments/R189/PLAN.md?plain=1#L4) and [endpoint equations](https://github.com/clickbytes/EUREKA/blob/f20c01cfa6bf1fb0f1ef7fe2d5726907fcea292d/experiments/R189/RUN-001.md?plain=1#L5-L11) give E = U + W in the receiver rest frame, including radiation and wall. For one fixed power family, 0 < α ≤ 1, invert the temperature ratio to obtain E_f/E_i = (θ_f/θ_i)^[8α/(2α−3)]. Positive absorbed rest-energy gain implies θ_f < θ_i. Equal or warmer endpoints can be prescribed in R190 without describing that absorption. Neither laboratory input energy nor radiation energy alone replaces E. The common-energy comparison ends here.
+- [R171 reference change](https://github.com/clickbytes/EUREKA/blob/f20c01cfa6bf1fb0f1ef7fe2d5726907fcea292d/experiments/R171/RUN-001.md?plain=1#L7-L8) concerns matched instantaneous readings. Here x = θ/θ₀ is dimensionless, with both temperatures in kelvin. The calibration temperature θ₀ need not be the initial temperature. A ratio of endpoint ratios cancels fixed frequency prefactors. An absolute prediction for ν_A/ν_B requires their relative calibration.
+
+## F02–F03 · Phase along one path
+
+[STO P1–P3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/duration.py#L3-L16) uses c = 1 for classical point matter. [R178](https://github.com/clickbytes/EUREKA/blob/f20c01cfa6bf1fb0f1ef7fe2d5726907fcea292d/experiments/R178/RUN-001.md?plain=1#L5-L6) restores the rest action magnitude ∫mc² dτ in J s. [STO E3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L25-L27) gives the constant-mass period h/(mc²). [E-020](https://github.com/clickbytes/EUREKA/blob/f20c01cfa6bf1fb0f1ef7fe2d5726907fcea292d/FINDINGS/EVIDENCE.md?plain=1#L26) records a [factor of 2π in tick terminology](https://github.com/clickbytes/EUREKA/blob/f20c01cfa6bf1fb0f1ef7fe2d5726907fcea292d/experiments/R80/phase.md?plain=1#L7-L21).
+
+Use the independently prescribed local frequency in Hz. The ideal real count Nᵢ = ∫νᵢ dτ equals unwrapped phase advance in radians divided by 2π. Counts 1/4 and 5/4 have the same wrapped advance but different completed revolutions. Changing variables to flat laboratory time requires dτ = dt/γ(t). A varying common factor inside two integrals can change their ratio. No equilibrium history, winding information or actual readout follows from endpoint states.
+
+## F04–F05 · What count ratios can decide
+
+The normalized observable (Nᵢ/N_B)(ν_B₀/νᵢ₀) averages x^(kᵢ−k_B) with positive weight ν_B dτ/N_B. Monotone order alone leaves dwell times unspecified. Continuity and fixed endpoints distinguish a limiting bound from an attained constant profile.
+
+Check endpoint compatibility separately from the ratio-only test. Three distinct power exponents allow a strict curvature test with one common reference weight. Repeated exponents remove an independent comparison. Arbitrary gaps can also be redundant, for example rates proportional to 1, x and 1 + x. Rejecting a constant within a specified model does not reconstruct the history.
+
+The [P071/F03 registry](https://github.com/clickbytes/EUREKA/blob/f20c01cfa6bf1fb0f1ef7fe2d5726907fcea292d/papers/P071/registry.json#L13-L15) concerns conditional root selection. The [ranked follow-up](https://github.com/clickbytes/EUREKA/blob/f20c01cfa6bf1fb0f1ef7fe2d5726907fcea292d/docs/NEXT-FIVE.md?plain=1#L21-L25) asks about beats at fixed momentum. Neither its Jacobian nor its preparation transfers to these local count ratios.

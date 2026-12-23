@@ -136,13 +136,18 @@ scripts = {
     "R165": "R165",
     "R166": "R166",
     "R167": "R167",
+    "R190": "R190",
 
 }
 checks = {row["check"] for paper in papers.values() for row in paper["equations"]}
 pilot = {row["check"] for row in papers["P001"]["equations"]}
 if not set(tests) <= pilot or checks - tests.keys() - scripts.keys():
     raise ValueError("Check coverage mismatch")
-analytical_checks = {"R127", "R128", "R129", "R130", "R131", "R132", "R133", "R134", "R135", "R136", "R137", "R138", "R139", "R140", "R141", "R146", "R147", "R148", "R149", "R150", "R151", "R160", "R161", "R162", "R164", "R165", "R166", "R167"}
+# B05 reads the generated catalog before the final consistency check.
+path = ROOT / "atlas/README.md"
+if "--write" in sys.argv:
+    path.write_text(atlas, encoding="utf-8")
+analytical_checks = {"R127", "R128", "R129", "R130", "R131", "R132", "R133", "R134", "R135", "R136", "R137", "R138", "R139", "R140", "R141", "R146", "R147", "R148", "R149", "R150", "R151", "R160", "R161", "R162", "R164", "R165", "R166", "R167", "R190"}
 if analytical:
     subprocess.run([sys.executable, ROOT/"experiments/B05/check.py"], check=True, cwd=ROOT)
     print("PASS analytical workflow (legacy scripts skipped)")
@@ -156,9 +161,6 @@ if analytical:
     for study in ("R142", "R143", "R144", "R145", "R152", "R153", "R154", "R155", "R156", "R157", "R158", "R159", "R163", "R168", "R169", "R170", "R171", "R172", "R173", "R174", "R175", "R176", "R177", "R178", "R179", "R180", "R181", "R182", "R183", "R184", "R185", "R186", "R187", "R188", "R189"):
         subprocess.run([sys.executable, ROOT/"experiments"/study/"check.py"], check=True, cwd=ROOT)
         print("PASS", study)
-path = ROOT / "atlas/README.md"
-if "--write" in sys.argv:
-    path.write_text(atlas, encoding="utf-8")
 verify(path, atlas)
 if "--pins" in sys.argv:
     for name,sha in json.loads((ROOT/"docs/pins.json").read_text()).items():

@@ -1,6 +1,6 @@
 # Atlas 21 · 45-minute work graph
 
-**Decision to reach** — Can two calibrated count ratios exclude a constant temperature over a known proper-time interval? Start the timer at kickoff. This schedules [R190](../experiments/R190/PLAN.md) under commits 0ec5882 and cc6fe3f. All nodes are pending. The coordinator owns integration and publication. Three workers cover sources, algebra and independent review.
+**Decision to reach** — Can two calibrated count ratios exclude a constant temperature over a known proper-time interval? Start the timer at kickoff. This schedules [R190](../experiments/R190/PLAN.md) under commits 0ec5882 and cc6fe3f. All five nodes were subsequently reviewed in [R190](../experiments/R190/RUN-001.md). See the [outcome](../FINDINGS/session-17.md) and [next plan](../experiments/R191/PLAN.md). The windows below record the original schedule. The coordinator owns integration and publication. Three workers cover sources, algebra and independent review.
 
 ~~~mermaid
 flowchart TD

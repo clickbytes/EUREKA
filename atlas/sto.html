@@ -65,16 +65,46 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 @media(max-width:850px){.chapters{grid-template-columns:repeat(2,1fr);gap:14px}.chapters a{font-size:18px}}
 @media(max-width:520px){header .row small{font-size:10px;letter-spacing:1px}.chapters a{font-size:16px}.chapters small{font-size:11px}}
 @media print{.chapters,.path{display:none}}
+.dwell{margin:20px 0;color:#334c50;font-size:15px}
+.dwell>div{display:grid;grid-template-columns:4fr 3fr 4fr 9fr 4fr;text-align:center;color:#fff;font-size:14px}
+.dwell>div+div{grid-template-columns:4fr 9fr 4fr 3fr 4fr;margin:5px 0 8px}
+.dwell span{background:#183348;padding:8px 0}
+.dwell span:nth-child(2){background:#006862}
+.dwell span:nth-child(4){background:#984422}
+@media(max-width:420px){.dwell>div{font-size:12px}}
+@media print{.dwell span{print-color-adjust:exact}}
+.dwell-term{display:inline-block}
+@media(max-width:370px){section[id^="R190-"] .eq{font-size:18px;padding:12px}}
+#thermal-plot{margin:24px 0;padding:18px;border:1px solid #b7c6bf;border-radius:8px;background:#fffefa;font-size:15px}
+#thermal-plot figcaption strong{font:normal 25px/1.2 Georgia,serif}
+#thermal-plot .excursion{display:grid;grid-template-columns:1fr auto;margin:18px 0 10px}
+#thermal-plot output,#thermal-ratios{font-weight:bold;font-variant-numeric:tabular-nums;color:#07584e}
+#thermal-plot input{accent-color:#006862;cursor:pointer}
+#amplitude{grid-column:1/-1;width:100%;margin:4px 0;min-height:26px}
+#thermal-plot fieldset{margin:0;padding:0;border:none;min-inline-size:0}
+#thermal-plot legend{padding:0;font-weight:600}
+#thermal-plot fieldset label{display:inline-flex;gap:6px;align-items:center;margin-right:14px;min-height:36px;cursor:pointer}
+#thermal-plot fieldset input{margin:0}
+#thermal-plot .legend{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:center;border-top:1px solid #ccd8d1;margin-top:12px;padding-top:12px;font-size:14px}
+#thermal-plot .legend span:before{content:"";display:inline-block;width:23px;border-top:3px solid #006862;vertical-align:middle;margin-right:6px}
+#thermal-plot .legend span+span:before{border-top:3px dashed #ac4825}
+#thermal-plot svg{height:auto;max-height:320px;margin:6px auto 16px}
+.thermal-answer{background:#e3efe8;padding:12px 14px}
+#thermal-ratios{font:normal 23px/1.25 Georgia,serif}
+#thermal-verdict{margin:5px 0 0}
+@media(max-width:420px){#thermal-plot{padding:12px}#thermal-plot .legend{font-size:13px;column-gap:12px}}
+#thermal-print{display:none}
+@media print{#thermal-plot .excursion,#thermal-plot fieldset,#thermal-hint{display:none}#thermal-print{display:inline}}
 </style>
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>20 chapters · 100 derivation steps · Conditional models and counterexamples</p>
+<p>21 chapters · 105 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#X"><small>01–05</small>Clocks &amp; ratios</a>
 <a href="#R175-F01"><small>06–10</small>Motion &amp; duration</a>
 <a href="#R180-F01"><small>11–16</small>Radiation &amp; walls</a>
-<a href="#R186-F01"><small>17–20</small>Energy transfer</a>
+<a href="#R186-F01"><small>17–21</small>Energy &amp; clocks</a>
 </div>
 </div></header>
 <div class="jump"><div>
@@ -233,6 +263,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R189-F03">03 · Heat capacity</a>
 <a class="step" href="#R189-F04">04 · Donor range</a>
 <a class="step" href="#R189-F05">05 · Control laws</a>
+</details>
+<details><summary>21 · Thermal clocks</summary>
+<a class="step" href="#R190-F01">01 · Endpoint laws</a>
+<a class="step" href="#R190-F02">02 · Cycle weighting</a>
+<a class="step" href="#R190-F03">03 · Two histories</a>
+<a class="step" href="#R190-F04">04 · Sharp bounds</a>
+<a class="step" href="#R190-F05">05 · Third clock</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1195,8 +1232,147 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>Hold the radius fixed with an ideal external support that does no work. Keep the same area-only wall law. Now ΔW = 0, so depositing Q in radiation gives θ₁/θ₀ = (1 + Q/U₀)<sup>1/4</sup> &gt; 1. The support supplies the force missing from free equilibrium.</p>
 <p>At α = 1 the wall saturates its energy bound and expansion still cools the radiation. As α approaches zero from above at fixed z &gt; 1, the radius ratio diverges and the temperature ratio tends to zero. At α = 0 tension vanishes, so no finite sphere balances positive radiation pressure.</p>
 <p>Even a freely expanding sphere can heat with a different wall law. Take x = A/A<sub>ref</sub> in [1,√2) and W = J₀(2 + x²) for constant J₀ &gt; 0 in joules. Here Aσ = 2J₀x² &lt; W. Balance gives U = 4J₀x² and E = J₀(2 + 5x²). Since the volume scales as x<sup>3/2</sup>, temperature scales as x<sup>1/8</sup> and increases. The sign therefore depends on the specified material law.</p>
-<div class="note"><b>What a clock would need</b><br>A change of observer preserves the rest energy of a given state. The two equilibria here differ physically. Even if θ changes, both a constant frequency ratio and a ratio proportional to θ/θ₀ are compatible with these energy equations. A <a href="#C">transition law</a> and a sampling protocol are needed to predict a clock reading.</div>
+<div class="note"><b>What a clock would need</b><br>A change of observer preserves the rest energy of a given state. The two equilibria here differ physically. Even if θ changes, both a constant frequency ratio and a ratio proportional to θ/θ₀ are compatible with these energy equations. A <a href="#C">transition law</a> and a sampling protocol are needed to predict a clock reading. <a href="#R190-F01">Compare two clock laws</a>.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R189/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-146</a></p>
+</section>
+<section id="R190-F01">
+<b>Chapter 21 &nbsp; / &nbsp; R190 · F01 · Thermal clocks</b>
+<h2>Can clocks reveal a temperature excursion?</h2>
+<div class="path">Builds on <a href="#C">Transition gaps</a><a href="#R171-F01">Ratios</a><a href="#R178-F02">Phase</a><a href="#R189-F02">Thermal endpoints</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R190/RUN-001.md">Evidence E-147</a></div>
+<p>Imagine that a thermometer shows the same temperature at the beginning and the end. Could the system have heated up and cooled down in between? First ask what two clock frequencies tell us at a single event.</p>
+<h3>Independent transition gaps</h3>
+<p>Let x = θ/θ₀, with temperature θ and a fixed calibration temperature θ₀ in kelvin. The starting temperature need not be θ₀. Assume that each co-located transition j has a gap hν<sub>j</sub> in joules and a reversible rate ν<sub>j</sub> = ν<sub>j0</sub> x<sup>kⱼ</sup> in Hz, with positive reference rate and real exponent. Hold all other inputs fixed.</p>
+<div class="eq">a = k<sub>A</sub> − k<sub>B</sub><br>r = ν<sub>A</sub>/ν<sub>B</sub> = (ν<sub>A0</sub>/ν<sub>B0</sub>)&#8239;x<sup>a</sup><br>
+r<sub>f</sub>/r<sub>i</sub> = (θ<sub>f</sub>/θ<sub>i</sub>)<sup>a</sup><br>d ln r / d ln x = a</div>
+<p>Dividing the final ratio by the initial one removes the stable calibration factor. If a is known and nonzero, take the power 1/a to recover the endpoint temperature ratio. When a = 0, the ratio stays fixed even if the two individual rates change. Equal endpoint temperatures give a double ratio of one for any exponents.</p>
+<details open><summary>Change the reference</summary>
+<p>Write b = k<sub>C</sub> − k<sub>B</sub>. Divide A/B by C/B at the same event. The log slope of A/C is a − b. If the temperature standard changes to λθ₀ with λ &gt; 0, replace ν<sub>j0</sub> by ν<sub>j0</sub> λ<sup>kⱼ</sup>. The new factor cancels the rescaling of x.</p></details>
+<h3>One common receiver energy</h3>
+<p>Suppose instead that ν<sub>j</sub> = q<sub>j</sub>E/h, with fixed positive dimensionless q<sub>j</sub> and Planck constant h. Use the same balanced sphere family as in Chapter 20, with wall energy proportional to area raised to α, 0 &lt; α ≤ 1. Invert its temperature law for the total rest energy E of wall and radiation.</p>
+<div class="eq">E<sub>f</sub>/E<sub>i</sub> = (θ<sub>f</sub>/θ<sub>i</sub>)<sup>8α/(2α−3)</sup><br>r = q<sub>A</sub>/q<sub>B</sub></div>
+<p>Each rate has the same negative log slope. At α = 1, an energy factor of 5/4 gives a temperature factor of (5/4)<sup>−1/8</sup>. Both rates grow by 5/4 and the ratio stays fixed. Equal independent exponents can give the same ratio.</p>
+<div class="note"><b>Boundary of the comparison</b><br>These equilibria supply no temperature history during absorption. From here on we prescribe the history separately and use only the independent transition laws.</div>
+</section>
+<section id="R190-F02">
+<b>R190 · F02 &nbsp; / &nbsp; Integrated cycles</b>
+<h2>Which clock supplies the weight?</h2>
+<p>Let A, B and C travel together on a prescribed timelike path for a known proper time T &gt; 0 in seconds. Use a continuous, positive temperature in a closed finite band. Assume the instruments can follow unwrapped phase increments without disturbing the system. Put s = τ/T.</p>
+<div class="eq">M(k) = ∫₀¹ x(Ts)<sup>k</sup> ds<br>
+N<sub>j</sub> = ΔΦ<sub>j</sub>/(2π) = ∫₀ᵀ ν<sub>j</sub> dτ = T ν<sub>j0</sub> M(k<sub>j</sub>)</div>
+<p>An angular increment ΔΦ is in radians. Dividing by 2π gives a real number of cycles N. Multiplying Hz by seconds gives the same count. At a constant temperature x = z, this reduces to T ν<sub>j0</sub> z<sup>kⱼ</sup>.</p>
+<p>Write ν<sub>A</sub> = r ν<sub>B</sub> inside the integral for N<sub>A</sub>. Each interval now contributes according to how many B cycles it contains. The positive weight dP = ν<sub>B</sub> dτ / N<sub>B</sub> integrates to one.</p>
+<div class="eq">N<sub>A</sub>/N<sub>B</sub> = ∫ r dP<br>
+X = (ν<sub>B0</sub>/ν<sub>A0</sub>)(N<sub>A</sub>/N<sub>B</sub>) = ∫&#8239;x<sup>a</sup>&#8239;dP<br>
+Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x<sup>b</sup>&#8239;dP</div>
+<p>X and Y are dimensionless calibrated ratios. Both use the same reference B. When k<sub>B</sub> = 0 the weight is uniform. As the window shrinks to an event, continuity forces the ratio toward its instantaneous value. At zero duration the quotient is undefined.</p>
+<details open><summary>Test a smooth pulse with equal endpoints</summary>
+<p>Take x = 1 + s(1 − s) and exponents (2, 1, 3) in A, B, C order. Expanding the powers and integrating each monomial gives M(1) = 7/6, M(2) = 41/30 and M(3) = 45/28. Dividing by M(1) gives X = 41/35 and Y = 135/98. A uniform average of x gives 7/6, missing X by 1/210.</p></details>
+<div class="note"><b>What a counter records</b><br>At T = 1 s with all reference rates 1 Hz, A and B complete one full revolution each. Start both at ¾ of a cycle and count crossings of phase zero. A crosses twice and B once. Wrapped increments alone also lose information. Advances of ¼ and 1¼ cycles both give π/2 modulo 2π.</div>
+</section>
+<section id="R190-F03">
+<b>R190 · F03 &nbsp; / &nbsp; Two histories</b>
+<h2>Hold the endpoints fixed. Move the waiting time.</h2>
+<p>Choose any two endpoints in a dimensionless band 0 &lt; ℓ &lt; u. Take three smooth ramps of duration T/6 each. Go from the starting temperature ratio to ℓ, then to u, then to the final ratio. Split the remaining T/2 between two stops at ℓ and u.</p>
+<p>In one history wait T/8 at ℓ and 3T/8 at u. Reverse the two waiting times in the other history. The three ramps contribute exactly the same number of cycles in both histories because the response depends only on the current temperature.</p>
+<figure class="dwell">
+<div aria-hidden="true"><span>ramp</span><span>low</span><span>ramp</span><span>high</span><span>ramp</span></div>
+<div aria-hidden="true"><span>ramp</span><span>low</span><span>ramp</span><span>high</span><span>ramp</span></div>
+<figcaption>Each row spans T seconds of proper time. Only the lengths of the low and high stops change.</figcaption>
+</figure>
+<div class="eq">N<sub>j</sub>(3T/8) − N<sub>j</sub>(T/8)<br>= (T/4) [ν<sub>j</sub>(ℓ) − ν<sub>j</sub>(u)]</div>
+<p>Here the argument of N is time spent at ℓ. For any nonzero exponent the two counts differ. Negative powers stay finite because ℓ is positive. A zero exponent gives exactly T ν<sub>j0</sub> for every history.</p>
+<details open><summary>Can the ratio still stay fixed?</summary>
+<p>Let t be the wait at ℓ and R = N<sub>A</sub>/N<sub>B</sub>. Differentiate both counts with respect to t. The ramps cancel again.</p>
+<div class="eq">N<sub>B</sub> dR/dt<br>= ν<sub>B</sub>(ℓ) [r(ℓ) − R] <span class="dwell-term">− ν<sub>B</sub>(u) [r(u) − R]</span></div>
+<p>For a &gt; 0 the reference-weighted mean R lies strictly between r(ℓ) and r(u), so both terms are negative. For a &lt; 0 both are positive. Only a = 0 locks the ratio in this construction.</p></details>
+<details><summary>Join the ramps smoothly</summary>
+<p>On each ramp let z run from 0 to 1. Put g(z) = exp(−1/z) for z &gt; 0 and zero otherwise. Interpolate from v to w by v + (w − v) g(z)/[g(z) + g(1 − z)]. Every derivative of positive order vanishes at each join. Constant outer ramps are allowed.</p></details>
+<details open><summary>Use the same events in a laboratory chart</summary>
+<p>On a known path in an inertial frame in flat spacetime, dτ = dt<sub>lab</sub>/γ. Take x = 1 + s, γ = 2 + s and exponents (1, 0) for A and B. The proper-time mean is 3/2. Ignoring the conversion weights the answer by γ and gives 23/15. The lab interval lasts 5T/2. Light travel to a distant detector would require a separate calculation.</p></details>
+</section>
+<section id="R190-F04">
+<b>R190 · F04 &nbsp; / &nbsp; Sharp bounds</b>
+<h2>Which ratios are within reach?</h2>
+<p>Keep the positive temperature ratio x in [ℓ, u]. Remember that X is a mean of x<sup>a</sup> weighted by cycles of B. The exponent a can have either sign.</p>
+<div class="eq">min(ℓ<sup>a</sup>, u<sup>a</sup>) ≤ X ≤ max(ℓ<sup>a</sup>, u<sup>a</sup>)</div>
+<p>If a = 0, X is always 1. If ℓ = u, X is fixed at ℓ<sup>a</sup>. Otherwise each edge is possible only for the corresponding constant profile. Indeed, any departure from it lasts on a whole interval by continuity, and B gives that interval positive weight.</p>
+<p><strong>Every interior value is possible.</strong> Shorten the three ramps of <a href="#R190-F03">F03</a> to ε seconds each. Wait the remaining time at one edge. As ε tends to zero the bounded ramp contributions disappear, so X approaches the power of that edge. Move the wait to the opposite edge to approach the other limit. For small enough ε these two choices bracket the target. Splitting the wait varies X continuously between them.</p>
+<details><summary>Calculate the waiting times for a target z</summary>
+<p>For a strictly interior z, set H(x) = sgn(a) x<sup>k<sub>B</sub></sup>(x<sup>a</sup> − z). Then L = −H(ℓ) and U = H(u) are positive. Let J be the integral of H over the three ramps and put S = T − 3ε. To achieve X = z the integral over the full path must vanish.</p>
+<div class="eq">J − tL + (S − t)U = 0<br>t = (SU + J)/(L + U)</div>
+<p>Here t is the lower wait in seconds. With m = min(L, U) and D any upper bound on |H(x)| over the band, choose ε &lt; Tm/[3(D + m)] and ε &gt; 0. Then |J| ≤ 3εD &lt; Sm so 0 &lt; t &lt; S. This construction needs arbitrarily rapid ramps near the edges.</p>
+<p><strong>Try a decreasing ratio.</strong> Set k<sub>A</sub> = 0 and k<sub>B</sub> = 1. Start and finish at x = 1 in [1, 2]. For z = 2/3 we get H = 2x/3 − 1 and L = U = 1/3. Take ε = T/12. The first ramp stays at 1. The next two average 3/2 by symmetry, so J = −ε/3. The lower wait is T/3 and the upper wait is 5T/12. The mean x is 3/2, giving X = 2/3.</p></details>
+<h3>What if heating or cooling is monotone?</h3>
+<p>Use only the span of the endpoints. Equal endpoints then force constant temperature. For a ≠ 0, distinct endpoints give the open interval between the two powers. Even strict ordering permits different timings. For (k<sub>A</sub>, k<sub>B</sub>) = (2, 1), the profiles 1 + s and 1 + s² run from 1 to 2, but give X = 14/9 and 7/5 respectively.</p>
+<details open><summary>Fill the interval with smooth monotone paths</summary>
+<p>Use a parameter q &gt; 0 and interpolate by the fraction below. Its derivative is q divided by the square of the denominator, hence positive.</p>
+<div class="eq">x(Ts) = x<sub>i</sub> + (x<sub>f</sub> − x<sub>i</sub>) s / [s + q(1 − s)]</div>
+<p>As q grows, the path spends almost the entire window near the initial value. As q tends to zero it stays near the final one. The two bounded integrals vary continuously, and the denominator stays positive. A fully specified history fixes a single X.</p></details>
+<div class="note"><b>Two different questions</b><br>The same bounds apply separately to Y with exponent b. Two values inside their individual ranges might still be impossible together.</div>
+</section>
+<section id="R190-F05">
+<b>R190 · F05 &nbsp; / &nbsp; Third clock</b>
+<h2>Can two ratios rule out a constant?</h2>
+<p>If the endpoints differ, the answer is already known. The more interesting case is a system that returns to the starting temperature. In the example below, two clocks give exactly the same counts as at constant temperature. A third clock can distinguish the histories if its response supplies independent information.</p>
+<h3>Try two clocks that miss the excursion</h3>
+<p>Choose x(Ts) = 1 + d sin(2πs) with |d| ≤ 0.8. Both endpoints are at 1. Set the rates divided by their calibration values to 1 for A and x for B. Because the sine averages to zero, both clocks count exactly as many cycles as they would at x = 1.</p>
+<figure id="thermal-plot" hidden>
+<figcaption><strong>What does the third clock add?</strong><br><span id="thermal-hint">Change the excursion or switch the response of C.</span><span id="thermal-print"></span></figcaption>
+<div class="excursion">
+<label for="amplitude">Excursion d</label><output id="amplitude-value" for="amplitude"></output>
+<input type="range" min="-0.8" max="0.8" step="0.1" value="0.5" id="amplitude">
+</div>
+<fieldset>
+<legend>Normalized rate of C</legend>
+<label><input type="radio" name="response" value="power" checked> Quadratic x²</label>
+<label><input type="radio" name="response" value="affine"> Affine (1 + x)/2</label>
+</fieldset>
+<div class="legend"><span>Temperature x</span><span>Rate of C</span></div>
+<svg viewBox="0 0 360 224" role="img" aria-labelledby="thermal-title thermal-description">
+<title id="thermal-title">Temperature and clock rate in calibration units</title>
+<desc id="thermal-description"></desc>
+<g stroke="#cdd8d3" stroke-width="1">
+<path d="M32 22H340 M32 74H340 M32 178H340 M32 22V178"/>
+<path d="M32 126H340" stroke="#667b7c" stroke-dasharray="4 3"/>
+</g>
+<g fill="#385356" stroke="none" font-family="system-ui,sans-serif" font-size="13">
+<g text-anchor="end"><text x="23" y="27">3</text><text x="23" y="79">2</text><text x="23" y="131">1</text><text x="23" y="182">0</text></g>
+<g text-anchor="middle"><text x="32" y="197">0</text><text x="109" y="197">¼</text><text x="186" y="197">½</text><text x="263" y="197">¾</text><text x="340" y="197">1</text><text x="186" y="219">Fraction of proper time, τ/T</text></g></g>
+<path id="thermal-x" stroke="#006862" stroke-width="3" stroke-linejoin="round"/>
+<path id="thermal-c" stroke="#ac4825" stroke-width="3" stroke-dasharray="7 4" stroke-linejoin="round"/>
+</svg>
+<div class="thermal-answer" aria-live="polite">
+<strong id="thermal-ratios"></strong>
+<p id="thermal-verdict"></p>
+</div>
+</figure>
+<p>For C proportional to x², the sine squared averages to 1/2. For the affine response, only the mean x matters.</p>
+<div class="eq">X = 1 in both cases<br>Y = 1 + d²/2 &nbsp; for x²<br>Y = 1 &nbsp; for (1 + x)/2</div>
+<p>At d = 1/2 the quadratic law gives Y = 9/8. Reversing the sign of d reverses the order of heating and cooling but preserves both ratios. The affine law hides the entire excursion, even in the three absolute counts.</p>
+
+<details open><summary>What can we infer without assuming a sine wave?</summary>
+<p>Keep the normalized rates 1, x and x². Let μ be the proper-time mean of x and V its variance. Dividing by the B count gives X = 1/μ and Y = M(2)/μ. Multiply the ratios to eliminate the reference scale.</p>
+<div class="eq">XY − 1 = V/μ²</div>
+<p>A positive value detects variation without identifying the waveform. A negative value would contradict the assumptions. For example, on [1, 2], X = 2/3 and Y = 4/3 can each occur separately. Together they would give XY = 8/9, which is impossible.</p></details>
+<h3>Three distinct powers</h3>
+<p>Now let the three exponents be any distinct real numbers. Write a = k<sub>A</sub> − k<sub>B</sub>, b = k<sub>C</sub> − k<sub>B</sub>, w = x<sup>a</sup> and p = b/a. With <a href="#R190-F02">the same B weighting</a>, X is the mean of w and Y the mean of w<sup>p</sup>.</p>
+<p>The second derivative of w<sup>p</sup> is p(p − 1)w<sup>p−2</sup>. Compare the curve to its tangent at X. Averaging the tangent cancels the term proportional to w − X. The remaining gap has a single strict sign away from X.</p>
+<div class="eq">p &lt; 0 or p &gt; 1 &nbsp; ⇒ &nbsp; Y ≥ X<sup>p</sup><br>
+0 &lt; p &lt; 1 &nbsp; ⇒ &nbsp; Y ≤ X<sup>p</sup></div>
+<p>Equality forces w = X throughout because every interval has positive weight and the history is continuous. Since a ≠ 0, the only candidate is x = X<sup>1/a</sup>. Check it against the band and both endpoints. A strict gap on the allowed side excludes a constant. The sign alone cannot validate a proposed pair of observations.</p>
+<details><summary>Change the reference clock without changing the verdict</summary>
+<p>For the pulse in F02, p = 2 and Y − X² = 13/2450. Exchange A and C and the new exponent is 1/2. The new Y² − X is −13/2450. Swap A and B instead. The new XY − 1 is 13/3362. All three comparisons exclude a constant.</p>
+<div class="eq"><i>D</i> = (ln Y − p ln X) / [b(b − a)]</div>
+<p>Substitute ln X = ln M(k<sub>A</sub>) − ln M(k<sub>B</sub>) and similarly for Y. Each log moment gets a coefficient equal to the reciprocal of the product of its two exponent differences. The sum is symmetric in the three clocks. Because b(b − a) = a²p(p − 1), the score is positive for any varying profile and zero for a constant under these laws.</p></details>
+<details><summary>Check the result by differentiating a log moment</summary>
+<p>Define F(k) = ln M(k). Give each time interval weight proportional to x<sup>k</sup> and normalize the total weight to one. The finite positive band bounds the integrand and its first two derivatives on any bounded interval of k, so we can differentiate under the integral.</p>
+<div class="eq">F′(k) = M′(k)/M(k)<br>F″(k) = M″(k)/M(k) − [F′(k)]²</div>
+<p>The first expression is the weighted mean of ln x. The second is its weighted variance, strictly positive when x varies. Thus the secant slopes of F increase strictly across the three ordered exponents. A constant temperature makes F linear.</p></details>
+<details open><summary>When the exponents repeat</summary>
+<p>If a = 0 then X = 1. If b = 0 then Y = 1. If a = b then X = Y. When all three powers agree, neither ratio carries temperature information. The symmetric expression is undefined in all three cases. With only one independent ratio, every feasible value fits some constant when endpoints are withheld. A band edge can force that constant. A known endpoint can also contradict it.</p>
+<p>For exponents (2, 1, 1), take x = [13 + cos(2πs) + 5 sin(2πs)]/14. It starts and ends at 1. Its first and second moments both equal 13/14. All counts drop by the same factor compared with x = 1. Both calibrated ratios remain 1.</p></details>
+<div class="note"><b>What remains open</b><br>These tests assume calibrated response laws and exact unwrapped phase increments. No actual clock sensitivity or measurement precision has been supplied. If variation is established, how small could the temperature range have been?</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P099/paper.pdf">P099 · Paper and equations</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R190/RUN-001.md">Run record and review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-147</a></p>
 </section>
 </article></main>
 <footer id="sources"><div>
@@ -1224,6 +1400,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R187">Chapter 18 · Tilted cap · R187</a> · <code>.venv/bin/python experiments/R187/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R188">Chapter 19 · Donor and receiver · R188</a> · <code>.venv/bin/python experiments/R188/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R189">Chapter 20 · Thermal endpoints · R189</a> · <code>.venv/bin/python experiments/R189/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R190">Chapter 21 · Thermal clocks · R190</a> · <code>.venv/bin/python experiments/R190/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
@@ -1340,5 +1517,38 @@ document.getElementById('wall-curve').setAttribute('d','M'+curve.join('L'));
 aspect.addEventListener('input',showWall);
 showWall();
 document.getElementById('wall-plot').hidden=false;
+// R190/F05. The two paths are display curves. Counts use the exact integrals.
+const thermal=document.getElementById('thermal-plot');
+function showThermal(){
+ const d=Number(document.getElementById('amplitude').value);
+ const quadratic=thermal.querySelector('input[name=response]:checked').value==='power';
+ document.getElementById('amplitude-value').textContent=d.toFixed(1);
+ const temperature=[], rate=[];
+ for(let i=0;i<=160;i++){
+  const s=i/160, x=1+d*Math.sin(2*Math.PI*s);
+  const c=quadratic ? x*x : (1+x)/2;
+  temperature.push([32+308*s,178-52*x]);
+  rate.push([32+308*s,178-52*c]);
+ }
+ document.getElementById('thermal-x').setAttribute('d','M'+temperature.join('L'));
+ document.getElementById('thermal-c').setAttribute('d','M'+rate.join('L'));
+ // d is an integer number of tenths. Reduce Y = (200 + (10d)²) / 200.
+ const numerator=200+(quadratic ? Math.round(10*d)**2 : 0);
+ let g=200, r=numerator;
+ while(r) [g,r]=[r,g%r];
+ const y=numerator===200 ? '1' : (numerator/g)+'/'+(200/g);
+ document.getElementById('thermal-ratios').textContent='X = 1   ·   Y = '+y;
+ const verdict=!quadratic ? 'These ratios also fit a constant temperature. The affine response cannot tell the histories apart.' :
+  d===0 ? 'These exact ratios force a constant temperature under the quadratic law.' :
+  'With X = 1, the only constant candidate is x = 1. It would give Y = 1. These readings exclude it but leave the time order unknown.';
+ document.getElementById('thermal-verdict').textContent=verdict;
+ document.getElementById('thermal-print').textContent='d = '+d.toFixed(1)+' · Normalized C rate '+(quadratic ? 'x²' : '(1 + x)/2');
+ document.getElementById('thermal-description').textContent=
+  'At d = '+d.toFixed(1)+', temperature starts and ends at 1. At one quarter of the window it is '+
+  (1+d).toFixed(1)+'. At three quarters it is '+(1-d).toFixed(1)+'. Clock C follows '+(quadratic ? 'x squared.' : '(1 + x)/2.');
+}
+thermal.addEventListener('input',showThermal);
+showThermal();
+thermal.hidden=false;
 </script>
 </html>

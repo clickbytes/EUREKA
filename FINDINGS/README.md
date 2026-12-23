@@ -1,8 +1,12 @@
 # Research findings
 
+[Session 17 · Thermal clocks](session-17.md) · [P099](../papers/P099/paper.pdf) · [Equation sheet](../papers/P099/final-equations.png)
+
 [Session 16 · STO formula atlas](session-16.md) · [Chapter index](../docs/STO-FORMULA-TREE.md#chapter-index)
 
 On GitHub the HTML links show source. For interactive navigation, [download the HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) and search by run ID locally.
+
+[R190 · Thermal clocks](../atlas/sto.html#R190-F01) · [Verification](../experiments/R190/RUN-001.md)
 
 [R189 · Thermal endpoints](../atlas/sto.html#R189-F01) · [Verification](../experiments/R189/RUN-001.md)
 

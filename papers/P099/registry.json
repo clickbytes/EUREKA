@@ -1,0 +1,58 @@
+{
+  "paper": "P099",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One prescribed timelike path with known proper duration T > 0 in s. Continuous x = θ/θ₀ in [ℓ,u], 0 < ℓ ≤ u < ∞. Temperatures in K and fixed compatible endpoints. No heating rate bound.",
+    "A02": "Separate gaps hνⱼ in J. Reversible local rates νⱼ = νⱼ₀ x^kⱼ in Hz, calibrated positive νⱼ₀, real exponents and fixed other inputs. Set a = k_A − k_B and b = k_C − k_B.",
+    "A03": "Alternative for F01 only. νⱼ = qⱼ E/h with fixed qⱼ > 0. One R189 balanced sphere family with wall power 0 < α ≤ 1 and total rest energy E in J.",
+    "A04": "Ideal unwrapped phase increments on the same events. Nⱼ in real cycles. Use calibrated ratios X = (ν_B₀/ν_A₀)N_A/N_B and Y = (ν_B₀/ν_C₀)N_C/N_B."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Endpoint comparison",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03"],
+      "expression": "r = ν_A/ν_B. r_f/r_i = (θ_f/θ_i)^a for A02, or 1 for A03 with individual slope 8α/(2α−3).",
+      "domain": "A01 plus either A02 or A03. Compare at the endpoints only, with A03 restricted to equilibria.",
+      "check": "R190"
+    },
+    {
+      "id": "F02",
+      "model": "Reference weighting",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A04"],
+      "expression": "Nⱼ = ΔΦⱼ/(2π) = ∫νⱼ dτ. dP = ν_B dτ/N_B. X = ∫x^a dP, Y = ∫x^b dP.",
+      "domain": "Positive duration and rates. Independent gaps only. Angular increments in radians.",
+      "check": "R190"
+    },
+    {
+      "id": "F03",
+      "model": "Smooth dwell exchange",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A01", "A02", "A04"],
+      "expression": "Nⱼ(3T/8) − Nⱼ(T/8) = T[νⱼ(ℓ) − νⱼ(u)]/4.",
+      "domain": "Three fixed smooth ramps of duration T/6. Argument is lower dwell time. Variation iff ℓ < u and kⱼ ≠ 0.",
+      "check": "R190"
+    },
+    {
+      "id": "F04",
+      "model": "Sharp calibrated range",
+      "status": "CONDITIONAL",
+      "parents": ["F02", "F03"],
+      "expression": "min(ℓ^a,u^a) ≤ X ≤ max(ℓ^a,u^a).",
+      "domain": "For a = 0 every profile gives X = 1. For a ≠ 0 every interior value occurs and an edge requires the corresponding constant profile. For monotone paths use the endpoint span.",
+      "check": "R190"
+    },
+    {
+      "id": "F05",
+      "model": "Constant profile test",
+      "status": "CONDITIONAL",
+      "parents": ["F02", "F04"],
+      "expression": "p = b/a. p(p−1)(Y − X^p) ≥ 0 with equality iff x is constant.",
+      "domain": "Three distinct power exponents and compatible ideal observations. Repeated exponents or arbitrary response laws lack this guarantee.",
+      "check": "R190"
+    }
+  ]
+}

@@ -1,18 +1,18 @@
 # Working on the STO formula atlas
 
-[Next 45 minutes · R190 work graph and assignments](STO-45-MIN.md)
+[Next graph · R191](../experiments/R191/PLAN.md) · [R190 · 45-minute work graph](STO-45-MIN.md)
 
 Open the [atlas file](../atlas/sto.html) locally. On GitHub, [download the raw HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) and open it in a browser. Use Search or Ctrl/⌘ K for a symbol, a phrase or a formula ID such as R171/F05. Single letters such as v and V are case-sensitive. Press Enter for the first match and Escape to close.
 
-Use the last entry in [HANDOFF](../HANDOFF.md) for the current question and the [chapter index](STO-FORMULA-TREE.md#chapter-index) for completed work. The [R190 plan](../experiments/R190/PLAN.md) is ready for chapter 21. It connects the thermal endpoints of R189 to accumulated phase. No R190 result has been recorded.
+Use the last entry in [HANDOFF](../HANDOFF.md) for the current question and the [chapter index](STO-FORMULA-TREE.md#chapter-index) for completed work. Chapter 21 is complete. Try R190/F05 to switch the third transition law. The [R191 plan](../experiments/R191/PLAN.md) asks how small the temperature span can be for given readings.
 
 ## Start a session
 
 Use one of these requests in the EUREKA workspace.
 
-- **One step** — “Work through R190/F01 only. Compare the two proposed clock laws at the specified thermal endpoints. Save the derivation for the next session.”
-- **Full chapter** — “Execute R190 under the frozen plan including its clarification. Derive and challenge F01–F05, publish the reviewed chapter in atlas/sto.html and merge the verified PR.”
-- **Resume** — “Resume R190 from HANDOFF.md. Show the last verified equation and continue with the first unfinished target.”
+- **One step** — “Work through R191/F01 only. Determine which proper-time moments the calibrated ratios give under each law. Save the derivation for the next session.”
+- **Full chapter** — “Execute R191 under its frozen plan. Derive and challenge F01–F05, publish the reviewed chapter in atlas/sto.html and merge the verified PR.”
+- **Resume** — “Resume R191 from HANDOFF.md. Show the last verified equation and continue with the first unfinished target.”
 
 For a new chapter, replace the ID and start by freezing a [plan](../templates/PLAN.md) for one unresolved question from the previous chapter. Preserve the [tree](STO-FORMULA-TREE.md) and check the [ranked queue](NEXT-FIVE.md) for duplicate work.
 
@@ -44,10 +44,10 @@ flowchart TD
 
 Keep the derivations readable offline in [atlas/sto.html](../atlas/sto.html). Preserve old anchors. Give new nodes stable IDs such as R171-F01. Include the graph, inputs, derivations, controls, limitations, sources and one next question. Link the run record and findings in both directions. Check navigation at phone and desktop widths.
 
-After adjudication update the evidence ledger, findings index and relevant priority rationale. Commit priorities before regenerating the board. For R190 create the exact check during execution and run from the repository root with the configured environment.
+After adjudication update the evidence ledger, findings index and relevant priority rationale. Commit priorities before regenerating the board. For R191 create the exact check during execution and run from the repository root with the configured environment.
 
 ~~~sh
-.venv/bin/python experiments/R190/check.py
+.venv/bin/python experiments/R191/check.py
 .venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
 .venv/bin/python experiments/B02/check.py
 .venv/bin/python tools/check.py --analytical --pins

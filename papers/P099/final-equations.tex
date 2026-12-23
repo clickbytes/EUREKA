@@ -1,0 +1,60 @@
+\titleline{Thermal histories from ideal phase increments}
+\heading{Independent transitions}
+Consider co-located transitions on one timelike path for $T>0$ s.
+Let $x=\theta/\theta_0\in[\ell,u]$ be continuous with
+$0<\ell\le u<\infty$ and temperature in K. Prescribe reversible
+rates $\nu_j=\nu_{j0}x^{k_j}$ in Hz, with positive calibrated
+$\nu_{j0}$ and real $k_j$. For unwrapped phase increments in radians
+and real cycles,
+\[
+  N_j=\frac{\Delta\Phi_j}{2\pi}=\int_0^T\nu_j\dif\tau,\quad
+  \mathrm dP=\frac{\nu_B\dif\tau}{N_B},\quad
+  a=k_A-k_B,\quad b=k_C-k_B.
+\]
+\[
+ \boxed{X=\frac{\nu_{B0}N_A}{\nu_{A0}N_B}=\int x^a\dif P,\qquad
+        Y=\frac{\nu_{B0}N_C}{\nu_{C0}N_B}=\int x^b\dif P}
+\]
+Each ratio lies between the corresponding powers of $\ell$ and $u$.
+For a nonzero exponent difference, an edge requires the matching
+constant profile. Without a speed bound on temperature every interior
+value of one ratio is possible for arbitrary compatible endpoints.
+
+\heading{Two ratios and three distinct exponents}
+Put $p=b/a$. For data from the stated model,
+\[
+ \boxed{p(p-1)(Y-X^p)\ge0,\qquad
+   Y=X^p\ \Longleftrightarrow\ x(\tau)\equiv X^{1/a}.}
+\]
+Check this constant against the band and both endpoints.
+A strict gap on the allowed side excludes a constant without
+reconstructing the history. A wrong sign rejects the assumptions.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{@{}ll@{}}
+\hline
+Normalized rates or cases & Implication for the ratios \\
+\hline
+$1,x,x^2$ & $XY-1=\operatorname{Var}_{\tau}(x)/\langle x\rangle_{\tau}^2$ \\
+$1,x,(1+x)/2$ (affine alternative) & $Y=(1+X)/2$ for every profile \\
+Two distinct powers & At most one independent ratio \\
+One common power & $X=Y=1$ \\
+\hline
+\end{tabular}
+\end{center}
+Here the mean and variance use uniform proper time. Neither a wrapped
+phase nor a count of whole revolutions generally gives $N_j$.
+
+\heading{Alternative at two equilibria only}
+If instead $\nu_j=q_j E/h$ with fixed $q_j>0$, Planck constant $h$
+and common wall plus radiation rest energy $E$ on the R189 balanced
+sphere family with wall energy proportional to area raised to
+$0<\alpha\le1$, then
+\[
+ \boxed{\frac{\nu_A}{\nu_B}=\frac{q_A}{q_B},\qquad
+ \frac{\nu_{jf}}{\nu_{ji}}=\frac{E_f}{E_i}
+ =\left(\frac{\theta_f}{\theta_i}\right)^{8\alpha/(2\alpha-3)}.}
+\]
+These endpoints alone determine no intermediate thermal profile or
+accumulated clock phase.

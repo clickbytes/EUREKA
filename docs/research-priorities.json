@@ -26,7 +26,7 @@
   },
   "P071/F03": {
     "question": "Can three calibrated beats rule out the two-beat fold globally?",
-    "rationale": "Use the fixed-momentum Jacobian with ordered states. Specify transition gaps independently of total mass as in R170. Test finite intersections separately from local rank (R171), including unequal magnitudes on the two branches (R174).",
+    "rationale": "Use the fixed-momentum Jacobian with ordered states. Specify transition gaps independently of total mass as in R170. Test finite intersections separately from local rank (R171), including unequal magnitudes on the two branches (R174). R190 uses a third calibrated transition on one thermal path. Its curvature test does not transfer to fixed-momentum beats without deriving the common weighting and response laws.",
     "lost": "Two gaps may have two admissible preimages.",
     "recovered": "R169 gives a fold and a monotone alternative.",
     "failure": "The third level curve may intersect both branches.",

@@ -1,6 +1,6 @@
 # Special Theory of Objectivity · derivation tree
 
-[Next 45 minutes · R190 work graph and assignments](STO-45-MIN.md)
+[Next graph · R191](../experiments/R191/PLAN.md) · [R190 · 45-minute work graph](STO-45-MIN.md)
 
 Original design, 2026-12-23. The [chapter index](#chapter-index) tracks execution. The original graph below records proposed dependencies. Start with A12 (shared premises), A10 (constants), A09 (mass) and A08 (rates). Keep the [ranked queue](NEXT-FIVE.md) available for later comparison.
 
@@ -84,3 +84,4 @@ Each row links to the run record with assumptions, exact controls, source pins a
 | 18 · Tilted cap | [R187](../experiments/R187/RUN-001.md) | 17 | A projection onto a clipped ball gives the sharp oblique limit. |
 | 19 · Donor and receiver | [R188](../experiments/R188/RUN-001.md) | 17, 18 | Donor loss minus receiver gain equals the combined recoil energy in their initial rest frame. |
 | 20 · Thermal endpoints | [R189](../experiments/R189/RUN-001.md) | 15, 16, 19 | A specified expanding wall law links the invariant gain to the final temperature. |
+| 21 · Thermal clocks | [R190](../experiments/R190/RUN-001.md) | 01, 02, 09, 20 | Two calibrated count ratios test constancy for three distinct power laws. Switch the third response in R190/F05. |

@@ -1,0 +1,24 @@
+Wed Dec 23 12:32:16 UTC 2026
+c6ee7774799f08b1bffa9b25a8f5a8d2b19c97cc
+7890646bfea9cbaae836a6603207c081260b965c
+ papers/P099/README.md           |   40 +
+ papers/P099/final-equations.png |  Bin 0 -> 348191 bytes
+ papers/P099/final-equations.svg | 3222 +++++++++++++++++++++++++++++++++++++++
+ papers/P099/final-equations.tex |   60 +
+ papers/P099/paper.pdf           |  Bin 0 -> 81675 bytes
+ papers/P099/paper.tex           |  371 +++++
+ papers/P099/registry.json       |   58 +
+ 7 files changed, 3751 insertions(+)
+Python 3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]
+1.14.0 4.25.1
+.venv/bin/python tools/check.py --analytical --write
+PASS newton
+PASS root
+PASS norm
+PASS offset
+PASS log
+PASS series
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/EUREKA/tools/check.py", line 144, in <module>
+    raise ValueError("Check coverage mismatch")
+ValueError: Check coverage mismatch
