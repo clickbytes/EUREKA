@@ -1,6 +1,6 @@
 # EUREKA
 
-[Download v0.1.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.1.0) · [STO findings report](FINDINGS/sto-v0.1.0/findings.pdf) · [Release guide](FINDINGS/sto-v0.1.0/README.md)
+[Download v0.2.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.2.0) · [STO findings report](FINDINGS/sto-v0.2.0/findings.pdf) · [Release guide](FINDINGS/sto-v0.2.0/README.md)
 
 [STO formula atlas · Offline HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
@@ -8,7 +8,9 @@ The atlas contains 29 chapters and 145 derivation steps. Download the HTML and o
 
 [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
 
-[Session 17 · Did the temperature change and return?](FINDINGS/session-17.md) · [P099](papers/P099/paper.pdf) · [Next derivation](experiments/R191/PLAN.md)
+[Session 18 · How much history survives a clock count?](FINDINGS/session-18.md) · [P100](papers/P100/paper.pdf) · [Next derivation](experiments/R199/PLAN.md)
+
+[Session 17 · Did the temperature change and return?](FINDINGS/session-17.md) · [P099](papers/P099/paper.pdf)
 
 [Session 16 · Clocks, motion, radiation and energy transfer](FINDINGS/session-16.md)
 

@@ -49,3 +49,5 @@ pdftocairo -f 10 -l 10 -svg paper.pdf final-equations.svg
 ~~~
 
 Controls cover selected identities and witnesses. Review the proofs for scope, especially strict endpoints, averaging measure, positive calibration and common observation windows.
+
+[Registry regeneration](registry-replay.txt) · [Pinned replay](verification.txt) · [Render log](render.txt). The render log records the parent commit while the paper was still in the working tree. The published sources and renders first appear together in 1faf717.

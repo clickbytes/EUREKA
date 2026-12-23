@@ -1,6 +1,8 @@
 # Research findings
 
-[Download v0.1.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.1.0) · [STO findings report](sto-v0.1.0/findings.pdf) · [Release guide](sto-v0.1.0/README.md)
+[Download v0.2.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.2.0) · [STO findings report](sto-v0.2.0/findings.pdf) · [Release guide](sto-v0.2.0/README.md)
+
+[Session 18 · How much history survives a clock count?](session-18.md) · [P100](../papers/P100/paper.pdf) · [Next derivation](../experiments/R199/PLAN.md)
 
 [Session 17 · Thermal clocks](session-17.md) · [P099](../papers/P099/paper.pdf) · [Equation sheet](../papers/P099/final-equations.png)
 

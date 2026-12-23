@@ -109,6 +109,8 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 .cycle-switch button{cursor:pointer;flex:1;background:#eef2ed;color:#173c3d;font:600 14px/1.3 system-ui,sans-serif;border:1px solid #879e95;padding:9px 3px;border-radius:4px}
 .cycle-switch button[aria-pressed=true]{color:white;background:#07584e;border-color:#07584e}
 .cycle-switch button:focus-visible{outline:2px solid #b0440f;outline-offset:1px}
+.eq .term{display:inline-block;max-width:100%}
+@media(max-width:420px){section:is([id^="R191-"],[id^="R192-"],[id^="R193-"],[id^="R194-"],[id^="R195-"],[id^="R196-"],[id^="R197-"],[id^="R198-"]) .eq{font-size:18px;padding:12px}}
 </style>
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
@@ -1443,7 +1445,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <details open><summary>When the exponents repeat</summary>
 <p>If a = 0 then X = 1. If b = 0 then Y = 1. If a = b then X = Y. When all three powers agree, neither ratio carries temperature information. The symmetric expression is undefined in all three cases. With only one independent ratio, every feasible value fits some constant when endpoints are withheld. A band edge can force that constant. A known endpoint can also contradict it.</p>
 <p>For exponents (2, 1, 1), take x = [13 + cos(2πs) + 5 sin(2πs)]/14. It starts and ends at 1. Its first and second moments both equal 13/14. All counts drop by the same factor compared with x = 1. Both calibrated ratios remain 1.</p></details>
-<div class="note"><b>What remains open</b><br>These tests assume calibrated response laws and exact unwrapped phase increments. No actual clock sensitivity or measurement precision has been supplied. If variation is established, how small could the temperature range have been?</div>
+<div class="note"><b>What remains open</b><br>These tests assume calibrated response laws and exact unwrapped phase increments. No actual clock sensitivity or measurement precision has been supplied. If variation is established, <a href="#R191-F04">how small could the temperature range have been?</a></div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P099/paper.pdf">P099 · Paper and equations</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R190/RUN-001.md">Run record and review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-147</a></p>
 </section>
 <section id="R191-F01">
@@ -1571,14 +1573,14 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <b>R193 · F03 · Least tolerance</b>
 <h2>How far must the readings move?</h2>
 <p>For symmetric log errors ±ε around yⱼ, twice the least tolerance at fixed t is the range of yⱼ − kⱼt. If t is unknown, collect every positive power difference d with n = yⱼ − yᵢ. Write δ = 2ε. Each pair allows [(n − δ)/d,(n + δ)/d].</p>
-<div class="eq">δ<sub>min</sub> = max { 0, |yⱼ − yᵢ| for ties,<br>n − dβ, dα − n, |nd′ − n′d|/(d + d′) }</div>
+<div class="eq">δ<sub>min</sub> = max { 0, |yⱼ − yᵢ| for ties,<br>n − dβ, dα − n, <span class="term">|nd′ − n′d|/(d + d′)</span> }</div>
 <p>Take all applicable pairs and pairs of pairs. These terms enforce overlap with the band and each other. For finitely many intervals on a line, pairwise overlap ensures one common point. Equality is feasible.</p>
 </section>
 <section id="R193-F04">
 <b>R193 · F04 · Endpoint information</b>
 <h2>What is the price of forgetting the endpoints?</h2>
 <p>Take powers 0 through 3, readings (1, 1, 9/8, 11/8) seconds and band [1/2,3/2]. Write H = ln(11/8) and J = ln(9/8). With unit endpoints t = 0, so ε must reach H/2.</p>
-<div class="eq">unknown endpoints &nbsp; → &nbsp; t = H/3<br>residuals before offset = (0, −H/3, J − 2H/3, 0)<br>h = −H/6 &nbsp; · &nbsp; ε<sub>min</sub> = H/6</div>
+<div class="eq">unknown endpoints &nbsp; → &nbsp; t = H/3<br>residuals before offset = <span class="term">(0, −H/3, J − 2H/3, 0)</span><br>h = −H/6 &nbsp; · &nbsp; ε<sub>min</sub> = H/6</div>
 <p>Indeed H/3 &lt; J &lt; 2H/3. Differences (d,n) = (1,0) and (2,H) require δ ≥ H/3, so this choice is optimal. The threshold falls by a factor of three.</p>
 </section>
 <section id="R193-F05">
@@ -1593,7 +1595,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <h2>Will more clock readings reveal the order?</h2>
 <div class="path">Builds on <a href="#R190-F04">R190/F04</a><a href="#R192-F05">R192/F05</a><a href="#R193-F05">R193/F05</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R194/RUN-001.md">Evidence E-151</a></div>
 <p>Write s = τ/T for fractional proper time. Divide the interval into K equal bins. Choose 0 &lt; d &lt; 1. Compare one cycle in each bin with two. Both paths begin and end at x = 1.</p>
-<div class="eq">xₙ(s) = 1 + d sin(2πns) &nbsp; · &nbsp; n = K or 2K</div>
+<div class="eq">xₙ(s) = 1 + d sin(2πns) &nbsp; · &nbsp; <span class="term">n = K or 2K</span></div>
 <p>For any continuous local response f, substitute v = ns inside a bin. Each complete period contributes the same integral. Twice as many periods at twice the speed gives exactly the same count in every bin.</p>
 <figure class="inference" id="order-plot" hidden>
 <figcaption><strong>Two histories, one set of readings?</strong><br>Keep the paths fixed at two and four cycles, with amplitude 1/2. Change only the number of bins. The lower graph shows the exact formula for the mean of x in each bin, plotted to display precision.</figcaption>
@@ -1627,7 +1629,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <b>R194 · F03 · Resolution</b>
 <h2>How far can a bin mean miss the local value?</h2>
 <p>Suppose x changes by at most D per proper second. In a bin [a,b] of length Δ &gt; 0 seconds let m be its mean. Average the distance bound D|t − r| over proper times r in the bin.</p>
-<div class="eq">|x(t) − m| ≤ D[(t − a)² + (b − t)²]/(2Δ)<br>≤ DΔ/2</div>
+<div class="eq">|x(t) − m| ≤ D[<span class="term">(t − a)² + (b − t)²</span>]/(2Δ)<br>≤ DΔ/2</div>
 <p>A positive linear ramp attains the endpoint bound. A V-shaped profile c + D|r − t| with c &gt; 0 attains the local one. At the midpoint the error is at most DΔ/4. Zero slope forces a constant.</p>
 </section>
 <section id="R194-F04">
@@ -1664,9 +1666,9 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <b>R195 · F03 · Two quadratics</b>
 <h2>What are the exact limits on duration?</h2>
 <p>Build a quadratic Q by cancelling the constant term of its numerator. For p,w positive,</p>
-<div class="eq">Q(z) = [1 + (z − p)(z − w)²/(pw²)]/z</div>
+<div class="eq">Q(z) = [1 + (z − p)<span class="term">(z − w)²/(pw²)]/z</span></div>
 <p>The sign of Q − 1/z is the sign of z − p away from the double root. Use (p,w) = (a,u) for an upper bound and (b,v) for a lower one. Each quadratic average is fixed by the moments. Evaluate on the matching pair where equality holds, then invert.</p>
-<div class="eq">au/(a + u − μ) ≤ r ≤ vb/(v + b − μ)</div>
+<div class="eq"><span class="term">au/(a + u − μ)</span> ≤ r ≤ <span class="term">vb/(v + b − μ)</span></div>
 <p>Mix the two proper-time allocations to interpolate H. Convert each proper fraction pᵢ into lab fraction pᵢ/(zᵢH). They sum to one, so every intermediate r is attainable.</p>
 </section>
 <section id="R195-F04">
@@ -1702,7 +1704,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <b>R196 · F03 · Sharp bound</b>
 <h2>How much can the mean shift?</h2>
 <p>Let x range from a to b and the multiplier from ℓ to u. If either band collapses the shift is zero. Otherwise scale x to [0,1]. For the largest positive shift choose x = b wherever λ &gt; M and x = a wherever λ &lt; M. Bound the positive part of λ − M by the line through its endpoint values.</p>
-<div class="eq">|m − ⟨x⟩|/(b − a) ≤ (u − M)(M − ℓ)/[M(u − ℓ)]<br>≤ (√u − √ℓ)/(√u + √ℓ)</div>
+<div class="eq">|m − ⟨x⟩|/(b − a) ≤ <span class="term">(u − M)(M − ℓ)/[M(u − ℓ)]</span><br>≤ (√u − √ℓ)/(√u + √ℓ)</div>
 <p>Use M + uℓ/M ≥ 2√(uℓ). Equality occurs at M = √(uℓ), with the upper multiplier used for fraction √ℓ/(√u + √ℓ) and the lower one otherwise. Pair the two state extremes with the two multiplier extremes in either order.</p>
 </section>
 <section id="R196-F04">
@@ -1745,7 +1747,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <b>R197 · F02 · Four readings</b>
 <h2>What survives unknown calibration?</h2>
 <p>Compare rows i,k and windows j,h. Put D = aᵢbₖ − aₖbᵢ. The determinant of the selected square factors into a composition difference and a window difference, multiplied by positive scales.</p>
-<div class="eq">Cᵢⱼ Cₖₕ − Cᵢₕ Cₖⱼ = ρᵢρₖ gⱼgₕ LⱼLₕ D(sₕ − sⱼ)<br>W = Cᵢⱼ Cₖₕ / (Cᵢₕ Cₖⱼ)</div>
+<div class="eq">Cᵢⱼ Cₖₕ − Cᵢₕ Cₖⱼ = <span class="term">ρᵢρₖ gⱼgₕ LⱼLₕ D(sₕ − sⱼ)</span><br>W = Cᵢⱼ Cₖₕ / (Cᵢₕ Cₖⱼ)</div>
 <p>W cancels both sets of gains. Every W equals one exactly when all compositions are proportional or all integrated ratios agree. All columns lie in a space of dimension at most two, so every three-by-three determinant must vanish.</p>
 </section>
 <section id="R197-F03">
@@ -1790,8 +1792,8 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <b>R198 · F03 · Alternating cycles</b>
 <h2>How do we fit all rows and columns at once?</h2>
 <p>Write the target log counts as rᵢ − cⱼ. Draw an edge from window j to species i of length yᵢⱼ + ε, and a reverse edge of length −yᵢⱼ + ε. An edge bounds the increase in the fitted value. Around a closed route the increases must sum to zero.</p>
-<div class="eq">ε<sub>min</sub> = max |alternating sum of log counts| / cycle length</div>
-<p>Take the maximum over simple cycles that alternate windows and species, using zero if none exist. Both directions must have nonnegative total length. Longer closed walks split into simple cycles.</p>
+<div class="eq">S = alternating sum of log counts<br>ε<sub>min</sub> = max (|S| / cycle length)</div>
+<p>For each cycle alternate plus and minus as you traverse the readings. Take the maximum over simple cycles that alternate windows and species, using zero if none exist. Both directions must have nonnegative total length. Longer closed walks split into simple cycles.</p>
 <details><summary>Why is this sufficient?</summary><p>Add a starting point with zero-length edges to all vertices. If all cycles have nonnegative length, removing any loop never increases a path length. Shortest distances exist and satisfy the bound on every edge. Use those distances for rᵢ and cⱼ, then exponentiate rᵢ and −cⱼ. This works at equality and for a single row or column.</p></details>
 </section>
 <section id="R198-F04">
@@ -1828,9 +1830,10 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/sto-v0.2.0/findings.pdf">Read the three-page findings report</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P100/paper.pdf">P100 · Full derivations</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R199/PLAN.md">Next question · R199</a></p>
 <p>Read each result with its stated assumptions. The source proposal, conditional extensions and exact checks have different roles. Neither a symbolic identity nor an example establishes experimental agreement or novelty.</p>
-<p>The derivations, search and graph work offline. Evidence links open the corresponding EUREKA records online. See the <a href="https://github.com/clickbytes/EUREKA/blob/main/docs/STO-FORMULA-TREE.md#chapter-index">chapter index</a> for the full reading order.</p>
-<p><a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L66-L69">Special Theory of Objectivity · S1–S4 · 27f8d86</a> supplies the linear model and the minor. Chapter 06 adds the S3 dynamics. Chapter 07 uses the timelike action underlying <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L18-L24">STO E2</a>. The independent gap functions are a conditional extension.</p>
+<p>The derivations, search and graphs work offline. Evidence links open the corresponding EUREKA records online. See the <a href="https://github.com/clickbytes/EUREKA/blob/main/docs/STO-FORMULA-TREE.md#chapter-index">chapter index</a> for the full reading order.</p>
+<p><a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L67-L70">Special Theory of Objectivity · S1–S4 · 27f8d86</a> supplies the linear model and the minor. Chapter 06 adds the S3 dynamics. Chapter 07 uses the timelike action underlying <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L18-L24">STO E2</a>. The independent gap functions are a conditional extension.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R170">Plan and exact checks</a> · Run <code>.venv/bin/python experiments/R170/check.py</code> in EUREKA. The checks cover selected identities. Physical validity and novelty remain open.</p>
 <p>Chapter 02 extends the gap laws by one hypothetical parameter. <a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R171">R171 source and hand controls</a> · <code>.venv/bin/python experiments/R171/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R172">Chapter 03 · Fourth clock · R172</a> · <code>.venv/bin/python experiments/R172/check.py</code></p>
@@ -1884,9 +1887,12 @@ const entries=sections.map(section=>{
 });
 function find(){
  const terms=query.value.normalize('NFKC').trim().split(/\s+/);
- const matches=entries.filter(item=>terms.every(t=>
-  /^[A-Za-zΑ-ω]$/u.test(t) ? item.symbols.has(t) : item.words.includes(t.toLowerCase())
- ));
+ const matches=entries.filter(item=>terms.every(t=>{
+  // A full study or step ID selects its own records, excluding cross-references.
+  if(/^R\d{3}$/i.test(t))return item.code.startsWith(t.toUpperCase()+'/');
+  if(/^R\d{3}[/-](?:F\d{2}|[A-Z])$/i.test(t))return item.code===t.toUpperCase().replace('-','/');
+  return /^[A-Za-zΑ-ω]$/u.test(t) ? item.symbols.has(t) : item.words.includes(t.toLowerCase());
+ }));
  document.getElementById('count').textContent=matches.length+' of '+entries.length+' derivations';
  results.replaceChildren();
  for(const item of matches){

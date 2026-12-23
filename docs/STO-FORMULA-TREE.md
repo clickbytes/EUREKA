@@ -1,6 +1,6 @@
 # Special Theory of Objectivity · derivation tree
 
-[Next graph · R191](../experiments/R191/PLAN.md) · [R190 · 45-minute work graph](STO-45-MIN.md)
+[Next graph · R199](../experiments/R199/PLAN.md) · [Latest studies · R191–R198](../FINDINGS/session-18.md) · [Earlier work graph](STO-45-MIN.md)
 
 Original design, 2026-12-23. The [chapter index](#chapter-index) tracks execution. The original graph below records proposed dependencies. Start with A12 (shared premises), A10 (constants), A09 (mass) and A08 (rates). Keep the [ranked queue](NEXT-FIVE.md) available for later comparison.
 
@@ -57,6 +57,26 @@ If B fails, catalogue admissible transition laws before G. If B needs additional
 Before execution, freeze one [plan](../templates/PLAN.md) separately. Derive M and C independently after X. Have a separate reviewer challenge B and N. Keep one card per equation with parents, assumptions, units, held quantities, steps, singular branches, exact witness and status (definition, imported law, conditional consequence or obstruction). Preserve rejected routes. End each batch with the next dependency graph.
 
 Only open a measurement protocol once two alternatives predict distinguishable observables and the required independent calibrations are explicit. Use existing measurements under that separate protocol. No simulation or fitting in the derivation stage.
+
+## From counts to a joint test
+
+The arrows show which earlier question motivates a later study. Dashed arrows require a change of physical assumptions. [P100](../papers/P100/README.md) maps the eight chapters to the equation registry.
+
+~~~mermaid
+flowchart TD
+ R190["21 · Thermal clocks"] --> R191["22 · Span"]
+ R191 --> R192["23 · Asymmetry"]
+ R192 --> R193["24 · Raw errors"]
+ R192 --> R194["25 · Order"]
+ R179["10 · Fixed energy"] --> R195["26 · Duration fraction"]
+ R191 -. mass responses .-> R195
+ R194 -. shared modulation .-> R196["27 · Common weight"]
+ R196 --> R197["28 · Two scales"]
+ R197 --> R198["29 · Joint calibration"]
+ R193 --> R198
+ R197 -. prescribed composition .-> R199["Plan · Mixed channel with errors"]
+ R198 -. log intervals .-> R199
+~~~
 
 ## Chapter index
 
