@@ -76,6 +76,10 @@ equal(transverse2.subs(tau, sp.sqrt(cap2)), 0)
 equal(cap2.subs(D, c*T), 0)
 equal(cap2.subs(D, 2*c*T), -3*T**2)
 
+# Same I and T at D=0 with two distinct constant masses: rest versus
+# two opposite legs with speed sqrt(3)c/2 and twice the rest mass.
+equal(2*m*c**2*T*sp.sqrt(1-sp.Rational(3, 4)), m*c**2*T)
+
 # Constant E and m fix tau from I,T,E. Prescribed mass changes break this.
 equal((mu*T)**2, (E*mu**2*T)*T/E)
 # Reversed equal-duration legs give zero displacement. mu is now mc^2/E
