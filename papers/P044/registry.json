@@ -1,12 +1,12 @@
 {
   "paper": "P044",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
-    "A01": "Affine-share continuum carrier with positive endpoint energies",
+    "A01": "Affine-share continuum carrier, 0<=b<=1, d>0, positive endpoint energies",
     "A02": "Coherent two-branch common Gaussian momentum density, diagonal unitary",
     "A03": "Native central-zone positive lattice dispersion and calibrated speed",
-    "A04": "Stipulated affine offset and known coin interval"
+    "A04": "Stipulated offset b d_lat and coin increment theta2-theta1=(1-b)d_lat with d_lat>0"
   },
   "equations": [
     {
@@ -18,7 +18,7 @@
         "P024/F03"
       ],
       "expression": "Delta H/d=b+(1-b)(M_prime+M)/(E_prime+E)",
-      "domain": "positive endpoints",
+      "domain": "fixed signed p, positive endpoints. Speeds differ only for p!=0 and b<1.",
       "check": "R91"
     },
     {
@@ -68,7 +68,7 @@
         "P026/F02"
       ],
       "expression": "b=(R-Dbar)/(1-Dbar); b_hat=b+(1-b)(Dbar-h)/(1-h)",
-      "domain": "nonzero speed, calibrated finite gap",
+      "domain": "nonzero matched speed, positive coin increment, 0<=b<1. Known total and moving gaps also fix b. At b=1 use R=1 with zero increment directly.",
       "check": "R91"
     }
   ]

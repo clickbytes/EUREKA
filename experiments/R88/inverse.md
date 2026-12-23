@@ -26,8 +26,8 @@ With three distinct radii and \(D_0\ne0\), the inverse is
 \(\mu=-\ln(q)/d\), \(A=D_0/[e^{-\mu r_0}(q-1)]\), and
 \(B=L_0-br_0-Ae^{-\mu r_0}\). Physical finite positive range requires
 \(0<q<1\); a zero denominator or an inferred q outside this interval
-rejects the assumed nonzero-signal model. \(q=1\) gives no finite positive
-range (it is the \(\mu=0\) limit or zero amplitude).
+rejects the assumed nonzero-signal model. An observed \(q=1\) with a nonzero denominator is inconsistent.
+At \(\mu=0\) or zero amplitude the quotient is undefined.
 
 When \(b\) is unknown, take second differences
 \(S_j=L_{j+2}-2L_{j+1}+L_j=Ae^{-\mu r_j}(q-1)^2\). Four distinct
@@ -39,7 +39,9 @@ minimal: with only three samples and four unrestricted unknowns
 \((A,B,b,\mu)\), each fixed candidate \(\mu\) generically admits a
 solution for \((A,B,b)\). For example, at \(r=1,2,3\), the readings
 \(L=(1/2,1/4,1/8)\) arise from \((A,B,b,\mu)=(1,0,0,\ln2)\) and also
-from \((A',B',b',\mu')=(9/32,9/32,-1/16,\ln3)\). Four samples are necessary
+from \((A',B',b',\mu')=(27/32,9/32,-1/16,\ln3)\). The original text used the shifted
+coefficient \(A^\prime e^{-\mu^\prime r_0}=9/32\) as the amplitude.
+[R208/F01](../R208/F01.md) corrects the normalization. Four samples are necessary
 for global identification in this measurement class; a vanishing A leaves
 \(\mu\) unidentifiable at any number of radii.
 
@@ -47,21 +49,21 @@ An offset-only or zero-signal record is affine in r and has all second
 differences zero. It identifies neither A nor \(\mu\); reporting \(q=1\)
 as a fitted positive range would be incorrect. At \(\mu=0\), A and B
 coalesce into a single constant coefficient, so their separate values are
-not identifiable. The range value zero is identifiable from four distinct
+not identifiable. The inverse range zero is identifiable from four distinct
 exact samples only if the nonzero-signal model is maintained and the data
 are affine; arbitrary finite-range exponential plus affine cannot match an
 affine function at four distinct radii.
 
 ## Arbitrary distinct radii: uniqueness and degeneracies
 
-For two positive candidate ranges \(\mu\ne\nu\), equality of readings at
+For two positive candidate inverse ranges \(\mu\ne\nu\), equality of readings at
 four distinct radii would make
 \(F(r)=A e^{-\mu r}-A'e^{-\nu r}+c_0+c_1r\) vanish at four points.
 Its second derivative is a difference of two exponentials and has at most
 one zero unless it is identically zero: after division by one positive
 exponential, the zero equation is a strictly monotone exponential equation.
 Rolle's theorem would require at least two zeros of \(F''\), contradiction.
-If one candidate range is zero, its exponential term joins the constant;
+If one candidate inverse range is zero, its exponential term joins the constant;
 the other candidate's second derivative has no zero for nonzero amplitude,
 again contradicting four roots. Thus four arbitrary distinct calibrated
 radii uniquely determine \(\mu\) whenever the observed record has nonzero

@@ -1,0 +1,8 @@
++ git rev-parse HEAD
+3d782efc1a40cde659a5958d7ce3e0d44247e5ab
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R208/F02.py
+PASS F02 conformal variation, exchange, TC1 normalization, reciprocal self and cross terms, traction work and massless limit

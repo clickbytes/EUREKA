@@ -1,9 +1,9 @@
 {
   "paper": "P041",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
-    "A01": "Static exterior signed readout y=(A exp(-mu r)+B)/r+b with fixed nuisance coefficients",
+    "A01": "Static exterior signed readout y=(A exp(-mu r)+B)/r+b with fixed nuisance coefficients and common nonzero gain absorbed in observed units",
     "A02": "Calibrated radii, bounded absolute readout errors",
     "A03": "Calibrated force as negative radial derivative plus fixed offset",
     "A04": "Pressure-modulated amplitude from P040 and finite grid budget"
@@ -29,8 +29,8 @@
         "A02",
         "F01"
       ],
-      "expression": "e_j=eps(r_j+r_j+1); f_j=eps(r_j+2r_j+1+r_j+2)",
-      "domain": "deterministic conservative ratio interval",
+      "expression": "e_j=eps(r_j+r_(j+1)); f_j=eps(r_j+2r_(j+1)+r_(j+2))",
+      "domain": "denominator interval excludes zero, 0<q<1, sharp for one minimal record with independent closed reading boxes and unrestricted coefficients",
       "check": "R88"
     },
     {
@@ -60,7 +60,7 @@
     },
     {
       "id": "F05",
-      "model": "Small-range design",
+      "model": "Small inverse-range design",
       "status": "DERIVED",
       "parents": [
         "A04",

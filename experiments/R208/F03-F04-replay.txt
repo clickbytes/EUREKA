@@ -1,0 +1,22 @@
++ git rev-parse HEAD
+3d782efc1a40cde659a5958d7ce3e0d44247e5ab
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity}
++ git -C related/SEED rev-parse HEAD
+04680c8c23ed664c83dd51f4ec4219f6e90e0322
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity}
++ git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
+27f8d868ed16cc121bd908dd641cb5859611d6a4
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity}
++ git -C related/time-matters rev-parse HEAD
+4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity}
++ git -C related/objectivity rev-parse HEAD
+fa10bc3c638e98bb2607ba72ccc7e8e1f99a477d
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -B -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R208/F03.py
+PASS F03 spinor equation, full turn, transition and null examples, Ramsey and histories
++ .venv/bin/python -B experiments/R208/F04.py
+PASS F04 fixed p, matched speed, curvature, zero slope, lattice domain and share
