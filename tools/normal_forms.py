@@ -11,7 +11,7 @@ SNAPSHOTS = {
     ROOT: ("sqrt(U**2+(p*c)**2)", "positive branch"),
     NORMAL_ROOT: ("f(z)=sqrt(1+z**2)", "all real z"),
     COMPETING: ("U*(1+log(cosh(z)))", "a=1"),
-    SHARE: ("f=1+(sqrt(1+(1-b)² z²)-1)/(1-b)", "conditional norm; b in [0,1)"),
+    SHARE: ("f=1+(sqrt(1+(1-b)² z²)-1)/(1-b)", "Conditional observed-rate norm, b in [0,1), f(0)=1, f′(0)=0, f″>0."),
 }
 z, p = sp.symbols("z p", real=True)
 U, c = sp.symbols("U c", positive=True)
