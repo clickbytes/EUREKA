@@ -1,8 +1,10 @@
 # Research findings
 
-[Download v0.5.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.5.0) · [STO findings report](sto-v0.5.0/findings.pdf) · [Release guide](sto-v0.5.0/README.md)
+[Download v0.6.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.6.0) · [STO findings report](sto-v0.6.0/findings.pdf) · [Release guide](sto-v0.6.0/README.md)
 
 [Findings review index](REVIEW.md)
+
+[Session 23 · Sharing patterns and finite-window clocks](session-23.md) · [P105](../papers/P105/paper.pdf) · [S4 note](../docs/STO-S4-TRANSFER.md) · [R216 plan](../experiments/R216/PLAN.md)
 
 [Session 22 · Overlapping windows](session-22.md) · [P103](../papers/P103/paper.pdf) · [P104](../papers/P104/paper.pdf) · [Exact share test](../experiments/R213/share.py)
 

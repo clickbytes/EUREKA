@@ -1,6 +1,6 @@
-# What EUREKA can offer STO after chapter 33
+# What EUREKA can offer STO after chapter 34
 
-2026-12-24 · Editorial comparison for the author. EUREKA [v0.5.0](https://github.com/clickbytes/EUREKA/tree/16ad37cd3901e1c6efec8110d65e04d5dcbcd121). STO public main and the EUREKA gitlink both resolved to 27f8d868ed16cc121bd908dd641cb5859611d6a4. This note proposes a reading guide and a review path. It changes no upstream proposition or evidence status.
+2026-12-24 · Editorial comparison for the author. EUREKA [R215 review](../experiments/R215/RUN-001.md) at 8e1e664. STO public main and the EUREKA gitlink both resolved to 27f8d868ed16cc121bd908dd641cb5859611d6a4. This note proposes a reading guide and a review path. It changes no upstream proposition or evidence status.
 
 ## First choice · A measurement note next to S4
 
@@ -35,7 +35,7 @@ With a known nonproportional row pair, unit cross ratio means equality of the tw
 |---|---|---|
 | [R198/F02–F05](../experiments/R198/RUN-001.md) | Explain when a measured table can still fit rank one within specified log errors. | E-155 awaits scoped review. The one-rectangle threshold cannot replace the full table test. |
 | [P103](../papers/P103/README.md) and [P104](../papers/P104/README.md) | Worked inverse problems for repeated observations. Cite [E-168 and E-169](../FINDINGS/EVIDENCE.md#session-22--overlapping-records). | The particular three response rows, positive disjoint pieces and incidence pattern are additional inputs. The recovered share concerns integrated action. The quadratic tolerance needs a nominal common line. |
-| [R214](STO-R214-30-MIN.md) | Ask whether observations discriminate between two event patterns. | Planned only. First decide which masks can occur in an actual recording. |
+| [P105](../papers/P105/README.md) | Show why the union can rule out pair-only sharing with free gains. | Both schedules need at least one interruption. The model requires positive exclusive pieces and a fixed calibration line. |
 
 STO already discusses calibration in [MG10](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/material-time/clock-volume-tomography-readout.md) and [MG2-08](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/material-time/mg-next/MG2-08/READOUT.md). MG10 studies the Jacobian of a specified tomography design. S4 concerns a rate matrix. Comparing their numerical ranks directly would mix different observables and parameter spaces. This review covers the cited scope and makes no priority claim.
 

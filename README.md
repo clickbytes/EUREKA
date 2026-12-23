@@ -1,15 +1,17 @@
 # EUREKA
 
-[Download v0.5.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.5.0) · [STO findings report](FINDINGS/sto-v0.5.0/findings.pdf) · [Chapters 32–33 guide](FINDINGS/sto-v0.5.0/README.md)
+[Download v0.6.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.6.0) · [STO findings report](FINDINGS/sto-v0.6.0/findings.pdf) · [Chapter 34 guide](FINDINGS/sto-v0.6.0/README.md)
 
 [STO formula atlas · Offline HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
 Open **Coverage** for the [subject inventory and five research directions](docs/STO-COVERAGE.md). The panel tracks registry links, derivation steps and scoped reviews.
-The atlas groups 33 chapters and 165 derivation steps into six subject areas. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K. Select **LaTeX** to copy the source of the typeset equations. Rendering works offline in browsers with native MathML.
+The atlas groups 34 chapters and 170 derivation steps into six subject areas. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K. Select **LaTeX** to copy the source of the typeset equations. Rendering works offline in browsers with native MathML.
 
-[Next 30 minutes · R214](docs/STO-R214-30-MIN.md) · [Candidate STO measurement note](docs/STO-S4-TRANSFER.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
+[Next 30 minutes · R216](docs/STO-R216-30-MIN.md) · [Candidate STO measurement note](docs/STO-S4-TRANSFER.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
 
 [Findings review index](FINDINGS/REVIEW.md)
+
+[Session 23 · Sharing patterns and finite-window clocks](FINDINGS/session-23.md) · [P105](papers/P105/paper.pdf) · [S4 note](docs/STO-S4-TRANSFER.md) · [R216 plan](experiments/R216/PLAN.md)
 
 [Session 22 · Overlapping windows](FINDINGS/session-22.md) · [P103](papers/P103/paper.pdf) · [P104](papers/P104/paper.pdf) · [R214 plan](experiments/R214/PLAN.md)
 

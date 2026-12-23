@@ -1,0 +1,28 @@
+Wed Dec 23 23:37:26 UTC 2026
+257945410e4d124f0c7afb0893cf826d5ed983c2
+3464991c1eaf7e5861c87aef9871755f1007ca4af37f0a732ee77eb69cdb1dab  atlas/sto.html
+v22.23.3
+KaTeX 0.16.22
+Chromium 155.0.8059.79 built on Debian GNU/Linux 13 (trixie)
+Mozilla Firefox 153.5.0esr
+PASS 256 blocks, 611 display lines, 81 inline expressions
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "atlas-source.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `/tmp/r214/atlas-source.pdf` (120.458984375 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+ui-log
+### Result
+{"steps":170,"widths":[320,390,768,1280],"symbolHits":1389}
+screens
+### Result
+692
+print-final
+### Result
+[{"width":320,"wide":[],"broken":0,"scroll":320},{"width":390,"wide":[],"broken":0,"scroll":390},{"width":768,"wide":[],"broken":0,"scroll":768},{"width":1280,"wide":[],"broken":0,"scroll":1280}]
+nav-final
+### Result
+[[171,390,390],[171,1280,1280]]
+Pages:           202
+Firefox headless screenshots, all details expanded. Manually read overlay at 320, 390, 768 and 1280 px. 692 MathML expressions, 256 display blocks, zero broken or overflowing equations.

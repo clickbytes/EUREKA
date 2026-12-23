@@ -1,0 +1,95 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{STO ATLAS / 0.6.0}
+\input{../../papers/style.tex}
+\begin{document}
+\banner{FINDINGS / 24 DEC 2026}
+\titleline{Which observations shared the same events?}
+Three instruments can report the same local ratio while the union of their recording windows gives a very different answer. Whether that difference is possible depends on how often the same events were counted.
+
+\heading{A test with four readings}
+Take three gated observations and one reading of their union, which counts every event once. In each column two positive channels report accumulated cycles $A,B$. A third channel must satisfy the same calibrated relation $C=\alpha A+\beta B$ throughout, with $\alpha,\beta>0$. An unknown positive gain multiplies each whole column after integration. The measured ratios survive this gain.
+\[
+x_i=B_i/A_i,\qquad u=B_U/A_U,\qquad i=1,2,3.
+\]
+Every window has its own exclusive events. Consider two possible patterns of sharing. In the first, each pair has a separate overlap and no event belongs to all three. In the second, the only overlap belongs to all three. Every allowed piece has positive counts in both channels.
+
+\heading{Three equal ratios and one surprise}
+Set $x_1=x_2=x_3=1$. The exact possibilities for $u$ are
+\[
+\begin{array}{lcc}
+\text{shared events}&\text{open range}&u=5/2\\ \hline
+\text{three separate pairs}&(1/2,2)&\text{excluded}\\
+\text{one common part}&(1/3,3)&\text{possible}.
+\end{array}
+\]
+To reproduce the second row, put $(A,B)=(1,1/8)$ in the common part and $(1/18,67/72)$ in each exclusive part. Each window then contains $(19/18,19/18)$ and the union contains $(7/6,35/12)$. Gains $18/19$ locally and $6/7$ on the union give exactly the displayed ratios. Set $C=A+B$ for this example.
+
+\heading{Why the recording design matters}
+The following successive slots list the active windows. Adjacent slots with the same window active form one continuous recording in that window.
+\[
+\text{pairs}\quad 1,\ 12,\ 2,\ 23,\ 3,\ 13
+\qquad\qquad
+\text{common}\quad 1,\ 123,\ 2,\ 3.
+\]
+Three uninterrupted intervals cannot realize either pattern. Pairwise intersection would force a common intersection. In the common pattern only the earliest start and latest finish can supply exclusive tails. One interruption suffices in each schedule above. The test compares these two gated designs only.
+
+\newpage\banner{CHAPTER 34 / R214}
+\titleline{Why the bounds are strict and sufficient}
+Let $M_k(x)$ sum the $k$ largest local ratios. Use $k=2$ for the three pairs and $k=3$ for the common overlap. Take reciprocals before sorting again. The exact test is
+\[
+\boxed{\displaystyle \frac{1}{M_k(1/x)}<u<M_k(x).}
+\]
+Every fit with pairs also fits the common design when column gains are free. The reverse can fail, as on page 1. This ordering need not hold when gains are known.
+
+\heading{Count the excess}
+Write $A_S,B_S$ for corrected cycles on the piece belonging to exactly the windows in $S$. Local sums count each shared piece $k$ times. The union counts it once. Subtracting $uA_U=B_U$ gives
+\[
+d_S=\sum_{i\in S}x_i-u,\qquad
+\sum_S d_S A_S=(k-1)\sum_{|S|=k} B_S>0.
+\]
+Some slope $d_S$ must be positive, giving the upper bound. Exchanging the two channels gives the lower bound. Equality would contradict positive shared counts.
+
+\heading{Build a record inside the bounds}
+Work in cycle units. For $u>\delta=\min_i x_i$, a singleton has negative slope and a shared piece has positive slope. Start with one unit of $A$ on every piece. To make the weighted slope sum equal to $\delta$, add $(\delta-\sum_S d_S)/d_T$ to a piece $T$ whose slope has the sign of the numerator. Skip the adjustment for zero numerator.
+
+Divide $\delta/(k-1)$ units of $B$ equally among the shared pieces. Each window receives $2\delta/3$ or $\delta/2$, strictly below its target $x_i A_i\geq\delta$. Assign the residual to its exclusive piece. The slope identity gives the correct union. If $u\leq\min x$, exchange the channels first. When all ratios equal $u$, simply put $(1,u)$ on every piece. Finally scale each column to its measured first count.
+
+\heading{How much uncertainty changes the verdict?}
+On the nominal calibration line, independent log errors of half-width $\epsilon$ in each count allow ratio factors $e^{\pm2\epsilon}$. The mixed row stays within bounds by positivity. In the example the union can move down while all local ratios move up. Pair compatibility requires
+\[
+(5/2)e^{-2\epsilon}<2e^{2\epsilon}
+\quad\Longleftrightarrow\quad
+\epsilon>\tfrac14\log(5/4).
+\]
+Contact still fails. Off the nominal line use the projected intervals in P105.
+
+\newpage\banner{MEASUREMENT NOTE / R215}
+\titleline{What a clock count can tell us about a rate}
+A rate law and a table of accumulated cycles answer different questions. This proposed companion to STO S4 describes the extra assumptions needed to interpret the table. The source theory remains unchanged.
+
+\heading{From energy to cycles}
+On matched proper-time events in window $W_j$, let $\Lambda,v$ be positive energies in joules. Here $v$ denotes an energy. Write
+\[
+L_j=\int_{W_j}\Lambda\,d\tau,\qquad V_j=\int_{W_j}v\,d\tau,
+\qquad s_j=V_j/L_j.
+\]
+The actions have units J s. Assume fixed nonnegative, nonzero response rows $(a_i,b_i)$, stable factors $\rho_i>0$ in Hz/J and a dimensionless gain $g_j>0$ after integration. Then $N_{ij}=\rho_i g_j(a_iL_j+b_iV_j)$ counts cycles. The linear response is an additional physical premise.
+
+\heading{Two distinct histories with identical counts}
+Hold $\Lambda$ constant and take windows of equal length. Keep $v/\Lambda=1$ throughout the first. In the second, spend equal times at $1/2$ and $3/2$. Both means are one. With equal column gains the counts agree for every response row. The second history nevertheless varies. Doubling both energies in just its second half preserves each local ratio and changes its weighted mean to $7/6$.
+
+\heading{A control against false signals}
+Multiplying one cell of a two-by-two all-ones count table by two can create a nonzero determinant with identical input histories. The cancellation below requires separable gains and matched sampling. Proportional response rows also remove sensitivity to changes in the means.
+
+\heading{Evidence and scope}
+EUREKA P105 and E-170 give the incidence proof and the independent audit of 4,400 rational systems. R215 and E-171 review R197 (E-154) against STO revision \texttt{27f8d86}. Both results are conditional. The controls supply no experimental validation of the clock response.
+
+\heading{What survives the gain cancellation}
+For nonproportional rows the cross ratio equals one exactly when $s_j=s_\ell$. This equality concerns weighted window means and leaves the history within either window undetermined.
+\[
+\boxed{\displaystyle
+\frac{N_{ij}N_{k\ell}}{N_{i\ell}N_{kj}}-1
+=\frac{(a_i b_k-a_k b_i)(s_\ell-s_j)}
+{(a_i+b_i s_\ell)(a_k+b_k s_j)}.}
+\]
+\end{document}

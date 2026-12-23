@@ -1,18 +1,18 @@
 # Working on the STO formula atlas
 
-[Next 30 minutes](STO-R214-30-MIN.md) · [R214 protocol](../experiments/R214/PLAN.md) · [Session 22 · R212 and R213](../FINDINGS/session-22.md) · [Earlier work graph](STO-45-MIN.md)
+[Next 30 minutes](STO-R216-30-MIN.md) · [R216 protocol](../experiments/R216/PLAN.md) · [Session 23 · R214 and R215](../FINDINGS/session-23.md) · [Earlier work graph](STO-45-MIN.md)
 
 Open the [atlas file](../atlas/sto.html) locally. On GitHub, [download the raw HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) and open it in a browser. Use Search or Ctrl/⌘ K for a symbol, a phrase or a formula ID such as R171/F05. Single letters such as v and V are case-sensitive. Press Enter for the first match and Escape to close.
 
-Use the last entry in [HANDOFF](../HANDOFF.md) for the current question and the [chapter index](STO-FORMULA-TREE.md#chapter-index) for completed work. Chapters 01–33 are complete. In part VI, try R212/F05 and R213/F03. Compare the shared action interval with and without a reading of the intersection, then inspect the excluded contact at the exact tolerance. The [R214 plan](../experiments/R214/PLAN.md) asks whether counts can distinguish pairwise overlaps from one common part. See the [release guide](../FINDINGS/sto-v0.5.0/README.md).
+Use the last entry in [HANDOFF](../HANDOFF.md) for the current question and the [chapter index](STO-FORMULA-TREE.md#chapter-index) for completed work. Chapters 01–34 are complete. In part VI, try R212/F05 and R213/F03. Compare the shared action interval with and without a reading of the intersection, then inspect the excluded contact at the exact tolerance. The [R216 plan](../experiments/R216/PLAN.md) asks how much relative calibration is needed to distinguish the two designs in R214/F03. See the [release guide](../FINDINGS/sto-v0.6.0/README.md).
 
 ## Start a session
 
 Use one of these requests in the EUREKA workspace.
 
-- **One step** — “Work through R214/F01 only. Write the six disjoint action pairs for the pair arm before eliminating any gains. Save the derivation for the next session.”
-- **Full chapter** — “Execute R214 under its frozen plan. Derive and challenge F01–F05, publish the reviewed chapter in atlas/sto.html and merge the verified PR.”
-- **Resume** — “Resume R214 from HANDOFF.md. Show the last verified equation and continue with the first unfinished target.”
+- **One step** — “Work through R216/F01 only. Write both share vectors with a single set of reciprocal gains. Save the derivation for the next session.”
+- **Full chapter** — “Execute R216 under its frozen plan. Derive and challenge F01–F05, publish the reviewed chapter in atlas/sto.html and merge the verified PR.”
+- **Resume** — “Resume R216 from HANDOFF.md. Show the last verified equation and continue with the first unfinished target.”
 
 For a new chapter, replace the ID and start by freezing a [plan](../templates/PLAN.md) for one unresolved question from the previous chapter. Preserve the [tree](STO-FORMULA-TREE.md) and check the [ranked queue](NEXT-FIVE.md) for duplicate work.
 
@@ -44,10 +44,10 @@ flowchart TD
 
 Keep the derivations readable offline in [atlas/sto.html](../atlas/sto.html). Preserve old anchors. Give new nodes stable IDs such as R171-F01. Include the graph, inputs, derivations, controls, limitations, sources and one next question. Link the run record and findings in both directions. Check navigation at phone and desktop widths.
 
-After adjudication update the evidence ledger, findings index and relevant priority rationale. Commit priorities before regenerating the board. For R214 create the exact check during execution and run from the repository root with the configured environment.
+After adjudication update the evidence ledger, findings index and relevant priority rationale. Commit priorities before regenerating the board. For R216 create the exact check during execution and run from the repository root with the configured environment.
 
 ~~~sh
-.venv/bin/python experiments/R214/check.py
+.venv/bin/python experiments/R216/check.py
 .venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
 .venv/bin/python experiments/B02/check.py
 .venv/bin/python tools/check.py --analytical --pins
