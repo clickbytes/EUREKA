@@ -109,7 +109,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>23 chapters · 115 derivation steps · Conditional models and counterexamples</p>
+<p>24 chapters · 120 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#X"><small>01–05</small>Clocks &amp; ratios</a>
 <a href="#R175-F01"><small>06–10</small>Motion &amp; duration</a>
@@ -294,6 +294,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R192-F03">03 · Four waits</a>
 <a class="step" href="#R192-F04">04 · Mirror pair</a>
 <a class="step" href="#R192-F05">05 · Redundant response</a>
+</details>
+<details><summary>24 · Count uncertainty</summary>
+<a class="step" href="#R193-F01">01 · Common gain</a>
+<a class="step" href="#R193-F02">02 · Intersection</a>
+<a class="step" href="#R193-F03">03 · Least tolerance</a>
+<a class="step" href="#R193-F04">04 · Endpoint information</a>
+<a class="step" href="#R193-F05">05 · False agreement</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1502,6 +1509,44 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <div class="note"><b>What changes in a finite measurement?</b><br>Three ratios built from the same reference must share one possible B reading. Independent error bars can hide a contradiction.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R192">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-149</a></p>
 </section>
+<section id="R193-F01">
+<b>Chapter 24 &nbsp; / &nbsp; R193 · F01 · Common gain</b>
+<h2>What does a constant history predict for noisy readings?</h2>
+<div class="path">Builds on <a href="#R190-F05">R190/F05</a><a href="#R192-F05">R192/F05</a><a href="#R173-F01">R173/F01</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R193/RUN-001.md">Evidence E-150</a></div>
+<p>Let each transition respond as x<sup>kⱼ</sup> on the same proper interval T. Divide its positive unwrapped count by its reference frequency and then by one second. Take a natural logarithm. A shared unknown positive gain g shifts every log reading equally.</p>
+<div class="eq">x = z &nbsp; · &nbsp; t = ln z &nbsp; · &nbsp; h = ln(gT / 1 s)<br>predicted log reading = h + kⱼt</div>
+<p>Restrict t to a closed log band [α,β]. Intersect it with each known endpoint in log units. Different endpoints already exclude a constant. These are deterministic error bounds, with no assumed noise distribution.</p>
+</section>
+<section id="R193-F02">
+<b>R193 · F02 · Intersection</b>
+<h2>Can all channels share one duration?</h2>
+<p>Give the true log readings closed intervals [lⱼ,uⱼ]. At fixed t, the largest lower bound on h must lie below or equal to the smallest upper bound.</p>
+<div class="eq">maxⱼ(lⱼ − kⱼt) ≤ minⱼ(uⱼ − kⱼt)</div>
+<p>Compare every lower bound with every upper bound. For each pair with d = kⱼ − kᵢ &gt; 0 intersect the band with the interval below. Equal powers require overlapping readings.</p>
+<div class="eq">(lⱼ − uᵢ)/d ≤ t ≤ (uⱼ − lᵢ)/d</div>
+<p>Any surviving t gives a common h in the first interval. Comparing separately rounded ratios can lose this shared witness.</p>
+</section>
+<section id="R193-F03">
+<b>R193 · F03 · Least tolerance</b>
+<h2>How far must the readings move?</h2>
+<p>For symmetric log errors ±ε around yⱼ, twice the least tolerance at fixed t is the range of yⱼ − kⱼt. If t is unknown, collect every positive power difference d with n = yⱼ − yᵢ. Write δ = 2ε. Each pair allows [(n − δ)/d,(n + δ)/d].</p>
+<div class="eq">δ<sub>min</sub> = max { 0, |yⱼ − yᵢ| for ties,<br>n − dβ, dα − n, |nd′ − n′d|/(d + d′) }</div>
+<p>Take all applicable pairs and pairs of pairs. These terms enforce overlap with the band and each other. For finitely many intervals on a line, pairwise overlap ensures one common point. Equality is feasible.</p>
+</section>
+<section id="R193-F04">
+<b>R193 · F04 · Endpoint information</b>
+<h2>What is the price of forgetting the endpoints?</h2>
+<p>Take powers 0 through 3, readings (1, 1, 9/8, 11/8) seconds and band [1/2,3/2]. Write H = ln(11/8) and J = ln(9/8). With unit endpoints t = 0, so ε must reach H/2.</p>
+<div class="eq">unknown endpoints &nbsp; → &nbsp; t = H/3<br>residuals before offset = (0, −H/3, J − 2H/3, 0)<br>h = −H/6 &nbsp; · &nbsp; ε<sub>min</sub> = H/6</div>
+<p>Indeed H/3 &lt; J &lt; 2H/3. Differences (d,n) = (1,0) and (2,H) require δ ≥ H/3, so this choice is optimal. The threshold falls by a factor of three.</p>
+</section>
+<section id="R193-F05">
+<b>R193 · F05 · False agreement</b>
+<h2>Can two allowed ratios demand different clocks?</h2>
+<p>With unit endpoints a constant requires A = B = C. Let A = 1 s, B range from 1 to 9/8 s and C = 9/8 s. Both A/B and C/B separately allow unity, but the first needs B = 1 s and the second B = 9/8 s.</p>
+<p class="note">With an unrestricted gain for each channel any positive readings can fit an allowed constant. Even with common gain, rejecting a constant leaves open the possibility of a wrong response law.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R193">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-150</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -1531,6 +1576,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R190">Chapter 21 · Thermal clocks · R190</a> · <code>.venv/bin/python experiments/R190/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R191">Chapter 22 · Temperature span · R191</a> · <code>.venv/bin/python experiments/R191/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R192">Chapter 23 · Cubic response · R192</a> · <code>.venv/bin/python experiments/R192/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R193">Chapter 24 · Count uncertainty · R193</a> · <code>.venv/bin/python experiments/R193/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
