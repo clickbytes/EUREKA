@@ -94,7 +94,7 @@ git submodule update --init -- related/mass-confusion
 python tools/check.py --pins
 ~~~
 
-On Windows use PowerShell activation via `.\.venv\Scripts\Activate.ps1`. R76 reads the pinned mass-confusion scale table. The other gitlink checks read Git metadata. R105 and R110 use NumPy. See the [fourth session audit](FINDINGS/session-04.md) for the latest integrated run. See the [third session record](FINDINGS/session-03.md) for individual runs and the tested environment. To regenerate the trip plot install Matplotlib 3.11.2 under Python 3.12 and run `python experiments/R61/plot.py`. Run `python experiments/R64/check.py` for negative registry controls. To rebuild all papers and final sheets run `sh tools/render.sh` with Tectonic and Poppler on PATH. The first TeX run may fetch packages.
+On Windows use PowerShell activation via `.\.venv\Scripts\Activate.ps1`. R76 reads the pinned mass-confusion scale table. The other gitlink checks read Git metadata. R105 and R110 use NumPy. See the [fourth session audit](FINDINGS/session-04.md) for the legacy integrated run and the [P100 replay](papers/P100/verification.txt) for the analytical checks. See the [third session record](FINDINGS/session-03.md) for individual runs and the tested environment. To regenerate the trip plot install Matplotlib 3.11.2 under Python 3.12 and run `python experiments/R61/plot.py`. Run `python experiments/R64/check.py` for negative registry controls. To rebuild all papers and final sheets run `sh tools/render.sh` with Tectonic and Poppler on PATH. The first TeX run may fetch packages.
 
 ## How a result travels
 

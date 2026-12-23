@@ -6,7 +6,7 @@ Original design, 2026-12-23. The [chapter index](#chapter-index) tracks executio
 
 **First question.** If the ratio of two masses changes, what would we need to predict a change in the ratio of two clock frequencies?
 
-[STO theory, S2, S3, E6 and O6](../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md) and [upstream plan](../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/plan.md) at 27f8d868ed16cc121bd908dd641cb5859611d6a4 supply candidates for reconstruction. The separate objectivity lab supplies no premises here. EUREKA baseline 5da082d203f21982810a5dfd20c126dfd6e72bc3.
+[STO theory, S2, S3, E6 and O6](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md) and [upstream plan](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/plan.md) at 27f8d868ed16cc121bd908dd641cb5859611d6a4 supply candidates for reconstruction. The separate objectivity lab supplies no premises here. EUREKA baseline 5da082d203f21982810a5dfd20c126dfd6e72bc3.
 
 ## Dependency tree
 
