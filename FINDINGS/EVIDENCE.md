@@ -186,3 +186,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-143 · [R186](../experiments/R186/RUN-001.md). Sharp photon energy interval for an aligned angular cap with recoil.
 - E-144 · [R187](../experiments/R187/RUN-001.md). Sharp oblique photon bounds from projection onto a truncated ball.
 - E-145 · [R188](../experiments/R188/RUN-001.md). Rest-energy deficit equals combined recoil kinetic energy in the initial common rest frame.
+- E-146 · [R189](../experiments/R189/RUN-001.md). A balanced expanding wall can cool while gaining rest energy. A different wall law reverses the sign.

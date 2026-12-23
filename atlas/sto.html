@@ -61,7 +61,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a><a href="#R185-F01">16 · Thermal contact</a><a href="#R186-F01">17 · Photon transfer</a><a href="#R187-F01">18 · Tilted cap</a><a href="#R188-F01">19 · Donor and receiver</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a><a href="#R185-F01">16 · Thermal contact</a><a href="#R186-F01">17 · Photon transfer</a><a href="#R187-F01">18 · Tilted cap</a><a href="#R188-F01">19 · Donor and receiver</a><a href="#R189-F01">20 · Thermal endpoints</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -211,6 +211,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R188-F03">03 · Efficiency</a>
 <a class="step" href="#R188-F04">04 · Inverse</a>
 <a class="step" href="#R188-F05">05 · Recoil loss</a>
+</details>
+<details><summary>20 · Thermal endpoints</summary>
+<a class="step" href="#R189-F01">01 · Balance</a>
+<a class="step" href="#R189-F02">02 · Energy fractions</a>
+<a class="step" href="#R189-F03">03 · Heat capacity</a>
+<a class="step" href="#R189-F04">04 · Donor range</a>
+<a class="step" href="#R189-F05">05 · Control laws</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1114,6 +1121,48 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>As in the <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/moving-calorimeter.md#L5-L21">STO calorimeter comparison</a>, boosting a fixed transfer preserves D and Q but changes the packet energy and directions. Reimposing the same numerical angular cut in another laboratory may select different events. These bounds specify momenta and leave photon routing open.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R188/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-145</a></p>
 </section>
+<section id="R189-F01">
+<b>Chapter 20 &nbsp; / &nbsp; R189 · F01 · Equilibrated endpoints</b>
+<h2>Must a gain in rest energy raise the temperature?</h2>
+<p>Compare two stationary spherical cavities in their respective rest frames. The same wall has energy W = W₀(A/A₀)<sup>α</sup> with fixed material parameters, 0 &lt; α ≤ 1 and no wall entropy. Write A = 4πR² and V = 4πR³/3. Radiation has energy U = κVθ⁴ and pressure p = U/(3V), where κ is positive in J/(m³ K⁴) and θ is in kelvin. The entire receiver has rest energy E = U + W in joules.</p>
+<div class="eq">σ = W′(A) = αW/A ≤ W/A<br>pR = 2σ &nbsp; ⇒ &nbsp; U = 2αW &nbsp; · &nbsp; E = (1 + 2α)W</div>
+<p>Tension σ has units N/m. Balance follows from <a href="#R184-F01">radial virtual work</a>. At each endpoint the isolated radial stiffness (1 + 2α)U/R² is positive. Along the family of equilibria U scales as R<sup>2α</sup>. Dividing by volume and taking the fourth root gives the temperature. The radiation entropy S = 4U/(3θ) in J/K then follows.</p>
+<div class="eq">θ ∝ R<sup>(2α − 3)/4</sup> &nbsp; · &nbsp; S ∝ R<sup>3(2α + 1)/4</sup></div>
+</section>
+<section id="R189-F02">
+<b>R189 · F02 &nbsp; / &nbsp; Finite changes</b>
+<h2>How does the incoming energy divide?</h2>
+<p>Let Q &gt; 0 denote the invariant gain of the receiver. Assume all retained energy ends up in the two specified terms and the receiver reaches another balanced sphere. Put z = E₁/E₀ = 1 + Q/E₀. Since U/E and W/E are fixed,</p>
+<div class="eq">ΔU = [2α/(1 + 2α)]Q &nbsp; · &nbsp; ΔW = Q/(1 + 2α)<br>R₁/R₀ = z<sup>1/(2α)</sup></div>
+<p>Volume grows by a factor z<sup>3/(2α)</sup>. Divide the radiation energy ratio z by this factor for the energy density ratio, then use S₁/S₀ = zθ₀/θ₁.</p>
+<div class="eq">θ₁/θ₀ = z<sup>(2α − 3)/(8α)</sup> &lt; 1<br>S₁/S₀ = z<sup>3(2α + 1)/(8α)</sup> &gt; 1</div>
+<p>Radiation gains energy but its density falls. At fixed volume the same positive ΔU would instead give θ₁/θ₀ = z<sup>1/4</sup>. Assigning all of Q to the radiation would omit the change in wall energy in this expanding model.</p>
+</section>
+<section id="R189-F03">
+<b>R189 · F03 &nbsp; / &nbsp; Two heat capacities</b>
+<h2>Why can the equilibrium heat capacity be negative?</h2>
+<p>Along balanced states dU = θ dS − p dV and dW = σ dA = p dV. Thus dE = θ dS. Differentiating the powers in F02 gives the same identity since θS = 4U/3. The derivative along the family and the radiation derivative at fixed volume both have units J/K.</p>
+<div class="eq">C<sub>eq</sub> = dE/dθ = 8αE/[(2α − 3)θ] &lt; 0<br>C<sub>r</sub> = (∂U/∂θ)<sub>V</sub> = 4U/θ &gt; 0<br>−C<sub>eq</sub>/C<sub>r</sub> = (1 + 2α)/(3 − 2α)</div>
+<p>This last ratio equals the <a href="#R185-F04">finite-bath threshold</a>. In that separate preparation, radial stiffness is positive for bath capacity below |C<sub>eq</sub>| and negative above it. At equality the quadratic test is silent. The <a href="#R185-F05">photon-bath fold</a> uses an additional reservoir law. No bath is required for the endpoint comparison here.</p>
+</section>
+<section id="R189-F04">
+<b>R189 · F04 &nbsp; / &nbsp; Recoil before equilibration</b>
+<h2>Which temperatures can a donor reach?</h2>
+<p>In <a href="#R188-F03">chapter 19</a> replace the initial receiver rest energy U by E₀. Here denote the donor rest energy by V<sub>d</sub> and the laboratory packet energy by w to avoid confusion with volume and wall energy. Both objects start at rest. For donor loss 0 &lt; D &lt; V<sub>d</sub>, put J = D(2V<sub>d</sub> − D) in J². Let r be the photon mean length.</p>
+<div class="eq">w = J/[V<sub>d</sub> + √((V<sub>d</sub> − D)² + r²J)]<br>E₁ = √[E₀² + 2(E₀ + V<sub>d</sub>)w − J]</div>
+<p>For a directional cap of cosine μ, z ranges from its value at r = 1 to its value at r = max(0,μ). The temperature bounds reverse this order. The kinematics alone determines E₁. Converting it to θ₁ assumes the stated equilibration.</p>
+<div class="note"><b>Exact endpoints</b><br>Take α = 1, V<sub>d</sub> = 5 J, E₀ = 4 J and D = 1 J. A single ray gives w = 9/10 J and z = √(29/20). A balanced pair, allowed for μ ≤ 0, gives w = 1 J and z = 5/4. In either case the radius, temperature and entropy factors are √z, z<sup>−1/8</sup> and z<sup>9/8</sup>. The balanced transfer increases radiation energy by 2/3 J and wall energy by 1/3 J.</div>
+<p>The packet enters the receiver from outside. Counting donor and receiver together makes the exchange internal and leaves the pair’s invariant mass unchanged.</p>
+</section>
+<section id="R189-F05">
+<b>R189 · F05 &nbsp; / &nbsp; Changing the constraint</b>
+<h2>Which conclusions depend on the preparation?</h2>
+<p>Hold the radius fixed with an ideal external support that does no work. Keep the same area-only wall law. Now ΔW = 0, so depositing Q in radiation gives θ₁/θ₀ = (1 + Q/U₀)<sup>1/4</sup> &gt; 1. The support supplies the force missing from free equilibrium.</p>
+<p>At α = 1 the wall saturates its energy bound and expansion still cools the radiation. As α approaches zero from above at fixed z &gt; 1, the radius ratio diverges and the temperature ratio tends to zero. At α = 0 tension vanishes, so no finite sphere balances positive radiation pressure.</p>
+<p>Even a freely expanding sphere can heat with a different wall law. Take x = A/A<sub>ref</sub> in [1,√2) and W = J₀(2 + x²) for constant J₀ &gt; 0 in joules. Here Aσ = 2J₀x² &lt; W. Balance gives U = 4J₀x² and E = J₀(2 + 5x²). Since the volume scales as x<sup>3/2</sup>, temperature scales as x<sup>1/8</sup> and increases. The sign therefore depends on the specified material law.</p>
+<div class="note"><b>What a clock would need</b><br>A change of observer preserves the rest energy of a given state. The two equilibria here differ physically. Even if θ changes, both a constant frequency ratio and a ratio proportional to θ/θ₀ are compatible with these energy equations. A <a href="#C">transition law</a> and a sampling protocol are needed to predict a clock reading.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R189/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-146</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -1137,6 +1186,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R186">Chapter 17 · Photon transfer · R186</a> · <code>.venv/bin/python experiments/R186/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R187">Chapter 18 · Tilted cap · R187</a> · <code>.venv/bin/python experiments/R187/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R188">Chapter 19 · Donor and receiver · R188</a> · <code>.venv/bin/python experiments/R188/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R189">Chapter 20 · Thermal endpoints · R189</a> · <code>.venv/bin/python experiments/R189/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
