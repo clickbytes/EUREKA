@@ -22,7 +22,7 @@ Join R169 with the finite R168 budget using raw channels. Specify the photon sup
 
 Can three calibrated beats rule out the two-beat fold globally?
 
-Use the fixed-momentum Jacobian with ordered states. Specify transition gaps independently of total mass as in R170. Test finite intersections separately from local rank (R171), including unequal magnitudes on the two branches (R174).
+Use the fixed-momentum Jacobian with ordered states. Specify transition gaps independently of total mass as in R170. Test finite intersections separately from local rank (R171), including unequal magnitudes on the two branches (R174). R190 uses a third calibrated transition on one thermal path. Its curvature test does not transfer to fixed-momentum beats without deriving the common weighting and response laws.
 
 ### [P098/F07](../papers/P098/registry.json) · 0.846
 
