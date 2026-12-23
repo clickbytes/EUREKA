@@ -85,3 +85,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R183](../experiments/R183/RUN-001.md) · Spheroidal wall energy and compression. Next freeze radial thermodynamics. Adiabatic work → equilibrium → stiffness → saturation → zero stiffness. First integrated run interrupted, unchanged replay passed.
 
 [R184](../experiments/R184/RUN-001.md) · Radial equilibrium and zero stiffness. Next freeze thermal boundary conditions. Entropy → pressure response → stiffness → capacity threshold → marginal case.
+
+[R185](../experiments/R185/RUN-001.md) · Thermal contact and the marginal sphere. Next freeze photon transfer. Invariant gain → angular cap → recoil → inversion → boundary.

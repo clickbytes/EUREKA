@@ -839,3 +839,15 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 16 complete
+
+[R185 / E-142](experiments/R185/RUN-001.md), plan 16cb3f9, checked c5867d5. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 115 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze photon transfer. Invariant gain → angular cap → recoil → inversion → boundary.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R185/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```
