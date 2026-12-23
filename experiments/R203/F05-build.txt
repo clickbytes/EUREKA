@@ -1,0 +1,30 @@
++ git rev-parse HEAD
+8da3a8f11ecb33fb371ed896b91b5cc6e3fc6645
++ cd papers/P019
++ T=/home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic
++ /home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic --version
+Tectonic 0.17.0
++ pdftocairo -v
+pdftocairo version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ pdftoppm -v
+pdftoppm version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ /home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic --only-cached paper.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (136.0234375 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
++ pdfinfo paper.pdf
++ grep Pages
+Pages:           4
+++ pdfinfo paper.pdf
+++ awk '/^Pages:/ {print $2}'
++ test 4 = 4
++ pdftocairo -f 4 -l 4 -singlefile -png -r 180 paper.pdf final-equations
++ pdftocairo -f 4 -l 4 -svg paper.pdf final-equations.svg
++ pdftoppm -png -scale-to 860 paper.pdf ../../tmp/pdfs/R203/P019/rev

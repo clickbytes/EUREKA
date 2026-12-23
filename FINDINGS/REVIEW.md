@@ -14,12 +14,12 @@ Review states used by this audit.
 
 | Evidence | Review state | Research records | Review or issue |
 |---|---|---|---|
-| E-001 | NEEDS_REVIEW | [reproduction](../experiments/R00/reproduction/RUN-001.md) · [plan](../experiments/R00/reproduction/PLAN.md) · [check](../experiments/R00/reproduction/check.py) / [R01](../experiments/R01/RUN-001.md) · [plan](../experiments/R01/PLAN.md) · [check](../experiments/R01/check.py) | Pending mathematical review |
-| E-002 | NEEDS_REVIEW | [R60](../experiments/R60/RUN-001.md) · [plan](../experiments/R60/PLAN.md) · [check](../experiments/R60/check.py) | Pending mathematical review |
-| E-003 | NEEDS_REVIEW | [R61](../experiments/R61/RUN-001.md) · [plan](../experiments/R61/PLAN.md) · [check](../experiments/R61/check.py) / [extension](../experiments/R61/extension/RUN-001.md) · [plan](../experiments/R61/extension/PLAN.md) · [check](../experiments/R61/extension/check.py) | Pending mathematical review |
-| E-004 | NEEDS_REVIEW | [R62](../experiments/R62/RUN-001.md) · [plan](../experiments/R62/PLAN.md) · [check](../experiments/R62/check.py) / [R63](../experiments/R63/RUN-001.md) · [plan](../experiments/R63/PLAN.md) · [check](../experiments/R63/check.py) | Pending mathematical review |
+| E-001 | CONDITIONAL | [reproduction](../experiments/R00/reproduction/RUN-001.md) · [plan](../experiments/R00/reproduction/PLAN.md) · [check](../experiments/R00/reproduction/check.py) / [R01](../experiments/R01/RUN-001.md) · [plan](../experiments/R01/PLAN.md) · [check](../experiments/R01/check.py) | [R203/F01](../experiments/R203/F01.md) |
+| E-002 | CONDITIONAL | [R60](../experiments/R60/RUN-001.md) · [plan](../experiments/R60/PLAN.md) · [check](../experiments/R60/check.py) | [R203/F02](../experiments/R203/F02.md) |
+| E-003 | CONDITIONAL | [R61](../experiments/R61/RUN-001.md) · [plan](../experiments/R61/PLAN.md) · [check](../experiments/R61/check.py) / [extension](../experiments/R61/extension/RUN-001.md) · [plan](../experiments/R61/extension/PLAN.md) · [check](../experiments/R61/extension/check.py) | [R203/F03](../experiments/R203/F03.md) |
+| E-004 | CONDITIONAL | [R62](../experiments/R62/RUN-001.md) · [plan](../experiments/R62/PLAN.md) · [check](../experiments/R62/check.py) / [R63](../experiments/R63/RUN-001.md) · [plan](../experiments/R63/PLAN.md) · [check](../experiments/R63/check.py) | [R203/F04](../experiments/R203/F04.md) |
 | E-005 | NEEDS_REVIEW | [R64](../experiments/R64/RUN-001.md) · [plan](../experiments/R64/PLAN.md) · [check](../experiments/R64/check.py) | Pending mathematical review |
-| E-006 | NEEDS_REVIEW | [R66](../experiments/R66/RUN-001.md) · [plan](../experiments/R66/PLAN.md) · [check](../experiments/R66/check.py) | Pending mathematical review |
+| E-006 | CONDITIONAL | [R66](../experiments/R66/RUN-001.md) · [plan](../experiments/R66/PLAN.md) · [check](../experiments/R66/check.py) | [R203/F05](../experiments/R203/F05.md) |
 | E-007 | NEEDS_REVIEW | [R67](../experiments/R67/RUN-001.md) · [plan](../experiments/R67/PLAN.md) · [check](../experiments/R67/check.py) | Pending mathematical review |
 | E-008 | NEEDS_REVIEW | [R68](../experiments/R68/RUN-001.md) · [plan](../experiments/R68/PLAN.md) · [check](../experiments/R68/check.py) | Pending mathematical review |
 | E-009 | NEEDS_REVIEW | [R69](../experiments/R69/RUN-001.md) · [plan](../experiments/R69/PLAN.md) · [check](../experiments/R69/check.py) | Pending mathematical review |
@@ -172,3 +172,4 @@ Review states used by this audit.
 | E-156 | CONDITIONAL | [R199](../experiments/R199/RUN-001.md) · [plan](../experiments/R199/PLAN.md) · [check](../experiments/R199/check.py) | [R199 independent review](../experiments/R199/review.md) · [F03 supplement](../experiments/R199/direct-review.md) |
 | E-157 | CONDITIONAL | [R201](../experiments/R201/RUN-001.md) · [plan](../experiments/R201/PLAN.md) · [check](../experiments/R201/check.py) | [F01–F05](../experiments/R201/RUN-001.md) |
 | E-158 | CONDITIONAL | [R202](../experiments/R202/RUN-001.md) · [plan](../experiments/R202/PLAN.md) · [check](../experiments/R202/check.py) | [Review](../experiments/R202/RUN-001.md) |
+| E-159 | CONDITIONAL | [R203](../experiments/R203/RUN-001.md) · [plan](../experiments/R203/PLAN.md) · [check](../experiments/R203/check.py) | [Review](../experiments/R203/RUN-001.md) |

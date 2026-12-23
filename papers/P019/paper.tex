@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P019 / REV 1}
+\newcommand{\paperid}{P019 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -12,7 +12,9 @@ distance $D\ge0$, light speed $c$, and proper acceleration cap $a>0$.
 Signed proper acceleration may change discontinuously. Set
 $v=c\tanh\eta$, $w=\gamma v=c\sinh\eta$ and
 $h(w)=(1+w^2/c^2)^{-1/2}$, so $v(w)=wh(w)$.
-The metric signature is $(-,+)$. From the four-velocity
+Require $w$ absolutely continuous in lab time, with $|\alpha|\le a$
+almost everywhere. A derivative bound alone permits singular ramps
+(R203/F05). The metric signature is $(-,+)$. From the four-velocity
 $U=(c\cosh\eta,c\sinh\eta)$ and its proper-time derivative,
 $A\cdot A=c^2(d\eta/d\tau)^2$. Differentiating $w$ with respect
 to laboratory time gives
@@ -40,7 +42,8 @@ realizes every distance in $[0,D_{\max}]$.
 \heading{03 \quad Maximum proper time}
 For a threshold $W\in[0,K]$ let $w(t)=\min(W,e(t))$.
 Solve $D=A(W)+(T-2W/a)v(W)$, whose right side increases strictly
-up to $K$ except in the zero-cap case.
+up to $K$ except in the zero-cap case. Its derivative
+$(T-2W/a)h(W)^3$ is positive for $W<K$, even if it vanishes at $K$.
 In speed coordinates $\phi(v)=\sqrt{1-v^2/c^2}$ is strictly concave.
 For $\lambda=\phi'(v(W))$, the function $\phi(v)-\lambda v$
 is maximized pointwise over $[0,v(e(t))]$ at the proposed clipped speed.

@@ -1,9 +1,9 @@
 {
   "paper": "P019",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
-    "A01": "Forward flat inertial motion, ideal clock, rest endpoints, proper acceleration bound a>0 and nonnegative w with cap C",
+    "A01": "Forward rectilinear motion in a flat inertial lab, ideal clock, T>0, rest endpoints, absolutely continuous w=gamma v in lab time, signed proper acceleration of magnitude at most a>0 almost everywhere, 0<=w<=C with C infinite if uncapped",
     "A02": "Stationary rectangular strip with nonnegative pressure uniform across width and Lipschitz bound G, free endpoints"
   },
   "equations": [
