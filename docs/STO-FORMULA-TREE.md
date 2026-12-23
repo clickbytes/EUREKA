@@ -1,6 +1,6 @@
-# Special Theory of Objectivity · proposed derivation tree
+# Special Theory of Objectivity · derivation tree
 
-Planning draft, 2026-12-23. Local node names only. No protocol frozen, queue change, empirical claim or evidence entry. Start with A12 (shared premises), A10 (constants), A09 (mass) and A08 (rates). Keep the [ranked queue](NEXT-FIVE.md) available for later comparison.
+Original design, 2026-12-23. The [chapter index](#chapter-index) tracks execution. The original graph below records proposed dependencies. Start with A12 (shared premises), A10 (constants), A09 (mass) and A08 (rates). Keep the [ranked queue](NEXT-FIVE.md) available for later comparison.
 
 **First question.** If the ratio of two masses changes, what would we need to predict a change in the ratio of two clock frequencies?
 
@@ -56,7 +56,9 @@ Before execution, freeze one [plan](../templates/PLAN.md) separately. Derive M a
 
 Only open a measurement protocol once two alternatives predict distinguishable observables and the required independent calibrations are explicit. Use existing measurements under that separate protocol. No simulation or fitting in the derivation stage.
 
-## Atlas extensions · three and four clocks
+## Chapter index
+
+[R170](../experiments/R170/RUN-001.md) · Mass and clocks. X → (M,C) → B → N. Open the [standalone HTML](../atlas/sto.html) locally to follow the graph.
 
 [R171](../experiments/R171/RUN-001.md) follows N into two-parameter recovery. F01 → F02 → (F03 inverse, F04 rank loss) → F05 reciprocal pair. [R172](../experiments/R172/RUN-001.md) follows this pair into F01 additional law → (F02 bounded gain, F03 reference) → F04 two unanchored events → F05 gain drift. These branches assume hypothetical transition functions beyond STO's proportional-rate premise.
 
@@ -64,6 +66,6 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 
 [R174](../experiments/R174/RUN-001.md) replaces known magnitudes with independent intervals. F01 cross-pair → (F02 endpoint rule, F03 unequal pair) → F04 capped test → F05 open boundary. This closes the reciprocal example for the prescribed domains. Return to F and G for the physical clock premise.
 
-[R175](../experiments/R175/RUN-001.md) · Clock histories and differential fall. Next freeze the moving-probe graph. Action → momentum → acceleration → low-speed limit → disagreement witness.
+[R175](../experiments/R175/RUN-001.md) · Clock histories and differential fall. Moving-probe graph. Action → momentum → acceleration → low-speed limit → disagreement witness.
 
-[R176](../experiments/R176/RUN-001.md) · Moving probes and kinetic truncation. Next freeze E2. Timelike action → conformal metric → two-body condition → history restriction → phase.
+[R176](../experiments/R176/RUN-001.md) · Moving probes and kinetic truncation. Conformal comparison proposed. Timelike action → conformal metric → two-body condition → history restriction → phase.

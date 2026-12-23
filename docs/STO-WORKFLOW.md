@@ -1,7 +1,8 @@
 # Working on the STO formula atlas
 
-**Completed · [R171 · Multiple clocks and constants](../experiments/R171/PLAN.md)**
-Start at [chapter 01, node N](../atlas/sto.html#N). Can three transitions distinguish two changing parameters? The plan is frozen at ff6c51e. [Chapter 02 results](../experiments/R171/RUN-001.md) are available. [Chapter 03](../experiments/R172/RUN-001.md) covers a calibrated fourth transition. [Chapter 04](../experiments/R173/RUN-001.md) tests shared measurement errors. [Chapter 05](../experiments/R174/RUN-001.md) relaxes known magnitudes. [Chapter 06](../experiments/R175/RUN-001.md) compares clock histories and spatial gradients. The prompts below are examples for replay.
+Open the [atlas file](../atlas/sto.html) locally. On GitHub, [download the raw HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) and open it in a browser. Use Search or Ctrl/⌘ K for a symbol, a phrase or a formula ID such as R171/F05. Press Enter for the first match and Escape to close.
+
+Use the last entry in [HANDOFF](../HANDOFF.md) for the current question and the [chapter index](STO-FORMULA-TREE.md#chapter-index) for completed work. The R171 prompts below illustrate the workflow using a completed chapter.
 
 ## Start a session
 
