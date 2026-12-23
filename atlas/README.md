@@ -1065,6 +1065,22 @@ graph TD
     P099_F03 --> P099_F04
     P099_F02 --> P099_F05
     P099_F04 --> P099_F05
+    P100_A01 --> P100_F01
+    P100_A02 --> P100_F01
+    P100_F01 --> P100_F02
+    P100_A03 --> P100_F02
+    P100_A01 --> P100_F03
+    P100_A04 --> P100_F03
+    P100_A01 --> P100_F04
+    P100_A05 --> P100_F04
+    P100_A01 --> P100_F05
+    P100_A06 --> P100_F05
+    P100_A01 --> P100_F06
+    P100_A07 --> P100_F06
+    P100_A01 --> P100_F07
+    P100_A08 --> P100_F07
+    P100_A01 --> P100_F08
+    P100_A09 --> P100_F08
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2312,3 +2328,26 @@ graph TD
 | F03 | Smooth dwell exchange | COUNTEREXAMPLE | Nⱼ(3T/8) − Nⱼ(T/8) = T[νⱼ(ℓ) − νⱼ(u)]/4. | Three fixed smooth ramps of duration T/6. Argument is lower dwell time. Variation iff ℓ < u and kⱼ ≠ 0. | R190 |
 | F04 | Sharp calibrated range | CONDITIONAL | min(ℓ^a,u^a) ≤ X ≤ max(ℓ^a,u^a). | For a = 0 every profile gives X = 1. For a ≠ 0 every interior value occurs and an edge requires the corresponding constant profile. For monotone paths use the endpoint span. | R190 |
 | F05 | Constant profile test | CONDITIONAL | p = b/a. p(p−1)(Y − X^p) ≥ 0 with equality iff x is constant. | Three distinct power exponents and compatible ideal observations. Repeated exponents or arbitrary response laws lack this guarantee. | R190 |
+
+## [P100](../papers/P100/paper.pdf) · revision 1
+
+- **A01** Each window covers the same events for all compared species. Positive unwrapped counts divided by stable reference rates give durations in seconds. Use uniform proper time unless explicitly weighted.
+- **A02** One continuous positive temperature ratio x in [ℓ,u] with prescribed compatible endpoints, no slope cap and responses 1,x,x². X = n_A/n_B, Y = n_C/n_B.
+- **A03** An additional response x³ on the same path and Z = n_D/n_B.
+- **A04** Power responses x^k with one unknown combined duration and gain. True log durations in units of one second lie in a product of closed finite intervals. Intersect the log band with any known endpoints.
+- **A05** Instantaneous local responses f(x) and a positive continuous x. Bin error uses an additional slope cap D per proper second. Dense recovery uses exact cumulative responses 1 and x.
+- **A06** Fixed particle energy E in one lab. Positive mass ratio z = mc²/E in [a,b] within (0,1]. External switches and free displacement. Responses 1,z,z² with ratio definitions as in A02, now for mass.
+- **A07** Piecewise continuous dimensionless x in [a,b] and common λ in [ℓ,u], both strictly positive. Normalized rates λ, λx, λx².
+- **A08** Positive energy scales Λ,v and affine rates κᵢ(aᵢΛ+bᵢv), κᵢ in Hz/J. Nonnegative nonzero coefficient rows. Positive row and window factors.
+- **A09** Complete positive count array. Fixed relative response predicts free positive row and column factors. Independent admissible log intervals of half-width ε for each cell.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Temperature span | CONDITIONAL | μ=1/X, V=Y/X−μ². For V>0 a span [μ−L,μ+R] is attainable iff V<LR, subject to band and endpoint inclusion. | L,R>0. For V=0 only x=μ fits. Positive temperature span in kelvin equals θ₀(L+R). | R191 |
+| F02 | Third moment | CONDITIONAL | K=Z/X−μ³−3μV. V²/L−LV<K<RV−V²/R. | Here L=μ−ℓ, R=u−μ and 0<V<LR. Both bounds are strict by continuity. For V=0 require Z=μ². | R192 |
+| F03 | Common gain | CONDITIONAL | maxⱼ(lⱼ−kⱼt) ≤ minⱼ(uⱼ−kⱼt) for some allowed t=ln x. | Constant-state compatibility. At fixed t, the least symmetric log tolerance is half the range of yⱼ−kⱼt. | R193 |
+| F04 | Order and resolution | CONDITIONAL | For width Δ the error of the bin mean is at most DΔ/2. With exact dense cumulative readings x=dn_B/dn_A. | Positive widths. The bin bound is sharp across positive means. No finite set of windows determines all unrestricted continuous paths. | R194 |
+| F05 | Proper duration | CONDITIONAL | μ=1/X, V=Y/X−μ², u=μ+V/(μ−a), v=μ−V/(b−μ). au/(a+u−μ) ≤ τ_f/T ≤ vb/(v+b−μ). | a<μ<b and 0<V≤(μ−a)(b−μ). Zero variance gives τ_f/T=μ for any allowed μ. | R195 |
+| F06 | Common multiplier | CONDITIONAL | &#124;n_B/n_A−⟨x⟩&#124; ≤ (b−a)(√u−√ℓ)/(√u+√ℓ). | Uniform proper mean. Equality is possible with two levels. Constant multiplier or state gives zero shift. | R196 |
+| F07 | Integrated two-scale response | CONDITIONAL | Lⱼ=∫ⱼΛ dτ, sⱼ=∫ⱼv dτ/Lⱼ, Cᵢⱼ=ρᵢgⱼLⱼ(aᵢ+bᵢsⱼ). W=1 iff (aᵢbₖ−aₖbᵢ)(sₕ−sⱼ)=0. | W=CᵢⱼCₖₕ/(CᵢₕCₖⱼ). Every three-by-three minor vanishes. Reconstruction on overlapping windows may require additional consistency. | R197 |
+| F08 | Fixed relative response | CONDITIONAL | ε_min=max &#124;alternating log sum&#124;/(cycle length). On one rectangle this is &#124;ln W&#124;/4. | Simple alternating cycles of the log-count array. Use zero for a single row or column. Known calibrations can increase the threshold. | R198 |
