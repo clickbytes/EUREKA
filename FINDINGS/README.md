@@ -1,5 +1,7 @@
 # Research findings
 
+[R174 · Unknown magnitude](../atlas/sto.html#R174-F01) · [Verification](../experiments/R174/RUN-001.md)
+
 [R173 · Shared reference](../atlas/sto.html#R173-F01) · [Verification](../experiments/R173/RUN-001.md)
 
 [R172 · Fourth clock](../atlas/sto.html#R172-F01) · [Verification](../experiments/R172/RUN-001.md)
