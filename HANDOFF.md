@@ -1,4 +1,4 @@
-# Current checkpoint · 2026-12-23
+# Current checkpoint · 2026-12-24
 
 [Next 30 minutes · R214](docs/STO-R214-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
 
@@ -1195,3 +1195,24 @@ git diff 18bbf7c HEAD --check
 Release review on 12df600 discovered a browser-specific defect in the 320 CSS pixel layout. Firefox 153.5 ESR reported internal horizontal overflow of 4, 5 and 3 pixels in zero-based blocks 165, 187 and 192 (R190/F04, R194/F03, R195/F03). Chromium had passed. Keep the content and font size fixed. Adjust the conflicting earlier mobile padding, rerun the browser checks, verify the MathML identities and preserve the analytical results. No new research target.
 
 Follow-up 8cd808e applied a 6px inline padding override through 350px. No formula changed. [Final layout log](FINDINGS/sto-v0.5.0/atlas-checks.txt). Replayed `playwright-cli run-code "$(cat FINDINGS/sto-v0.5.0/browser.js)"` and `NODE_PATH=/tmp/r212/node_modules node tools/atlas_math.cjs`. For Firefox use `firefox --headless --no-remote --profile <temporary-profile> --window-size 320,190 --screenshot check.png file:///path/to/probe.html` at each width with the same layout measurements as browser.js appended to a disposable local copy. The initial post-merge check on 12df600 overlapped this CSS follow-up. Use the complete release verification on the final merge instead. R214/F01 remains next.
+
+## 2026-12-24 · R214 scheduling and STO source comparison
+
+Planning only at EUREKA 16ad37cd3901e1c6efec8110d65e04d5dcbcd121. [30-minute graph](docs/STO-R214-30-MIN.md) and [S4 transfer assessment](docs/STO-S4-TRANSFER.md). The published STO main and pinned tree agreed at 27f8d868ed16cc121bd908dd641cb5859611d6a4. The sibling worktree was on a different research branch at 81922aeb1a4fe403b5dc95cd1d76a871e7dfd3dd. The compared S4 and calibration files matched. STO was read-only. R197 has an independent hand review but E-154 still needs scoped adjudication. Prefer a conditional measurement note. No upstream change, new evidence, allocation of P105 or change to the R214 protocol.
+
+Replayed at the baseline with Python 3.12.16 and SymPy 1.14.0. All checks passed. Commands from the repository root:
+
+~~~sh
+git rev-parse HEAD
+git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
+git -C related/SPECIAL-THEORY-OF-OBJECTIVITY ls-remote --symref origin HEAD
+git -C ../SPECIAL-THEORY-OF-OBJECTIVITY diff --name-only 27f8d86 HEAD -- docs/theory.md proofs/scale.py docs/material-time/mg-next/MG2-08/READOUT.md docs/material-time/clock-volume-tomography-readout.md
+.venv/bin/python -VV
+.venv/bin/python -c 'import sympy;print(sympy.__version__)'
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+.venv/bin/python experiments/R197/check.py
+git diff --check
+~~~
+
+Next graph under d9307c3. Start with the incidence rows for the six pair-arm pieces. F01 and independent F03 run alongside the F05 interval check. Compare F02 and F03 before attempting F04. Resolve the first disagreement before publication. Throughput this planning session was zero new research targets.
