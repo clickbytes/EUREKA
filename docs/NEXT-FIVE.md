@@ -16,25 +16,25 @@ flowchart TD
 
 Can two transfers at different speeds distinguish the phase anchor when raw impulse and timing share an error?
 
-Join R169 with the finite R168 budget using raw channels. Specify the photon support and orientation (R186–187) and include donor recoil (R188). Separate common errors from independently bounded errors as in R172. Test joint raw feasibility before marginal envelopes as in R173. R193 and R198 show how separate marginal fits can miss a shared offset or calibration conflict. Rebuild the joint error set in the actual transfer units before using either test. R199 distinguishes closed count intervals from strictly positive common factors. Do not copy its mixture threshold into an impulse model without deriving the exposure and gain constraints.
+Join R169 with the finite R168 budget using raw channels. Specify the photon support and orientation (R186–187) and include donor recoil (R188). Separate common errors from independently bounded errors as in R172. Test joint raw feasibility before marginal envelopes as in R173. R193 and R198 show how separate marginal fits can miss a shared offset or calibration conflict. Rebuild the joint error set in the actual transfer units before using either test. R199 distinguishes closed count intervals from strictly positive common factors. Do not copy its mixture threshold into an impulse model without deriving the exposure and gain constraints. R202/F03 requires nonzero common matched speed and separate beat calibration, with divergent inverse sensitivity near rest and strict resource edge.
 
 ### [P071/F03](../papers/P071/registry.json) · 0.848
 
 Can three calibrated beats rule out the two-beat fold globally?
 
-Use the fixed-momentum Jacobian with ordered states. Specify transition gaps independently of total mass as in R170. Test finite intersections separately from local rank (R171), including unequal magnitudes on the two branches (R174). R190 uses a third calibrated transition on one thermal path. Its curvature test does not transfer to fixed-momentum beats without deriving the common weighting and response laws. R191–192 supply moment and asymmetry controls for prescribed powers. R196 shows why common instantaneous scaling alone cannot justify integrated cancellation. R197–198 require matched windows and a specified response law. In R199 even exact fits on every pair can fail jointly. Establish the admissible shared parameters before inferring identifiability from local comparisons.
+Use the fixed-momentum Jacobian with ordered states. Specify transition gaps independently of total mass as in R170. Test finite intersections separately from local rank (R171), including unequal magnitudes on the two branches (R174). R190 uses a third calibrated transition on one thermal path. Its curvature test does not transfer to fixed-momentum beats without deriving the common weighting and response laws. R191–192 supply moment and asymmetry controls for prescribed powers. R196 shows why common instantaneous scaling alone cannot justify integrated cancellation. R197–198 require matched windows and a specified response law. In R199 even exact fits on every pair can fail jointly. Establish the admissible shared parameters before inferring identifiability from local comparisons. R201/F03 requires three distinct positive momentum magnitudes and a shared affine normalized readout with nonzero gain. R202/F05 excludes flat or increasing triples and shows the horizontal-scale alias.
 
 ### [P098/F07](../papers/P098/registry.json) · 0.846
 
 Does a known smooth density with a slow spatial tail admit the critical square-root limit?
 
-Test the unclassified end layers in R168.
+Test the unclassified end layers in R168. R201/F04 retains the rest relation in the two-speed stationary exclusion. Without it a free baseline fits nonzero coefficients.
 
 ### [P097/F04](../papers/P097/registry.json) · 0.844
 
 Which exchange aliases survive a causal equation of state and measured side power?
 
-Replace an assigned stress by constrained material transport. Track moving boundary flux (R180) and distinguish stress bounds and shape constraints (R181–183) from radial work, thermal contact and endpoint equilibration (R184–185, R189).
+Replace an assigned stress by constrained material transport. Track moving boundary flux (R180) and distinguish stress bounds and shape constraints (R181–183) from radial work, thermal contact and endpoint equilibration (R184–185, R189). R201/F02 requires the independently known rest energy and a spanning set of boost directions for symmetric integrated stress. The review concerns the stationary model only.
 
 ### [P098/F06](../papers/P098/registry.json) · 0.842
 
