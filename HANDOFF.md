@@ -648,3 +648,14 @@ git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
 git diff --check
 python3 -c 'import pathlib,re; p=pathlib.Path("docs/STO-FORMULA-TREE.md"); assert all((p.parent/s).is_file() for s in re.findall(r"\]\(([^)]+)\)",p.read_text()))'
 ```
+
+### 2026-12-23 · STO atlas 01
+
+[R170 / E-127](experiments/R170/RUN-001.md) completed X → (M,C) → B → N under plan c0b58b4. Five conditional targets in about three minutes from plan to checked run, one batch only, no speedup estimate. [Atlas](atlas/sto.html) is the reader product. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. The ranked transfer question remains open. Next action for the atlas is to freeze the third-transition question. Proposed graph: two parameters → three gaps → two independent ratios → rank criterion → singular counterexample. Which physical gap functions justify independent sensitivity remains open.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R170/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+```
