@@ -196,3 +196,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-153 · [R196](../experiments/R196/RUN-001.md). Common modulation can shift the mean by exactly the state range times (√u−√ℓ)/(√u+√ℓ). Positive weighting preserves the zero-variance test.
 - E-154 · [R197](../experiments/R197/RUN-001.md). A four-count ratio cancels species and window gains. Rank two alone does not ensure the prescribed positive composition.
 - E-155 · [R198](../experiments/R198/RUN-001.md). Alternating cycles give the least log tolerance for fixed relative rates. Individual rectangles can understate it.
+- E-156 · [R199](../experiments/R199/RUN-001.md). For three clocks responding to two scales and their sum, one pair of positive weights must fit every independent window. Three windows suffice to witness failure. One exact log threshold is excluded at equality and another is attained.
