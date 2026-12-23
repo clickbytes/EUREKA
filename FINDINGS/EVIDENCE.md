@@ -195,3 +195,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-152 · [R195](../experiments/R195/RUN-001.md). With fixed particle energy and mass-sensitive clocks, two ratios bound the proper fraction sharply. A reciprocal response selects it.
 - E-153 · [R196](../experiments/R196/RUN-001.md). Common modulation can shift the mean by exactly the state range times (√u−√ℓ)/(√u+√ℓ). Positive weighting preserves the zero-variance test.
 - E-154 · [R197](../experiments/R197/RUN-001.md). A four-count ratio cancels species and window gains. Rank two alone does not ensure the prescribed positive composition.
+- E-155 · [R198](../experiments/R198/RUN-001.md). Alternating cycles give the least log tolerance for fixed relative rates. Individual rectangles can understate it.

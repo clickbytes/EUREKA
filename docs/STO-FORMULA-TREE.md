@@ -92,3 +92,4 @@ Each row links to the run record with assumptions, exact controls, source pins a
 | 26 · Fixed-energy clocks | [R195](../experiments/R195/RUN-001.md) | 09, 10, 22, 25 | With fixed particle energy and mass-sensitive clocks, two ratios bound the proper fraction sharply. A reciprocal response selects it. |
 | 27 · Shared scaling | [R196](../experiments/R196/RUN-001.md) | 01, 22, 25, 26 | Common modulation can shift the mean by exactly the state range times (√u−√ℓ)/(√u+√ℓ). Positive weighting preserves the zero-variance test. |
 | 28 · Two energy scales | [R197](../experiments/R197/RUN-001.md) | 01, 27 | A four-count ratio cancels species and window gains. Rank two alone does not ensure the prescribed positive composition. |
+| 29 · A joint clock test | [R198](../experiments/R198/RUN-001.md) | 24, 27, 28 | Alternating cycles give the least log tolerance for fixed relative rates. Individual rectangles can understate it. |

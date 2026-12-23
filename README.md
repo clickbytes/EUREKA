@@ -4,7 +4,7 @@
 
 [STO formula atlas · Offline HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
-The atlas contains 28 chapters and 140 derivation steps. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.
+The atlas contains 29 chapters and 145 derivation steps. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.
 
 [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
 

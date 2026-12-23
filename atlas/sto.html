@@ -56,7 +56,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 #wall-plot output{color:#11685d;font-weight:bold}
 #wall-plot p{margin-bottom:0}
 @media print{figure{break-inside:avoid}#wall-plot input,#wall-plot label{display:none}}
-.chapters{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .chapters a{color:white;border-top:1px solid #619486;border-bottom:0;padding:12px 0 0;font:21px/1.3 Georgia,serif}
 .chapters small{display:block;color:#9fe1ce;margin-bottom:4px}
 .path{margin:18px 0;padding:12px 0;border-block:1px solid #bdcdc6;font-size:15px}
@@ -105,16 +105,22 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 .inference .answer strong{font:normal 22px/1.3 Georgia,serif;color:#07584e}
 .inference .answer p{margin:5px 0 0}
 @media print{.inference input[type="range"]{display:none}}
+.cycle-switch{display:flex;gap:4px;margin:18px 0 8px}
+.cycle-switch button{cursor:pointer;flex:1;background:#eef2ed;color:#173c3d;font:600 14px/1.3 system-ui,sans-serif;border:1px solid #879e95;padding:9px 3px;border-radius:4px}
+.cycle-switch button[aria-pressed=true]{color:white;background:#07584e;border-color:#07584e}
+.cycle-switch button:focus-visible{outline:2px solid #b0440f;outline-offset:1px}
 </style>
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>28 chapters · 140 derivation steps · Conditional models and counterexamples</p>
+<p>29 chapters · 145 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#X"><small>01–05</small>Clocks &amp; ratios</a>
 <a href="#R175-F01"><small>06–10</small>Motion &amp; duration</a>
 <a href="#R180-F01"><small>11–16</small>Radiation &amp; walls</a>
 <a href="#R186-F01"><small>17–21</small>Energy &amp; clocks</a>
+<a href="#R191-F01"><small>22–25</small>Thermal histories</a>
+<a href="#R195-F01"><small>26–29</small>Duration &amp; calibration</a>
 </div>
 </div></header>
 <div class="jump"><div>
@@ -329,6 +335,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R197-F03">03 · Calibrated inverse</a>
 <a class="step" href="#R197-F04">04 · A failed fit</a>
 <a class="step" href="#R197-F05">05 · Nonlinear response</a>
+</details>
+<details><summary>29 · A joint clock test</summary>
+<a class="step" href="#R198-F01">01 · Fixed relative rates</a>
+<a class="step" href="#R198-F02">02 · Four errors</a>
+<a class="step" href="#R198-F03">03 · Alternating cycles</a>
+<a class="step" href="#R198-F04">04 · Six readings</a>
+<a class="step" href="#R198-F05">05 · What was excluded?</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1758,6 +1771,60 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p class="note">Two energy scales still suffice. A nonzero determinant excludes the stated linear response under common sampling and separable gains. It cannot count the fundamental scales by itself.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R197">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-154</a></p>
 </section>
+<section id="R198-F01">
+<b>Chapter 29 &nbsp; / &nbsp; R198 · F01 · Fixed relative rates</b>
+<h2>What exactly can a table of counts exclude?</h2>
+<div class="path">Builds on <a href="#R193-F03">R193/F03</a><a href="#R196-F02">R196/F02</a><a href="#R197-F02">R197/F02</a><a href="#R197-F05">R197/F05</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R198/RUN-001.md">Evidence E-155</a></div>
+<p>All clocks share each observation window. With fixed rates times one common modulation, stable positive species gains and shared window gains, the positive counts factor into one number per species and one per window.</p>
+<div class="eq">Cᵢⱼ = Aᵢ Bⱼ<br>Cᵢⱼ = Cᵢ₁ C₁ⱼ / C₁₁</div>
+<p>The second identity follows by cancelling factors. Conversely it supplies them using the first row and column. Equivalently, every four-count ratio W from the previous chapter equals one. This test takes both sets of factors to be free.</p>
+</section>
+<section id="R198-F02">
+<b>R198 · F02 · Four errors</b>
+<h2>How much uncertainty could restore agreement?</h2>
+<p>Write yᵢⱼ = ln(Cᵢⱼ / one cycle). Let each true log count move independently by at most ε in either direction. On a two-by-two table the log contrast Δ = y₁₁ + y₂₂ − y₁₂ − y₂₁ must reach zero.</p>
+<div class="eq">ε<sub>min</sub> = |Δ|/4 = |ln W|/4</div>
+<p>Subtract Δ/4 on the diagonal and add it off the diagonal. No smaller budget can remove the contrast. Count rows (1,1) and (1,2) need ln(2)/4. If the two effective species factors are known equal, fit a single log value per column instead. The threshold doubles to ln(2)/2.</p>
+</section>
+<section id="R198-F03">
+<b>R198 · F03 · Alternating cycles</b>
+<h2>How do we fit all rows and columns at once?</h2>
+<p>Write the target log counts as rᵢ − cⱼ. Draw an edge from window j to species i of length yᵢⱼ + ε, and a reverse edge of length −yᵢⱼ + ε. An edge bounds the increase in the fitted value. Around a closed route the increases must sum to zero.</p>
+<div class="eq">ε<sub>min</sub> = max |alternating sum of log counts| / cycle length</div>
+<p>Take the maximum over simple cycles that alternate windows and species, using zero if none exist. Both directions must have nonnegative total length. Longer closed walks split into simple cycles.</p>
+<details><summary>Why is this sufficient?</summary><p>Add a starting point with zero-length edges to all vertices. If all cycles have nonnegative length, removing any loop never increases a path length. Shortest distances exist and satisfy the bound on every edge. Use those distances for rᵢ and cⱼ, then exponentiate rᵢ and −cⱼ. This works at equality and for a single row or column.</p></details>
+</section>
+<section id="R198-F04">
+<b>R198 · F04 · Six readings</b>
+<h2>Can all rectangles fit while the table fails?</h2>
+<p>Try the following table of log counts. Every difference between two rows has range 3. Each two-by-two rectangle can therefore fit at ε = 3/4. The three diagonal values minus the three cyclic −1 entries give a contrast of 6 across six readings. That requires ε ≥ 1. Predicting zero throughout attains this bound.</p>
+<figure class="inference" id="cycle-plot" hidden>
+<figcaption><strong>One calibration for all nine cells</strong><br>Rows are species and columns are windows. Follow the marked path, adding the green cells and subtracting the orange cells.</figcaption>
+<div class="cycle-switch"><button type="button" aria-pressed="false" id="cycle-four">Rectangle</button><button type="button" aria-pressed="true" id="cycle-six">Six cells</button></div>
+<svg viewBox="0 0 360 224" role="img" aria-labelledby="cycle-title cycle-desc">
+<title id="cycle-title">A closed comparison in a three by three log-count table</title>
+<desc id="cycle-desc">The three rows are 1, minus 1, 0. Then 0, 1, minus 1. Then minus 1, 0, 1. The selected comparisons use four or six readings.</desc>
+<g font-size="13" fill="#385356" stroke="none" text-anchor="middle" font-family="system-ui,sans-serif">
+<text x="88" y="16">I</text><text x="198" y="16">II</text><text x="308" y="16">III</text>
+<text x="18" y="60">A</text><text x="18" y="124">B</text><text x="18" y="188">C</text>
+</g>
+<path d="M37 24H356 M37 87H356 M37 151H356 M37 215H356" stroke="#cfdbd6"/>
+<path id="cycle-line" stroke="#436273" stroke-width="2.5" stroke-dasharray="4 3"/>
+<g id="cycle-cells" font-family="Georgia,serif" text-anchor="middle" font-size="23" stroke="none"></g>
+</svg>
+<div class="slide"><label for="cycle-e">Log error per reading ε</label><output id="cycle-reading" for="cycle-e"></output><input id="cycle-e" type="range" min="0" max="1.25" step="0.05" value="0.75"></div>
+<div class="answer" id="cycle-answer" role="status"></div>
+</figure>
+<p>Use the actual counts for the rank test. Their determinant is e³ + e⁻³ − 2 &gt; 0. The exact two-scale linear response also fails. Its own tolerance needs a separate analysis.</p>
+</section>
+<section id="R198-F05">
+<b>R198 · F05 · What was excluded?</b>
+<h2>Does a changing ratio choose a theory of time?</h2>
+<p>The pure scale rows (1,1) and (1,2) rule out fixed relative rates at zero error. They fit the two-scale example in chapter 28. But the very same local transition laws assigned along an ordinary proper-time path reproduce every predicted count.</p>
+<p class="note">A clock response and a kinematic law are different assumptions. A disagreement can also come from unmatched sampling windows or changing gains in individual cells. A test of the response alone cannot settle the underlying kinematics.</p>
+<p><a href="#R191-F01">Return to temperature bounds</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P100/paper.pdf">Read the working paper</a></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R198">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-155</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -1792,6 +1859,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R195">Chapter 26 · Fixed-energy clocks · R195</a> · <code>.venv/bin/python experiments/R195/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R196">Chapter 27 · Shared scaling · R196</a> · <code>.venv/bin/python experiments/R196/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R197">Chapter 28 · Two energy scales · R197</a> · <code>.venv/bin/python experiments/R197/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R198">Chapter 29 · A joint clock test · R198</a> · <code>.venv/bin/python experiments/R198/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
@@ -2013,5 +2081,43 @@ function showWeights(){
 document.getElementById('weight-p').addEventListener('input',showWeights);
 showWeights();
 document.getElementById('weight-plot').hidden=false;
+// R198/F04. Signed cells in the two explicit analytic witnesses.
+function showCycle(){
+ const six=document.getElementById('cycle-six').getAttribute('aria-pressed')==='true';
+ const plus=six?[0,4,8]:[0,4], minus=six?[1,5,6]:[1,3];
+ const eps=Number(document.getElementById('cycle-e').value);
+ const group=document.getElementById('cycle-cells');
+ group.replaceChildren();
+ const logs=['1','−1','0','0','1','−1','−1','0','1'];
+ const svgNode=(name,attrs)=>{
+  const element=document.createElementNS('http://www.w3.org/2000/svg',name);
+  for(const [key,value] of Object.entries(attrs))element.setAttribute(key,value);
+  group.appendChild(element);
+  return element;
+ };
+ for(let i=0;i<9;i++){
+  const x=88+110*(i%3),y=55+64*Math.floor(i/3);
+  const a=plus.includes(i),b=minus.includes(i);
+  svgNode('rect',{x:x-27,y:y-20,width:54,height:40,rx:6,fill:a?'#006862':b?'#a44717':'#e6eeea'});
+  svgNode('text',{x,y:y+8,fill:a||b?'#fff':'#435959'}).textContent=logs[i];
+  if(a||b)svgNode('text',{x:x+38,y:y-10,fill:a?'#006862':'#a44717','font-size':18}).textContent=a?'+':'−';
+ }
+ document.getElementById('cycle-line').setAttribute('d',six?'M88 55H198V119H308V183H272V210H122V183H88V154H51V84H88Z':'M88 55H198V119H88Z');
+ document.getElementById('cycle-reading').textContent=eps.toFixed(2);
+ const title=document.createElement('strong'), detail=document.createElement('p');
+ title.textContent=eps>=1?'The full table fits':eps>=0.75?'Only separate rectangles fit':'Some rectangles already fail';
+ detail.textContent=(six?'Six cells need 6/6 = 1.':'This rectangle needs 3/4 = 0.75.')+
+  (eps>=(six?1:0.75)?' The selection fits.':' The selection fails.');
+ document.getElementById('cycle-answer').replaceChildren(title,detail);
+}
+for(const name of ['four','six']){
+ document.getElementById('cycle-'+name).addEventListener('click',()=>{
+  for(const option of ['four','six'])document.getElementById('cycle-'+option).setAttribute('aria-pressed',String(option===name));
+  showCycle();
+ });
+}
+document.getElementById('cycle-e').addEventListener('input',showCycle);
+showCycle();
+document.getElementById('cycle-plot').hidden=false;
 </script>
 </html>
