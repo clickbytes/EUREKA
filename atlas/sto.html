@@ -84,7 +84,8 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 </div></div>
 <dialog id="finder" aria-labelledby="finder-title">
 <div class="row"><b id="finder-title">Find a derivation</b><button id="close">Close</button></div>
-<input type="search" id="query" aria-label="Search terms or formula ID" placeholder="Try gradient, μ or R171/F05" autofocus>
+<input type="search" id="query" aria-label="Search terms or formula ID" placeholder="Try gradient, μ or R171/F05" aria-describedby="hint" autofocus>
+<p id="hint">Single letters are case-sensitive. Check their meaning in each chapter.</p>
 <p id="count" role="status"></p><div id="results"></div>
 </dialog>
 <main>
@@ -1238,11 +1239,18 @@ const entries=sections.map(section=>{
  const code=id.startsWith('R') ? id.replace('-', '/') : 'R170/'+id;
  const title=section.querySelector('h2').textContent;
  const words=[code,id,chapter,section.textContent].join(' ').normalize('NFKC').toLowerCase();
- return {id,code,title,chapter,words};
+ const symbols=new Set(section.textContent.match(/(?<![A-Za-z])[A-Za-z](?![A-Za-z])|[Α-ω]/gu));
+ for(const eq of section.querySelectorAll('.eq')){
+  const expression=eq.textContent.replace(/[a-zA-Z]{3,}/g,'');
+  for(const letter of expression.match(/[A-Za-zΑ-ω]/gu)||[]) symbols.add(letter);
+ }
+ return {id,code,title,chapter,words,symbols,section};
 });
 function find(){
- const terms=query.value.normalize('NFKC').toLowerCase().trim().split(/\s+/);
- const matches=entries.filter(item=>terms.every(t=>item.words.includes(t)));
+ const terms=query.value.normalize('NFKC').trim().split(/\s+/);
+ const matches=entries.filter(item=>terms.every(t=>
+  /^[A-Za-zΑ-ω]$/u.test(t) ? item.symbols.has(t) : item.words.includes(t.toLowerCase())
+ ));
  document.getElementById('count').textContent=matches.length+' of '+entries.length+' derivations';
  results.replaceChildren();
  for(const item of matches){
@@ -1251,7 +1259,10 @@ function find(){
   const label=document.createElement('b');
   label.textContent=item.code+'  ·  '+item.chapter;
   a.append(label,item.title);
-  a.addEventListener('click',()=>finder.close());
+  a.addEventListener('click',()=>{
+   for(const detail of item.section.querySelectorAll('details')) detail.open=true;
+   finder.close();
+  });
   results.append(a);
  }
  results.scrollTop=0;
@@ -1277,16 +1288,24 @@ document.addEventListener('keydown',event=>{
 });
 let active;
 function mark(){
- let id='X';
+ let id=location.hash==='#index' ? 'index' : 'X';
  for(const section of sections) if(section.getBoundingClientRect().top<=96) id=section.id;
+ if(location.hash==='#index' && sections[0].getBoundingClientRect().top>=48) id='index';
  if(innerHeight+scrollY>=document.documentElement.scrollHeight-2) id='sources';
  if(id===active) return;
  active=id;
  const item=entries.find(entry=>entry.id===id);
- where.textContent=item ? item.code+' · '+item.chapter : 'Sources and checks';
+ where.textContent=item ? item.code+' · '+item.chapter : id==='index' ? 'Chapter index' : 'Sources and checks';
  for(const a of links) if(a.hash==='#'+id) a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
 }
-addEventListener('scroll',mark);mark();
+addEventListener('scroll',mark);addEventListener('hashchange',mark);mark();
+document.querySelector('.jump a').addEventListener('click',()=>{
+ requestAnimationFrame(()=>{
+  document.getElementById('index').scrollTop=0;
+  window.scrollTo(0,document.querySelector('main').offsetTop-60);
+  mark();
+ });
+});
 let folded=[];
 onbeforeprint=()=>{folded=[...document.querySelectorAll('article details:not([open])')];folded.forEach(d=>d.open=true)};
 onafterprint=()=>folded.forEach(d=>d.open=false);

@@ -905,3 +905,17 @@ git diff main --check
 [Session 16](FINDINGS/session-16.md), [index](docs/STO-FORMULA-TREE.md#chapter-index), [offline HTML](atlas/sto.html). Starting at dd9904b we added 19 chapters (95 linked targets, R171–189, E-128–146) to R170. There are now 20 chapters and 100 steps. Source STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Three workers covered derivations and independent hand controls. No serial benchmark. Combined review clarified the R186 disk-center mean, the battery increment and the R189 receiver temperature question. No formula changed in this reader pass.
 
 At d757a42, checked all section IDs, evidence links, 101 navigation destinations, search, Escape, and the R183 display at axis ratios 1/2, 1 and 2 using system Chromium at 390 and 1280 px. Serve locally with `python3 -m http.server 8792 --bind 127.0.0.1 --directory atlas`. Ran `git diff dd9904b --check`. The R189 log carries the full analytical and B02 results. The remaining question is which clock phases a given thermal history would predict. Freeze a plan before extending the physical model.
+
+### 2026-12-23 · Chapter 21 ready
+
+Continue with [R190](experiments/R190/PLAN.md), design 0ec5882 with observation clarification cc6fe3f. Baseline EUREKA f20c01c. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. The design review specified a known positive window, endpoint constraints and continuous versus wrapped phase. No R190 evidence or result. Open question — which phase comparisons can distinguish a varying thermal history from a constant temperature? Start R190/F01 on a new branch. Graph gap law → (integrated counts, alternate histories) → interval → third transition.
+
+The hour coordinated three workers and 19 completed five-target batches from R171 to R189, 95 targets per scheduled hour, with R170 already available. No matched serial run. [Full baseline](experiments/R190/baseline.txt) at 0ec5882 passed. The first public download at f20c01c matched the local bytes. A final navigation review identified case-insensitive single-letter search, collapsed matching details and a stale mobile location indicator.
+
+```sh
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff dd9904b --check
+```
+
+The first two navigation retests timed out on the index label because the sticky desktop index could remain at the old chapter. Explicitly returning to the start of the map resolved the focused two-width test, including case-sensitive letters, reopening a hidden match and the index label.
