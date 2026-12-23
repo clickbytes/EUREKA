@@ -20,7 +20,7 @@ If x1 and all coefficients are calibrated and the determinant is nonzero, K iden
 
 `x_2=(a_A-r_2 a_B)/(r_2 b_B-b_A)`.
 
-The inverse is valid only if denominator is nonzero, x2 is in its declared domain (e.g. nonnegative), and both modeled masses are positive; substitution into the original ratio is the sufficiency check. A zero denominator with nonzero numerator is impossible data; if numerator and denominator both vanish, the ratio equation is nonidentifying. If x1 is unknown too, one K supplies one equation for two scale ratios and does not identify both; a second independent setting relation or calibration is required. If the determinant vanishes, K=1 for all x1,x2 and this contrast contains no scale-ratio information.
+The inverse is valid only if denominator is nonzero, x2 is strictly positive (R205/F03 clarification of the earlier nonnegative example), and both modeled masses are positive; substitution into the original ratio is the sufficiency check. A zero denominator with nonzero numerator is impossible data; if numerator and denominator both vanish, the ratio equation is nonidentifying. If x1 is unknown too, one K supplies one equation for two scale ratios and does not identify both; a second independent setting relation or calibration is required. If the determinant vanishes, K=1 for all x1,x2 and this contrast contains no scale-ratio information.
 
 ## Nuisance rank and calibration
 

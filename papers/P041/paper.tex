@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P041 / REV 1}
+\newcommand{\paperid}{P041 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -14,17 +14,18 @@ subtracting the known $b r_j$ have ratio $q$. If $b$ is unknown,
 second differences have ratio $q$. For finite positive $\mu$
 and nonzero $A$, three positions with known $b$ or four with
 unknown $b$ identify the range and the remaining coefficients.
-At zero range or zero amplitude the exponential record is
-affine and range inference fails.
+At $\mu=0$ (infinite range) or $A=0$, both ratios are undefined.
+A fixed nonzero common gain rescales coefficients in observed units.
 \heading{02 \quad Error intervals}
 If $|\delta y_j|\le\epsilon$, the error of $L_j$ is at most
 $r_j\epsilon$. The first-difference radii are
 $\epsilon(r_j+r_{j+1})$, and second-difference radii are
 $\epsilon(r_j+2r_{j+1}+r_{j+2})$.
 When the denominator interval excludes zero, interval division
-and intersection with $0<q\le1$ enclose the possible range.
-Shared observations correlate adjacent differences, so the
-independent quotient enclosure can overestimate width.
+and intersection with $0<q<1$ enclose the possible range.
+For one minimal record with independent box errors, alternating
+signs reach opposite difference extremes together, giving sharp
+positive ratios. Additional constraints can narrow the enclosure.
 At small $\mu$, the R87 pressure-induced amplitude is $O(\mu^2)$
 and the difference signals scale as $\mu^3$ and $\mu^4$.
 \heading{03 \quad Force and clock comparison}
@@ -39,7 +40,7 @@ readings under the declared nuisance model.
 \newpage
 \banner{IDENTIFIABILITY AND DESIGN}
 \heading{04 \quad Distinct radii}
-Suppose two different positive ranges and amplitudes yield the
+Suppose distinct positive inverse ranges and signed nonzero amplitudes yield the
 same four distinct-radius records. Their difference in $L$ is
 a sum of two exponentials and an affine function, with four zeros.
 Its second derivative is a difference of two exponentials and
@@ -60,7 +61,7 @@ the declared error overwhelms both difference signals.
 These are finite-grid design controls, with no universal
 optimality claim.
 \heading{References and audit}
-{\small R88 frozen plan \texttt{6597930}; P040/F05, P039/F05,
+{\small\raggedright R208/F01 audit. R88 frozen plan \texttt{6597930}; P040/F05, P039/F05,
 P016 and P027. STO \texttt{27f8d868} E8/TC1--TC2,
 objectivity \texttt{fa10bc3c}, time-matters \texttt{4ba43553}
 D3-008. Evidence inverse.md, uncertainty.md and force.md;

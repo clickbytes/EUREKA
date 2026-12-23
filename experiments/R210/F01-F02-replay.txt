@@ -1,0 +1,10 @@
++ git rev-parse HEAD
+e3e96a21b5b34909e1219909ab3e19cecadc4ecb
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R210/F01.py
+PASS F01 signed boost weights, count, rank and checkerboards, combined threshold null and invariant recoil
++ .venv/bin/python -B experiments/R210/F02.py
+PASS F02 convex recoil, capped allocation, axial range, unequal-energy photon conversion and selector slopes

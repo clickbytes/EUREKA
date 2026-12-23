@@ -1,10 +1,10 @@
 {
   "paper": "P020",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
-    "A01": "Flat forward rectilinear motion, fixed endpoint w values, proper acceleration bound and speed cap",
-    "A02": "Standard relativistic energy at fixed inertial mass and rest endpoints",
+    "A01": "Flat forward rectilinear motion, ideal clock, T>0, fixed endpoint w values, absolutely continuous w=gamma v in lab time, |dw/dt|<=a almost everywhere for a>0, 0<=w<=C",
+    "A02": "A01 with rest endpoints and standard relativistic kinetic energy at fixed positive inertial mass",
     "A03": "Strip pressure nonnegative and Lipschitz, exact point sensor and force",
     "A04": "Rectangle nonnegative Euclidean Lipschitz pressure, free boundary"
   },

@@ -3,20 +3,19 @@ Use normalized $G=c=1$, regular static spherical isotropic perfect
 fluid with monotone nonnegative pressure. Restore SI factor $1/G$
 in pressure mass squared, $\chi=2Gm/(rc^2)$.
 \heading{F01 \quad Autonomous TOV}
-Constant $w=P/\epsilon>0$, $z=\ln r$, $\chi=2m/r$, $q=4\pi r^2\epsilon$.
+Constant $w=P/\epsilon>0$, $z=\ln(r/r_{\rm ref})$, $\chi=2m/r$, $q=4\pi r^2\epsilon$.
 \[
  \boxed{\chi_z=2q-\chi,\qquad
  q_z=q(2-\tfrac{1+w}{w}\tfrac{\chi/2+wq}{1-\chi})}
 \]
 Regular centre and $0\le\chi<1$ over prefix.
 \heading{F02 \quad Sampled empirical guard}
-Exact pressure nodes, $M_{N,l}^2=8\pi\sum r_i^4(P_i-P_{i+1})$.
-At $w=.05$, $\epsilon_c=1$, $R=e^4$, 2048 log-radius intervals,
+Zero sensor error, $M_{N,l}^2=8\pi\sum r_i^4(P_i-P_{i+1})$.
+At $w=.05$, $\epsilon_c=1$, $R=e^4$, 2048 intervals (2049 nodes),
 \[
  \boxed{M_{N,l}/(1+2.6w)=4.287198040>m=4.265841403}
 \]
-Positive edge pressure. The fitted guard is empirical; this is a
-synthetic finite-prefix extrapolation control.
+Historical numerical prefix with positive edge pressure. The fitted guard is empirical.
 \heading{F03 \quad Continuous corrected enclosure}
 Nonincreasing energy density, independent cap $w\le\bar w$, and
 $\chi_N=2M_N/r<1$ yield $\bar C=(1+\bar w)(1+3\bar w)/(1-\chi_N)$.
@@ -27,7 +26,8 @@ $\chi_N=2M_N/r<1$ yield $\bar C=(1+\bar w)(1+3\bar w)/(1-\chi_N)$.
 \heading{F04 \quad Finite sensor layers}
 Propagate pressure intervals backwards/forwards; require
 $\ell_i\le h_i$, $d_i^-=\max(0,\ell_i-h_{i+1})$,
-$d_i^+=h_i-\ell_{i+1}$. For $i>0$,
+$d_i^+=h_i-\ell_{i+1}$. For nonincreasing density, $i>0$ and
+positive outer-node lower bound $\epsilon_{i+1}^-$,
 $\bar\chi_i=2M_{N,i+1}^u/r_i$, $\bar w_i=h_i/\epsilon_{i+1}^-$.
 \[
  \boxed{8\pi\sum_i r_i^4 d_i^-/\bar C_i\le m^2
@@ -36,11 +36,12 @@ $\bar\chi_i=2M_{N,i+1}^u/r_i$, $\bar w_i=h_i/\epsilon_{i+1}^-$.
 $\bar C_i=(1+\bar w_i)(1+3\bar w_i)/(1-\bar\chi_i)$
 when $\bar\chi_i<1$. Zero lower contribution if unavailable.
 \heading{F05 \quad Paired interval check}
-At 2048 exact intervals, density $m\in[4.238260,4.293721]$
+At 2048 intervals, density $m\in[4.238259,4.293722]$
 overlaps the failed empirical pressure interval. At 128 intervals
 with $\pm0.2\%$ sensors,
 \[
- \boxed{m\in[3.425706,5.420165]\quad
+ \boxed{m\in[3.425705,5.420166]\quad
  \text{conditional corrected pressure enclosure}.}
 \]
-Pair overlap is compatible with a missed true mass in one route.
+Upper sum collects shared node coefficients first. Endpoints round
+outwards from numerical logs, without a certified solver error.

@@ -4,7 +4,7 @@
 
 ## Source conventions
 
-Pinned STO `proofs/trace.py` at `27f8d868ed16cc121bd908dd641cb5859611d6a4`, SHA-256 `a8b6c4df5f07c0f7` (full source hash should be used from the repository if recording a new manifest). It sets signature −+++, natural units and flat spacetime. T2 uses the improved tensor term (+\xi(\eta_{\mu\nu}\Box-\partial_\mu\partial_\nu)\phi^2), with equation of motion (\Box\phi=m^2\phi), and gives the on-shell trace 
+Pinned STO `proofs/trace.py` at `27f8d868ed16cc121bd908dd641cb5859611d6a4`, SHA-256 `4c9bca2a7b63b38210cee5b367d4c600613c293aa8e9b270ee013b24526b6ab0` ([R207/F01](../R207/F01.md) corrects the former mismatched prefix a8b6c4df5f07c0f7). It sets signature −+++, natural units and flat spacetime. The T2 implementation uses the improved tensor term (+\xi(\eta_{\mu\nu}\Box-\partial_\mu\partial_\nu)\phi^2), with equation of motion (\Box\phi=m^2\phi), and gives the on-shell trace
 \[
 T=(6\xi-1)(\partial\phi)^2+(6\xi-2)m^2\phi^2.
 \]
@@ -20,7 +20,7 @@ Use a real solution in a periodic spatial cell and time period,
 \[
 \phi(t,x)=\Phi\cos(\omega t-kx),\quad \omega^2=k^2+m^2,
 \]
-with (m\ge0). Period averaging gives (\langle\cos^2\rangle=\langle\sin^2\rangle=1/2). At ξ=1/6,
+with $m\ge0$, $\Phi\ne0$ and $\omega>0$. Period averaging gives (\langle\cos^2\rangle=\langle\sin^2\rangle=1/2). At ξ=1/6,
 \[
 \langle T\rangle=-m^2\Phi^2/2.
 \]
@@ -29,7 +29,7 @@ The improvement contribution to the spatially integrated energy is a spatial div
 \langle E\rangle/V=\frac{\Phi^2}{4}(\omega^2+k^2+m^2)=\Phi^2\omega^2/2,
 \quad \langle P_x\rangle/V=\Phi^2\omega k/2.
 \]
-The trace-to-lab-energy ratio is (\langle T\rangle/(\langle E\rangle/V)=-m^2/\omega^2). Declare the cell-integrated, conserved four-momentum before taking its Minkowski norm: (E_{\rm inv}/V=\sqrt{(E/V)^2-(P_x/V)^2}=\Phi^2\omega m/2), using ω²−k²=m². The trace-to-invariant-energy ratio is −m/ω. For the rest mode (k=0,\omega=m), both ratios are −1. For (k\ne0), they differ. For (m=0,k>0), the conformal trace vanishes and the four-momentum is null, so the trace-to-invariant-energy ratio is 0/0 and undefined; the formula -m/ω tends to zero as m→0⁺. The trace-to-lab-energy ratio is zero. Ratios are dimensionless; (T), E/V and P/V all have natural-unit mass dimension four.
+The trace-to-lab-energy ratio is (\langle T\rangle/(\langle E\rangle/V)=-m^2/\omega^2). Declare the cell-integrated, conserved four-momentum before taking its Minkowski norm: (E_{\rm inv}/V=\sqrt{(E/V)^2-(P_x/V)^2}=\Phi^2\omega m/2), using ω²−k²=m². The trace-to-invariant-energy ratio is −m/ω. For the rest mode (k=0,\omega=m), both ratios are −1. For (k\ne0), they differ. For (m=0,k>0), the conformal trace vanishes and the four-momentum is null, so the trace-to-invariant-energy ratio is 0/0 and undefined; the formula -m/ω tends to zero as m→0⁺ at fixed nonzero k. For zero amplitude or zero frequency neither ratio exists. The trace-to-lab-energy ratio is zero. Ratios are dimensionless; (T), E/V and P/V all have natural-unit mass dimension four.
 
 This four-momentum norm belongs to the declared periodic averaged model with cancelling boundary fluxes. A periodic cell is not a localized isolated lump, and no claim that its field is a bound clock or a material object follows. A fully localized system would require its walls, sources and boundary stresses in the total four-momentum, as in the scope statement of STO E6.
 

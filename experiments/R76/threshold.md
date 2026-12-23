@@ -13,7 +13,7 @@ The source's total kinetic energy is `N m_e c² F(x)`, where
 `F(x)=3/x³ integral_0^x t²(sqrt(1+t²)-1)dt`
 `=3/(8x³)[x(2x²+1)sqrt(1+x²)-asinh(x)]-1`.
 
-Dividing the source terms by N and substituting `R=A_N/x` gives `C/N = x (0.9 αħc/alpha_A)` and `W/N = x (0.6 G mu_e²m_p² N^(2/3)/alpha_A)`, where `alpha_A=ħ(9π/4)^(1/3)/(m_ec)` and `A_N=alpha_A N^(1/3)`. Hence energy per electron, exactly as defined by the source, is
+Dividing the source terms by N and substituting `R=A_N/x` gives `C/N = x (0.9 αħc/alpha_A)` and `W/N = x (0.6 G mu_e²m_p² N^(2/3)/alpha_A)`, where `alpha_A=ħ(9π/4)^(1/3)/(m_ec)` and `A_N=alpha_A N^(1/3)`. Hence energy per electron for the continuous relativistic kinetic law is
 
 `E/N = m_e c² F(x) - B(N)x`,
 `B(N)=[0.9 αħc + 0.6G mu_e²m_p² N^(2/3)]/alpha_A`.
@@ -44,7 +44,7 @@ The source scans 300 logarithmic masses `10^(10+21.5i/299) kg` and labels the la
 - `mu_e=1`: last stable grid mass `5.887448074 M_sun`, next `6.947578208 M_sun`; saved row rounds to `5.887`.
 - `mu_e=2`: last stable grid mass `1.565583565 M_sun`, next `1.847492177 M_sun`; saved row rounds to `1.566`, and C-0003 rounds this to about `1.57`.
 
-The grid result is a lower grid sample, not the analytic threshold. The exact `mu_e=2` threshold is about 9.16% above the saved last-stable grid row. For the last stable grid point, the unique stationary root remains finite: the check solves it and compares its radius with the source search interval. The next grid point has B>3m_ec²/4 and has no finite stationary root, independent of the source's finite log-radius search. The source's maximum-radius and radius-at-fixed-mass rows are different observables and are not recomputed here.
+The grid result is a lower grid sample, not the analytic threshold. **R205/F04 correction.** The previous 9.16% comparison at 838088e used an inaccurate percentage. Relative to the saved mass 1.566, the threshold is about 9.15% higher. Relative to the grid value 1.56558356528 from the R76 log, it is about 9.17% higher. The denominator in each case is the quoted grid mass. The source evaluates a quadratic approximation below x = 0.001. The [R205 proof](../R205/F04.md) explains why that switch leaves the minimizer and threshold unchanged for the given constants. For the last stable grid point, the unique stationary root remains finite: the check solves it and compares its radius with the source search interval. The next grid point has B>3m_ec²/4 and has no finite stationary root, independent of the source's finite log-radius search. The source's maximum-radius and radius-at-fixed-mass rows are different observables and are not recomputed here.
 
 ## Limits and scope
 

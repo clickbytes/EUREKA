@@ -7,14 +7,14 @@ On shell $\Box\phi=m^2\phi$, $\xi=1/6$:
 \]
 Pointwise zero at $\phi=0$; identically zero if $m=0$ or $\phi\equiv0$.
 \heading{F02 \quad Periodic massive mode}
-$\phi=\Phi\cos(\omega t-kx)$, $\omega^2=k^2+m^2$; averages over full periods:
+$\phi=\Phi\cos(\omega t-kx)$, $\Phi\ne0$, $m\ge0$, $\omega=\sqrt{k^2+m^2}>0$. Average over full periods:
 \[
 \boxed{\langle T\rangle=-\frac{m^2\Phi^2}{2},\quad
 \frac{\langle T\rangle}{E/V}=-\frac{m^2}{\omega^2},\quad
 \frac{\langle T\rangle}{E_{\rm inv}/V}=-\frac{m}{\omega}\quad(m>0).}
 \]
 $E/V=\Phi^2\omega^2/2$, $P_x/V=\Phi^2\omega k/2$;
-$E_{\rm inv}/V=\sqrt{(E/V)^2-(P_x/V)^2}$. At $m=0,k>0$, $E_{\rm inv}=0$ and the invariant-energy ratio is undefined; the massive limit is zero. Periodic model only.
+$E_{\rm inv}/V=\sqrt{(E/V)^2-(P_x/V)^2}$. At $m=0,k\ne0$, $E_{\rm inv}=0$ and the invariant-energy ratio is undefined; the limit at fixed nonzero $k$ is zero. At $k=0,m>0$ both ratios are $-1$. Neither ratio is defined for $\Phi\omega=0$.
 \heading{F03 \quad Massless field controls}
 \[
 \boxed{T_{\rm scalar}=(6\xi-1)(\partial\phi)^2,\qquad
@@ -26,8 +26,9 @@ $T=0$ identically at $\xi=1/6$ or for Maxwell in $n=4$.
 \[
 \boxed{\Delta T=3\Delta\xi\Box(\phi^2),\quad
 \int_\Omega\Delta T\,d^4x=
-3\Delta\xi\oint_{\partial\Omega}n^\mu\partial_\mu(\phi^2)\,d\Sigma.}
+3\Delta\xi\oint_{\partial\Omega}\partial^\mu(\phi^2)\,d\Sigma_\mu.}
 \]
+Use the directed surface element, with $d\Sigma_0=+d^3x$ on the final time face and $\partial^0=-\partial_t$.
 \heading{F05 \quad General potential}
 For $\Box\phi=V'(\phi)$, $\xi=1/6$:
 \[

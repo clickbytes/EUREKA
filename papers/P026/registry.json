@@ -1,6 +1,6 @@
 {
   "paper": "P026",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "time-matters D1-043/D1-060 positive branch central lattice zone; dimensionless shared speed unit",
@@ -53,7 +53,7 @@
         "P024/F02"
       ],
       "expression": "R²+(v/Pprime)²=1; v=P Pprime/H",
-      "domain": "Pprime nonzero; undivided norm elsewhere",
+      "domain": "m>0, Pprime nonzero for quotient. Undivided norm elsewhere. Constant nonzero P gives no common rate across masses.",
       "check": "R73"
     },
     {
@@ -65,8 +65,8 @@
         "F02",
         "A02"
       ],
-      "expression": "q1/q2=(1-sqrt(1-t u1))/(1-sqrt(1-t u2)); b=1-q1/f_t(u1)",
-      "domain": "unique admissible root; nonzero distinct speeds",
+      "expression": "q1/q2=(1-sqrt(1-t u1))/(1-sqrt(1-t u2)); b=1-q1/(1-sqrt(1-t u1))",
+      "domain": "u_j=v_j², 0<u1<u2<1, q_j=1-R_j>0, 1<t=sec²(theta)<1/u2, recovered b in [0,1)",
       "check": "R73"
     }
   ]

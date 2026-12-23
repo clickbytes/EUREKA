@@ -1,13 +1,13 @@
 {
   "paper": "P023",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "STO E9 static isotropic fluid and ordered pressure layers with bounded energy density",
     "A02": "Single species local thermodynamics, Tolman equilibrium and Gibbs-Duhem",
     "A03": "STO E9/E10 constant-density exact Schwarzschild interior, regular compactness <8/9",
     "A04": "time-matters D3-001 universal inverse frequency scaling; D3-008 conditional nonuniversal rates",
-    "A05": "Regular static spherical TOV, positive density and nonnegative pressure, known compactness and pressure caps"
+    "A05": "Regular static spherical isotropic TOV, positive energy density, nonnegative pressure, no horizon. Lower estimates use the stated caps."
   },
   "equations": [
     {
@@ -65,8 +65,8 @@
         "A05",
         "P016/F01"
       ],
-      "expression": "m²=(8pi/G)integral r⁴(-dP) (1-chi)/((1+w)(1+eta))",
-      "domain": "regular static no horizon; lower bound needs caps",
+      "expression": "m²=(8pi/G)integral r⁴(-dP) (1-chi)/((1+w)(1+eta)); m<=m_N; for w<=W, m>=m_N/sqrt(1+16W+3W²)",
+      "domain": "A05. Pointwise lower multiplier from uniform caps on chi,w,eta. Integrated lower multiplier requires only a finite uniform w cap in this domain (R202/F01).",
       "check": "R70"
     }
   ]

@@ -1,6 +1,6 @@
 \titleline{Calibrated range inference}
 $r>a$, $h>0$, $\mu>0$, $A\ne0$, $L_j=r_jy_j$,
-$r_j=r_0+jh$. $y,b$ dimensionless; $A,B$ length.
+$r_j=r_0+jh$. $y,b$ dimensionless; $A,B$ length. Use a common nonzero gain and offsets in observed units.
 \heading{F01 \quad Difference ratio}
 $L_j=Ae^{-\mu r_j}+B+b r_j$.
 For known $b$, $d_j=L_{j+1}-L_j-bh$; otherwise
@@ -9,14 +9,14 @@ $c_j=L_{j+2}-2L_{j+1}+L_j$.
  \boxed{q=d_{j+1}/d_j=c_{j+1}/c_j=e^{-\mu h}},
  \qquad \mu=-\ln(q)/h.
 \]
-Use either ratio with its own settings; finite positive range gives $0<q<1$.
+Use either ratio with its own settings. Both need $0<q<1$.
 \heading{F02 \quad Error enclosure}
 \[
  e_j=\epsilon(r_j+r_{j+1}),\quad
  f_j=\epsilon(r_j+2r_{j+1}+r_{j+2}).
 \]
-Interval division when denominator excludes zero, followed by
-$-\ln(q)/h$ on the positive feasible ratio interval.
+For $|\delta y_j|\le\epsilon$ divide only if the denominator excludes zero. Apply
+$-\ln(q)/h$ on the enclosure intersected with $(0,1)$.
 \heading{F03 \quad Paired derivative proxy}
 $J=-y_{\rm physical}'+d$ and $y=y_{\rm physical}+b$:
 \[
@@ -26,7 +26,7 @@ Known relative calibration required.
 \heading{F04 \quad Exact recovery}
 Four distinct radii identify the nonzero exponential and affine
 record with $\mu>0$. Three points with unknown offset allow
-different ranges. At $\mu=0$ only $A+B,b$ remain.
+different ranges. At infinite range ($\mu=0$) only $A+B,b$ remain.
 \heading{F05 \quad Suppression and finite grid}
 For $A=O(\mu^2)$ as in P040 pressure control:
 \[

@@ -57,8 +57,8 @@ energy calibration.
 An entropy measurement determines (C'(T)) after subtracting the chosen
 pressure-dependent primitive; integrating leaves one additive constant
 in (C). An energy calibration at one reference temperature fixes that
-constant. A full fixed-density heat-capacity curve determines (C''(T));
-two integration constants remain. A third-law condition
+constant. A full fixed-density heat-capacity curve determines $C''(T)$ at $T>0$ where both models have two temperature derivatives. See [R209/F03](../R209/F03.md).
+Two integration constants remain. A third-law condition
 \(\Delta s(0)=-nC'(0)=0\) fixes the slope constant, and a reference energy
 fixes (C(0)). The third law alone does not determine the warm caloric
 function.

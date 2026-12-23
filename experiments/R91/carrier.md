@@ -23,10 +23,10 @@ the exact finite rate
 \]
 It is the average of \(\partial_x H=b+(1-b)M/E\) across the gap, and is
 bounded by the two endpoint derivatives because \(M/E\) is increasing in
-positive M. The group velocity is \(v_g=\partial_pH=pc^2/E\). For p>0,
-increasing x increases M and strictly lowers \(v_g\); for p<0 it increases
+positive M. The group velocity is \(v_g=\partial_pH=pc^2/E\). For b<1 and p>0,
+increasing x increases M and strictly lowers \(v_g\); for b<1 and p<0 it increases
 the signed velocity toward zero, while the speed magnitude decreases. At
-p=0 both endpoint velocities vanish.
+p=0 both endpoint velocities vanish. At b=1 the velocities coincide at every p, as clarified in [R208/F04](../R208/F04.md).
 
 For midpoint \(x_m=x+d/2\), \(M_m=M(x_m)\),
 \(E_m=\sqrt{(pc)^2+M_m^2}\), the symmetric Taylor secant is

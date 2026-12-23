@@ -30,7 +30,7 @@ t0 <= t_cross <= t0 - log(1-zeta)/H_L.
 
 Indeed the lower bound follows because M>=M0, and at the upper time the
 bound forces T_b M/A<=1. This is a rigorous bound within that toy
-ODE, subject to finite beta and the stated initial condition. Units:
+ODE, for positive finite coefficients and the stated initial condition. Units:
 A in K kg, K in kg³/s, B in 1/(kg s K⁴), zeta dimensionless.
 For zeta>=1 this particular bound is unavailable; no blow-up or
 crossing conclusion follows. The constant mass result is a good

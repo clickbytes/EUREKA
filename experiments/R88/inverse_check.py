@@ -30,8 +30,8 @@ def main():
     # Three-radius explicit ambiguity with distinct positive ranges.
     rr3=[sp.Integer(1),sp.Integer(2),sp.Integer(3)]
     data=[sp.Rational(1,2),sp.Rational(1,4),sp.Rational(1,8)]
-    altA,altB,altb=sp.Rational(9,32),sp.Rational(9,32),-sp.Rational(1,16)
-    assert [sp.simplify(altA*sp.Rational(1,3)**i+altB+altb*rr3[i]) for i in range(3)] == data
+    altA,altB,altb=sp.Rational(27,32),sp.Rational(9,32),-sp.Rational(1,16)
+    assert [sp.simplify(altA*sp.Rational(1,3)**rr3[i]+altB+altb*rr3[i]) for i in range(3)] == data
     # Four distinct radii identify the three linear coefficients at fixed mu.
     mu1,mu2=sp.symbols("mu1 mu2", positive=True, nonzero=True)
     pts=[sp.Integer(1),sp.Integer(2),sp.Integer(4)]

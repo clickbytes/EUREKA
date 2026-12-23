@@ -44,7 +44,7 @@ At a local point with $r>0$ and untrapped geometry $r>2m$, define $A=m+4\pi r^3P
 \[
 \epsilon=-P'\frac{D}{A}-P.
 \]
-Positive $m,P$ make $A>0$, so a positive-density static solution requires $P'<0$. If $A=0$, the equation forces $P'=0$ regardless of $\epsilon$ and no local density inverse is available. If $P'=0$ with $A\ne0$, the inverse returns $\epsilon=-P$, incompatible with positive pressure and positive density. If $P=0$, it returns zero density and a nonzero positive density would require a boundary/support model outside this local equation.
+Positive $m,P$ make $A>0$, so a positive-density static solution requires $P'<0$. If $A=0$, the equation forces $P'=0$ regardless of $\epsilon$ and no local density inverse is available. If $P'=0$ with $A\ne0$, the inverse returns $\epsilon=-P$, incompatible with positive pressure and positive density. If also $P=0$ it returns zero density. With $P=0$ alone and $P'<0$, positive $m$ instead permits positive density locally. This corrects the unqualified zero-pressure sentence. See [R209/F02](../R209/F02.md).
 
 Combining the local density with the polytropic pressure and a calibrated $n>0$ gives
 \[

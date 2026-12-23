@@ -1,0 +1,12 @@
++ git rev-parse HEAD
+8da3a8f11ecb33fb371ed896b91b5cc6e3fc6645
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R203/F04.py
+PASS F04 null legs, field ledger, receiver protocol and calibration, equal-cell pressure limits
++ .venv/bin/python -B experiments/R62/check.py
+PASS clock split, energy partition and receiver transfer
++ .venv/bin/python -B experiments/R63/check.py
+PASS peak pressure in Pa 8 7 6 5 4 5 6 7 8

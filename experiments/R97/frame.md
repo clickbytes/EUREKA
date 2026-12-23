@@ -21,7 +21,7 @@ For this nondegenerate two-atom measure it is strictly negative for all
 has its unique zero at \(-\beta_*\). At \(\beta=0\) their kernels are
 \(\pm s(1-s)/(1+s)=\pm1/6\) for both (s=1/3) and (s=1/2); the
 corresponding moving frame removes the ideal absorber force without
-changing the angular distribution.
+changing the prescribed lab angular distribution. The detector-frame directions are aberrated.
 
 ## Explicit values and transformed stress flux
 

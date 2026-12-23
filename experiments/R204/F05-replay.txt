@@ -1,0 +1,10 @@
++ git rev-parse HEAD
+1513c97f25a59312dace3c36983e8f2bff486148
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R204/F05.py
+PASS F05 SI singular TOV, horizon margin, lapse, mass integral, guard threshold and R202 comparison
++ .venv/bin/python -B experiments/R202/F01.py
+PASS F01 signed lapse, TOV elimination, pressure moments, W-only bound, regular interior and surface

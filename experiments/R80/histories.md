@@ -8,7 +8,7 @@ Assume positive black-hole mass and the imported loss law
 
 `dM/dt = -g(M) ħ c⁴/(G² M²)`, with g(M)>0.
 
-For cutoff `0<M_f<M_0`, separation of variables gives exact elapsed model time and conditional Compton angular phase
+For cutoff `0<M_f<M_0`, require an integrable reciprocal 1/g for finite results, as clarified in [R206/F03](../R206/F03.md). Separation of variables gives exact elapsed model time and conditional Compton angular phase
 
 `t_ev = G²/(ħc⁴) integral_(Mf)^M0 M²/g(M) dM`,
 `Phi = integral M c² dt/ħ = G²/(ħ²c²) integral_(Mf)^M0 M³/g(M) dM`.
@@ -29,7 +29,7 @@ At q=3 lifetime has a logarithm; at q=4 phase has a logarithm. For example q=1 a
 
 ## T05 · Integrated Hubble-sphere mass history in flat dust+Lambda FLRW
 
-Assume spatially flat dust+Lambda, `a(t0)=1`, no radiation, `Omega_m+Omega_Lambda=1`, and H0 as stated. Then
+Assume expanding spatially flat dust+Lambda with positive matter fraction, `a(t0)=1`, no radiation, `Omega_m+Omega_Lambda=1`, and H0 as stated. Then
 
 `H(a)=H0 sqrt(Omega_m a^-3+Omega_Lambda)`,
 `M_H(a)=(4π/3)rho_m(c/H)^3 = Omega_m c³/(2G H0) * a^-3/[Omega_m a^-3+Omega_Lambda]^(3/2)`.

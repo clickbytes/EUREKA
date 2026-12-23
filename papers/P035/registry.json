@@ -1,12 +1,14 @@
 {
   "paper": "P035",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
-    "A01": "DD weak linear scalar model with adjustable kinetic coefficient k",
-    "A02": "Known distinct source and probe composition charges",
-    "A03": "Universal TC6 and historical E8b input",
-    "A04": "Calibrated transition sensitivity and potential"
+    "A01": "DD weak linear scalar model with adjustable kinetic coefficient k>0, no independent electromagnetic coupling",
+    "A02": "Two known distinct source compositions with calibrated signed D products",
+    "A03": "Universal TC6 at DD k=1 with d_g=d_h and historical E8b input",
+    "A04": "Clock log ratio has sensitivity contrast DeltaK to v/Lambda. Use calibrated dimensionless U>0.",
+    "A05": "d_q=d_h-d_g, alpha_X=d_g+d_q Q_X, D_E=d_q alpha_E, and delta ln(v/Lambda)=d_q varphi",
+    "A06": "Known probe composition contrast, calibrated Newtonian acceleration and measured positive mean"
   },
   "equations": [
     {
@@ -25,11 +27,11 @@
       "model": "Two-source inverse",
       "status": "CONDITIONAL",
       "parents": [
-        "A01",
-        "A02"
+        "A02",
+        "A05"
       ],
       "expression": "Y=(D2-D1)/(Q2-Q1); X=D1-YQ1",
-      "domain": "distinct Q and Y>=0",
+      "domain": "distinct Q and Y>0, or Y=0 with X=0 and free d_g",
       "check": "R82"
     },
     {
@@ -41,7 +43,7 @@
         "P031/F03"
       ],
       "expression": "f=d_g²/(1+d_g²); gamma=1-2f",
-      "domain": "universal coupling",
+      "domain": "universal coupling in DD normalization only",
       "check": "R82"
     },
     {
@@ -50,10 +52,11 @@
       "status": "CONDITIONAL",
       "parents": [
         "F01",
-        "F02"
+        "A05",
+        "A06"
       ],
       "expression": "D_E/k=eta a_bar/(g_N DeltaQ)",
-      "domain": "nonzero g_N, a_bar, DeltaQ",
+      "domain": "g_N>0, a_bar>0, DeltaQ nonzero",
       "check": "R82"
     },
     {
@@ -61,13 +64,12 @@
       "model": "Clock ratio",
       "status": "CONDITIONAL",
       "parents": [
+        "F01",
         "A04",
-        "F02",
-        "F04",
-        "P031/F05"
+        "A05"
       ],
-      "expression": "delta ln(nu_i/nu_j)=-DeltaK D_E U",
-      "domain": "known sensitivity or product ambiguity",
+      "expression": "delta ln(nu_i/nu_j)=-DeltaK D_E U/k",
+      "domain": "Known nonzero sensitivity and potential recover D_E/k. Product rank zero at DeltaK=D_E=0.",
       "check": "R82"
     }
   ]

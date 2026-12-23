@@ -42,13 +42,12 @@ I_A=T\frac{80}{9},\qquad I_B=T\frac{60}{8}=\frac{15T}{2},
 \]
 Restoring units, use \(M c^2d\tau\) with energy-times-time units, angular
 phase \(\Phi=I_E/\hbar\), and full cycles \(N=I_E/h=\Phi/(2\pi)\).
-Final endpoints, lab duration and total emitted photon four-momenta are
-identical, yet both the proper-time interval and stipulated target mass
+Final target four-momenta, lab duration and total emitted photon four-momenta are
+identical. The second release is at a different position in each order.
+Both the proper-time interval and stipulated target mass
 phase differ. The phase ansatz is not an operational transition clock.
 
-If the two photon energies are equal and opposite, reversing their order
-leaves the intermediate four-momentum unchanged, so both differences are
-zero. If emission occurs as a simultaneous balanced pair, the target remains
+**[R210/F03 correction](../R210/F03.md).** For equal positive photon energies and opposite directions, reversing the order reverses the intermediate momentum. The earlier claim of unchanged intermediate four-momentum was incorrect. Intermediate energy, invariant mass and speed magnitude are unchanged, so both rate differences are zero. If emission occurs as a simultaneous balanced pair, the target remains
 at rest throughout and likewise has no recoil-history difference. These
 controls isolate order-dependent recoil rather than total emitted energy.
 Any initial or final coasting segment common to both histories adds the

@@ -1,9 +1,9 @@
 {
   "paper": "P040",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
-    "A01": "Static leading-order spherical uniform interior with force-balanced thin shell, matched energies and radius",
+    "A01": "Static leading-order spherical uniform interior with force-balanced thin shell, matched interior energy Ei, shell energy Es and radius a within each pair",
     "A02": "Static linearized GR and prescribed conserved source",
     "A03": "Nonnegative pressures and interior/shell DEC caps",
     "A04": "Stipulated weak mediator, local mass and transition sensitivities, calibrated gains"
@@ -43,7 +43,7 @@
         "F01"
       ],
       "expression": "p<=min(Ei/V,2Es/(3V)); abs(Delta Q)<=6E(h-f)/5",
-      "domain": "fixed E,a, endpoint split 2/5,3/5",
+      "domain": "fixed a,Ei,Es within each pressure pair; maximum over pairs at fixed E,a has split 2/5,3/5 for mu>0 and E>0",
       "check": "R87"
     },
     {
@@ -69,7 +69,7 @@
         "F04"
       ],
       "expression": "mu=ln(r1 d1/(r2 d2))/(r2-r1)",
-      "domain": "nonzero same-sign reversed signals, common gain",
+      "domain": "a<r1<r2, nonzero same-sign reversed signals, common gain, physical inverse mu>=0",
       "check": "R87"
     }
   ]

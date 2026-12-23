@@ -1,0 +1,14 @@
++ git rev-parse HEAD
+29bf96e1a1d8ab92e8045d13e4183f05b3b2ca7c
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R210/F04.py
+PASS F04 positive mixtures, matched moments, band jump, polynomial cancellation and cubic endpoint kernels
++ .venv/bin/python -B experiments/R210/F05.py
+PASS F05 moment laws, derivatives, two boundary coefficients, strict interior gap and rejected moments
++ .venv/bin/python -B experiments/R210/F04.py
+PASS F04 positive mixtures, matched moments, band jump, polynomial cancellation and cubic endpoint kernels
++ .venv/bin/python -B experiments/R210/F05.py
+PASS F05 moment laws, derivatives, two boundary coefficients, strict interior gap and rejected moments

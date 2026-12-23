@@ -1,0 +1,25 @@
++ git rev-parse HEAD
+ba2190eb697b3d1d6888067cfba87f0f0a4ee281
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity,mass-confusion}
++ git -C related/SEED rev-parse HEAD
+04680c8c23ed664c83dd51f4ec4219f6e90e0322
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity,mass-confusion}
++ git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
+27f8d868ed16cc121bd908dd641cb5859611d6a4
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity,mass-confusion}
++ git -C related/time-matters rev-parse HEAD
+4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity,mass-confusion}
++ git -C related/objectivity rev-parse HEAD
+fa10bc3c638e98bb2607ba72ccc7e8e1f99a477d
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity,mass-confusion}
++ git -C related/mass-confusion rev-parse HEAD
+81f9c6d0a154d31adfbe349c9c9fe3fd56e9613f
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -B -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R205/F01.py
+PASS F01 lattice inverse, species, negative bias, continuum, joint inverse, flat P
++ .venv/bin/python -B experiments/R205/F03.py
+PASS F03 inverse, proportional and pure scales, contrast, static action, energy controls

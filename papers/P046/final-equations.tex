@@ -1,21 +1,23 @@
 \titleline{Matched-speed dual and consistency}
-$H=Uf(z)$, $z=pc/U$, $\beta=f'(z)$; $g=f-z\beta$.
+$H=Uf(z)$, $U>0$, $z=pc/U$, $\beta=f'(z)$, $g=f-z\beta$.
+Even $C^2$ strictly convex $f$, $f(0)=1$, $f'$ onto $(-1,1)$.
 \heading{F01 \quad Legendre inverse}
 \[
  \boxed{z=-g'(\beta),\quad f(z)=g-\beta g',\quad
  f(z)=\sup_{|\beta|<1}(\beta z+g(\beta))}.
 \]
-Strict convex/concave dual pair with stated endpoint slope map.
+$g''=-1/f''$ where $f''>0$. Strict convexity alone need not give
+positive curvature at every point.
 \heading{F02 \quad Stable energy envelope}
 \[
- \boxed{\|f_1-f_2\|_\infty\le\|g_1-g_2\|_\infty}.
+ \boxed{\|f_{1,I}-f_{2,I}\|_\infty\le\|g_1-g_2\|_{\infty,I}}.
 \]
-Common dual domain. For sparse readings lower envelope
-$\max_j(\beta_j z+g_j^{\rm lo})$; upper requires additional
-slope bound or support information.
+Restrict both suprema to the same speed domain $I$.
+For $I=[-B,B]$, $0<B<1$, $f_I=f$ where $|f'(z)|\le B$.
+With readings in $I$, $\max_j(\beta_j z+g_j^{\rm lo})\le f_I(z)\le1+B|z|$.
 \heading{F03 \quad Conditional share}
 \[
- R=b+(1-b)g,\quad R''(0)=-(1-b)/f''(0).
+ R=b+(1-b)g,\quad R''(0)=-(1-b)/f''(0),\quad f''(0)>0.
 \]
 Calibrated $f''(0)=1$ gives $b=1+R''(0)$.
 \heading{F04 \quad Convex mixture of rates}
@@ -28,8 +30,8 @@ $g_L=1-\ln(1-\beta^2)/2-\beta\operatorname{atanh}\beta$.
 $\lambda\in[0,1]$; SEED norm exceeds one for $\lambda>0$,
 $0<|\beta|<1$.
 \heading{F05 \quad Finite interval test}
-$\beta_2>\beta_1$ and monotone $z$:
+$\beta_2>\beta_1$ and nondecreasing $z$:
 \[
  \boxed{z_1\le-\frac{g_2-g_1}{\beta_2-\beta_1}\le z_2}.
 \]
-Calibrated coordinates. Broaden by endpoint measurement intervals.
+Strict for strictly increasing $z$. Use calibrated coordinates and endpoint measurement intervals.

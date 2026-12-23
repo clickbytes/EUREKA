@@ -1,0 +1,22 @@
++ git rev-parse HEAD
+d13ed80b89d95f3a096d52be8f532643bf2e73e6
++ for repo in related/{SPECIAL-THEORY-OF-OBJECTIVITY,objectivity}
++ git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
+27f8d868ed16cc121bd908dd641cb5859611d6a4
++ git -C related/SPECIAL-THEORY-OF-OBJECTIVITY show HEAD:proofs/trace.py
++ sha256sum
+4c9bca2a7b63b38210cee5b367d4c600613c293aa8e9b270ee013b24526b6ab0  -
++ for repo in related/{SPECIAL-THEORY-OF-OBJECTIVITY,objectivity}
++ git -C related/objectivity rev-parse HEAD
+fa10bc3c638e98bb2607ba72ccc7e8e1f99a477d
++ git -C related/objectivity show HEAD:proofs/trace.py
++ sha256sum
+4c9bca2a7b63b38210cee5b367d4c600613c293aa8e9b270ee013b24526b6ab0  -
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -B -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R207/F01.py
+PASS F01 scalar sign, endpoint flux, Maxwell, periodic invariant and null branches
++ .venv/bin/python -B experiments/R207/F02.py
+PASS F02 nonminimal tensor, trace-insufficient zero, Proca signs and equal records

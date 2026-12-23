@@ -49,7 +49,7 @@ $$
 G_* = 1+\frac{m^2}{q}\left(\frac1{\sqrt{1-(q/m)^2}}-1\right).
 $$
 
-At equality the unique speed law puts weight $m^2/q$ at $q/m$ and the rest at zero. Below it the moments and the budget conflict. A measured **exact** mean gamma above the minimum is still an open case. Requiring a common upper bound is weaker than matching that moment.
+At equality the unique speed law puts weight $m^2/q$ at $q/m$ and the rest at zero. Below it the moments and the budget conflict. At this session a measured **exact** mean gamma above the minimum remained open. Requiring a common upper bound is weaker than matching that moment. The later [E-062 result](../experiments/R122/proof.md) establishes the sharp rate for its fixed interior moments and exact mean gamma.
 
 ## 3. Which formulas agree between projects?
 

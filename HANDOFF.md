@@ -1,6 +1,8 @@
 # Current checkpoint · 2026-12-23
 
-[Next 45 minutes · R200](docs/STO-R200-45-MIN.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
+[Next 45 minutes · Findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Queued STO plan · R200](docs/STO-R200-45-MIN.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
+
+[Session 20 · Findings review](FINDINGS/session-20.md) · [Review index](FINDINGS/REVIEW.md) · [R211 plan](experiments/R211/PLAN.md)
 
 [Session 19 · One calibration](FINDINGS/session-19.md) · [P101](papers/P101/paper.pdf) · [R200 · Next plan](experiments/R200/PLAN.md) · [Replay and next action](#2026-12-23--session-19--r199)
 
@@ -1078,3 +1080,43 @@ The [run](experiments/R199/RUN-001.md) records the floating division error and w
 **Next graph.** P101/F05 → [R200 plan 1f25e00](experiments/R200/PLAN.md) → F01 common actions → independent F02 exact construction and F03 interval challenge → F04 unknown weights → F05 gain comparison. [45-minute schedule](docs/STO-R200-45-MIN.md). Linked exposures remain open. No R200 evidence.
 
 Next action — on a branch from updated main, start R200/F01 by writing the two constituent actions and the union before applying the three readout gains.
+
+## 2026-12-23 · Session 20 · Findings review
+
+[Session summary](FINDINGS/session-20.md) · [Review index](FINDINGS/REVIEW.md) · [Release guide](FINDINGS/sto-v0.3.1/README.md).
+
+Base v0.3.0 0803cdae1ceb2643e1b80d245ab905a0c01433eb; STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Other lab pins are unchanged in docs/pins.json. Audit campaign under the owner's 45-minute coordination request, three workers and coordinator. Earlier [baseline review](experiments/R201/audit/baseline-review.md) retained the complete traceability matrix of 156 evidence entries.
+
+| Batch | Plan | Evidence | Execution |
+|---|---|---|---|
+| R201 | 7927be2 | E-157 | e26baf5 |
+| R202 | c6efa58 | E-158 | 8da3a8f |
+| R203 | 7e0eeb7 | E-159 | e857403 |
+| R204 | c8f06ae | E-160 | e5ba8ef |
+| R205 | 838088e | E-161 | 75c27d1 |
+| R206 | f852b4d | E-162 | d13ed80 |
+| R207 | a0d7f0b | E-163 | 3d782ef |
+| R208 | a736536 | E-164 | 8739790 |
+| R209 | 6a93ddb | E-165 | e3e96a2 |
+| R210 | 0a02fbf | E-166 | ead813d |
+
+50 scoped analytical audit targets. Scheduled throughput 66.67 targets per hour over the 45-minute slot, including publication. This metric counts review targets, not new physical discoveries or complete rederivations of each evidence entry. The 10× benchmark is unevaluated. All 166 evidence IDs have linked plan/result/check. The review index records 62 conditional reviewed entries and 104 awaiting review. Some conditional entries contain additional unreviewed claims. All evidence statements remain subject to stated model assumptions.
+
+New or corrected mathematical results include the integral TOV mass multiplier 1/sqrt(1+16W+3W²) in the regular no-horizon domain, the continuity-dependent duration interval and supremum for clocks, the singular-ramp obstruction to a derivative-only acceleration bound, and the five-point noisy angular CDF width incorporating measured-center errors. The review notes record exact counterexamples for invalid scope shortcuts. Revised papers and final equation sheets retain their previous revisions in Git. Build logs preserve compiler issues and corrected replays. Historical ODE/numerical runs remained read-only; exact controls ran separately. The [R207 board attempt](experiments/R207/board-attempt.txt) records stale atlas and guarded translation mismatch caused by the reviewed P022/F03 domain revision; the expected snapshot was updated only for the unchanged formula with its corrected premise, and B02 passed.
+
+Commands from the documented root environment:
+
+~~~sh
+.venv/bin/python -VV
+git rev-parse HEAD
+git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
+.venv/bin/python tools/check.py --analytical --write
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff 0803cdae HEAD --check
+~~~
+
+The batch folders contain F01–F05 controls, independent review records and affected paper build command logs. The full pinned release replay is distributed as verification.txt and the [verification notes](FINDINGS/sto-v0.3.1/verification.md) describe the HTML and reports. The audit report is reproduced from its checked-in Python source. R210 has no registry edits. No source lab revision or worktree altered by this campaign.
+
+**Next graph.** R210 → [R211 frozen plan](experiments/R211/PLAN.md) → F01 dual certificate, F02 emission prefix → F03 regularity and F04 scan stability → F05 calibration → independent challenge. [45-minute schedule](docs/FINDINGS-AUDIT-NEXT.md). R200 remains queued as a separate atlas question. Next action — begin R211/F01 by reviewing P056 and R104's exact finite-dual assumptions before deriving the certificate.

@@ -1,0 +1,17 @@
++ git rev-parse HEAD
+0a02fbfcc44f32fba8c8d2cde15ef1f60c637356
++ for repo in related/{SEED,time-matters,objectivity}
++ git -C related/SEED rev-parse HEAD
+04680c8c23ed664c83dd51f4ec4219f6e90e0322
++ for repo in related/{SEED,time-matters,objectivity}
++ git -C related/time-matters rev-parse HEAD
+4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1
++ for repo in related/{SEED,time-matters,objectivity}
++ git -C related/objectivity rev-parse HEAD
+fa10bc3c638e98bb2607ba72ccc7e8e1f99a477d
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -B -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R209/F01.py
+PASS F01 zero curvature, common domain, rate mixture, calibration and exact hybrid test

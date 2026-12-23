@@ -1,14 +1,14 @@
 {
   "paper": "P034",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "Four-dimensional GR with signature (-,+,+,+), kappa=8piG/c^4 and positive four-volume measure",
     "A02": "Closure Lambda=kappa<T>_4/4 is conditional on the separate global premise <R>_4=0",
-    "A03": "Finite nonzero regulated history volume; exact additive cell volumes and trace integrals",
+    "A03": "Finite positive regulated history volume, integrable trace, exact finite partitions with positive cell volumes and additive trace integrals",
     "A04": "Perfect-fluid sign argument assumes eps>=0 and P>=0; w bounds are history-wide",
     "A05": "Flat dust+positive-Lambda and closed-dust cycloid are GR histories used as conditional algebra controls, not O5 solutions",
-    "A06": "Vacuum shift is T^vac_munu=-rho g_munu; varying shifts require compensating dynamics for conservation"
+    "A06": "At fixed metric and domain T^vac_munu=-rho g_munu. For differentiable shifts a nonzero gradient requires a compensating divergence for total conservation."
   },
   "equations": [
     {
@@ -46,7 +46,7 @@
         "A05"
       ],
       "expression": "<T>=-(64/35)rho_max c^2; Lambda_O5=-12/(35A^2)",
-      "domain": "full closed-dust GR cycloid; closure remains conditional",
+      "domain": "full closed-dust GR cycloid; rho_max is density at maximum expansion; closure remains conditional",
       "check": "R81"
     },
     {
@@ -71,7 +71,7 @@
         "A02",
         "A04"
       ],
-      "expression": "Lambda_O5=kappa<T>_4/4; Lambda>0 iff integral(3P-eps)dV4>0",
+      "expression": "Lambda_O5=kappa<T>_4/4; Lambda>0 iff integral(3P-eps)dV4>0; for dust plus stiff matter, iff 2 integral(eps_stiff dV4)>integral(eps_dust dV4)",
       "domain": "global <R>_4=0 and declared history",
       "check": "R81"
     }

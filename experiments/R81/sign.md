@@ -16,13 +16,13 @@ This is not a local sign rule. If a spacetime-wide cap `0<=w<=wmax<=1/3` holds w
 
 `(3wmin-1)<eps>_4 <= <T>_4 <= (3wmax-1)<eps>_4`.
 
-For a history split into low- and high-w portions with four-volume energy integrals `E_L=integral_L eps dV4`, `E_H=integral_H eps dV4`, and constant w_L<1/3<w_H, the exact condition is
+For a history split into low- and high-w portions with four-volume energy integrals `E_L=integral_L eps dV4`, `E_H=integral_H eps dV4`, and constant w_L<1/3<w_H, the exact condition for E_L>0 is
 
 `Lambda>0 iff E_H/E_L > (1-3w_L)/(3w_H-1)`.
 
-For dust plus a stiff component (w_L=0,w_H=1), the stiff component must carry more than half of the integrated energy-density × four-volume weight. If w_H=1/3, no finite fraction suffices: the high component has zero trace and dust remains negative.
+For dust plus a stiff component (w_L=0,w_H=1), the stiff component must carry more than one third of the combined integrated energy-density × four-volume weight, equivalently 2E_H>E_L. The undivided inequality includes E_L=0. If w_H=1/3, no finite fraction suffices: the high component has zero trace and dust remains negative.
 
-Examples (all conditional perfect-fluid records): dust gives `T=-eps<0` and Lambda<0; radiation w=1/3 gives T=0; stiff fluid w=1 gives T=2eps>0 and Lambda>0. A dust/stiff mixture changes sign exactly at equal weighted contributions. These countermodels show why collapse is not implied by closure alone without a history-wide equation-of-state/sign premise.
+Examples (all conditional perfect-fluid records): dust gives `T=-eps<0` and Lambda<0; radiation w=1/3 gives T=0; stiff fluid w=1 gives T=2eps>0 and Lambda>0. A dust/stiff mixture has zero trace precisely at E_H=E_L/2. These countermodels show why collapse is not implied by closure alone without a history-wide equation-of-state/sign premise.
 
 ## Comparison with pinned claims and static-star result
 
@@ -39,3 +39,7 @@ P025/F05 concerns a static Tolman-weighted mass identity with weight `(eps+3P)N 
 ## Verification
 
 `sign_check.py` checks the trace/closure dimensions and inequalities symbolically, verifies dust/radiation/stiff and mixture thresholds exactly, and checks positive/nonpositive examples at 50 digits. No empirical inputs are used.
+
+## R206/F04 correction
+
+The [earlier version](https://github.com/clickbytes/EUREKA/blob/f852b4d/experiments/R81/sign.md) misstated the stiff share. The historical control used −1+2r, with r=E_H/E_L, and correctly checked the zero at r=1/2 despite a comment claiming r=1. The share E_H/(E_L+E_H) at contact is 1/3. See [R206/F04](../R206/F04.md).

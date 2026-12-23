@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P047 / REV 2}
+\newcommand{\paperid}{P047 / REV 3}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -17,7 +17,7 @@ For a homogeneous cold system of fixed particle count,
 vary $E=\epsilon(n)V$, $n=N_{\rm part}/V$.
 The reversible pressure is $P=n\epsilon'-\epsilon$.
 Integration determines $\epsilon/n$ up to an additive
-per-particle constant $C$. This changes the energy density,
+per-particle constant $C_*=\epsilon(n_*)/n_*$ for a fixed positive reference density. This changes the energy density,
 chemical potential and stress trace even when the pressure
 curve is fully measured. P001's free-motion energy-origin
 ambiguity has a related derivative structure, with different
@@ -27,14 +27,14 @@ In a static cold perfect fluid with positive enthalpy,
 $dP=n\,d\mu_{\rm ch}$, $\epsilon+P=n\mu_{\rm ch}$.
 Hydrostatic conservation implies $N\mu_{\rm ch}=$ constant,
 the Klein relation used in STO E9b. Write
-$\mu_{\rm ch}=C+q(n)$ with $q$ known from the pressure curve.
-Two calibrated lapse/density readings identify $C$ when their
-lapse ratio differs from one. Equal offset values with equal lapse leave C unidentified; unequal lapse then violates positive chemical potential. The inverse error grows as
+$\mu_{\rm ch}=C_*+q(n)$ with $q$ known from the pressure curve.
+Two calibrated lapse/density readings identify $C_*$ when their
+lapse ratio differs from one. Equal offset values with equal lapse leave $C_*$ unidentified; unequal lapse then violates positive chemical potential. The inverse error grows as
 the ratio approaches one; an independent chemical potential
 at one state fixes the constant directly.
 \heading{03 \quad Admissibility and sound}
-For $P=Kn^\Gamma$, $\Gamma>1$, the energy is
-$Cn+P/(\Gamma-1)$. DEC and causal sound speed give two lower
+For $P=Kn^\Gamma$, $K>0$, $\Gamma>1$, the energy density is
+$Cn+P/(\Gamma-1)$ with $C=C_*-K n_*^{\Gamma-1}/(\Gamma-1)$. DEC and causal sound speed give two lower
 bounds on $C$. For $1<\Gamma<2$ the stronger bound is at the
 lowest available density; for $\Gamma>2$ it is the causal
 bound at the highest. The $\Gamma=2$ case requires $C\ge0$.
@@ -47,7 +47,7 @@ stability and stellar solutions require additional constraints.
 In a static isotropic spherical geometry with $G=c=1$,
 use the TOV equation to invert the local energy density from
 $r,m,P,P'$ if $r>2m>0$ and the active coefficient is nonzero.
-A calibrated density $n$ then determines $C$ for the
+Zero pressure alone need not mean zero energy density. At $P=P'=0$ the inverse gives zero. A calibrated density $n$ then determines $C$ for the
 known pressure law. This requires an independent mass/geometry
 record. The pressure derivative alone omits that information.
 Near the horizon the forward gradient can diverge, and
@@ -69,7 +69,7 @@ composition is a preparation input. Chemical-potential
 differences over composition and one absolute energy
 calibration recover the null function within the stated class.
 \heading{References and audit}
-{\small R94 plan frozen at \texttt{911bad0}. STO E9b/E10:
+{\small R209/F02 clarifies integration constants. R94 plan frozen at \texttt{911bad0}. STO E9b/E10:
 \texttt{27f8d868ed16}; SIRA R74: \texttt{c3aba9c3d567};
 MATTER thermodynamic sector notes: \texttt{bd4b4f2ed3e8};
 mass-confusion C-0003: \texttt{81f9c6d0a154}.

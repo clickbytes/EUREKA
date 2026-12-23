@@ -1,0 +1,24 @@
++ git rev-parse HEAD
+75c27d151ad16151c7563b6798e5a142cfb48e5a
++ for repo in related/{SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity}
++ git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
+27f8d868ed16cc121bd908dd641cb5859611d6a4
++ for repo in related/{SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity}
++ git -C related/time-matters rev-parse HEAD
+4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1
++ for repo in related/{SPECIAL-THEORY-OF-OBJECTIVITY,time-matters,objectivity}
++ git -C related/objectivity rev-parse HEAD
+fa10bc3c638e98bb2607ba72ccc7e8e1f99a477d
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -B -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R206/F01.py
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/R206/F01.py", line 22, in <module>
+    assert df.subs({a:3,b:2,d:6,e:4})==0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
++ sed -i 's/assert df.subs({a:3,b:2,d:6,e:4})==0/assert s.cancel(df.subs({a:3,b:2,d:6,e:4}))==0/' experiments/R206/F01.py
++ .venv/bin/python -B experiments/R206/F01.py
+PASS F01 orthogonality, momentum, conformal action, composition, optical sign, rank

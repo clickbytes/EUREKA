@@ -24,7 +24,7 @@ Longitudinal signed impulses and the same velocity orientation are required. No 
 
     d[H₂(q)−H₁(q)]/dx = K₂−K₁ < 0.
 
-For x∈[0,U₁) both endpoints remain admissible. The compatible beat range is the interval from the limiting value at U₁ (excluded) to the value at zero (included). Every interior reading fixes x uniquely. At the excluded endpoint use the limiting expression in §1 for state 1, and also for state 2 if j=Q. At q=0 the beat is Q for all x. Unknown q calibration invalidates the inversion. For R164's example U₁=81/70 J, U₂=151/70 J, b=3/5 and Y=81/100 J give j=1/2 J. At q=54/35 J the gap 513/700 J occurs at x=0. Thus the absolute J pair is (0,1/2) J in this restricted family.
+For x∈[0,U₁) both internal states have positive M, including j=0 and j=Q. The parameter value x=U₁ is excluded. The compatible beat range is the interval from the limiting value at U₁ (excluded) to the value at zero (included). Every interior reading fixes x uniquely. At the excluded endpoint use the limiting expression in §1 for state 1, and also for state 2 if j=Q. At q=0 the beat is Q for all x. Unknown q calibration invalidates the inversion. For R164's example U₁=81/70 J, U₂=151/70 J, b=3/5 and Y=81/100 J give j=1/2 J. At q=54/35 J the gap 513/700 J occurs at x=0. Thus the absolute J pair is (0,1/2) J in this restricted family.
 
 ## 3. Two same-momentum beats alone can be ambiguous
 
@@ -60,3 +60,5 @@ when comparing the two separately calibrated predictions. If both are asserted t
 For fixed measured j and q, intersect a closed beat error interval with the range in §2, then invert the decreasing map, exchanging endpoints and keeping any open end. On a calibrated compact x interval, let μ=min(K₁−K₂)>0. An error radius δφ at known time T gives an x radius at most ℏδφ/(Tμ) around an exact compatible reading. With a bounded transfer error δY the j radius before clipping is 2δY/(1−t)². Propagate it through the beat using |∂D/∂j|=K₂≤1/2, taking μ over all admissible intermediate parameters. The resulting conservative numerator is ℏδφ/T+δY/(1−t)². If phase winding is unknown take the union over possible integers. The near-rest and zero-q limits lose conditioning. No laboratory error distribution is assumed.
 
 P098 excludes a particular exchange explanation for persistent ideal channels. It neither certifies the Legendre law nor provides a clock generator. If an unknown exchange term contaminates Y, the premise of §2 must be restored by a measured correction or an independent bound. An exchange assignment alone supplies no independent beat prediction.
+
+[R202/F03 review](../R202/F03.md) clarifies the open parameter boundary, derives both inverse sensitivities and distinguishes the two calibration procedures.

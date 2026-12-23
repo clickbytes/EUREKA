@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P048 / REV 2}
+\newcommand{\paperid}{P048 / REV 3}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -13,10 +13,10 @@ entropy and energy without changing pressure. Explicit positive
 models share $P=n^2$ and a zero-temperature entropy limit but
 different caloric responses.
 \heading{02 \quad Caloric calibration}
-Adding $nC(T)$ changes entropy by $-n C'$ and heat capacity
+Assume two temperature derivatives for heat capacity. Adding $nC(T)$ changes entropy by $-n C'$ and heat capacity
 at fixed density by $-nT C''$. Continuous entropy data recover
-$C$ up to a constant; heat capacity data recover it up to
-an affine function. A zero-temperature entropy condition can
+$C$ up to a constant; heat capacity data at $T>0$ recover it up to
+an affine function. At $T=0$, a finite $C''$ gives no heat-capacity contrast. A zero-temperature entropy condition can
 fix the slope where derivatives exist, and absolute energy
 fixes the intercept. Finite derivative readings leave smooth
 hidden perturbations between samples.
@@ -43,7 +43,7 @@ potential difference $C_x$. Independently measured derivatives
 must have vanishing circulation; a compatible continuous
 record determines $C$ up to an absolute energy calibration.
 \heading{References and audit}
-{\small R95 plan \texttt{c9a1e31}; P047/P045; STO \texttt{27f8d868}
+{\small R209/F03 clarifies derivative domains. R95 plan \texttt{c9a1e31}; P047/P045; STO \texttt{27f8d868}
 E9b/E10, SIRA \texttt{c3aba9c3} R74, MATTER \texttt{bd4b4f2}.
 Tolman--Ehrenfest (1930), DOI 10.1103/PhysRev.36.1791 and
 Klein (1949), DOI 10.1103/RevModPhys.21.531 (abstracts).

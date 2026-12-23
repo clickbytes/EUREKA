@@ -1,6 +1,6 @@
 {
   "paper": "P024",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "time-matters D1-065 continuum model at 4ba43553, fixed U0, shares b in [0,1]",
@@ -53,8 +53,8 @@
         "A02",
         "P022/F03"
       ],
-      "expression": "R_p=v_x; hybrid residual=b c² p U/E³",
-      "domain": "candidate mixed model with U=U0+x",
+      "expression": "R_p=v_x; hybrid residual=b c² p U/((pc)²+U²)^(3/2)",
+      "domain": "Hybrid uses U=U0+x in both root factors. Native D1 uses M=U0+(1−b)x.",
       "check": "R71"
     },
     {

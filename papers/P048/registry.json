@@ -1,9 +1,9 @@
 {
   "paper": "P048",
-  "revision": 2,
+  "revision": 3,
   "state": "working-paper",
   "assumptions": {
-    "A01": "Warm differentiable Helmholtz free density, fixed-T compression",
+    "A01": "Warm differentiable Helmholtz free density, twice temperature-differentiable for heat capacity, fixed-T compression",
     "A02": "Static isotropic perfect fluid in local reversible thermal and chemical equilibrium, calibrated thermodynamic sensors, Tolman and Klein equilibrium premises",
     "A03": "Static spherical anisotropic conservation with positive enthalpy",
     "A04": "Warm composition ray and calibrated residual derivatives"
@@ -30,7 +30,7 @@
         "F01"
       ],
       "expression": "delta s=-n C_prime; delta cV=-nT C_doubleprime",
-      "domain": "differentiable warm EOS",
+      "domain": "n>0, first T derivative for entropy and second for heat capacity; recover C_doubleprime only at T>0, finite one-sided curvature at T=0 gives zero heat-capacity contrast",
       "check": "R95"
     },
     {
@@ -54,7 +54,7 @@
         "F03"
       ],
       "expression": "(ln N)_prime=-p_r_prime/w+2Delta/(r w)",
-      "domain": "static spherical conservation, positive enthalpy",
+      "domain": "static spherical conservation at r>0, positive radial enthalpy; F03 is the isotropic comparison",
       "check": "R95"
     },
     {

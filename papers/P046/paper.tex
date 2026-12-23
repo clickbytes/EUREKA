@@ -1,24 +1,31 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P046 / REV 1}
+\newcommand{\paperid}{P046 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
 \titleline{Dispersion reconstruction from phase rates}
 \heading{01 \quad Legendre reconstruction}
-For $H=Uf(z)$ with even strictly convex $f$ and
-$\beta=f'(z)$, the matched-speed phase factor is $g=f-z\beta$.
-Differentiating gives $g'=-z$, $g''=-1/f''$.
-Conversely a smooth strictly concave $g$ with the required
-endpoint slope map defines the dual
-$f(z)=\sup_{|\beta|<1}(\beta z+g(\beta))$.
+For $H=Uf(z)$ with even $C^2$ strictly convex $f$ and
+$\beta=f'(z)$ onto $(-1,1)$, the matched-speed phase factor
+$g(\beta)=f(z)-z\beta$ is the minimum of $f(y)-y\beta$ at $y=z$.
+For $\beta_1<\beta_2$ the two minimizers bound the secant of $g$
+between $-z_2$ and $-z_1$. Continuity gives $g'=-z$.
+Only where $f''>0$ do we have $g''=-1/f''$.
+Strict convexity allows isolated zeros of $f''$.
+Conversely a strictly concave $C^1$ rate with $-g'$ onto
+the real line defines $f(z)=\sup_{|\beta|<1}(\beta z+g(\beta))$.
+Recovering a $C^2$ law is guaranteed if $g$ is $C^2$ with $g''<0$.
 The root and logcosh matched-speed rate functions recover
 their original source dispersions exactly.
 \heading{02 \quad Finite information}
 Uniform error at most $\epsilon$ in $g$ on a common dual domain
-gives energy error at most $\epsilon$ in the corresponding restricted
+gives normalized energy error at most $\epsilon$ in the corresponding restricted
 supremum. Sparse measurements provide supporting-line lower bounds.
-A calibrated Lipschitz bound supplies upper cones and a finite
-energy upper enclosure on a compact domain. Point readings alone
+Concavity, evenness and $g(0)=1$ give $g\le1$. Since $|\beta|<1$, $f\le1+|z|$.
+A Lipschitz bound supplies upper cones on compact domains.
+For a closed speed interval the restricted dual equals the
+full dual exactly when $f'(z)$ lies in the interval.
+Point readings alone
 leave between-sample functions free; deriving $z=-g'$ requires
 further regularity. Boundary and domain truncation matter when
 claiming a full dispersion reconstruction.
@@ -48,6 +55,7 @@ satisfies that additional equality throughout the domain.
 For a common model, $-\Delta g/\Delta\beta$ equals the
 average calibrated $z$ over the speed interval.
 Monotonicity puts that average between endpoint momenta.
+For strict increase both inequalities are strict.
 A finite sensor interval gives a necessary consistency bound
 without differentiating noisy data.
 For root momentum mixed with logcosh rate, the interval
@@ -56,10 +64,11 @@ the hybrid even with endpoint rate errors $10^{-5}$ and
 momentum errors $.001$. The comparison assumes the speed
 and phase scale calibrations and declared measurement class.
 \heading{References and audit}
-{\small R93 frozen plan \texttt{9ac5e4b}; SEED \texttt{04680c8}
+{\small\raggedright R93 frozen plan \texttt{9ac5e4b}; SEED \texttt{04680c8}
 dispersion control, time-matters \texttt{4ba43553} D1-065/D1-078,
 P001, P016, P024, P044 and P045. R93 inverse, calibration,
 mixture and consistency evidence. Exact and 60-digit controls.
+R209/F01 corrects the zero-curvature and compact-domain cases.
 Conditional phase-rate model and calibrated coordinates.}
 \finalpage
 \end{document}

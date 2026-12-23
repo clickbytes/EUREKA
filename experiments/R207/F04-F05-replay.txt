@@ -1,0 +1,10 @@
++ git rev-parse HEAD
+a736536b886bc663658e695e05dcda0b48f50876
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R207/F04.py
+PASS F04 Green normalization and jump, balanced shell, long-range contrast, exact positive radial aliases
++ .venv/bin/python -B experiments/R207/F05.py
+PASS F05 normalized charges, metric and jump, matched DEC optimum, split-change obstruction

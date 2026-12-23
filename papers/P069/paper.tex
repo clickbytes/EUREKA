@@ -1,21 +1,23 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P069 / REV 1}
+\newcommand{\paperid}{P069 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
 \titleline{A common modulus of reconstruction}
 \heading{01 \quad When is exact reconstruction stable?}
-Let $X$ be the admissible state space, $R:X\to S$ its record in a metric
+Let $X$ be a nonempty state space, $R:X\to S$ its record in a metric
 space, and $Y:X\to\mathbb R$ a bounded target. Exact reconstruction means
 that $Y$ is constant on each exact record fibre, as in P016/F01. Define
 the record modulus
 \[
 \omega(\delta)=\sup\{|Y(x)-Y(x')|:d_S(Rx,Rx')\le\delta\}.
 \]
-If $X$ is compact and $R,Y$ continuous, a sequence of pairs with record
-distance tending to zero has a convergent subsequence. Its limit is an
-exact fibre pair, so exactness and continuity force target difference to
-zero. Thus $\omega(\delta)\to0$. The hypotheses matter: on the
+For compact $X$ and continuous $R,Y$, the joint image $C=(R,Y)(X)$
+is compact in $S\times\mathbb R$. For $\eta>0$ the pairs in $C^2$ with
+target gap at least $\eta$ form a compact set. Unless empty, it has a
+minimum record distance, positive by exactness. Thus for small enough
+$\delta$, $\omega(\delta)\le\eta$, also true for an empty set of pairs.
+Hence $\omega(\delta)\to0$. On the
 noncompact space $(0,\infty)$, $R(x)=x$ and $Y(x)=\sin(x^2)$ give exact
 reconstruction with bounded target but no uniform modulus. The pairs
 $\sqrt{2\pi n+\pi/2}$ and $\sqrt{2\pi n+3\pi/2}$ have record distance
@@ -80,12 +82,16 @@ determines $Y$ exactly; the new radius is zero.
 
 \heading{06 \quad Units and unknown offsets}
 If the record metric scales by $a>0$ and the scalar target changes to
-$bY+c$, its modulus is $|b|\omega(\delta/a)$. If an unobserved scalar
-offset in $[-B,B]$ enters the record additively, two records can be
-brought within $\delta$ exactly when the original distance is at most
-$\delta+2B$. Thus the augmented-state modulus is
-$\omega(\delta+2B)$. This uses an independent nuisance choice under
-each candidate and fails for an offset already eliminated by differences.
+$bY+c$, its modulus is $|b|\omega(\delta/a)$. For a real record with
+absolute distance $d$, allow each candidate its own additive shift in
+$[-B,B]$, $B\ge0$. Opposite half-shifts realize every difference in
+$[-2B,2B]$. The least distance is $\max(0,d-2B)$, giving modulus
+$\omega(\delta+2B)$. An identical shift in both candidates cancels.
+
+For vector records $(0,0)$ and $(1,-1)$, shift both coordinates of
+each record by the same scalar within that record. For shift difference
+$h$, the sup distance is $\max(|1+h|,|-1+h|)=1+|h|$. Its minimum
+is 1 even when $B=1/2$, where the scalar formula would give zero.
 
 \newpage
 \banner{WORKING PAPER}
@@ -127,6 +133,6 @@ is unique, so no such lower bound applies.
 \heading{References and audit}
 \raggedright
 P016/F01--F03, P054/F01 and F04--F05, P059/F02, P062/F02--F03,
-P063/F02 and F05. R116 (d7436e6), direct supplement (0fb3148).
+P063/F02 and F05. R116 (d7436e6), direct supplement (0fb3148). R201/F01 corrects the compactness proof and offset domain.
 \finalpage
 \end{document}

@@ -34,7 +34,7 @@ At fixed total $E=E_i+E_s$, the pressure cap is maximized when the two caps are 
 \frac{3E_i}{4\pi a^3}=\frac{E_s}{2\pi a^3},\quad
 E_i=\frac{2E}{5},\quad E_s=\frac{3E}{5},\quad p_{*,\max}=\frac{3E}{10\pi a^3}.
 \]
-Thus the sharp global charge contrast is $3E|C_\mu|/(10\pi a^3)$. This optimum is attained and saturates both local DEC pressure caps at the endpoint $p=p_*$. The maximizing split is a model-level bound; it does not establish a realizable material shell.
+Optimizing over splits held fixed within each pair, the sharp charge contrast is $3E|C_\mu|/(10\pi a^3)$. This optimum is attained and saturates both local DEC pressure caps at the endpoint $p=p_*$. The maximizing split is a model-level bound; it does not establish a realizable material shell.
 
 The uniform interior and shell pieces should not be mistaken for an uncancelled global virial trace. At $\mu=0$ their pressure coefficients cancel exactly, as required by the finite-system force balance. At finite range they have different radial form factors, so the cancellation is incomplete.
 

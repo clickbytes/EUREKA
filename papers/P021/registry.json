@@ -1,10 +1,10 @@
 {
   "paper": "P021",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
-    "A01": "Constant mass standard relativistic point-particle, P019 rest-to-rest, positive laboratory mechanical work",
-    "A02": "Stationary strip, global Lipschitz pressure, finite exact sensor positions and bounded pressure intervals"
+    "A01": "Standard relativistic point particle of constant mass m>0, forward straight motion in a flat inertial lab from rest to rest over T>0, absolutely continuous w=gamma v in lab time, 0<=w<=C, |dw/dt|<=a almost everywhere for a>0, cumulative positive laboratory mechanical work",
+    "A02": "Stationary strip, nonnegative width-uniform Lipschitz pressure, nonempty finite set of exact sensor positions, closed intervals 0<=l_i<=u_i<infinity"
   },
   "equations": [
     {

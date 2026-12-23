@@ -45,8 +45,9 @@ normalization, not a claim that physical systems satisfy all of them.
 
 At matched coordinate speed, invert \(f'(z)=\beta=v/c\) and measure the
 plane phase rate \(H-pv=U[f-zf']\). The normalized matched-speed rate is
-therefore \(f(z)-z f'(z)\), generally not the fixed-p derivative evaluated
-at the same numerical state. For the root dispersion \(f=\sqrt{1+z^2}\),
+therefore \(f(z)-z f'(z)\), exactly the fixed-p partial derivative at
+the same state. At fixed momentum a finite gap generally changes z.
+[R208/F05](../R208/F05.md) corrects the earlier claim of unequal local values. For the root dispersion \(f=\sqrt{1+z^2}\),
 \(\beta=z/\sqrt{1+z^2}\), and
 \[
 R_{root}(\beta)=\sqrt{1-\beta^2}.

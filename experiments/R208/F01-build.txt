@@ -1,0 +1,45 @@
++ git rev-parse HEAD
+b27efcade8dd62191a53509a6b0ca4bd135572d7
++ T=/home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic
++ /home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic --version
+Tectonic 0.17.0
++ pdftocairo -v
+pdftocairo version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ pdftoppm -v
+pdftoppm version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ mkdir -p tmp/pdfs/R208/P041
++ cd papers/P041
++ /home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic --only-cached paper.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (41.95703125 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+++ pdfinfo paper.pdf
+++ awk '/^Pages:/ {print $2}'
++ count=3
++ pdftocairo -f 3 -l 3 -singlefile -png -r 180 paper.pdf final-equations
++ pdftocairo -f 3 -l 3 -svg paper.pdf final-equations.svg
++ pdftoppm -png -scale-to 860 paper.pdf ../../tmp/pdfs/R208/P041/rev
++ git rev-parse HEAD
+969afc70f8b0441171748c04ca15a84728f3b7f8
++ T=/home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic
++ cd papers/P041
++ /home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic --only-cached paper.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (42.0302734375 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+++ pdfinfo paper.pdf
+++ awk '/^Pages:/ {print $2}'
++ count=3
++ pdftocairo -f 3 -l 3 -singlefile -png -r 180 paper.pdf final-equations
++ pdftocairo -f 3 -l 3 -svg paper.pdf final-equations.svg
++ pdftoppm -png -scale-to 720 paper.pdf ../../tmp/pdfs/R208/P041/rev

@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P044 / REV 1}
+\newcommand{\paperid}{P044 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -9,11 +9,12 @@ In the affine-share carrier model, $H=bx+E$,
 $E=\sqrt{(pc)^2+M^2}$ and $M=U_0+(1-b)x>0$.
 For finite $d>0$, rationalizing the energy difference
 gives the exact secant of the final sheet.
-Its value is between the endpoint rates. The midpoint
-correction starts at $-(1-b)^3d^2M(pc)^2/(8E^5)$.
-At fixed nonzero $p$, the states have different speeds
-$v=pc^2/E$. The finite gap thus compares branches rather
-than an assumed common trajectory.
+Its value is between the endpoint rates for $0\le b\le1$.
+With $M_m,E_m$ evaluated at $x+d/2$, the midpoint
+correction is $-(1-b)^3d^2M_m(pc)^2/(8E_m^5)+O(d^4)$.
+At fixed nonzero $p$ and $b<1$, the states have different
+speeds $|v|=|p|c^2/E$. For $b=1$ the velocities coincide
+and the gap equals $d$ for all momenta.
 \heading{02 \quad Matched-speed path phase}
 At common speed $v$, $p_i=\gamma M_i v/c^2$,
 $H_i=bx_i+\gamma M_i$. Along $x_{\rm path}=vt$, the
@@ -33,7 +34,7 @@ Linearizing the gap gives the visibility on the final sheet.
 Taylor's theorem bounds the complex error by
 $t B\sigma_p^2/(2\hbar)+2\Pr(|p-p_0|>6\sigma_p)$,
 where $B$ bounds the gap's curvature on the core.
-Exact high-precision quadrature confirms this bound.
+R91 reports numerical quadrature checks on selected packets.
 At $p_0=0$ the linear slope vanishes but the quadratic
 gap can still reduce coherence; $b=1$ gives constant gap.
 \newpage
@@ -51,23 +52,27 @@ positive coin angles the rate is strictly below the
 continuum factor $\sqrt{1-v^2}$. The allowed interval
 excludes the branch edge; physical unit calibration is additional.
 \heading{05 \quad Finite rate calibration}
-With stipulated independent offset share $b$ and calibrated
-moving coin-angle increment, the total rate is
+For a stipulated angular rest gap $d_{\rm lat}>0$ per step,
+the offset is $b d_{\rm lat}$ and the coin increment is
+$\theta_2-\theta_1=(1-b)d_{\rm lat}$. Knowing both the total gap
+and the increment already determines $b$. With a calibrated
+positive coin interval the normalized rate is
 $R=b+(1-b)\overline D$. At nonzero admissible speed
-this inverts to $b=(R-\overline D)/(1-\overline D)$.
+this gives $b=(R-\overline D)/(1-\overline D)$.
+Require $0\le b<1$ and check any independent gap calibration.
 Fitting the continuum factor $h=\sqrt{1-v^2}$ instead
 biases the inferred share downward. Synthetic $\theta_1=.15$,
 $\theta_2=.35$, $b=.25$ gives continuum estimates about
 $.19653$ and $.19067$ at lattice speeds $.3$ and $.6$.
-Rest cannot identify the share; $b=1$ has no moving
+A rest rate alone cannot identify the share. At $b=1$ there is no moving
 coin increment in this decomposition. Finite phase wrapping
 requires calibrated unwrapping or the alias test of P043.
 \heading{References and audit}
-{\small R91 frozen plan \texttt{693beec}; P024/F03, P026/F01--F05,
+{\small\raggedright R91 frozen plan \texttt{693beec}; P024/F03, P026/F01--F05,
 P043. time-matters \texttt{4ba43553} D1-043/060/065/069/084,
 STO \texttt{27f8d868} E3/E6,
 SEED \texttt{04680c8}, Objectivity \texttt{fa10bc3c}.
-Exact and independent high-precision evidence in R91.
-Conditional carrier, packet and phase models.}
+R91 controls. R208/F04 clarifies the unit-share branch.
+Conditional carrier, packet and phase models.\par}
 \finalpage
 \end{document}

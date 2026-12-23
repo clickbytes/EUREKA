@@ -1,10 +1,10 @@
 {
   "paper": "P036",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "Classical real scalar on flat four-dimensional Minkowski spacetime with signature (-,+,+,+), smooth field, natural units",
-    "A02": "Specified improved stress tensor with coefficient xi and on-shell equation box(phi)=V'(phi)",
+    "A02": "Improvement +xi(eta_mu_nu Box - partial_mu partial_nu)phi² and on-shell equation box(phi)=V'(phi)",
     "A03": "Periodic mode is averaged over full temporal and spatial periods; periodic fluxes cancel and its declared integrated four-momentum defines a model-specific invariant",
     "A04": "Finite smooth spacetime slab and boundary flux prescribed explicitly",
     "A05": "Classical differentiable potential; no quantum anomaly or curved-space terms"
@@ -33,7 +33,7 @@
         "F01"
       ],
       "expression": "<T>=-m^2 Phi^2/2; <T>/(E/V)=-m^2/omega^2; for m>0 <T>/(E_inv/V)=-m/omega",
-      "domain": "omega^2=k^2+m^2; m>0 for invariant-energy ratio; m=0,k>0 gives null total four-momentum",
+      "domain": "Phi nonzero, m>=0, omega=sqrt(k²+m²)>0. Invariant-energy ratio requires m>0. Its limit as m tends to zero vanishes at fixed nonzero k, remains -1 for k=0.",
       "check": "R83"
     },
     {
@@ -57,8 +57,8 @@
         "A02",
         "A04"
       ],
-      "expression": "Delta T=3 Delta xi box(phi^2); integral_Omega Delta T d^4x=3 Delta xi integral_boundary n^mu partial_mu(phi^2) dSigma",
-      "domain": "Smooth field and stated boundary/periodicity conditions",
+      "expression": "Delta T=3 Delta xi box(phi^2); integral_Omega Delta T d^4x=3 Delta xi integral_boundary partial^mu(phi^2) dSigma_mu",
+      "domain": "Smooth field, directed surface element with dSigma_0=+d³x on final time face, partial^0=-partial_t",
       "check": "R83"
     },
     {

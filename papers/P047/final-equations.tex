@@ -5,22 +5,22 @@ $\mu_{ch}=d\epsilon/dn$, $N$ static lapse; cold one-species fluid unless noted.
 \heading{F01 \quad Pressure null}
 \[
  \boxed{P=n\epsilon'-\epsilon,\qquad
- \epsilon=n\left[C+\int_{n_*}^{n}\frac{P(s)}{s^2}\,ds\right]}
+ \epsilon=n\left[C_*+\int_{n_*}^{n}\frac{P(s)}{s^2}\,ds\right]}
 \]
-Pressure fixes the density dependence, not the per-particle constant $C$.
+Fix $n_*>0$. Pressure leaves $C_*=\epsilon(n_*)/n_*$ free.
 \heading{F02 \quad Klein lapse inverse}
 \[
  \boxed{\begin{gathered}
- N\mu_{ch}=\mathrm{constant},\qquad \mu_{ch}=C+q(n),\\
- C=\frac{\lambda q(n_2)-q(n_1)}{1-\lambda},\qquad
+ N\mu_{ch}=\mathrm{constant},\qquad \mu_{ch}=C_*+q(n),\\
+ C_*=\frac{\lambda q(n_2)-q(n_1)}{1-\lambda},\qquad
  \lambda=N_2/N_1\ne1
  \end{gathered}}
 \]
 Requires cold hydrostatic equilibrium and calibrated density/lapse readings.
-If $q_1=q_2$, equal lapse leaves $C$ unidentified and unequal lapse
-violates positive chemical potential.
+Require $N_i,\mu_i>0$. Equal lapse requires equal $q_i$ and leaves $C_*$ free.
+Unequal lapse with equal $q_i$ violates positivity.
 \heading{F03 \quad Polytrope admissibility}
-For $P=Kn^\Gamma$, $K>0$, $\Gamma>1$, $n\in[n_-,n_+]$:
+For $P=Kn^\Gamma$, $K>0$, $\Gamma>1$, $0<n_-\le n\le n_+<\infty$, set $C=C_*-Kn_*^{\Gamma-1}/(\Gamma-1)$.
 \[
  \boxed{\epsilon=Cn+\frac{P}{\Gamma-1},\quad
  C\ge\begin{cases}
@@ -47,5 +47,5 @@ For fixed composition $x=n_1/(n_1+n_2)$:
  \boxed{\epsilon(n,x)=n\left[C(x)+\int_{n_*}^{n}
  \frac{P(s,x)}{s^2}\,ds\right]}
 \]
-Arbitrary $C(x)$ leaves pressure invariant. Calibrating one absolute energy
-per composition is needed to remove this null family.
+Pressure leaves $C(x)$ free. Energy per particle at one density on each ray suffices.
+Alternatively, calibrated chemical differences determine $C'(x)$ after subtracting the known integral contribution. One energy anchor then fixes $C$ on a connected interval.

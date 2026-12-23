@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P039 / REV 1}
+\newcommand{\paperid}{P039 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -13,8 +13,8 @@ The mediator and local transition laws are hypotheses, not empirical claims.
 For a compact spherical signed trace density, angular integration of the
 Yukawa Green function gives the form factor
 $Q_\mu=4\pi\int_0^R r^2T(r)\operatorname{sinhc}(\mu r)\,dr$ and exterior field
-$\psi(r)=gQ_\mu e^{-\mu r}/(4\pi r)$. The shell limit is distributional;
-no singular point source at the origin is required. Since
+$\psi(r)=gQ_\mu e^{-\mu r}/(4\pi r)$. For a shell of integrated trace $S$ at $a$, $\psi$ is continuous
+and $[r^2\psi']_{a-}^{a+}=-gS/(4\pi)$. Since
 $\operatorname{sinhc}(\mu r)=1+\mu^2r^2/6+O(\mu^4r^4)$, the compact-source monopole has
 no linear range correction. For a force-balanced radiation interior and
 thin shell with $\sigma=\eta=pa/2$, interior trace vanishes, shell trace
@@ -28,9 +28,11 @@ $\psi_q=gT_q/(q^2+\mu^2)$ for $\mu>0$. A uniform detector reads
 $-36g/\mu^2$. The normalized weight $W=1+\cos(2kx)$ reads
 $-36g/\mu^2-18g/(\mu^2+4k^2)$; shifting it by half a harmonic wavelength
 flips the harmonic contribution. Randomizing relative phase erases that
-spatial signal. At $\mu=0$ the nonzero mean source violates periodic
-Poisson solvability. At fixed positive $\mu$, $k\to0$ merges the modes
-regularly. The weight is an idealized source probe, not a clock response.
+spatial signal. For $\mu=0$, a periodic solution requires zero mean forcing,
+which fails here for $g\ne0$. At fixed $\mu>0$, taking $k\to0$ at
+fixed position gives $-72g/\mu^2$. The weighted average over a
+full period for nonzero $k$ instead tends to $-54g/\mu^2$.
+The period then diverges. At $k=0$ normalize the constant weight anew.
 \newpage
 \banner{INVERSE LIMITS AND RESPONSE}
 \heading{Two ranges do not determine radial structure}
@@ -41,7 +43,7 @@ constraints. Four distinct shells therefore admit a nonzero null vector
 of the $3\times4$ measurement matrix. The explicit R86 cofactor witness
 preserves total and both charges exactly. A positive baseline plus a small
 null perturbation stays positive. Mechanical admissibility of these trace
-profiles is not established. At small range, radial sensitivity first
+profiles is not established. At small inverse range $\mu$, radial sensitivity first
 appears at order $\mu^2$, making moment inference poorly conditioned.
 \heading{Conditional clock and acceleration law}
 Assume $\ln(m_i/m_{i0})=s_i\psi/\psi_{ref}$ and
@@ -50,12 +52,12 @@ $\mathbf a_A-\mathbf a_B=-c^2\Delta s\,\nabla(\psi/\psi_{ref})$ and
 $\nabla\ln(\nu_A/\nu_B)=\Delta K\,\nabla(\psi/\psi_{ref})$.
 Matched sensitivities recover the cited force/frequency identity; distinct
 sensitivities leave a residual. One harmonic determines only a product of
-source coupling and transition sensitivity. Two harmonics with a common
+source coupling and transition sensitivity. Two calibrated distinct positive harmonics with a common
 gain can identify finite $\mu$ from their ratio when both signals are
 nonzero, but an independent gain per harmonic restores nonidentifiability.
 These are stipulated response laws and provide no measured coefficient.
 \heading{References and audit}
-Frozen plan R86 at commit \texttt{b132bd5}; evidence
+\raggedright R207/F04 clarifies the limits. Frozen plan R86 at commit \texttt{b132bd5}; evidence
 \texttt{experiments/R86/spherical.md}, \texttt{transfer.md},
 \texttt{coupling.md}. Source pins in \texttt{docs/pins.json}:
 STO \texttt{27f8d868}, objectivity \texttt{fa10bc3c}, time-matters

@@ -225,16 +225,16 @@ graph TD
     P034_A02 --> P034_F05
     P034_A04 --> P034_F05
     P035_A01 --> P035_F01
-    P035_A01 --> P035_F02
     P035_A02 --> P035_F02
+    P035_A05 --> P035_F02
     P035_A03 --> P035_F03
     P031_F03 --> P035_F03
     P035_F01 --> P035_F04
-    P035_F02 --> P035_F04
+    P035_A05 --> P035_F04
+    P035_A06 --> P035_F04
+    P035_F01 --> P035_F05
     P035_A04 --> P035_F05
-    P035_F02 --> P035_F05
-    P035_F04 --> P035_F05
-    P031_F05 --> P035_F05
+    P035_A05 --> P035_F05
     P036_A01 --> P036_F01
     P036_A02 --> P036_F01
     P036_A01 --> P036_F02
@@ -691,6 +691,7 @@ graph TD
     P068_F04 --> P068_F05
     P041_F02 --> P068_F05
     P069_A01 --> P069_F01
+    P069_A06 --> P069_F01
     P016_F01 --> P069_F01
     P069_A02 --> P069_F02
     P016_F03 --> P069_F02
@@ -1164,9 +1165,9 @@ graph TD
 | F04 | Plate | DERIVED | F/A <= peak <= 2F/A | F>=0 and A>0 | R63 |
 | D01 | Historical comparison | DERIVED | loss L/c² leaves common offset free | no recoil | R01 |
 
-## [P019](../papers/P019/paper.pdf) · revision 1
+## [P019](../papers/P019/paper.pdf) · revision 2
 
-- **A01** Forward flat inertial motion, ideal clock, rest endpoints, proper acceleration bound a>0 and nonnegative w with cap C
+- **A01** Forward rectilinear motion in a flat inertial lab, ideal clock, T>0, rest endpoints, absolutely continuous w=gamma v in lab time, signed proper acceleration of magnitude at most a>0 almost everywhere, 0<=w<=C with C infinite if uncapped
 - **A02** Stationary rectangular strip with nonnegative pressure uniform across width and Lipschitz bound G, free endpoints
 
 | ID | Model | Status | Expression | Domain | Check |
@@ -1177,10 +1178,10 @@ graph TD
 | F04 | Minimum proper time | DERIVED | tau_min=H(P)+q h(P)+T-2P/a-q | P=min(K,A^-1(D)); q=(D-A(P))/v(P); D=0 separately | R66 |
 | F05 | Peak pressure | DERIVED | S/L <= peak <= sqrt(2GS) for S<=GL²/2; else S/L+GL/2 | G>0; G=0 uniform; free endpoints | R66 |
 
-## [P020](../papers/P020/paper.pdf) · revision 1
+## [P020](../papers/P020/paper.pdf) · revision 2
 
-- **A01** Flat forward rectilinear motion, fixed endpoint w values, proper acceleration bound and speed cap
-- **A02** Standard relativistic energy at fixed inertial mass and rest endpoints
+- **A01** Flat forward rectilinear motion, ideal clock, T>0, fixed endpoint w values, absolutely continuous w=gamma v in lab time, |dw/dt|<=a almost everywhere for a>0, 0<=w<=C
+- **A02** A01 with rest endpoints and standard relativistic kinetic energy at fixed positive inertial mass
 - **A03** Strip pressure nonnegative and Lipschitz, exact point sensor and force
 - **A04** Rectangle nonnegative Euclidean Lipschitz pressure, free boundary
 
@@ -1192,10 +1193,10 @@ graph TD
 | F04 | Sensor pressure | DERIVED | min_y integral e_y <= S <= integral u_P | reachable peak location y and sensor q | R67 |
 | F05 | Rectangular pressure | DERIVED | M_max=J^-1(F), quarter disk (12 G² F/pi)^(1/3) | G>0, quarter disk support <= min sides | R67 |
 
-## [P021](../papers/P021/paper.pdf) · revision 1
+## [P021](../papers/P021/paper.pdf) · revision 2
 
-- **A01** Constant mass standard relativistic point-particle, P019 rest-to-rest, positive laboratory mechanical work
-- **A02** Stationary strip, global Lipschitz pressure, finite exact sensor positions and bounded pressure intervals
+- **A01** Standard relativistic point particle of constant mass m>0, forward straight motion in a flat inertial lab from rest to rest over T>0, absolutely continuous w=gamma v in lab time, 0<=w<=C, |dw/dt|<=a almost everywhere for a>0, cumulative positive laboratory mechanical work
+- **A02** Stationary strip, nonnegative width-uniform Lipschitz pressure, nonempty finite set of exact sensor positions, closed intervals 0<=l_i<=u_i<infinity
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
@@ -1205,29 +1206,29 @@ graph TD
 | F04 | Sensor envelopes | DERIVED | l_i<=u_j+G&#124;x_i-x_j&#124;; F in [b integral ell,b integral u] | nonnegative interval records | R68 |
 | F05 | Exact force and peak | DERIVED | min_y integral max(ell,P-G&#124;x-y&#124;)<=F/b<=integral min(u,P) | reachable peak with compact location set | R68 |
 
-## [P022](../papers/P022/paper.pdf) · revision 1
+## [P022](../papers/P022/paper.pdf) · revision 2
 
-- **A01** STO moving-calorimeter at 27f8d868: isolated symmetric conserved tensor and finite moments
-- **A02** STO causal energy flux, nonnegative energy density and R>0
+- **A01** STO moving-calorimeter at 27f8d868. Isolated symmetric conserved tensor, future timelike total four-momentum, finite differentiable moments and vanishing weighted boundary fluxes.
+- **A02** Nonnegative energy density, causal flux |c²g|≤ce including vacuum, and R>0.
 - **A03** SEED 04680c8c homogeneity, new observed-rate norm with affine share from time-matters 4ba43553
 - **A04** time-matters D1-068 continuum control and conditional local integration of constant shares
 - **A05** time-matters reviews/moving-calorimeter finite transfer, independently calibrated labels, fixed p
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Trace correction | DERIVED | tau_X=integral L dt/(Mc²)+gamma_V [R Rdot]/c² | isolated inertial centroid | R69 |
+| F01 | Trace correction | DERIVED | Delta tau_X=integral L dt/(Mc²)+gamma_V [dI/dt]/(2c²), I=integral e &#124;x−X&#124;² d³x/E | Inertial centroid of the isolated whole. For e≥0 and R=√I>0 use dI/dt=2R Rdot. | R69 |
 | F02 | Spread slack | DERIVED | c²-V²-Rdot²=<c²-u²>+<&#124;u-V-(Rdot/R)r&#124;²> | R>0 | R69 |
-| F03 | Observed-rate norm | CONDITIONAL | f=1+(sqrt(1+(1-b)² z²)-1)/(1-b) | conditional norm; b in [0,1) | R69 |
+| F03 | Observed-rate norm | CONDITIONAL | f=1+(sqrt(1+(1-b)² z²)-1)/(1-b) | Conditional observed-rate norm, b in [0,1), f(0)=1, f′(0)=0, f″>0. | R69 |
 | F04 | Integrated shares | CONDITIONAL | C_i=b_i T+(1-b_i) tau; unknown shares r<=min c_i | continuum integration premise | R69 |
 | F05 | Transfer inverse | CONDITIONAL | delta=U-(q²-s²)/(2s), s=y-U+sqrt(U²+q²) | q=&#124;pc&#124;>0, 0<s<q | R69 |
 
-## [P023](../papers/P023/paper.pdf) · revision 1
+## [P023](../papers/P023/paper.pdf) · revision 2
 
 - **A01** STO E9 static isotropic fluid and ordered pressure layers with bounded energy density
 - **A02** Single species local thermodynamics, Tolman equilibrium and Gibbs-Duhem
 - **A03** STO E9/E10 constant-density exact Schwarzschild interior, regular compactness <8/9
 - **A04** time-matters D3-001 universal inverse frequency scaling; D3-008 conditional nonuniversal rates
-- **A05** Regular static spherical TOV, positive density and nonnegative pressure, known compactness and pressure caps
+- **A05** Regular static spherical isotropic TOV, positive energy density, nonnegative pressure, no horizon. Lower estimates use the stated caps.
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
@@ -1235,9 +1236,9 @@ graph TD
 | F02 | Hot equilibrium | DERIVED | TN=const implies mu N=const via Euler and Gibbs-Duhem | equilibrium single species | R70 |
 | F03 | Uniform star trace | DERIVED | Q=-2+(9/2)sqrt(1-u)/u^(3/2)*(asin(sqrt(u))-sqrt(u(1-u))) | 0<u<8/9; DEC u<=3/4 | R70 |
 | F04 | Conformal cycles | CONDITIONAL | dC_tilde=dC; species double ratio=(N1/N2)^(beta_A-beta_B) | universal rescaling vs separate exponent model | R70 |
-| F05 | TOV pressure inversion | DERIVED | m²=(8pi/G)integral r⁴(-dP) (1-chi)/((1+w)(1+eta)) | regular static no horizon; lower bound needs caps | R70 |
+| F05 | TOV pressure inversion | DERIVED | m²=(8pi/G)integral r⁴(-dP) (1-chi)/((1+w)(1+eta)); m<=m_N; for w<=W, m>=m_N/sqrt(1+16W+3W²) | A05. Pointwise lower multiplier from uniform caps on chi,w,eta. Integrated lower multiplier requires only a finite uniform w cap in this domain (R202/F01). | R70 |
 
-## [P024](../papers/P024/paper.pdf) · revision 1
+## [P024](../papers/P024/paper.pdf) · revision 2
 
 - **A01** time-matters D1-065 continuum model at 4ba43553, fixed U0, shares b in [0,1]
 - **A02** Calibrated C1 velocity and rate fields on simply connected rectangle
@@ -1248,7 +1249,7 @@ graph TD
 | F01 | Carrier homogeneity | DERIVED | H/U=b(1-q)+sqrt(z²+[1-b(1-q)]²); fixed-baseline one-variable form iff b=0 | U,M,U0 positive | R71 |
 | F02 | Calibrated norm | DERIVED | beta²+((R-b)/(1-b))²=1; beta²+R²-1=b(1-g0)[b+(2-b)g0] | b<1 for calibrated quotient | R71 |
 | F03 | Finite gap | DERIVED | Rbar_p=b+(1-b)(Mprime+M)/(Eprime+E); Rbar_v=b+gamma(1-b) | both gap endpoints positive | R71 |
-| F04 | Mixed partial compatibility | DERIVED | R_p=v_x; hybrid residual=b c² p U/E³ | candidate mixed model with U=U0+x | R71 |
+| F04 | Mixed partial compatibility | DERIVED | R_p=v_x; hybrid residual=b c² p U/((pc)²+U²)^(3/2) | Hybrid uses U=U0+x in both root factors. Native D1 uses M=U0+(1−b)x. | R71 |
 | F05 | Transfer network | CONDITIONAL | &#124;&#124;Pi b&#124;&#124;<=&#124;&#124;delta&#124;&#124;/sigma_plus; delta=S^T b | rank n-1 and p nonzero for inverse | R71 |
 
 ## [P025](../papers/P025/paper.pdf) · revision 1
@@ -1266,7 +1267,7 @@ graph TD
 | F04 | TOV scaling | DERIVED | r,m scale lambda^-1/2; eps,P scale lambda; chi invariant | same scaled EOS and boundary | R72 |
 | F05 | Trace weighted bound | DERIVED | (1-3wmax)/(1+3wmax)<=trace/(Mc²)<=1 | weighted average; w nonnegative | R72 |
 
-## [P026](../papers/P026/paper.pdf) · revision 1
+## [P026](../papers/P026/paper.pdf) · revision 2
 
 - **A01** time-matters D1-043/D1-060 positive branch central lattice zone; dimensionless shared speed unit
 - **A02** time-matters D1-068 affine rate with constant share
@@ -1277,10 +1278,10 @@ graph TD
 | F01 | Native inverse | DERIVED | cos(theta)=abs(v)/sqrt(1-D²); k=atan(v sin(theta)/(D cos(theta))) | moving image v²+D²<1, v!=0, 0<D<1 | R73 |
 | F02 | Share bias | DERIVED | bhat=b-(1-b)h(1-cos(k))/(1-h) | nonzero speed; h=sqrt(1-v²) | R73 |
 | F03 | Continuum limit | DERIVED | omega=lambda E-lambda³ p²m²/(6E)+O(lambda^5); D²+v²-1=-v² tan²(theta) | fixed p,m>0, small lambda | R73 |
-| F04 | Momentum map | DERIVED | R²+(v/Pprime)²=1; v=P Pprime/H | Pprime nonzero; undivided norm elsewhere | R73 |
-| F05 | Two-speed inverse | DERIVED | q1/q2=(1-sqrt(1-t u1))/(1-sqrt(1-t u2)); b=1-q1/f_t(u1) | unique admissible root; nonzero distinct speeds | R73 |
+| F04 | Momentum map | DERIVED | R²+(v/Pprime)²=1; v=P Pprime/H | m>0, Pprime nonzero for quotient. Undivided norm elsewhere. Constant nonzero P gives no common rate across masses. | R73 |
+| F05 | Two-speed inverse | DERIVED | q1/q2=(1-sqrt(1-t u1))/(1-sqrt(1-t u2)); b=1-q1/(1-sqrt(1-t u1)) | u_j=v_j², 0<u1<u2<1, q_j=1-R_j>0, 1<t=sec²(theta)<1/u2, recovered b in [0,1) | R73 |
 
-## [P027](../papers/P027/paper.pdf) · revision 1
+## [P027](../papers/P027/paper.pdf) · revision 2
 
 - **A01** Regular static TOV constant-w finite prefix with positive pressure and no horizon
 - **A02** Exact or interval pressure nodes and monotone pressure, SIRA finite sampled route
@@ -1290,10 +1291,10 @@ graph TD
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | Autonomous TOV | DERIVED | chi_z=2q-chi; q_z=q[2-(1+w)/w*(chi/2+wq)/(1-chi)] | G=c=1, positive density and no horizon | R74 |
-| F02 | Finite sensor guard | COUNTEREXAMPLE | m_guard_lo=4.287198040>m=4.265841403 | w=.05; positive pressure at R=e^4; 2048 intervals | R74 |
+| F02 | Finite sensor guard | COUNTEREXAMPLE | m_guard_lo=4.287198040>m=4.265841403 | Historical numerical control at w=.05 with positive pressure at R=e^4. 2048 intervals, 2049 nodes, no added sensor error. | R74 |
 | F03 | Self compactness enclosure | DERIVED | chi<=chi_N; 8pi integral r⁴(-dP)/Cbar <= m² <= m_N² | chi_N<1 and independent pressure ratio cap | R74 |
-| F04 | Layerwise enclosure | DERIVED | lower=8pi sum r_i⁴ d_i^-/Cbar_i; upper=8pi sum r_(i+1)⁴ d_i^+ | whole-cell ratio and compactness caps; zero lower for uncapped cells | R74 |
-| F05 | Paired overlap witness | COUNTEREXAMPLE | empirical pressure interval overlaps density while excluding true synthetic mass | exact 2048-sample prefix; interval case separate | R74 |
+| F04 | Layerwise enclosure | DERIVED | lower=8pi sum r_i⁴ d_i^-/Cbar_i; upper=8pi sum r_(i+1)⁴ d_i^+ | Nonincreasing energy density and positive outer-node lower bounds for the stated cell ratio cap. Whole-cell compactness cap. Zero lower contribution for uncertified cells. | R74 |
+| F05 | Paired overlap witness | COUNTEREXAMPLE | empirical pressure interval overlaps density while excluding numerical reference mass | 2048 intervals, 2049 nodes with zero added sensor error. Separate 128-interval result collects shared coefficients before bounding the upper sum. Displays round outwards from logged endpoints only. | R74 |
 
 ## [P028](../papers/P028/paper.pdf) · revision 1
 
@@ -1372,12 +1373,12 @@ graph TD
 | F04 | Historical dimensionless scale | DERIVED | g_dagger/(c*H0)=0.183 for historical fixed H0; SEED iteration 114 negative coincidence result retained | historical source inputs only | R79 |
 | F05 | Finite optical comparison | CONDITIONAL | alpha_f=(2*b/c^2) integral {[(1-f)g_obs]+c^2 f_prime U}/sqrt(b^2+z^2) dz, U_prime=-g_obs/c^2 | weak static finite path within declared radial interval; first order in potentials | R79 |
 
-## [P033](../papers/P033/paper.pdf) · revision 1
+## [P033](../papers/P033/paper.pdf) · revision 2
 
 - **A01** Conditional STO angular phase integral
-- **A02** Positive imported evaporation coefficient and finite mass cutoff
-- **A03** Historical de Sitter approximation and toy absorption
-- **A04** Flat dust plus Lambda Hubble sphere
+- **A02** Positive dimensionless emission coefficient with integrable reciprocal on the positive mass interval, monotone absolutely continuous mass history
+- **A03** Historical de Sitter approximation with H_L>0, positive coefficients, toy net absorption
+- **A04** Expanding flat dust plus Lambda, Omega_m>0, Omega_m+Omega_Lambda=1, changing Hubble sphere
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
@@ -1387,42 +1388,44 @@ graph TD
 | F04 | Entropy cutoff | CONDITIONAL | Phi=(s0²-sf²)/(64pi²g); N=Phi/(2pi) | constant g; s=S/k_B | R80 |
 | F05 | Hubble sphere history | CONDITIONAL | integral M_H dt=c³/(6GH0²) | flat dust+Lambda from bang to a=1 | R80 |
 
-## [P034](../papers/P034/paper.pdf) · revision 1
+## [P034](../papers/P034/paper.pdf) · revision 2
 
 - **A01** Four-dimensional GR with signature (-,+,+,+), kappa=8piG/c^4 and positive four-volume measure
 - **A02** Closure Lambda=kappa<T>_4/4 is conditional on the separate global premise <R>_4=0
-- **A03** Finite nonzero regulated history volume; exact additive cell volumes and trace integrals
+- **A03** Finite positive regulated history volume, integrable trace, exact finite partitions with positive cell volumes and additive trace integrals
 - **A04** Perfect-fluid sign argument assumes eps>=0 and P>=0; w bounds are history-wide
 - **A05** Flat dust+positive-Lambda and closed-dust cycloid are GR histories used as conditional algebra controls, not O5 solutions
-- **A06** Vacuum shift is T^vac_munu=-rho g_munu; varying shifts require compensating dynamics for conservation
+- **A06** At fixed metric and domain T^vac_munu=-rho g_munu. For differentiable shifts a nonzero gradient requires a compensating divergence for total conservation.
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | History average | DERIVED | <T>_4=integral(T dV4)/integral(dV4)=sum(V_i t_i)/sum(V_i); invariant under exact refinement | finite nonzero four-volume | R81 |
 | F02 | Flat dust history | DERIVED | <T>=-rho_m0 c^2 (t_f-t_i)/I; I=A^3[(sinh(2kt_f)-sinh(2kt_i))/(4k)-(t_f-t_i)/2] | flat dust+positive-Lambda GR background, fixed comoving region | R81 |
-| F03 | Closed dust cycloid | DERIVED | <T>=-(64/35)rho_max c^2; Lambda_O5=-12/(35A^2) | full closed-dust GR cycloid; closure remains conditional | R81 |
+| F03 | Closed dust cycloid | DERIVED | <T>=-(64/35)rho_max c^2; Lambda_O5=-12/(35A^2) | full closed-dust GR cycloid; rho_max is density at maximum expansion; closure remains conditional | R81 |
 | F04 | Vacuum shift | DERIVED | constant rho: delta(T_munu-g_munu<T>/4)=0; varying rho: deltaS_munu=-g_munu(rho-<rho>) | trace-subtracted source on finite-volume domain | R81 |
-| F05 | Conditional closure sign | CONDITIONAL | Lambda_O5=kappa<T>_4/4; Lambda>0 iff integral(3P-eps)dV4>0 | global <R>_4=0 and declared history | R81 |
+| F05 | Conditional closure sign | CONDITIONAL | Lambda_O5=kappa<T>_4/4; Lambda>0 iff integral(3P-eps)dV4>0; for dust plus stiff matter, iff 2 integral(eps_stiff dV4)>integral(eps_dust dV4) | global <R>_4=0 and declared history | R81 |
 
-## [P035](../papers/P035/paper.pdf) · revision 1
+## [P035](../papers/P035/paper.pdf) · revision 2
 
-- **A01** DD weak linear scalar model with adjustable kinetic coefficient k
-- **A02** Known distinct source and probe composition charges
-- **A03** Universal TC6 and historical E8b input
-- **A04** Calibrated transition sensitivity and potential
+- **A01** DD weak linear scalar model with adjustable kinetic coefficient k>0, no independent electromagnetic coupling
+- **A02** Two known distinct source compositions with calibrated signed D products
+- **A03** Universal TC6 at DD k=1 with d_g=d_h and historical E8b input
+- **A04** Clock log ratio has sensitivity contrast DeltaK to v/Lambda. Use calibrated dimensionless U>0.
+- **A05** d_q=d_h-d_g, alpha_X=d_g+d_q Q_X, D_E=d_q alpha_E, and delta ln(v/Lambda)=d_q varphi
+- **A06** Known probe composition contrast, calibrated Newtonian acceleration and measured positive mean
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | Scalar exchange | CONDITIONAL | V=-GMm/r(1+alpha_E alpha_B/k) | weak point source | R82 |
-| F02 | Two-source inverse | CONDITIONAL | Y=(D2-D1)/(Q2-Q1); X=D1-YQ1 | distinct Q and Y>=0 | R82 |
-| F03 | Universal PPN | CONDITIONAL | f=d_g²/(1+d_g²); gamma=1-2f | universal coupling | R82 |
-| F04 | Free-fall inverse | CONDITIONAL | D_E/k=eta a_bar/(g_N DeltaQ) | nonzero g_N, a_bar, DeltaQ | R82 |
-| F05 | Clock ratio | CONDITIONAL | delta ln(nu_i/nu_j)=-DeltaK D_E U | known sensitivity or product ambiguity | R82 |
+| F02 | Two-source inverse | CONDITIONAL | Y=(D2-D1)/(Q2-Q1); X=D1-YQ1 | distinct Q and Y>0, or Y=0 with X=0 and free d_g | R82 |
+| F03 | Universal PPN | CONDITIONAL | f=d_g²/(1+d_g²); gamma=1-2f | universal coupling in DD normalization only | R82 |
+| F04 | Free-fall inverse | CONDITIONAL | D_E/k=eta a_bar/(g_N DeltaQ) | g_N>0, a_bar>0, DeltaQ nonzero | R82 |
+| F05 | Clock ratio | CONDITIONAL | delta ln(nu_i/nu_j)=-DeltaK D_E U/k | Known nonzero sensitivity and potential recover D_E/k. Product rank zero at DeltaK=D_E=0. | R82 |
 
-## [P036](../papers/P036/paper.pdf) · revision 1
+## [P036](../papers/P036/paper.pdf) · revision 2
 
 - **A01** Classical real scalar on flat four-dimensional Minkowski spacetime with signature (-,+,+,+), smooth field, natural units
-- **A02** Specified improved stress tensor with coefficient xi and on-shell equation box(phi)=V'(phi)
+- **A02** Improvement +xi(eta_mu_nu Box - partial_mu partial_nu)phi² and on-shell equation box(phi)=V'(phi)
 - **A03** Periodic mode is averaged over full temporal and spatial periods; periodic fluxes cancel and its declared integrated four-momentum defines a model-specific invariant
 - **A04** Finite smooth spacetime slab and boundary flux prescribed explicitly
 - **A05** Classical differentiable potential; no quantum anomaly or curved-space terms
@@ -1430,9 +1433,9 @@ graph TD
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | Conformally improved massive scalar | DERIVED | T=-m^2 phi^2; for m>0, pointwise zeros at phi=0 do not imply T identically zero | Box(phi)=m^2 phi, xi=1/6 | R83 |
-| F02 | Periodic massive scalar mode | CONDITIONAL | <T>=-m^2 Phi^2/2; <T>/(E/V)=-m^2/omega^2; for m>0 <T>/(E_inv/V)=-m/omega | omega^2=k^2+m^2; m>0 for invariant-energy ratio; m=0,k>0 gives null total four-momentum | R83 |
+| F02 | Periodic massive scalar mode | CONDITIONAL | <T>=-m^2 Phi^2/2; <T>/(E/V)=-m^2/omega^2; for m>0 <T>/(E_inv/V)=-m/omega | Phi nonzero, m>=0, omega=sqrt(k²+m²)>0. Invariant-energy ratio requires m>0. Its limit as m tends to zero vanishes at fixed nonzero k, remains -1 for k=0. | R83 |
 | F03 | Massless nonconformal scalar and Maxwell control | DERIVED | T_scalar=(6xi-1)(partial phi)^2; T_Maxwell=(1-n/4)F_ab F^ab | Massless scalar on shell; Maxwell in n spacetime dimensions | R83 |
-| F04 | Improvement difference on finite slab | DERIVED | Delta T=3 Delta xi box(phi^2); integral_Omega Delta T d^4x=3 Delta xi integral_boundary n^mu partial_mu(phi^2) dSigma | Smooth field and stated boundary/periodicity conditions | R83 |
+| F04 | Improvement difference on finite slab | DERIVED | Delta T=3 Delta xi box(phi^2); integral_Omega Delta T d^4x=3 Delta xi integral_boundary partial^mu(phi^2) dSigma_mu | Smooth field, directed surface element with dSigma_0=+d³x on final time face, partial^0=-partial_t | R83 |
 | F05 | Conformal improvement with general classical potential | DERIVED | xi=1/6: T=phi V'(phi)-4V(phi); V=m^2 phi^2/2+lambda phi^4/4+V0 gives T=-m^2 phi^2-4V0 | Flat four-dimensional classical theory, on shell | R83 |
 
 ## [P037](../papers/P037/paper.pdf) · revision 1
@@ -1464,7 +1467,7 @@ graph TD
 | F04 | Boundary identity | DERIVED | L=E-Xdot.P-Gdot-B; closed static rest L=E | fixed region, signed traction B, full support tensor | R85 |
 | F05 | Transition response | CONDITIONAL | y=Delta_beta u+lambda z+b0; lambda=(y_plus-y_minus)/(2d) | same lapse, opposite nonzero contrast, fixed gain | R85 |
 
-## [P039](../papers/P039/paper.pdf) · revision 1
+## [P039](../papers/P039/paper.pdf) · revision 2
 
 - **A01** Prescribed flat geometry and static Helmholtz response (nabla^2-mu^2)psi=-gT, mu>=0, real weak g
 - **A02** Periodic coherent free-mode trace from R85 and ideal declared spatial detector weights
@@ -1476,13 +1479,13 @@ graph TD
 |---|---|---|---|---|---|
 | F01 | Spherical Yukawa form factor | CONDITIONAL | psi(r)=g exp(-mu r) Q_mu/(4 pi r); Q_mu=4 pi integral_0^R r^2 T(r) sinhc(mu r) dr | static spherical compact source, r>=R, mu>=0; point source only distributional limit | R86 |
 | F02 | Matched-energy shell charge | CONDITIONAL | Q_mu(a)=-E sinhc(mu a), Delta Q_mu=-E[sinhc(mu a1)-sinhc(mu a2)] | force-balanced radiation interior and thin shell, eta=sigma=pa/2, equal total energy | R86 |
-| F03 | Periodic spatial transfer | CONDITIONAL | psi_q=g T_q/(q^2+mu^2); <W psi>=-36g/mu^2-18g/(mu^2+4k^2), W=1+cos(2kx) | coherent periodic source, mu>0; mu=0 nonzero mean source has no periodic solution | R86 |
+| F03 | Periodic spatial transfer | CONDITIONAL | psi_q=g T_q/(q^2+mu^2); <W psi>=-36g/mu^2-18g/(mu^2+4k^2), W=1+cos(2kx) | coherent periodic source, mu>0, nonzero k and full-period average; mu=0 requires zero mean forcing gT | R86 |
 | F04 | Radial inverse obstruction | COUNTEREXAMPLE | rank[1;sinhc(mu1 r_i);sinhc(mu2 r_i)]_{3x4}<=3, so a nonzero four-shell null source preserves total trace and both charges | signed spherical shell measures; positive baseline admits sufficiently small perturbations | R86 |
-| F05 | Conditional differential coupling | CONDITIONAL | grad ln(nu_A/nu_B)=Delta K grad(psi/psi_ref); y_q=Delta K g T_q/[psi_ref(q^2+mu^2)] | declared local transition law, calibrated common gain and source; no inferred empirical coupling | R86 |
+| F05 | Conditional differential coupling | CONDITIONAL | grad ln(nu_A/nu_B)=Delta K grad(psi/psi_ref); y_q=Delta K g T_q/[psi_ref(q^2+mu^2)] | declared local transition law, two-harmonic inverse requires calibrated nonzero source modes, 0<q1<q2 and common nonzero gain; periodic mu=0 requires zero mean forcing; no inferred empirical coupling | R86 |
 
-## [P040](../papers/P040/paper.pdf) · revision 1
+## [P040](../papers/P040/paper.pdf) · revision 2
 
-- **A01** Static leading-order spherical uniform interior with force-balanced thin shell, matched energies and radius
+- **A01** Static leading-order spherical uniform interior with force-balanced thin shell, matched interior energy Ei, shell energy Es and radius a within each pair
 - **A02** Static linearized GR and prescribed conserved source
 - **A03** Nonnegative pressures and interior/shell DEC caps
 - **A04** Stipulated weak mediator, local mass and transition sensitivities, calibrated gains
@@ -1491,13 +1494,13 @@ graph TD
 |---|---|---|---|---|---|
 | F01 | Matched charge | CONDITIONAL | Q_mu=(-Ei+3pV)f+(-Es-3pV)h; Delta Q=3V Delta p(f-h) | x=mu a, f ball factor, h shell factor | R87 |
 | F02 | Weak metric | DERIVED | U_out=-GE/r; Delta U_in=2pi G Delta p(r²-a²) | first order G, complete support | R87 |
-| F03 | Pressure cap | DERIVED | p<=min(Ei/V,2Es/(3V)); abs(Delta Q)<=6E(h-f)/5 | fixed E,a, endpoint split 2/5,3/5 | R87 |
+| F03 | Pressure cap | DERIVED | p<=min(Ei/V,2Es/(3V)); abs(Delta Q)<=6E(h-f)/5 | fixed a,Ei,Es within each pressure pair; maximum over pairs at fixed E,a has split 2/5,3/5 for mu>0 and E>0 | R87 |
 | F04 | Probe response | CONDITIONAL | A=c²(Delta s/Delta K)(mu+1/r)y | matched metric, nonzero Delta K | R87 |
-| F05 | Two-radius inverse | CONDITIONAL | mu=ln(r1 d1/(r2 d2))/(r2-r1) | nonzero same-sign reversed signals, common gain | R87 |
+| F05 | Two-radius inverse | CONDITIONAL | mu=ln(r1 d1/(r2 d2))/(r2-r1) | a<r1<r2, nonzero same-sign reversed signals, common gain, physical inverse mu>=0 | R87 |
 
-## [P041](../papers/P041/paper.pdf) · revision 1
+## [P041](../papers/P041/paper.pdf) · revision 2
 
-- **A01** Static exterior signed readout y=(A exp(-mu r)+B)/r+b with fixed nuisance coefficients
+- **A01** Static exterior signed readout y=(A exp(-mu r)+B)/r+b with fixed nuisance coefficients and common nonzero gain absorbed in observed units
 - **A02** Calibrated radii, bounded absolute readout errors
 - **A03** Calibrated force as negative radial derivative plus fixed offset
 - **A04** Pressure-modulated amplitude from P040 and finite grid budget
@@ -1505,10 +1508,10 @@ graph TD
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | Difference inverse | DERIVED | q=d_(j+1)/d_j=c_(j+1)/c_j=exp(-mu h); mu=-ln q/h | nonzero A, mu>0, equally spaced radii; known vs unknown offset | R88 |
-| F02 | Error intervals | DERIVED | e_j=eps(r_j+r_j+1); f_j=eps(r_j+2r_j+1+r_j+2) | deterministic conservative ratio interval | R88 |
+| F02 | Error intervals | DERIVED | e_j=eps(r_j+r_(j+1)); f_j=eps(r_j+2r_(j+1)+r_(j+2)) | denominator interval excludes zero, 0<q<1, sharp for one minimal record with independent closed reading boxes and unrestricted coefficients | R88 |
 | F03 | Force transform | CONDITIONAL | rJ-y=mu A exp(-mu r)+dr-b | known relative derivative calibration | R88 |
 | F04 | Distinct radii | DERIVED | four distinct radii identify nonzero exponential plus affine record | mu>0, A!=0 | R88 |
-| F05 | Small-range design | DERIVED | A=O(mu²) implies first difference O(mu³), second O(mu⁴) | fixed spacings, pressure source; declared finite grid | R88 |
+| F05 | Small inverse-range design | DERIVED | A=O(mu²) implies first difference O(mu³), second O(mu⁴) | fixed spacings, pressure source; declared finite grid | R88 |
 
 ## [P042](../papers/P042/paper.pdf) · revision 1
 
@@ -1541,20 +1544,20 @@ graph TD
 | F04 | History phase | CONDITIONAL | Phi_i=Delta_i0/hbar integral A_i N_i sqrt(1-v_i²/c²)dt | prescribed trajectory and diagonal response | R90 |
 | F05 | Alias interval | DERIVED | tau lies in intersection of periodic phase intervals | finite duration, known frequencies, chord error | R90 |
 
-## [P044](../papers/P044/paper.pdf) · revision 1
+## [P044](../papers/P044/paper.pdf) · revision 2
 
-- **A01** Affine-share continuum carrier with positive endpoint energies
+- **A01** Affine-share continuum carrier, 0<=b<=1, d>0, positive endpoint energies
 - **A02** Coherent two-branch common Gaussian momentum density, diagonal unitary
 - **A03** Native central-zone positive lattice dispersion and calibrated speed
-- **A04** Stipulated affine offset and known coin interval
+- **A04** Stipulated offset b d_lat and coin increment theta2-theta1=(1-b)d_lat with d_lat>0
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Fixed momentum secant | DERIVED | Delta H/d=b+(1-b)(M_prime+M)/(E_prime+E) | positive endpoints | R91 |
+| F01 | Fixed momentum secant | DERIVED | Delta H/d=b+(1-b)(M_prime+M)/(E_prime+E) | fixed signed p, positive endpoints. Speeds differ only for p!=0 and b<1. | R91 |
 | F02 | Matched-speed phase | DERIVED | Delta(H-pv)/d=b+(1-b)/gamma | common coordinate speed and specified path | R91 |
 | F03 | Packet visibility | CONDITIONAL | C=integral rho exp(-i DeltaH t/hbar) dp; linear visibility=exp(-(sigma_p Delta_v t/hbar)²/2) | Gaussian and Taylor bound | R91 |
 | F04 | Native lattice secant | DERIVED | Dbar=(theta2-theta1)^-1 integral sqrt(1-v²/cos²theta) dtheta | strict central branch, matched speed | R91 |
-| F05 | Share calibration | CONDITIONAL | b=(R-Dbar)/(1-Dbar); b_hat=b+(1-b)(Dbar-h)/(1-h) | nonzero speed, calibrated finite gap | R91 |
+| F05 | Share calibration | CONDITIONAL | b=(R-Dbar)/(1-Dbar); b_hat=b+(1-b)(Dbar-h)/(1-h) | nonzero matched speed, positive coin increment, 0<=b<1. Known total and moving gaps also fix b. At b=1 use R=1 with zero increment directly. | R91 |
 
 ## [P045](../papers/P045/paper.pdf) · revision 1
 
@@ -1572,22 +1575,22 @@ graph TD
 | F04 | Lattice ordering | DERIVED | d_theta D=-v² sec²theta tan(theta)/D<0 | nonzero v and strict native branch | R92 |
 | F05 | Rectangle loop | DERIVED | loop=0 for common H; same-U hybrid=b[DeltaU-DeltaE] | rectangle positive p side and U, stipulated hybrid | R92 |
 
-## [P046](../papers/P046/paper.pdf) · revision 1
+## [P046](../papers/P046/paper.pdf) · revision 2
 
-- **A01** Even strictly convex homogeneous dispersion with calibrated phase factor
-- **A02** Common dual domain and sparse rate observations with Lipschitz info for upper bound
+- **A01** Even C² strictly convex f, f(0)=1, derivative onto (-1,1), homogeneous energy with calibrated phase factor
+- **A02** Common speed domain, sparse rate observations. Optional Lipschitz bound tightens coarse upper enclosure.
 - **A03** Stipulated affine share, origin momentum calibration
 - **A04** Candidate convex mixture of root/logcosh rate functions
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Legendre dual | DERIVED | z=-g_prime; f=sup(beta z+g) | strict dual slope map | R93 |
-| F02 | Energy stability | DERIVED | sup error f<=sup error g on common domain | finite interval comparison restricted to same dual domain | R93 |
-| F03 | Unknown share | CONDITIONAL | R_doubleprime(0)=-(1-b)/f_doubleprime(0) | calibrated origin curvature for b inverse | R93 |
+| F01 | Legendre dual | DERIVED | z=-g_prime; f=sup(beta z+g) | strict dual slope map. g_doubleprime=-1/f_doubleprime only where f_doubleprime>0. | R93 |
+| F02 | Energy stability | DERIVED | sup_z error f_I <= sup_I error g using the same speed set I for both dual suprema | For I=[-B,B] inside (-1,1), f_I=f iff &#124;f_prime(z)&#124;<=B. Then and elsewhere f_I<=1+B&#124;z&#124;. | R93 |
+| F03 | Unknown share | CONDITIONAL | R_doubleprime(0)=-(1-b)/f_doubleprime(0) | positive origin curvature, calibrated f_doubleprime(0) and speed for b inverse | R93 |
 | F04 | Mixture | CONDITIONAL | g_lambda=(1-lambda)g_root+lambda g_logcosh; endpoint lambda(1-ln2) | lambda in [0,1]; strict interior; norm residual positive for lambda>0 | R93 |
-| F05 | Finite secant check | DERIVED | z1<=-(g2-g1)/(beta2-beta1)<=z2 | monotone z, exact speed calibration | R93 |
+| F05 | Finite secant check | DERIVED | z1<=-(g2-g1)/(beta2-beta1)<=z2 | nondecreasing z, exact speed calibration. Strict inequalities when z strictly increases. | R93 |
 
-## [P047](../papers/P047/paper.pdf) · revision 2
+## [P047](../papers/P047/paper.pdf) · revision 3
 
 - **A01** Cold one-species reversible fluid at fixed composition and particle number; n>0
 - **A02** Static hydrostatic perfect-fluid equilibrium, positive enthalpy, calibrated lapse and density
@@ -1597,15 +1600,15 @@ graph TD
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Cold pressure-energy reconstruction | DERIVED | P=n epsilon_prime-epsilon; epsilon/n=C+integral(P/n^2)dn | n>0, fixed composition, cold reversible fluid | R94 |
-| F02 | Klein lapse recovery of pressure null constant | CONDITIONAL | N mu_ch=constant; C=(lambda q2-q1)/(1-lambda) | lambda=N2/N1 != 1 and q1!=q2, positive mu_ch, calibrated density and lapse ratio; equal q with unequal lapse incompatible, equal lapse and equal q leaves C free | R94 |
-| F03 | Polytrope DEC and causal sound bound | DERIVED | C lower bound: DEC endpoint for Gamma<2; C>=0 at Gamma=2; causal endpoint for Gamma>2 | K>0, Gamma>1, n in [n_min,n_max] with n_min>0 | R94 |
-| F04 | Local TOV energy-density inversion | CONDITIONAL | epsilon=-P' r(r-2m)/(m+4 pi r^3 P)-P | r>2m, active coefficient nonzero; calibrated local m,r,P' | R94 |
-| F05 | Composition-dependent pressure null family | CONDITIONAL | epsilon(n,x)=n[C(x)+integral(P(s,x)/s^2)ds] | n>0, differentiable composition domain; fixed-composition volume variation | R94 |
+| F01 | Cold pressure-energy reconstruction | DERIVED | P=n epsilon_prime-epsilon; epsilon/n=C_star+integral_(n_star)^n P(u)/u^2 du | positive n and n_star on one density interval, C_star=epsilon(n_star)/n_star, fixed composition, cold reversible fluid | R94 |
+| F02 | Klein lapse recovery of pressure null constant | CONDITIONAL | N mu_ch=constant; C_star=(lambda q2-q1)/(1-lambda) | lambda=N2/N1 != 1 and q1!=q2, positive mu_ch, calibrated density and lapse ratio; equal q with unequal lapse incompatible, equal lapse and equal q leaves C_star free | R94 |
+| F03 | Polytrope DEC and causal sound bound | DERIVED | C=C_star-K n_star^(Gamma-1)/(Gamma-1); C lower bound: DEC endpoint for Gamma<2; C>=0 at Gamma=2; causal endpoint for Gamma>2 | K>0, Gamma>1, n in [n_min,n_max] with n_min>0 | R94 |
+| F04 | Local TOV energy-density inversion | CONDITIONAL | epsilon=-P' r(r-2m)/(m+4 pi r^3 P)-P | r>0, r>2m, active coefficient nonzero; calibrated local m,r,P,P'; P=P'=0 gives zero energy density, P=0 alone does not | R94 |
+| F05 | Composition-dependent pressure null family | CONDITIONAL | epsilon(n,x)=n[C(x)+integral(P(s,x)/s^2)ds] | n>0, differentiable composition domain; fixed-composition volume variation; residual chemical differences and one energy anchor suffice on a connected interval | R94 |
 
-## [P048](../papers/P048/paper.pdf) · revision 2
+## [P048](../papers/P048/paper.pdf) · revision 3
 
-- **A01** Warm differentiable Helmholtz free density, fixed-T compression
+- **A01** Warm differentiable Helmholtz free density, twice temperature-differentiable for heat capacity, fixed-T compression
 - **A02** Static isotropic perfect fluid in local reversible thermal and chemical equilibrium, calibrated thermodynamic sensors, Tolman and Klein equilibrium premises
 - **A03** Static spherical anisotropic conservation with positive enthalpy
 - **A04** Warm composition ray and calibrated residual derivatives
@@ -1613,9 +1616,9 @@ graph TD
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | Warm pressure null | DERIVED | F=n[C(T)+integral P(n,T)/n² dn] | fixed T n>0 | R95 |
-| F02 | Caloric response | DERIVED | delta s=-n C_prime; delta cV=-nT C_doubleprime | differentiable warm EOS | R95 |
+| F02 | Caloric response | DERIVED | delta s=-n C_prime; delta cV=-nT C_doubleprime | n>0, first T derivative for entropy and second for heat capacity; recover C_doubleprime only at T>0, finite one-sided curvature at T=0 gives zero heat-capacity contrast | R95 |
 | F03 | Warm equilibrium | DERIVED | TN constant and mu_ch N constant imply hydrostatic lapse | static perfect fluid, positive enthalpy | R95 |
-| F04 | Anisotropic lapse | DERIVED | (ln N)_prime=-p_r_prime/w+2Delta/(r w) | static spherical conservation, positive enthalpy | R95 |
+| F04 | Anisotropic lapse | DERIVED | (ln N)_prime=-p_r_prime/w+2Delta/(r w) | static spherical conservation at r>0, positive radial enthalpy; F03 is the isotropic comparison | R95 |
 | F05 | Composition loop | DERIVED | A=C_T; B=C_x; loop(A dT+B dx)=0 | compatible smooth potential on simply connected domain | R95 |
 
 ## [P049](../papers/P049/paper.pdf) · revision 2
@@ -1926,17 +1929,18 @@ graph TD
 | F04 | Conditional scalar separation and nuisance rank | CONDITIONAL | z_kj=b+beta x_j+gamma s_kj; rank([1,x,s])=3 identifies b,beta,gamma; collinear s=q x identifies only beta+q gamma | calibrated transition-dependent scalar template; stable common offset; full-rank design required | R115 |
 | F05 | Minimal paired probes and null controls | DERIVED | Delta p=0 or r1=r2 gives zero metric signal; matched-mass metric-only exterior pair gives 0 (conditional scalar exterior contribution not excluded); common additive metric potential cancels; exchanging radii reverses sign | static clocks, fixed geometry and transfer convention; two radii for pressure, third independent channel for scalar plus offset fit | R115 |
 
-## [P069](../papers/P069/paper.pdf) · revision 1
+## [P069](../papers/P069/paper.pdf) · revision 2
 
-- **A01** Compact state space and continuous record/target maps, with exact targets constant on record fibres; explicitly dropped for the noncompact control
+- **A01** Nonempty compact state space, continuous record and target maps, target constant on each record fibre. Compactness is dropped for the noncompact control.
 - **A02** Bounded scalar target, deterministic absolute record error, nonempty feasible set, and midpoint-compatible record balls for sharp factor-two result
 - **A03** Composition maps share compatible metric domains and codomains and have stated moduli on actual ranges
 - **A04** P054 ideal calibrated angular scan, P059 matched-moment full scan, P062 proper-time law, and P063 density-capped band class are conditional mathematical premises
 - **A05** Additional deterministic channel refines the feasible record fibre
+- **A06** Offset extension only. Real scalar records with absolute distance and a free additive offset per candidate in [−B,B], B≥0.
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Compact exactness implies uniform reconstruction continuity | DERIVED | compact X, continuous R,Y and Y constant on R fibres imply omega(delta)=sup{&#124;Y(x)-Y(x')&#124;:d(Rx,Rx')<=delta}->0 | compact state space; bounded real target; metric record | R116 |
+| F01 | Compact exactness implies uniform reconstruction continuity | DERIVED | compact X, continuous R,Y and Y constant on R fibres imply omega(delta)=sup{&#124;Y(x)-Y(x')&#124;:d(Rx,Rx')<=delta}->0; for the scalar offset extension omega_B(delta)=omega(delta+2B) | For the continuity conclusion use A01 and a metric record. Only the offset extension requires A06. It can fail for a scalar shift applied across vector components. | R116 |
 | F02 | Sharp deterministic minimax radius | DERIVED | risk(s)=(sup Z_s-inf Z_s)/2; global risk=omega(2 delta)/2 for midpoint-compatible record balls | bounded nonempty feasible scalar target set; reject empty set; unattained extrema allowed | R116 |
 | F03 | Compatible composition modulus | BOUND | omega_(H o G)(r)<=omega_H(omega_G(r)); bound need not be sharp (x^2 then sqrt(x) gives identity) | common compatible intermediate metric range | R116 |
 | F04 | Different target classes have different moduli | BOUND | smooth scan target O(delta); density-capped band O(epsilon^(1/3)); unrestricted band has nonvanishing contrast; matched-scan proper-time composition <=sqrt(12) delta^(1/6); direct &#124;Delta E h&#124;<=1.5 delta^(1/4), sharp exponent at fixed interior moments | Distinct scan classes. Direct result uses the same law on [0,1], matched first two moments, full scan, h=sqrt(1-u²), delta<=1. | R116 |
@@ -2126,7 +2130,7 @@ graph TD
 | F04 | Single local density reconstruction | DERIVED | For P'(r0)<0, m(r0)=-r0^2 P'(r0)/(G*rho0); m_a^2=m(r0)^2-S(r0)>=0, subject to F03 at the inner edge | a<r0<=b; positive calibrated rho0; pressure gradient strictly negative at r0 | R132 |
 | F05 | Pressure-only shell degeneracy | COUNTEREXAMPLE | For P=P0-kappa*(r-a), S(b)=8*pi*kappa*(b^5-a^5)/(5G); distinct positive core masses have the same shell pressure and different outer masses | kappa>0 and P0>kappa*(b-a)>0 on a<=r<=b | R132 |
 
-## [P086](../papers/P086/paper.pdf) · revision 1
+## [P086](../papers/P086/paper.pdf) · revision 2
 
 - **A01** Flat Minkowski spacetime with signature (-,+,+,+), x^0=ct, symmetric stationary stress-energy, zero rest energy flux T^{0i}=0, and finite integrated energy and stress.
 - **A02** Uniform Lorentz boost with |beta|<1; integrated primed components use the contracted constant-time slice d^3x'=d^3x/gamma.
@@ -2139,7 +2143,7 @@ graph TD
 | F01 | Integrated stress under a uniform boost | DERIVED | E'=gamma*(E0+beta^2*n^T*Sigma*n); cP_parallel'=gamma*beta*(E0+n^T*Sigma*n); cP_perp'=beta*(Sigma*n-(n^T*Sigma*n)*n) | Unit direction n, &#124;beta&#124;<1, rest T^{0i}=0, contracted common-time slice | R133 |
 | F02 | Isotropic radiation subsystem | DERIVED | Sigma=(E0/3)I; E'=gamma*E0*(1+beta^2/3); cP'=(4/3)*gamma*beta*E0*n | Isotropic rest-frame radiation; field-only subsystem with confinement excluded | R133 |
 | F03 | Anisotropic static electric-field stress | CONDITIONAL | Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]; for n=e_x, E'=gamma*W and cP'=(gamma*beta*W,-beta*W,0) | Idealized bounded static 45-degree electric field region; Maxwell T^mu_mu=0; boundary charges, supports, and external field excluded | R133 |
-| F04 | Directional momentum identifiability | DERIVED | Longitudinal residual=gamma*beta*n^T*Sigma*n; six unisolvent directions determine symmetric Sigma; three independent full-vector boosts determine its columns | Arbitrary symmetric 3x3 integrated stress, nonzero boost speeds; finite directional data only | R133 |
+| F04 | Directional momentum identifiability | DERIVED | Longitudinal residual=gamma*beta*n^T*Sigma*n; six unisolvent directions determine symmetric Sigma; three independent full-vector boosts determine its columns | Arbitrary symmetric 3x3 integrated stress, known E0 and calibrated nonzero boosts; finite momentum data only | R133 |
 | F05 | Vanishing integrated stress for the closed stationary total | DERIVED | d/dx^0 integral(x^j*T^{0i})d^3x + surface_flux - Sigma_total^{ji}=0; stationarity and zero weighted boundary traction imply Sigma_total=0 | Complete localized system, conservation, symmetric tensor, finite moments, common rest-frame simultaneity slice | R133 |
 
 ## [P087](../papers/P087/paper.pdf) · revision 1

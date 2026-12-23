@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P086 / REV 1}
+\newcommand{\paperid}{P086 / REV 2}
 \input{../style.tex}
 \begin{document}
 \setlength{\emergencystretch}{2em}
@@ -63,7 +63,8 @@ interchanged.
 \banner{WORKING PAPER}
 \titleline{Directional data and stress closure}
 \heading{04 \quad What finite directions can identify}
-The longitudinal residual is $\gamma\beta\Sigma_{nn}$. Three
+Take known $E_0$ and calibrated nonzero boosts. The longitudinal
+residual is $\gamma\beta\Sigma_{nn}$. Three
 coordinate-axis longitudinal checks see only the diagonal. The
 symmetric matrix with $\Sigma_{xy}=\Sigma_{yx}=S\ne0$ and all
 diagonal entries zero passes all three, yet an off-axis boost detects
@@ -76,9 +77,10 @@ matrix in the nullspace; six suitable directions suffice: the three
 axes and the three pairwise normalized sums. If the full vector
 momentum is measured, three independent boost directions suffice to
 recover all columns of $\Sigma$; two directions cannot exclude a
-nonzero $ww^T$ perpendicular to both. Directional tests can identify
-stress if chosen and measured completely, but do not by themselves
-establish that the total stress vanishes.
+nonzero $ww^T$ with $w$ perpendicular to both. If $E_0$ is unknown,
+all momentum readings are invariant under $E_0\mapsto E_0+d$,
+$\Sigma\mapsto\Sigma-dI$. An independent energy constraint can
+remove this ambiguity for general symmetric stress (R201/F02).
 
 \heading{05 \quad Closure for the complete device}
 Now include field, walls, supports, and interacting material in the

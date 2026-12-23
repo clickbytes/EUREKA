@@ -2,11 +2,11 @@
 
 ## Curvature identity
 
-Assume the conditional homogeneous Hamiltonian $H=Uf(z)$, $z=pc/U$, with $U>0$, even strictly convex $f$, $f(0)=1$, $f'(0)=0$, and Newton calibration $f''(0)=1$. Set $\beta=v/c=f'(z)$ and define the matched-speed phase curve $g(\beta)=f(z)-z\beta$. Strict convexity makes $f'$ invertible on its image. Legendre differentiation gives
+Assume the conditional homogeneous Hamiltonian $H=Uf(z)$, $z=pc/U$, with $U>0$, even strictly convex $f$, $f(0)=1$, $f'(0)=0$, and Newton calibration $f''(0)=1$. Set $\beta=v/c=f'(z)$ and define the matched-speed phase curve $g(\beta)=f(z)-z\beta$. Strict convexity makes $f'$ invertible on its image. Where $f''(z)>0$, including the calibrated origin, Legendre differentiation gives
 \[
 g'(\beta)=-z,\qquad g''(\beta)=-\frac{dz}{d\beta}=-\frac1{f''(z)}.
 \]
-In particular $g(0)=1$, $g'(0)=0$, and $g''(0)=-1$ under the calibrated origin condition. This curvature uses the dimensionless speed $\beta$ and dimensionless energy ratio $z=pc/U$; it is not a curvature with respect to a dimensional momentum axis.
+The first derivative still holds at a zero of $f''$ by [R209/F01](../R209/F01.md). In particular $g(0)=1$, $g'(0)=0$, and $g''(0)=-1$ under the calibrated origin condition. This curvature uses the dimensionless speed $\beta$ and dimensionless energy ratio $z=pc/U$; it is not a curvature with respect to a dimensional momentum axis.
 
 Suppose the measured rate law has a common affine share,
 \[

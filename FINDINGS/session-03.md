@@ -23,7 +23,7 @@ Each row links the frozen protocol, execution record and working paper. The pape
 | E-041 | Angular band instability | [R102](../experiments/R102/PLAN.md) · `51750ea` | [Log](../experiments/R102/RUN-001.md) | [P054](../papers/P054/paper.pdf) |
 | E-042 | Moment boundaries | [R103](../experiments/R103/PLAN.md) · `70cf3db` | [Log](../experiments/R103/RUN-001.md) | [P055](../papers/P055/paper.pdf) |
 | E-043 | Finite dual reconstruction | [R104](../experiments/R104/PLAN.md) · `70cf3db` | [Log](../experiments/R104/RUN-001.md) | [P056](../papers/P056/paper.pdf) |
-| E-044 | Emission order | [R101](../experiments/R101/PLAN.md) · `9083b28` | [Log](../experiments/R101/RUN-001.md) | [P057](../papers/P057/paper.pdf) |
+| E-044 | Emission order | [R101 plan](../experiments/R101/PLAN.md) · [amendment 9083b28](../experiments/R101/AMENDMENT.md) | [Log](../experiments/R101/RUN-001.md) | [P057](../papers/P057/paper.pdf) |
 | E-045 | Smooth sensor allocation | [R105](../experiments/R105/PLAN.md) · `add4f1e` | [Log](../experiments/R105/RUN-001.md) | [P058](../papers/P058/paper.pdf) |
 | E-046 | Transport stability | [R106](../experiments/R106/PLAN.md) · `add4f1e` | [Log](../experiments/R106/RUN-001.md) | [P059](../papers/P059/paper.pdf) |
 | E-047 | Calibration errors | [R107](../experiments/R107/PLAN.md) · `103ea91` | [Log](../experiments/R107/RUN-001.md) | [P060](../papers/P060/paper.pdf) |

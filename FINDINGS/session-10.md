@@ -17,7 +17,7 @@ Nominal net 1 J gives transfer slopes 3/2 and 30/7. A true independently supplie
 | ID | Adjudication and attempted falsification |
 |---|---|
 | [E-091 · R151](../experiments/R151/proof.md) | The same corner realizes both worst predictions. Competing latent works cannot reduce their distance below the bound. General projection is specified, not executed for every possible box. |
-| [E-092 · R152](../experiments/R152/proof.md) | With increasing scales, three exactly equal unwrapped beats force a common tangent. The unequal-contact pair defeats two. A bump between levels defeats interior inference. |
+| [E-092 · R152](../experiments/R152/proof.md) | For $M_2>M_1>0$, three exactly equal, unwrapped, dwell-normalized beats at distinct positive momentum magnitudes force a common contact under stable nonzero gain and fixed offset. [Repeated magnitudes can fail](../experiments/R201/F03.md). A bump between levels defeats interior inference. |
 | [E-093 · R153](../experiments/R153/proof.md) | The common bias survives arbitrary swaps when the cell compensates. A true allocation anchor for this path fixes Q. |
 | [E-094 · R154](../experiments/R154/proof.md) | Full pressure history and empty walls determine integrated stress. The two signs of the torus superposition still hide local stress. |
 | [E-095 · R155](../experiments/R155/proof.md) | Marginal energy and momentum intervals accept a proposal rejected by a common channel. Covariant closure leaves conserved offsets. |

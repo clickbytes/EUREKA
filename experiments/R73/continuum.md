@@ -31,7 +31,7 @@ Exactly, `R²+(v/P')²=1` wherever P'≠0; the undivided statement is `R²+P²/H
 
 For `P(k)=sin k`, `H=sqrt(sin²k+m²)`, `R=m/H`, `v=sin k cos k/H`, and `R²+(v/cos k)²=1` where cos k≠0. At cos k=0, P'=0 and the quotient form is undefined, though the undivided identity remains valid; there v=0 while R<1 for m>0. This is not a constant-limiting-speed SEED relation in the original k coordinate. The linear control `P(k)=c k` gives `v=c²k/H`, `R=m/H`, and the ordinary normalized norm.
 
-D1-084 additionally proves within its family that equal-speed carriers of all rest phases have the same rate exactly when P''=0 on the interval with P≠0. Linear P is the common-time case; periodic differentiable P on the full Brillouin circle cannot be globally linear. `sin k` therefore has a phase-dependent P' and no exact common-time calibration over the zone. This identity was already present in checked D1-084; the comparison of transformed momentum with SEED's homogeneous variables is the present conditional transformation.
+**R205/F01 correction.** The previous claim that D1-084's P''=0 is sufficient on an interval with P≠0 omitted the nonzero slope premise. A constant nonzero P gives v=0 for all m but R varies. D1-074's local sufficiency hypothesis H_kk≠0 fails there. See the [proof and counterexample](../R205/F01.md). Affine P with nonzero slope is the common-time case; periodic differentiable P on the full Brillouin circle cannot be globally linear. `sin k` therefore has a phase-dependent P' and no exact common-time calibration over the zone. This identity was already present in checked D1-084; the comparison of transformed momentum with SEED's homogeneous variables is the present conditional transformation.
 
 ## Provenance and evidence status
 

@@ -1,12 +1,14 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P021 / REV 1}
+\newcommand{\paperid}{P021 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
 \titleline{Cumulative mechanical work and finite pressure measurements}
 \heading{01 \quad Mechanical work at a specified trip record}
 Use P019 and P020's forward flat rest-to-rest model, fixed mass
-$m>0$, $w=\gamma v$, and $|\dot w|\le a$. Relativistic kinetic
+$m>0$, $T,a>0$, $0\le w=\gamma v\le C$, and feasible $D$.
+Require absolutely continuous $w$ in lab time with $|\dot w|\le a$
+almost everywhere. Relativistic kinetic
 energy $K(w)=mc^2(\sqrt{1+w^2/c^2}-1)$ has derivative $m v(w)$.
 The laboratory force is $m\dot w$ and positive mechanical work is
 $W_+=m\int v(w)(\dot w)_+dt$. The total signed work vanishes.
@@ -29,13 +31,13 @@ heat or energy recovered by braking.
 Normalize $a=c=m=1$. During a unit duration, trajectory B ramps
 to $h_B=0.1$, dwells for $0.8$, then ramps down. Trajectory A
 uses a single triangular pulse of height $h_A$ and rest, with
-$A(h_A)=A(h_B)+(1-2h_B)v(h_B)$. The monotone root is
-$h_A=0.30262874684313$, and both distances are $0.089578099441$.
+$A(h_A)=A(h_B)+(1-2h_B)v(h_B)$. The unique positive root is
+$h_A=\sqrt{37/404}<1/2$, and both distances are $21/\sqrt{101}-2$.
 Append to both the same triangular pulse of height $0.7$.
 The full records now agree in $T,D$ and peak kinetic energy,
 whereas positive works differ by
 \[
- K(h_A)-K(h_B)=0.0398014876084
+ K(h_A)-K(h_B)=2/(5\sqrt{101})>0
 \]
 in normalized energy units. The equal records have different
 positive variation of kinetic energy.
@@ -44,8 +46,10 @@ positive variation of kinetic energy.
 \banner{FINITE SENSOR RECORDS}
 \heading{03 \quad Exact interval from multiple sensors}
 On the stationary strip with known $L,b>0$ and $G\ge0$, let
-$p(x_i)\in[l_i,u_i]$ at finitely many exact locations. Nonnegative
-pressure is uniform across the width. The least and greatest
+$p(x_i)\in[l_i,u_i]$ at a nonempty finite set of exact locations,
+with $0\le l_i\le u_i<\infty$. Intersect any raw interval with
+$[0,\infty)$ first and reject empty intersections. Nonnegative
+$G$-Lipschitz pressure is uniform across the width. The least and greatest
 potential compatible fields are
 \[
  \ell(x)=\max(0,\max_i(l_i-G|x-x_i|)),\quad
@@ -59,7 +63,7 @@ realized by their convex combination. No probability distribution
 over the interval data was assumed.
 
 \heading{04 \quad Add the force and recover possible peaks}
-For a candidate peak $P\ge\max_i l_i$, define
+For consistent sensors and a candidate peak $P\ge\max_i l_i$, define
 $Y_P=\{y:\ell(y)\le P\le u(y)\}$. If nonempty, use the lower
 field $\ell_{P,y}=\max(\ell,P-G|x-y|)$ and upper
 $u_P=\min(u,P)$. The gradient inequalities ensure they satisfy

@@ -1,10 +1,10 @@
 {
   "paper": "P046",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
-    "A01": "Even strictly convex homogeneous dispersion with calibrated phase factor",
-    "A02": "Common dual domain and sparse rate observations with Lipschitz info for upper bound",
+    "A01": "Even C² strictly convex f, f(0)=1, derivative onto (-1,1), homogeneous energy with calibrated phase factor",
+    "A02": "Common speed domain, sparse rate observations. Optional Lipschitz bound tightens coarse upper enclosure.",
     "A03": "Stipulated affine share, origin momentum calibration",
     "A04": "Candidate convex mixture of root/logcosh rate functions"
   },
@@ -18,7 +18,7 @@
         "P045/F02"
       ],
       "expression": "z=-g_prime; f=sup(beta z+g)",
-      "domain": "strict dual slope map",
+      "domain": "strict dual slope map. g_doubleprime=-1/f_doubleprime only where f_doubleprime>0.",
       "check": "R93"
     },
     {
@@ -30,8 +30,8 @@
         "F01",
         "P016/F01"
       ],
-      "expression": "sup error f<=sup error g on common domain",
-      "domain": "finite interval comparison restricted to same dual domain",
+      "expression": "sup_z error f_I <= sup_I error g using the same speed set I for both dual suprema",
+      "domain": "For I=[-B,B] inside (-1,1), f_I=f iff |f_prime(z)|<=B. Then and elsewhere f_I<=1+B|z|.",
       "check": "R93"
     },
     {
@@ -44,7 +44,7 @@
         "F01"
       ],
       "expression": "R_doubleprime(0)=-(1-b)/f_doubleprime(0)",
-      "domain": "calibrated origin curvature for b inverse",
+      "domain": "positive origin curvature, calibrated f_doubleprime(0) and speed for b inverse",
       "check": "R93"
     },
     {
@@ -70,7 +70,7 @@
         "P045/F05"
       ],
       "expression": "z1<=-(g2-g1)/(beta2-beta1)<=z2",
-      "domain": "monotone z, exact speed calibration",
+      "domain": "nondecreasing z, exact speed calibration. Strict inequalities when z strictly increases.",
       "check": "R93"
     }
   ]

@@ -16,8 +16,11 @@ For any reference density \(n_*\),
 \mu_{ch}(n)=\epsilon'(n)=C+\int_{n_*}^{n}\frac{P(s)}{s^2}ds+\frac{P(n)}n.
 \]
 The constant C has energy-per-particle units. Replacing \(\epsilon\) by
-\(\epsilon+Cn\) leaves P unchanged, but shifts \(\mu_{ch}\), the total
-energy at fixed N, and the trace \(\epsilon-3P\) by \(Cn\). This is a
+\(\epsilon+\delta C n\) leaves P unchanged. The chemical potential shifts by
+\(\delta C\), total energy at fixed count by \(N\delta C\), and the
+negative trace \(\epsilon-3P\) by \(n\delta C\) in signature \((-+++)\).
+[R209/F02](../R209/F02.md) corrects the former common shift and distinguishes
+the fixed-reference constant above from the polytropic offset below. This is a
 physical per-particle contribution once the fluid sector and reference
 energy are specified; it differs from adding a constant to the total free
 Hamiltonian as in P001, which leaves differences and free motion unchanged.

@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P033 / REV 1}
+\newcommand{\paperid}{P033 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -10,7 +10,8 @@ $Mc^2/\hbar$ and calls the result ticks. The integral is angular
 phase; full cycles are fewer by $2\pi$. For the imported
 semiclassical law $\dot M=-g(M)\hbar c^4/(G^2M^2)$, separation
 of variables gives the time and phase integrals on the final
-sheet. Bounds on $g$ give bounds on both integrals by inverse
+sheet. For finite results on a positive mass interval, require
+$g>0$ with integrable reciprocal. Bounds on $g$ give bounds on both integrals by inverse
 ordering. A power $g=g_0(M/M_*)^q$ gives exponents $3-q$ and
 $4-q$, with logarithms at the respective zero exponents.
 A positive cutoff avoids uncontrolled endpoint physics.
@@ -19,14 +20,15 @@ entropy difference formula. Photon-only full cycles to zero
 would be $1920(M_0/m_{\rm Pl})^4$.
 \heading{Cooling and changing boundaries}
 For $T_H=A/M$, $T_b=T_0e^{-H_Lt}$, $A=\hbar c^3/(8\pi Gk_B)$,
-the fixed-mass crossing is $t_0=\ln(T_0M_0/A)/H_L$.
+assume $H_L>0$ and $T_0M_0>A$. The fixed-mass crossing is $t_0=\ln(T_0M_0/A)/H_L$.
 In the toy law $\dot M=-K/M^2+BM^2T_b^4$, $B=K/A^4$,
 the mass grows before crossing. Integrating
 $d(1/M)/dt\ge-BT_b^4$ gives $M\le M_0/(1-\zeta)$
 for $\zeta=BM_0T_0^4/(4H_L)<1$, proving the time enclosure.
 The largest historical example ($2.7\times10^{11}M_\odot$)
 has a shift bound of about $1.26\times10^{-6}$ yr in this toy.
-For a flat dust+$\Lambda$ history, integrating the matter
+For an expanding flat dust+$\Lambda$ history with $\Omega_m>0$,
+integrating the matter
 mass in the instantaneous Hubble sphere gives
 $c^3/(6GH_0^2)$ by substituting $a^3$ in the rational integral.
 The ratio to the present mass times age is
@@ -36,6 +38,6 @@ The changing boundary does not follow a fixed collection of matter.
 {\small STO \texttt{27f8d868} E3/E5/E5b/E5c;
 mass-confusion \texttt{81f9c6d0} C-0002/C-0007;
 R80 frozen plan \texttt{422bccb}, three proof branches and
-50-digit checks. Historical inputs and imported laws only.}
+50-digit checks. R206/F03 clarifies finite integrals and scope. Historical inputs and imported laws only.}
 \finalpage
 \end{document}

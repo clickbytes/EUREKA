@@ -40,11 +40,11 @@ Only differences orthogonal to the common-share direction can be recovered: `S�
 
 `||b-mean(b)1||₂ = ||Πb||₂ <= ||δ||₂/σ_+(S)`.
 
-The constant is sharp: a right-singular direction attaining σ_+ realizes equality before applying share-box clipping. With intervals centered at zero with half-widths η_j, suppose each relevant scalar inverse has derivative lower bound m_j>0 on the feasible δ range. Then `|δ_j|<=η_j/m_j`, and
+The constant is sharp: a right singular direction of Sᵀ attaining σ_+ realizes equality before applying share-box clipping. With intervals centered at zero with half-widths η_j, suppose each forward signal φ_j has derivative lower bound m_j>0 throughout the segment from zero to any feasible δ_j. Then `|δ_j|<=η_j/m_j`, and
 
 `||b-mean(b)1||₂ <= (sum_j (η_j/m_j)^2)^(1/2)/σ_+(S)`.
 
-This norm bound is sharp as a linear-algebra bound when the error box includes the least-singular left direction and the share box does not truncate the attaining perturbation. Otherwise it remains a valid enclosure, not necessarily attainable. More generally, nonzero interval centers use their largest absolute inverse endpoints in place of η_j/m_j.
+For equality at nonzero δ, a corner with every |δ_j|=η_j/m_j must lie in the least positive left singular subspace of Sᵀ and have an admissible preimage in the share box. It must also meet the original signal constraints. In fact, for finite nonzero momentum the strictly increasing forward slope makes the scalar bound strict for any nonzero δ_j. Thus the combined enclosure need not be attainable even when the relaxed box is aligned. [R204/F04](../R204/F04.md) corrects the former inverse-derivative wording and separates the two sharpness claims. More generally, nonzero interval centers use their largest absolute inverse endpoints in place of η_j/m_j.
 
 If `rank(S)<n-1`, `ker(Sᵀ)` contains nonconstant share differences, so even exact zero signals do not imply common shares. If `rank(S)=n-1`, zero signals imply b is common, but its common value is still undetermined. With p=0 all signals vanish regardless of rank and share vector. A single reaction such as `(-2,1,1)` gives rank one for n=3 and cannot by itself establish equality of all three shares. Two independent reactions, for example `(-1,1,0)` and `(0,-1,1)`, have rank two and span the full zero-sum plane.
 

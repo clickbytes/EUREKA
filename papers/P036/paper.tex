@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P036 / REV 1}
+\newcommand{\paperid}{P036 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -11,14 +11,15 @@ $T=-m^2\phi^2$. A zero of a nonzero massive mode makes $T$ zero at
 that event; it does not make the trace identically zero. The rest-mode
 solution $\phi=\Phi\cos mt$ has $\langle T\rangle=-m^2\Phi^2/2$.
 \heading{02 \quad Periodic mode averages}
-For $\phi=\Phi\cos(\omega t-kx)$, $\omega^2=k^2+m^2$, averaging
+For $\phi=\Phi\cos(\omega t-kx)$, $\Phi\ne0$, $\omega=\sqrt{k^2+m^2}>0$, averaging
 on a periodic cell gives $\langle T\rangle=-m^2\Phi^2/2$,
 $E/V=\Phi^2\omega^2/2$, and $P_x/V=\Phi^2\omega k/2$.
 For $m>0$ the ratios to lab energy and declared four-momentum
 invariant energy are $-m^2/\omega^2$ and $-m/\omega$. At $m=0$,
 the invariant four-momentum is null, so the second ratio is undefined
-($0/0$); its massive limit is zero. A periodic cell is not a
-localized isolated object.
+($0/0$). Its massive limit is zero at fixed $k\ne0$ but $-1$ at $k=0$.
+Zero amplitude or zero frequency leaves both ratios undefined.
+A periodic cell is not a localized isolated object.
 \heading{03 \quad Masslessness is not sufficient}
 For a massless nonconformal scalar, $T=(6\xi-1)(\partial\phi)^2$.
 A smooth standing wave can have a nonzero canonical trace locally,
@@ -28,9 +29,9 @@ on the stress-tensor improvement and field model.
 \heading{04 \quad Improvement and finite boundaries}
 For an improvement change $\Delta\xi$, the trace difference is
 $\Delta T=3\Delta\xi\Box(\phi^2)$. Its slab integral is the
-boundary flux $3\Delta\xi\oint n^\mu\partial_\mu(\phi^2)d\Sigma$.
-Periodic spatial faces cancel, but a finite-time subinterval leaves
-endpoint terms. Full-period cancellation needs matching endpoints.
+directed flux $3\Delta\xi\oint\partial^\mu(\phi^2)d\Sigma_\mu$.
+Periodic spatial faces cancel, leaving
+$-3\Delta\xi[\int\partial_t(\phi^2)d^3x]_{t_1}^{t_2}$.
 \heading{05 \quad General potential and constant shift}
 For a differentiable potential and on-shell $\Box\phi=V'(\phi)$,
 the conformally improved classical trace is $T=\phi V'-4V$.
@@ -39,18 +40,18 @@ and a constant $V_0$ contributes $-4V_0$. The constant cancels from
 the trace-subtracted source $T_{\mu\nu}-g_{\mu\nu}\langle T\rangle/4$.
 This is a classical identity, not a statement about quantum anomalies.
 \heading{Verification and scope}
-Exact symbolic and 50-digit controls are in R83. Historical closure
-and finite-system boundary results are conditional; no local scalar
-average is identified with a clock observable. References and source
-statuses precede the equation sheet.
+R83 contains symbolic and 50-digit controls. R207/F01 fixes the limit
+domain and directed flux. Both pinned T2 implementations use
+$+\xi(\eta_{\mu\nu}\Box-\partial_\mu\partial_\nu)\phi^2$.
+Their introductory tensor descriptions reverse this sign.
 \heading{References and audit}
 {
-\small STO `27f8d868` trace.py T1--T5, closure.py C1--C6 and
+\small\raggedright STO `27f8d868` trace.py T1--T5, closure.py C1--C6 and
 correspondence.py E6; Objectivity `fa10bc3c` trace.py and scale.py
 S1--S3; pinned primary references as described in those files.
 R81 finite comoving/cycloid control and R83 exact controls. The classical
 scalar statements assume flat spacetime, smooth real fields and the
 specified improvement. No quantum anomaly, empirical clock mapping or
-localized-system inference is claimed.}
+localized-system inference is claimed.\par}
 \finalpage
 \end{document}
