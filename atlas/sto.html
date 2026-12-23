@@ -111,18 +111,39 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 .cycle-switch button:focus-visible{outline:2px solid #b0440f;outline-offset:1px}
 .eq .term{display:inline-block;max-width:100%}
 @media(max-width:420px){section:is([id^="R191-"],[id^="R192-"],[id^="R193-"],[id^="R194-"],[id^="R195-"],[id^="R196-"],[id^="R197-"],[id^="R198-"]) .eq{font-size:18px;padding:12px}}
+nav .domain{margin:0}
+nav .domain>summary{font-size:21px;padding:13px 0}
+.domain small{display:block;color:#526c69;font-size:11px;letter-spacing:1px}
+.domain>summary{list-style:none}
+.domain>summary::-webkit-details-marker{display:none}
+.domain>summary::after{content:"+";margin-left:8px}
+.domain[open]>summary::after{content:"−"}
+.domain details{margin:0 0 0 10px;padding-left:12px;border-left:2px solid #ccdad3}
+.domain details summary{font:normal 16px/1.45 system-ui,sans-serif;border:0;padding:8px 0}
+.domain:has([aria-current])>summary{color:#134342}
+.domain:has([aria-current])>summary small{color:#04665c}
+nav .domain:last-of-type{margin-bottom:20px}
+.part{scroll-margin-top:78px;border-top:4px solid #11685d;padding:22px 0 30px;margin-bottom:32px;border-bottom:1px solid #b7c6bf}
+.part h2{margin-bottom:12px}
+.part p{margin:0 0 18px}
+.part>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 18px}
+.part a{display:flex;align-items:baseline;gap:10px;padding:8px 0;border-top:1px solid #c8d6cf;font-size:16px;text-decoration:none}
+.part a:hover{text-decoration:underline}
+.part a b{color:#637772}
+@media(max-width:540px){.part>div{grid-template-columns:1fr;gap:0}}
+@media print{.part{break-before:page;break-inside:avoid}.part:first-child{break-before:auto}.part a{color:black}}
 </style>
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>29 chapters · 145 derivation steps · Conditional models and counterexamples</p>
+<p>6 parts · 29 chapters · 145 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
-<a href="#X"><small>01–05</small>Clocks &amp; ratios</a>
-<a href="#R175-F01"><small>06–10</small>Motion &amp; duration</a>
-<a href="#R180-F01"><small>11–16</small>Radiation &amp; walls</a>
-<a href="#R186-F01"><small>17–21</small>Energy &amp; clocks</a>
-<a href="#R191-F01"><small>22–25</small>Thermal histories</a>
-<a href="#R195-F01"><small>26–29</small>Duration &amp; calibration</a>
+<a href="#part-clocks"><small>Part 01 · 01–05</small>Clock metrology</a>
+<a href="#part-motion"><small>Part 02 · 06–10</small>Relativistic mechanics</a>
+<a href="#part-cavities"><small>Part 03 · 11–16</small>Radiation and cavities</a>
+<a href="#part-transfer"><small>Part 04 · 17–19</small>Photon transport</a>
+<a href="#part-temperature"><small>Part 05 · 20–25</small>Thermometry</a>
+<a href="#part-inference"><small>Part 06 · 26–29</small>Clock models and inference</a>
 </div>
 </div></header>
 <div class="jump"><div>
@@ -139,7 +160,8 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <main>
 <nav id="index" aria-label="Derivation map">
 <h3>Chapter index</h3>
-<details><summary>01 · Mass &amp; clocks</summary>
+<details class="domain" name="domains"><summary><small>Part 01 · 01–05</small>Clock metrology</summary>
+<details name="chapters"><summary>01 · Mass &amp; clocks</summary>
 <a href="#X"><strong>X</strong>Scale ratio</a>
 <svg viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V14H25V28 M50 14H75V28"/></svg>
 <div class="fork"><a href="#M"><strong>M</strong>Masses</a><a href="#C"><strong>C</strong>Clocks</a></div>
@@ -149,205 +171,227 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a href="#N"><strong>N</strong>Elimination</a>
 <p>Select a node to jump to its derivation. The two middle branches use independent physical assumptions.</p>
 </details>
-<details><summary>02 · Three clocks</summary>
+<details name="chapters"><summary>02 · Three clocks</summary>
 <a class="step" href="#R171-F01">01 · Ratios</a>
 <a class="step" href="#R171-F02">02 · Sensitivities</a>
 <div class="fork"><a href="#R171-F03">03 · Inverse</a><a href="#R171-F04">04 · Hidden</a></div>
 <svg viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M25 0V14H75V0 M50 14V28"/></svg>
 <a href="#R171-F05">05 · Two states</a>
 </details>
-<details><summary>03 · Fourth clock</summary>
+<details name="chapters"><summary>03 · Fourth clock</summary>
 <a class="step" href="#R172-F01">01 · Extra ratio</a>
 <a class="step" href="#R172-F02">02 · Gain bounds</a>
 <a class="step" href="#R172-F03">03 · Reference event</a>
 <a class="step" href="#R172-F04">04 · Two events</a>
 <a class="step" href="#R172-F05">05 · Drift</a>
 </details>
-<details><summary>04 · Shared reference</summary>
+<details name="chapters"><summary>04 · Shared reference</summary>
 <a class="step" href="#R173-F01">01 · Raw errors</a>
 <a class="step" href="#R173-F02">02 · One record</a>
 <a class="step" href="#R173-F03">03 · Two models</a>
 <a class="step" href="#R173-F04">04 · False overlap</a>
 <a class="step" href="#R173-F05">05 · Best contrast</a>
 </details>
-<details><summary>05 · Unknown magnitude</summary>
+<details name="chapters"><summary>05 · Unknown magnitude</summary>
 <a class="step" href="#R174-F01">01 · Branch families</a>
 <a class="step" href="#R174-F02">02 · Endpoint rule</a>
 <a class="step" href="#R174-F03">03 · Unequal pair</a>
 <a class="step" href="#R174-F04">04 · Complete test</a>
 <a class="step" href="#R174-F05">05 · Open edge</a>
 </details>
-<details><summary>06 · Differential fall</summary>
+</details>
+<details class="domain" name="domains"><summary><small>Part 02 · 06–10</small>Relativistic mechanics</summary>
+<details name="chapters"><summary>06 · Differential fall</summary>
 <a class="step" href="#R175-F01">01 · Mass gradient</a>
 <a class="step" href="#R175-F02">02 · Release</a>
 <a class="step" href="#R175-F03">03 · Clock law</a>
 <a class="step" href="#R175-F04">04 · Path history</a>
 <a class="step" href="#R175-F05">05 · Crossing paths</a>
 </details>
-<details><summary>07 · Moving probes</summary>
+<details name="chapters"><summary>07 · Moving probes</summary>
 <a class="step" href="#R176-F01">01 · Action</a>
 <a class="step" href="#R176-F02">02 · Motion</a>
 <a class="step" href="#R176-F03">03 · Expansion</a>
 <a class="step" href="#R176-F04">04 · Reversal</a>
 <a class="step" href="#R176-F05">05 · Exact comparison</a>
 </details>
-<details><summary>08 · One metric</summary>
+<details name="chapters"><summary>08 · One metric</summary>
 <a class="step" href="#R177-F01">01 · Proper time</a>
 <a class="step" href="#R177-F02">02 · Common metric</a>
 <a class="step" href="#R177-F03">03 · Worldline force</a>
 <a class="step" href="#R177-F04">04 · Clock phase</a>
 <a class="step" href="#R177-F05">05 · Trajectory scope</a>
 </details>
-<details><summary>09 · Trace and duration</summary>
+<details name="chapters"><summary>09 · Trace and duration</summary>
 <a class="step" href="#R178-F01">01 · Point stress</a>
 <a class="step" href="#R178-F02">02 · Phase</a>
 <a class="step" href="#R178-F03">03 · Null limit</a>
 <a class="step" href="#R178-F04">04 · Mass band</a>
 <a class="step" href="#R178-F05">05 · Endpoints</a>
 </details>
-<details><summary>10 · Fixed energy</summary>
+<details name="chapters"><summary>10 · Fixed energy</summary>
 <a class="step" href="#R179-F01">01 · Moments</a>
 <a class="step" href="#R179-F02">02 · Duration interval</a>
 <a class="step" href="#R179-F03">03 · Speed envelope</a>
 <a class="step" href="#R179-F04">04 · Displacement</a>
 <a class="step" href="#R179-F05">05 · Equal records</a>
 </details>
-<details><summary>11 · Moving boundaries</summary>
+</details>
+<details class="domain" name="domains"><summary><small>Part 03 · 11–16</small>Radiation and cavities</summary>
+<details name="chapters"><summary>11 · Moving boundaries</summary>
 <a class="step" href="#R180-F01">01 · Surface motion</a>
 <a class="step" href="#R180-F02">02 · Virial</a>
 <a class="step" href="#R180-F03">03 · Centroid</a>
 <a class="step" href="#R180-F04">04 · Time window</a>
 <a class="step" href="#R180-F05">05 · Cavity</a>
 </details>
-<details><summary>12 · Wall energy</summary>
+<details name="chapters"><summary>12 · Wall energy</summary>
 <a class="step" href="#R181-F01">01 · Tensor balance</a>
 <a class="step" href="#R181-F02">02 · Energy bound</a>
 <a class="step" href="#R181-F03">03 · Excess</a>
 <a class="step" href="#R181-F04">04 · Saturation</a>
 <a class="step" href="#R181-F05">05 · Small caps</a>
 </details>
-<details><summary>13 · Sphere rigidity</summary>
+<details name="chapters"><summary>13 · Sphere rigidity</summary>
 <a class="step" href="#R182-F01">01 · First identity</a>
 <a class="step" href="#R182-F02">02 · Second identity</a>
 <a class="step" href="#R182-F03">03 · Defect</a>
 <a class="step" href="#R182-F04">04 · Sphere</a>
 <a class="step" href="#R182-F05">05 · Near equality</a>
 </details>
-<details><summary>14 · Spheroidal walls</summary>
+<details name="chapters"><summary>14 · Spheroidal walls</summary>
 <a class="step" href="#R183-F01">01 · Geometry</a>
 <a class="step" href="#R183-F02">02 · Tensions</a>
 <a class="step" href="#R183-F03">03 · Energy curve</a>
 <a class="step" href="#R183-F04">04 · Attainment</a>
 <a class="step" href="#R183-F05">05 · Limits</a>
 </details>
-<details><summary>15 · Radial equilibrium</summary>
+<details name="chapters"><summary>15 · Radial equilibrium</summary>
 <a class="step" href="#R184-F01">01 · Work balance</a>
 <a class="step" href="#R184-F02">02 · Stiffness</a>
 <a class="step" href="#R184-F03">03 · Saturation</a>
 <a class="step" href="#R184-F04">04 · Power laws</a>
 <a class="step" href="#R184-F05">05 · Zero stiffness</a>
 </details>
-<details><summary>16 · Thermal contact</summary>
+<details name="chapters"><summary>16 · Thermal contact</summary>
 <a class="step" href="#R185-F01">01 · Entropy</a>
 <a class="step" href="#R185-F02">02 · Pressure</a>
 <a class="step" href="#R185-F03">03 · Stiffness</a>
 <a class="step" href="#R185-F04">04 · Capacity</a>
 <a class="step" href="#R185-F05">05 · Fold</a>
 </details>
-<details><summary>17 · Photon transfer</summary>
+</details>
+<details class="domain" name="domains"><summary><small>Part 04 · 17–19</small>Photon transport</summary>
+<details name="chapters"><summary>17 · Photon transfer</summary>
 <a class="step" href="#R186-F01">01 · Invariant gain</a>
 <a class="step" href="#R186-F02">02 · Allowed means</a>
 <a class="step" href="#R186-F03">03 · Momentum</a>
 <a class="step" href="#R186-F04">04 · Inverse</a>
 <a class="step" href="#R186-F05">05 · Four costs</a>
 </details>
-<details><summary>18 · Tilted cap</summary>
+<details name="chapters"><summary>18 · Tilted cap</summary>
 <a class="step" href="#R187-F01">01 · Mean disk</a>
 <a class="step" href="#R187-F02">02 · One ray</a>
 <a class="step" href="#R187-F03">03 · Projection</a>
 <a class="step" href="#R187-F04">04 · Inverse</a>
 <a class="step" href="#R187-F05">05 · Oblique example</a>
 </details>
-<details><summary>19 · Donor and receiver</summary>
+<details name="chapters"><summary>19 · Donor and receiver</summary>
 <a class="step" href="#R188-F01">01 · Two shells</a>
 <a class="step" href="#R188-F02">02 · Packet cost</a>
 <a class="step" href="#R188-F03">03 · Efficiency</a>
 <a class="step" href="#R188-F04">04 · Inverse</a>
 <a class="step" href="#R188-F05">05 · Recoil loss</a>
 </details>
-<details><summary>20 · Thermal endpoints</summary>
+</details>
+<details class="domain" name="domains"><summary><small>Part 05 · 20–25</small>Thermometry</summary>
+<details name="chapters"><summary>20 · Thermal endpoints</summary>
 <a class="step" href="#R189-F01">01 · Balance</a>
 <a class="step" href="#R189-F02">02 · Energy fractions</a>
 <a class="step" href="#R189-F03">03 · Heat capacity</a>
 <a class="step" href="#R189-F04">04 · Donor range</a>
 <a class="step" href="#R189-F05">05 · Control laws</a>
 </details>
-<details><summary>21 · Thermal clocks</summary>
+<details name="chapters"><summary>21 · Thermal clocks</summary>
 <a class="step" href="#R190-F01">01 · Endpoint laws</a>
 <a class="step" href="#R190-F02">02 · Cycle weighting</a>
 <a class="step" href="#R190-F03">03 · Two histories</a>
 <a class="step" href="#R190-F04">04 · Sharp bounds</a>
 <a class="step" href="#R190-F05">05 · Third clock</a>
 </details>
-<details><summary>22 · Temperature span</summary>
+<details name="chapters"><summary>22 · Temperature span</summary>
 <a class="step" href="#R191-F01">01 · Invert the ratios</a>
 <a class="step" href="#R191-F02">02 · Strict bound</a>
 <a class="step" href="#R191-F03">03 · Three waits</a>
 <a class="step" href="#R191-F04">04 · Least span</a>
 <a class="step" href="#R191-F05">05 · Alternate law</a>
 </details>
-<details><summary>23 · Cubic response</summary>
+<details name="chapters"><summary>23 · Cubic response</summary>
 <a class="step" href="#R192-F01">01 · Third moment</a>
 <a class="step" href="#R192-F02">02 · Two squares</a>
 <a class="step" href="#R192-F03">03 · Four waits</a>
 <a class="step" href="#R192-F04">04 · Mirror pair</a>
 <a class="step" href="#R192-F05">05 · Redundant response</a>
 </details>
-<details><summary>24 · Count uncertainty</summary>
+<details name="chapters"><summary>24 · Count uncertainty</summary>
 <a class="step" href="#R193-F01">01 · Common gain</a>
 <a class="step" href="#R193-F02">02 · Intersection</a>
 <a class="step" href="#R193-F03">03 · Least tolerance</a>
 <a class="step" href="#R193-F04">04 · Endpoint information</a>
 <a class="step" href="#R193-F05">05 · False agreement</a>
 </details>
-<details><summary>25 · Order in time</summary>
+<details name="chapters"><summary>25 · Order in time</summary>
 <a class="step" href="#R194-F01">01 · Repeated cycles</a>
 <a class="step" href="#R194-F02">02 · Finite windows</a>
 <a class="step" href="#R194-F03">03 · Resolution</a>
 <a class="step" href="#R194-F04">04 · Dense record</a>
 <a class="step" href="#R194-F05">05 · Lost sign</a>
 </details>
-<details><summary>26 · Fixed-energy clocks</summary>
+</details>
+<details class="domain" name="domains"><summary><small>Part 06 · 26–29</small>Clock models and inference</summary>
+<details name="chapters"><summary>26 · Fixed-energy clocks</summary>
 <a class="step" href="#R195-F01">01 · Change of measure</a>
 <a class="step" href="#R195-F02">02 · Allowed moments</a>
 <a class="step" href="#R195-F03">03 · Two quadratics</a>
 <a class="step" href="#R195-F04">04 · Exact interval</a>
 <a class="step" href="#R195-F05">05 · Missing link</a>
 </details>
-<details><summary>27 · Shared scaling</summary>
+<details name="chapters"><summary>27 · Shared scaling</summary>
 <a class="step" href="#R196-F01">01 · Weighting</a>
 <a class="step" href="#R196-F02">02 · Same totals</a>
 <a class="step" href="#R196-F03">03 · Sharp bound</a>
 <a class="step" href="#R196-F04">04 · Two allocations</a>
 <a class="step" href="#R196-F05">05 · Separate factors</a>
 </details>
-<details><summary>28 · Two energy scales</summary>
+<details name="chapters"><summary>28 · Two energy scales</summary>
 <a class="step" href="#R197-F01">01 · From rates to counts</a>
 <a class="step" href="#R197-F02">02 · Four readings</a>
 <a class="step" href="#R197-F03">03 · Calibrated inverse</a>
 <a class="step" href="#R197-F04">04 · A failed fit</a>
 <a class="step" href="#R197-F05">05 · Nonlinear response</a>
 </details>
-<details><summary>29 · A joint clock test</summary>
+<details name="chapters"><summary>29 · A joint clock test</summary>
 <a class="step" href="#R198-F01">01 · Fixed relative rates</a>
 <a class="step" href="#R198-F02">02 · Four errors</a>
 <a class="step" href="#R198-F03">03 · Alternating cycles</a>
 <a class="step" href="#R198-F04">04 · Six readings</a>
 <a class="step" href="#R198-F05">05 · What was excluded?</a>
 </details>
+</details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
 <article>
+<div class="part" id="part-clocks" role="region" aria-labelledby="heading-clocks">
+<b>Part 01 &nbsp; / &nbsp; Chapters 01–05</b>
+<h2 id="heading-clocks">Clock metrology</h2>
+<p>How do changes in mass and frequency appear in ratios of clocks that share a reference?</p>
+<div><a href="#X"><b>01</b> Mass &amp; clocks</a>
+<a href="#R171-F01"><b>02</b> Three clocks</a>
+<a href="#R172-F01"><b>03</b> Fourth clock</a>
+<a href="#R173-F01"><b>04</b> Shared reference</a>
+<a href="#R174-F01"><b>05</b> Unknown magnitude</a>
+</div>
+</div>
 <section id="X">
 <b>Chapter 01 · Mass &amp; clocks &nbsp; / &nbsp; Definition · STO S1</b>
 <h2>What survives a change of scale?</h2>
@@ -602,6 +646,17 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>The example relies on hypothetical y-dependent laws. In the STO proportional-rate arm all channels depend only on x, so the two sides can agree for the same x. Next return to the physical assumptions behind a rate law.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R174/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-131</a></p>
 </section>
+<div class="part" id="part-motion" role="region" aria-labelledby="heading-motion">
+<b>Part 02 &nbsp; / &nbsp; Chapters 06–10</b>
+<h2 id="heading-motion">Relativistic mechanics</h2>
+<p>Connect differential fall and moving probes to proper time, the stress trace and fixed laboratory energy.</p>
+<div><a href="#R175-F01"><b>06</b> Differential fall</a>
+<a href="#R176-F01"><b>07</b> Moving probes</a>
+<a href="#R177-F01"><b>08</b> One metric</a>
+<a href="#R178-F01"><b>09</b> Trace and duration</a>
+<a href="#R179-F01"><b>10</b> Fixed energy</a>
+</div>
+</div>
 <section id="R175-F01">
 <b>Chapter 06 &nbsp; / &nbsp; R175 · F01 · STO S2</b>
 <h2>Do clock histories determine differential fall?</h2>
@@ -829,6 +884,18 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>The new lower duration lies strictly between 4T/7 and 5T/7. Even this nonzero displacement leaves a continuum of durations. The argument concerns only the assigned point contribution. An extended apparatus would require its supporting stresses.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R179/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-136</a></p>
 </section>
+<div class="part" id="part-cavities" role="region" aria-labelledby="heading-cavities">
+<b>Part 03 &nbsp; / &nbsp; Chapters 11–16</b>
+<h2 id="heading-cavities">Radiation and cavities</h2>
+<p>Follow momentum and energy across moving boundaries, then find the conditions for mechanical and thermal equilibrium.</p>
+<div><a href="#R180-F01"><b>11</b> Moving boundaries</a>
+<a href="#R181-F01"><b>12</b> Wall energy</a>
+<a href="#R182-F01"><b>13</b> Sphere rigidity</a>
+<a href="#R183-F01"><b>14</b> Spheroidal walls</a>
+<a href="#R184-F01"><b>15</b> Radial equilibrium</a>
+<a href="#R185-F01"><b>16</b> Thermal contact</a>
+</div>
+</div>
 <section id="R180-F01">
 <b>Chapter 11 &nbsp; / &nbsp; R180 · F01 · Moving boundaries</b>
 <h2>Which terms restore the integrated trace?</h2>
@@ -1127,6 +1194,15 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>The second log derivative of P at the peak is −9/4. Integrating −F dR gives the cubic for total energy E, with U<sub>*</sub> the cavity radiation energy alone. Force points inward on both sides. The fold is a stationary inflection. These conclusions concern quasistatic radial changes only. They leave thermalization rates, inertia and shape modes open.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R185/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-142</a></p>
 </section>
+<div class="part" id="part-transfer" role="region" aria-labelledby="heading-transfer">
+<b>Part 04 &nbsp; / &nbsp; Chapters 17–19</b>
+<h2 id="heading-transfer">Photon transport</h2>
+<p>How do direction, angular spread and recoil affect the energy transferred between two bodies?</p>
+<div><a href="#R186-F01"><b>17</b> Photon transfer</a>
+<a href="#R187-F01"><b>18</b> Tilted cap</a>
+<a href="#R188-F01"><b>19</b> Donor and receiver</a>
+</div>
+</div>
 <section id="R186-F01">
 <b>Chapter 17 &nbsp; / &nbsp; R186 · F01 · External absorption</b>
 <h2>Which rest-energy gains can a photon cap supply?</h2>
@@ -1266,6 +1342,18 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>As in the <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/moving-calorimeter.md#L5-L21">STO calorimeter comparison</a>, boosting a fixed transfer preserves D and Q but changes the packet energy and directions. Reimposing the same numerical angular cut in another laboratory may select different events. These bounds specify momenta and leave photon routing open.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R188/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-145</a></p>
 </section>
+<div class="part" id="part-temperature" role="region" aria-labelledby="heading-temperature">
+<b>Part 05 &nbsp; / &nbsp; Chapters 20–25</b>
+<h2 id="heading-temperature">Thermometry</h2>
+<p>Start with thermal endpoints. Use clock counts to bound temperature excursions and test what survives finite sampling.</p>
+<div><a href="#R189-F01"><b>20</b> Thermal endpoints</a>
+<a href="#R190-F01"><b>21</b> Thermal clocks</a>
+<a href="#R191-F01"><b>22</b> Temperature span</a>
+<a href="#R192-F01"><b>23</b> Cubic response</a>
+<a href="#R193-F01"><b>24</b> Count uncertainty</a>
+<a href="#R194-F01"><b>25</b> Order in time</a>
+</div>
+</div>
 <section id="R189-F01">
 <b>Chapter 20 &nbsp; / &nbsp; R189 · F01 · Equilibrated endpoints</b>
 <h2>Must a gain in rest energy raise the temperature?</h2>
@@ -1646,6 +1734,16 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p class="note">Recovering x as a function of proper time leaves its relation to a laboratory coordinate open. The next chapter supplies a particular relation through a fixed-energy assumption.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-151</a></p>
 </section>
+<div class="part" id="part-inference" role="region" aria-labelledby="heading-inference">
+<b>Part 06 &nbsp; / &nbsp; Chapters 26–29</b>
+<h2 id="heading-inference">Clock models and inference</h2>
+<p>Which durations and scale ratios can we recover when calibration is incomplete or changes during a measurement?</p>
+<div><a href="#R195-F01"><b>26</b> Fixed-energy clocks</a>
+<a href="#R196-F01"><b>27</b> Shared scaling</a>
+<a href="#R197-F01"><b>28</b> Two energy scales</a>
+<a href="#R198-F01"><b>29</b> A joint clock test</a>
+</div>
+</div>
 <section id="R195-F01">
 <b>Chapter 26 &nbsp; / &nbsp; R195 · F01 · Change of measure</b>
 <h2>Can ratios tell us how much proper time passed?</h2>
@@ -1875,15 +1973,16 @@ const entries=sections.map(section=>{
  const id=section.id;
  const link=links.find(a=>a.hash==='#'+id);
  const chapter=link.closest('details').querySelector('summary').textContent;
+ const domain=link.closest('.domain').querySelector('summary').lastChild.textContent;
  const code=id.startsWith('R') ? id.replace('-', '/') : 'R170/'+id;
  const title=section.querySelector('h2').textContent;
- const words=[code,id,chapter,section.textContent].join(' ').normalize('NFKC').toLowerCase();
+ const words=[code,id,domain,chapter,section.textContent].join(' ').normalize('NFKC').toLowerCase();
  const symbols=new Set(section.textContent.match(/(?<![A-Za-z])[A-Za-z](?![A-Za-z])|[Α-ω]/gu));
  for(const eq of section.querySelectorAll('.eq')){
   const expression=eq.textContent.replace(/[a-zA-Z]{3,}/g,'');
   for(const letter of expression.match(/[A-Za-zΑ-ω]/gu)||[]) symbols.add(letter);
  }
- return {id,code,title,chapter,words,symbols,section};
+ return {id,code,title,chapter,domain,words,symbols,section};
 });
 function find(){
  const terms=query.value.normalize('NFKC').trim().split(/\s+/);
@@ -1899,7 +1998,7 @@ function find(){
   const a=document.createElement('a');
   a.href='#'+item.id;
   const label=document.createElement('b');
-  label.textContent=item.code+'  ·  '+item.chapter;
+  label.textContent=item.code+' · '+item.domain+' · '+item.chapter;
   a.append(label,item.title);
   a.addEventListener('click',()=>{
    for(const detail of item.section.querySelectorAll('details')) detail.open=true;
@@ -1928,16 +2027,33 @@ document.addEventListener('keydown',event=>{
   showSearch();
  }
 });
+const parts=[...document.querySelectorAll('article .part')];
+const readingOrder=[...document.querySelectorAll('article .part, article section')];
+function revealChapter(){
+ const target=document.getElementById(location.hash.slice(1));
+ if(!target)return;
+ const step=target.matches('.part')?target.nextElementSibling:target;
+ const link=links.find(a=>a.hash==='#'+step.id);
+ if(!link||!link.closest('.domain'))return;
+ const group=link.closest('.domain');
+ group.open=true;
+ if(target===step)link.closest('details').open=true;
+ const index=document.getElementById('index');
+ if(index.offsetHeight)index.scrollTop=(target===step?link.closest('details'):group).getBoundingClientRect().top-index.getBoundingClientRect().top+index.scrollTop;
+}
+addEventListener('hashchange',revealChapter);
+revealChapter();
 let active;
 function mark(){
- let id=location.hash==='#index' ? 'index' : 'X';
- for(const section of sections) if(section.getBoundingClientRect().top<=96) id=section.id;
- if(location.hash==='#index' && sections[0].getBoundingClientRect().top>=48) id='index';
+ let id=location.hash==='#index' ? 'index' : parts[0].id;
+ for(const section of readingOrder) if(section.getBoundingClientRect().top<=96) id=section.id;
+ if(location.hash==='#index' && parts[0].getBoundingClientRect().top>=48) id='index';
  if(innerHeight+scrollY>=document.documentElement.scrollHeight-2) id='sources';
  if(id===active) return;
  active=id;
  const item=entries.find(entry=>entry.id===id);
- where.textContent=item ? item.code+' · '+item.chapter : id==='index' ? 'Chapter index' : 'Sources and checks';
+ const part=parts.find(el=>el.id===id);
+ where.textContent=part ? part.querySelector('h2').textContent : item ? item.code+' · '+item.chapter+' · '+item.domain : id==='index' ? 'Chapter index' : 'Sources and checks';
  for(const a of links) if(a.hash==='#'+id) a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
 }
 addEventListener('scroll',mark);addEventListener('hashchange',mark);mark();

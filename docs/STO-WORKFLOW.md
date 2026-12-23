@@ -1,6 +1,6 @@
 # Working on the STO formula atlas
 
-[Next graph · R199](../experiments/R199/PLAN.md) · [Latest studies · R191–R198](../FINDINGS/session-18.md) · [Earlier work graph](STO-45-MIN.md)
+[Next 45 minutes](STO-R199-45-MIN.md) · [R199 protocol](../experiments/R199/PLAN.md) · [Latest studies · R191–R198](../FINDINGS/session-18.md) · [Earlier work graph](STO-45-MIN.md)
 
 Open the [atlas file](../atlas/sto.html) locally. On GitHub, [download the raw HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) and open it in a browser. Use Search or Ctrl/⌘ K for a symbol, a phrase or a formula ID such as R171/F05. Single letters such as v and V are case-sensitive. Press Enter for the first match and Escape to close.
 

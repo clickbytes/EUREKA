@@ -1,5 +1,7 @@
 # Current checkpoint · 2026-12-23
 
+[Next 45 minutes · R199](docs/STO-R199-45-MIN.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
+
 [Session 18 · Clock histories](FINDINGS/session-18.md) · [P100](papers/P100/paper.pdf) · [R199 · Next plan](experiments/R199/PLAN.md) · [Replay and next action](#2026-12-23--session-18--r191r198)
 
 [Session 17 · Thermal clocks](FINDINGS/session-17.md)
@@ -1029,3 +1031,13 @@ The original R194 graph overlooked equal first means at eight bins. Its revised 
 [Design only · R199](experiments/R199/PLAN.md) ac57612. R197/F03–04 and R198/F02–04 → F01 elimination → independent F02 interval reconstruction and F03 feasibility → F04 threshold and open boundaries → F05 calibration changes. Stable positive factors and independent windows are essential. Joint constraints for overlapping windows and external clock calibration remain open.
 
 Next action — create a research branch from updated main and start R199/F01 by eliminating the two integrated actions for the pure and mixed rows. Preserve the plan commit. No R199 evidence yet.
+
+## 2026-12-23 · Atlas navigation and R199 scheduling
+
+[Six subject areas](docs/STO-FORMULA-TREE.md#subject-areas) now organize the header, chapter index, reading order and search of the [offline HTML](atlas/sto.html). All 29 chapter numbers, 145 step IDs and the contents of the derivation sections are preserved relative to 5a1fb28. The v0.2.0 archive remains a historical snapshot. No scientific targets executed, evidence added or source inputs changed.
+
+[45-minute schedule](docs/STO-R199-45-MIN.md) for [plan ac57612](experiments/R199/PLAN.md). F01 → parallel F02 and F03 → reconcile → F04 → F05 → review and handoff. The outstanding question is whether a limiting fit with one coefficient approaching zero is attained by strictly positive factors.
+
+Checks from the repository root used `git diff 5a1fb28 HEAD --check`, `.venv/bin/python experiments/B02/check.py` and `.venv/bin/python tools/check.py --analytical --pins`. Browser checks used the Playwright CLI with Chromium at 390 and 1280 pixels. Check each part link, the nested chapter index and search by subject and ID. The first navigation harness lost quotes around a CSS class inside XPath. The corrected selector targets the outer details element by its class attribute.
+
+Next action — start R199/F01 under the existing frozen protocol. Eliminate the two window actions and identify the remaining stable positive factors.
