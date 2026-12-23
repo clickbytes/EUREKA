@@ -37,7 +37,7 @@ nav details>a{width:85%;margin:auto}nav .step{margin:0 auto 6px}
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a></div>
 </div></header>
 <main>
 <nav aria-label="Derivation map">
@@ -79,6 +79,13 @@ nav details>a{width:85%;margin:auto}nav .step{margin:0 auto 6px}
 <a class="step" href="#R174-F03">03 · Unequal pair</a>
 <a class="step" href="#R174-F04">04 · Complete test</a>
 <a class="step" href="#R174-F05">05 · Open edge</a>
+</details>
+<details open><summary>06 · Differential fall</summary>
+<a class="step" href="#R175-F01">01 · Mass gradient</a>
+<a class="step" href="#R175-F02">02 · Release</a>
+<a class="step" href="#R175-F03">03 · Clock law</a>
+<a class="step" href="#R175-F04">04 · Path history</a>
+<a class="step" href="#R175-F05">05 · Crossing paths</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -332,6 +339,51 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>The example relies on hypothetical y-dependent laws. In the STO proportional-rate arm all channels depend only on x, so the two sides can agree for the same x. Next return to the physical assumptions behind a rate law.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R174/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-131</a></p>
 </section>
+<section id="R175-F01">
+<b>Chapter 06 &nbsp; / &nbsp; R175 · F01 · STO S2</b>
+<h2>Do clock histories determine differential fall?</h2>
+<p>Return to the <a href="#M">mass law</a>. In one flat laboratory, let the QCD and Higgs energies L and v vary smoothly with position z in metres and time t in seconds. Write x = v/L. Here v denotes an energy. Use U for a signed velocity.</p>
+<div class="eq">mᵢc² = L(aᵢ + bᵢx) &gt; 0<br>fᵢ = bᵢx/(aᵢ + bᵢx) &nbsp; · &nbsp; μ = f<sub>A</sub> − f<sub>B</sub></div>
+<p>For either partial derivative ∂, hold the other coordinate fixed. Divide the differentiated mass law by itself, then subtract species. Log derivatives of dimensional quantities mean fractional derivatives in fixed units.</p>
+<div class="eq">∂mᵢ/mᵢ = ∂L/L + fᵢ ∂ ln x<br>∂ ln(m<sub>A</sub>/m<sub>B</sub>) = μ ∂ ln x</div>
+<p>The common L term disappears even if L varies. Equal composition sensitivities remove the ratio response. They need not make each individual mass constant.</p>
+</section>
+<section id="R175-F02">
+<b>R175 · F02 &nbsp; / &nbsp; STO S3</b>
+<h2>Release two probes at the same event</h2>
+<p>Assume prescribed positive masses, no backreaction or additional forces. Use the source low-speed Lagrangian in joules, now allowing explicit time dependence. Let U = dz/dt.</p>
+<div class="eq">ℒ = m(z,t)(U²/2 − c²)<br>d(mU)/dt = (U²/2 − c²) ∂<sub>z</sub>m</div>
+<p>Expand the momentum derivative as m dU/dt + U(∂<sub>t</sub>m + U ∂<sub>z</sub>m). At initial rest only the first term survives. With Δa defined as A minus B,</p>
+<div class="eq">aᵢ = −c² ∂<sub>z</sub>mᵢ/mᵢ<br>Δa = −c² μ ∂<sub>z</sub> ln x</div>
+<p>The sign points toward decreasing mass for each body. Multiplying m²/s² by 1/m gives m/s². A uniform mass in space gives no initial acceleration even if it changes in time. A common spatial scale gradient can accelerate both equally.</p>
+<details open><summary>Energy and model boundary</summary>
+<p>The mechanical energy U ∂ℒ/∂U − ℒ is m(c² + U²/2). Along the equation of motion its derivative is (c² − U²/2) ∂<sub>t</sub>m. Conservation follows for a stationary field. The model omits the energy reservoir driving an imposed time dependence. Do not extrapolate this kinetic law to high speeds.</p></details>
+</section>
+<section id="R175-F03">
+<b>R175 · F03 &nbsp; / &nbsp; Coupling assumption</b>
+<h2>Which clock gradient predicts the acceleration?</h2>
+<p>Let s be the positive, co-located frequency ratio A/B. With constant proportional rates s = C m<sub>A</sub>/m<sub>B</sub>, C &gt; 0. Then Δa = −c² ∂<sub>z</sub> ln s. With independent gap laws s = F<sub>A</sub>(x)/F<sub>B</sub>(x), let κ = d ln s/d ln x. Eliminate the shared gradient without dividing.</p>
+<div class="eq">κ Δa + c² μ ∂<sub>z</sub> ln s = 0</div>
+<p>For known nonzero κ we need the calibrated factor μ/κ. If μ = 0 the mass model already predicts zero differential fall. If κ = 0 and μ ≠ 0, the clocks are insensitive at this point. For example, take m<sub>A</sub>/m<sub>B</sub> = x, s = 1 and x = exp(λz). Then Δa = −c²λ even though the ratio is constant. When both responses vanish the eliminated equation says nothing by itself.</p>
+</section>
+<section id="R175-F04">
+<b>R175 · F04 &nbsp; / &nbsp; Path history</b>
+<h2>One complete history can miss the gradient</h2>
+<p>Sample the local ratio on a controlled path z = Ut through the release event. The sampling path is separate from the released probes. Differentiating with respect to laboratory time gives</p>
+<div class="eq">D = d ln s/dt = ∂<sub>t</sub> ln s + U ∂<sub>z</sub> ln s</div>
+<p>Take s = m<sub>A</sub>/m<sub>B</sub> = x with constant L. Compare two positive profiles where ω is in s⁻¹ and λ in m⁻¹.</p>
+<div class="eq">x₀ = exp(ωt)<br>x₁ = exp[ωt + λ(z − Ut)]</div>
+<p>Along the path both give exp(ωt) for all t. At release the differential accelerations are 0 and −c²λ. Setting ω = λU makes the second field stationary and the first spatially uniform. If stationarity of the ratio is independently guaranteed and U ≠ 0, D/U recovers the gradient. At U = 0 a static profile can remain completely hidden.</p>
+</section>
+<section id="R175-F05">
+<b>R175 · F05 &nbsp; / &nbsp; Two crossing paths</b>
+<h2>Separate space and time at one event</h2>
+<p>Sample the same local scalar ratio on two paths with known distinct speeds U₁,U₂ at their intersection. This assumes a common frame and no uncorrected velocity-dependent readout. Write T = ∂<sub>t</sub> ln s and G = ∂<sub>z</sub> ln s. Subtract the equations Dᵢ = T + UᵢG.</p>
+<div class="eq">G = (D₂ − D₁)/(U₂ − U₁)<br>T = (U₂D₁ − U₁D₂)/(U₂ − U₁)<br>Δa = −c²(μ/κ) G &nbsp; for κ ≠ 0</div>
+<p>At ±U the mean yields T and the signed half-difference divided by U yields G. Equal speeds require equal exact slopes and leave G undetermined absent a further constraint. Two zero slopes at distinct speeds give T = G = 0. Slopes at different events may refer to different derivatives.</p>
+<div class="note"><b>Sharp slope-error bound</b><br>With independently bounded additive slope errors |δDᵢ| ≤ εᵢ and exact speeds, the maximum |δG| is (ε₁+ε₂)/|U₂−U₁|. Opposite errors attain it. Multiply by c²|μ/κ| for an exactly calibrated acceleration bound. An identical slope error cancels from G. For T the maximum is (|U₂|ε₁+|U₁|ε₂)/|U₂−U₁|, attained by choosing error signs to match its coefficients. These separate maxima assume freely varying derivatives. At κ = 0 the gap model instead forces both true slopes to vanish.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R175/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-132</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records · R170 / E-127 · R171 / E-128</small>
@@ -341,6 +393,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R172">Chapter 03 · Fourth clock · R172</a> · <code>.venv/bin/python experiments/R172/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R173">Chapter 04 · Shared reference · R173</a> · <code>.venv/bin/python experiments/R173/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R174">Chapter 05 · Unknown magnitude · R174</a> · <code>.venv/bin/python experiments/R174/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R175">Chapter 06 · Differential fall · R175</a> · <code>.venv/bin/python experiments/R175/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
