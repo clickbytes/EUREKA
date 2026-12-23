@@ -1,4 +1,4 @@
-"""Optional exact audit of all three-window projected boxes in amendment 4b04d9b.
+"""Optional exact audit of all three-window projected boxes in amendments 4b04d9b and fde0d01.
 
 Use independent, positive exclusive A and B actions and two common
 actions. Union A is one. Ask Z3 about both the strict system and its
@@ -65,14 +65,24 @@ def batch(local, boxes):
     return counts, len(queries)
 
 
-if __name__ == "__main__":
-    boxes = list(combinations_with_replacement([1, 2, 4], 2))
+def audit(grid, size):
+    print("Endpoint grid", grid)
+    boxes = list(combinations_with_replacement(grid, 2))
     total, calls = Counter(), 0
     for local in combinations_with_replacement(boxes, 3):
         counts, tests = batch(local, boxes)
         total.update(counts)
         calls += tests
-    if sum(total.values()) != 2352:
+    if sum(total.values()) != size:
         raise AssertionError(total)
     print("Share intervals:", dict(sorted(total.items())))
     print("PASS", sum(total.values()), "box systems,", calls, "exact linear feasibility queries")
+
+    return total
+
+
+if __name__ == "__main__":
+    audit([1, 2, 4], 2352)
+    result = audit([1, 2, 3, 4], 24200)
+    if not all(result[key] for key in ("empty", "()", "(]", "[)", "singleton")):
+        raise AssertionError(result)
