@@ -1,12 +1,12 @@
 \titleline{Carrier and energy-transfer consistency}
-SI $U_0,x,M,U$ in J, $p$ in kg m/s, $0\le b\le1$,
+SI $U_0,x,M,U$ in J, $U_0>0$, $p$ in kg m/s, $0\le b\le1$,
 $M=U_0+(1-b)x>0$, $U=U_0+x>0$, $E=\sqrt{(pc)^2+M^2}$.
 \heading{F01 \quad Source model and homogeneity}
 $z=pc/U$, $q=U_0/U$. The actual D1 continuum model gives
 \[
  \boxed{H/U=b(1-q)+\sqrt{z^2+[1-b(1-q)]^2}}
 \]
-Single-variable SEED homogeneity at fixed $U_0$ requires $b=0$.
+Varying $U$ at fixed $U_0,z>0$, independence from $q$ requires $b=0$.
 Joint scaling of all energies is homogeneous at any $b$.
 \heading{F02 \quad Calibrated rate and norm residual}
 $\beta=pc/E$, $g_0=M/E$, $R=b+(1-b)g_0$. For $b<1$,
@@ -16,7 +16,7 @@ $\beta=pc/E$, $g_0=M/E$, $R=b+(1-b)g_0$. For $b<1$,
 \]
 $b=(R-g_0)/(1-g_0)$ away from rest. At $b=1$ use $R=1$ directly.
 \heading{F03 \quad Finite response}
-For nonzero signed gap $d$ and positive $M'=M+(1-b)d$,
+For signed $d\ne0$, $U+d>0$ and $M'=M+(1-b)d>0$,
 \[
  \boxed{\overline R_p=b+(1-b)(M'+M)/(E'+E),\quad
  \overline R_v=b+\gamma(1-b)}
@@ -28,8 +28,8 @@ Fixed-momentum secant lies between endpoint local rates.
  (R_p-v_x)_{\rm hybrid}=\frac{bc^2pU}{((pc)^2+U^2)^{3/2}}}
 \]
 First condition is necessary and sufficient on a simply connected
-rectangle. Second is the conditional mismatch using full-rest
-SEED velocity with an affine common-share response.
+rectangle. The hybrid uses full rest energy $U$ in the denominator.
+The native carrier uses $M$ and has zero mismatch.
 \heading{F05 \quad Finite transfer network}
 $1^\mathsf TS=0$, $q_p=|pc|>0$,
 $A=F(U)+y-U$, $0<A<q_p$, $F(U)=\sqrt{U^2+q_p^2}$.
@@ -40,4 +40,4 @@ $A=F(U)+y-U$, $0<A<q_p$, $F(U)=\sqrt{U^2+q_p^2}$.
  \frac{\sqrt{\sum_j(e_j/m_j)^2}}{\sigma_+(S)}}
 \]
 Last bound assumes rank $n-1$, zero-centered signal error and positive
-known slope minima $m_j$. Common share value needs calibration.
+forward slope minima $m_j$ between zero and each transfer. Common share value needs calibration.

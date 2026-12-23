@@ -23,7 +23,7 @@ The centroid is an inertial worldline, with proper time `Δτ_X=Δt/γ_V`; there
 
 `(∫Ldt+G₂−G₁)/(Mc²)=Δτ_X`.
 
-Now use STO's energy-weighted spread definitions. Let `⟨·⟩=E⁻¹∫e(·)d³x`, `r=x−X`, `R²=⟨|r|²⟩`, and local energy-flow velocity `u=c²g/e` where `e>0`. From energy continuity and `⟨r⟩=0`, the source states `R Rdot=⟨r·(u−V)⟩=c²G/E`. Since `E=γ_V Mc²`, eliminate `G` exactly:
+For arbitrary signed density use the centered second moment I = ∫e|r|² d³x/E directly. Its derivative is 2c²G/E by continuity. The radius interpretation below assumes e≥0 and R>0, with causal flux (including zero flux in vacuum) when expressed through u. See [R204/F03](../R204/F03.md). Now use STO's energy-weighted spread definitions. Let `⟨·⟩=E⁻¹∫e(·)d³x`, `r=x−X`, `R²=⟨|r|²⟩`, and local energy-flow velocity `u=c²g/e` where `e>0`. From energy continuity and `⟨r⟩=0`, the source states `R Rdot=⟨r·(u−V)⟩=c²G/E`. Since `E=γ_V Mc²`, eliminate `G` exactly:
 
 `G/(Mc²)=γ_V R Rdot/c²`.
 

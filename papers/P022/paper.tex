@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P022 / REV 1}
+\newcommand{\paperid}{P022 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -7,31 +7,34 @@
 \heading{01 \quad Finite-time trace estimator}
 The pinned SPECIAL-THEORY-OF-OBJECTIVITY moving-calorimeter
 note extends E6 under isolated, symmetric conserved classical
-stress-energy, timelike total four-momentum and finite moments.
+stress-energy, future timelike total four-momentum,
+finite differentiable moments and vanishing weighted boundary fluxes.
 In a flat inertial frame with signature $(-,+,+,+)$ and $x^0=ct$,
 set $e=T^{00}$, $\mathbf g=T^{0i}/c$, $E=\int e\,d^3x$,
 $\mathbf P=\int\mathbf g\,d^3x$, $\mathbf X=\langle\mathbf x\rangle_e$,
 $\mathbf V=c^2\mathbf P/E$. The isolated quantities $E,\mathbf P$
 are constant, so the energy centroid is inertial. Define
-$\mathbf r=\mathbf x-\mathbf X$, $R^2=\langle|\mathbf r|^2\rangle_e$,
+$\mathbf r=\mathbf x-\mathbf X$, $I=E^{-1}\int e|\mathbf r|^2d^3x$,
 $G=\int\mathbf r\cdot\mathbf g\,d^3x$, and
 $L=\int(-T^\mu{}_\mu)d^3x$.
 The source derives $\dot G=\int T^{ii}d^3x-\mathbf V\cdot\mathbf P$
 (using the sum over spatial components). Hence
 $L=Mc^2/\gamma_V-\dot G$. Energy continuity gives
-$R\dot R=c^2G/E$. Eliminating $G$ produces
+$\dot I=2c^2G/E$. Eliminating $G$ produces
 \[
  \frac{\int Ldt}{Mc^2}
- +\frac{\gamma_V}{c^2}[R\dot R]_1^2=\Delta\tau_X.
+ +\frac{\gamma_V}{2c^2}[\dot I]_1^2=\Delta\tau_X.
 \]
-Dimensional units are seconds. Measuring the endpoint moment
-or spread rate supplies the correction. The isolated centroid
+Both terms are in seconds. For $e\ge0$, $R=\sqrt I$ is a radius.
+At $R>0$ use $\dot I=2R\dot R$. At zero radius retain $\dot I$ or
+$G$ since $\dot R$ may fail to exist. Signed densities can give
+$I<0$, in which case there is no real spread radius. The isolated centroid
 cannot serve as a variable-speed externally accelerated particle
 without changing the system boundary.
 
 \heading{02 \quad Spread bound versus dispersion norm}
-With $e\ge0$, causal local energy velocity
-$\mathbf u=c^2\mathbf g/e$, $|\mathbf u|\le c$, $R>0$,
+With $e\ge0$, causal flux $|c^2\mathbf g|\le ce$ (hence zero flux at zero density),
+$\mathbf u=c^2\mathbf g/e$ on $e>0$, $R>0$,
 $\langle\mathbf u\rangle_e=\mathbf V$, and
 $\langle\mathbf r\cdot(\mathbf u-\mathbf V)\rangle_e=R\dot R$,
 completion of the square yields
@@ -42,7 +45,7 @@ completion of the square yields
  \right|^2\right\rangle_e.
 \]
 Both terms must vanish for equality. Opposite equal energy streams
-with speed $0.4c$ have $\mathbf V=0$, $\dot R=0.4c$, and centroid
+moving outward from symmetric points at speed $0.4c$ have $\mathbf V=0$, $\dot R=0.4c$, and centroid
 clock rate one. The SEED postulate $\beta^2+g^2=1$ uses a
 Hamiltonian response $g$, which has different premises and units
 from $\dot R$. Even opposite null streams saturating the bound
@@ -105,6 +108,6 @@ time-matters \texttt{4ba43553}, D1-065, D1-068 and
 reviews/moving-calorimeter.md. P019/F03--04.
 R69 plan \texttt{ee88ef5}. Exact and 50-digit controls, full source
 SHAs, original evidence status and dimensional correction in R69 logs.
-No observation or model promotion. Priority remains open.\par}
+R204/F03 clarifies the radius domain. No observational claim.\par}
 \finalpage
 \end{document}

@@ -1,10 +1,10 @@
 {
   "paper": "P022",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
-    "A01": "STO moving-calorimeter at 27f8d868: isolated symmetric conserved tensor and finite moments",
-    "A02": "STO causal energy flux, nonnegative energy density and R>0",
+    "A01": "STO moving-calorimeter at 27f8d868. Isolated symmetric conserved tensor, future timelike total four-momentum, finite differentiable moments and vanishing weighted boundary fluxes.",
+    "A02": "Nonnegative energy density, causal flux |c²g|≤ce including vacuum, and R>0.",
     "A03": "SEED 04680c8c homogeneity, new observed-rate norm with affine share from time-matters 4ba43553",
     "A04": "time-matters D1-068 continuum control and conditional local integration of constant shares",
     "A05": "time-matters reviews/moving-calorimeter finite transfer, independently calibrated labels, fixed p"
@@ -18,8 +18,8 @@
         "A01",
         "P018/F03"
       ],
-      "expression": "tau_X=integral L dt/(Mc²)+gamma_V [R Rdot]/c²",
-      "domain": "isolated inertial centroid",
+      "expression": "Delta tau_X=integral L dt/(Mc²)+gamma_V [dI/dt]/(2c²), I=integral e |x−X|² d³x/E",
+      "domain": "Inertial centroid of the isolated whole. For e≥0 and R=√I>0 use dI/dt=2R Rdot.",
       "check": "R69"
     },
     {
@@ -43,7 +43,7 @@
         "P001/D01"
       ],
       "expression": "f=1+(sqrt(1+(1-b)² z²)-1)/(1-b)",
-      "domain": "conditional norm; b in [0,1)",
+      "domain": "Conditional observed-rate norm, b in [0,1), f(0)=1, f′(0)=0, f″>0.",
       "check": "R69"
     },
     {

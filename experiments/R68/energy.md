@@ -8,15 +8,15 @@ For any absolutely continuous history, `W_plus` is the positive variation of K. 
 
 `W_hi=min(C,aT/2,A^{-1}(D))`, `A(W)=2c²/a*(sqrt(1+W²/c²)-1)`.
 
-Hence Every admissible peak W is at least W_lo, so `W_plus>=K(W_lo)`. This is sharp: the R67 minimum-peak witness has one monotone acceleration ramp, a top-speed plateau if needed, and one monotone braking ramp. Its only rise in K is 0 to K(W_lo), so `W_plus=K(W_lo)`. Thus
+The residual time after the two ramps is `T-2W/a`. The corresponding residual distance cannot exceed `(T-2W/a)v(W)`, so `D<=M(W)`. Since M increases on the permitted peak interval, every admissible peak W is at least W_lo. Thus `W_plus>=K(W_lo)`. This is sharp: the R67 minimum-peak witness has one monotone acceleration ramp, a top-speed plateau if needed, and one monotone braking ramp. Its only rise in K is 0 to K(W_lo), so `W_plus=K(W_lo)`. Thus
 
 `min W_plus = K(W_lo)`, where `W_lo` is the unique solution of `M(W)=D`, `M(W)=A(W)+(T-2W/a)v(W)`, in `0<=W<=min(C,aT/2)`.
 
-Units: A,M,D in m, W in m/s, K and W_plus in J. D=0 gives zero work. Infeasible D>M(U) has no admissible history. The proof uses the standard dispersion relation and the acceleration constrained distance bound; no material acceleration-energy term is included.
+Units: A,M,D in m, W in m/s, K and W_plus in J. D=0 gives zero work. For U=min(C,aT/2), distances D>M(U) admit no history. The proof uses the standard dispersion relation and the acceleration constrained distance bound; no material acceleration-energy term is included.
 
 ## T02 · Upper bound and equality
 
-Decompose the motion into upward and downward variations in w. Since endpoints are zero, `integral_{w'>0} v(w)w'dt = integral_{w'<0} v(w)|w'|dt = W_plus/m` (the chain rule applied to the primitive `integral_0^w v(y)dy=K(w)/m`). The acceleration cap gives, on each sign set, `v(w) <=?` Use the travel distance identity directly: `D=integral v dt >= (1/a) integral_{w'≠0} v(w)|w'|dt`, because `|w'|<=a`. The integral over both signs is `2W_plus/m`. Therefore
+Decompose the motion into upward and downward variations in w. Since endpoints are zero, `integral_{w'>0} v(w)w'dt = integral_{w'<0} v(w)|w'|dt = W_plus/m` (the chain rule applied to the primitive `integral_0^w v(y)dy=K(w)/m`). Apply the acceleration cap directly to the travel distance, `D=integral v dt >= (1/a) integral_{w'≠0} v(w)|w'|dt`, because `|w'|<=a`. The integral over both signs is `2W_plus/m`. Therefore
 
 `W_plus <= maD/2`.
 
@@ -31,3 +31,7 @@ Their positive works are `K(hA)` and `K(hB)`, differing by `0.0398014876084` in 
 ## Source context and boundaries
 
 The model definitions and acceleration envelope are inherited from frozen R68 and R66/T01–T04; the peak-energy relation is R67/T03. No empirical claims are made. This is a point-particle mechanical work definition; it excludes fuel, heat, internal energy and energy returned during braking. T03 concerns cumulative positive work, not signed net work (which is zero for rest endpoints).
+
+## R204/F02 clarification
+
+The [audit](../R204/F02.md) supplies the residual-distance step for the lower peak bound and removes an unfinished sign-set comparison from the original text at c8f06ae. The valid distance argument already used both signs. The numerical example is retained above and evaluated exactly in the audit.

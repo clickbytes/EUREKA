@@ -1,8 +1,11 @@
 \titleline{Work and interval-sensor bounds}
-Motion: forward flat rest-to-rest, $|\dot w|\le a$, $0\le w\le C$,
-$w=\gamma v$, $m>0$ constant. $K(w)=mc^2(\sqrt{1+w^2/c^2}-1)$.
+Forward straight motion in a flat inertial lab, rest endpoints, $a,T>0$,
+feasible $D$, fixed $m>0$. Require absolutely continuous $w=\gamma v$
+in lab time with $|\dot w|\le a$ a.e., $0\le w\le C$. Set
+$K(w)=mc^2(\sqrt{1+w^2/c^2}-1)$.
 Define $W_+=\int (dK/dt)_+dt$ in joules and
-$B(W)=A(W)+(T-2W/a)v(W)$ from P020.
+$B(W)=A(W)+(T-2W/a)v(W)$ for $0\le W\le\min(C,aT/2)$,
+$A(W)=2K(W)/(ma)$ and $v(W)=W/\sqrt{1+W^2/c^2}$.
 \heading{F01--F02 \quad Work bounds}
 \[
  \boxed{\min W_+=K(B^{-1}(D)),\qquad W_+\le maD/2}
@@ -12,15 +15,17 @@ The upper bound is attained if and only if $|\dot w|=a$ almost
 everywhere at positive speed. A triangular pulse at $D=A(W)$
 is an equality witness. For $D=0$, $W_+=0$.
 \heading{F03 \quad Work-history ambiguity}
-Equal $D,T$ and peak energy from two subhistories with
-$A(h_A)=A(h_B)+(1-2h_B)v(h_B)$ in normalized $a=c=1$ units,
-plus an identical higher-peak triangle, give
+For $a=c=m=1$, compare a triangle of height $h_A=\sqrt{37/404}$
+and rest with a trapezoid of height $h_B=1/10$ and dwell $4/5$.
+Use unit duration and full slopes, then append the same triangle
+of height $7/10$ to both. At equal $D,T$ and peak energy,
 \[
- \boxed{W_{+,A}-W_{+,B}=K(h_A)-K(h_B)>0.}
+ \boxed{W_{+,A}-W_{+,B}=K(h_A)-K(h_B)=2/(5\sqrt{101})>0.}
 \]
 \heading{F04 \quad Interval sensor reconstruction}
-Strip $L,b>0$ in m, nonnegative pressure $p$ in Pa,
-$G\ge0$ in Pa/m, exact locations $x_i$, intervals $[l_i,u_i]$.
+Strip $L,b>0$ in m, nonnegative width-uniform $G$-Lipschitz pressure
+in Pa, $G\ge0$ in Pa/m. Use finitely many sensors, at least one,
+$x_i\in[0,L]$, $0\le l_i\le p(x_i)\le u_i<\infty$.
 \[
  \boxed{l_i\le u_j+G|x_i-x_j|\ \forall i,j,\qquad
  b\int\ell\le F\le b\int u}
@@ -28,7 +33,7 @@ $G\ge0$ in Pa/m, exact locations $x_i$, intervals $[l_i,u_i]$.
 where $\ell=\max(0,\max_i(l_i-G|x-x_i|))$ and
 $u=\min_i(u_i+G|x-x_i|)$. These intervals are sharp.
 \heading{F05 \quad Exact force and feasible peak}
-For candidate peak $P\ge\max_i l_i$, require nonempty
+For consistent sensors and candidate peak $P\ge\max_i l_i$, require nonempty
 $Y_P=\{y:\ell(y)\le P\le u(y)\}$. Then
 \[
  \boxed{\min_{y\in Y_P}\int\max(\ell,P-G|x-y|)dx

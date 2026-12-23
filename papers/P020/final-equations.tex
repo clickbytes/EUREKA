@@ -1,6 +1,7 @@
 \titleline{Sharp envelopes and observable ranges}
-Motion in one inertial frame, $v(w)=w/\sqrt{1+w^2/c^2}$,
-$h(w)=\sqrt{1-v(w)^2/c^2}$, $0\le w\le C$, $|\dot w|\le a$.
+Forward rectilinear motion in one flat inertial frame.
+Take $w=\gamma v$ absolutely continuous in lab time, $v(w)=w/\sqrt{1+w^2/c^2}$,
+$h(w)=\sqrt{1-v(w)^2/c^2}$, $0\le w\le C$, $|\dot w|\le a$ a.e.
 Use $a>0$, $T>0$, compatible endpoints $0\le w_i\le C$,
 $|w_1-w_0|\le aT$. Distances in m, times in s.
 \heading{F01--F02 \quad Distance and maximum clock}
@@ -21,10 +22,10 @@ $B(W)=A(W)+(T-2W/a)v(W)$. For $0<D\le B(K)$,
  E_k(W)=mc^2(\sqrt{1+W^2/c^2}-1)}
 \]
 Every intermediate peak is attained by ramps with peak dwell
-and possible rest. Apply $E_k$ to each endpoint for energy in J.
+and possible rest. Use fixed mass $m>0$ for energies in J. At $D=0$ only rest is possible.
 \heading{F04 \quad Point and force on a strip}
-$S=F/b$, $p(s)=q\ge0$, global gradient cap $G\ge0$.
-For peak $P\ge q$ with a nonempty location set $Y=\{y:P-q\le
+$S=F/b$, $p(s)=q\ge0$, nonnegative Lipschitz pressure, global gradient cap $G\ge0$.
+For peak $P\ge q$ with a nonempty location set $Y=\{y\in[0,L]:P-q\le
 G|y-s|\}$, exact feasibility is
 \[
  \boxed{\min_{y\in Y}\int e_y\,dx\le S\le\int u_P\,dx}

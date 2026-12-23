@@ -1,0 +1,19 @@
++ git rev-parse HEAD
+cec0d4a40ec5892227e92709a481937e8bea0705
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters}
++ git -C related/SEED rev-parse HEAD
+04680c8c23ed664c83dd51f4ec4219f6e90e0322
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters}
++ git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
+27f8d868ed16cc121bd908dd641cb5859611d6a4
++ for repo in related/{SEED,SPECIAL-THEORY-OF-OBJECTIVITY,time-matters}
++ git -C related/time-matters rev-parse HEAD
+4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -B -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R204/F03.py
+PASS F03 centroid sign, radius domain, crossing, causal deficit, norm branches
++ .venv/bin/python -B experiments/R204/F04.py
+PASS F04 calibration, homogeneity, signed secant, hybrid, network sharpness

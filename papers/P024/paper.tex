@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P024 / REV 1}
+\newcommand{\paperid}{P024 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -31,8 +31,8 @@ ill-conditioned for $\beta\to0$. At $b=1$ the observed rate
 is always one yet the carrier may move.
 
 \heading{02 \quad Finite-gap response}
-A signed internal energy change $d\ne0$ at fixed $p$ gives
-$M'=M+(1-b)d>0$, $E'=\sqrt{(pc)^2+M'^2}$. Rationalization yields
+For a signed gap $d\ne0$ at fixed $p$, require $U+d>0$ and
+$M'=M+(1-b)d>0$. Put $E'=\sqrt{(pc)^2+M'^2}$. Rationalization yields
 \[
  \overline R=b+(1-b)\frac{M'+M}{E'+E}.
 \]
@@ -59,7 +59,8 @@ difference becomes
 \[
  R_p-v_x=\frac{bc^2pU}{((pc)^2+U^2)^{3/2}}.
 \]
-At moving points with positive $b$ this pair cannot come
+Here the denominator uses full rest energy $U$, whereas the native
+D1 energy $E$ uses $M$. At moving points with positive $b$ this pair cannot come
 from a single scalar Hamiltonian. This is a discrepancy in a
 candidate hybrid, while each native source remains internally
 consistent. D1's use of $M=U_0+(1-b)x$ in both derivatives
@@ -87,7 +88,7 @@ $\sigma_+$ is its least nonzero singular value, then
 The bound follows by decomposing $b$ into the constant direction
 and orthogonal singular-vector basis. Signal errors
 $|y_j|\le e_j$ around zero imply $|\delta_j|\le e_j/m_j$ for
-known positive derivative minima on the relevant domains.
+positive forward slope minima between zero and each transfer.
 Consequently zero signals force common shares only at full
 zero-sum rank; the common value remains unidentifiable.
 A rank-deficient transfer set admits nonconstant kernel directions.
@@ -100,6 +101,6 @@ time-matters \texttt{4ba43553}, D1-065, D1-068, reviews/moving-calorimeter.md.
 SEED \texttt{04680c8c}, docs/dispersion-control.md.
 STO \texttt{27f8d868}, docs/moving-calorimeter.md.
 P001/F02 and P022/F03--F05. Exact checks and SI controls in R71 logs.
-No empirical data or source status promotion. Priority remains open.\par}
+R204/F04 clarifies the hybrid denominator. No empirical claim.\par}
 \finalpage
 \end{document}
