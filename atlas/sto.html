@@ -110,7 +110,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 .cycle-switch button[aria-pressed=true]{color:white;background:#07584e;border-color:#07584e}
 .cycle-switch button:focus-visible{outline:2px solid #b0440f;outline-offset:1px}
 .eq .term{display:inline-block;max-width:100%}
-@media(max-width:420px){section:is([id^="R191-"],[id^="R192-"],[id^="R193-"],[id^="R194-"],[id^="R195-"],[id^="R196-"],[id^="R197-"],[id^="R198-"]) .eq{font-size:18px;padding:12px}}
+@media(max-width:420px){section:is([id^="R191-"],[id^="R192-"],[id^="R193-"],[id^="R194-"],[id^="R195-"],[id^="R196-"],[id^="R197-"],[id^="R198-"],[id^="R199-"]) .eq{font-size:18px;padding:12px}}
 nav .domain{margin:0}
 nav .domain>summary{font-size:21px;padding:13px 0}
 .domain small{display:block;color:#526c69;font-size:11px;letter-spacing:1px}
@@ -132,18 +132,24 @@ nav .domain:last-of-type{margin-bottom:20px}
 .part a b{color:#637772}
 @media(max-width:540px){.part>div{grid-template-columns:1fr;gap:0}}
 @media print{.part{break-before:page;break-inside:avoid}.part:first-child{break-before:auto}.part a{color:black}}
+#mix-data{display:flex;gap:4px 20px;flex-wrap:wrap;font-variant-numeric:tabular-nums;margin:12px 0}
+#mix-presets{margin:0 0 16px}
+#mix-answer p:last-child{color:#3f5b59;font-size:14px}
+#mix-plot .cycle-switch button{letter-spacing:normal;text-transform:none}
+@media(max-width:500px){#mix-plot{padding:12px}#mix-plot .cycle-switch button{font-size:13px}#mix-data{font-size:14px}}
+@media print{#mix-plot .cycle-switch{display:none}#mix-plot svg{max-height:250px}}
 </style>
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>6 parts · 29 chapters · 145 derivation steps · Conditional models and counterexamples</p>
+<p>6 parts · 30 chapters · 150 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#part-clocks"><small>Part 01 · 01–05</small>Clock metrology</a>
 <a href="#part-motion"><small>Part 02 · 06–10</small>Relativistic mechanics</a>
 <a href="#part-cavities"><small>Part 03 · 11–16</small>Radiation and cavities</a>
 <a href="#part-transfer"><small>Part 04 · 17–19</small>Photon transport</a>
 <a href="#part-temperature"><small>Part 05 · 20–25</small>Thermometry</a>
-<a href="#part-inference"><small>Part 06 · 26–29</small>Clock models and inference</a>
+<a href="#part-inference"><small>Part 06 · 26–30</small>Clock models and inference</a>
 </div>
 </div></header>
 <div class="jump"><div>
@@ -348,7 +354,7 @@ nav .domain:last-of-type{margin-bottom:20px}
 <a class="step" href="#R194-F05">05 · Lost sign</a>
 </details>
 </details>
-<details class="domain" name="domains"><summary><small>Part 06 · 26–29</small>Clock models and inference</summary>
+<details class="domain" name="domains"><summary><small>Part 06 · 26–30</small>Clock models and inference</summary>
 <details name="chapters"><summary>26 · Fixed-energy clocks</summary>
 <a class="step" href="#R195-F01">01 · Change of measure</a>
 <a class="step" href="#R195-F02">02 · Allowed moments</a>
@@ -376,6 +382,13 @@ nav .domain:last-of-type{margin-bottom:20px}
 <a class="step" href="#R198-F03">03 · Alternating cycles</a>
 <a class="step" href="#R198-F04">04 · Six readings</a>
 <a class="step" href="#R198-F05">05 · What was excluded?</a>
+</details>
+<details name="chapters"><summary>30 · One calibration</summary>
+<a class="step" href="#R199-F01">01 · Remove the actions</a>
+<a class="step" href="#R199-F02">02 · Count intervals</a>
+<a class="step" href="#R199-F03">03 · Common intersection</a>
+<a class="step" href="#R199-F04">04 · Error threshold</a>
+<a class="step" href="#R199-F05">05 · Calibration assumptions</a>
 </details>
 </details>
 <a href="#sources">Sources &amp; checks</a>
@@ -1735,13 +1748,14 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-151</a></p>
 </section>
 <div class="part" id="part-inference" role="region" aria-labelledby="heading-inference">
-<b>Part 06 &nbsp; / &nbsp; Chapters 26–29</b>
+<b>Part 06 &nbsp; / &nbsp; Chapters 26–30</b>
 <h2 id="heading-inference">Clock models and inference</h2>
 <p>Which durations and scale ratios can we recover when calibration is incomplete or changes during a measurement?</p>
 <div><a href="#R195-F01"><b>26</b> Fixed-energy clocks</a>
 <a href="#R196-F01"><b>27</b> Shared scaling</a>
 <a href="#R197-F01"><b>28</b> Two energy scales</a>
 <a href="#R198-F01"><b>29</b> A joint clock test</a>
+<a href="#R199-F01"><b>30</b> One calibration</a>
 </div>
 </div>
 <section id="R195-F01">
@@ -1915,7 +1929,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <div class="slide"><label for="cycle-e">Log error per reading ε</label><output id="cycle-reading" for="cycle-e"></output><input id="cycle-e" type="range" min="0" max="1.25" step="0.05" value="0.75"></div>
 <div class="answer" id="cycle-answer" role="status"></div>
 </figure>
-<p>Use the actual counts for the rank test. Their determinant is e³ + e⁻³ − 2 &gt; 0. The exact two-scale linear response also fails. Its own tolerance needs a separate analysis.</p>
+<p>Use the actual counts for the rank test. Their determinant is e³ + e⁻³ − 2 &gt; 0. The exact two-scale linear response also fails. For a tolerance test with a known mixed response, see <a href="#R199-F01">chapter 30</a>.</p>
 </section>
 <section id="R198-F05">
 <b>R198 · F05 · What was excluded?</b>
@@ -1925,10 +1939,98 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="#R191-F01">Return to temperature bounds</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P100/paper.pdf">Read the working paper</a></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R198">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-155</a></p>
 </section>
+<section id="R199-F01">
+<b>Chapter 30 &nbsp; / &nbsp; R199 · F01 · Remove the actions</b>
+<h2>Can one calibration explain every window?</h2>
+<div class="path">Builds on <a href="#R197-F03">R197/F03</a><a href="#R197-F04">R197/F04</a><a href="#R198-F02">R198/F02</a><a href="#R198-F04">R198/F04</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R199/RUN-001.md">Evidence E-156</a></div>
+<p>Compare three clocks responding to the positive energy scales Λ, v and their sum. Each observation window samples the same proper-time events for all three clocks. Different windows can be prepared independently. The proposed response law is the extra assumption from <a href="#R197-F01">chapter 28</a>.</p>
+<p>Let Lⱼ = ∫ⱼ Λ dτ and Vⱼ = ∫ⱼ v dτ in J s. Each species has a stable effective factor ρ in Hz/J. A common positive gain gⱼ can vary by window. The true unwrapped counts in cycles satisfy</p>
+<div class="eq">Aⱼ = ρ<sub>A</sub> gⱼ Lⱼ<br>Bⱼ = ρ<sub>B</sub> gⱼ Vⱼ<br>Cⱼ = ρ<sub>C</sub> gⱼ (Lⱼ + Vⱼ)</div>
+<p>Solve the first two equations for the actions and substitute into the third. Only two dimensionless weights remain. Both must be positive and the same in every window.</p>
+<div class="eq">Cⱼ = α Aⱼ + β Bⱼ<br>α = ρ<sub>C</sub>/ρ<sub>A</sub> &gt; 0 &nbsp; · &nbsp; β = ρ<sub>C</sub>/ρ<sub>B</sub> &gt; 0</div>
+<details><summary>Why is this also sufficient?</summary>
+<p>Choose any positive ρ<sub>C</sub> and obtain the other factors by division. Choose any positive duration Tⱼ and gain gⱼ. Constant energies Aⱼ/(ρ<sub>A</sub> gⱼ Tⱼ) and Bⱼ/(ρ<sub>B</sub> gⱼ Tⱼ) give all three counts. A common rescaling of the factors inversely rescales those energies.</p>
+<p>With exact data, plot C/A against B/A. Two distinct horizontal coordinates fix the slope β and intercept α. All other points must lie on that line. If every B/A = k, require a common C/A = h. Any β between 0 and h/k gives a positive α = h − kβ. This includes a single window.</p></details>
+</section>
+<section id="R199-F02">
+<b>R199 · F02 · Count intervals</b>
+<h2>How do we recover true readings within the stated errors?</h2>
+<p>Assume a product of closed error intervals on log counts in units of one cycle. Exponentiate to obtain positive intervals [A⁻,A⁺], [B⁻,B⁺] and [C⁻,C⁺] in one window. For fixed α,β the possible mixed sums fill [m⁻,m⁺].</p>
+<div class="eq">m⁻ = αA⁻ + βB⁻ &nbsp; · &nbsp; m⁺ = αA⁺ + βB⁺<br>Fit if m⁻ ≤ C⁺ and C⁻ ≤ m⁺</div>
+<p>Choose c = max(m⁻, C⁻). If m⁺ &gt; m⁻, take λ = (c − m⁻)/(m⁺ − m⁻). Move both pure counts the same fraction λ from their lower to upper limits. Their mixed prediction equals c exactly. If m⁺ = m⁻ the two pure counts are already fixed.</p>
+<div class="note"><b>Checking only corners can fail</b><br>With unit weights, A in [1,3], B in [1,5] and C in [5,11/2], the four corner sums 2, 4, 6 and 8 all miss C. Yet A = 2 and B = 3 give C = 5.</div>
+</section>
+<section id="R199-F03">
+<b>R199 · F03 · Common intersection</b>
+<h2>How many windows can prove failure?</h2>
+<p>Write s = α + β and t = β/s. The fraction t lies strictly between 0 and 1. It is the share of the coefficient sum assigned to B. The share of a particular mixed count supplied by B is βBⱼ/Cⱼ.</p>
+<div class="eq">Dⱼ<sup>±</sup>(t) = (1 − t)Aⱼ<sup>±</sup> + t Bⱼ<sup>±</sup><br>maxⱼ Cⱼ⁻/Dⱼ⁺ ≤ s ≤ minⱼ Cⱼ⁺/Dⱼ⁻</div>
+<p>Every denominator is positive. Compare every lower scale bound with every upper one. This produces a finite list of linear inequalities in t.</p>
+<div class="eq">Cⱼ⁻ Dₖ⁻(t) − Cₖ⁺ Dⱼ⁺(t) ≤ 0</div>
+<details open><summary>Clip the interval without losing a valid singleton</summary>
+<p>Start with [l,h] = [0,1]. For each left side u + wt, lower h to min(h,−u/w) if w &gt; 0. If w &lt; 0 raise l to max(l,−u/w). A zero slope rejects only if u &gt; 0.</p>
+<div class="eq">Require l ≤ h, h &gt; 0 and l &lt; 1</div>
+<p>Choose t = (l + h)/2, take the lower allowed s and recover α = s(1−t), β = st. A singleton at an interior t works. A singleton at 0 or 1 forces a forbidden zero weight.</p></details>
+<details><summary>Proof that three windows always suffice to show failure</summary>
+<p>Each window defines a convex set of positive pairs (α,β) by its two linear inequalities. In a smallest failing collection, for each window i choose a point pᵢ fitting every other member.</p>
+<p>With four or more windows the vectors (pᵢ,1) in three dimensions are linearly dependent. The dependency coefficients sum to zero. Split them by sign and normalize the two sides. This gives one point written as two convex combinations of disjoint groups of witnesses.</p>
+<p>For any window, one of these combinations omits its own witness. That entire combination satisfies the window, and the point stays strictly positive. It therefore fits every window, a contradiction. The next step shows why two windows may be insufficient.</p></details>
+</section>
+<section id="R199-F04">
+<b>R199 · F04 · Error threshold</b>
+<h2>Can touching the error limit still mean rejection?</h2>
+<p>Let each true count differ from its observed value by a factor between exp(−ε) and exp(ε). In the next formula A, B and C denote the observed counts. Set q = exp(2ε) and K = q².</p>
+<div class="eq">dⱼ(t) = [(1 − t)Aⱼ + tBⱼ]/Cⱼ<br>1/q ≤ s dⱼ(t) ≤ q<br>G(t) = maxⱼ dⱼ(t) / minⱼ dⱼ(t)</div>
+<p>One factor exp(ε) comes from each side of the mixture equation. Intersecting the s intervals requires G(t) ≤ K for some 0 &lt; t &lt; 1.</p>
+<div class="eq">ε<sub>inf</sub> = ¼ ln min<sub>[0,1]</sub> G(t)</div>
+<p>For the limiting value include 0 and 1. Between crossings of the lines dⱼ, the ratio G has a derivative of fixed sign or zero. Check all crossings and endpoints. Equality fits only if some minimizing t is strictly between 0 and 1. A flat minimum can contain many such values.</p>
+<figure class="inference" id="mix-plot" hidden>
+<figcaption><strong>Is the limiting calibration allowed?</strong><br>Compare the required ratio G(t) with the budget K. Choose a table to start at its exact threshold.</figcaption>
+<div class="cycle-switch"><button type="button" aria-pressed="true" id="mix-pair">Two windows</button><button type="button" aria-pressed="false" id="mix-triple">Three windows</button></div>
+<p id="mix-data"></p>
+<svg viewBox="0 0 360 245" role="img" aria-labelledby="mix-title mix-desc">
+<title id="mix-title">Required error budget across the calibration fraction</title>
+<desc id="mix-desc"></desc>
+<g fill="none" stroke="#c6d1cc"><path d="M40 43H340 M40 93H340 M40 143H340 M40 193H340 M40 43V193 M190 43V193 M340 43V193"/></g>
+<rect id="mix-band" x="40" y="43" width="0" height="150" fill="#cfe7d9" stroke="none"/>
+<g fill="#385356" font-family="system-ui,sans-serif" font-size="12" stroke="none">
+<path d="M40 15h23" stroke="#006862" stroke-width="3"/><text x="69" y="19">Required G(t)</text>
+<path d="M203 15h23" stroke="#a44717" stroke-width="2.5" stroke-dasharray="5 3"/><text x="231" y="19">Budget K</text>
+<g text-anchor="end"><text x="32" y="47">2.5</text><text x="32" y="97">2</text><text x="32" y="147">1.5</text><text x="32" y="197">1</text></g>
+<g text-anchor="middle"><text x="40" y="211">0</text><text x="190" y="211">½</text><text x="340" y="211">1</text><text x="190" y="236">Coefficient fraction t</text></g></g>
+<path id="mix-curve" fill="none" stroke="#006862" stroke-width="2.7"/>
+<path id="mix-limit" fill="none" stroke="#a44717" stroke-width="2" stroke-dasharray="5 3"/>
+<g stroke="#006862" stroke-width="2.1" fill="#fffefa"><circle id="mix-left" cx="40" cy="43" r="4.3"/><circle id="mix-right" cx="340" cy="168" r="4.3"/></g>
+<circle id="mix-fit" cx="0" cy="0" r="5" fill="#112e38" stroke="#fffefa" stroke-width="1.5" visibility="hidden"/>
+</svg>
+<div class="slide"><label for="mix-k">Budget K = exp(4ε)</label><output id="mix-reading" for="mix-k"></output><input id="mix-k" type="range" min="44" max="110" step="1" value="55"></div>
+<div class="cycle-switch" id="mix-presets"><button type="button" id="mix-below">Below</button><button type="button" id="mix-equal">At limit</button><button type="button" id="mix-above">Above</button></div>
+<div class="answer" id="mix-answer" role="status"></div>
+<p>Open circles exclude t = 0 and 1. Shading shows the range of possible fractions. A solid point marks one valid choice, including a single allowed value. The decision uses exact fractions. Only the graph and decimals are rounded.</p>
+</figure>
+<details open><summary>Two windows · a forbidden zero coefficient</summary>
+<p>For A = (1,1), B = (1,2), C = (2,5), the required ratio is G(t) = 5/[2(1+t)]. It decreases to 5/4 only at t = 1. This would give α = 0.</p>
+<div class="eq">ε &gt; ¼ ln(5/4)</div>
+<p>Above this limit choose s = 2q, t = 5/(4q²). Then 2/q ≤ s ≤ 2q and 5/q ≤ s(1+t) ≤ 5q. By contrast C = (2,3) fits unit weights with zero error.</p></details>
+<details open><summary>Three windows · a valid point of contact</summary>
+<p>For A = (1,1,1), B = (1,2,3), C = (2,3,7/2), the pairs 12, 13 and 23 have exact fits (α,β) = (1,1), (5/4,3/4) and (2,1/2), respectively. They need different calibrations.</p>
+<p>One calibration would give nominal predictions Hⱼ = α + jβ, so 2H₂ = H₁ + H₃. Interval bounds require 6/q ≤ (11/2)q. At equality choose α = 5q/4 and β = 3q/4. Both are positive and t = 3/8.</p>
+<div class="eq">ε ≥ ¼ ln(12/11)</div></details>
+</section>
+<section id="R199-F05">
+<b>R199 · F05 · Calibration assumptions</b>
+<h2>What changes if the gains are measured or allowed to drift?</h2>
+<p>For known α,β let Hⱼ = αAⱼ + βBⱼ using observed counts. Require 1/q ≤ Hⱼ/Cⱼ ≤ q. Now the least half-width is attained.</p>
+<div class="eq">ε<sub>min</sub> = ½ maxⱼ |ln(Hⱼ/Cⱼ)|</div>
+<p>Known unit coefficients in the two-window example require ε ≥ ½ ln(5/3). If a separate unrestricted multiplier can act on C in each window, choose Cⱼ/Hⱼ instead. The multipliers 1 and 5/3 give an exact fit. A common gain on all three channels cannot do this.</p>
+<div class="note"><b>The next constraint is shared time</b><br>If window 3 combines the disjoint windows 1 and 2, B₃/A₃ must be a positive weighted average of B₁/A₁ and B₂/A₂. The exact rows (1,1,1), (1,2,3), (2,3,4) pass C = A + B, but the union ratio 3 is outside [1,2]. How can we test a union when readings have errors?</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P101/paper.pdf">P101 · Full derivation and equation sheet</a></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R199">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-156</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
-<p><a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/sto-v0.2.0/findings.pdf">Read the three-page findings report</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P100/paper.pdf">P100 · Full derivations</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R199/PLAN.md">Next question · R199</a></p>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/sto-v0.3.0/findings.pdf">Read the three-page findings report</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P101/paper.pdf">P101 · Full derivations</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R200/PLAN.md">Next question · R200</a></p>
 <p>Read each result with its stated assumptions. The source proposal, conditional extensions and exact checks have different roles. Neither a symbolic identity nor an example establishes experimental agreement or novelty.</p>
 <p>The derivations, search and graphs work offline. Evidence links open the corresponding EUREKA records online. See the <a href="https://github.com/clickbytes/EUREKA/blob/main/docs/STO-FORMULA-TREE.md#chapter-index">chapter index</a> for the full reading order.</p>
 <p><a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L67-L70">Special Theory of Objectivity · S1–S4 · 27f8d86</a> supplies the linear model and the minor. Chapter 06 adds the S3 dynamics. Chapter 07 uses the timelike action underlying <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L18-L24">STO E2</a>. The independent gap functions are a conditional extension.</p>
@@ -1961,6 +2063,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R196">Chapter 27 · Shared scaling · R196</a> · <code>.venv/bin/python experiments/R196/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R197">Chapter 28 · Two energy scales · R197</a> · <code>.venv/bin/python experiments/R197/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R198">Chapter 29 · A joint clock test · R198</a> · <code>.venv/bin/python experiments/R198/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R199">Chapter 30 · One calibration · R199</a> · <code>.venv/bin/python experiments/R199/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
@@ -2241,5 +2344,110 @@ for(const name of ['four','six']){
 document.getElementById('cycle-e').addEventListener('input',showCycle);
 showCycle();
 document.getElementById('cycle-plot').hidden=false;
+// R199/F04. Use K = tick/44 so that 5/4 and 12/11 are exact slider stops.
+(()=>{
+ const get=id=>document.getElementById('mix-'+id);
+ const slider=get('k');
+ const labels=['pair','triple'];
+ let mode=0;
+ // Each pair [a,b] encodes a + b t. One common denominator cancels in G.
+ const tables=[
+  {lines:[[5,0],[2,2]],threshold:55,rows:'A = (1, 1)    B = (1, 2)    C = (2, 5)'},
+  {lines:[[21,0],[14,14],[12,24]],threshold:48,rows:'A = (1, 1, 1)    B = (1, 2, 3)    C = (2, 3, 7/2)'}
+ ];
+ const value=([a,b])=>a/b;
+ const compare=([a,b],[c,d])=>a*d-c*b;
+ function fraction([n,d]){
+  let a=n,b=d;
+  while(b)[a,b]=[b,a%b];
+  return d===a?String(n/a):n/a+'/'+(d/a);
+ }
+ // Intersect 44 d_j(t) <= tick d_k(t) by integer cross products.
+ // All products for these two small tables fit within JS safe integers.
+ function range(lines,tick){
+  let low=[0,1],high=[1,1];
+  for(const [a,b] of lines)for(const [c,d] of lines){
+   const u=44*a-tick*c,w=44*b-tick*d;
+   if(!w && u>0)return null;
+   if(w>0 && compare([-u,w],high)<0)high=[-u,w];
+   if(w<0 && compare([u,-w],low)>0)low=[u,-w];
+  }
+  return compare(low,high)>0?null:[low,high];
+ }
+ const plotX=t=>40+300*t;
+ const plotY=g=>193-100*(g-1);
+ function ratio(t){
+  const ds=tables[mode].lines.map(([a,b])=>a+b*t);
+  return Math.max(...ds)/Math.min(...ds);
+ }
+ function drawCurve(){
+  // Drawing points are display coordinates only. Include all exact breakpoints.
+  const cuts=Array.from({length:301},(_,i)=>i/300);
+  if(mode)cuts.push(1/5,3/8,1/2);
+  get('curve').setAttribute('d',cuts.sort((a,b)=>a-b).map((t,i)=>
+   (i?'L':'M')+plotX(t)+' '+plotY(ratio(t)).toFixed(3)).join(''));
+  get('left').setAttribute('cy',plotY(ratio(0)));
+  get('right').setAttribute('cy',plotY(ratio(1)));
+ }
+ function showBudget(){
+  const tick=Number(slider.value), k=tick/44;
+  const budget=fraction([tick,44]), epsilon=(Math.log(k)/4).toFixed(5);
+  get('reading').textContent=budget;
+  slider.setAttribute('aria-valuetext','K = '+budget+', log half-width approximately '+epsilon);
+  get('limit').setAttribute('d','M40 '+plotY(k)+'H340');
+  const bounds=range(tables[mode].lines,tick);
+  const title=document.createElement('strong'), detail=document.createElement('p');
+  const note=document.createElement('p');
+  note.textContent='Log half-width ε ≈ '+epsilon;
+  get('fit').setAttribute('visibility','hidden');
+  get('band').setAttribute('width',0);
+  if(!bounds){
+   title.textContent='No common calibration';
+   detail.textContent='The budget is below the entire curve.';
+  }else{
+   const [low,high]=bounds;
+   const point=compare(low,high)===0;
+   if(low[0]===low[1]||high[0]===0){
+    title.textContent='Contact only at a forbidden endpoint';
+    detail.textContent='Only t = 1 reaches the budget. It would set α = 0.';
+   }else{
+    title.textContent=point?'One allowed fraction':'A range of fractions fits';
+    const interval=(low[0]===0?'(':'[')+fraction(low)+', '+fraction(high)+(high[0]===high[1]?')':']');
+    const t=(value(low)+value(high))/2;
+    const s=1/Math.sqrt(Math.min(...tables[mode].lines.map(([a,b])=>a+b*t))*
+                          Math.max(...tables[mode].lines.map(([a,b])=>a+b*t)))*(mode?42:10);
+    detail.textContent=(point?'t = '+fraction(low):'t in '+interval)+'. One fit gives α ≈ '+
+      (s*(1-t)).toFixed(4)+' and β ≈ '+(s*t).toFixed(4)+'.';
+    get('fit').setAttribute('cx',plotX(t));
+    get('fit').setAttribute('cy',plotY(ratio(t)));
+    get('fit').setAttribute('visibility','visible');
+    get('band').setAttribute('x',plotX(value(low)));
+    get('band').setAttribute('width',300*(value(high)-value(low)));
+   }
+  }
+  get('answer').replaceChildren(title,detail,note);
+  get('desc').textContent=tables[mode].rows+'. Budget '+budget+'. '+title.textContent+'. '+detail.textContent;
+ }
+ function select(index){
+  mode=index;
+  labels.forEach((name,i)=>get(name).setAttribute('aria-pressed',String(i===index)));
+  get('data').replaceChildren(...tables[index].rows.split('    ').map(row=>{
+   const span=document.createElement('span');
+   span.textContent=row;
+   return span;
+  }));
+  slider.value=tables[index].threshold;
+  drawCurve();
+  showBudget();
+ }
+ labels.forEach((name,i)=>get(name).addEventListener('click',()=>select(i)));
+ ['below','equal','above'].forEach((name,i)=>get(name).addEventListener('click',()=>{
+  slider.value=tables[mode].threshold+i-1;
+  showBudget();
+ }));
+ slider.addEventListener('input',showBudget);
+ select(0);
+ get('plot').hidden=false;
+})();
 </script>
 </html>
