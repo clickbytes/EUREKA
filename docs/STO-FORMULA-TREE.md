@@ -1,5 +1,7 @@
 # Special Theory of Objectivity · derivation tree
 
+[Next 45 minutes · R190 work graph and assignments](STO-45-MIN.md)
+
 Original design, 2026-12-23. The [chapter index](#chapter-index) tracks execution. The original graph below records proposed dependencies. Start with A12 (shared premises), A10 (constants), A09 (mass) and A08 (rates). Keep the [ranked queue](NEXT-FIVE.md) available for later comparison.
 
 **First question.** If the ratio of two masses changes, what would we need to predict a change in the ratio of two clock frequencies?

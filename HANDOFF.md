@@ -919,3 +919,13 @@ git diff dd9904b --check
 ```
 
 The first two navigation retests timed out on the index label because the sticky desktop index could remain at the old chapter. Explicitly returning to the start of the map resolved the focused two-width test, including case-sensitive letters, reopening a hidden match and the index label.
+
+## 2026-12-23 · R190 scheduling only
+
+[45-minute graph](docs/STO-45-MIN.md) links R189 and R178 to R190/F01 → (F02, F03) → F04 → F05. No changes to the frozen plan, evidence or atlas. Zero targets executed in this planning update. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Open question — can count ratios alone rule out constant temperature? Start the graph at minute zero on a new R190 branch.
+
+~~~sh
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff --cached --check
+~~~
