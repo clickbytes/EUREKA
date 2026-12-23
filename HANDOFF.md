@@ -960,6 +960,8 @@ git diff 50081f0 --check
 
 [Verification](experiments/R190/verification.txt) · [Repeat regeneration](experiments/R190/rewrite-check.txt) · [Browser replay](experiments/R190/browser.md) · [Paper commands](papers/P099/README.md#reproduction). R190 was moved to the paper check map when P099 entered the registry. Explicit regeneration now updates the catalog before B05 verifies it. The review retains the missing registry, coverage mismatch, stale graph and rejected temperature band example. A branch download at eee2f8a matched all four published artifacts. A separate build from archived sources matched all seven PDF pages when rendered at 120 dpi.
 
+[Clean checkout replay](experiments/R190/checkout.txt) at bf342b8 used a fresh shallow clone, the configured Python environment and local Git objects from the three required pinned inputs. The first attempt filled temporary storage during the full STO checkout. The isolated temporary checkout was removed. A sparse STO checkout at the same pin passed R190, B02 and the complete analytical replay. No source worktree changed.
+
 ### Next graph
 
 [Design only · R191](experiments/R191/PLAN.md) 7ef5f8a. Which minimum temperature span in kelvin could yield the quadratic readings? Compare the affine alternative without borrowing the quadratic second moment. Graph calibrated moments → (necessary bounds, independent construction) → infimum and attainment → alternate law. No R191 result was collected.
