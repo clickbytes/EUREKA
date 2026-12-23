@@ -1575,22 +1575,22 @@ graph TD
 | F04 | Lattice ordering | DERIVED | d_theta D=-v² sec²theta tan(theta)/D<0 | nonzero v and strict native branch | R92 |
 | F05 | Rectangle loop | DERIVED | loop=0 for common H; same-U hybrid=b[DeltaU-DeltaE] | rectangle positive p side and U, stipulated hybrid | R92 |
 
-## [P046](../papers/P046/paper.pdf) · revision 1
+## [P046](../papers/P046/paper.pdf) · revision 2
 
-- **A01** Even strictly convex homogeneous dispersion with calibrated phase factor
-- **A02** Common dual domain and sparse rate observations with Lipschitz info for upper bound
+- **A01** Even C² strictly convex f, f(0)=1, derivative onto (-1,1), homogeneous energy with calibrated phase factor
+- **A02** Common speed domain, sparse rate observations. Optional Lipschitz bound tightens coarse upper enclosure.
 - **A03** Stipulated affine share, origin momentum calibration
 - **A04** Candidate convex mixture of root/logcosh rate functions
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Legendre dual | DERIVED | z=-g_prime; f=sup(beta z+g) | strict dual slope map | R93 |
-| F02 | Energy stability | DERIVED | sup error f<=sup error g on common domain | finite interval comparison restricted to same dual domain | R93 |
-| F03 | Unknown share | CONDITIONAL | R_doubleprime(0)=-(1-b)/f_doubleprime(0) | calibrated origin curvature for b inverse | R93 |
+| F01 | Legendre dual | DERIVED | z=-g_prime; f=sup(beta z+g) | strict dual slope map. g_doubleprime=-1/f_doubleprime only where f_doubleprime>0. | R93 |
+| F02 | Energy stability | DERIVED | sup_z error f_I <= sup_I error g using the same speed set I for both dual suprema | For I=[-B,B] inside (-1,1), f_I=f iff &#124;f_prime(z)&#124;<=B. Then and elsewhere f_I<=1+B&#124;z&#124;. | R93 |
+| F03 | Unknown share | CONDITIONAL | R_doubleprime(0)=-(1-b)/f_doubleprime(0) | positive origin curvature, calibrated f_doubleprime(0) and speed for b inverse | R93 |
 | F04 | Mixture | CONDITIONAL | g_lambda=(1-lambda)g_root+lambda g_logcosh; endpoint lambda(1-ln2) | lambda in [0,1]; strict interior; norm residual positive for lambda>0 | R93 |
-| F05 | Finite secant check | DERIVED | z1<=-(g2-g1)/(beta2-beta1)<=z2 | monotone z, exact speed calibration | R93 |
+| F05 | Finite secant check | DERIVED | z1<=-(g2-g1)/(beta2-beta1)<=z2 | nondecreasing z, exact speed calibration. Strict inequalities when z strictly increases. | R93 |
 
-## [P047](../papers/P047/paper.pdf) · revision 2
+## [P047](../papers/P047/paper.pdf) · revision 3
 
 - **A01** Cold one-species reversible fluid at fixed composition and particle number; n>0
 - **A02** Static hydrostatic perfect-fluid equilibrium, positive enthalpy, calibrated lapse and density
@@ -1600,15 +1600,15 @@ graph TD
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Cold pressure-energy reconstruction | DERIVED | P=n epsilon_prime-epsilon; epsilon/n=C+integral(P/n^2)dn | n>0, fixed composition, cold reversible fluid | R94 |
-| F02 | Klein lapse recovery of pressure null constant | CONDITIONAL | N mu_ch=constant; C=(lambda q2-q1)/(1-lambda) | lambda=N2/N1 != 1 and q1!=q2, positive mu_ch, calibrated density and lapse ratio; equal q with unequal lapse incompatible, equal lapse and equal q leaves C free | R94 |
-| F03 | Polytrope DEC and causal sound bound | DERIVED | C lower bound: DEC endpoint for Gamma<2; C>=0 at Gamma=2; causal endpoint for Gamma>2 | K>0, Gamma>1, n in [n_min,n_max] with n_min>0 | R94 |
-| F04 | Local TOV energy-density inversion | CONDITIONAL | epsilon=-P' r(r-2m)/(m+4 pi r^3 P)-P | r>2m, active coefficient nonzero; calibrated local m,r,P' | R94 |
-| F05 | Composition-dependent pressure null family | CONDITIONAL | epsilon(n,x)=n[C(x)+integral(P(s,x)/s^2)ds] | n>0, differentiable composition domain; fixed-composition volume variation | R94 |
+| F01 | Cold pressure-energy reconstruction | DERIVED | P=n epsilon_prime-epsilon; epsilon/n=C_star+integral_(n_star)^n P(u)/u^2 du | positive n and n_star on one density interval, C_star=epsilon(n_star)/n_star, fixed composition, cold reversible fluid | R94 |
+| F02 | Klein lapse recovery of pressure null constant | CONDITIONAL | N mu_ch=constant; C_star=(lambda q2-q1)/(1-lambda) | lambda=N2/N1 != 1 and q1!=q2, positive mu_ch, calibrated density and lapse ratio; equal q with unequal lapse incompatible, equal lapse and equal q leaves C_star free | R94 |
+| F03 | Polytrope DEC and causal sound bound | DERIVED | C=C_star-K n_star^(Gamma-1)/(Gamma-1); C lower bound: DEC endpoint for Gamma<2; C>=0 at Gamma=2; causal endpoint for Gamma>2 | K>0, Gamma>1, n in [n_min,n_max] with n_min>0 | R94 |
+| F04 | Local TOV energy-density inversion | CONDITIONAL | epsilon=-P' r(r-2m)/(m+4 pi r^3 P)-P | r>0, r>2m, active coefficient nonzero; calibrated local m,r,P,P'; P=P'=0 gives zero energy density, P=0 alone does not | R94 |
+| F05 | Composition-dependent pressure null family | CONDITIONAL | epsilon(n,x)=n[C(x)+integral(P(s,x)/s^2)ds] | n>0, differentiable composition domain; fixed-composition volume variation; residual chemical differences and one energy anchor suffice on a connected interval | R94 |
 
-## [P048](../papers/P048/paper.pdf) · revision 2
+## [P048](../papers/P048/paper.pdf) · revision 3
 
-- **A01** Warm differentiable Helmholtz free density, fixed-T compression
+- **A01** Warm differentiable Helmholtz free density, twice temperature-differentiable for heat capacity, fixed-T compression
 - **A02** Static isotropic perfect fluid in local reversible thermal and chemical equilibrium, calibrated thermodynamic sensors, Tolman and Klein equilibrium premises
 - **A03** Static spherical anisotropic conservation with positive enthalpy
 - **A04** Warm composition ray and calibrated residual derivatives
@@ -1616,9 +1616,9 @@ graph TD
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | Warm pressure null | DERIVED | F=n[C(T)+integral P(n,T)/n² dn] | fixed T n>0 | R95 |
-| F02 | Caloric response | DERIVED | delta s=-n C_prime; delta cV=-nT C_doubleprime | differentiable warm EOS | R95 |
+| F02 | Caloric response | DERIVED | delta s=-n C_prime; delta cV=-nT C_doubleprime | n>0, first T derivative for entropy and second for heat capacity; recover C_doubleprime only at T>0, finite one-sided curvature at T=0 gives zero heat-capacity contrast | R95 |
 | F03 | Warm equilibrium | DERIVED | TN constant and mu_ch N constant imply hydrostatic lapse | static perfect fluid, positive enthalpy | R95 |
-| F04 | Anisotropic lapse | DERIVED | (ln N)_prime=-p_r_prime/w+2Delta/(r w) | static spherical conservation, positive enthalpy | R95 |
+| F04 | Anisotropic lapse | DERIVED | (ln N)_prime=-p_r_prime/w+2Delta/(r w) | static spherical conservation at r>0, positive radial enthalpy; F03 is the isotropic comparison | R95 |
 | F05 | Composition loop | DERIVED | A=C_T; B=C_x; loop(A dT+B dx)=0 | compatible smooth potential on simply connected domain | R95 |
 
 ## [P049](../papers/P049/paper.pdf) · revision 2
