@@ -59,3 +59,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 ## Atlas extensions · three and four clocks
 
 [R171](../experiments/R171/RUN-001.md) follows N into two-parameter recovery. F01 → F02 → (F03 inverse, F04 rank loss) → F05 reciprocal pair. [R172](../experiments/R172/RUN-001.md) follows this pair into F01 additional law → (F02 bounded gain, F03 reference) → F04 two unanchored events → F05 gain drift. These branches assume hypothetical transition functions beyond STO's proportional-rate premise.
+
+[R173](../experiments/R173/RUN-001.md) replaces separate error bars with one raw reference. F01 residuals → (F02 interval intersection, F04 marginal failure) → F03 two-pattern test → F05 best comparison.
