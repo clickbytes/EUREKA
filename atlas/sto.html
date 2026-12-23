@@ -61,7 +61,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a><a href="#R185-F01">16 · Thermal contact</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -183,6 +183,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R184-F03">03 · Saturation</a>
 <a class="step" href="#R184-F04">04 · Power laws</a>
 <a class="step" href="#R184-F05">05 · Zero stiffness</a>
+</details>
+<details><summary>16 · Thermal contact</summary>
+<a class="step" href="#R185-F01">01 · Entropy</a>
+<a class="step" href="#R185-F02">02 · Pressure</a>
+<a class="step" href="#R185-F03">03 · Stiffness</a>
+<a class="step" href="#R185-F04">04 · Capacity</a>
+<a class="step" href="#R185-F05">05 · Fold</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -906,6 +913,50 @@ The extra comparison must supply a separation larger than the admissible variati
 <div class="note"><b>Scope</b><br>The <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/pressure-radiation-stress.md#L5">STO pressure note</a> compares residuals after a finite outward change in radius. Here each outcome follows from a specified energy law on both sides. The classification covers one quasistatic radial coordinate and leaves nonradial modes and time evolution open.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R184/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-141</a></p>
 </section>
+<section id="R185-F01">
+<b>Chapter 16 &nbsp; / &nbsp; R185 · F01 · Thermal preparation</b>
+<h2>Can a heat bath reverse radial stability?</h2>
+<p>Keep the <a href="#R184-F01">spherical wall</a> with A = 4πR², V = 4πR³/3, σ = W′(A) and W/A ≥ |σ|. Assume no wall entropy or temperature dependence. At absolute temperature θ &gt; 0 in kelvin, prescribe homogeneous radiation with U = αVθ⁴ and p = αθ⁴/3. Here α has units J/(m³ K⁴).</p>
+<div class="eq">dS<sub>r</sub> = (dU + p dV)/θ = 4αVθ² dθ + (4αθ³/3) dV<br>S<sub>r</sub> = 4αVθ³/3 &nbsp; · &nbsp; C<sub>r</sub> = (∂U/∂θ)<sub>V</sub> = 4αVθ³</div>
+<p>Entropy up to a constant and heat capacity both have units J/K. Add a rigid bath at the same temperature with C<sub>b</sub> = dE<sub>b</sub>/dθ ≥ 0 and dS<sub>b</sub> = C<sub>b</sub> dθ/θ. It exerts no mechanical force. At fixed total entropy the heat terms cancel.</p>
+<div class="eq">d(U + E<sub>b</sub> + W) = σ dA − p dV<br>F = A(p − 2σ/R)</div>
+<p>F is the outward generalized force in newtons. Every preparation below gives the same balance pR = 2σ.</p>
+</section>
+<section id="R185-F02">
+<b>R185 · F02 &nbsp; / &nbsp; Pressure response</b>
+<h2>What changes during expansion?</h2>
+<p>Since dV/V = 3 dR/R, the volume term in dS<sub>r</sub> is C<sub>r</sub> dR/R. Write b = C<sub>b</sub>/C<sub>r</sub>. Impose dS<sub>r</sub> + dS<sub>b</sub> = 0, then differentiate the pressure law.</p>
+<div class="eq">d ln θ/d ln R = −1/(1 + b)<br>d ln p/d ln R = −4/(1 + b)</div>
+<p>These local slopes allow both capacities to vary. With zero bath capacity θ scales as 1/R along an isolated change, recovering U ∝ 1/R. As b tends to infinity the pressure slope tends to zero.</p>
+<details open><summary>Independent fixed-temperature check</summary>
+<p>For an external reservoir prescribing θ use the Helmholtz free energy of radiation and wall. With the entropy convention in F01, U − θS<sub>r</sub> = −U/3 = −pV. Thus the potential is W − pV at fixed θ. Its negative radius derivative gives F with constant p. The reservoir can exchange energy, so differentiating U + W alone would give the wrong force.</p></details>
+</section>
+<section id="R185-F03">
+<b>R185 · F03 &nbsp; / &nbsp; Stiffness threshold</b>
+<h2>How much heat capacity changes the sign?</h2>
+<p>At equilibrium σ &gt; 0. Define m = d ln σ/d ln A there. The inward pressure 2σ/R has logarithmic radius slope 2m − 1. When differentiating F, the derivative of A multiplies a vanishing pressure difference. Using pA = U/R gives</p>
+<div class="eq">k = −dF/dR = (U/R²)[2m − 1 + 4/(1 + b)]</div>
+<p>The factor U/R² has units N/m. Positive k means a strict radial energy minimum under the specified constraint, negative k a strict maximum. For fixed θ omit the capacity term. For −3/2 &lt; m &lt; 1/2 the sign changes from positive to negative across</p>
+<div class="eq">b<sub>*</sub> = (3 + 2m)/(1 − 2m)</div>
+<p>For m &lt; −3/2 all cases are negative. At m = −3/2 only b = 0 is marginal. For m &gt; 1/2 all are positive. At m = 1/2 every finite b gives positive stiffness and fixed θ gives zero. A zero requires higher-order analysis.</p>
+</section>
+<section id="R185-F04">
+<b>R185 · F04 &nbsp; / &nbsp; Matched equilibria</b>
+<h2>One wall, three thermal conditions</h2>
+<p>Use W = σ₀A with constant σ₀ &gt; 0. This <a href="#R184-F03">saturated wall</a> has m = 0 and W = U/2 at equilibrium. Match the same R and p by choosing the entropy or reservoir temperature for each preparation.</p>
+<div class="eq">kR²/U = (3 − b)/(1 + b)<br>Isolated &nbsp; +3 &nbsp; · &nbsp; b = 7 &nbsp; −1/2 &nbsp; · &nbsp; Fixed θ &nbsp; −1</div>
+<p>For W = W₀(A/A₀)<sup>n</sup> with positive reference scales, balance and the surface bound require 0 &lt; n ≤ 1. Then m = n − 1 and the crossing occurs at b = (2n + 1)/(3 − 2n). The isolated value kR²/U = 2n + 1 agrees with chapter 15. The fixed-temperature value 2n − 3 is always negative in this family.</p>
+</section>
+<section id="R185-F05">
+<b>R185 · F05 &nbsp; / &nbsp; A photon bath at the threshold</b>
+<h2>Does zero stiffness mean a flat minimum?</h2>
+<p>Take the same constant tension and a rigid photon bath of volume B &gt; 0 with the same α. Now b = B/V. Fix total entropy S = 4α(V + B)θ³/3. Let R<sub>*</sub> satisfy V<sub>*</sub> = B/3 and choose S<sub>*</sub> for balance there. For z = R/R<sub>*</sub>, eliminate θ to form the pressure ratio</p>
+<div class="eq">P = pR/(2σ₀) = (S/S<sub>*</sub>)<sup>4/3</sup> z [4/(z³ + 3)]<sup>4/3</sup><br>d ln P/d ln z = 3(1 − z³)/(z³ + 3)</div>
+<p>P tends to zero at both radius limits and peaks at z = 1. Below S<sub>*</sub> there is no equilibrium. Above it there are two. The smaller radius has b &gt; 3 and negative stiffness. The larger has b &lt; 3 and positive stiffness. The branches meet at S<sub>*</sub>.</p>
+<div class="eq">At S = S<sub>*</sub>, &nbsp; δ = z − 1<br>P = 1 − 9δ²/8 + O(δ³)<br>E − E<sub>*</sub> = (3/8)U<sub>*</sub>δ³ + O(U<sub>*</sub>δ⁴)</div>
+<p>The second log derivative of P at the peak is −9/4. Integrating −F dR gives the cubic for total energy E, with U<sub>*</sub> the cavity radiation energy alone. Force points inward on both sides. The fold is a stationary inflection. These conclusions concern quasistatic radial changes only. They leave thermalization rates, inertia and shape modes open.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R185/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-142</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -925,6 +976,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R182">Chapter 13 · Sphere rigidity · R182</a> · <code>.venv/bin/python experiments/R182/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R183">Chapter 14 · Spheroidal walls · R183</a> · <code>.venv/bin/python experiments/R183/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R184">Chapter 15 · Radial equilibrium · R184</a> · <code>.venv/bin/python experiments/R184/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R185">Chapter 16 · Thermal contact · R185</a> · <code>.venv/bin/python experiments/R185/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
