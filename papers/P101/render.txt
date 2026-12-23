@@ -1,0 +1,31 @@
+P101 render
+Wed Dec 23 16:04:37 UTC 2026
+37b9ea47536e4c6120aa85038f2179a3a74ccf9b
+Tectonic 0.17.0
+pdftocairo version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
+pdfinfo version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ cd papers/P101
++ tectonic --only-cached paper.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (71.2900390625 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+++ /usr/bin/pdfinfo paper.pdf
+++ awk '/^Pages:/ {print $2}'
++ N=7
++ test 7 = 7
++ /usr/bin/pdftocairo -f 7 -l 7 -singlefile -png -r 180 paper.pdf final-equations
++ /usr/bin/pdftocairo -f 7 -l 7 -svg paper.pdf final-equations.svg
++ /usr/bin/pdftoppm -scale-to 820 -png paper.pdf /tmp/sto199/render/page
++ /usr/bin/pdftotext -layout paper.pdf /tmp/sto199/render/printed.txt
++ du -h paper.pdf final-equations.png final-equations.svg final-equations.tex
+72K	paper.pdf
+300K	final-equations.png
+264K	final-equations.svg
+4.0K	final-equations.tex
