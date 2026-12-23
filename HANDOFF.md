@@ -701,3 +701,15 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 05 complete
+
+[R174 / E-131](experiments/R174/RUN-001.md), plan b56b736, checked 56c8abd. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in about 2.5 minutes. All 26 links passed at widths 390 and 1280. Next freeze S3 in a declared rest frame. Graph mass law → action → differential acceleration → clock comparison → missing gradient. Test the assumption connecting the rate and the mass.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R174/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```

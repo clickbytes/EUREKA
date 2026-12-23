@@ -37,7 +37,7 @@ nav details>a{width:85%;margin:auto}nav .step{margin:0 auto 6px}
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a></div>
 </div></header>
 <main>
 <nav aria-label="Derivation map">
@@ -72,6 +72,13 @@ nav details>a{width:85%;margin:auto}nav .step{margin:0 auto 6px}
 <a class="step" href="#R173-F03">03 · Two models</a>
 <a class="step" href="#R173-F04">04 · False overlap</a>
 <a class="step" href="#R173-F05">05 · Best contrast</a>
+</details>
+<details open><summary>05 · Unknown magnitude</summary>
+<a class="step" href="#R174-F01">01 · Branch families</a>
+<a class="step" href="#R174-F02">02 · Endpoint rule</a>
+<a class="step" href="#R174-F03">03 · Unequal pair</a>
+<a class="step" href="#R174-F04">04 · Complete test</a>
+<a class="step" href="#R174-F05">05 · Open edge</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -277,6 +284,54 @@ The extra comparison must supply a separation larger than the admissible variati
 <div class="note"><b>Scope</b><br>These are two specified candidate states. When the magnitudes themselves must be inferred from uncertain readings, the test must cover a family of candidate pairs.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R173/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-130</a></p>
 </section>
+<section id="R174-F01">
+<b>Chapter 05 &nbsp; / &nbsp; R174 · F01 · Families</b>
+<h2>What if the magnitude is unknown?</h2>
+<p>Keep the <a href="#R173-F05">four-channel pattern</a> F = (x, y + 1/y, 1, y<sup>k</sup>) and the same raw log bounds. Now compare y = exp(u) against y = exp(−v), where u and v may differ. Both magnitudes lie in a prescribed interval [a,b] with 0 &lt; a ≤ b. The interval must be justified independently of the record being tested.</p>
+<p>For a particular record, apply the one-record test to each possible candidate. For guaranteed separation, <em>no</em> opposite pair may share a record. With x fixed across candidates and f(t) = ln cosh t, the four log changes are</p>
+<div class="eq">0, f(u) − f(v), 0, k(u + v)</div>
+<p>The factors 2 in 2 cosh and any common frequency drop out. Write K = |k|, m = min(b<sub>A</sub>, b<sub>C</sub>), d = |f(u) − f(v)| and S = K(u + v). For existence of overlap we may choose the order of the magnitudes so that the B and D changes have matching signs. Opposite signs only increase their distance. By <a href="#R173-F03">the pair test</a>, some ordering works exactly when</p>
+<div class="eq">d ≤ P = 2(b<sub>B</sub> + m)<br>S ≤ Q = 2(b<sub>D</sub> + m)<br>|S − d| ≤ R = 2(b<sub>B</sub> + b<sub>D</sub>)</div>
+</section>
+<section id="R174-F02">
+<b>R174 · F02 &nbsp; / &nbsp; When one test suffices</b>
+<h2>Start at the smallest equal magnitudes</h2>
+<p>At u = v = a we have d = 0 and S = 2Ka. For K ≥ 1, the derivative f′(t) = tanh t lies between 0 and 1, so</p>
+<div class="eq">d ≤ |u − v| ≤ u + v − 2a<br>S − d ≥ 2Ka</div>
+<p>Here the lower pair simultaneously minimizes S and the B–D contrast. Thus for K ≥ 1, uniform separation holds exactly when</p>
+<div class="eq">Ka &gt; b<sub>D</sub> + min(m, b<sub>B</sub>)</div>
+<p>This includes both signs of k. For k = 0 the equal pair always coincides. If b<sub>B</sub> ≥ m the same threshold works for all K because D versus an unchanged channel already controls the result.</p>
+<details open><summary>A sharper threshold on a finite interval</summary>
+<p>For a &lt; b, convexity gives d ≤ [f(b)−f(a)](max(u,v)−a)/(b−a). The same proof works whenever K reaches this chord slope. Below it a choice of bounds can defeat the rule. For a = b there is only one magnitude.</p></details>
+</section>
+<section id="R174-F03">
+<b>R174 · F03 &nbsp; / &nbsp; Exact counterexample</b>
+<h2>Four identical readings from opposite sides</h2>
+<p>Let x = 1, k = ½ and [a,b] = [ln 4, ln 16]. Allow multiplicative errors from ½ to 2 on A and C, none on B, and from ⅔ to 3/2 on D. At equal lower magnitudes the ideal D/B ratios differ by a factor 4, beyond the allowed overlap factor 9/4.</p>
+<p>Now choose y = 16 and y = ¼. In the first state use common frequency 1 Hz and error factors (2,1,2,⅔). In the second use 257/68 Hz and factors (136/257,1,136/257,1088/771). Both give</p>
+<div class="eq">(Z<sub>A</sub>, Z<sub>B</sub>, Z<sub>C</sub>, Z<sub>D</sub>) = (2, 257/16, 2, 8/3) Hz</div>
+<p>For instance the second D reading is (257/68)(½)(1088/771) Hz = 8/3 Hz. Checking only the equal pair would miss a genuine ambiguity.</p>
+</section>
+<section id="R174-F04">
+<b>R174 · F04 &nbsp; / &nbsp; Complete interval test</b>
+<h2>Reduce the family to two endpoint values</h2>
+<p>Take K &gt; 0. If Q &lt; 2Ka, no pair can fit. Otherwise fix d. The smallest possible S occurs at smaller magnitude a and larger magnitude t satisfying f(t) = f(a) + d. Indeed, raising the smaller magnitude at fixed d raises the larger one too.</p>
+<div class="eq">T = min(b, Q/K − a, arcosh(exp(P) cosh a))<br>h(t) = K(a+t) − f(t) + f(a)</div>
+<p>The constraints S ≤ Q and d ≤ P now restrict t to [a,T]. The function h is concave since h″ = −1/cosh² t. Its minimum is at an endpoint. Under the initial Q check, a shared record exists exactly when</p>
+<div class="eq">min(h(a), h(T)) ≤ R</div>
+<p>Necessity follows because lowering S at fixed d cannot increase S−d. For sufficiency, h(a) = 2Ka ≥ 0. If the smaller endpoint value lies below −R, continuity supplies an intermediate value inside [−R,R]. Thus even a zero tolerance R is covered.</p>
+<p>If x can differ freely in the two candidates, A can match any required common shift by choosing its positive ratio of x values. Drop A and repeat with m = b<sub>C</sub>. This does not apply to a bounded or shared unknown x.</p>
+</section>
+<section id="R174-F05">
+<b>R174 · F05 &nbsp; / &nbsp; Open lower edge</b>
+<h2>Disjoint records can have zero margin</h2>
+<p>Now use (a,b] with 0 ≤ a &lt; b. For K &gt; 0 a shared record exists exactly when <em>both</em> tests are strict, using the same T after the first check.</p>
+<div class="eq">Q &gt; 2Ka &nbsp; and &nbsp; min(h(a),h(T)) &lt; R</div>
+<p>Every admissible pair has smaller magnitude above a, hence strictly larger S than the lower-edge construction at the same d. This proves necessity. For sufficiency move the lower edge slightly upward. Both strict inequalities persist by continuity of the endpoint formulas. The resulting closed interval is admissible and F04 gives a witness.</p>
+<div class="note"><b>Limiting case</b><br>With a = 0, k = 1 and noiseless channels, D/C is always on opposite sides of 1. Its log difference at u = v = t is 2t, arbitrarily small as t approaches zero. No positive uniform gap survives. With k = 0 an equal pair still coincides.</div>
+<p>The example relies on hypothetical y-dependent laws. In the STO proportional-rate arm all channels depend only on x, so the two sides can agree for the same x. Next return to the physical assumptions behind a rate law.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R174/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-131</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records · R170 / E-127 · R171 / E-128</small>
@@ -285,6 +340,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>Chapter 02 extends the gap laws by one hypothetical parameter. <a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R171">R171 source and hand controls</a> · <code>.venv/bin/python experiments/R171/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R172">Chapter 03 · Fourth clock · R172</a> · <code>.venv/bin/python experiments/R172/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R173">Chapter 04 · Shared reference · R173</a> · <code>.venv/bin/python experiments/R173/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R174">Chapter 05 · Unknown magnitude · R174</a> · <code>.venv/bin/python experiments/R174/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
