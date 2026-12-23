@@ -1,5 +1,7 @@
 # Research findings
 
+[R187 · Tilted cap](../atlas/sto.html#R187-F01) · [Verification](../experiments/R187/RUN-001.md)
+
 [R186 · Photon transfer](../atlas/sto.html#R186-F01) · [Verification](../experiments/R186/RUN-001.md)
 
 [R185 · Thermal contact](../atlas/sto.html#R185-F01) · [Verification](../experiments/R185/RUN-001.md)
