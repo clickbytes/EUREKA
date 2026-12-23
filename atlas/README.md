@@ -691,6 +691,7 @@ graph TD
     P068_F04 --> P068_F05
     P041_F02 --> P068_F05
     P069_A01 --> P069_F01
+    P069_A06 --> P069_F01
     P016_F01 --> P069_F01
     P069_A02 --> P069_F02
     P016_F03 --> P069_F02
@@ -1926,17 +1927,18 @@ graph TD
 | F04 | Conditional scalar separation and nuisance rank | CONDITIONAL | z_kj=b+beta x_j+gamma s_kj; rank([1,x,s])=3 identifies b,beta,gamma; collinear s=q x identifies only beta+q gamma | calibrated transition-dependent scalar template; stable common offset; full-rank design required | R115 |
 | F05 | Minimal paired probes and null controls | DERIVED | Delta p=0 or r1=r2 gives zero metric signal; matched-mass metric-only exterior pair gives 0 (conditional scalar exterior contribution not excluded); common additive metric potential cancels; exchanging radii reverses sign | static clocks, fixed geometry and transfer convention; two radii for pressure, third independent channel for scalar plus offset fit | R115 |
 
-## [P069](../papers/P069/paper.pdf) · revision 1
+## [P069](../papers/P069/paper.pdf) · revision 2
 
-- **A01** Compact state space and continuous record/target maps, with exact targets constant on record fibres; explicitly dropped for the noncompact control
+- **A01** Nonempty compact state space, continuous record and target maps, target constant on each record fibre. Compactness is dropped for the noncompact control.
 - **A02** Bounded scalar target, deterministic absolute record error, nonempty feasible set, and midpoint-compatible record balls for sharp factor-two result
 - **A03** Composition maps share compatible metric domains and codomains and have stated moduli on actual ranges
 - **A04** P054 ideal calibrated angular scan, P059 matched-moment full scan, P062 proper-time law, and P063 density-capped band class are conditional mathematical premises
 - **A05** Additional deterministic channel refines the feasible record fibre
+- **A06** Offset extension only. Real scalar records with absolute distance and a free additive offset per candidate in [−B,B], B≥0.
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Compact exactness implies uniform reconstruction continuity | DERIVED | compact X, continuous R,Y and Y constant on R fibres imply omega(delta)=sup{&#124;Y(x)-Y(x')&#124;:d(Rx,Rx')<=delta}->0 | compact state space; bounded real target; metric record | R116 |
+| F01 | Compact exactness implies uniform reconstruction continuity | DERIVED | compact X, continuous R,Y and Y constant on R fibres imply omega(delta)=sup{&#124;Y(x)-Y(x')&#124;:d(Rx,Rx')<=delta}->0; for the scalar offset extension omega_B(delta)=omega(delta+2B) | For the continuity conclusion use A01 and a metric record. Only the offset extension requires A06. It can fail for a scalar shift applied across vector components. | R116 |
 | F02 | Sharp deterministic minimax radius | DERIVED | risk(s)=(sup Z_s-inf Z_s)/2; global risk=omega(2 delta)/2 for midpoint-compatible record balls | bounded nonempty feasible scalar target set; reject empty set; unattained extrema allowed | R116 |
 | F03 | Compatible composition modulus | BOUND | omega_(H o G)(r)<=omega_H(omega_G(r)); bound need not be sharp (x^2 then sqrt(x) gives identity) | common compatible intermediate metric range | R116 |
 | F04 | Different target classes have different moduli | BOUND | smooth scan target O(delta); density-capped band O(epsilon^(1/3)); unrestricted band has nonvanishing contrast; matched-scan proper-time composition <=sqrt(12) delta^(1/6); direct &#124;Delta E h&#124;<=1.5 delta^(1/4), sharp exponent at fixed interior moments | Distinct scan classes. Direct result uses the same law on [0,1], matched first two moments, full scan, h=sqrt(1-u²), delta<=1. | R116 |
@@ -2126,7 +2128,7 @@ graph TD
 | F04 | Single local density reconstruction | DERIVED | For P'(r0)<0, m(r0)=-r0^2 P'(r0)/(G*rho0); m_a^2=m(r0)^2-S(r0)>=0, subject to F03 at the inner edge | a<r0<=b; positive calibrated rho0; pressure gradient strictly negative at r0 | R132 |
 | F05 | Pressure-only shell degeneracy | COUNTEREXAMPLE | For P=P0-kappa*(r-a), S(b)=8*pi*kappa*(b^5-a^5)/(5G); distinct positive core masses have the same shell pressure and different outer masses | kappa>0 and P0>kappa*(b-a)>0 on a<=r<=b | R132 |
 
-## [P086](../papers/P086/paper.pdf) · revision 1
+## [P086](../papers/P086/paper.pdf) · revision 2
 
 - **A01** Flat Minkowski spacetime with signature (-,+,+,+), x^0=ct, symmetric stationary stress-energy, zero rest energy flux T^{0i}=0, and finite integrated energy and stress.
 - **A02** Uniform Lorentz boost with |beta|<1; integrated primed components use the contracted constant-time slice d^3x'=d^3x/gamma.
@@ -2139,7 +2141,7 @@ graph TD
 | F01 | Integrated stress under a uniform boost | DERIVED | E'=gamma*(E0+beta^2*n^T*Sigma*n); cP_parallel'=gamma*beta*(E0+n^T*Sigma*n); cP_perp'=beta*(Sigma*n-(n^T*Sigma*n)*n) | Unit direction n, &#124;beta&#124;<1, rest T^{0i}=0, contracted common-time slice | R133 |
 | F02 | Isotropic radiation subsystem | DERIVED | Sigma=(E0/3)I; E'=gamma*E0*(1+beta^2/3); cP'=(4/3)*gamma*beta*E0*n | Isotropic rest-frame radiation; field-only subsystem with confinement excluded | R133 |
 | F03 | Anisotropic static electric-field stress | CONDITIONAL | Sigma=W[[0,-1,0],[-1,0,0],[0,0,1]]; for n=e_x, E'=gamma*W and cP'=(gamma*beta*W,-beta*W,0) | Idealized bounded static 45-degree electric field region; Maxwell T^mu_mu=0; boundary charges, supports, and external field excluded | R133 |
-| F04 | Directional momentum identifiability | DERIVED | Longitudinal residual=gamma*beta*n^T*Sigma*n; six unisolvent directions determine symmetric Sigma; three independent full-vector boosts determine its columns | Arbitrary symmetric 3x3 integrated stress, nonzero boost speeds; finite directional data only | R133 |
+| F04 | Directional momentum identifiability | DERIVED | Longitudinal residual=gamma*beta*n^T*Sigma*n; six unisolvent directions determine symmetric Sigma; three independent full-vector boosts determine its columns | Arbitrary symmetric 3x3 integrated stress, known E0 and calibrated nonzero boosts; finite momentum data only | R133 |
 | F05 | Vanishing integrated stress for the closed stationary total | DERIVED | d/dx^0 integral(x^j*T^{0i})d^3x + surface_flux - Sigma_total^{ji}=0; stationarity and zero weighted boundary traction imply Sigma_total=0 | Complete localized system, conservation, symmetric tensor, finite moments, common rest-frame simultaneity slice | R133 |
 
 ## [P087](../papers/P087/paper.pdf) · revision 1
