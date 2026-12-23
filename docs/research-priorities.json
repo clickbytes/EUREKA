@@ -195,7 +195,7 @@
   },
   "P095/F04": {
     "question": "Which time weight minimizes worst-case pressure error?",
-    "rationale": "Compare clamped weights at fixed duration.",
+    "rationale": "Compare clamped weights at fixed duration. Keep laboratory duration distinct from mass-weighted proper time (R178).",
     "lost": "Averaging sacrifices time resolution.",
     "recovered": "R156 controls one quartic average.",
     "failure": "An optimum may require a limiting weight.",
