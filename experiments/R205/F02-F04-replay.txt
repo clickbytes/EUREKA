@@ -1,0 +1,11 @@
++ git rev-parse HEAD
+ba2190eb697b3d1d6888067cfba87f0f0a4ee281
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R205/F02.py
+PASS F02 monotone rejection, shared nodes, exact TOV cuts, stored endpoint rounding and overlap
++ .venv/bin/python -B experiments/R205/F04.py
+PASS F04 convex integrand, SI dimensions, switch, source constants, percentage and grid brackets
++ git diff --check -- papers/P027 FINDINGS/pressure.md experiments/R76/threshold.md

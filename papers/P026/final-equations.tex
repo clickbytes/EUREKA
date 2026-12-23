@@ -10,7 +10,7 @@ $v$ in sites per step in a shared unit; $D=\partial_\theta\omega$.
 Moving domain $v\ne0$, $0<D<1$, $v^2+D^2<1$.
 At $(v,D)=(0,1)$, the gap is unidentified.
 \heading{F02 \quad Continuum calibration bias}
-With $R=b+(1-b)D$, $h=\sqrt{1-v^2}$ and $v\ne0$,
+With $0\le b\le1$, $R=b+(1-b)D$, $h=\sqrt{1-v^2}$ and $v\ne0$,
 \[
  \boxed{\widehat b=b-(1-b)h(1-\cos k)/(1-h)}
 \]
@@ -29,9 +29,10 @@ For $H=\sqrt{P(k)^2+m^2}$, $R=m/H$ and $v=P P'/H$,
  \boxed{R^2+(\partial H/\partial P)^2=1,\quad
  R^2+(v/P')^2=1\ \ (P'\ne0).}
 \]
-A constant $P'$ gives a constant physical speed calibration.
+For $m>0$, constant $P'\ne0$ gives a fixed speed calibration.
+$P\equiv1$ instead gives $v=0$ but $R$ varies with $m$.
 \heading{F05 \quad Two-speed joint inverse}
-$0<u_1<u_2<1$, $t=\sec^2\theta$, $q_j=1-R_j>0$, $1<t<1/u_2$.
+$u_j=v_j^2$, $0<u_1<u_2<1$, $t=\sec^2\theta$, $q_j=1-R_j>0$, $1<t<1/u_2$.
 \[
  \boxed{\frac{q_1}{q_2}=\frac{1-\sqrt{1-tu_1}}{1-\sqrt{1-tu_2}},
  \quad b=1-\frac{q_1}{1-\sqrt{1-tu_1}}}

@@ -1,6 +1,6 @@
 {
   "paper": "P027",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "Regular static TOV constant-w finite prefix with positive pressure and no horizon",
@@ -31,7 +31,7 @@
         "P025/F02"
       ],
       "expression": "m_guard_lo=4.287198040>m=4.265841403",
-      "domain": "w=.05; positive pressure at R=e^4; 2048 intervals",
+      "domain": "Historical numerical control at w=.05 with positive pressure at R=e^4. 2048 intervals, 2049 nodes, no added sensor error.",
       "check": "R74"
     },
     {
@@ -55,7 +55,7 @@
         "A02"
       ],
       "expression": "lower=8pi sum r_i⁴ d_i^-/Cbar_i; upper=8pi sum r_(i+1)⁴ d_i^+",
-      "domain": "whole-cell ratio and compactness caps; zero lower for uncapped cells",
+      "domain": "Nonincreasing energy density and positive outer-node lower bounds for the stated cell ratio cap. Whole-cell compactness cap. Zero lower contribution for uncertified cells.",
       "check": "R74"
     },
     {
@@ -67,8 +67,8 @@
         "F02",
         "F04"
       ],
-      "expression": "empirical pressure interval overlaps density while excluding true synthetic mass",
-      "domain": "exact 2048-sample prefix; interval case separate",
+      "expression": "empirical pressure interval overlaps density while excluding numerical reference mass",
+      "domain": "2048 intervals, 2049 nodes with zero added sensor error. Separate 128-interval result collects shared coefficients before bounding the upper sum. Displays round outwards from logged endpoints only.",
       "check": "R74"
     }
   ]

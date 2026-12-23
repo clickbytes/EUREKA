@@ -1,0 +1,7 @@
+# R205/F05 · Coordinator review of the signed graph moments
+
+Take independent symmetric signs at vertices. In the expansion of a product of edge monomials, expectation is zero whenever a vertex has odd degree in the resulting multigraph. Thus a single edge averages to zero, two edges survive only when the edge repeats for a simple loop-free graph, and three distinct edges survive only on a triangle. Three identical edges still have odd endpoint degree. Each triangle enters six times by permutations. The resulting moments count each spin assignment, so the spectral measure must retain multiplicities even when different assignments have the same energy.
+
+For a positive weighted four-cycle, all positive edge terms can hold simultaneously. Reversing the sign on one cycle edge imposes a frustrated product, so at least one edge loses twice its weight relative to the all-satisfied energy. Choosing the smallest edge attains that cost while an attached leaf edge can always be satisfied independently. The same unsigned magnitudes give the same second moment, and the absence of triangles gives the same third moment. This verifies the worker's unequal-maximum example without simulating any model. The first three moments do not specify the whole spectrum. The comparison presupposes independent sign assignments and simple edges. The generic D5-004 question lies outside this audit.
+
+Replayed `.venv/bin/python experiments/R205/F05.py` with exact arithmetic. Conditional pass.

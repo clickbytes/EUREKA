@@ -1,0 +1,38 @@
++ git rev-parse HEAD
+f852b4d8c9fe6bb1abe97619c104dd7812857d27
++ tectonic --version
+Tectonic 0.17.0
++ pdfinfo -v
+pdfinfo version 26.05.0
+Copyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ for paper in P026
++ cd papers/P026
++ tectonic --only-cached paper.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (45.9990234375 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
++ pdfinfo paper.pdf
+Creator:         tectonic
+Producer:        xdvipdfmx (0.1)
+CreationDate:    Wed Dec 23 18:01:12 2026 CET
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           3
+Encrypted:       no
+Page size:       595.28 x 841.89 pts (A4)
+Page rot:        0
+File size:       47103 bytes
+Optimized:       no
+PDF version:     1.5
++ pdftocairo -f 3 -l 3 -singlefile -png -r 180 paper.pdf final-equations
++ pdftocairo -f 3 -l 3 -svg paper.pdf final-equations.svg
++ pdftoppm -scale-to 850 -png papers/P026/paper.pdf tmp/pdfs/R205/P026

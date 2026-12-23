@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P027 / REV 1}
+\newcommand{\paperid}{P027 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -9,7 +9,7 @@ P025 found that the empirical SIRA pressure correction can exclude
 a TOV mass for constant-ratio finite prefixes. Here we re-integrate
 the fluid independently and use the actual sampled-pressure formulas.
 In $G=c=1$ units with $P=w\epsilon$, introduce
-$z=\ln r$, $\chi=2m/r$, $q=4\pi r^2\epsilon$.
+$z=\ln(r/r_{\rm ref})$ for unit reference length, $\chi=2m/r$, $q=4\pi r^2\epsilon$.
 The autonomous TOV system is
 \[
  \chi_z=2q-\chi,\qquad
@@ -35,15 +35,17 @@ pressure, the source SIRA discrete Newtonian bounds are
 \]
 In SI restore the factor $1/G$. The empirical widened lower
 end is $M_{N,l}/(1+2.6w_{\max})$.
-For the independently integrated $w=.05$ regular profile,
-the lower endpoint is $4.259635916$ at 1024 log-radius intervals
+For the historical R74 numerical profile with $w=.05$,
+the lower endpoint is $4.259635916$ at 1024 intervals
 and $4.287198040$ at 2048 intervals, compared with mass
 $4.265841403$. Thus higher finite sensor resolution can expose
 the failed extrapolation. At 2048 intervals, the independent
-density enclosure still extends to $4.293721339$, so pair
+density enclosure extends to about $4.29372134$, so pair
 overlap holds although the empirical pressure interval misses
 the true synthetic mass. Overlap alone cannot guarantee
-coverage by both routes.
+coverage by both routes. There are 2049 nodes for 2048 intervals,
+including the centre. Exact sensors mean zero added reading error.
+Refinement does not certify the underlying ODE solution.
 
 \newpage
 \banner{CONDITIONAL RELATIVISTIC ENCLOSURE}
@@ -82,23 +84,21 @@ squared mass; summing right weights and $d_i^+$ gives the upper.
 These are conditional enclosures, not asserted sharp endpoints.
 
 \heading{05 \quad Synthetic paired records}
-For $\pm0.2\%$ pressure and density sensors of the same regular
-prefix, the empirical and corrected pressure intervals overlap
-density at 32, 64 and 128 intervals. For 128 intervals, the empirical pressure interval is
-$[3.880245,5.420165]$. The density interval is
-$[3.850371,4.759697]$ and the corrected pressure interval is
-$[3.425706,5.420165]$. All include the synthetic mass.
-This lower correction requires whole-cell ratio and compactness
-bounds, independent of the empirical policy, and is conservative.
-The fitted guard can miss mass in the exact high-resolution
-case even if overlap remains true.
+For $\pm0.2\%$ sensors at 128 intervals, R74 used a tighter
+upper sum. Collect the coefficients of $P_i$ in the right-weight
+sum before taking interval bounds. Only the terminal coefficient
+is negative, so use $h_i$ before the last node and $\ell_N$ there.
+The empirical pressure interval was $[3.880244,5.420166]$, density
+$[3.850370,4.759697]$ and corrected pressure $[3.425705,5.420166]$.
+Each contains the reference mass. Endpoints here and on the sheet
+round outwards from logged numbers only (R205/F02).
 
 \heading{References and audit}
 {\small\raggedright Frozen R74 plan \texttt{a26c012}, STO
 \texttt{27f8d868} E9 TOV and SIRA \texttt{c3aba9c3} models.py
 profile\_bounds, density\_bounds and N32 guard.
 P023/F05 and P025/F02. Independent TOV, sampled pressure and
-density and enclosure checks in R74 logs. The exact numerical
+density and enclosure checks in R74 logs. The numerical
 profile has a nonzero-pressure boundary; no observed data or
 vacuum matching is claimed. The source remains read-only.\par}
 \finalpage

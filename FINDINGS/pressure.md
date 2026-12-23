@@ -15,7 +15,7 @@ A regular-center integration with $w=0.05$ and 2,048 exact sensor intervals gave
 | Quantity | Value |
 |---|---:|
 | Reference mass | 4.26584140 |
-| Empirical pressure lower estimate | 4.28719804 |
+| Empirically widened pressure interval | [4.28719804, 4.90743665] |
 | Density interval | [4.23825979, 4.29372134] |
 
 The two intervals overlap even though the pressure interval excludes the reference mass. The regular example ends at positive pressure. It tests a finite interior region. The singular solution provides the analytic counterexample, and the regular calculation provides numerical evidence with refinement checks. Neither evaluates the original polytrope corpus.
