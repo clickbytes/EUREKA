@@ -55,7 +55,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -156,6 +156,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R181-F03">03 · Excess</a>
 <a class="step" href="#R181-F04">04 · Saturation</a>
 <a class="step" href="#R181-F05">05 · Small caps</a>
+</details>
+<details><summary>13 · Sphere rigidity</summary>
+<a class="step" href="#R182-F01">01 · First identity</a>
+<a class="step" href="#R182-F02">02 · Second identity</a>
+<a class="step" href="#R182-F03">03 · Defect</a>
+<a class="step" href="#R182-F04">04 · Sphere</a>
+<a class="step" href="#R182-F05">05 · Near equality</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -721,6 +728,53 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>Since rH ≤ 2ε on the cap, z′ = −rH/√(1 − r²H²) stays regular. The meridional curvature is (rH)′. Tangential balance gives N<sub>θ</sub> = (rN<sub>s</sub>)′ and normal balance gives (rH)′N<sub>s</sub> + HN<sub>θ</sub> = p. Both tensions are positive with zero slack. At fixed u = r/(εR) where χ′(u) &lt; 0, the tension difference is −σuχ′(u)/(1 + χ(u))², independent of ε. It is bounded and confined to area O(ε²R²), so D = O(pR³ε²). The enclosed volume tends to the sphere’s volume. Unlike the fixed-sphere energy example, this family has persistent peak anisotropy. See the <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R181/review.md">equilibrium check</a>.</p></details>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R181/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-138</a></p>
 </section>
+<section id="R182-F01">
+<b>Chapter 13 &nbsp; / &nbsp; R182 · F01 · Surface geometry</b>
+<h2>Does the wall-energy minimum force a sphere?</h2>
+<p>Keep the <a href="#R181-F01">static membrane model</a> with p &gt; 0. Take a smooth compact connected embedded surface without boundary, enclosing volume V with area A. Choose an interior origin so the support function s = r·ν is strictly positive everywhere. Here r is position in metres and ν the outward unit normal.</p>
+<p>Let B = dν on tangent vectors, with principal curvatures κ₁, κ₂ positive for a sphere. Mean curvature H = tr B/2 has units m⁻¹ and Gaussian curvature K = det B has units m⁻². For the tangential position Y = r − sν, differentiation and tangential projection give ∇<sub>S</sub>Y = I − sB, with I the tangent identity.</p>
+<div class="eq">∫ s dA = 3V<br>∫ sH dA = A</div>
+<p>The first equality integrates the ambient divergence of r over the interior. The second follows because the surface divergence of Y is 2 − 2sH and integrates to zero on the closed surface. All surface integrals here cover the complete wall.</p>
+</section>
+<section id="R182-F02">
+<b>R182 · F02 &nbsp; / &nbsp; A second surface identity</b>
+<h2>How does the product of curvatures enter?</h2>
+<p>Define Q = (tr B)I − B. In principal directions its eigenvalues are κ₂ and κ₁. We need div<sub>S</sub> Q = 0.</p>
+<details open><summary>Derive the symmetry from the embedding</summary>
+<p>Write rᵢ for coordinate derivatives of the embedding and Dᵢ for ordinary ambient differentiation. Differentiating ν·rⱼ = 0 gives Bᵢⱼ = Dᵢν·rⱼ = −ν·Dᵢrⱼ, symmetric by commuting derivatives. At an arbitrary point choose orthonormal surface coordinates with vanishing connection coefficients there. Then Dᵢrⱼ is normal and Dₖν tangent. Differentiating again yields ∇ₖBᵢⱼ = −ν·DₖDᵢrⱼ at that point. The three indices are symmetric. Contracting gives div<sub>S</sub> B = ∇<sub>S</sub> tr B.</p></details>
+<p>Apply the surface divergence theorem to QY. The derivative of Q drops out. Taking the trace in principal directions gives</p>
+<div class="eq">div<sub>S</sub>(QY) = tr[Q(I − sB)] = 2H − 2sK<br>∫ sK dA = ∫ H dA</div>
+<p>Each integral has units of length. These identities use closure and smoothness. The positive sign of s becomes important in the next step.</p>
+</section>
+<section id="R182-F03">
+<b>R182 · F03 &nbsp; / &nbsp; Curvature defect</b>
+<h2>From the energy minimum to equal curvatures</h2>
+<p>At <a href="#R181-F02">energy equality</a> both tensions equal the surface energy density η. Tangential balance gives ∇<sub>S</sub>η = 0, so η is constant. Normal balance gives 2ηH = p. Positive pressure requires η &gt; 0. Integrating the now constant H using F01 fixes its value.</p>
+<div class="eq">H = H₀ = A/(3V) &nbsp; · &nbsp; η = p/(2H₀)<br>D<sub>geo</sub> = ∫ s(H² − K) dA = ∫ s(κ₁ − κ₂)²/4 dA</div>
+<p>For constant H, F01 and F02 give D<sub>geo</sub> = HA − HA = 0. Continuity and s &gt; 0 force κ₁ = κ₂ everywhere. With signed weights this inference would fail.</p>
+<details open><summary>What if H varies within a known range?</summary>
+<p>Set ω = max H − min H. The weighted mean H₀ lies in that range. Expand the square and use the two identities.</p>
+<div class="eq">D<sub>geo</sub> = ∫ s(H − H₀)² dA + ∫ (H₀ − H) dA<br>0 ≤ D<sub>geo</sub> ≤ 3Vω²/4 + Aω</div>
+<p>The weighted mean minimizes the first integral over constant centers, so replacing it by the midpoint of the range bounds the squared deviations by ω²/4. The second integrand is at most ω. This estimate in metres requires geometric information about H.</p></details>
+</section>
+<section id="R182-F04">
+<b>R182 · F04 &nbsp; / &nbsp; Center and radius</b>
+<h2>Why must the surface fill a whole sphere?</h2>
+<p>At equality B = H₀I. In every tangent direction the derivative of r − ν/H₀ vanishes. Connectedness therefore gives a single constant vector C, which need not be the chosen origin.</p>
+<div class="eq">r = C + Rν &nbsp; · &nbsp; R = 1/H₀ = 3V/A<br>E<sub>wall</sub> = 3pV/2 &nbsp; · &nbsp; E<sub>total</sub> = 9pV/2</div>
+<p>The image lies on that sphere and has its full tangent plane at each point, so it is open in the sphere. Compactness makes it closed. The sphere is connected, hence the image is the whole sphere. Conversely the round wall with η = pR/2 attains the bound.</p>
+<div class="note"><b>Limits of the argument</b><br>At p = 0 the minimum has η = 0 and zero tension, leaving shape unrestricted. H₀ = 0 is impossible for positive area and finite positive volume. Without connectedness the constant-center argument works component by component. Separate cavities with their own interior origins can have different radii. An open patch has edge terms and need not cover a sphere. No classification outside the stated class is assumed.</div>
+</section>
+<section id="R182-F05">
+<b>R182 · F05 &nbsp; / &nbsp; Near equality</b>
+<h2>Can a nearly minimizing wall keep a sharp curvature contrast?</h2>
+<p>Use the <a href="#R181-F05">modified spherical cap</a> at cylindrical radius ρ ≤ εR, 0 &lt; ε &lt; 1/4. Call its hoop curvature k = (1 + χ(u))/R, where u = ρ/(εR) and χ decreases smoothly from one near zero to zero near one. The graph height z matches the sphere at the join and stays positive. Its outward normal has radial component ρk.</p>
+<div class="eq">s = ρ²k + z√(1 − ρ²k²) &gt; 0<br>H = k + ρk′/2 &nbsp; · &nbsp; H² − K = (ρk′)²/4</div>
+<p>The meridional curvature is (ρk)′, with primes denoting ρ derivatives. Near the pole H = 2/R and outside the cap H = 1/R. Thus ω ≥ 1/R for every ε. The area element after azimuthal integration is 2πρ dρ/√(1 − ρ²k²), giving</p>
+<div class="eq">A<sub>cap</sub> ≤ πε²R²/√(1 − 4ε²)<br>E<sub>wall</sub> − 3pV/2 = O(pR³ε²) &nbsp; · &nbsp; D<sub>geo</sub> = O(Rε²)</div>
+<p>The balanced tension difference is bounded by a constant times pR, with zero slack. Also ρk′ = uχ′(u)/R stays bounded for a fixed cutoff and s is of order R on the cap. The integrands vanish elsewhere. Both integrated errors tend to zero while the curvature contrast persists. Rescaling to restore the original volume multiplies lengths and tensions by a factor tending to one and preserves this conclusion.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R182/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-139</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -737,6 +791,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R179">Chapter 10 · Fixed energy · R179</a> · <code>.venv/bin/python experiments/R179/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R180">Chapter 11 · Moving boundaries · R180</a> · <code>.venv/bin/python experiments/R180/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R181">Chapter 12 · Wall energy · R181</a> · <code>.venv/bin/python experiments/R181/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R182">Chapter 13 · Sphere rigidity · R182</a> · <code>.venv/bin/python experiments/R182/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
