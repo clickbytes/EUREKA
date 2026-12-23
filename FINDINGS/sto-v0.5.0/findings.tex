@@ -1,0 +1,167 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{STO ATLAS / 0.5.0}
+\input{../../papers/style.tex}
+\definecolor{rust}{HTML}{984518}
+\definecolor{pale}{HTML}{DFEAE6}
+\newcommand{\band}[2]{\par\noindent\makebox[0pt][l]{\color{pale}\rule{140mm}{2.4mm}}\hspace*{#1mm}{\color{sea}\rule{#2mm}{2.4mm}}\par}
+\begin{document}
+\banner{FINDINGS / 23 DEC 2026}
+\titleline{How much of a signal was counted twice?}
+
+Two recordings contain some of the same events. A third covers their
+union, counting each event once. Even when each recording has an
+unknown gain, their channel ratios can bound how much of the first
+channel came from the shared events.
+
+\heading{One example, three conclusions}
+Call the first two count channels $A$ and $B$. Suppose $B/A$ is 2 in
+one recording, 3 in the other, and $9/2$ in the union. For this example
+use $C=A+B$ in every column. Let $h$ be the ratio in the common part
+and $r$ its share of the union's gain-corrected $A$.
+
+\medskip
+{\sffamily\bfseries No reading of the common part}\hfill $3/4<r<1$
+\band{105}{35}
+More than 75 percent of the first signal must come from the overlap.
+
+\medskip
+{\sffamily\bfseries Common ratio $h=1/4$}\hfill $6/7<r<10/11$
+\band{120}{7.27273}
+The possible share narrows to between about 85.7 and 90.9 percent.
+Both bars run on the same scale from zero to one. Endpoints are excluded.
+
+\medskip
+{\sffamily\bfseries\color{rust}Common ratio $h=1$}\hfill No fit
+
+The largest limiting union ratio is now $2+3-1=4$. The required
+$9/2$ is too large, even if the gains can change without bound.
+
+\heading{Derive the middle bar}
+Divide all gain-corrected counts by the union's first count. If the
+first window has normalized first count $w$, the second has $1+r-w$.
+Both have to exceed the common amount $r$, so $r<w<1$. Subtract
+the common second count $r/4$ once to obtain
+\[
+  \frac92=2w+3(1+r-w)-\frac r4,\qquad
+  w=\frac{11}4r-\frac32.
+\]
+Substitute this value into $r<w<1$ to get the two limits above.
+Both second counts automatically exceed $r/4$, so each interior
+share works. For example $r=8/9$ gives $w=17/18$.
+
+\heading{What the share measures}
+A short interval carrying more energy can contribute the same action
+as a longer interval carrying less. Constant positive energies on each
+piece can reproduce the actions at any positive piece durations.
+The example leaves elapsed time undetermined.
+
+\medskip\hrule
+{\small Chapter 32 \quad R212 / E-168 \quad P103, F01--F05.
+Conditional model calculation with exact constructed inputs.}
+
+\newpage
+\banner{FINDINGS / CHAPTER 33}
+\titleline{What changes with more recordings?}
+Let every window contain one common part and its own exclusive part.
+Take three window ratios $(1,4,4)$ and a common ratio $h=2$.
+A tempting shortcut subtracts two copies of $h$ from the sum of the
+three ratios. That gives 5. But the quantities that add are the
+gain-corrected counts. Their denominators differ.
+
+\heading{A direct check}
+Normalize common $A$ to one, so common $B$ is two. A window with
+ratio one must have $A>2$ to leave a positive exclusive $B$. The
+other two windows need $A>1$. Their limiting union counts are
+\[
+ A_U=2+1+1-2=2,\qquad B_U=2+4+4-4=6.
+\]
+The extra limiting ratio is therefore 3. Raising the window weights
+mixes this value with $1,4,4$. The exact union ratio must lie strictly
+between 1 and 4. A reading of $9/2$ passes the shortcut and fails
+the positive-action test.
+
+\heading{How much uncertainty would permit a reading of six?}
+Use nominal columns $(1,x,1+x)$ and independent intervals multiplying
+each count by a factor between $e^{-\varepsilon}$ and $e^\varepsilon$.
+Put $K=e^{4\varepsilon}$. At the first possible contact the two upper
+limits are $4K$ and $4K^2-K$. The second reaches six first.
+\[
+ \boxed{K_*=\frac{1+\sqrt{97}}8,\qquad
+ \varepsilon>\frac14\ln K_* .}
+\]
+\begin{center}
+\begin{tabular}{llll}
+$K$ & Window limit & Extra limit & Outcome\\ \hline
+$1.30$ & $5.20$ & $5.46$ & Excluded\\
+$K_*$ & $\approx5.42$ & $6$ & Excluded at contact\\
+$1.40$ & $5.60$ & $6.44$ & Admitted
+\end{tabular}
+\end{center}
+Reaching six at contact would require vanishing exclusive contributions.
+A full coincidence of all ratios is the separate equality case.
+The reciprocal test passes here because even the largest reciprocal
+window ratio, 1, exceeds the required $1/6$.
+
+\heading{Why the degree stays low}
+On the nominal line the admissible ratio of each column can move up
+or down by a factor $e^{2\varepsilon}$. Move the local ratios up and
+the common and union ratios down. The extra limit becomes
+$K v_*(x,h/K)$ with $v_*$ on page 3. Between successive crossings
+$K=h/x_i$, its numerator after clearing the inner fractions has degree
+at most two and its denominator has degree at most one. For the
+example, on $1\le K\le2$ this gives
+\[
+ K\,\frac{8-2/K}{2/K}=4K^2-K.
+\]
+
+\medskip\hrule
+{\small Chapter 33 \quad R213 / E-169 \quad P104, F01--F05.
+The threshold assumes a nominal common positive calibration line.}
+
+\newpage
+\banner{FINDINGS / MODEL AND LIMITS}
+\titleline{What can be deduced for any number of windows?}
+For $n\ge2$, write $W_i=E_i\cup I$. The exclusive pieces and the
+common piece are disjoint, with positive durations and positive actions.
+Additional pairwise overlaps require another incidence relation.
+Use positive energies $\Lambda,v$ in joules and stable positive species
+factors in Hz/J. Each whole column of unwrapped cycle counts receives
+one positive gain $g_j$ after integration over proper time.
+
+\heading{A share can be unique}
+When all $n$ window ratios are 2, the common ratio is 1 and the union
+ratio is 3, the common share must be $1/(n-1)$. Two windows would
+require the forbidden share one. Three windows give one half and
+seven give one sixth. The time ambiguity on page 1 persists.
+
+\heading{Scope and sources}
+These implications use the stipulated responses and event structure.
+The examples are analytical controls. They do not establish an
+experimental law or a novelty claim. For arbitrary count boxes,
+project at a single shared calibration. A general off-line threshold
+does not follow from the nominal-line formula.
+
+{\small EUREKA P102 at 22f17e2, P103 at 4efbc8a, P104 at 6498ee3.
+STO comparison 27f8d86. Protocols R212 and R213, evidence E-168 and
+E-169. Run the respective check.py files in experiments/R212 and
+experiments/R213. The atlas contains 165 steps in 33 chapters. Seven
+chapters have a scoped review. The inventory of 441 formula records
+across 86 papers measures documentation coverage.}
+
+\heading{Final model equations}
+For $L_j=\int_j\Lambda\,d\tau$, $V_j=\int_jv\,d\tau$, use
+\[
+ X_j=N_j/g_j=(\rho_A L_j,\rho_B V_j,\rho_C(L_j+V_j)),\qquad
+ X_U=\sum_iX_i-(n-1)X_I,\quad X_i>X_I .
+\]
+Let $x_i,h,u$ be the local, common and union ratios $B/A$ and
+$(z)_+=\max(z,0)$. At a shared positive calibration,
+\[
+ v_*=\frac{h+\sum_i(x_i-h)_+}{1+\sum_i(h/x_i-1)_+},\qquad
+ \min(v_*,\min_i x_i)<u<\max(v_*,\max_i x_i)
+\]
+or all $x_i=h=u$. For identical $x_i=x\ne h$ and a feasible union,
+\[
+ \boxed{r=\frac{X_{I,A}}{X_{U,A}}=\frac{u-x}{(n-1)(x-h)},\quad 0<r<1.}
+\]
+\end{document}
