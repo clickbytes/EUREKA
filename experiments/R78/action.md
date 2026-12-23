@@ -10,7 +10,7 @@ Varying the path and projecting orthogonal to the four-velocity gives
 
 `A^μ := U^ν∇_νU^μ = −c² (g^{μν}+U^μU^ν/c²) ∇_ν ln m`.
 
-The operator `Π^{μν}=g^{μν}+U^μU^ν/c²` is the spatial projector in the instantaneous rest frame. It obeys `Π^{μν}U_ν=0`, so `U_μA^μ=0` as required by the fixed normalization. The force depends only on the gradient component perpendicular to `U`; a gradient parallel to the worldline changes the action parameterization but does not instantaneously accelerate the trajectory. Units: `∇ln m` has m⁻¹, and `c²∇lnm` has m/s²; `Π` is dimensionless.
+The operator `Π^{μν}=g^{μν}+U^μU^ν/c²` is the spatial projector in the instantaneous rest frame. It obeys `Π^{μν}U_ν=0`, so `U_μA^μ=0` as required by the fixed normalization. The acceleration depends only on the gradient component perpendicular to U. A gradient parallel to the worldline can change the mass and hence the four-momentum without instantaneously accelerating the trajectory. [R206/F01](../R206/F01.md) distinguishes the two derivatives. Units: `∇ln m` has m⁻¹, and `c²∇lnm` has m/s²; `Π` is dimensionless.
 
 This directly reproduces STO E2. If the mass field is a universal factor `m(x)=m₀Ω(x)`, then the conformal metric `g̃_μν=Ω²g_μν` has `dτ̃=Ωdτ`, and
 `−m₀c²∫dτ̃=−m₀c²∫Ωdτ=−c²∫m(x)dτ`.
@@ -30,7 +30,7 @@ For two bodies at the **same event and same four-velocity**, the projector is co
 
 The common `∇lnΛ` cancels. In the shared instantaneous rest frame this is the spatial acceleration difference. At rest in a 1D static field it becomes objectivity S3's
 `a_A−a_B=−c²(f_A−f_B)δ'`.
-For bodies at the same finite velocity in a 1D static field, the coordinate acceleration difference is the rest-frame value multiplied by `γ^−2`, matching the R75 control. If the four-velocities differ, their projectors differ; the common-scale term need not cancel in the simple way above. The condition `f_A=f_B` (proportional coefficient ratios) or a zero projected `∇δ` removes the differential acceleration. A spatially varying universal scale `H/Λ` does not give a differential signal if all compositions match.
+For bodies at the same finite velocity in a 1D static field, the coordinate acceleration difference is the value for release at rest in that same static lab multiplied by `γ^−2`, matching the R75 control. If the four-velocities differ, their projectors differ; the common-scale term need not cancel in the simple way above. The condition `f_A=f_B` (proportional coefficient ratios) or a zero projected `∇δ` removes the differential acceleration. A spatially varying universal scale `H/Λ` does not give a differential signal if all compositions match.
 
 The coefficient is the same one as the local differential scale response in S2:
 `d ln(m_A/m_B)=(f_A−f_B)dδ`.

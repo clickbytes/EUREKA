@@ -1,12 +1,12 @@
 {
   "paper": "P033",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "Conditional STO angular phase integral",
-    "A02": "Positive imported evaporation coefficient and finite mass cutoff",
-    "A03": "Historical de Sitter approximation and toy absorption",
-    "A04": "Flat dust plus Lambda Hubble sphere"
+    "A02": "Positive dimensionless emission coefficient with integrable reciprocal on the positive mass interval, monotone absolutely continuous mass history",
+    "A03": "Historical de Sitter approximation with H_L>0, positive coefficients, toy net absorption",
+    "A04": "Expanding flat dust plus Lambda, Omega_m>0, Omega_m+Omega_Lambda=1, changing Hubble sphere"
   },
   "equations": [
     {

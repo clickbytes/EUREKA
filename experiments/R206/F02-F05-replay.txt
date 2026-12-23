@@ -1,0 +1,10 @@
++ git rev-parse HEAD
+75c27d151ad16151c7563b6798e5a142cfb48e5a
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R206/F02.py
+PASS F02 positive radial fit, inverse sensitivities, free scale, spherical density, geometry and optical sign
++ .venv/bin/python -B experiments/R206/F05.py
+PASS F05 normalization, signed inverse, zero rank, clock/acceleration scaling, historical PPN

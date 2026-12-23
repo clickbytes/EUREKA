@@ -1,5 +1,5 @@
 \documentclass[10pt]{article}
-\newcommand{\paperid}{P034 / REV 1}
+\newcommand{\paperid}{P034 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -11,12 +11,12 @@ $-R+4\Lambda=\kappa T$. Only under the additional global condition
 $\langle R\rangle_4=0$ does this imply
 $\Lambda_{\rm O5}=\kappa\langle T\rangle_4/4$. The condition is
 conditional; these calculations do not derive it from local dynamics.
-For a finite regulated spacetime region $\Omega$,
+For an integrable trace on a regulated region of finite positive volume,
 \[
  \langle T\rangle_4=\frac{\int_\Omega T\,dV_4}{\int_\Omega dV_4},
  \qquad dV_4=\sqrt{-g}\,d^4x>0.
 \]
-For disjoint cells with volumes $V_i$ and means $t_i$, this is
+For a finite partition into cells with positive volumes $V_i$ and means $t_i$, this is
 $\sum_iV_it_i/\sum_iV_i$. Additivity of both integrals makes it
 invariant under any exact refinement. Equal cell weights fail this
 test: means $(1,3)$ in equal volumes give 2, whereas splitting the
@@ -30,9 +30,10 @@ $\int_\Omega(3P-\epsilon)dV_4>0$, not merely a locally positive trace.
 If $0\leq w\leq1/3$ everywhere and $\epsilon\geq0$, then
 $\Lambda_{\rm O5}\leq0$. For low/high components with constant
 $w_L<1/3<w_H$ and integrated energy-volume weights $E_L,E_H$,
-positivity requires
-$E_H/E_L>(1-3w_L)/(3w_H-1)$. Dust plus a stiff component therefore
-requires $E_H>E_L$. This sign result changes if the matter or
+the exact test for positivity is
+$(3w_H-1)E_H>(1-3w_L)E_L$. Dust plus stiff matter
+($w_L=0,w_H=1$) requires $2E_H>E_L$. The stiff share must
+exceed one third of the combined weight. This sign result changes if the matter or
 history-wide assumptions change.
 
 \heading{02 \quad Finite-history controls}
@@ -43,9 +44,9 @@ $k=3H_0\sqrt{\Omega_\Lambda}/2$. On a fixed comoving region,
 $T=-\rho_{m0}c^2a^{-3}$, hence
 \[
  \langle T\rangle_{[t_i,t_f]}=-\rho_{m0}c^2
- \frac{t_f-t_i}{A^3[\sinh(2kt_f)-\sinh(2kt_i)]/(4k)-(t_f-t_i)/2}.
+ \frac{t_f-t_i}{A^3\left[(\sinh(2kt_f)-\sinh(2kt_i))/(4k)-(t_f-t_i)/2\right]}.
 \]
-The average is negative, integrable at the bang, and tends to zero
+For $0\le t_i<t_f<\infty$ the average is negative, integrable at the bang, and tends to zero
 from below as $t_f\to\infty$. At $\Omega_m=.315$,
 $\Omega_\Lambda=.685$, and $H_0=67.4$ km s$^{-1}$ Mpc$^{-1}$,
 the finite-age control gives $\langle T\rangle=-8.57320\times10^{-10}$
@@ -53,6 +54,7 @@ Pa and conditional $\Lambda_{\rm O5}=-4.45088\times10^{-53}$ m$^{-2}$.
 Its sign conflicts with the assumed positive-$\Lambda$ GR background,
 so this is not a self-consistent O5 solution.
 
+Let $\rho_{\max}$ denote density at maximum expansion.
 The independent closed dust cycloid $a=A(1-\cos\eta)$,
 $t=A(\eta-\sin\eta)/c$ gives
 $\langle T\rangle=-(64/35)\rho_{\max}c^2$ and
@@ -66,14 +68,14 @@ A constant vacuum energy $\rho_v$ contributes
 $T^{\rm vac}_{\mu\nu}=-\rho_vg_{\mu\nu}$ and trace $-4\rho_v$.
 It cancels exactly in the trace-subtracted source
 $S_{\mu\nu}=T_{\mu\nu}-g_{\mu\nu}\langle T\rangle_4/4$.
-For a varying $\rho(x)$, the residual is
+For a differentiable $\rho(x)$ on the same fixed history, the residual is
 $\delta S_{\mu\nu}=-g_{\mu\nu}(\rho(x)-\langle\rho\rangle_4)$;
-its divergence is $-\partial_\nu\rho$. Compensating dynamics is
-needed for separate conservation. This is not a general cancellation
+its divergence is $-\partial_\nu\rho$. Nonzero gradients require
+a compensating divergence for total conservation. This is not a general cancellation
 of field-dependent terms.
 
-STO `proofs/closure.py` C1/C3/C4/C6 and Objectivity
-`proofs/trace.py` T4/T5 supply the pinned algebraic conventions.
+STO \texttt{proofs/closure.py} C1/C2/C3/C4/C6 and Objectivity
+\texttt{proofs/trace.py} T4/T5 supply the pinned algebraic conventions.
 Mass-confusion C-0010 is reported, not promoted to evidence.
 The static-star Tolman weight $(\epsilon+3P)N dV$ is not the
 cosmological four-volume weight. No observational fit or claim about
@@ -82,12 +84,12 @@ our universe is made. The checks are symbolic identities plus
 closure premise or validate arbitrary TeX claims.
 
 \heading{References and audit}
-Frozen R81 plan and inputs are recorded in `experiments/R81/PLAN.md`.
+{\raggedright Frozen R81 plan and inputs in \texttt{experiments/R81/PLAN.md}.
 Pinned STO \texttt{27f8d868} closure C1--C6; Objectivity
 \texttt{fa10bc3c} trace T4/T5; mass-confusion
 \texttt{81f9c6d0} C-0010/C-0002; R80 fixed versus changing boundary
 comparison. Evidence and full source context: R81
 \texttt{average.md}, \texttt{average\_rules.md}, and \texttt{sign.md}.
-Reproduce with \texttt{.venv/bin/python papers/P034/check.py}.
+R206/F04 corrects the stiff fraction and the flat denominator. Historical checks use \texttt{.venv/bin/python papers/P034/check.py}.\par}
 \finalpage
 \end{document}

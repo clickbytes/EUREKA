@@ -1,6 +1,6 @@
 \heading{F01 \quad Finite four-volume average}
-For finite nonzero $V_4(\Omega)=\int_\Omega dV_4$ and any exact
-partition $\Omega=\bigsqcup_i C_i$,
+For finite nonzero $V_4(\Omega)=\int_\Omega dV_4$ and integrable $T$, use a finite partition into cells of positive volume
+ $\Omega=\bigsqcup_i C_i$,
 \[
  \boxed{\langle T\rangle_4=\frac{\int_\Omega T\,dV_4}{V_4(\Omega)}
  =\frac{\sum_iV_it_i}{\sum_iV_i}},\qquad
@@ -22,7 +22,8 @@ $k=3H_0\sqrt{\Omega_\Lambda}/2$. This is a conditional history
 average, not a self-consistent positive-closure solution.
 
 \heading{F03 \quad Closed dust cycloid control}
-For $a=A(1-\cos\eta)$ and $t=A(\eta-\sin\eta)/c$ over a full cycle,
+With $\rho_{\max}$ the mass density at maximum expansion,
+use $a=A(1-\cos\eta)$ and $t=A(\eta-\sin\eta)/c$ over a full cycle, giving
 \[
  \boxed{\langle T\rangle=-\frac{64}{35}\rho_{\max}c^2,
  \qquad \Lambda_{\rm O5}=-\frac{12}{35A^2}.}
@@ -42,9 +43,10 @@ and for a varying $\rho(x)$ respectively,
  [\rho(x)-\langle\rho\rangle_4],\qquad
  \nabla^\mu\delta S_{\mu\nu}=-\partial_\nu\rho.}
 \]
-The first identity is exact for a constant shift. The second vanishes
-only for constant $\rho$ almost everywhere or zero deviation on the
-domain; separate conservation then requires compensating dynamics.
+At fixed geometry and domain the residual vanishes almost everywhere
+exactly for a constant shift up to null sets. The divergence formula
+assumes differentiability. Nonzero gradients require compensation
+for total conservation.
 
 \heading{F05 \quad Conditional closure sign}
 With $\kappa=8\pi G/c^4$, $[\kappa]=\mathrm{m/J}$,
@@ -56,5 +58,6 @@ four-volume, and the extra premise $\langle R\rangle_4=0$,
  \Lambda_{\rm O5}>0\iff\int_\Omega(3P-\epsilon)dV_4>0.}
 \]
 The product has units $\mathrm{m}^{-2}$. Under $\epsilon\ge0$ and
-$0\le w\le1/3$ everywhere, $\Lambda_{\rm O5}\le0$. These relations
-are conditional on finite nonzero four-volume and the global premise.
+$P=w\epsilon$ with $0\le w\le1/3$, $\Lambda_{\rm O5}\le0$.
+For dust and stiff matter, set $E_i=\int\epsilon_i\,dV_4$. Then
+$\Lambda_{\rm O5}>0\iff 2E_{\rm stiff}>E_{\rm dust}$.

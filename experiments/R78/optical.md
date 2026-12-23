@@ -12,13 +12,13 @@ Factor the metric into scalar and GR-form pieces. To first order in `|U|<<1`,
 
 `gij=(1−2fU)(1+2(1−f)U)δij=[1+2(1−2f)U]δij+O(U²)`.
 
-Thus the PPN-form coefficient is `γ=1−2f`; slow bodies still see the full Newtonian potential. Static null travel time uses optical index `n=sqrt(gij/−g00)=1+(1+γ)U=1+2(1−f)U+O(U²)`. For a point source and impact parameter `b_imp`, first-order deflection magnitude is
+Thus the PPN-form coefficient is `γ=1−2f`; slow bodies still see the full Newtonian potential. Static null travel time uses optical index `n=sqrt(gij/−g00)=1+(1+γ)U=1+2(1−f)U+O(U²)`. For a point source and impact parameter `b_imp`, first-order inward-signed deflection (a magnitude for f≤1) is
 
 `α=2(1+γ)GM/(b_imp c²)=4(1−f)GM/(b_imp c²)`.
 
 The sign is positive for bending toward the source under positive inward-attraction U. `f=0` gives GR `γ=1`, `α=4GM/(b_imp c²)`; `f=1` gives `γ=−1`, zero first-order deflection in this model. `U`, f, γ and α are dimensionless; `GM/(b_imp c²)` is dimensionless. Newtonian acceleration magnitude is `GM/r²` in the same model and has SI units m/s².
 
-With known `M` and `b_imp`, lensing gives `f=1−α b_imp c²/(4GM)`. For independent uncertainties and first-order propagation,
+With known `M` and `b_imp`, lensing gives `f=1−α b_imp c²/(4GM)`. For independent uncertainties, nonzero deflection and first-order propagation,
 
 `σ_f²=[(1−f)/α]²σ_α²+[(1−f)/b_imp]²σ_b²+[(1−f)/M]²σ_M²`.
 
@@ -38,7 +38,7 @@ A calibrated slow-acceleration observation measures the amplitude sum `A_d=A_m+A
 
 has matrix `[[1,1],[1,0]]`, determinant −1, so both amplitudes are identified with both calibrated observables: `A_m=A_l`, `A_s=A_d−A_l`. With only dynamics the null direction is `(1,−1)`; with only lensing A_s is free. If the known profile shape or distances are unavailable, each observable carries an unknown geometric factor and these two rows no longer identify both potentials without independent distance/source calibration.
 
-For the E8 specialization, `A_d=S` and `A_l=(1−f)S`, where S is the overall source-potential scale. With known geometric coefficients, the pair `(y_d,y_l)=(D S,L S(1−f))` has Jacobian with respect to `(S,f)` determinant `−DLS`, nonzero for positive nonzero calibrations. Inversion is `S=y_d/D`, `f=1−y_l D/(L y_d)`. Lensing alone determines only `S(1−f)`; dynamics alone determines S and leaves f undetermined. If the scale S or distance factors D,L are uncalibrated, infinitely many `(S,f,D,L)` give the same data. The apparent split cannot be extracted from one amplitude or from an unknown overall scale. A universal constant unit change multiplies mass/frequency scales together and cancels in these ratios; it is not the spatial potential split measured by the two rows.
+For the E8 specialization, `A_d=S` and `A_l=(1−f)S`, where S is the overall source-potential scale. With known geometric coefficients, the pair `(y_d,y_l)=(D S,L S(1−f))` has Jacobian with respect to `(S,f)` determinant `−DLS`, nonzero for positive nonzero calibrations. Inversion is `S=y_d/D`, `f=1−y_l D/(L y_d)`. Lensing alone determines only `S(1−f)`; dynamics alone determines S and leaves f undetermined. **[R206/F01 correction](../R206/F01.md).** The former statement grouping unknown S with unknown geometry was too broad. Initially unknown S is recovered from calibrated dynamics. For S,D,L>0, the share alone needs only D/L and the measured ratio. If the geometry ratio is unknown and both signals are positive, different shares are possible by varying L/D. Zero lensing then has a separate limiting case. With positive S and L, zero lensing fixes f=1 in this first-order model. A universal constant unit change multiplies mass/frequency scales together and cancels in these ratios; it is not the spatial potential split measured by the two rows.
 
 ## Verification
 

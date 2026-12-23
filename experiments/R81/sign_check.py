@@ -22,7 +22,7 @@ mp.mp.dps=50
 for ww,sign in ((mp.mpf('0'),-1),(mp.mpf(1)/3,0),(mp.mpf('1'),1)):
     tr=3*ww-1
     assert (tr>0)-(tr<0)==sign
-# Dust/stiff threshold exact at E_H/E_L=1.
+# Dust/stiff threshold exact at E_H/E_L=1/2 (combined share 1/3).
 for frac,sgn in ((mp.mpf('.49'),-1),(mp.mpf('.5'),0),(mp.mpf('.51'),1)):
     tr=-1+2*frac
     assert (tr>0)-(tr<0)==sgn

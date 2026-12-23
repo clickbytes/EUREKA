@@ -10,7 +10,7 @@ Let `u=sqrt(g_bar/g†)>0`. Then
 `y/g†=F(u)=u²/(1−e^(−u))`.
 The derivative is
 `F'(u)=u e^u[2(e^u−1)−u]/(e^u−1)²`.
-For `u>0`, `e^u−1>u`, so `2(e^u−1)−u>u>0`; therefore `F` is strictly increasing. Its endpoint limits are `F(0+)=0` and `F(∞)=∞`. Every `y>0` has exactly one positive inverse `u`, and hence the exact inverse is obtained by solving the monotone scalar equation and setting `g_bar=g†u²`. At `y=0`, define the continuous inverse `g_bar=0`; negative `y` is outside the positive-acceleration model. There is no elementary closed form for `u(y)`.
+For `u>0`, `e^u−1>u`, so `2(e^u−1)−u>u>0`; therefore `F` is strictly increasing. Its endpoint limits are `F(0+)=0` and `F(∞)=∞`. Every `y>0` has exactly one positive inverse `u`, and hence the exact inverse is obtained by solving the monotone scalar equation and setting `g_bar=g†u²`. At `y=0`, define the continuous inverse `g_bar=0`; negative `y` is outside the positive-acceleration model. The monotone equation suffices for inversion. [R206/F02](../R206/F02.md) withdraws the unsupported assertion at f852b4d that no elementary expression exists.
 
 The baryonic share is `g_bar/g_obs=1−e^(−u)` and the excess/dark share is `e^(−u)`. Equality occurs exactly at `u=ln2`, giving `g_bar=(ln2)²g†` and `g_obs=2g_bar`.
 
