@@ -1,9 +1,10 @@
 # EUREKA
 
-[Download v0.4.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.4.0) · [STO findings report](FINDINGS/sto-v0.4.0/findings.pdf) · [Release guide](FINDINGS/sto-v0.4.0/README.md)
+[Download v0.4.1](https://github.com/clickbytes/EUREKA/releases/tag/v0.4.1) · [STO findings report](FINDINGS/sto-v0.4.0/findings.pdf) · [Chapter 31 guide](FINDINGS/sto-v0.4.0/README.md)
 
 [STO formula atlas · Offline HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
+Open **Coverage** for the [subject inventory and five research directions](docs/STO-COVERAGE.md). The panel tracks registry links, derivation steps and scoped reviews.
 The atlas groups 31 chapters and 155 derivation steps into six subject areas. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K.
 
 [Next 30 minutes · R212](docs/STO-R212-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
