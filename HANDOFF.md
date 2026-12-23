@@ -713,3 +713,15 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 06 complete
+
+[R175 / E-132](experiments/R175/RUN-001.md), plan c1b566f, checked 01fc05e. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 130 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze the moving-probe graph. Action → momentum → acceleration → low-speed limit → disagreement witness.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R175/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```

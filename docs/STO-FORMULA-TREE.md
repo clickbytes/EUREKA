@@ -63,3 +63,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R173](../experiments/R173/RUN-001.md) replaces separate error bars with one raw reference. F01 residuals → (F02 interval intersection, F04 marginal failure) → F03 two-pattern test → F05 best comparison.
 
 [R174](../experiments/R174/RUN-001.md) replaces known magnitudes with independent intervals. F01 cross-pair → (F02 endpoint rule, F03 unequal pair) → F04 capped test → F05 open boundary. This closes the reciprocal example for the prescribed domains. Return to F and G for the physical clock premise.
+
+[R175](../experiments/R175/RUN-001.md) · Clock histories and differential fall. Next freeze the moving-probe graph. Action → momentum → acceleration → low-speed limit → disagreement witness.
