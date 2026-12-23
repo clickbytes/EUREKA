@@ -185,3 +185,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-142 · [R185](../experiments/R185/RUN-001.md). Heat capacity changes radial stiffness at fixed pressure. A finite photon bath gives a fold.
 - E-143 · [R186](../experiments/R186/RUN-001.md). Sharp photon energy interval for an aligned angular cap with recoil.
 - E-144 · [R187](../experiments/R187/RUN-001.md). Sharp oblique photon bounds from projection onto a truncated ball.
+- E-145 · [R188](../experiments/R188/RUN-001.md). Rest-energy deficit equals combined recoil kinetic energy in the initial common rest frame.

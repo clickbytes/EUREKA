@@ -1,7 +1,7 @@
 {
   "P098/F08": {
     "question": "Can two transfers at different speeds distinguish the phase anchor when raw impulse and timing share an error?",
-    "rationale": "Join R169 with the finite R168 budget using raw channels. Specify the photon support and its orientation (R186–187). Separate common errors from independently bounded errors as in R172. Test joint raw feasibility before marginal envelopes as in R173.",
+    "rationale": "Join R169 with the finite R168 budget using raw channels. Specify the photon support and orientation (R186–187) and include donor recoil (R188). Separate common errors from independently bounded errors as in R172. Test joint raw feasibility before marginal envelopes as in R173.",
     "lost": "A common normalized error need not be common in raw energy.",
     "recovered": "A beat plus a calibrated transfer fixes the anchor.",
     "failure": "The normalized record may require the speed being tested.",

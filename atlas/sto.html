@@ -61,7 +61,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a><a href="#R185-F01">16 · Thermal contact</a><a href="#R186-F01">17 · Photon transfer</a><a href="#R187-F01">18 · Tilted cap</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a><a href="#R185-F01">16 · Thermal contact</a><a href="#R186-F01">17 · Photon transfer</a><a href="#R187-F01">18 · Tilted cap</a><a href="#R188-F01">19 · Donor and receiver</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -204,6 +204,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R187-F03">03 · Projection</a>
 <a class="step" href="#R187-F04">04 · Inverse</a>
 <a class="step" href="#R187-F05">05 · Oblique example</a>
+</details>
+<details><summary>19 · Donor and receiver</summary>
+<a class="step" href="#R188-F01">01 · Two shells</a>
+<a class="step" href="#R188-F02">02 · Packet cost</a>
+<a class="step" href="#R188-F03">03 · Efficiency</a>
+<a class="step" href="#R188-F04">04 · Inverse</a>
+<a class="step" href="#R188-F05">05 · Recoil loss</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1059,6 +1066,54 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>When A = P and B = 0 the minimum uses the forward ray and the smallest final momentum times c is max(0,P + μW), recovering <a href="#R186-F03">chapter 17</a>. These kinematic bounds leave the donor and its available energy unspecified.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R187/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-144</a></p>
 </section>
+<section id="R188-F01">
+<b>Chapter 19 &nbsp; / &nbsp; R188 · F01 · Closed transfer</b>
+<h2>How much donor loss reaches the receiver?</h2>
+<p>Start both complete objects at rest in one laboratory. Let V and U be their initial rest energies in joules. The donor loses rest energy D with 0 &lt; D &lt; V. The receiver gains Q. A photon packet carries laboratory energy W &gt; 0 and momentum Wm/c between them. Put r = |m| and k = 1 − r². No external work or escaping radiation enters the balance.</p>
+<div class="eq">(V − D)² = (V − W)² − r²W²<br>(U + Q)² = (U + W)² − r²W²</div>
+<p>The final momenta are opposite. Positive timelike donor energy requires V − W &gt; rW. The receiver is automatically future timelike. Expand both equations with A = D(2V − D) and B = Q(2U + Q), each in J².</p>
+<div class="eq">A = 2VW − kW² &nbsp; · &nbsp; B = 2UW + kW²<br>A + B = 2(U + V)W</div>
+<p>The packet norm cancels. On common endpoint slices the complete pair still has energy U + V and zero momentum. Its invariant mass is unchanged even if the two individual rest energies no longer sum to U + V.</p>
+</section>
+<section id="R188-F02">
+<b>R188 · F02 &nbsp; / &nbsp; Donor inversion</b>
+<h2>What packet energy can the donor emit?</h2>
+<p>For fixed r, the donor polynomial 2VW − kW² increases from zero to V² on 0 ≤ W ≤ V/(1 + r). Its derivative is positive in the interior. Since 0 &lt; A &lt; V² there is exactly one physical solution. Rationalize the smaller root to avoid subtracting nearly equal energies.</p>
+<div class="eq">W(D,r) = A/[V + √((V − D)² + r²A)]<br>∂W/∂D = (V − D)/(V − kW) &gt; 0<br>∂W/∂r = −rW²/(V − kW)</div>
+<p>The other root for k &gt; 0 violates the donor energy condition. Balanced input gives W(D,0) = D. A single ray gives W(D,1) = D − D²/(2V).</p>
+<p>Use the <a href="#R187-F01">photon cap</a> n·a ≥ μ about unit axis a. The mean length satisfies r₀ = max(0,μ) ≤ r ≤ 1. Every such r occurs with equal energies along ra ± √(1 − r²)e for any unit e perpendicular to a. At r = 1 one ray suffices.</p>
+</section>
+<section id="R188-F03">
+<b>R188 · F03 &nbsp; / &nbsp; Efficiency and recoil</b>
+<h2>Where does the missing rest energy go?</h2>
+<p>At fixed D use B = 2(U + V)W − A. The positive receiver gain increases with W, so the single ray minimizes Q and the smallest allowed mean length maximizes it. Define</p>
+<div class="eq">Q(D,r) = B/[U + √(U² + B)]<br>Q(D,1) ≤ Q ≤ Q(D,r₀) &nbsp; · &nbsp; efficiency = Q/D</div>
+<p>The donor kinetic energy is D − W and the receiver kinetic energy is W − Q. Rationalize each using its momentum magnitude rW/c.</p>
+<div class="eq">D − Q = r²W²[1/(2V − W − D) + 1/(2U + W + Q)]</div>
+<p>Both denominators are positive energies. Thus 0 &lt; Q ≤ W ≤ D. Full efficiency requires r = 0, feasible exactly when μ ≤ 0. For every nonzero recoil both inequalities are strict.</p>
+</section>
+<section id="R188-F04">
+<b>R188 · F04 &nbsp; / &nbsp; Inverse interval</b>
+<h2>Which donor losses can supply a prescribed gain?</h2>
+<p>For Q &gt; 0 invert the receiver equation first. At a given r compute</p>
+<div class="eq">w(r) = B/[U + √(U² + kB)]<br>d(r) = V − √[(V − w(r))² − r²w(r)²]</div>
+<p>Use d(r) only when w(r) &lt; V/(1 + r). Substituting the excluded endpoint into the receiver equation gives the strict test B &lt; C(r), where</p>
+<div class="eq">C(r) = 2(U + V)V/(1 + r) − V²</div>
+<p>This ceiling decreases with r. For fixed Q, w(r) increases with r, so A = 2(U + V)w(r) − B and hence d(r) increase too. If B ≥ C(r₀), no admissible donor exists. Otherwise the sharp interval is</p>
+<div class="eq">B &lt; C(1) &nbsp; · &nbsp; d(r₀) ≤ D ≤ d(1)<br>B ≥ C(1) &nbsp; · &nbsp; d(r₀) ≤ D &lt; V</div>
+<p>In the second case r can approach the unique solution of C(r) = B from below. At contact the donor rest energy would vanish. The open upper endpoint therefore matters even at B = C(1). A cap with μ = 1 admits only the single-ray value when feasible. Q = 0 requires the excluded empty transfer.</p>
+<details open><summary>Test a proposed pair directly</summary>
+<p>For 0 &lt; D &lt; V and Q &gt; 0 recover W = (A + B)/[2(U + V)]. Require 0 &lt; W &lt; V and r₀² ≤ 1 − (B − 2UW)/W² ≤ 1. These conditions suffice because the reconstructed r gives both mass shells, the positive donor branch and a finite cap realization.</p></details>
+</section>
+<section id="R188-F05">
+<b>R188 · F05 &nbsp; / &nbsp; Small transfers</b>
+<h2>Why does the first recoil correction involve both bodies?</h2>
+<p>At fixed U,V,r take D small compared with both rest energies. The donor root gives W = D − r²D²/(2V) + O(D³/V²). Substituting in the kinetic deficit with M = min(U,V) in joules gives</p>
+<div class="eq">Q = D − (r²D²/2)(1/V + 1/U) + O(D³/M²)</div>
+<p>Take V = 5 J, U = 4 J and D = 1 J. A balanced pair gives W = Q = 1 J when allowed. A single ray gives W = 9/10 J and Q = (√(116/5) − 4) J. The donor alone retains 1/10 J of kinetic energy in the latter case.</p>
+<p>As in the <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/moving-calorimeter.md#L5-L21">STO calorimeter comparison</a>, boosting a fixed transfer preserves D and Q but changes the packet energy and directions. Reimposing the same numerical angular cut in another laboratory may select different events. These bounds specify momenta and leave photon routing open.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R188/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-145</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -1081,6 +1136,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R185">Chapter 16 · Thermal contact · R185</a> · <code>.venv/bin/python experiments/R185/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R186">Chapter 17 · Photon transfer · R186</a> · <code>.venv/bin/python experiments/R186/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R187">Chapter 18 · Tilted cap · R187</a> · <code>.venv/bin/python experiments/R187/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R188">Chapter 19 · Donor and receiver · R188</a> · <code>.venv/bin/python experiments/R188/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
