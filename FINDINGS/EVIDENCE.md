@@ -183,3 +183,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-140 · [R183](../experiments/R183/RUN-001.md). Exact shape penalty, compression threshold and smooth infimum for a radiation spheroid.
 - E-141 · [R184](../experiments/R184/RUN-001.md). Two-sided saturation fixes radial stiffness. Strict slack admits opposite signs.
 - E-142 · [R185](../experiments/R185/RUN-001.md). Heat capacity changes radial stiffness at fixed pressure. A finite photon bath gives a fold.
+- E-143 · [R186](../experiments/R186/RUN-001.md). Sharp photon energy interval for an aligned angular cap with recoil.

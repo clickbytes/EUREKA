@@ -153,7 +153,7 @@ for name, folder in scripts.items():
         print("PASS", name)
 if analytical:
     # These studies have proofs and tests but no separate paper registry.
-    for study in ("R142", "R143", "R144", "R145", "R152", "R153", "R154", "R155", "R156", "R157", "R158", "R159", "R163", "R168", "R169", "R170", "R171", "R172", "R173", "R174", "R175", "R176", "R177", "R178", "R179", "R180", "R181", "R182", "R183", "R184", "R185"):
+    for study in ("R142", "R143", "R144", "R145", "R152", "R153", "R154", "R155", "R156", "R157", "R158", "R159", "R163", "R168", "R169", "R170", "R171", "R172", "R173", "R174", "R175", "R176", "R177", "R178", "R179", "R180", "R181", "R182", "R183", "R184", "R185", "R186"):
         subprocess.run([sys.executable, ROOT/"experiments"/study/"check.py"], check=True, cwd=ROOT)
         print("PASS", study)
 path = ROOT / "atlas/README.md"
