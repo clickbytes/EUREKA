@@ -815,3 +815,15 @@ git diff main --check
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 14 complete
+
+[R183 / E-140](experiments/R183/RUN-001.md), plan b64a9d2, checked f19b5a2. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in 200 seconds from plan to handoff. No serial speedup claim. Browser navigation checked at 390 and 1280 px. Next freeze radial thermodynamics. Adiabatic work → equilibrium → stiffness → saturation → zero stiffness. First integrated run interrupted, unchanged replay passed.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R183/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```

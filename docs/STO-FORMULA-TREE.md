@@ -81,3 +81,5 @@ Only open a measurement protocol once two alternatives predict distinguishable o
 [R181](../experiments/R181/RUN-001.md) · Radiation wall energy and anisotropy. Next freeze the star-shaped saturation test. Surface moments → curvature defect → rigidity → cap obstruction.
 
 [R182](../experiments/R182/RUN-001.md) · Sphere rigidity under exact saturation. Next freeze spheroidal walls. Curvature → equilibrium → energy minimum → smoothness → shape penalty.
+
+[R183](../experiments/R183/RUN-001.md) · Spheroidal wall energy and compression. Next freeze radial thermodynamics. Adiabatic work → equilibrium → stiffness → saturation → zero stiffness. First integrated run interrupted, unchanged replay passed.
