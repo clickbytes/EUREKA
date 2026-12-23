@@ -1,0 +1,8 @@
+PASS declared ancestry and premise differences
+PASS dimensions, guarded equivalence, limits, numerical checks and witnesses
+PASS scoring, validation and generated board
+PASS five frozen advisory packets
+P001/D01 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 9
+P001/F03 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 13
+P022/F04 anchor found 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 proofs/D1-068.md 13
+P018/F03 anchor found 27f8d868ed16cc121bd908dd641cb5859611d6a4 docs/moving-calorimeter.md 11

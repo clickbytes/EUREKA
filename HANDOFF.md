@@ -1,6 +1,8 @@
 # Current checkpoint · 2026-12-23
 
-[Next 45 minutes · Findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Queued STO plan · R200](docs/STO-R200-45-MIN.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
+[Next 30 minutes · R212](docs/STO-R212-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
+
+[Session 21 · Two windows and their union](FINDINGS/session-21.md) · [P102](papers/P102/paper.pdf) · [R212 plan](experiments/R212/PLAN.md)
 
 [Session 20 · Findings review](FINDINGS/session-20.md) · [Review index](FINDINGS/REVIEW.md) · [R211 plan](experiments/R211/PLAN.md)
 
@@ -1120,3 +1122,35 @@ git diff 0803cdae HEAD --check
 The batch folders contain F01–F05 controls, independent review records and affected paper build command logs. The full pinned release replay is distributed as verification.txt and the [verification notes](FINDINGS/sto-v0.3.1/verification.md) describe the HTML and reports. The audit report is reproduced from its checked-in Python source. R210 has no registry edits. No source lab revision or worktree altered by this campaign.
 
 **Next graph.** R210 → [R211 frozen plan](experiments/R211/PLAN.md) → F01 dual certificate, F02 emission prefix → F03 regularity and F04 scan stability → F05 calibration → independent challenge. [45-minute schedule](docs/FINDINGS-AUDIT-NEXT.md). R200 remains queued as a separate atlas question. Next action — begin R211/F01 by reviewing P056 and R104's exact finite-dual assumptions before deriving the certificate.
+
+## 2026-12-23 · Session 21 · R200
+
+[Reader summary](FINDINGS/session-21.md) · [Chapter 31](atlas/sto.html#R200-F01) · [P102](papers/P102/README.md) · [Release guide](FINDINGS/sto-v0.4.0/README.md).
+
+**E-167 · R200/F01–F05 and P102/F01–F05.** Branch research/R200-union. Frozen plan 1f25e00b6dd7684a2951f1257099e9d35b2d6aa7; EUREKA baseline 5b0cd9712051de03a7d83067d850e2f39c451477, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. R200 was queued after R199, and executed after the intervening findings audit at the owner's instruction. Three workers independently reviewed the construction, sources and threshold. The source laws remain assumptions.
+
+Two nonempty disjoint windows and their union must obey a common positive mixture and positive gain-corrected action addition. Normalized ratio boxes intersect one calibration line. The order and common-point tests are finite affine constraints. With common error q=exp(2ε) and incompatible nominal order, the exact limiting threshold is a minimum over eight log-difference graph branches, each computed as a maximum over simple cycle products. Equality fits only if the fully coincident graph attains the global minimum. Compatible nominal order instead transfers P101's independent threshold. Examples include K=q²>3/2, K≥12/11, K≥4 and q³>12. The last condition is a new joint obstruction where independent mixtures and pure-ratio order can both pass. Equal known column gains yield a separate linear count-sum test.
+
+Reviewed execution 22f17e2. [Source audit](experiments/R200/sources.md), [construction](experiments/R200/construction.md), [F01/F05 proof](experiments/R200/F01-F05.md), [independent threshold derivation](experiments/R200/review.md), [threshold review](experiments/R200/threshold-review.md) and [joint implementation review](experiments/R200/joint-review.md). The first exact interval clipping code used structural root equality; independent review found a strictly excluded algebraic singleton could be accepted. Replaced the equality test with exact ordered comparison and added a regression. The first PDF render had a script/directory naming conflict after producing the exports, fixed before repeating the render. Eight P102 pages and three report pages inspected. Browser checked at 320, 390 and 1280 pixels, including 36 new preset cases, 155 search IDs and 156 navigation links. Labels increased after the first narrow rendering and all tests repeated. [Atlas checks](experiments/R200/atlas-check.md).
+
+Exact replay from root with configured analytical environment and the cached TeX resources:
+
+~~~sh
+git rev-parse HEAD
+git -C related/SPECIAL-THEORY-OF-OBJECTIVITY rev-parse HEAD
+.venv/bin/python -VV
+.venv/bin/python experiments/R200/check.py
+.venv/bin/python tools/check.py --analytical --write
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff 5b0cd97 HEAD --check
+(cd papers/P102 && tectonic --only-cached paper.tex && pdftocairo -f 8 -l 8 -singlefile -png -r 180 paper.pdf final-equations && pdftocairo -f 8 -l 8 -svg paper.pdf final-equations.svg)
+(cd FINDINGS/sto-v0.4.0 && python findings.py)
+~~~
+
+[Baseline](experiments/R200/execution-baseline.txt) · [Branch replay](experiments/R200/verification.txt) · [Registry replay](papers/P102/registry-replay.txt) · [Render log](papers/P102/render.txt). The full release-commit replay is distributed as verification.txt. No numerical simulation, data fit, new source scripts, experiments or novelty claim. Scientific acceptance belongs to the author.
+
+Throughput is five reviewed formula targets in one scheduled 30-minute slot, ten targets per scheduled hour including publication work. The graph threshold and cubic obstruction are within F04. No 10× benchmark claim.
+
+**Next graph.** P102/F01–F05 → [R212 plan 5a7cd98](experiments/R212/PLAN.md) → F01 action inclusion-exclusion and positivity → independent F02 exact and F03 interval test → F04 threshold or explicit obstruction → F05 gain/intersection comparison. [Next 30-minute schedule](docs/STO-R212-30-MIN.md). R211 remains a separate queued evidence audit. Next action — start R212/F01 by writing the three disjoint action pairs for two exclusive pieces and their shared intersection before applying the gains.

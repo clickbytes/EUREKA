@@ -1093,6 +1093,20 @@ graph TD
     P101_F02 --> P101_F05
     P101_A04 --> P101_F05
     P101_A05 --> P101_F05
+    P102_A01 --> P102_F01
+    P102_A02 --> P102_F01
+    P101_F01 --> P102_F01
+    P101_F05 --> P102_F01
+    P102_F01 --> P102_F02
+    P102_F02 --> P102_F03
+    P102_A03 --> P102_F03
+    P101_F02 --> P102_F03
+    P102_F03 --> P102_F04
+    P102_A04 --> P102_F04
+    P101_F04 --> P102_F04
+    P102_F01 --> P102_F05
+    P102_A03 --> P102_F05
+    P102_A05 --> P102_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2382,3 +2396,19 @@ graph TD
 | F03 | Shared calibration | CONDITIONAL | Dⱼ±(t)=(1−t)Aⱼ±+tBⱼ±. For some 0<t<1 require maxⱼ Cⱼ⁻/Dⱼ⁺ ≤ minⱼ Cⱼ⁺/Dⱼ⁻. Failure has a witness of at most three windows. | t=β/(α+β). Allow interior singletons. Reject contact restricted to t=0 or t=1. | R199 |
 | F04 | Common log half-width | CONDITIONAL | dⱼ=((1−t)Âⱼ+tB̂ⱼ)/Ĉⱼ. ε_inf=ln(min_[0,1] maxⱼ dⱼ/minⱼ dⱼ)/4. Attained iff an interior minimizer exists. Equivalently ε_inf=ln(max(U,W))/4 for strict pair maximum U and weak pair and chord maximum W on page 6. Equality iff W>U. | Observed positive counts carry hats. Rows (1,1),(1,2),(2,5) need ε>ln(5/4)/4. Rows (1,1,1),(1,2,3),(2,3,7/2) need ε≥ln(12/11)/4. | R199 |
 | F05 | Calibration alternatives | CONDITIONAL | For known weights and nominal sums Hⱼ=αÂⱼ+βB̂ⱼ, ε_min=maxⱼ &#124;ln(Hⱼ/Ĉⱼ)&#124;/2. With a free mixed gain per window, Ĉⱼ/Hⱼ fits at zero error. | Known weights retain F02. A free gain replaces the stable mixed coefficient. The union example drops independent realizability and requires positive averaging of the pure ratios. | R199 |
+
+## [P102](../papers/P102/paper.pdf) · revision 1
+
+- **A01** Three positive finite unwrapped count columns sample the same local proper-time events per column. Windows 1 and 2 have positive finite durations and disjoint events, and column 3 measures exactly their union up to endpoints.
+- **A02** Local rates are proportional to positive energies Lambda, v and Lambda+v. Species factors in Hz/J are stable and positive. One positive dimensionless readout gain acts on every species in each column after integration.
+- **A03** Nine true counts range in a Cartesian product of closed finite positive intervals. The latent count values are shared by all constraints.
+- **A04** Common log half-width epsilon>=0 in units of one cycle. Each true count is within factors exp(-epsilon), exp(epsilon) of its positive nominal count.
+- **A05** Alternative calibration with equal common gains, or independently known relative gains. Stable unknown species factors remain positive.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Shared actions across a partition | CONDITIONAL | Cⱼ=αAⱼ+βBⱼ; N₃=r₁N₁+r₂N₂, Nⱼ=(Aⱼ,Bⱼ,Cⱼ), α,β,r₁,r₂>0. | Gains act after integration. rᵢ=g₃/gᵢ. Positive action histories can be recovered over any two positive finite proper durations. | R200 |
+| F02 | Strict ratio order or coincidence | CONDITIONAL | x=B/A, y=C/A; yⱼ=α+βxⱼ, x₃=(1−λ)x₁+λx₂, 0<λ<1. | Distinct constituent ratios require positive intercept and slope with strict union interior. If x₁=x₂ all three (x,y) must coincide. Recover r₁=(1−λ)A₃/A₁,r₂=λA₃/A₂. | R200 |
+| F03 | Joint ratio polygon and ordered intersections | CONDITIONAL | l≤x≤u, m≤y≤n, sx≤y≤tx from pairwise count ratios. For fixed α,β require β<tⱼ; Lⱼ=max(lⱼ,(mⱼ−α)/β,α/(tⱼ−β)), Hⱼ=min(uⱼ,(nⱼ−α)/β,α/(sⱼ−β)). All Lⱼ≤Hⱼ; either common intersection or Lᵢ<H₃,L₃<Hⱼ,Lᵢ<Hⱼ. | Omit third upper term when sⱼ≤β. Both constituent orders. Positive finite ratio boxes enforce shared denominators. Recover actual counts by intersecting the three scale intervals. | R200 |
+| F04 | Finite calibration and log-graph threshold | CONDITIONAL | Unknown calibration reduces each lower/upper comparison to scalar or affine constraints. q=exp(2ε); for incompatible nominal order q*=min_G max(1,max_{cycles:k_C>0}(∏d_e)^(−1/k_C)), ε_inf=ln(q*)/2. Attained iff q_tie=q*. | Seven log nodes, arc weight ln d_e+k_e ln q. Both weak orders and four boundary branches (zero coefficient or adjacent tie). Full coincidence gives q_tie. If nominal B/A order compatible use P101 independent threshold, preserving nominal pure ratios. Exact examples K=q²>3/2, K≥12/11, K≥4, q³>12. | R200 |
+| F05 | Equal known column gains | CONDITIONAL | a=αA,b=βB,c=C; scaled count intervals, cⱼ=aⱼ+bⱼ, a₃=a₁+a₂,b₃=b₁+b₂ give a joint linear test. Known relative gains give weighted sums. | Positive species calibration remains unknown. Columns (1,1,2),(1,2,3) and union (8,12,20) fit at zero with free gains; equal gains require ε≥ln2. | R200 |

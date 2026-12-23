@@ -1,12 +1,14 @@
 # Research findings
 
-[Download v0.3.1](https://github.com/clickbytes/EUREKA/releases/tag/v0.3.1) · [STO findings report](sto-v0.3.1/findings.pdf) · [Release guide](sto-v0.3.1/README.md)
+[Download v0.4.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.4.0) · [STO findings report](sto-v0.4.0/findings.pdf) · [Release guide](sto-v0.4.0/README.md)
 
 [Findings review index](REVIEW.md)
 
+[Session 21 · Two windows and their union](session-21.md) · [P102](../papers/P102/paper.pdf) · [Next derivation](../experiments/R212/PLAN.md)
+
 [Session 20 · Findings review](session-20.md)
 
-[Session 19 · Can one calibration explain every window?](session-19.md) · [P101](../papers/P101/paper.pdf) · [Next derivation](../experiments/R200/PLAN.md)
+[Session 19 · Can one calibration explain every window?](session-19.md) · [P101](../papers/P101/paper.pdf)
 
 [Session 18 · How much history survives a clock count?](session-18.md) · [P100](../papers/P100/paper.pdf)
 
