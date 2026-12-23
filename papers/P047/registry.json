@@ -1,6 +1,6 @@
 {
   "paper": "P047",
-  "revision": 2,
+  "revision": 3,
   "state": "working-paper",
   "assumptions": {
     "A01": "Cold one-species reversible fluid at fixed composition and particle number; n>0",
@@ -18,8 +18,8 @@
         "A01",
         "P001/F01"
       ],
-      "expression": "P=n epsilon_prime-epsilon; epsilon/n=C+integral(P/n^2)dn",
-      "domain": "n>0, fixed composition, cold reversible fluid",
+      "expression": "P=n epsilon_prime-epsilon; epsilon/n=C_star+integral_(n_star)^n P(u)/u^2 du",
+      "domain": "positive n and n_star on one density interval, C_star=epsilon(n_star)/n_star, fixed composition, cold reversible fluid",
       "check": "R94"
     },
     {
@@ -31,8 +31,8 @@
         "A02",
         "F01"
       ],
-      "expression": "N mu_ch=constant; C=(lambda q2-q1)/(1-lambda)",
-      "domain": "lambda=N2/N1 != 1 and q1!=q2, positive mu_ch, calibrated density and lapse ratio; equal q with unequal lapse incompatible, equal lapse and equal q leaves C free",
+      "expression": "N mu_ch=constant; C_star=(lambda q2-q1)/(1-lambda)",
+      "domain": "lambda=N2/N1 != 1 and q1!=q2, positive mu_ch, calibrated density and lapse ratio; equal q with unequal lapse incompatible, equal lapse and equal q leaves C_star free",
       "check": "R94"
     },
     {
@@ -43,7 +43,7 @@
         "A03",
         "F01"
       ],
-      "expression": "C lower bound: DEC endpoint for Gamma<2; C>=0 at Gamma=2; causal endpoint for Gamma>2",
+      "expression": "C=C_star-K n_star^(Gamma-1)/(Gamma-1); C lower bound: DEC endpoint for Gamma<2; C>=0 at Gamma=2; causal endpoint for Gamma>2",
       "domain": "K>0, Gamma>1, n in [n_min,n_max] with n_min>0",
       "check": "R94"
     },
@@ -57,7 +57,7 @@
         "P027/F01"
       ],
       "expression": "epsilon=-P' r(r-2m)/(m+4 pi r^3 P)-P",
-      "domain": "r>2m, active coefficient nonzero; calibrated local m,r,P'",
+      "domain": "r>0, r>2m, active coefficient nonzero; calibrated local m,r,P,P'; P=P'=0 gives zero energy density, P=0 alone does not",
       "check": "R94"
     },
     {
@@ -70,7 +70,7 @@
         "P016/F01"
       ],
       "expression": "epsilon(n,x)=n[C(x)+integral(P(s,x)/s^2)ds]",
-      "domain": "n>0, differentiable composition domain; fixed-composition volume variation",
+      "domain": "n>0, differentiable composition domain; fixed-composition volume variation; residual chemical differences and one energy anchor suffice on a connected interval",
       "check": "R94"
     }
   ]

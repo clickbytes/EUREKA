@@ -4,14 +4,7 @@
 
 Assume \(H=Uf(z)\), \(z=pc/U\), with even \(C^2\) strictly convex
 \(f\), \(f(0)=1\), \(f'(0)=0\), and define matched-speed rate
-\(g(\beta)=f(z)-\beta z\) at \(\beta=f'(z)=v/c\). Differentiate along
-the inverse map \(z(\beta)\):
-\[
-g'(\beta)=f'(z)z'(\beta)-z-\beta z'(\beta)=-z,
-\qquad g''(\beta)=-1/f''(z)<0.
-\]
-The sign is fixed by the Legendre transform: \(g\) is strictly concave.
-For every z in the range of \(f'\), the inverse is
+\(g(\beta)=f(z)-\beta z\) at \(\beta=f'(z)=v/c\). **[R209/F01 correction](../R209/F01.md).** The earlier derivative argument assumed strict convexity guaranteed positive curvature. For $\beta_1<\beta_2$, minimization of $f(y)-\beta_i y$ gives $-z_2\le(g_2-g_1)/(\beta_2-\beta_1)\le-z_1$. Continuity gives $g'=-z$ and the strict increase of $z$ implies strict concavity. Only where $f''>0$ may one differentiate the inverse to write $g''=-1/f''$. For every $z$ with $f'(z)\in I$, the inverse is
 \[
 f(z)=\sup_{\beta\in I}\{\beta z+g(\beta)\},
 \]
@@ -45,13 +38,9 @@ gives the rigorous lower bound
  f(z)\geq \max_j\{\beta_j z+\ell_j\}.
 \]
 It is a finite collection of supporting lines; no interpolation is assumed.
-If the rate is known only on \(I_c\), this bounds the restricted dual
-\(f_c(z)=\sup_{\beta\in I_c}(\beta z+g(\beta))\), not necessarily the
-full \(f\) when its maximizer lies outside \(I_c\). In particular,
-\(|z|>\beta_{max}\) is outside the subgradient range of this restricted
-dual and cannot be called a full reconstruction.
+The same lower bound holds for the restricted supremum $f_c$ over $I_c$. The old test comparing $|z|$ directly to $\beta_{\max}$ is withdrawn. For this closed interval $f_c(z)=f(z)$ exactly when $|f'(z)|\le\beta_{\max}$. The root example has $z=1>0.8$ but $f'(1)=1/\sqrt2<0.8$.
 
-An upper bound needs extra information. If \(g\) is L-Lipschitz on \(I_c\),
+Even concavity with rest normalization implies $g\le1$, hence $f_c(z)\le1+\beta_{\max}|z|$. For a tighter estimate one can use further information. If \(g\) is L-Lipschitz on \(I_c\),
 then for each j and every \(\beta\in I_c\),
 \(g(\beta)\leq u_j+L|\beta-\beta_j|\). Therefore
 \[
@@ -80,7 +69,7 @@ rates alone.
 
 `inverse_check.py` checks the dual derivative signs, inverse maps, concavity,
 Newton normalization, sparse lower/upper sensor bounds on a compact domain,
-and the explicit two-model counterexample. It also checks infeasibility
-outside the compact subgradient range and 50-digit numerical dual recovery
+and the explicit two-model counterexample. It also checks strict loss
+when the true maximizing speed is outside the compact domain and 50-digit numerical dual recovery
 for root and logcosh controls. All upper bounds retain their stated
 Lipschitz assumption; there is no unsupported interpolation claim.

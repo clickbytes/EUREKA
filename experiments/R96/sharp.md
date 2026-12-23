@@ -65,8 +65,7 @@ The bound is attained for every \(s\in[0,1]\) by
 w(+1)=\frac{s}{1+s},\qquad w(-s)=\frac1{1+s},
 \]
 which has \(m=0\), \(\mathbb E\mu^2=s\), and \(h=s(1-s)/(1+s)\).
-Its mirror attains the negative endpoint. At s=0 the atoms coincide at
-zero; at s=1 the distribution is half at each endpoint. All intermediate
+Its mirror attains the negative endpoint. At s=0 the +1 atom has zero weight and only the origin remains; at s=1 the distribution is half at each endpoint. All intermediate
 values between the endpoints are attainable by mixing these two extremal
 distributions at fixed s, so the sharp conditional hull is
 \([-h_{max}(s),h_{max}(s)]\).

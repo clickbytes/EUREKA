@@ -1,0 +1,24 @@
++ git rev-parse HEAD
+969afc70f8b0441171748c04ca15a84728f3b7f8
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R209/F02.py
+PASS F02 reference shift, lapse signs, four sharp sound/DEC caps, TOV surface and two composition rays
++ .venv/bin/python -B experiments/R209/F03.py
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/R209/F03.py", line 37, in <module>
+    assert (temp*N).diff(r)==N and (chem*N).diff(r)==-N*a*temp
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
++ git rev-parse HEAD
+873979019bdf16d7a686c7d36e148236eae57973
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R209/F02.py
+PASS F02 reference shift, lapse signs, four sharp sound/DEC caps, TOV surface and two composition rays
++ .venv/bin/python -B experiments/R209/F03.py
+PASS F03 caloric shifts, positive models, smooth aliases, missing derivative, hydrostatic nonconverse and loop signs

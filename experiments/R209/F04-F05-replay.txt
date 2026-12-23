@@ -1,0 +1,16 @@
++ git rev-parse HEAD
+0a02fbfcc44f32fba8c8d2cde15ef1f60c637356
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R209/F05.py
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/R209/F05.py", line 10, in <module>
+    assert tensor[0,0] == (1-b*x)**2 and tensor[1,1] == (x-b)**2
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
++ .venv/bin/python -B experiments/R209/F04.py
+PASS F04 envelope, minimal masses, split branches, zero flux, odd collision and cubic certificate
++ .venv/bin/python -B experiments/R209/F05.py
+PASS F05 boost, roots, endpoint atoms, finite aliases, grid rank and corrected noisy width

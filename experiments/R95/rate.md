@@ -19,10 +19,7 @@ This recovers the SIRA R74 hydrostatic lapse integral. Conversely, if
 hydrostatics and Tolman hold, Gibbs–Duhem plus the Euler identity give
 \(n d\mu_{ch}=-n\mu_{ch}d\ln N\); for \(n>0\), Klein follows.
 If hydrostatics and Klein hold, then
-\(s dT=-Ts d\ln N\); Tolman follows only where \(s\ne0\). At zero
-temperature or zero entropy, hydrostatics plus Klein alone does not determine
-the temperature gradient. The positive-T, nonzero-entropy qualification is
-essential. If full equilibrium is established, two local temperature
+\(s dT=-Ts d\ln N\); Tolman follows only where \(s\ne0\). Where $s=0$, the algebraic implication loses its coefficient. On a zero-entropy interval it alone gives no gradient constraint. At an isolated zero, smooth continuation may still fix the gradient. Zero temperature by itself does not cause this loss if $s\ne0$. Positive temperature is needed for lapse recovery by a temperature ratio. See [R209/F03](../R209/F03.md). If full equilibrium is established, two local temperature
 readings give \(N_2/N_1=T_1/T_2\), but temperature is not inferred from
 pressure alone.
 

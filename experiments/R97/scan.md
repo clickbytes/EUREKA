@@ -26,7 +26,7 @@ K(\beta)=\frac{F_{rest}(\beta)}{E\gamma^2}
 At \(\beta=0\), \(K(0)=h=\int\mu|\mu|dw\), the N13/R96 force moment.
 For a beam parallel to the motion (\(\mu=1\)), its contribution is
 \((1-\beta)^2\); for an antiparallel beam it is \(-(1+\beta)^2\).
-As \(\beta\to1^-\), a positive-direction beam's contribution vanishes;
+As \(\beta\to1^-\), a parallel beam's contribution vanishes;
 the negative beam contribution tends to \(-4\). The reverse holds as
 \(\beta\to-1^+\). Transverse azimuth does not alter this axial formula;
 an axisymmetric 3D ensemble has uniform azimuth and corresponding transverse
@@ -49,8 +49,9 @@ K''(\beta^-)=2[1-2F(\beta^-)],\quad
 K''(\beta^+)=2[1-2F(\beta)],\quad
 K''(\beta^+)-K''(\beta^-)=-4w\{\beta\}.
 \]
-In distribution notation \(K'''=-4w\), a signed measure on the full
-closed interval. At the support endpoints the exterior one-sided values
+Extend the kernel formula mathematically to all real arguments. Then
+\(K'''=-4w\) as distributions on the real line, with support in
+\([-1,1]\). Restriction to the open interval alone drops endpoint atoms. At the support endpoints the exterior one-sided values
 are \(K''(-1^-)=2\) and \(K''(1^+)=-2\); the endpoint jumps therefore
 encode masses at \(-1\) and \(+1\), respectively. A scan only on the open
 interval recovers endpoint atoms only if these boundary limits are
