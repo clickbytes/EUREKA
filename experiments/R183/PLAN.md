@@ -1,0 +1,12 @@
+# R183 · What is the exact wall-energy penalty for a spheroid?
+
+2026-12-23 · coordinator · Atlas 14. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Visible design controls.
+Base 1033cac. A06/A09/A12. R181 membrane law, R182 equality result. STO E6/E6c in proofs/correspondence.py and docs/pressure-radiation-stress.md with the P097 material question as context only.
+A smooth closed spheroid of revolution with equatorial radius a and polar radius b, both positive metres. Positive constant pressure p, radiation energy U=3pV, prescribed stationary geometry in a flat rest frame. As R181 use a symmetric tangential tension tensor N, no bending, no support other than the membrane, no flux. Impose η≥max absolute principal tension, η in J/m². Require smooth fields in the main class, compare continuous energy density. Admit compression mathematically, then test tension-only constraint. No material dynamics.
+1. F01 derive the principal curvatures, area and volume with outward sign, pole and sphere limits. Show how symmetry averaging over rotations and reflections interacts with equilibrium, total energy and the local bound.
+2. F02 independently solve for every axisymmetric reflection-symmetric equilibrium tension, including integration constants and regularity. Derive when compression is unavoidable even without symmetry assumptions.
+3. F03 independently reduce the minimum energy integral to an elementary one-dimensional expression using the equilibrium equations. Identify every switch in the pointwise maximum, evaluate both moderate and extreme shape regimes with exact controls.
+4. F04 prove or obstruct attainability of the minimum over all smooth patterns including asymmetric stresses. Contrast continuous versus smooth η when the pointwise maximum crosses. Give admissible approximants and quantify excess.
+5. F05 check sphere, infinitely elongated and flattened limits as dimensionless ratios, thresholds and near-sphere one-sided behavior. Include b/a=2, 1, 1/√2, 1/√3 and 1/2. Test whether near-minimal energy selects shape within this restricted family. Next ask about fixed material laws.
+
+One analytical batch. F01 → (F02,F03 independently) → F04 → F05. Separate hand reviewer. Stop per target at proof, counterexample or scoped obstruction. Preserve failures and amendments. No simulation, fit, experimental or novelty claim. Exact symbolic tolerance zero. Replay .venv/bin/python experiments/R183/check.py, .venv/bin/python experiments/B02/check.py and .venv/bin/python tools/check.py --analytical --pins.
