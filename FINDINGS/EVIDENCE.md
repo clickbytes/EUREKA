@@ -192,3 +192,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-149 · [R192](../experiments/R192/RUN-001.md). A cubic count detects a signed third moment. Smooth dwell corrections realize the entire open interval.
 - E-150 · [R193](../experiments/R193/RUN-001.md). A shared gain leads to one intersection test. Withholding unit endpoints cuts the four-channel log threshold from ln(11/8)/2 to ln(11/8)/6.
 - E-151 · [R194](../experiments/R194/RUN-001.md). Every finite window design admits indistinguishable histories. A proper-time slope cap D limits the bin error to DΔ/2.
+- E-152 · [R195](../experiments/R195/RUN-001.md). With fixed particle energy and mass-sensitive clocks, two ratios bound the proper fraction sharply. A reciprocal response selects it.

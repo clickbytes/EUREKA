@@ -109,7 +109,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>25 chapters · 125 derivation steps · Conditional models and counterexamples</p>
+<p>26 chapters · 130 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#X"><small>01–05</small>Clocks &amp; ratios</a>
 <a href="#R175-F01"><small>06–10</small>Motion &amp; duration</a>
@@ -308,6 +308,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R194-F03">03 · Resolution</a>
 <a class="step" href="#R194-F04">04 · Dense record</a>
 <a class="step" href="#R194-F05">05 · Lost sign</a>
+</details>
+<details><summary>26 · Fixed-energy clocks</summary>
+<a class="step" href="#R195-F01">01 · Change of measure</a>
+<a class="step" href="#R195-F02">02 · Allowed moments</a>
+<a class="step" href="#R195-F03">03 · Two quadratics</a>
+<a class="step" href="#R195-F04">04 · Exact interval</a>
+<a class="step" href="#R195-F05">05 · Missing link</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1610,6 +1617,45 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p class="note">Recovering x as a function of proper time leaves its relation to a laboratory coordinate open. The next chapter supplies a particular relation through a fixed-energy assumption.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-151</a></p>
 </section>
+<section id="R195-F01">
+<b>Chapter 26 &nbsp; / &nbsp; R195 · F01 · Change of measure</b>
+<h2>Can ratios tell us how much proper time passed?</h2>
+<div class="path">Builds on <a href="#R178-F02">R178/F02</a><a href="#R179-F01">R179/F01</a><a href="#R191-F01">R191/F01</a><a href="#R194-F05">R194/F05</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R195/RUN-001.md">Evidence E-152</a></div>
+<p>Switch to a different experiment. Hold particle energy E = γmc² fixed in one lab. Set the mass standard m₀ = E/c² once. Let calibrated rates respond as 1, z and z² to the mass ratio z = m/m₀, with 0 &lt; a ≤ z ≤ b ≤ 1. No temperature response is assumed here.</p>
+<div class="eq">z = 1/γ = dτ/dt &nbsp; · &nbsp; r = τ<sub>f</sub>/T<br>H = ⟨1/z⟩<sub>τ</sub> = 1/r</div>
+<p>T is the lab duration. Only ratios X = n<sub>A</sub>/n<sub>B</sub> and Y = n<sub>C</sub>/n<sub>B</sub> of frequency-normalized counts are supplied. They fix two moments in proper time. The trace action I = ∫mc² dτ uses the point convention of chapter 9.</p>
+<div class="eq">μ = 1/X &nbsp; · &nbsp; V = Y/X − μ²<br>q = I/(ET) = rμ = ⟨z²⟩<sub>lab</sub></div>
+</section>
+<section id="R195-F02">
+<b>R195 · F02 · Allowed moments</b>
+<h2>Why can a boundary now be reached?</h2>
+<p>Permit jumps between externally prescribed constant segments. No displacement constraint is imposed. Average (z − a)(b − z) ≥ 0 in proper time.</p>
+<div class="eq">a ≤ μ ≤ b &nbsp; · &nbsp; 0 ≤ V ≤ (μ − a)(b − μ)</div>
+<p>V = 0 gives r = μ, including a singleton band. Otherwise put u = μ + V/(μ − a) and v = μ − V/(b − μ). Both pairs (a,u) and (v,b) realize the moments. For a pair (i,j), the lower level gets fraction (j − μ)/(j − i) of proper time. At maximal variance both pairs become (a,b).</p>
+</section>
+<section id="R195-F03">
+<b>R195 · F03 · Two quadratics</b>
+<h2>What are the exact limits on duration?</h2>
+<p>Build a quadratic Q by cancelling the constant term of its numerator. For p,w positive,</p>
+<div class="eq">Q(z) = [1 + (z − p)(z − w)²/(pw²)]/z</div>
+<p>The sign of Q − 1/z is the sign of z − p away from the double root. Use (p,w) = (a,u) for an upper bound and (b,v) for a lower one. Each quadratic average is fixed by the moments. Evaluate on the matching pair where equality holds, then invert.</p>
+<div class="eq">au/(a + u − μ) ≤ r ≤ vb/(v + b − μ)</div>
+<p>Mix the two proper-time allocations to interpolate H. Convert each proper fraction pᵢ into lab fraction pᵢ/(zᵢH). They sum to one, so every intermediate r is attainable.</p>
+</section>
+<section id="R195-F04">
+<b>R195 · F04 · Exact interval</b>
+<h2>What does a fourth clock add?</h2>
+<p>Take a = 1/4, b = 1, X = 8/5 and Y = 29/40. Then μ = 5/8 and V = 1/16. The limiting pairs are (1/4,19/24) and (11/24,1).</p>
+<div class="eq">19/40 ≤ r ≤ 11/20<br>19/64 ≤ q ≤ 11/32</div>
+<p>A fourth response 1/z gives n<sub>D</sub>/n<sub>A</sub> = H. Alternatively an independent q gives r = q/μ. Either can select one duration fraction or rule out the proposed model.</p>
+</section>
+<section id="R195-F05">
+<b>R195 · F05 · Missing link</b>
+<h2>What if the energy changes?</h2>
+<p>At fixed mass m₀ the same unit ratios arise at rest and at speed √3 c/2, but the duration fractions are 1 and 1/2. Their lab energies differ. Even at fixed energy, clocks responding only to an unrelated temperature could keep the same ratios at different masses.</p>
+<p class="note">The bound uses a particular clock response and a fixed lab energy. A closed physical system would also need a model for forces and exchanges.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R195">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-152</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -1641,6 +1687,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R192">Chapter 23 · Cubic response · R192</a> · <code>.venv/bin/python experiments/R192/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R193">Chapter 24 · Count uncertainty · R193</a> · <code>.venv/bin/python experiments/R193/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Chapter 25 · Order in time · R194</a> · <code>.venv/bin/python experiments/R194/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R195">Chapter 26 · Fixed-energy clocks · R195</a> · <code>.venv/bin/python experiments/R195/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];

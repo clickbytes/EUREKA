@@ -89,3 +89,4 @@ Each row links to the run record with assumptions, exact controls, source pins a
 | 23 · Cubic response | [R192](../experiments/R192/RUN-001.md) | 21, 22 | A cubic count detects a signed third moment. Smooth dwell corrections realize the entire open interval. |
 | 24 · Count uncertainty | [R193](../experiments/R193/RUN-001.md) | 03, 04, 23 | A shared gain leads to one intersection test. Withholding unit endpoints cuts the four-channel log threshold from ln(11/8)/2 to ln(11/8)/6. |
 | 25 · Order in time | [R194](../experiments/R194/RUN-001.md) | 21, 23, 24 | Every finite window design admits indistinguishable histories. A proper-time slope cap D limits the bin error to DΔ/2. |
+| 26 · Fixed-energy clocks | [R195](../experiments/R195/RUN-001.md) | 09, 10, 22, 25 | With fixed particle energy and mass-sensitive clocks, two ratios bound the proper fraction sharply. A reciprocal response selects it. |
