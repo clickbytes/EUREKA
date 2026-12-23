@@ -1,0 +1,368 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P102 / REV 1}
+\input{../style.tex}
+\definecolor{clay}{HTML}{984518}
+\definecolor{mist}{HTML}{E3EFE8}
+\newcommand{\guide}[1]{\par\medskip\begingroup\setlength{\fboxsep}{10pt}%
+\colorbox{mist}{\parbox{\dimexpr\linewidth-20pt\relax}{#1}}\endgroup\par}
+\newcommand{\eps}{\varepsilon}
+\begin{document}
+\banner{WORKING PAPER / R200}
+\titleline{Two windows and their union}
+
+Can a single positive calibration explain three clock records when the
+third covers precisely the first two disjoint windows? The shared
+exposure changes the condition derived for independent windows in
+P101. We give an exact finite test for positive count intervals. For
+equal log uncertainty the first possible contact is computable by
+cycles of a seven-node graph in the class with incompatible nominal
+order. The limit can exclude a fit even at the exact threshold.
+
+\heading{01 \quad The actions add \hfill F01}
+Let $\Lambda,v,\Lambda+v$ be three stipulated positive energy scales in J.
+Here $v$ denotes energy. Integrate over the proper-time events of window
+$j$, defining $L_j=\int_j\Lambda d\tau,\ V_j=\int_j v d\tau$ in J s.
+Stable positive factors $\rho_A,\rho_B,\rho_C$ in Hz/J multiply these
+actions and each column has one arbitrary common positive dimensionless
+gain $g_j$. The unwrapped counts in cycles are
+\[
+ A_j=\rho_A g_j L_j,\quad B_j=\rho_B g_j V_j,\quad
+ C_j=\rho_C g_j(L_j+V_j).
+\]
+Set $\alpha=\rho_C/\rho_A$, $\beta=\rho_C/\rho_B$ and
+$N_j=(A_j,B_j,C_j)^T$. Since the two constituent action pairs add,
+\[
+ \boxed{C_j=\alpha A_j+\beta B_j,\qquad
+ N_3=r_1N_1+r_2N_2,\quad r_i=g_3/g_i>0.}
+\]
+These conditions also suffice. Choose positive $\rho_C,g_3$. Recover the
+other factors by division, $g_i=g_3/r_i$ and then both actions from the
+pure counts. Pick two positive finite durations and constant positive
+energies on the corresponding disjoint windows. The third measurement
+uses their union. The gains act after integration. No separate
+constituent durations or absolute calibration are identified.
+\heading{02 \quad The exact order test \hfill F02}
+Write $x_j=B_j/A_j$, $y_j=C_j/A_j$, $z_j=y_j/x_j=C_j/B_j$.
+They are dimensionless. The common calibration and union require
+$y_j=\alpha+\beta x_j$ and
+\[
+ x_3=(1-\lambda)x_1+\lambda x_2,\qquad
+ \lambda=\frac{L_2}{L_1+L_2}\in(0,1).
+\]
+For $x_1\ne x_2$, solve $\beta=(y_2-y_1)/(x_2-x_1)$,
+$\alpha=y_1-\beta x_1$. Require positivity, collinearity of the third
+point, and its strict placement between the first two. Recover
+$\lambda=(x_3-x_1)/(x_2-x_1)$.
+If $x_1=x_2$, all three points must coincide. Any positive intercept and
+slope through that point and any interior $\lambda$ work. In either case
+$r_1=(1-\lambda)A_3/A_1$, $r_2=\lambda A_3/A_2$.
+
+\newpage
+\banner{RATIO GEOMETRY / R200}
+\titleline{One box and one calibration line}
+\heading{03 \quad Eliminate the latent count scale \hfill F03}
+Let every count have a closed positive finite interval with endpoints
+$A^\pm,B^\pm,C^\pm$. Define six positive ratio bounds for each column,
+\[
+\begin{array}{lll}
+ l=B^-/A^+, & m=C^-/A^+, & s=C^-/B^+,\\
+ u=B^+/A^-, & n=C^+/A^-, & t=C^+/B^-.
+\end{array}
+\]
+For $x=B/A$, $y=C/A$ the exact ratio image is the polygon
+\[
+ \boxed{l\le x\le u,\quad m\le y\le n,\quad sx\le y\le tx.}
+\]
+To prove sufficiency, intersect the three intervals
+\[
+ [A^-,A^+],\quad [B^-/x,B^+/x],\quad[C^-/y,C^+/y].
+\]
+Pairwise intersection is equivalent to common intersection for intervals.
+The six cross bounds are precisely those displayed above. Select $A$
+as the greatest lower endpoint, then $B=xA$ and $C=yA$. The six
+inequalities retain the coupling of ratios with shared denominators.
+
+Fix $\alpha,\beta>0$. Along $y=\alpha+\beta x$, the admissible $x$ values
+form a closed interval $[L_j^x,H_j^x]$. Require $\beta<t_j$, and set
+\[
+\begin{aligned}
+ L_j^x&=\max\left(l_j,\frac{m_j-\alpha}{\beta},
+                              \frac{\alpha}{t_j-\beta}\right),\\
+ H_j^x&=\min\left(u_j,\frac{n_j-\alpha}{\beta},
+                              \frac{\alpha}{s_j-\beta}\right).
+\end{aligned}
+\]
+Omit the last upper term if $s_j\le\beta$. Every interval must be nonempty.
+All three points can coincide iff $\max_j L_j^x\le\min_j H_j^x$.
+A strict order with constituents $i,j$ and union 3 works exactly when
+\[
+ L_i^x<H_3^x,\qquad L_3^x<H_j^x,\qquad L_i^x<H_j^x.
+\]
+Choose $x_i=L_i^x$, $x_j=H_j^x$. Clamp their midpoint to the third
+closed interval. All three cross inequalities ensure the resulting
+$x_3$ is strictly between them. The preceding count construction, then
+F02 and F01, give a physical history under the stated assumptions.
+
+\guide{\small\textbf{The missing implication.} Testing separate mixture
+feasibility and pure-ratio order can fail if the required ratios are
+realizable only by different latent counts. The interval above uses
+the same latent counts in both tests.}
+
+\newpage
+\banner{FINITE FEASIBILITY / R200}
+\titleline{Unknown stable factors}
+\heading{04 \quad Each comparison is linear \hfill F04}
+For any required $L_i^x\le H_j^x$, compare each lower term with
+ each upper term. Positive denominators permit cancellation. For example,
+\[
+ \frac{m_i-\alpha}{\beta}\le\frac{\alpha}{s_j-\beta}
+ \ \Longleftrightarrow\ \frac{\alpha}{m_i}+\frac{\beta}{s_j}\ge1
+ \quad (s_j>\beta).
+\]
+With $\alpha,\beta>0$ and $\beta<t_i$, the whole table is
+\begin{center}
+\renewcommand{\arraystretch}{1.65}
+\small
+\begin{tabular}{@{}lccc@{}}
+\hline
+lower / upper & $u_j$ & $(n_j-\alpha)/\beta$ & $\alpha/(s_j-\beta)$\\
+\hline
+$l_i$ & $l_i\le u_j$ & $\alpha+l_i\beta\le n_j$ & $\alpha+l_i\beta\ge l_i s_j$\\
+$(m_i-\alpha)/\beta$ & $\alpha+u_j\beta\ge m_i$ & $m_i\le n_j$ & $\alpha/m_i+\beta/s_j\ge1$\\
+$\alpha/(t_i-\beta)$ & $\alpha+u_j\beta\le u_jt_i$ & $\alpha/n_j+\beta/t_i\le1$ & $s_j\le t_i$\\
+\hline
+\end{tabular}
+\end{center}
+If an upper term is absent because $s_j\le\beta$, its column of
+comparisons is automatically satisfied, even strictly. The own-pair
+comparison $\alpha+u_i\beta\le u_it_i$ implies $\beta<t_i$.
+Use weak inequalities for $i=j$. For either strict order use all three
+cross pairs with every inequality strict. For common coincidence use
+all nine ordered pairs weakly. Thus there are three finite linear
+feasibility problems in the positive quadrant. Any solution reconstructs
+actual counts by F03, then an exposure and gains by F02.
+
+One way to decide the two-dimensional system is to put
+\[
+ h=1/(\alpha+\beta),\qquad w=\beta/(\alpha+\beta)\in(0,1).
+\]
+Each pair's three scalar inequalities are kept, and its remaining six
+conditions are lower or upper affine bounds on $h$ in $w$. Compare every
+lower with every upper. Make a comparison strict when either bound is
+strict. Intersect the resulting affine inequalities with $(0,1)$, retaining
+allowed singletons. Take any $h$ in its allowed interval and recover
+$\alpha=(1-w)/h$, $\beta=w/h$. The exact replay implements this construction.
+The separate independent review transfers each ratio bound into the same
+finite decision.
+
+\guide{\small\textbf{Open boundaries.} Contact of a closed ratio interval
+can still be allowed at the common-point branch. Contact only at one end
+of the union segment would force one positive constituent action to vanish.}
+
+\newpage
+\banner{THRESHOLD / R200}
+\titleline{Which nominal records need a new test?}
+\heading{05 \quad Compatible nominal order \hfill F04}
+Let nominal ratios be $X_j=\widehat B_j/\widehat A_j$,
+$Y_j=\widehat C_j/\widehat A_j$, $Z_j=\widehat C_j/\widehat B_j$.
+A common natural-log half-width $\eps\ge0$ has count factors from
+$1/\sqrt q$ to $\sqrt q$, with $q=e^{2\eps}$ and $K=q^2$.
+The normalized ratio bounds become $[X_j/q,qX_j]$ and likewise for $Y,Z$,
+with the coupling retained by F03.
+
+If nominal $X_3$ lies strictly between $X_1,X_2$, or all three nominal
+$X$ coincide, P101's independent-window positive fit suffices for the
+union. Indeed for any independent fit let
+$H_j=\alpha\widehat A_j+\beta\widehat B_j$ and
+$k_j=\sqrt{\widehat C_j/H_j}$. The strip condition
+$\widehat C_j/q\le H_j\le q\widehat C_j$ implies the true counts
+\[
+ (A_j,B_j,C_j)=(k_j\widehat A_j,k_j\widehat B_j,\widehat C_j/k_j)
+\]
+are inside the boxes. They preserve $x_j=X_j$ and satisfy the mixture.
+F02 gives the gains. The converse is immediate, so P101's threshold
+and equality rule apply without change in this nominal order class.
+
+\heading{06 \quad Boundary structure of the incompatible class}
+For any other nominal order consider the weak relaxation with
+$\alpha,\beta\ge0$ and $x_i\le x_3\le x_j$ (either order). Ratio
+bounds are compact at finite $q$. The line bounds $\alpha,\beta$ since
+$x>0$ and $y$ is bounded. A limiting fit exists at the least relaxed
+$q$ by compactness, with finite feasibility for sufficiently large $q$.
+At every larger $q'$ it can be perturbed into an allowed strict order:
+recover its actual counts, hold $A_j$ fixed, move $x$ slightly into
+strict order, $\alpha,\beta$ into the open positive quadrant, and set
+$B_j=A_j x_j$, $C_j=A_j(\alpha+\beta x_j)$. The expanded boxes contain
+all sufficiently small perturbations. Thus the relaxed minimum is the
+true infimum.
+
+For $q>1$, an attained strict solution at the infimum must have all
+three independent strips active. If at most two are active, move
+$\alpha+\beta X$ into their interiors by an affine perturbation. An
+active strip forces both pure counts to the same relative extreme by
+positivity, so $x_j=X_j$. Two active abscissae are therefore distinct.
+One can prescribe the inward perturbations at both. All other strips
+and the strict cross comparisons of page 3 remain valid by openness.
+Decrease $q$ slightly, contradicting minimality. With all three strips
+active, the actual order would equal the nominal order. At $q=1$ the
+nominal data are forced directly.
+
+For a nominally incompatible order the least relaxed fit therefore has
+$\alpha=0$, $\beta=0$ or equality of the union ratio with a constituent.
+An actual contact can only be the common-point branch.
+
+\newpage
+\banner{DIRECT THRESHOLD / R200}
+\titleline{Eight small graphs decide the limit}
+\heading{07 \quad Logarithmic difference constraints \hfill F04}
+For the nominally incompatible class put $U_j=\ln y_j$ and
+$V_j=\ln z_j$, so $\ln x_j=U_j-V_j$. Along either orientation
+$U$ is weakly increasing and $V$ is weakly decreasing for every
+nonnegative line $y=\alpha+\beta x$.
+For each order consider four boundary branches:
+\begin{itemize}
+\item $\alpha=0$: all $V_j$ equal. \quad $\beta=0$: all $U_j$ equal.
+\item First constituent tied to the union: both $U,V$ coincide there.
+\item Last constituent tied to the union: both $U,V$ coincide there.
+\end{itemize}
+Conversely these weak orders and ties imply a nonnegative line in each
+branch. Constant $V$ gives proportional $y/x$, constant $U$ constant $y$.
+With an adjacent tie there are at most two distinct points. For distinct
+$x$, the order in $y$ gives nonnegative slope and the reverse order in
+$z$ gives nonnegative intercept. A tie in $x$ together with the two weak
+orders forces coincidence in $y,z$. The fully coincident case admits a
+positive line.
+
+Use seven nodes, reference $O=0$ and $U_j,V_j$ for three columns.
+An arc from $a$ to $b$ represents $b-a\le\ln d+k\ln q$ with $k=0$ or 1.
+Each count box contributes paired arcs with $k=1$ for
+\[
+ U_j-O\in[\ln Y_j-\ln q,\ln Y_j+\ln q],\qquad
+ V_j-O\in[\ln Z_j-\ln q,\ln Z_j+\ln q],
+\]
+\[
+ U_j-V_j\in[\ln X_j-\ln q,\ln X_j+\ln q].
+\]
+The two order comparisons and any equality add arcs with $d=1,k=0$.
+Keep parallel arcs. Sum each simple cycle $C$: feasibility requires its
+weight nonnegative. This is sufficient too. Add a zero-cost super-source
+to every node and take shortest path distances; no negative simple cycle
+means no negative closed walk. Translate the node values to $O=0$.
+
+\[
+ \boxed{q_G=\max\left(1,\ \max_{C:\,k_C>0}
+             \Big[\prod_{e\in C}d_e\Big]^{-1/k_C}\right),
+ \qquad k_C=\sum_{e\in C}k_e.}
+\]
+Cycles with $k_C=0$ give no constraint. The finite maximum gives each
+weak branch threshold. Take $q_*=\min_G q_G$ across both orders and four
+boundaries. The analogous fully tied graph gives $q_{\rm tie}$. Then
+\[
+ \boxed{\eps_{\inf}=\tfrac12\ln q_*,\qquad
+        \text{equality fits iff }q_{\rm tie}=q_* .}
+\]
+For positive rational observations all cycle candidates are positive
+rational powers; their ordering is exact by raising to positive integer
+powers. The independent graph replay uses precisely this operation.
+
+\newpage
+\banner{EXACT CONTROLS / R200}
+\titleline{Three contacts and a stronger obstruction}
+\heading{08 \quad Constructed count columns \hfill F04}
+Each ordered triple below denotes $(A,B,C)$ in one column, with the union
+last. The log width is common to all nine observations.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}llc@{}}
+\hline
+Constituents & Union & Compatible widths\\
+\hline
+$(1,1,2),(1,2,3)$ & $(1,3,4)$ & $\eps>\ln(3/2)/4$\\
+$(1,1,2),(1,3,7/2)$ & $(1,2,3)$ & $\eps\ge\ln(12/11)/4$\\
+$(1,1,2),(1,1,2)$ & $(1,4,5)$ & $\eps\ge\ln 4/4$\\
+$(1,1,3),(1,2,1)$ & $(1,8,1)$ & $\eps>\ln12/6$\\
+\hline
+\end{tabular}
+\end{center}
+\textbf{Single-end contact.} In the first row $x_3\ge3/q$ and
+$x_2\le2q$. For $q\le\sqrt{3/2}$ strict order and common coincidence
+are impossible. For every larger q let $q'=\min(q,2)$ and set
+$\alpha=\beta=1$. Keep the first column nominal, and take
+$A_2=1/\sqrt{q'}, B_2=2\sqrt{q'}, A_3=\sqrt{q'}, B_3=3/\sqrt{q'}$,
+with $C_j=A_j+B_j$. All lie in the count boxes, and
+$1<3/q'<2q'$. The lower limit excludes equality.
+
+\textbf{Interior and common-point contact.} In the second row nominal
+order is strict, so P101's $K=12/11$ fits using $\alpha=5q/4$ and
+$\beta=3q/4$ with the ratio-preserving rescaling on page 4.
+In the third row $4/q\le q$ is necessary. At $q=2$ keep
+$\alpha=\beta=1$, choose both constituent columns equal to
+$(1/\sqrt2,\sqrt2,3/\sqrt2)$ and the union $(\sqrt2,2\sqrt2,3\sqrt2)$.
+Every normalized point is $(2,3)$, permitting two positive exposures.
+
+\textbf{Joint obstruction.} In the last row, for $q<\sqrt8$ the union
+ratio exceeds $x_1$, forcing the weak order $1,3,2$. Then
+$3/q\le y_1\le y_3=x_3z_3\le(2q)(q/8)$, so $q^3\ge12$.
+This is the graph cycle with three box arcs of product $1/12$.
+At $q=\sqrt[3]{12}$ take $x=(1,2q,2q)$ and all $y=3/q$. This fits
+all ratio boxes weakly through a zero slope. Common coincidence is
+impossible since $q^2<8$. At $q=9/4$, pure ratio order alone can fit,
+and independent mixtures fit $\alpha=3/2,\beta=1/16$, yet the joint
+condition fails. The threshold is strictly higher than both those tests.
+
+\guide{\small Count boxes and columns above are mathematical controls.
+They require no estimates of actual clock frequencies or measured errors.}
+
+\newpage
+\banner{CALIBRATION COMPARISON / R200}
+\titleline{What if the three readout gains agree?}
+\heading{09 \quad Equal known gains \hfill F05}
+Equal common gains imply $N_3=N_1+N_2$. With positive unknown
+$\alpha,\beta$, define $a_j=\alpha A_j$, $b_j=\beta B_j$ and $c_j=C_j$.
+Exactly equivalent linear constraints are
+\[
+ \alpha A_j^-\le a_j\le\alpha A_j^+,\qquad
+ \beta B_j^-\le b_j\le\beta B_j^+,\qquad C_j^-\le c_j\le C_j^+,
+\]
+\[
+ \boxed{c_j=a_j+b_j,\qquad a_3=a_1+a_2,\quad b_3=b_1+b_2.}
+\]
+Recover $A_j=a_j/\alpha$, $B_j=b_j/\beta$, and the original $C_j=c_j$.
+The two pure sums imply the mixed sum and F01 gives the history.
+If relative gains are known but unequal, replace the two sums by the
+corresponding positive known linear combinations. The independent
+count intervals remain the constraints on the same latent readings.
+
+Take constituent observations $(1,1,2),(1,2,3)$ and union $(8,12,20)$.
+Arbitrary gains $(1,1,4)$ fit at zero using $\alpha=\beta=1$.
+With equal gains and nominal constituent sum $S$ in any of the rows,
+its largest corrected value is $e^\eps S$ while the smallest union
+reading is $4e^{-\eps} S$. Thus $e^{2\eps}\ge4$. Doubling the two
+constituent readings and halving the union attains equality. Hence
+$\eps\ge\ln2$ is the exact equal-gain threshold.
+
+Even separate sum feasibility of all three rows can miss a conflict.
+Take count intervals
+\[
+ A=(1,1,2),\quad B=(1,[2,3],3),\quad C=(2,4,[5,6]).
+\]
+Arbitrary gains fit with $B_2=3,C_3=5,\alpha=\beta=1$ and
+$(r_1,r_2)=(3/2,1/2)$. Row sums under equal gains would force $B_2=2$
+and $C_3=6$. The constituent mixtures require $\alpha+\beta=2$ and
+$\alpha+2\beta=4$, yielding the forbidden $\alpha=0$. Joint feasibility
+is essential even for this small table.
+
+\heading{Scope, sources and verification}
+{\small EUREKA P101/F01--F05, especially the R199 union obstruction.
+STO \texttt{27f8d86}, \texttt{proofs/scale.py} S1--S4, supplies the
+positive two-scale comparison. The three count responses and stable
+calibrations are extra hypotheses. R200 plan \texttt{1f25e00} and
+baseline \texttt{5b0cd97} record the inputs, independent constructions,
+threshold graph and exact controls. R200's check script exercises five
+targets, including equality, forbidden endpoints and zero-width cases.
+The proofs establish the general implications. No measurement, fit,
+simulation, experimental validation or novelty assessment. Overlapping
+windows with partially shared events require their own action constraints.}
+\finalpage
+\end{document}

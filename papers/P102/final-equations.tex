@@ -1,0 +1,46 @@
+\titleline{One calibration for a disjoint partition}
+Three positive unwrapped counts per window, stable positive species
+factors, shared positive column gains, product count intervals, two
+nonempty disjoint subwindows and their exact union. Energies in J,
+actions in J s. Ratios and calibration weights are dimensionless.
+\heading{F01--02 \quad Union of actions and order}
+\[
+ \boxed{C_j=\alpha A_j+\beta B_j,\quad
+ N_3=r_1N_1+r_2N_2,\quad \alpha,\beta,r_1,r_2>0.}
+\]
+For $x=B/A, y=C/A$, require $y_j=\alpha+\beta x_j$ and
+$x_3=(1-\lambda)x_1+\lambda x_2$, $0<\lambda<1$.
+A strict interior or full coincidence is allowed.
+\heading{F03 \quad Projected count boxes}
+\[
+ l=B^-/A^+,\ u=B^+/A^-,\ m=C^-/A^+,\ n=C^+/A^-,
+ \quad s=C^-/B^+,\ t=C^+/B^-.
+\]
+\[
+ \boxed{l\le x\le u,\quad m\le y\le n,\quad sx\le y\le tx.}
+\]
+Fix positive $\alpha,\beta$ with $\beta<t_j$. Define
+\[
+ L_j^x=\max\left(l_j,\frac{m_j-\alpha}{\beta},\frac{\alpha}{t_j-\beta}\right),
+ \quad H_j^x=\min\left(u_j,\frac{n_j-\alpha}{\beta},\frac{\alpha}{s_j-\beta}\right).
+\]
+Omit the last upper term if $\beta\ge s_j$. Require all own intervals
+nonempty. A common point requires $\max L^x\le\min H^x$. Otherwise for
+either order $i,3,j$, require $L_i^x<H_3^x$, $L_3^x<H_j^x$ and $L_i^x<H_j^x$.
+\heading{F04 \quad Finite unknown-calibration decision}
+Cross-comparisons reduce to the affine table on page 3. For common log
+half-width $\eps$, set $q=e^{2\eps}$. If nominal $B/A$ strictly brackets
+the union or all three coincide, use the P101 threshold. Otherwise use
+both weak ratio orders and the four boundary branches $\alpha=0$,
+$\beta=0$ or either adjacent ratio tie. On seven log nodes each arc has
+weight $\ln d_e+k_e\ln q$, $k_e=0$ or 1. See the arc definitions on page 5.
+\[
+ \boxed{q_G=\max\left(1,\max_{C:k_C>0}(\prod_{e\in C}d_e)^{-1/k_C}\right),
+ \quad q_*=\min_G q_G,\quad \eps_{\inf}=\tfrac12\ln q_* .}
+\]
+Here $k_C=\sum_{e\in C}k_e$. Equality fits iff the fully tied graph has
+threshold $q_*$. Above $q_*$ a positive strict order is possible.
+\heading{F05 \quad Equal readout gains}
+With $a_j=\alpha A_j,b_j=\beta B_j,c_j=C_j$, impose the scaled interval
+bounds, $c_j=a_j+b_j$, $a_3=a_1+a_2$ and $b_3=b_1+b_2$. This is a joint
+linear system with positive $\alpha,\beta$.

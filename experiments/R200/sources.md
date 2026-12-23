@@ -1,0 +1,23 @@
+# R200 · What is sampled and what is calibrated?
+
+[Plan](PLAN.md) 1f25e00b6dd7684a2951f1257099e9d35b2d6aa7, design base cd8639d47c7dd32b188165a24deee30ca88a8bdd. The execution checkout was 5b0cd9712051de03a7d83067d850e2f39c451477 when this comparison began. The [ranked queue](../../docs/NEXT-FIVE.md) is a separate schedule. The controls below concern the triple in the plan only.
+
+## Source and added premises
+
+* STO at 27f8d868ed16cc121bd908dd641cb5859611d6a4 states [S1–S4](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md?plain=1#L67-L70). Its [linear mass and proportional-rate assumptions](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/scale.py#L3-L23) motivate the two-scale comparison. S4 factors instantaneous minors. Chapter 31 additionally specifies three transition responses, shared local sampling, stable calibration, the window partition and an error set. S3 dynamics are unused.
+* In SI write the mass comparison as $m_i c^2=a_i\Lambda+b_i v$ in joules. Here $\Lambda$ and $v$ denote positive energy scales, with $v$ unrelated to a velocity. As in [R197](../R197/sources.md), impose rate coefficients proportional to the rows $(1,0),(0,1),(1,1)$, with positive effective factors $\rho_i$ in Hz/J. The zero entries are specified pure-channel composition coefficients. They do not permit zero response factors or a vanishing mixture weight. A transition gap can have its own dependence on the scales, as [R170](../R170/RUN-001.md) discusses.
+* [STO E3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L25-L27) distinguishes angular phase and full cycles. For a gap $\Delta$ in joules the ordinary frequency is $\Delta/h$ in Hz. The angular rate $\Delta/\hbar$ is in rad/s. Neither convention forces the effective factors here to equal $1/h$. Calibration can also affect them.
+
+## Count units and common events
+
+Use common proper time $\tau$ in seconds along one local history. Within each window every species samples exactly the same events. Integrating a rate in Hz gives a real number of cycles, including fractions. Equivalently, divide the unwrapped phase increment in radians by $2\pi$. A completed-cycle count, edge counter or wrapped phase requires a different observation law. See [R190/F02](../R190/RUN-001.md#r190f02--from-local-cycles-to-two-observables). There is no remote reception or independent conversion of the three time axes.
+
+The integrals $L_j=\int_j\Lambda\,d\tau$ and $V_j=\int_j v\,d\tau$ are in J s. The product $(\mathrm{Hz/J})(\mathrm{J\,s})$ counts cycles. Durations are already included. The constituent windows are disjoint up to proper-time null sets and the third covers precisely their union, so both actions add. An endpoint has no extra phase jump. This permits piecewise constant positive energy profiles on the two windows. No smooth interpolation, universal energy bound or independent constraint on the absolute actions has been supplied.
+
+Following [R198](../R198/sources.md), a log datum is an interval for $\ln(X/(1\ \mathrm{cycle}))$. Finite closed bounds give strictly positive finite count endpoints on exponentiation. The nine intervals are a Cartesian product of allowed readings. This describes the errors, without a probability model. The same true cell must serve every constraint. The separately read union is not computed from noisy constituent counts.
+
+## What carries over from P101?
+
+[P101 rev 2](../../papers/P101/README.md) and [R199/F01–F02](../R199/RUN-001.md#f01--remove-the-actions-before-taking-ratios) give a positive mixture and independent-window interval tests. Their necessity survives. Their sufficiency used freedom to choose every window's actions separately. [R199/F05](../R199/RUN-001.md#f05--hold-the-calibration-fixed-or-permit-it-to-drift) supplies the direct counterexample. R200 imposes simultaneous feasibility with the union.
+
+Each column has one positive dimensionless readout gain $g_j$ applied **after** integration. The mixture removes it. Reconstructing the partition requires the ratios $g_3/g_1$ and $g_3/g_2$, or equivalently suitable positive action weights. A physical modulation varying within a window can change the relative weight of events and cannot in general be pulled outside the integrals. A free additional gain on the mixed species alone would change the model. Equal column gains are also distinct from equal species factors. See [F01 and F05](F01-F05.md) for constructions and exclusions.

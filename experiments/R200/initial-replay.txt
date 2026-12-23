@@ -1,0 +1,7 @@
+PASS F01 planned failure and fit, positive actions, independent durations and nonunit calibration
+PASS F05 equal gains versus free gains, exact log(2) contact, simultaneous row obstruction, proportional columns
+PASS F02 positive line, strict union, reversed order, proportional tie, signs and nine-count replay
+PASS F03 closed projections, shared-scale obstruction and rescue, nonunit calibration and endpoints
+PASS F04 positive R199 branches, eight log-graph limits, strict and tied contacts
+PASS F04 cube-root obstruction, reversed order, exchanged channels, column scaling
+PASS R200 joint linear reconstruction, exact strict/tie/cubic contacts and algebraic root regression

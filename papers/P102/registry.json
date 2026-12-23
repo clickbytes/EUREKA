@@ -1,0 +1,44 @@
+{
+  "paper": "P102",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Three positive finite unwrapped count columns sample the same local proper-time events per column. Windows 1 and 2 have positive finite durations and disjoint events, and column 3 measures exactly their union up to endpoints.",
+    "A02": "Local rates are proportional to positive energies Lambda, v and Lambda+v. Species factors in Hz/J are stable and positive. One positive dimensionless readout gain acts on every species in each column after integration.",
+    "A03": "Nine true counts range in a Cartesian product of closed finite positive intervals. The latent count values are shared by all constraints.",
+    "A04": "Common log half-width epsilon>=0 in units of one cycle. Each true count is within factors exp(-epsilon), exp(epsilon) of its positive nominal count.",
+    "A05": "Alternative calibration with equal common gains, or independently known relative gains. Stable unknown species factors remain positive."
+  },
+  "equations": [
+    {
+      "id": "F01", "model": "Shared actions across a partition", "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "P101/F01", "P101/F05"],
+      "expression": "Cⱼ=αAⱼ+βBⱼ; N₃=r₁N₁+r₂N₂, Nⱼ=(Aⱼ,Bⱼ,Cⱼ), α,β,r₁,r₂>0.",
+      "domain": "Gains act after integration. rᵢ=g₃/gᵢ. Positive action histories can be recovered over any two positive finite proper durations.", "check": "R200"
+    },
+    {
+      "id": "F02", "model": "Strict ratio order or coincidence", "status": "CONDITIONAL",
+      "parents": ["F01"],
+      "expression": "x=B/A, y=C/A; yⱼ=α+βxⱼ, x₃=(1−λ)x₁+λx₂, 0<λ<1.",
+      "domain": "Distinct constituent ratios require positive intercept and slope with strict union interior. If x₁=x₂ all three (x,y) must coincide. Recover r₁=(1−λ)A₃/A₁,r₂=λA₃/A₂.", "check": "R200"
+    },
+    {
+      "id": "F03", "model": "Joint ratio polygon and ordered intersections", "status": "CONDITIONAL",
+      "parents": ["F02", "A03", "P101/F02"],
+      "expression": "l≤x≤u, m≤y≤n, sx≤y≤tx from pairwise count ratios. For fixed α,β require β<tⱼ; Lⱼ=max(lⱼ,(mⱼ−α)/β,α/(tⱼ−β)), Hⱼ=min(uⱼ,(nⱼ−α)/β,α/(sⱼ−β)). All Lⱼ≤Hⱼ; either common intersection or Lᵢ<H₃,L₃<Hⱼ,Lᵢ<Hⱼ.",
+      "domain": "Omit third upper term when sⱼ≤β. Both constituent orders. Positive finite ratio boxes enforce shared denominators. Recover actual counts by intersecting the three scale intervals.", "check": "R200"
+    },
+    {
+      "id": "F04", "model": "Finite calibration and log-graph threshold", "status": "CONDITIONAL",
+      "parents": ["F03", "A04", "P101/F04"],
+      "expression": "Unknown calibration reduces each lower/upper comparison to scalar or affine constraints. q=exp(2ε); for incompatible nominal order q*=min_G max(1,max_{cycles:k_C>0}(∏d_e)^(−1/k_C)), ε_inf=ln(q*)/2. Attained iff q_tie=q*.",
+      "domain": "Seven log nodes, arc weight ln d_e+k_e ln q. Both weak orders and four boundary branches (zero coefficient or adjacent tie). Full coincidence gives q_tie. If nominal B/A order compatible use P101 independent threshold, preserving nominal pure ratios. Exact examples K=q²>3/2, K≥12/11, K≥4, q³>12.", "check": "R200"
+    },
+    {
+      "id": "F05", "model": "Equal known column gains", "status": "CONDITIONAL",
+      "parents": ["F01", "A03", "A05"],
+      "expression": "a=αA,b=βB,c=C; scaled count intervals, cⱼ=aⱼ+bⱼ, a₃=a₁+a₂,b₃=b₁+b₂ give a joint linear test. Known relative gains give weighted sums.",
+      "domain": "Positive species calibration remains unknown. Columns (1,1,2),(1,2,3) and union (8,12,20) fit at zero with free gains; equal gains require ε≥ln2.", "check": "R200"
+    }
+  ]
+}
