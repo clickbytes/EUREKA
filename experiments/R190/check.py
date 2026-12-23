@@ -14,16 +14,16 @@ def require(condition):
         raise AssertionError("failed exact comparison")
 
 
-# F01. x = theta/theta_ref, a,b,c are calibrated reference frequencies.
-x, x0, x1, scale, a, b, c, T = sp.symbols("x x0 x1 scale a b c T", positive=True)
+# F01. x = theta/theta_ref, nuA, nuB and nuC denote reference frequencies.
+x, x0, x1, scale, nuA, nuB, nuC, T = sp.symbols("x x0 x1 scale nuA nuB nuC T", positive=True)
 i, j, k = sp.symbols("i j k", real=True)
-A, B, C = a*x**i, b*x**j, c*x**k
+A, B, C = nuA*x**i, nuB*x**j, nuC*x**k
 rate = A/B
 equal(rate.subs(x, x1)/rate.subs(x, x0), (x1/x0)**(i-j))
 equal(x*rate.diff(x)/rate, i-j)
-equal(rate.subs(i, j), a/b)
+equal(rate.subs(i, j), nuA/nuB)
 equal((A/B)/(C/B), A/C)
-equal((a*scale**i)*(x/scale)**i, A)  # change reference temperature
+equal((nuA*scale**i)*(x/scale)**i, A)  # change reference temperature
 alpha, E0, h = sp.symbols("alpha E0 h", positive=True)  # 0 < alpha <= 1
 qA, qB = sp.symbols("qA qB", positive=True)
 energy = E0*x**(8*alpha/(2*alpha-3))  # R189 balanced endpoints only
@@ -45,19 +45,27 @@ equal(profile.subs(s, 1), 1)
 equal(T*mean(A)/(T*mean(B)), rate)  # uniform temperature
 equal(2*sp.pi*T*mean(A), 2*sp.pi*T*A)
 pulse = profile.subs(d, 1)
-NA, NB, NC = T*a*mean(pulse**2), T*b*mean(pulse), T*c*mean(pulse**3)
-equal(NA, T*a*41/30)
-equal(NB, T*b*7/6)
-equal(NC, T*c*45/28)
-R = (b/a)*NA/NB
-Z = (b/c)*NC/NB
-equal(R, sp.Rational(41, 35))
-equal(R, mean(pulse*(pulse/mean(pulse))))  # positive B weighting
-equal(R-mean(pulse), sp.Rational(1, 210))
+NA, NB, NC = T*nuA*mean(pulse**2), T*nuB*mean(pulse), T*nuC*mean(pulse**3)
+equal(NA, T*nuA*41/30)
+equal(NB, T*nuB*7/6)
+equal(NC, T*nuC*45/28)
+X = (nuB/nuA)*NA/NB
+Y = (nuB/nuC)*NC/NB
+equal(X, sp.Rational(41, 35))
+equal(X, mean(pulse*(pulse/mean(pulse))))  # positive B weighting
+equal(X-mean(pulse), sp.Rational(1, 210))
 # Unit reference rates, T=1 second. Both counters complete one cycle.
-equal(sp.floor(NA.subs({a: 1, T: 1})), 1)
-equal(sp.floor(NB.subs({b: 1, T: 1})), 1)
-equal(sp.Mod(2*sp.pi*sp.Rational(41, 30), 2*sp.pi), 2*sp.pi*sp.Rational(11, 30))
+cycles_A = NA.subs({nuA: 1, T: 1})
+cycles_B = NB.subs({nuB: 1, T: 1})
+equal(sp.floor(cycles_A), 1)
+equal(sp.floor(cycles_B), 1)
+# Positive-going crossings on (0,T] at an initial phase of 3/4 cycle.
+start = sp.Rational(3, 4)
+equal(sp.floor(start+cycles_A)-sp.floor(start), 2)
+equal(sp.floor(start+cycles_B)-sp.floor(start), 1)
+equal(sp.Mod(2*sp.pi*cycles_A, 2*sp.pi), 2*sp.pi*sp.Rational(11, 30))
+equal(sp.Mod(2*sp.pi*sp.Rational(5, 4), 2*sp.pi), sp.pi/2)
+equal(sp.floor(cycles_B/2), 0)  # half the duration with the same profile in s
 
 # F03. Matching ramp integrals cancel when only the plateau times change.
 t, gamma, F, low, high = sp.symbols("t gamma F low high", positive=True)
@@ -66,44 +74,45 @@ equal(count.subs(t, 3*T/8)-count.subs(t, T/8), T*(low-high)/4)
 equal(count.subs(low, high).diff(t), 0)
 # Constant path gamma >= 1. Lab limits and the integration measure both change.
 lab = sp.symbols("lab", real=True)
-equal(sp.integrate(a*pulse.subs(s, lab/(gamma*T))**2/gamma,
+equal(sp.integrate(nuA*pulse.subs(s, lab/(gamma*T))**2/gamma,
                    (lab, 0, gamma*T)), NA)
 
 # For x=1+s, gamma=1+x varies. Treating proper rates as lab rates
 # weights the k_A=1, k_B=0 ratio by gamma instead of cancelling it.
 ramp = 1+s
 lab_weight = 1+ramp
+equal(mean(lab_weight), sp.Rational(5, 2))
 equal(mean(ramp), sp.Rational(3, 2))
 equal(mean(ramp*lab_weight)/mean(lab_weight), sp.Rational(23, 15))
 equal(mean((ramp/lab_weight)*lab_weight), mean(ramp))
 
 # F04. Hold each of the three smooth ramp shapes fixed, each of duration eps.
-eps, ra, rb, L, H, l, u = sp.symbols("eps ra rb L H l u", positive=True)
-# L,H are B rates at the two band edges; l,u are local A/B ratios.
-nA = eps*ra+t*L*l+(T-3*eps-t)*H*u
+eps, ra, rb, L, H, rl, ru = sp.symbols("eps ra rb L H rl ru", positive=True)
+# L,H are B rates at the two band edges; rl,ru are local A/B ratios.
+nA = eps*ra+t*L*rl+(T-3*eps-t)*H*ru
 nB = eps*rb+t*L+(T-3*eps-t)*H
 ratio = nA/nB
-equal(ratio.diff(t), (L*(l-ratio)-H*(u-ratio))/nB)
-equal(sp.limit(ratio.subs(t, T-3*eps), eps, 0, dir="+"), l)
-equal(sp.limit(ratio.subs(t, 0), eps, 0, dir="+"), u)
-equal(ratio.subs({u: l, ra: l*rb}), l)  # singleton band or equal exponents
+equal(ratio.diff(t), (L*(rl-ratio)-H*(ru-ratio))/nB)
+equal(sp.limit(ratio.subs(t, T-3*eps), eps, 0, dir="+"), rl)
+equal(sp.limit(ratio.subs(t, 0), eps, 0, dir="+"), ru)
+equal(ratio.subs({ru: rl, ra: rl*rb}), rl)  # singleton band or equal exponents
 # Monotone profiles with the same endpoints still have different timings.
 equal(mean(1+s), sp.Rational(3, 2))
 equal(mean(1+s**2), sp.Rational(4, 3))
 
 # F05. For (i,j,k)=(2,1,3) the Jensen gap is a B-weighted variance.
-equal(Z, sp.Rational(135, 98))
-equal(Z-R**2, mean(pulse*(pulse-R)**2)/mean(pulse))
-equal(Z-R**2, sp.Rational(13, 2450))
-Y = sp.symbols("Y", positive=True)
-equal((Y**k).diff(Y, 2), k*(k-1)*Y**(k-2))
+equal(Y, sp.Rational(135, 98))
+equal(Y-X**2, mean(pulse*(pulse-X)**2)/mean(pulse))
+equal(Y-X**2, sp.Rational(13, 2450))
+y = sp.symbols("y", positive=True)
+equal((y**k).diff(y, 2), k*(k-1)*y**(k-2))
 equal((x**(i-j))**((k-j)/(i-j)), x**(k-j))  # i != j
 equal(mean(x**3)/mean(x)-(mean(x**2)/mean(x))**2, 0)  # uniform
-# With only two exponents the pulse ratios coincide with those of x=R.
+# With only two exponents the pulse ratios coincide with those of x=X.
 for exponents in [(2, 1, 1), (2, 1, 2), (1, 1, 2), (2, 2, 2)]:
     first, ref, third = exponents
     for degree in (first, third):
-        equal(mean(pulse**degree)/mean(pulse**ref), R**(degree-ref))
+        equal(mean(pulse**degree)/mean(pulse**ref), X**(degree-ref))
 # An affine law can hide a nonconstant history even with known endpoints.
 # |s(1-s)(2s-1)| <= 1/4, so all three normalized rates stay positive.
 swing = 1+s*(1-s)*(2*s-1)
