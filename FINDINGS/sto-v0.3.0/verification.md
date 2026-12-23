@@ -7,3 +7,5 @@
 - All eight pages of P101 and three pages of the short report were rendered and inspected. An unsupported subscript in the first report draft was replaced by numeric indices for clocks A, B and C. The report now checks font coverage as it builds.
 
 The checks establish reproducibility for selected identities and examples. They do not prove all manuscript text, establish novelty or determine scientific acceptance.
+
+The [revision 2 rebuild](../../papers/P101/rebuild.txt) used archived sources from c137df1. The text and all eleven rendered pages matched at 120 dpi, and the short guide was byte-identical. The direct bound in [P101](../../papers/P101/paper.pdf) was added under [a supplementary plan](../../experiments/R199/PLAN-F03.md). Both threshold methods and the reconstruction were checked on the same exact examples.

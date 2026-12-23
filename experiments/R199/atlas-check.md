@@ -7,4 +7,6 @@ The [offline chapter](../../atlas/sto.html#R199-F04) compares the two controls i
 3. At 390 and 1280 CSS pixels all 150 steps and Sources opened in order. All six part links opened, with 5, 5, 6, 3, 6, 5 chapters respectively. Search returned each step once and each study R170 through R199 returned five steps. At 320, 390 and 1280 pixels no article section overflowed horizontally. Offline file navigation produced no external requests or script errors.
 4. The first navigation test queried the open chapter before the hash-change handler ran. Inspection showed the expected open state. Waiting for the nested link resolved the race. The narrowest display initially split the third row of the table. Keeping each row together fixed it.
 
-The [first full run](interrupted.txt) ended with process status 143 after the gitlinks line. The [complete repeat](verification.txt) on the same research commit returned zero. These checks cover the implemented controls and navigation. They do not validate observations.
+The [first full run](interrupted.txt) ended with process status 143 after the gitlinks line. The [complete repeat](first-verification.txt) on the same research commit returned zero. These checks cover the implemented controls and navigation. They do not validate observations.
+
+After the direct formula was added, all checks above passed again. The expanded comparison at R199/F04 showed no formula overflow at 320, 390 or 1280 pixels. [Revision 2 replay](verification.txt).

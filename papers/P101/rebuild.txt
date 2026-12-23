@@ -1,0 +1,16 @@
+Rebuild from archived sources
+c137df135499d570286aa10ad1c56a51754b3cbc
+Wed Dec 23 16:20:13 UTC 2026
+Tectonic 0.17.0
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (76.5625 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+PASS: paper text and all page rasters agree at 120 dpi
+PASS: findings text and all page rasters agree at 120 dpi
+R199 F01–F05: count boxes, strict and attained thresholds, triple and union PASS
+R199 F03: direct pair and triple budgets, ties and attainment PASS
+R199 F03: tied bounds, reverse chord and symmetric count reconstruction PASS
+Wed Dec 23 16:20:20 UTC 2026
