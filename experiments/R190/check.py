@@ -96,9 +96,42 @@ equal(ratio.diff(t), (L*(rl-ratio)-H*(ru-ratio))/nB)
 equal(sp.limit(ratio.subs(t, T-3*eps), eps, 0, dir="+"), rl)
 equal(sp.limit(ratio.subs(t, 0), eps, 0, dir="+"), ru)
 equal(ratio.subs({ru: rl, ra: rl*rb}), rl)  # singleton band or equal exponents
-# Monotone profiles with the same endpoints still have different timings.
-equal(mean(1+s), sp.Rational(3, 2))
-equal(mean(1+s**2), sp.Rational(4, 3))
+# Constructive inverse. J is the signed time integral on the ramps.
+# Lower/upper signed residuals are -low_gap, +high_gap for either sign of a.
+low_gap, high_gap, m, bound = sp.symbols("low_gap high_gap m bound", positive=True)
+J = sp.Symbol("J", real=True)
+S = T-3*eps
+lower_wait = (S*high_gap+J)/(low_gap+high_gap)
+equal(J-lower_wait*low_gap+(S-lower_wait)*high_gap, 0)
+equal(S-lower_wait, (S*low_gap-J)/(low_gap+high_gap))
+# m is the smaller edge gap. If eps is smaller, 3 eps bound < S m.
+equal((S*m-3*eps*bound).subs(eps, T*m/(3*(bound+m))), 0)
+
+# Negative exponent challenge. x_i = x_f = 1, band [1,2], a = -1.
+# Three symmetric step averages are 1, 3/2, 3/2 for the respective ramps.
+ramp_time = T/12
+wait_low = lower_wait.subs({eps: ramp_time, J: -ramp_time/3,
+                            low_gap: sp.S.One/3, high_gap: sp.S.One/3})
+wait_high = T-3*ramp_time-wait_low
+equal(wait_low, T/3)
+equal(wait_high, 5*T/12)
+equal(T/(4*ramp_time + wait_low + 2*wait_high), sp.Rational(2, 3))
+
+# Strictly monotone profiles with the same endpoints can give different X.
+for path, uniform, weighted in [(1+s, sp.Rational(3, 2), sp.Rational(14, 9)),
+                                (1+s**2, sp.Rational(4, 3), sp.Rational(7, 5))]:
+    equal(mean(path), uniform)
+    equal(mean(path**2)/mean(path), weighted)
+    equal(mean(path)/mean(path**2), 1/weighted)  # reversed reference, a < 0
+
+# Smooth timing map for unknown monotone paths. q > 0 and 0 < s < 1.
+q = sp.symbols("q", positive=True)
+timing = s/(s+q*(1-s))
+equal(timing.subs(s, 0), 0)
+equal(timing.subs(s, 1), 1)
+equal(timing.diff(s), q/(s+q*(1-s))**2)
+equal(sp.limit(timing, q, 0, dir="+"), 1)
+equal(sp.limit(timing, q, sp.oo), 0)
 
 # F05. For (i,j,k)=(2,1,3) the Jensen gap is a B-weighted variance.
 equal(Y, sp.Rational(135, 98))

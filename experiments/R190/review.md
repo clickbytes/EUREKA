@@ -19,3 +19,9 @@ The independent phase audit and hand reviewer recovered the B-weighted mean. The
 ## F03 · Smooth profiles
 
 The algebra worker derived the [smooth pair](smooth.md) independently of the count-ratio derivation. The hand reviewer confirmed both signs of the derivative, zero-amplitude joins and arbitrary endpoints. For the laboratory example the source audit checked Δt = 5T/2 on a path with γ = 2+s. A varying lapse must remain inside the integral. The incorrect 23/15 uses lab time with a proper rate. The corrected value is 3/2.
+
+The source audit also checked the paper's first three sections. F01 compares A02 and A03 as alternatives. Both appear as inputs to the comparison. The registry now says this explicitly and F02 and F03 use only A01, A02 and A04. Each calibrated ratio has its own instantaneous limit.
+
+## F04 · Sharp range
+
+The coordinator used a continuity argument and the algebra worker independently solved for the lower wait. The reviewer verified the inverse, ε bound, both derivative signs, units, endpoint restrictions and the smooth monotone family. An early monotone paragraph omitted a ≠ 0 on the open interval claim. The text now excludes a = 0 there. That branch gives the singleton {1} even for distinct endpoints. The reviewer's negative-exponent witness hits 2/3 with waits T/3 and 5T/12. Its exact replay is in check.py.
