@@ -55,7 +55,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -149,6 +149,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R180-F03">03 · Centroid</a>
 <a class="step" href="#R180-F04">04 · Time window</a>
 <a class="step" href="#R180-F05">05 · Cavity</a>
+</details>
+<details><summary>12 · Wall energy</summary>
+<a class="step" href="#R181-F01">01 · Tensor balance</a>
+<a class="step" href="#R181-F02">02 · Energy bound</a>
+<a class="step" href="#R181-F03">03 · Excess</a>
+<a class="step" href="#R181-F04">04 · Saturation</a>
+<a class="step" href="#R181-F05">05 · Small caps</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -668,6 +675,52 @@ The extra comparison must supply a separation larger than the admissible variati
 <div class="note"><b>Include the wall</b><br>For a thin spherical membrane, hemisphere balance gives 2πRσ = πR²p. Each tangential direction contributes surface stress −σ in N/m. Together they integrate to −2σA = −3pV, cancelling the radiation stress. The stationary isolated whole has L = E<sub>radiation</sub> + E<sub>wall</sub>. The external traction on the radiation is now internal. Force balance alone supplies no wall energy law.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R180/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-137</a></p>
 </section>
+<section id="R181-F01">
+<b>Chapter 12 &nbsp; / &nbsp; R181 · F01 · Membrane balance</b>
+<h2>How much energy must a radiation wall carry?</h2>
+<p>Keep the <a href="#R180-F05">stationary cavity</a> in a flat rest frame. Let V be the enclosed volume and S its smooth connected closed surface with outward normal ν. Radiation has uniform pressure p ≥ 0 in Pa and energy density 3p in J/m³. The only support is a thin membrane with symmetric tangential tension tensor N, extended by zero in the normal direction. Positive tension contributes negative spatial stress.</p>
+<div class="eq">Π = p I χ<sub>V</sub> − N δ<sub>S</sub></div>
+<p>Here I is the spatial identity, χ marks the interior and the surface delta integrates against area. With no bending or external reactions, static balance tested against any smooth displacement u gives</p>
+<div class="eq">∫<sub>S</sub> N : ∇u dA = p ∫<sub>V</sub> div u dV = p ∫<sub>S</sub> u·ν dA</div>
+<p>Take u = B r near the body with arbitrary constant matrix B. Matching all coefficients gives the tensor identity. Taking its trace gives the sum of principal tensions n₁ and n₂ in N/m integrated over the wall.</p>
+<div class="eq">∫<sub>S</sub> N dA = pV I<br>∫<sub>S</sub> (n₁ + n₂) dA = 3pV = E<sub>rad</sub></div>
+</section>
+<section id="R181-F02">
+<b>R181 · F02 &nbsp; / &nbsp; Sharp energy bound</b>
+<h2>What lower bound follows from the tensions?</h2>
+<p>Assume no rest energy flux. Impose a local energy inequality on the surface energy density η. Its units J/m² equal N/m. Write M = max(|n₁|, |n₂|).</p>
+<div class="eq">η ≥ M ≥ (n₁ + n₂)/2<br>E<sub>wall</sub> = ∫<sub>S</sub> η dA ≥ E<sub>rad</sub>/2<br>E<sub>total</sub> ≥ 3E<sub>rad</sub>/2</div>
+<p>The last two lines follow by F01. A continuous nonnegative deficit with zero integral vanishes everywhere. Equality therefore requires and suffices for n₁ = n₂ = η ≥ 0 at every point of an equilibrium. The sphere in F04 attains it. At p = 0 the minimum is zero and requires zero tensions and energy density.</p>
+<p>Remove the inequality and keep the spherical tension σ = pR/2 at p &gt; 0. Assigning η = σ/2 leaves force balance intact but gives E<sub>wall</sub> = E<sub>rad</sub>/4. Static balance alone cannot supply the bound.</p>
+</section>
+<section id="R181-F03">
+<b>R181 · F03 &nbsp; / &nbsp; Exact excess</b>
+<h2>Where does the extra energy go?</h2>
+<p>Define s = n₁ + n₂, δ = |n₁ − n₂| and local slack ℓ = η − M. Since 2M = |s| + δ, subtracting half the integrated tension gives</p>
+<div class="eq">D = E<sub>wall</sub> − E<sub>rad</sub>/2<br>= ∫<sub>S</sub> [ℓ + δ/2 + max(−s,0)] dA</div>
+<p>Every term is nonnegative. With both tensions nonnegative the last term vanishes. For mixed signs (u,−v) with u,v &gt; 0, the contribution beyond slack is (u + v)/2 + max(v − u,0). Equal compression (−u,−u) has zero anisotropy yet contributes 2u beyond slack. These are local algebra checks. A globally admissible stress must also satisfy equilibrium.</p>
+</section>
+<section id="R181-F04">
+<b>R181 · F04 &nbsp; / &nbsp; Equality geometry</b>
+<h2>What does a minimizing wall look like locally?</h2>
+<p>At equality N = ηP with P the tangent projector. For tangential test fields the pressure term vanishes. Integrating η div<sub>S</sub> u by parts on the closed surface gives ∇<sub>S</sub>η = 0. Connectedness makes η constant. For u = φν the tangential divergence is φ div<sub>S</sub>ν. Arbitrary φ then gives</p>
+<div class="eq">η div<sub>S</sub>ν = p</div>
+<p>For p &gt; 0 this forces a positive constant sum of outward principal curvatures. A sphere of radius R has sum 2/R, so η = σ = pR/2 satisfies both tests. Its wall energy is 4πR²σ = 3pV/2. No global shape classification is needed.</p>
+<p>The radiation contributes zero negative trace. The membrane contributes ∫(η + s) dA = E<sub>total</sub>, consistent with <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L303-L310">STO E6</a>. Across preparations ΔE<sub>total</sub> = 3ΔE<sub>rad</sub>/2 + ΔD. The lower bound on each state does not fix the change in excess.</p>
+</section>
+<section id="R181-F05">
+<b>R181 · F05 &nbsp; / &nbsp; Concentrated slack</b>
+<h2>Does a small excess control every patch?</h2>
+<p>Keep the spherical tension σ &gt; 0 fixed. Let θ be polar angle and u = (1 + cos θ)/2. For positive integers j assign smooth densities on the same sphere of area A.</p>
+<div class="eq">η<sub>j</sub> = σ(1 + √j u<sup>j</sup>)<br>D<sub>j</sub> = Aσ√j/(j + 1)</div>
+<p>The area average of u<sup>j</sup> is ∫₀¹ u<sup>j</sup> du = 1/(j + 1). Excess tends to zero while polar slack grows without bound. Force balance is unchanged. This challenges uniform control of slack only. The tensions remain isotropic throughout.</p>
+<div class="note"><b>Area control</b><br>For any threshold ε &gt; 0 in J/m², F03 gives area(ℓ ≥ ε) ≤ D/ε and area(δ ≥ ε) ≤ 2D/ε by integrating on each indicated set. These are area estimates. No material stability or equation of state has been assumed.</div>
+<details open><summary>Changing the cap also defeats a uniform anisotropy bound from small excess</summary>
+<p>Keep p,R fixed but replace the top cap by a surface of revolution z(r) in cylindrical radius r. Choose a smooth decreasing cutoff χ equal to one near zero and zero beyond one, and 0 &lt; ε &lt; 1/4 dimensionless. Prescribe the circumferential curvature H and join the height to the sphere at r = εR.</p>
+<div class="eq">H = −z′/[r√(1 + z′²)] = [1 + χ(r/(εR))]/R<br>N<sub>s</sub> = p/(2H) &nbsp; · &nbsp; N<sub>θ</sub> = N<sub>s</sub>(1 − rH′/H) &nbsp; · &nbsp; η = N<sub>θ</sub></div>
+<p>Since rH ≤ 2ε on the cap, z′ = −rH/√(1 − r²H²) stays regular. The meridional curvature is (rH)′. Tangential balance gives N<sub>θ</sub> = (rN<sub>s</sub>)′ and normal balance gives (rH)′N<sub>s</sub> + HN<sub>θ</sub> = p. Both tensions are positive with zero slack. At fixed u = r/(εR) where χ′(u) &lt; 0, the tension difference is −σuχ′(u)/(1 + χ(u))², independent of ε. It is bounded and confined to area O(ε²R²), so D = O(pR³ε²). The enclosed volume tends to the sphere’s volume. Unlike the fixed-sphere energy example, this family has persistent peak anisotropy. See the <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R181/review.md">equilibrium check</a>.</p></details>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R181/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-138</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -683,6 +736,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R178">Chapter 09 · Trace and duration · R178</a> · <code>.venv/bin/python experiments/R178/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R179">Chapter 10 · Fixed energy · R179</a> · <code>.venv/bin/python experiments/R179/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R180">Chapter 11 · Moving boundaries · R180</a> · <code>.venv/bin/python experiments/R180/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R181">Chapter 12 · Wall energy · R181</a> · <code>.venv/bin/python experiments/R181/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
