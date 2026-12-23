@@ -66,7 +66,7 @@ Compare clamped weights at fixed duration.
 
 Can two boosts resolve a cap error with a known transformation law?
 
-Test the rank across two velocities.
+Test the rank across two velocities. Keep two frames distinct from two paths through one event (R175).
 
 ### [P096/F04](../papers/P096/registry.json) · 0.810
 

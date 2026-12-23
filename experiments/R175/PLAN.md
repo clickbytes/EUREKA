@@ -1,0 +1,13 @@
+# R175 · Does the history of a clock ratio determine differential fall?
+
+Coordinator 2026-12-23 · A03/A08/A09/A12 · atlas 06. EUREKA 8bcb111 R170/M,C,B, [STO S2 and S3](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/proofs/scale.py) lines 3–23 and 60–79 at 27f8d868ed16cc121bd908dd641cb5859611d6a4. Compare P071/F03 only to keep the event, trajectory and fixed-momentum conventions separate. Visible reconstruction, no discovery claim.
+
+Use one flat one-dimensional laboratory with coordinate z in metres and t in seconds. Positive differentiable background energies L,v in J, x=v/L, fixed nonnegative coefficients and m_i c²=L(a_i+b_i x)>0. Probe bodies with no backreaction in a prescribed field. Adopt STO's low-speed action per body ℒ=m(z,t)(ż²/2−c²) in J, explicitly extending its static field. No other forces. Evaluate co-located initial accelerations at rest. Co-located clock ratios are prescribed local scalar functions, sampled on controlled paths independent of released probes. No remote simultaneity inference, propagation, calibrated physical clock law, gravity field equation or identification of gap with mass without a premise.
+
+1. F01 reconstruct S2 for gradients and time derivatives including varying L. Check common factor and zero-response branches.
+2. F02 independently vary the action, track time dependence, units, gradient sign and the static conserved energy. Check the source at rest, avoid extending its speed range.
+3. F03 compare differential initial acceleration with spatial log gradients of proportional rates and separate gap functions. Seek a division-free relation, necessary calibration and a countermodel.
+4. F04 distinguish fixed-time gradients from single-path log drift. Construct two positive profiles giving exactly equal histories along one known path and different initial differential accelerations. Check uniform and stationary limits.
+5. F05 derive a reconstruction from two known signed path speeds at a common event. Include rank loss, response mismatch, zero input, and sharp bounded slope errors. Forbid mixing derivatives from separate events.
+
+F01 feeds independent F02 and F04, then F03 and F05 integration. Separate hand reviewer. Controls constant masses, equal composition, uniform scale variation, opposite speeds and exact positive profiles. Stop at proof, counterexample or scoped obstruction. Zero symbolic tolerance. No simulations, observations, fits or physical claims. Replay .venv/bin/python experiments/R175/check.py, .venv/bin/python experiments/B02/check.py and .venv/bin/python tools/check.py --analytical --pins. Consider an alternative kinetic law only under a new protocol.
