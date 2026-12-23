@@ -225,16 +225,16 @@ graph TD
     P034_A02 --> P034_F05
     P034_A04 --> P034_F05
     P035_A01 --> P035_F01
-    P035_A01 --> P035_F02
     P035_A02 --> P035_F02
+    P035_A05 --> P035_F02
     P035_A03 --> P035_F03
     P031_F03 --> P035_F03
     P035_F01 --> P035_F04
-    P035_F02 --> P035_F04
+    P035_A05 --> P035_F04
+    P035_A06 --> P035_F04
+    P035_F01 --> P035_F05
     P035_A04 --> P035_F05
-    P035_F02 --> P035_F05
-    P035_F04 --> P035_F05
-    P031_F05 --> P035_F05
+    P035_A05 --> P035_F05
     P036_A01 --> P036_F01
     P036_A02 --> P036_F01
     P036_A01 --> P036_F02
@@ -1373,12 +1373,12 @@ graph TD
 | F04 | Historical dimensionless scale | DERIVED | g_dagger/(c*H0)=0.183 for historical fixed H0; SEED iteration 114 negative coincidence result retained | historical source inputs only | R79 |
 | F05 | Finite optical comparison | CONDITIONAL | alpha_f=(2*b/c^2) integral {[(1-f)g_obs]+c^2 f_prime U}/sqrt(b^2+z^2) dz, U_prime=-g_obs/c^2 | weak static finite path within declared radial interval; first order in potentials | R79 |
 
-## [P033](../papers/P033/paper.pdf) · revision 1
+## [P033](../papers/P033/paper.pdf) · revision 2
 
 - **A01** Conditional STO angular phase integral
-- **A02** Positive imported evaporation coefficient and finite mass cutoff
-- **A03** Historical de Sitter approximation and toy absorption
-- **A04** Flat dust plus Lambda Hubble sphere
+- **A02** Positive dimensionless emission coefficient with integrable reciprocal on the positive mass interval, monotone absolutely continuous mass history
+- **A03** Historical de Sitter approximation with H_L>0, positive coefficients, toy net absorption
+- **A04** Expanding flat dust plus Lambda, Omega_m>0, Omega_m+Omega_Lambda=1, changing Hubble sphere
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
@@ -1388,37 +1388,39 @@ graph TD
 | F04 | Entropy cutoff | CONDITIONAL | Phi=(s0²-sf²)/(64pi²g); N=Phi/(2pi) | constant g; s=S/k_B | R80 |
 | F05 | Hubble sphere history | CONDITIONAL | integral M_H dt=c³/(6GH0²) | flat dust+Lambda from bang to a=1 | R80 |
 
-## [P034](../papers/P034/paper.pdf) · revision 1
+## [P034](../papers/P034/paper.pdf) · revision 2
 
 - **A01** Four-dimensional GR with signature (-,+,+,+), kappa=8piG/c^4 and positive four-volume measure
 - **A02** Closure Lambda=kappa<T>_4/4 is conditional on the separate global premise <R>_4=0
-- **A03** Finite nonzero regulated history volume; exact additive cell volumes and trace integrals
+- **A03** Finite positive regulated history volume, integrable trace, exact finite partitions with positive cell volumes and additive trace integrals
 - **A04** Perfect-fluid sign argument assumes eps>=0 and P>=0; w bounds are history-wide
 - **A05** Flat dust+positive-Lambda and closed-dust cycloid are GR histories used as conditional algebra controls, not O5 solutions
-- **A06** Vacuum shift is T^vac_munu=-rho g_munu; varying shifts require compensating dynamics for conservation
+- **A06** At fixed metric and domain T^vac_munu=-rho g_munu. For differentiable shifts a nonzero gradient requires a compensating divergence for total conservation.
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | History average | DERIVED | <T>_4=integral(T dV4)/integral(dV4)=sum(V_i t_i)/sum(V_i); invariant under exact refinement | finite nonzero four-volume | R81 |
 | F02 | Flat dust history | DERIVED | <T>=-rho_m0 c^2 (t_f-t_i)/I; I=A^3[(sinh(2kt_f)-sinh(2kt_i))/(4k)-(t_f-t_i)/2] | flat dust+positive-Lambda GR background, fixed comoving region | R81 |
-| F03 | Closed dust cycloid | DERIVED | <T>=-(64/35)rho_max c^2; Lambda_O5=-12/(35A^2) | full closed-dust GR cycloid; closure remains conditional | R81 |
+| F03 | Closed dust cycloid | DERIVED | <T>=-(64/35)rho_max c^2; Lambda_O5=-12/(35A^2) | full closed-dust GR cycloid; rho_max is density at maximum expansion; closure remains conditional | R81 |
 | F04 | Vacuum shift | DERIVED | constant rho: delta(T_munu-g_munu<T>/4)=0; varying rho: deltaS_munu=-g_munu(rho-<rho>) | trace-subtracted source on finite-volume domain | R81 |
-| F05 | Conditional closure sign | CONDITIONAL | Lambda_O5=kappa<T>_4/4; Lambda>0 iff integral(3P-eps)dV4>0 | global <R>_4=0 and declared history | R81 |
+| F05 | Conditional closure sign | CONDITIONAL | Lambda_O5=kappa<T>_4/4; Lambda>0 iff integral(3P-eps)dV4>0; for dust plus stiff matter, iff 2 integral(eps_stiff dV4)>integral(eps_dust dV4) | global <R>_4=0 and declared history | R81 |
 
-## [P035](../papers/P035/paper.pdf) · revision 1
+## [P035](../papers/P035/paper.pdf) · revision 2
 
-- **A01** DD weak linear scalar model with adjustable kinetic coefficient k
-- **A02** Known distinct source and probe composition charges
-- **A03** Universal TC6 and historical E8b input
-- **A04** Calibrated transition sensitivity and potential
+- **A01** DD weak linear scalar model with adjustable kinetic coefficient k>0, no independent electromagnetic coupling
+- **A02** Two known distinct source compositions with calibrated signed D products
+- **A03** Universal TC6 at DD k=1 with d_g=d_h and historical E8b input
+- **A04** Clock log ratio has sensitivity contrast DeltaK to v/Lambda. Use calibrated dimensionless U>0.
+- **A05** d_q=d_h-d_g, alpha_X=d_g+d_q Q_X, D_E=d_q alpha_E, and delta ln(v/Lambda)=d_q varphi
+- **A06** Known probe composition contrast, calibrated Newtonian acceleration and measured positive mean
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | Scalar exchange | CONDITIONAL | V=-GMm/r(1+alpha_E alpha_B/k) | weak point source | R82 |
-| F02 | Two-source inverse | CONDITIONAL | Y=(D2-D1)/(Q2-Q1); X=D1-YQ1 | distinct Q and Y>=0 | R82 |
-| F03 | Universal PPN | CONDITIONAL | f=d_g²/(1+d_g²); gamma=1-2f | universal coupling | R82 |
-| F04 | Free-fall inverse | CONDITIONAL | D_E/k=eta a_bar/(g_N DeltaQ) | nonzero g_N, a_bar, DeltaQ | R82 |
-| F05 | Clock ratio | CONDITIONAL | delta ln(nu_i/nu_j)=-DeltaK D_E U | known sensitivity or product ambiguity | R82 |
+| F02 | Two-source inverse | CONDITIONAL | Y=(D2-D1)/(Q2-Q1); X=D1-YQ1 | distinct Q and Y>0, or Y=0 with X=0 and free d_g | R82 |
+| F03 | Universal PPN | CONDITIONAL | f=d_g²/(1+d_g²); gamma=1-2f | universal coupling in DD normalization only | R82 |
+| F04 | Free-fall inverse | CONDITIONAL | D_E/k=eta a_bar/(g_N DeltaQ) | g_N>0, a_bar>0, DeltaQ nonzero | R82 |
+| F05 | Clock ratio | CONDITIONAL | delta ln(nu_i/nu_j)=-DeltaK D_E U/k | Known nonzero sensitivity and potential recover D_E/k. Product rank zero at DeltaK=D_E=0. | R82 |
 
 ## [P036](../papers/P036/paper.pdf) · revision 1
 
