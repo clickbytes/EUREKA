@@ -51,11 +51,11 @@ The following statements are narrower than their evidence entries. These specifi
 | E-020 | CONDITIONAL | [R80](../experiments/R80/RUN-001.md) · [plan](../experiments/R80/PLAN.md) · [check](../experiments/R80/check.py) | [R206/F03](../experiments/R206/F03.md) |
 | E-021 | CONDITIONAL | [R81](../experiments/R81/RUN-001.md) · [plan](../experiments/R81/PLAN.md) · [check](../experiments/R81/check.py) | [R206/F04](../experiments/R206/F04.md) |
 | E-022 | CONDITIONAL | [R82](../experiments/R82/RUN-001.md) · [plan](../experiments/R82/PLAN.md) · [check](../experiments/R82/check.py) | [R206/F05](../experiments/R206/F05.md) |
-| E-023 | NEEDS_REVIEW | [R83](../experiments/R83/RUN-001.md) · [plan](../experiments/R83/PLAN.md) · [check](../experiments/R83/check.py) | Pending mathematical review |
-| E-024 | NEEDS_REVIEW | [R84](../experiments/R84/RUN-001.md) · [plan](../experiments/R84/PLAN.md) · [check](../experiments/R84/check.py) | Pending mathematical review |
-| E-025 | NEEDS_REVIEW | [R85](../experiments/R85/RUN-001.md) · [plan](../experiments/R85/PLAN.md) · [check](../experiments/R85/check.py) | Pending mathematical review |
-| E-026 | NEEDS_REVIEW | [R86](../experiments/R86/RUN-001.md) · [plan](../experiments/R86/PLAN.md) · [check](../experiments/R86/check.py) | Pending mathematical review |
-| E-027 | NEEDS_REVIEW | [R87](../experiments/R87/RUN-001.md) · [plan](../experiments/R87/PLAN.md) · [check](../experiments/R87/check.py) | Pending mathematical review |
+| E-023 | CONDITIONAL | [R83](../experiments/R83/RUN-001.md) · [plan](../experiments/R83/PLAN.md) · [check](../experiments/R83/check.py) | [R207/F01](../experiments/R207/F01.md) |
+| E-024 | CONDITIONAL | [R84](../experiments/R84/RUN-001.md) · [plan](../experiments/R84/PLAN.md) · [check](../experiments/R84/check.py) | [R207/F02](../experiments/R207/F02.md) |
+| E-025 | CONDITIONAL | [R85](../experiments/R85/RUN-001.md) · [plan](../experiments/R85/PLAN.md) · [check](../experiments/R85/check.py) | [R207/F03](../experiments/R207/F03.md) |
+| E-026 | CONDITIONAL | [R86](../experiments/R86/RUN-001.md) · [plan](../experiments/R86/PLAN.md) · [check](../experiments/R86/check.py) | [R207/F04](../experiments/R207/F04.md) |
+| E-027 | CONDITIONAL | [R87](../experiments/R87/RUN-001.md) · [plan](../experiments/R87/PLAN.md) · [check](../experiments/R87/check.py) | [R207/F05](../experiments/R207/F05.md) |
 | E-028 | NEEDS_REVIEW | [R88](../experiments/R88/RUN-001.md) · [plan](../experiments/R88/PLAN.md) · [check](../experiments/R88/check.py) | Pending mathematical review |
 | E-029 | NEEDS_REVIEW | [R89](../experiments/R89/RUN-001.md) · [plan](../experiments/R89/PLAN.md) · [check](../experiments/R89/check.py) | Pending mathematical review |
 | E-030 | NEEDS_REVIEW | [R90](../experiments/R90/RUN-001.md) · [plan](../experiments/R90/PLAN.md) · [check](../experiments/R90/check.py) | Pending mathematical review |
@@ -191,3 +191,4 @@ The following statements are narrower than their evidence entries. These specifi
 | E-160 | CONDITIONAL | [R204](../experiments/R204/RUN-001.md) · [plan](../experiments/R204/PLAN.md) · [check](../experiments/R204/check.py) | [Review](../experiments/R204/RUN-001.md) |
 | E-161 | CONDITIONAL | [R205](../experiments/R205/RUN-001.md) · [plan](../experiments/R205/PLAN.md) · [check](../experiments/R205/check.py) | [Review](../experiments/R205/RUN-001.md) |
 | E-162 | CONDITIONAL | [R206](../experiments/R206/RUN-001.md) · [plan](../experiments/R206/PLAN.md) · [check](../experiments/R206/check.py) | [Review](../experiments/R206/RUN-001.md) |
+| E-163 | CONDITIONAL | [R207](../experiments/R207/RUN-001.md) · [plan](../experiments/R207/PLAN.md) · [check](../experiments/R207/check.py) | [Review](../experiments/R207/RUN-001.md) |

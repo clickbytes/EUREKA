@@ -13,7 +13,7 @@ The undivided trace, with $Y=\Box\phi$, is
 \[
 -F R=(6\xi-1)X+6\xi\phi Y-4V. \tag{C1}
 \]
-This follows from $T^{\rm can\,\mu}{}_\mu=-X-4V$, $\Box(\phi^2)=2\phi Y+2X$, and the trace $G^\mu{}_\mu=-R$ on the geometric side. Together with the scalar equation, multiply the trace by $\kappa$ to get the dimensionless-coefficient system
+This follows from $T^{\rm can\,\mu}{}_\mu=-X-4V$, $\Box(\phi^2)=2\phi Y+2X$, and the trace $G^\mu{}_\mu=-R$ on the geometric side. Together with the scalar equation, multiply the trace by $\kappa$ to get the system with dimensionless determinant
 \[
 \begin{pmatrix}\kappa F&6\kappa\xi\phi\\-\xi\phi&1\end{pmatrix}
 \binom RY=\binom{-\kappa[(6\xi-1)X-4V]}{V'},

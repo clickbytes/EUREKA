@@ -60,14 +60,13 @@ source harmonic averages to zero and the spatially weighted mean response
 equals the uniform response. This control removes the spatial contrast.
 
 At \(\mu=0\), periodic Poisson solvability requires zero spatial mean of
-the source, which this source violates. The formula's divergent constant
+the forcing \(gT\), violated here for \(g\ne0\). The formula's divergent constant
 mode is not a periodic solution; adding a constant to a putative Poisson
 solution cannot repair the incompatible mean. If the source mean were
 zero, the Poisson solution would have an arbitrary additive constant until
 a gauge/mean convention were fixed. For fixed \(\mu>0\), the \(k\to0\)
-limit is regular and the two source components merge:
-\(\psi\to-72g/\mu^2\). Taking \(\mu\to0\) after that still diverges,
-consistent with nonzero mean-source obstruction.
+limit at a fixed spatial point merges the two components:
+\(\psi\to-72g/\mu^2\). Taking \(\mu\to0\) after that diverges for \(g\ne0\). For nonzero \(k\) approaching zero with a changing full period, the normalized weighted average instead tends to \(-54g/\mu^2\). At \(k=0\) the weight is constant two and must be renormalized. A fixed finite periodic box only allows discrete harmonics. See [R207/F04](../R207/F04.md).
 
 ## T04 · Two finite-range charges leave a radial null family
 

@@ -1,11 +1,11 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P040 / REV 1}
+\newcommand{\paperid}{P040 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
 \titleline{Matched geometry pressure modulation}
 \heading{01 \quad Same energy, same radius}
-Take a uniform isotropic interior with volume $V=4\pi a^3/3$,
+Match $a,E_i,E_s$ within each pair. Take a uniform isotropic interior with volume $V=4\pi a^3/3$,
 energy $E_i$, pressure $p$ and a supporting spherical thin shell
 of energy $E_s$. Hemisphere balance requires tension $pa/2$.
 The interior integrated trace is $-E_i+3pV$ and the shell
@@ -27,7 +27,9 @@ changes $U$ by $2\pi G\Delta p(r^2-a^2)$.
 Omitting shell stress creates a spurious exterior pressure term.
 This calculation uses a prescribed leading-order static source.
 \heading{03 \quad Bounds on pressure redistribution}
-For nonnegative pressure the two DEC inequalities are
+Keep $a,E_i,E_s$ identical at the two pressures. Optimize the
+split only across such pairs. For $p\ge0$ the dominant energy
+conditions give
 $p\le E_i/V$ and $p\le 2E_s/(3V)$. The largest allowed
 pressure interval for fixed total energy is attained at
 $E_i=2E/5$ and $E_s=3E/5$. Its width is $2E/(5V)$.
@@ -58,11 +60,11 @@ A force reading adds the radial factor $(1+\mu r)/r$ and has
 a different inverse. Its logarithmic normalized ratio is monotone
 for $\mu>0$, with leading $O(\mu^2)$ near zero.
 A pressure contrast tends to zero as $\mu^2$ in this source model.
-Fixed absolute detector error therefore dominates the small-range
-parameter limit. An uncalibrated residual mass contrast adds a
+Fixed absolute detector error therefore dominates the long-range
+limit. An uncalibrated residual mass contrast adds a
 $1/r$ contribution and can confound the inferred range.
 \heading{References and audit}
-{\small R87 frozen plan \texttt{4429e3c}. P039 and P038;
+{\small R207/F05 clarifies the matched split. R87 frozen plan \texttt{4429e3c}. P039 and P038;
 STO \texttt{27f8d868} E6/E8/E10, TC1--TC2;
 objectivity \texttt{fa10bc3c} S2/S3; time-matters \texttt{4ba43553}
 D3-008. R87 pressure, bounds and response evidence.

@@ -2,7 +2,7 @@
 
 ## Conventions and pinned source
 
-Use flat four-dimensional Minkowski space, signature `(-,+,+,+)`, `c=ℏ=1`, and a smooth real scalar obeying `□φ=V'(φ)` (in particular `□φ=0` when massless). The stress tensor has canonical part `∂μφ∂νφ−ημν[(∂φ)²/2+V]` and the plan's improvement `+ξ(ημν□−∂μ∂ν)φ²`. This convention yields the same trace formula as the pinned STO T2 proof, although that source writes the improvement with the opposite tensor sign and corresponding coefficient convention. No curvature coupling is included.
+Use flat four-dimensional Minkowski space, signature `(-,+,+,+)`, `c=ℏ=1`, and a smooth real scalar obeying `□φ=V'(φ)` (in particular `□φ=0` when massless). The stress tensor has canonical part `∂μφ∂νφ−ημν[(∂φ)²/2+V]` and the plan's improvement `+ξ(ημν□−∂μ∂ν)φ²`. This convention yields the same trace formula as the pinned STO T2 proof, using the same tensor sign as the actual implementation. The introductory T2 wording reverses the tensor sign with unchanged ξ. [R207/F01](../R207/F01.md) corrects the earlier description of this as a consistent convention change. No curvature coupling is included.
 
 ## T03: a local trace is not an identity of zero
 
@@ -16,9 +16,9 @@ For a free massless field `V=0`, this is `T=(6ξ−1)(∂φ)²`. Take the smooth
 
 For two improvement coefficients, the stress-tensor difference is `ΔT_{μν}=Δξ(η_{μν}□−∂_μ∂_ν)F`, `F=φ²`. Its trace is `ΔT=3Δξ□F`. Over a finite spacetime slab Ω, the divergence theorem gives
 
-`∫_Ω ΔT d⁴x = 3Δξ ∮_{∂Ω} n^μ∂_μF dΣ`.
+`∫_Ω ΔT d⁴x = 3Δξ ∮_{∂Ω} ∂^μF dΣ_μ`.
 
-For a periodic spatial box the spatial faces cancel. With the stated signature this reduces to `−3Δξ[∫F_t(t₂)d³x−∫F_t(t₁)d³x]`. Therefore a full period gives zero when endpoint derivatives match, while a finite subinterval generally does not. For the standing wave above in a periodic x-box of length `L=2π/k` and y,z area `A_⊥`, spatial integration gives `∫F_t d³x=−A²k/2·sin(2kt)·L A_⊥`. The slab `[0,π/(4k)]` therefore has `∫□F d⁴x=(A²k/2)L A_⊥`, nonzero; a full period has zero. The trace difference is this result times `3Δξ`. No boundary cancellation is inferred without the stated periodicity and endpoint conditions.
+The directed measure has dΣ₀=+d³x at the final face, with ∂⁰=−∂ₜ. For a periodic spatial box the spatial faces cancel. With the stated signature this reduces to `−3Δξ[∫F_t(t₂)d³x−∫F_t(t₁)d³x]`. Therefore a full period gives zero when endpoint derivatives match, while a finite subinterval generally does not. For the standing wave above in a periodic x-box of length `L=2π/k` and y,z area `A_⊥`, spatial integration gives `∫F_t d³x=−A²k/2·sin(2kt)·L A_⊥`. The slab `[0,π/(4k)]` therefore has `∫□F d⁴x=(A²k/2)L A_⊥`, nonzero; a full period has zero. The trace difference is this result times `3Δξ`. No boundary cancellation is inferred without the stated periodicity and endpoint conditions.
 
 ## Controls and scope
 

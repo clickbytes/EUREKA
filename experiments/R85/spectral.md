@@ -10,7 +10,8 @@ they do not supply a transition response or a complete-apparatus trace.
 
 Use the common positive mass (m), orthogonal free modes, positive
 time-and-space averaged mode energies (E_j), fixed rest frame, and one
-declared full-period averaging window of P037/A03 and F04. Set
+uniform spatial average and a common full temporal period when it exists,
+or a long-time mean for the finite incommensurate mixtures (P037/F04). Set
 
 \[
 w_j=E_j/E,\quad x_j=|\mathbf k_j|^2/m^2,\quad \sum_jw_j=1,
@@ -65,8 +66,8 @@ does not identify the trace in the interior.
 
 ## Fixed periodic grid
 
-For (m=3) and a periodic box admitting collinear wave numbers with
-magnitudes (0,3,4,6), the available grid is
+For (m=3) restrict the periodic preparation to collinear wave numbers with
+magnitudes (0,3,4,6). This selected grid is
 
 \[
  x\in\{0,1,16/9,4\},\qquad f(x)\in\{1,1/2,9/25,1/5\}.
@@ -89,8 +90,10 @@ feasible one- and two-point mixture gives:
 | 2 | (43/125) | (3/5) | ([-3/5,-43/125]) |
 | 4 | (1/5) | (1/5) | ([-1/5,-1/5]) |
 
-At μ=2, for example, the minimum uses (x=1,16/9), with weights
-(10/27,17/27); the maximum uses (x=0,4), with weights (1/2,1/2).
+At μ=2 the minimum of the positive function average uses (x=16/9,4)
+with weights (9/10,1/10). The maximum uses (x=0,4) with equal weights.
+[R207/F03](../R207/F03.md) corrects the former prose witness (1,16/9)
+with weights (10/27,17/27), whose mean is below two. The table is unchanged.
 All displayed extrema are attained. Means at grid points need not force a
 single-frequency state: other mixtures can have the same mean and different
 trace. In the discrete interior the continuum Jensen/chord interval remains

@@ -1,6 +1,6 @@
 {
   "paper": "P039",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "Prescribed flat geometry and static Helmholtz response (nabla^2-mu^2)psi=-gT, mu>=0, real weak g",
@@ -34,7 +34,7 @@
       "status": "CONDITIONAL",
       "parents": ["A01", "A02", "P038/F05"],
       "expression": "psi_q=g T_q/(q^2+mu^2); <W psi>=-36g/mu^2-18g/(mu^2+4k^2), W=1+cos(2kx)",
-      "domain": "coherent periodic source, mu>0; mu=0 nonzero mean source has no periodic solution",
+      "domain": "coherent periodic source, mu>0, nonzero k and full-period average; mu=0 requires zero mean forcing gT",
       "check": "R86"
     },
     {
@@ -52,7 +52,7 @@
       "status": "CONDITIONAL",
       "parents": ["A01", "A05", "F01", "F03", "P031/F05", "P038/F05"],
       "expression": "grad ln(nu_A/nu_B)=Delta K grad(psi/psi_ref); y_q=Delta K g T_q/[psi_ref(q^2+mu^2)]",
-      "domain": "declared local transition law, calibrated common gain and source; no inferred empirical coupling",
+      "domain": "declared local transition law, two-harmonic inverse requires calibrated nonzero source modes, 0<q1<q2 and common nonzero gain; periodic mu=0 requires zero mean forcing; no inferred empirical coupling",
       "check": "R86"
     }
   ]

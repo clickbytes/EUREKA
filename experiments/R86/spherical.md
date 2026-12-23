@@ -14,9 +14,7 @@ solution for \(r\geq R\) is
 
 This follows by angular integration of
 \(g\int e^{-\mu|\mathbf x-\mathbf x'|}T(\mathbf x')/(4\pi|\mathbf x-\mathbf x'|)d^3x'\).
-The regular radial solution inside is proportional to
-\(\sinh(\mu r)/r\), with its finite \(r=0\) limit; matching \(\psi\) and
-\(\psi'\) at the source boundary gives the same amplitude. For \(\mu=0\),
+The regular homogeneous radial solution for \(\mu>0\) inside a source-free central ball is proportional to \(\sinh(\mu r)/r\), with a finite central limit. A volume source requires a particular solution. Both \(\psi\) and \(\psi'\) are continuous across a bounded volume-density step. A surface delta instead requires the derivative jump below. This corrects the unrestricted interior statement at a0d7f0b. See [R207/F04](../R207/F04.md). For \(\mu=0\),
 \(Q_0=\int T d^3x\) and \(\psi=gQ_0/(4\pi r)\). Expanding the kernel gives
 \(Q_\mu=Q_0+\mu^2\int r'^2T d^3x/6+O(\mu^4R^4\int|T|d^3x)\).
 There is no linear-in-\(\mu R\) correction for a compact regular source.

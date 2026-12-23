@@ -27,8 +27,7 @@ The p=0 and radiation \(p=\epsilon/3=E_i/(3V)\) preparations share
 every pressure. Thus this contrast concerns radial redistribution and
 finite-range weighting, not a change in the massless monopole.
 
-For general two pressures, \(\Delta Q=3V\Delta p[f-h]\). The uniform
-interior DEC requires \(0\leq p\leq\epsilon\), and shell surface DEC
+For general two pressures, \(\Delta Q=3V\Delta p[f-h]\). We assume \(p\geq0\). The interior DEC requires \(|p|\leq\epsilon\), and shell surface DEC
 requires \(\eta\geq|\sigma|=pa/2\), or \(p\leq 2E_s/(3V)\). Choose
 \(E_i=E_s=1,a=1\) for explicit controls: radiation pressure
 \(p=1/(3V)\) obeys both bounds and has positive total energy. More generally
@@ -44,7 +43,7 @@ The active density is \(\epsilon+3p\) in the interior. On the shell its
 integrated value is \(E_s-2\sigma(4\pi a^2)=E_s-3pV\). Their sum is
 \(E_i+E_s=E\), so every complete spherical preparation has
 \(U_{out}(r)=-GE/r\), independent of pressure. Both total energy and the
-exterior weak metric are matched. The reference time is fixed at infinity.
+exterior weak time potential are matched. The reference time is fixed at infinity.
 
 At an interior radius \(0\leq r<a\), the shell is a spherical layer with
 potential \(-G(E_s-3pV)/a\). Integrating the uniform interior source gives
@@ -70,3 +69,5 @@ boundary match, the missing-wall failure, and 50-digit quadrature against
 the closed form. It uses no upstream execution or external data. All
 mediator-response statements remain conditional on the frozen Helmholtz
 ansatz; the weak metric is a first-order field of the prescribed source.
+
+[Revision R207/F05](../R207/F05.md) separates the pressure sign assumption from DEC and the fixed component split from a fixed total alone.
