@@ -30,3 +30,9 @@ The browser displays reduced fractions from integer tenths. The curves are drawi
 The keyboard replay checked all 34 settings at widths 320, 390, 768 and 1280 px. Both print captions retained their settings. An early narrow preview left a power on its own line. The final grouping keeps the exponent with the base. During a resize check, browser reload initially restored an earlier scroll location. Fresh direct links with a wait for the requested chapter label passed.
 
 The navigation replay visited all 106 targets at widths 320, 375, 390, 768, 1280 and 1920 px, with the document matching the viewport width each time. The standalone file loaded with external hostname resolution disabled. All 21 chapters, 105 steps and 171 equation blocks were present. The old DOM IDs were retained. These checks cover rendering and selected behavior. The physical assumptions require separate review.
+
+## Public branch replay
+
+The files downloaded for branch commit eee2f8a matched the recorded local hashes. The local HTML opened in Firefox 153.5.0esr as well. A 390-pixel-wide preview of the public copy showed the R190/F05 controls and the default quadratic response Y = 9/8. The first top-level Firefox screenshot captured the page origin. Viewing the same local file in a narrow frame showed the requested chapter directly.
+
+A separate extraction of the committed P099 TeX source and shared style was compiled with the cached Tectonic bundle. Poppler at 120 dpi produced pixel-identical pages for the rebuilt PDF and the public download on all seven pages. This compares visible rendering only.

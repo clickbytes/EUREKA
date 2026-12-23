@@ -1,4 +1,10 @@
-# Current checkpoint · 2026-12-22
+# Current checkpoint · 2026-12-23
+
+[Session 17 · Thermal clocks](FINDINGS/session-17.md) · [R191 · Next plan](experiments/R191/PLAN.md) · [Replay and next action](#2026-12-23--session-17--r190-complete)
+
+[Session 16 · STO formula atlas](FINDINGS/session-16.md)
+
+## Previous checkpoint · 2026-12-22
 
 [Session 15 · Duration, aperture and phase anchors](FINDINGS/session-15.md)
 
@@ -929,3 +935,33 @@ The first two navigation retests timed out on the index label because the sticky
 .venv/bin/python tools/check.py --analytical --pins
 git diff --cached --check
 ~~~
+
+## 2026-12-23 · Session 17 · R190 complete
+
+[Finding E-147](FINDINGS/session-17.md) · [Run and proof](experiments/R190/RUN-001.md) · [P099@1](papers/P099/paper.pdf) · [Chapter 21](atlas/sto.html#R190-F01) · [Independent review](experiments/R190/review.md)
+
+Started 12:06:34 UTC from 50081f0 on research/R190-thermal-phase. Frozen plan 0ec5882 with observation clarification cc6fe3f and [45-minute schedule](docs/STO-45-MIN.md) 9928f7d. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4 was read only. The coordinator and three workers reviewed R190/F01–F05 and P099/F01–F05, the same five targets. P099 was integrated at df201e4 and the offline chapter at ee203fe. The atlas now has 21 chapters and 105 steps.
+
+With exact unwrapped phase increments on one continuous positive thermal path and three distinct calibrated power exponents, take a = k_A−k_B, b = k_C−k_B and p = b/a. For compatible readings the two calibrated ratios satisfy p(p−1)(Y−X^p) ≥ 0. Equality holds exactly for constant x = θ/θ₀. Restore both prescribed endpoints before accepting a candidate. For normalized rates 1,x,x² the relation XY−1 = Var(x)/mean(x)² uses uniform proper time. Switching the third rate to (1+x)/2 can hide variation even in all three counts. Missing inputs include actual response laws, unwrapping accuracy and physical calibration.
+
+Throughput — five reviewed targets in the scheduled 45-minute session. The first integrated review closed at minute 34 with publication checks reserved for the last ten minutes. Analytical replay at ee203fe ran from 12:40:16 to 12:41:11 UTC. No matched serial baseline or speedup estimate.
+
+### Replay and corrections
+
+~~~sh
+.venv/bin/python experiments/R190/check.py
+.venv/bin/python tools/research.py graph P099/F05
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --write
+.venv/bin/python tools/check.py --analytical --pins
+git diff 50081f0 --check
+~~~
+
+[Verification](experiments/R190/verification.txt) · [Repeat regeneration](experiments/R190/rewrite-check.txt) · [Browser replay](experiments/R190/browser.md) · [Paper commands](papers/P099/README.md#reproduction). R190 was moved to the paper check map when P099 entered the registry. Explicit regeneration now updates the catalog before B05 verifies it. The review retains the missing registry, coverage mismatch, stale graph and rejected temperature band example. A branch download at eee2f8a matched all four published artifacts. A separate build from archived sources matched all seven PDF pages when rendered at 120 dpi.
+
+### Next graph
+
+[Design only · R191](experiments/R191/PLAN.md) 7ef5f8a. Which minimum temperature span in kelvin could yield the quadratic readings? Compare the affine alternative without borrowing the quadratic second moment. Graph calibrated moments → (necessary bounds, independent construction) → infimum and attainment → alternate law. No R191 result was collected.
+
+Next action — start R191/F01 on a fresh research branch and invert X,Y for the available moments under each law.

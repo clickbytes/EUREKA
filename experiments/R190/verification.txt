@@ -181,3 +181,20 @@ PASS 21 chapters, 105 steps, 171 equation blocks, all old DOM IDs retained, navi
 15869c3e2f4bb4ee0708f5b8ef2f909b52a40eb1b4c62ebb765997078335228f  papers/P099/paper.pdf
 348e0d5de7e2f3ebac71207bff79318436c806e3c2a00fa3f36c0d8e77055b6a  papers/P099/final-equations.png
 55a52e7efa75ffaf3cf3312408fb46502c38ffc409575d9fe96ecc4145fc30c6  papers/P099/final-equations.svg
+
+Independent build and public file check at eee2f8a
+- git archive HEAD papers/style.tex papers/P099/paper.tex papers/P099/final-equations.tex experiments/R190/check.py
+- In the extracted tree run the project Python on experiments/R190/check.py.
+- In papers/P099 run tectonic --only-cached paper.tex.
+- Render the public PDF and the rebuilt PDF with pdftoppm -r 120 -png to separate folders and compare with diff -qr.
+Wed Dec 23 12:42:41 UTC 2026
+eee2f8ac7597c96626ee3db8f5da556b104afe02
+R190 F01–F05: calibration, counts, dwell bounds, power test and affine ambiguity PASS
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (79.759765625 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+PASS all 7 rendered pages are pixel-identical at 120 dpi
+Wed Dec 23 12:42:45 UTC 2026
