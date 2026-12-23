@@ -1267,7 +1267,7 @@ graph TD
 | F04 | TOV scaling | DERIVED | r,m scale lambda^-1/2; eps,P scale lambda; chi invariant | same scaled EOS and boundary | R72 |
 | F05 | Trace weighted bound | DERIVED | (1-3wmax)/(1+3wmax)<=trace/(Mc²)<=1 | weighted average; w nonnegative | R72 |
 
-## [P026](../papers/P026/paper.pdf) · revision 1
+## [P026](../papers/P026/paper.pdf) · revision 2
 
 - **A01** time-matters D1-043/D1-060 positive branch central lattice zone; dimensionless shared speed unit
 - **A02** time-matters D1-068 affine rate with constant share
@@ -1278,10 +1278,10 @@ graph TD
 | F01 | Native inverse | DERIVED | cos(theta)=abs(v)/sqrt(1-D²); k=atan(v sin(theta)/(D cos(theta))) | moving image v²+D²<1, v!=0, 0<D<1 | R73 |
 | F02 | Share bias | DERIVED | bhat=b-(1-b)h(1-cos(k))/(1-h) | nonzero speed; h=sqrt(1-v²) | R73 |
 | F03 | Continuum limit | DERIVED | omega=lambda E-lambda³ p²m²/(6E)+O(lambda^5); D²+v²-1=-v² tan²(theta) | fixed p,m>0, small lambda | R73 |
-| F04 | Momentum map | DERIVED | R²+(v/Pprime)²=1; v=P Pprime/H | Pprime nonzero; undivided norm elsewhere | R73 |
-| F05 | Two-speed inverse | DERIVED | q1/q2=(1-sqrt(1-t u1))/(1-sqrt(1-t u2)); b=1-q1/f_t(u1) | unique admissible root; nonzero distinct speeds | R73 |
+| F04 | Momentum map | DERIVED | R²+(v/Pprime)²=1; v=P Pprime/H | m>0, Pprime nonzero for quotient. Undivided norm elsewhere. Constant nonzero P gives no common rate across masses. | R73 |
+| F05 | Two-speed inverse | DERIVED | q1/q2=(1-sqrt(1-t u1))/(1-sqrt(1-t u2)); b=1-q1/(1-sqrt(1-t u1)) | u_j=v_j², 0<u1<u2<1, q_j=1-R_j>0, 1<t=sec²(theta)<1/u2, recovered b in [0,1) | R73 |
 
-## [P027](../papers/P027/paper.pdf) · revision 1
+## [P027](../papers/P027/paper.pdf) · revision 2
 
 - **A01** Regular static TOV constant-w finite prefix with positive pressure and no horizon
 - **A02** Exact or interval pressure nodes and monotone pressure, SIRA finite sampled route
@@ -1291,10 +1291,10 @@ graph TD
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
 | F01 | Autonomous TOV | DERIVED | chi_z=2q-chi; q_z=q[2-(1+w)/w*(chi/2+wq)/(1-chi)] | G=c=1, positive density and no horizon | R74 |
-| F02 | Finite sensor guard | COUNTEREXAMPLE | m_guard_lo=4.287198040>m=4.265841403 | w=.05; positive pressure at R=e^4; 2048 intervals | R74 |
+| F02 | Finite sensor guard | COUNTEREXAMPLE | m_guard_lo=4.287198040>m=4.265841403 | Historical numerical control at w=.05 with positive pressure at R=e^4. 2048 intervals, 2049 nodes, no added sensor error. | R74 |
 | F03 | Self compactness enclosure | DERIVED | chi<=chi_N; 8pi integral r⁴(-dP)/Cbar <= m² <= m_N² | chi_N<1 and independent pressure ratio cap | R74 |
-| F04 | Layerwise enclosure | DERIVED | lower=8pi sum r_i⁴ d_i^-/Cbar_i; upper=8pi sum r_(i+1)⁴ d_i^+ | whole-cell ratio and compactness caps; zero lower for uncapped cells | R74 |
-| F05 | Paired overlap witness | COUNTEREXAMPLE | empirical pressure interval overlaps density while excluding true synthetic mass | exact 2048-sample prefix; interval case separate | R74 |
+| F04 | Layerwise enclosure | DERIVED | lower=8pi sum r_i⁴ d_i^-/Cbar_i; upper=8pi sum r_(i+1)⁴ d_i^+ | Nonincreasing energy density and positive outer-node lower bounds for the stated cell ratio cap. Whole-cell compactness cap. Zero lower contribution for uncertified cells. | R74 |
+| F05 | Paired overlap witness | COUNTEREXAMPLE | empirical pressure interval overlaps density while excluding numerical reference mass | 2048 intervals, 2049 nodes with zero added sensor error. Separate 128-interval result collects shared coefficients before bounding the upper sum. Displays round outwards from logged endpoints only. | R74 |
 
 ## [P028](../papers/P028/paper.pdf) · revision 1
 

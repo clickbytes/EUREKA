@@ -12,6 +12,21 @@ Review states used by this audit.
 - **CONJECTURE** — the proposed implication awaits proof. No record becomes a conjecture automatically because its review is pending.
 - **PROVEN** — a mathematical deduction with explicit axioms and domain, after a reviewed proof. Apply only to the precise mathematical statement. Physical model assumptions retain their conditional status.
 
+## Rejected or corrected implications
+
+The following statements are narrower than their evidence entries. These specific shortcuts have counterexamples or a corrected proof domain.
+
+| Earlier shortcut | Status | Correction |
+|---|---|---|
+| Scalar offset rule applied to arbitrary vector records | REFUTED | [R201/F01](../experiments/R201/F01.md) |
+| Any six scalar boost directions recover the stress | REFUTED | [R201/F02](../experiments/R201/F02.md) |
+| Two distinct nonzero speeds alone exclude all extra coefficients | REFUTED | [R201/F04](../experiments/R201/F04.md) |
+| A derivative cap almost everywhere alone gives the travel envelope | REFUTED | [R203/F05](../experiments/R203/F05.md) |
+| A constant nonzero momentum map with zero curvature supplies a common time factor | REFUTED | [R205/F01](../experiments/R205/F01.md) |
+| An independently supplied compactness cap is necessary for any positive lower TOV mass multiplier under a uniform pressure ratio cap | REFUTED | [R202/F01](../experiments/R202/F01.md) |
+
+## Evidence index
+
 | Evidence | Review state | Research records | Review or issue |
 |---|---|---|---|
 | E-001 | CONDITIONAL | [reproduction](../experiments/R00/reproduction/RUN-001.md) · [plan](../experiments/R00/reproduction/PLAN.md) · [check](../experiments/R00/reproduction/check.py) / [R01](../experiments/R01/RUN-001.md) · [plan](../experiments/R01/PLAN.md) · [check](../experiments/R01/check.py) | [R203/F01](../experiments/R203/F01.md) |
