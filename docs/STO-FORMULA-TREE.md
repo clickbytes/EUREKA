@@ -55,3 +55,7 @@ If B fails, catalogue admissible transition laws before G. If B needs additional
 Before execution, freeze one [plan](../templates/PLAN.md) separately. Derive M and C independently after X. Have a separate reviewer challenge B and N. Keep one card per equation with parents, assumptions, units, held quantities, steps, singular branches, exact witness and status (definition, imported law, conditional consequence or obstruction). Preserve rejected routes. End each batch with the next dependency graph.
 
 Only open a measurement protocol once two alternatives predict distinguishable observables and the required independent calibrations are explicit. Use existing measurements under that separate protocol. No simulation or fitting in the derivation stage.
+
+## Atlas extensions · three and four clocks
+
+[R171](../experiments/R171/RUN-001.md) follows N into two-parameter recovery. F01 → F02 → (F03 inverse, F04 rank loss) → F05 reciprocal pair. [R172](../experiments/R172/RUN-001.md) follows this pair into F01 additional law → (F02 bounded gain, F03 reference) → F04 two unanchored events → F05 gain drift. These branches assume hypothetical transition functions beyond STO's proportional-rate premise.

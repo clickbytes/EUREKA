@@ -16,7 +16,7 @@ flowchart TD
 
 Can two transfers at different speeds distinguish the phase anchor when raw impulse and timing share an error?
 
-Join R169 with the finite R168 budget using raw channels.
+Join R169 with the finite R168 budget using raw channels. Separate common errors from independently bounded errors as in R172.
 
 ### [P071/F03](../papers/P071/registry.json) · 0.848
 
