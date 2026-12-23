@@ -26,7 +26,7 @@
   },
   "P071/F03": {
     "question": "Can three calibrated beats rule out the two-beat fold globally?",
-    "rationale": "Use the fixed-momentum Jacobian with ordered states.",
+    "rationale": "Use the fixed-momentum Jacobian with ordered states. Specify transition gaps independently of total mass as in R170.",
     "lost": "Two gaps may have two admissible preimages.",
     "recovered": "R169 gives a fold and a monotone alternative.",
     "failure": "The third level curve may intersect both branches.",

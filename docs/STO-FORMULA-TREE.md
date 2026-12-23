@@ -1,0 +1,57 @@
+# Special Theory of Objectivity · proposed derivation tree
+
+Planning draft, 2026-12-23. Local node names only. No protocol frozen, queue change, empirical claim or evidence entry. Start with A12 (shared premises), A10 (constants), A09 (mass) and A08 (rates). Keep the [ranked queue](NEXT-FIVE.md) available for later comparison.
+
+**First question.** If the ratio of two masses changes, what would we need to predict a change in the ratio of two clock frequencies?
+
+[STO theory, S2, S3, E6 and O6](../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md) and [upstream plan](../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/plan.md) at 27f8d868ed16cc121bd908dd641cb5859611d6a4 supply candidates for reconstruction. The separate objectivity lab supplies no premises here. EUREKA baseline 5da082d203f21982810a5dfd20c126dfd6e72bc3.
+
+## Dependency tree
+
+```mermaid
+flowchart TD
+ D["D · Events, units, frames and allowed changes"] --> X["X · Dimensionless scale ratio"]
+ X --> M["M · Composition model for masses"]
+ X --> C["C · Transition model for clocks"]
+ M --> F["F · Force law and differential fall"]
+ M --> B["B · Compare sensitivities"]
+ C --> B
+ B --> N["N · Eliminate shared variation if possible"]
+ F --> G["G · Spatial and temporal comparisons"]
+ N --> G
+ D --> P["P · History, proper time and phase"]
+ P --> C
+ P --> T["T · Stress trace and closed systems"]
+ T --> L["L · Optional global closure"]
+```
+
+Arrows give the order of questions. Each physical law needs its own premises. At D record what changes under coordinates, common units, reference clock, monotone history labels and renormalisation scale. Check whether any changes overlap. Keep the prescription for running parameters fixed when comparing events.
+
+## First batch · five linked targets
+
+Use two local comparisons at matched events 1 and 2, positive masses and frequencies, the same observer convention and a fixed environment. Use energy units for both the Higgs scale v and the QCD scale Λ_QCD. Here v is unrelated to velocity. All equations below are inputs or targets for review.
+
+| Node | Derivation to request | Test that could stop the route |
+|---|---|---|
+| X | Set x = v/Λ_QCD. Derive which ratios survive a common rescaling at each event. | Vary both scales together. Distinguish units from physical variations relative to a third scale. |
+| M | Assume mᵢc² = aᵢΛ_QCD + bᵢv with fixed dimensionless coefficients. Recover S2 by differentiating ln(m_A/m_B) with respect to ln x. Also derive the finite ratio between events. | Check proportional coefficient pairs, vanishing terms and the positive domain before inversion. |
+| C | Independently assume hνᵢ = ΔEᵢ = Λ_QCD Fᵢ(x) for specified transitions. Derive Kᵢ = d ln Fᵢ/d ln x and the sensitivity of ν_A/ν_B. | Compare equal sensitivities and different transition gaps at fixed total mass. Do not equate transition energy with rest energy. |
+| B | Find necessary and sufficient conditions for the two logarithmic ratio responses to coincide locally and over an interval. | Seek a positive pair of gap functions matching the slope at one point but differing elsewhere. |
+| N | Eliminate d ln x between the two responses. Seek a division-free null relation and state when it loses information. | Allow a second varying dimensionless parameter. Check rank, both zero responses and whether a null can hold without a shared cause. |
+
+For a finite comparison use the double ratio Rν = (ν_A/ν_B)₂ / (ν_A/ν_B)₁ and its mass counterpart Rm. Do not extrapolate a local slope across a finite interval without controlling its variation.
+
+## Next branches
+
+- **P · A03/A04/A08.** Begin with phase increments and cycle counts along a specified worldline. Derive the effect of replacing the history parameter and the reference clock. Specify the extra law connecting proper time to phase. Compare [R169](../experiments/R169/PLAN.md) only after matching the held momentum and phase convention.
+- **F and G · A09/A12.** Supply a point-particle action before recovering S3 in a declared rest frame. Check the sign, the common acceleration limit and units of acceleration. A spatial gradient and a clock drift along a worldline need a field profile and trajectory to be related. Test static and spatially uniform profiles separately.
+- **T · A06/A07.** Compare point matter, radiation in a cavity and the complete stationary apparatus. Track wall stresses, metric signature and factors of c in the integrated trace. State where the closed-system argument fails.
+- **L · A11/A12.** Only after T, compare local and global closure assumptions for O5. Keep the cosmological constant distinct from Λ_QCD. Leave the closure choice open if the premises do not select it.
+
+If B fails, catalogue admissible transition laws before G. If B needs additional assumptions, repeat N with and without each assumption. If N is degenerate, seek a third transition with independent sensitivity.
+
+## Working rhythm
+
+Before execution, freeze one [plan](../templates/PLAN.md) separately. Derive M and C independently after X. Have a separate reviewer challenge B and N. Keep one card per equation with parents, assumptions, units, held quantities, steps, singular branches, exact witness and status (definition, imported law, conditional consequence or obstruction). Preserve rejected routes. End each batch with the next dependency graph.
+
+Only open a measurement protocol once two alternatives predict distinguishable observables and the required independent calibrations are explicit. Use existing measurements under that separate protocol. No simulation or fitting in the derivation stage.

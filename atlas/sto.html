@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mass &amp; clocks · STO formula atlas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192f34;background:#f8f6ef;font:17px/1.6 system-ui,sans-serif}
+header,footer{background:#122f35;color:#fcf9ef}header>div,main,footer>div{max-width:1180px;margin:auto;padding:28px 5%}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small,b,h3,button{font:600 12px/1.5 monospace;letter-spacing:1.4px;text-transform:uppercase}
+small{color:#9fe1ce}header p{margin:0;color:#d0dfdc}h1,h2{font:normal clamp(36px,5vw,68px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:28px 0 12px}
+h2{font-size:clamp(30px,3.8vw,46px);margin:12px 0 22px}
+header>div{padding-bottom:38px}button{background:transparent;color:inherit;padding:8px 14px;border:1px solid #799795;border-radius:20px;cursor:pointer}
+main{display:grid;grid-template-columns:29% 1fr;gap:7%;padding-top:44px}
+nav{position:sticky;top:24px;align-self:start}h3,b,a{color:#11685d}h3{margin:0 0 18px}
+nav a{display:block;text-decoration:none;background:#fffefa;border:1px solid #aebfb7;padding:11px 3px;border-radius:6px;text-align:center;font-size:15px}
+nav a:hover,button:hover{background:#daede4;color:#123735}nav a[aria-current]{background:#12695e;color:white}
+nav a strong{display:block;font:italic 24px Georgia}nav>a{width:72%;margin:auto}
+.fork{display:grid;grid-template-columns:1fr 1fr;gap:8px}svg{display:block;width:100%;height:28px;stroke:#75968a;fill:none}
+section{scroll-margin:20px;border-bottom:1px solid #b7c6bf;padding-bottom:32px;margin-bottom:36px;min-width:0}
+article{min-width:0}.eq{font:normal clamp(20px,2.1vw,27px)/1.6 Georgia,serif;padding:16px 20px;margin:18px 0;background:#e3efe8;border-left:3px solid #12695e;overflow-wrap:anywhere}
+.note{padding:14px 18px;background:#f5e9d8;border-left:3px solid #b7602b}.note b{color:#934219}
+summary{cursor:pointer;color:#11685d;font-weight:600}details{margin:20px 0}
+footer a{color:#ace5d7}footer{font-size:15px}a{overflow-wrap:anywhere}nav p{font-size:14px;color:#516963}
+@media(max-width:760px){main{display:block;padding-top:24px}nav{position:static;margin-bottom:32px}nav a{padding:6px}nav a strong{display:inline;margin-right:8px}svg{height:20px}}
+@media print{nav,button{display:none}main{display:block}section{break-before:page}section:first-child{break-before:auto}header,footer,small,header p,footer a{color:black;background:white}body{font-size:12pt}.eq{font-size:15pt}}
+</style>
+<header><div>
+<div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas &nbsp; 01</small><button onclick="window.print()">Print atlas</button></div>
+<h1>Mass &amp; clocks</h1>
+<p>Special Theory of Objectivity &nbsp; · &nbsp; Can a mass ratio predict a clock ratio?</p>
+</div></header>
+<main>
+<nav aria-label="Derivation map">
+<h3>Derivation map · R170</h3>
+<a href="#X"><strong>X</strong>Scale ratio</a>
+<svg viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V14H25V28 M50 14H75V28"/></svg>
+<div class="fork"><a href="#M"><strong>M</strong>Masses</a><a href="#C"><strong>C</strong>Clocks</a></div>
+<svg viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M25 0V14H75V0 M50 14V28"/></svg>
+<a href="#B"><strong>B</strong>Agreement</a>
+<svg viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V28"/></svg>
+<a href="#N"><strong>N</strong>Elimination</a>
+<p>Select a node to jump to its derivation. The two middle branches use independent physical assumptions.</p>
+<a href="#sources">Sources &amp; checks</a>
+</nav>
+<article>
+<section id="X">
+<b>01 &nbsp; / &nbsp; Definition · STO S1</b>
+<h2>What survives a change of scale?</h2>
+<p>Compare two systems A and B side by side at each of two events. Keep the environment and measurement convention fixed. Let L denote the QCD scale and v the Higgs scale, both positive energies in joules.</p>
+<div class="eq">x = v / L<br>(λv) / (λL) = x &nbsp; for λ &gt; 0</div>
+<p>A common multiplier disappears from the ratio. To tell whether either scale has changed relative to a third standard, we would need a further ratio.</p>
+<details open><summary>Conventions for the five derivations</summary>
+<p>Each event uses one local frame. Masses are rest masses in kg, ν counts cycles per second, c is the speed conversion in m/s and h is Planck’s constant in J s. Ratios compare like quantities at the same event. All logarithms below have dimensionless positive arguments. A prime means differentiation with respect to x.</p></details>
+</section>
+<section id="M">
+<b>02 &nbsp; / &nbsp; Conditional derivation · STO S1–S2</b>
+<h2>Which masses respond differently?</h2>
+<p>Assume fixed nonnegative dimensionless coefficients for each species i. Write its positive rest energy as</p>
+<div class="eq">mᵢc² = aᵢL + bᵢv = L gᵢ(x)<br>gᵢ(x) = aᵢ + bᵢx</div>
+<p>Divide A by B to cancel L. Differentiate the logarithm of the quotient, using d ln gᵢ = (xbᵢ/gᵢ) d ln x.</p>
+<div class="eq">r = m<sub>A</sub>/m<sub>B</sub> = g<sub>A</sub>/g<sub>B</sub><br>fᵢ = xbᵢ/gᵢ<br>d ln r = (f<sub>A</sub> − f<sub>B</sub>) d ln x</div>
+<p>With D = b<sub>A</sub>a<sub>B</sub> − a<sub>A</sub>b<sub>B</sub>, the slope difference is xD/(g<sub>A</sub>g<sub>B</sub>). Its sign is fixed throughout the positive domain.</p>
+<details open><summary>Finite changes and inversion</summary>
+<p>Subtract the two fractions at events 1 and 2. The constant and quadratic terms cancel in the numerator.</p>
+<div class="eq">r₂ − r₁ = D(x₂ − x₁) / [g<sub>B</sub>(x₂) g<sub>B</sub>(x₁)]<br>x = (a<sub>A</sub> − ra<sub>B</sub>) / (rb<sub>B</sub> − b<sub>A</sub>)</div>
+<p>The inverse requires known coefficients, a nonzero denominator and an admissible positive solution. When D = 0 the rows are proportional and r carries no information about x. When both b terms vanish this is automatic. At fixed positive aᵢ the response tends to zero as x approaches zero.</p></details>
+</section>
+<section id="C">
+<b>03 &nbsp; / &nbsp; Independent transition model</b>
+<h2>What does a clock compare?</h2>
+<p>Specify positive differentiable transition functions Fᵢ. Assume each gap depends on the scales through the following law, with all other dimensionless inputs fixed.</p>
+<div class="eq">hνᵢ = ΔEᵢ = L Fᵢ(x)<br>s = ν<sub>A</sub>/ν<sub>B</sub> = F<sub>A</sub>/F<sub>B</sub></div>
+<p>Taking the logarithmic differential of each factor gives</p>
+<div class="eq">Kᵢ = x Fᵢ′ / Fᵢ<br>d ln s = (K<sub>A</sub> − K<sub>B</sub>) d ln x</div>
+<p>Equal K values erase the first-order signal. The rest energy alone leaves the gap unspecified. Even at fixed total ground-state energy, different excited levels give different frequencies.</p>
+<details open><summary>Recovering the STO S4 minor</summary>
+<p>The <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/scale.py#L3-L23">STO Compton assumption</a> takes rates proportional to mass. With Fᵢ = qᵢgᵢ for fixed positive qᵢ, s = (q<sub>A</sub>/q<sub>B</sub>)r. Independent transition functions relax that assumption. For qᵢ = 1, form the two-by-two gap matrix with species as rows and events as columns. Expand its determinant.</p>
+<div class="eq">det(ΔE) = −D (L₁v₂ − L₂v₁)</div>
+<p>Its units are J². For general proportional rates multiply by q<sub>A</sub>q<sub>B</sub>. Divide by h² for the frequency determinant. With positive entries, a zero minor means equal frequency ratios across this pair of events. Either D = 0 or x₁ = x₂ suffices and together these alternatives exhaust this linear case.</p></details>
+</section>
+<section id="B">
+<b>04 &nbsp; / &nbsp; Criterion and counterexample</b>
+<h2>When do the ratios agree?</h2>
+<p>Set μ = f<sub>A</sub> − f<sub>B</sub> and κ = K<sub>A</sub> − K<sub>B</sub>. Subtract the log slopes.</p>
+<div class="eq">d ln(s/r) / d ln x = κ − μ</div>
+<p>At one x the sensitivities agree exactly when κ = μ. On a connected interval where this holds everywhere, integration gives s = Cr for one positive constant C. Conversely, differentiation recovers equal slopes. A single calibration fixes C. Absolute equality requires C = 1.</p>
+<div class="note"><b>Rejected shortcut · one matching slope</b>
+<p>Take g<sub>A</sub> = 1 + x, g<sub>B</sub> = F<sub>B</sub> = 1 and F<sub>A</sub> = (1 + x)[1 + (x − 1)²]. At x = 1 both ratios equal 2 and both slopes equal ½. At x = 2 the mass ratio is 3 and the clock ratio is 6.</p>
+The finite changes are factors of 3/2 and 3. Agreement at one point cannot justify extrapolation.</div>
+</section>
+<section id="N">
+<b>05 &nbsp; / &nbsp; Conditional consequence</b>
+<h2>Eliminate the common variation</h2>
+<p>Multiply the mass differential by κ and the clock differential by μ. Subtract to remove d ln x without dividing by either response.</p>
+<div class="eq">κ d ln r − μ d ln s = 0</div>
+<p>If μ ≠ 0, the predicted local clock response is (κ/μ) d ln r. For a finite prediction, invert r at both endpoints and evaluate s with known transition functions. A constant local slope ratio across the entire interval also permits direct integration.</p>
+<details open><summary>Where the test loses information</summary>
+<p>For μ = 0 and κ ≠ 0 only the mass differential must vanish. Reverse the roles if κ = 0 and μ ≠ 0. If both vanish the eliminated equation is empty, although the original model requires both differentials to vanish. Fixed x also makes both vanish.</p>
+<p>Let a second positive parameter y contribute α d ln y and β d ln y to the mass and clock responses respectively. Substitution changes the left side to</p>
+<div class="eq">(κα − μβ) d ln y</div>
+<p>Parallel response vectors hide the second parameter. For example, r = xy and s = (xy)² satisfy the null relation for any y. A vanishing residual cannot identify a unique cause.</p></details>
+<div class="note"><b>Next question</b><br>Can a third transition separate two independent changes? Its response must add a direction missing from the first two measurements.</div>
+</section>
+</article></main>
+<footer id="sources"><div>
+<small>Source record · R170 / E-127</small>
+<p><a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L66-L69">Special Theory of Objectivity · S1–S4 · 27f8d86</a> supplies the linear model and the minor. S3 requires dynamics and is outside this chapter. The independent gap functions are a conditional extension.</p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R170">Plan and exact checks</a> · Run <code>.venv/bin/python experiments/R170/check.py</code> in EUREKA. The checks cover selected identities. Physical validity and novelty remain open.</p>
+</div></footer>
+<script>
+const links=[...document.querySelectorAll('nav a')];
+function mark(){
+ let id='X';
+ for(const section of document.querySelectorAll('section')) if(section.getBoundingClientRect().top<=90) id=section.id;
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-2) id='sources';
+ for(const a of links) if(a.hash==='#'+id) a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
+}
+addEventListener('scroll',mark);mark();
+let folded=[];
+onbeforeprint=()=>{folded=[...document.querySelectorAll('details:not([open])')];folded.forEach(d=>d.open=true)};
+onafterprint=()=>folded.forEach(d=>d.open=false);
+</script>
+</html>
