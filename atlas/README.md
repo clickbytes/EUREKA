@@ -1165,9 +1165,9 @@ graph TD
 | F04 | Plate | DERIVED | F/A <= peak <= 2F/A | F>=0 and A>0 | R63 |
 | D01 | Historical comparison | DERIVED | loss L/c² leaves common offset free | no recoil | R01 |
 
-## [P019](../papers/P019/paper.pdf) · revision 1
+## [P019](../papers/P019/paper.pdf) · revision 2
 
-- **A01** Forward flat inertial motion, ideal clock, rest endpoints, proper acceleration bound a>0 and nonnegative w with cap C
+- **A01** Forward rectilinear motion in a flat inertial lab, ideal clock, T>0, rest endpoints, absolutely continuous w=gamma v in lab time, signed proper acceleration of magnitude at most a>0 almost everywhere, 0<=w<=C with C infinite if uncapped
 - **A02** Stationary rectangular strip with nonnegative pressure uniform across width and Lipschitz bound G, free endpoints
 
 | ID | Model | Status | Expression | Domain | Check |
@@ -1178,10 +1178,10 @@ graph TD
 | F04 | Minimum proper time | DERIVED | tau_min=H(P)+q h(P)+T-2P/a-q | P=min(K,A^-1(D)); q=(D-A(P))/v(P); D=0 separately | R66 |
 | F05 | Peak pressure | DERIVED | S/L <= peak <= sqrt(2GS) for S<=GL²/2; else S/L+GL/2 | G>0; G=0 uniform; free endpoints | R66 |
 
-## [P020](../papers/P020/paper.pdf) · revision 1
+## [P020](../papers/P020/paper.pdf) · revision 2
 
-- **A01** Flat forward rectilinear motion, fixed endpoint w values, proper acceleration bound and speed cap
-- **A02** Standard relativistic energy at fixed inertial mass and rest endpoints
+- **A01** Flat forward rectilinear motion, ideal clock, T>0, fixed endpoint w values, absolutely continuous w=gamma v in lab time, |dw/dt|<=a almost everywhere for a>0, 0<=w<=C
+- **A02** A01 with rest endpoints and standard relativistic kinetic energy at fixed positive inertial mass
 - **A03** Strip pressure nonnegative and Lipschitz, exact point sensor and force
 - **A04** Rectangle nonnegative Euclidean Lipschitz pressure, free boundary
 
@@ -1193,10 +1193,10 @@ graph TD
 | F04 | Sensor pressure | DERIVED | min_y integral e_y <= S <= integral u_P | reachable peak location y and sensor q | R67 |
 | F05 | Rectangular pressure | DERIVED | M_max=J^-1(F), quarter disk (12 G² F/pi)^(1/3) | G>0, quarter disk support <= min sides | R67 |
 
-## [P021](../papers/P021/paper.pdf) · revision 1
+## [P021](../papers/P021/paper.pdf) · revision 2
 
-- **A01** Constant mass standard relativistic point-particle, P019 rest-to-rest, positive laboratory mechanical work
-- **A02** Stationary strip, global Lipschitz pressure, finite exact sensor positions and bounded pressure intervals
+- **A01** Standard relativistic point particle of constant mass m>0, forward straight motion in a flat inertial lab from rest to rest over T>0, absolutely continuous w=gamma v in lab time, 0<=w<=C, |dw/dt|<=a almost everywhere for a>0, cumulative positive laboratory mechanical work
+- **A02** Stationary strip, nonnegative width-uniform Lipschitz pressure, nonempty finite set of exact sensor positions, closed intervals 0<=l_i<=u_i<infinity
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
@@ -1206,19 +1206,19 @@ graph TD
 | F04 | Sensor envelopes | DERIVED | l_i<=u_j+G&#124;x_i-x_j&#124;; F in [b integral ell,b integral u] | nonnegative interval records | R68 |
 | F05 | Exact force and peak | DERIVED | min_y integral max(ell,P-G&#124;x-y&#124;)<=F/b<=integral min(u,P) | reachable peak with compact location set | R68 |
 
-## [P022](../papers/P022/paper.pdf) · revision 1
+## [P022](../papers/P022/paper.pdf) · revision 2
 
-- **A01** STO moving-calorimeter at 27f8d868: isolated symmetric conserved tensor and finite moments
-- **A02** STO causal energy flux, nonnegative energy density and R>0
+- **A01** STO moving-calorimeter at 27f8d868. Isolated symmetric conserved tensor, future timelike total four-momentum, finite differentiable moments and vanishing weighted boundary fluxes.
+- **A02** Nonnegative energy density, causal flux |c²g|≤ce including vacuum, and R>0.
 - **A03** SEED 04680c8c homogeneity, new observed-rate norm with affine share from time-matters 4ba43553
 - **A04** time-matters D1-068 continuum control and conditional local integration of constant shares
 - **A05** time-matters reviews/moving-calorimeter finite transfer, independently calibrated labels, fixed p
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Trace correction | DERIVED | tau_X=integral L dt/(Mc²)+gamma_V [R Rdot]/c² | isolated inertial centroid | R69 |
+| F01 | Trace correction | DERIVED | Delta tau_X=integral L dt/(Mc²)+gamma_V [dI/dt]/(2c²), I=integral e &#124;x−X&#124;² d³x/E | Inertial centroid of the isolated whole. For e≥0 and R=√I>0 use dI/dt=2R Rdot. | R69 |
 | F02 | Spread slack | DERIVED | c²-V²-Rdot²=<c²-u²>+<&#124;u-V-(Rdot/R)r&#124;²> | R>0 | R69 |
-| F03 | Observed-rate norm | CONDITIONAL | f=1+(sqrt(1+(1-b)² z²)-1)/(1-b) | conditional norm; b in [0,1) | R69 |
+| F03 | Observed-rate norm | CONDITIONAL | f=1+(sqrt(1+(1-b)² z²)-1)/(1-b) | Conditional observed-rate norm, b in [0,1), f(0)=1, f′(0)=0, f″>0. | R69 |
 | F04 | Integrated shares | CONDITIONAL | C_i=b_i T+(1-b_i) tau; unknown shares r<=min c_i | continuum integration premise | R69 |
 | F05 | Transfer inverse | CONDITIONAL | delta=U-(q²-s²)/(2s), s=y-U+sqrt(U²+q²) | q=&#124;pc&#124;>0, 0<s<q | R69 |
 
@@ -1238,7 +1238,7 @@ graph TD
 | F04 | Conformal cycles | CONDITIONAL | dC_tilde=dC; species double ratio=(N1/N2)^(beta_A-beta_B) | universal rescaling vs separate exponent model | R70 |
 | F05 | TOV pressure inversion | DERIVED | m²=(8pi/G)integral r⁴(-dP) (1-chi)/((1+w)(1+eta)); m<=m_N; for w<=W, m>=m_N/sqrt(1+16W+3W²) | A05. Pointwise lower multiplier from uniform caps on chi,w,eta. Integrated lower multiplier requires only a finite uniform w cap in this domain (R202/F01). | R70 |
 
-## [P024](../papers/P024/paper.pdf) · revision 1
+## [P024](../papers/P024/paper.pdf) · revision 2
 
 - **A01** time-matters D1-065 continuum model at 4ba43553, fixed U0, shares b in [0,1]
 - **A02** Calibrated C1 velocity and rate fields on simply connected rectangle
@@ -1249,7 +1249,7 @@ graph TD
 | F01 | Carrier homogeneity | DERIVED | H/U=b(1-q)+sqrt(z²+[1-b(1-q)]²); fixed-baseline one-variable form iff b=0 | U,M,U0 positive | R71 |
 | F02 | Calibrated norm | DERIVED | beta²+((R-b)/(1-b))²=1; beta²+R²-1=b(1-g0)[b+(2-b)g0] | b<1 for calibrated quotient | R71 |
 | F03 | Finite gap | DERIVED | Rbar_p=b+(1-b)(Mprime+M)/(Eprime+E); Rbar_v=b+gamma(1-b) | both gap endpoints positive | R71 |
-| F04 | Mixed partial compatibility | DERIVED | R_p=v_x; hybrid residual=b c² p U/E³ | candidate mixed model with U=U0+x | R71 |
+| F04 | Mixed partial compatibility | DERIVED | R_p=v_x; hybrid residual=b c² p U/((pc)²+U²)^(3/2) | Hybrid uses U=U0+x in both root factors. Native D1 uses M=U0+(1−b)x. | R71 |
 | F05 | Transfer network | CONDITIONAL | &#124;&#124;Pi b&#124;&#124;<=&#124;&#124;delta&#124;&#124;/sigma_plus; delta=S^T b | rank n-1 and p nonzero for inverse | R71 |
 
 ## [P025](../papers/P025/paper.pdf) · revision 1

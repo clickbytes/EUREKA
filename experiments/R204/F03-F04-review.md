@@ -13,3 +13,10 @@ For the additional norm set $k=1-b$ and $R_b=b+kg$. With $f''>0$ its derivative 
 Checked time-matters 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1, proofs/D1-065.md item 4 and proofs/D1-068.md item 5, against [P024](../../papers/P024/paper.tex). The continuum substitution assigns energy units to $pc,U_0,x,M$. At fixed $p,U_0,b$, the response is $H_x=b+(1-b)M/E$, where $E$ denotes the root term. Holding $z=pc/U$ instead serves a different purpose, namely comparing $H/U$ at different $U$. For $U_0>0$ the resulting $q=U_0/U$ varies. Its derivative in the ratio is $b(M/E-1)$, strictly negative for positive share and nonzero momentum. At rest the ratio is one for all shares. If one set $U_0=0$ outside the stated domain, $q$ would stay zero and the fixed-baseline test would fail.
 
 An exact control uses $b=1/2$, $(U_0,x,pc)=(3,2,3)$ J. Thus $M=4$ J, $E=5$ J, $U=5$ J, $H=6$ J. The bare norm residual is $(3/5)^2+(9/10)^2-1=17/100$, while the calibrated rate is $4/5$ and restores the unit norm. At the same $z=3/5$ take $(U_0,x,pc)=(3,7,6)$ J. Then $H/U=(7+\sqrt{313})/20>6/5$. Scaling the baseline with the other energies would instead preserve the ratio. Calibration by division through $1-b$ is unavailable at $b=1$. At rest the rate is independent of $b$. An observed first-order phase response does not itself specify a finite heating protocol.
+
+**Conditional pass after clarification.** Both revised sheets now specify the required parameter ranges. The [F03 argument](F03.md) correctly distinguishes equality of two squared norms at an isolated negative response from global agreement. In [F04](F04.md), the derivative lower bound must apply to the forward signal over the entire segment to each proposed transfer. Strictly increasing slope gives strict slack for nonzero transfers, even at a corner attaining the relaxed singular-vector bound. This addresses the earlier ambiguity in [R71](../R71/network.md). Both exact scripts passed on replay.
+
+~~~sh
+.venv/bin/python -B experiments/R204/F03.py
+.venv/bin/python -B experiments/R204/F04.py
+~~~
