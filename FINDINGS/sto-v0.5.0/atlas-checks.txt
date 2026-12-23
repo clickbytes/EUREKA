@@ -40,3 +40,14 @@ file-test
 print
 [{"width":320,"wide":[],"broken":0,"scroll":320},{"width":390,"wide":[],"broken":0,"scroll":390},{"width":768,"wide":[],"broken":0,"scroll":768},{"width":1280,"wide":[],"broken":0,"scroll":1280}]
 Pages:           196
+
+Wed Dec 23 22:22:36 UTC 2026
+Follow-up 8cd808e, Firefox 153.5 ESR. First screen test at 320px had [zero-based block, excess pixels] [[165,4],[187,5],[192,3]].
+Final source with padding adjustment
+eef369f7464d25ce857dd5093793810bbbef4bcea04ccc41e50bacd3ca037f4d  atlas/sto.html
+Firefox headless layout probe opened all article details. 249 blocks and 675 math elements, zero overflow and zero missing annotations or short boxes at 320, 390, 768 and 1280 px. Chromium offline replay and layout results follow.
+### Result
+{"steps":165,"widths":[320,390,768,1280],"symbolHits":1355}
+### Result
+[{"width":320,"wide":[],"broken":0,"scroll":320},{"width":390,"wide":[],"broken":0,"scroll":390},{"width":768,"wide":[],"broken":0,"scroll":768},{"width":1280,"wide":[],"broken":0,"scroll":1280}]
+PASS 249 blocks, 598 display lines, 77 inline expressions
