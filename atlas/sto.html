@@ -109,7 +109,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>22 chapters · 110 derivation steps · Conditional models and counterexamples</p>
+<p>23 chapters · 115 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#X"><small>01–05</small>Clocks &amp; ratios</a>
 <a href="#R175-F01"><small>06–10</small>Motion &amp; duration</a>
@@ -287,6 +287,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R191-F03">03 · Three waits</a>
 <a class="step" href="#R191-F04">04 · Least span</a>
 <a class="step" href="#R191-F05">05 · Alternate law</a>
+</details>
+<details><summary>23 · Cubic response</summary>
+<a class="step" href="#R192-F01">01 · Third moment</a>
+<a class="step" href="#R192-F02">02 · Two squares</a>
+<a class="step" href="#R192-F03">03 · Four waits</a>
+<a class="step" href="#R192-F04">04 · Mirror pair</a>
+<a class="step" href="#R192-F05">05 · Redundant response</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -1453,6 +1460,48 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <div class="note"><b>Two readings from Chapter 21</b><br>For unit endpoints and band [1/5,9/5], the pair (1,9/8) excludes the affine law and gives an unattained quadratic span infimum θ₀/√2. At (1,1) the quadratic law forces constancy. The affine law permits an excursion.</div>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R191">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-148</a></p>
 </section>
+<section id="R192-F01">
+<b>Chapter 23 &nbsp; / &nbsp; R192 · F01 · Third moment</b>
+<h2>Does one side of the mean contribute more?</h2>
+<div class="path">Builds on <a href="#R191-F01">R191/F01</a><a href="#R191-F03">R191/F03</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R192/RUN-001.md">Evidence E-149</a></div>
+<p>Add a fourth calibrated transition D. Let the four rates divided by their reference values be 1, x, x² and x³ on the <a href="#R191-F01">same continuous thermal path</a>. Again divide unwrapped counts by their reference rates, then compare A, C and D to B. The three positive ratios are X, Y and Z.</p>
+<div class="eq">μ = 1/X &nbsp; · &nbsp; V = Y/X − μ²<br>K = ⟨(x − μ)³⟩<br>= Z/X − μ³ − 3μV</div>
+<p>The signed third central moment K emphasizes large deviations from the mean. Every average here is uniform in proper time. If V = 0 only constant x = μ fits and Z must equal μ². Check the band and endpoints first.</p>
+</section>
+<section id="R192-F02">
+<b>R192 · F02 · Two squares</b>
+<h2>How far can the third moment move?</h2>
+<p>Write y = x − μ, L = μ − ℓ and R = u − μ. For variation the previous chapter requires 0 &lt; V &lt; LR and L,R &gt; 0. Both (y + L)(y − t)² and (R − y)(y + s)² are nonnegative for any t and s.</p>
+<div class="eq">K + (L − 2t)V + Lt² ≥ 0<br>−K + (R − 2s)V + Rs² ≥ 0</div>
+<p>Minimize these averages at t = V/L and s = V/R. Equality would confine the entire profile to the two zeros of one polynomial. A continuous varying profile cannot do that.</p>
+<div class="eq">V²/L − LV &lt; K &lt; RV − V²/R</div>
+</section>
+<section id="R192-F03">
+<b>R192 · F03 · Four waits</b>
+<h2>Do the bounds leave any gaps?</h2>
+<p>Two centered levels −c and d carry mean zero when their time fractions are d/(c + d) and c/(c + d). Their variance is cd and third moment is cd(d − c).</p>
+<p>The pairs (c,d) = (L,V/L) and (V/R,R) give the lower and upper limiting moments. Any strict intermediate value comes from a mixture of the pairs. The four ordered levels are distinct, and each has a positive share.</p>
+<div class="eq">−L &lt; −V/R &lt; V/L &lt; R</div>
+<p>Connect the four levels and the endpoints with short ramps. Correct the waits to restore the moments of degrees 0, 1, 2 and 3. The four-node matrix is invertible because its determinant is the product of nonzero pairwise differences. Short enough ramps preserve positive waits.</p>
+</section>
+<section id="R192-F04">
+<b>R192 · F04 · Mirror pair</b>
+<h2>Reflection and time reversal give different tests</h2>
+<p>Use band [1/2,3/2], unit endpoints, μ = 1 and V = 1/8. The third moment lies strictly between −1/32 and 1/32, so</p>
+<div class="eq">Z = μ² + 3V + K/μ<br>43/32 &lt; Z &lt; 45/32</div>
+<details open><summary>Build a pair with Z = 133/96 and 131/96</summary>
+<p>Move y from 0 to −1/2, up to 1/2 and back to 0 at speed 8 per unit of normalized time. Pause during the ascent at −1/2, −1/4, 1/4 and 1/2 for fractions 7/72, 24/72, 8/72 and 15/72. The ramps last 1/4 of the window in total. The centered moments are 0, 1/8 and 1/96.</p>
+<p>Reflect y to −y. Only the odd moments change sign, leaving the mean at zero and the variance unchanged. Reverse the order in time instead and all integrated counts stay fixed. Equal endpoints keep both histories admissible.</p></details>
+</section>
+<section id="R192-F05">
+<b>R192 · F05 · Redundant response</b>
+<h2>When is a fourth count predictable?</h2>
+<p>Keep the first three laws but use (1 + x²)/2 for D. Its count in calibration units is the mean of the corresponding counts for A and C. Dividing by the same B reading gives</p>
+<div class="eq">Z = (X + Y)/2</div>
+<p>In the mirror example both paths now give 17/16. Any discrepancy rejects this particular response under the observation assumptions. Agreement supplies no new moment.</p>
+<div class="note"><b>What changes in a finite measurement?</b><br>Three ratios built from the same reference must share one possible B reading. Independent error bars can hide a contradiction.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R192">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-149</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -1481,6 +1530,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R189">Chapter 20 · Thermal endpoints · R189</a> · <code>.venv/bin/python experiments/R189/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R190">Chapter 21 · Thermal clocks · R190</a> · <code>.venv/bin/python experiments/R190/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R191">Chapter 22 · Temperature span · R191</a> · <code>.venv/bin/python experiments/R191/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R192">Chapter 23 · Cubic response · R192</a> · <code>.venv/bin/python experiments/R192/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];

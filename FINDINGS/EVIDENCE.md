@@ -189,3 +189,4 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-146 · [R189](../experiments/R189/RUN-001.md). A balanced expanding wall can cool while gaining rest energy. A different wall law reverses the sign.
 - E-147 · [R190](../experiments/R190/RUN-001.md) · [P099@1](../papers/P099/paper.pdf). Three distinct calibrated power responses give a conditional test of constant temperature from two integrated count ratios. An affine response can hide a smooth excursion even in the absolute counts.
 - E-148 · [R191](../experiments/R191/RUN-001.md). Two moments give a sharp span infimum. Continuity excludes two-edge saturation for a varying temperature.
+- E-149 · [R192](../experiments/R192/RUN-001.md). A cubic count detects a signed third moment. Smooth dwell corrections realize the entire open interval.
