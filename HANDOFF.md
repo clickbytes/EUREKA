@@ -677,3 +677,15 @@ Replay with `.venv/bin/python experiments/B02/check.py` and `.venv/bin/python to
 .venv/bin/python tools/check.py --analytical --pins
 git diff main --check
 ```
+
+### 2026-12-23 · Chapter 03 complete
+
+[R172 / E-129](experiments/R172/RUN-001.md), plan b4c669d, checked 2f236f4. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Five targets in about two minutes from plan to verification. Playwright checked all 16 links at widths 390 and 1280. Next freeze a raw-error question for shared references. Graph raw errors → ratios → joint compatibility → common direction → false classification.
+
+```sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python experiments/R172/check.py
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+git diff main --check
+```

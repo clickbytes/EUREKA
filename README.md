@@ -2,7 +2,7 @@
 
 [STO formula atlas · Offline HTML](atlas/sto.html) · [Derivation tree](docs/STO-FORMULA-TREE.md)
 
-[Work on the atlas](docs/STO-WORKFLOW.md) · [Chapter 02 · Three clocks](experiments/R171/RUN-001.md)
+[Work on the atlas](docs/STO-WORKFLOW.md) · [Chapter 02 · Three clocks](experiments/R171/RUN-001.md) · [Chapter 03 · Fourth clock](experiments/R172/RUN-001.md)
 
 [Session 15 · Duration, aperture and phase anchors](FINDINGS/session-15.md)
 
