@@ -1,0 +1,371 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P099 / REV 1}
+\input{../style.tex}
+\newcommand{\dif}{\,\mathrm{d}}
+\begin{document}
+\banner{WORKING PAPER}
+\titleline{Can three clocks detect a temperature excursion?}
+A thermometer has the same reading before and after an experiment.
+Could the sample have heated and cooled in between?
+We study ideal co-located transitions with prescribed thermal responses.
+For three distinct power exponents, two calibrated count ratios decide
+constancy on a finite interval. They need no time ordering of the readings.
+We show where the inference fails when a response is redundant.
+
+\heading{01 \quad Two different endpoint laws \hfill F01}
+Let $\theta$ be a local temperature in kelvin and
+$x=\theta/\theta_0$ with $\theta_0>0$ a calibration temperature.
+It need not be the initial temperature. Assume reversible transition
+gaps $h\nu_j$ in joules, where $h$ is Planck's constant in J s,
+and positive rest rates $\nu_j=\nu_{j0}x^{k_j}$ in Hz.
+Hold all other inputs fixed. For $a=k_A-k_B$,
+\[
+ r=\frac{\nu_A}{\nu_B}=\frac{\nu_{A0}}{\nu_{B0}}x^a,
+ \qquad \frac{r_f}{r_i}=\left(\frac{\theta_f}{\theta_i}\right)^a,
+ \qquad \frac{\mathrm d\ln r}{\mathrm d\ln x}=a.
+\]
+The double ratio cancels the stable prefactors. A known nonzero $a$
+recovers the temperature ratio by taking the power $1/a$.
+Equal exponents leave $r$ fixed even when both rates change.
+Changing the standard to $\lambda\theta_0$ requires replacing
+$\nu_{j0}$ by $\lambda^{k_j}\nu_{j0}$ for $\lambda>0$.
+Changing the reference transition also has a definite rule.
+Write $b=k_C-k_B$. Dividing $A/B$ by $C/B$ at a matched
+event gives $A/C$, with slope $a-b$. The reciprocal $B/C$
+has slope $-b$. These are algebraic changes of reference.
+
+\heading{A common energy can also give a fixed ratio}
+Consider instead two equilibria of the same freely balanced spherical
+receiver from R189. The wall energy scales as area to the power
+$0<\alpha\le 1$. The rest energy $E$ includes both radiation and
+wall. Keep the material constants fixed. Inverting the endpoint
+temperature relation and separately assuming $\nu_j=q_j E/h$
+with fixed dimensionless $q_j>0$ gives
+\[
+ \frac{\nu_{jf}}{\nu_{ji}}=\frac{E_f}{E_i}
+ =\left(\frac{\theta_f}{\theta_i}\right)^{8\alpha/(2\alpha-3)},
+ \qquad r=\frac{q_A}{q_B}.
+\]
+Each rate has negative log slope in temperature. At $\alpha=1$,
+an energy gain by a factor $5/4$ gives
+$\theta_f/\theta_i=(5/4)^{-1/8}<1$ while both rates grow by $5/4$.
+A constant ratio alone cannot identify this coupling.
+
+\heading{What the comparison can distinguish}
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}lll@{}}
+\hline
+Coupling & Rate log slope & Ratio log slope \\
+\hline
+Separate gaps & $k_j$ & $a$ \\
+Equal exponents & $k_A=k_B$ & $0$ \\
+Common receiver energy & $8\alpha/(2\alpha-3)$ & $0$ \\
+\hline
+\end{tabular}
+\end{center}
+We make no assumption about the transient during absorption.
+From here on, prescribe the thermal path independently and use the
+separate gap laws.
+
+\newpage
+\banner{INTEGRATED CYCLES}
+\titleline{Which clock supplies the weight?}
+\heading{02 \quad The observation window \hfill F02}
+Use the same timelike path for $A,B,C$. Let the elapsed proper time
+be $T>0$ seconds and write $s=\tau/T$. Assume a continuous profile
+$x(\tau)\in[\ell,u]$ with $0<\ell\le u<\infty$ and specified initial
+and final values. Use local rates without backreaction, hysteresis or
+line broadening. In particular assume an ideal readout of unwrapped
+phase increments $\Delta\Phi_j$ in radians. Integrate the defining
+relation $\mathrm d\Phi_j=2\pi\nu_j\dif\tau$ to obtain real cycles
+\[
+ M(k)=\int_0^1 x(Ts)^k\dif s,\qquad
+ N_j=\frac{\Delta\Phi_j}{2\pi}
+     =\int_0^T\nu_j\dif\tau=T\nu_{j0}M(k_j).
+\]
+The units are Hz times seconds. Finite positive rates give positive
+counts even on a short window. At $x=z$ throughout, $M(k)=z^k$.
+
+\heading{Divide after integrating}
+Substitute $\nu_A=r\nu_B$ in $N_A$. With
+$\mathrm dP=\nu_B\dif\tau/N_B$ we have $\int\dif P=1$ and
+$N_A/N_B=\int r\dif P$. Each time slice contributes in proportion
+to its share of the cycles of $B$. We use only the two calibrated
+ratios
+\[
+ \boxed{\begin{aligned}
+ X&=\frac{\nu_{B0}N_A}{\nu_{A0}N_B}
+    =\frac{M(k_A)}{M(k_B)}=\int x^a\dif P,\\
+ Y&=\frac{\nu_{B0}N_C}{\nu_{C0}N_B}
+    =\frac{M(k_C)}{M(k_B)}=\int x^b\dif P.
+ \end{aligned}}
+\]
+A constant reference gives uniform weighting. On shrinking windows,
+local extrema squeeze each ratio toward its own instantaneous
+calibrated value. Exactly zero duration would give $0/0$.
+
+\heading{A pulse with identical endpoint temperatures}
+Take $x(Ts)=1+s(1-s)$ and $(k_A,k_B,k_C)=(2,1,3)$. Expand
+using $w=s(1-s)$ with means $1/6,1/30,1/140$ for $w,w^2,w^3$.
+\[
+ M(1)=\frac76,\quad M(2)=\frac{41}{30},\quad M(3)=\frac{45}{28},
+ \qquad X=\frac{41}{35},\quad Y=\frac{135}{98}.
+\]
+The uniform mean of the instantaneous calibrated $A/B$ ratio is
+$7/6$, below $X$ by $1/210$. The warmer part contributes more
+cycles of $B$.
+
+\heading{A finite counter can lose the signal}
+For $T=1$ s and $\nu_{j0}=1$ Hz, $A$ and $B$ each complete one
+revolution. A phase-zero crossing counter on $(0,T]$ reports
+$\lfloor f+N_j\rfloor-\lfloor f\rfloor$ given starting phase $f$
+in cycles. At $f=3/4$ this gives two and one. A wrapped phase
+increment alone also loses information. Both $1/4$ and $5/4$
+cycles give $\pi/2$ modulo $2\pi$.
+
+\newpage
+\banner{SMOOTH COUNTEREXAMPLES}
+\titleline{Keep the endpoints. Change the waiting times.}
+\heading{03 \quad A pair for arbitrary endpoints \hfill F03}
+Take $\ell<u$ and any $x_i,x_f\in[\ell,u]$. Reuse the same three
+ramps in both histories, each of duration $T/6$. Go from $x_i$
+to $\ell$, from $\ell$ to $u$, then from $u$ to $x_f$. Insert the
+two waits shown below. The widths represent proper time.
+
+\definecolor{clay}{HTML}{984422}
+\newcommand{\segment}[3]{\colorbox{#1}{\makebox[#2pt][c]{\color{white}\rule[-6pt]{0pt}{21pt}#3}}}
+\newcommand{\ramp}{\segment{ink}{60}{ramp}}
+\begin{center}
+{\setlength{\fboxsep}{0pt}\small\sffamily
+\ramp\segment{sea}{45}{low}\ramp\segment{clay}{135}{high}\ramp\\[3pt]
+\ramp\segment{sea}{135}{low}\ramp\segment{clay}{45}{high}\ramp\\[5pt]}
+{\small $T/8$ at the lower edge in the first history, $3T/8$ in the second.}
+\end{center}
+To join smoothly, take $g(z)=e^{-1/z}$ for $z>0$ and zero otherwise.
+On each ramp use the fraction $z\in[0,1]$ of its own duration.
+Interpolate between the endpoint values with weight
+$g(z)/(g(z)+g(1-z))$. Its positive-order derivatives vanish at both
+ends because $z^{-n}e^{-1/z}\to0$ for every integer $n\ge0$ as
+$z\to0^+$. A ramp may have zero amplitude.
+
+\heading{Count difference}
+Let $t$ be the lower wait. The three ramps contribute the same
+$F_j$ cycles to either history, since the local law has no memory.
+\begin{align*}
+ N_j(t)&=F_j+t\nu_j(\ell)+(T/2-t)\nu_j(u),\\
+ N_j(3T/8)-N_j(T/8)&=\frac{T}{4}\,[\nu_j(\ell)-\nu_j(u)].
+\end{align*}
+This is nonzero for every $k_j\ne0$, including negative powers.
+At $k_j=0$ the count is always $T\nu_{j0}$.
+
+\heading{Can both counts change in the same proportion?}
+Differentiate the quotient $R=N_A/N_B$ with respect to the lower
+wait $t$, holding the total window fixed.
+\[
+ N_B\frac{\mathrm dR}{\mathrm dt}
+ =\nu_B(\ell)\,[r(\ell)-R]-\nu_B(u)\,[r(u)-R].
+\]
+Both dwells have positive duration for $0<t<T/2$. For $a>0$
+the weighted mean satisfies $r(\ell)<R<r(u)$, so both signed
+terms are negative. For $a<0$ both are positive. Thus $X$ changes
+strictly unless $a=0$. Replacing $A$ by $C$ gives the same test for
+$b$. If the band collapses to a point, there is only one possible
+profile.
+
+\heading{Changing the time coordinate}
+In a flat inertial lab let $\gamma=\mathrm dt_{\rm lab}/\mathrm d\tau$
+along a specified timelike path. Integrate $\nu_j\dif t_{\rm lab}/\gamma$
+between the same events. For $x=1+s$ and independently prescribed
+$\gamma=2+s$, the lab window is $5T/2$. For $(k_A,k_B)=(1,0)$
+the correct $X$ is $3/2$. Omitting the conversion gives
+$\int_0^1 x\gamma\dif s/\int_0^1\gamma\dif s=23/15$.
+These are coordinate labels on the path, with no propagation delay.
+
+\newpage
+\banner{ATTAINABLE RATIOS}
+\titleline{Which bounds can a clock reach?}
+\heading{04 \quad A mean with full support \hfill F04}
+Assume $\ell<u$ and $a\ne0$. Let $z$ denote a target for $X$.
+Each open subinterval of time has positive $P$ weight, so
+\[
+             \min(\ell^a,u^a)\le X\le\max(\ell^a,u^a).
+\]
+Any excursion from one edge of the band persists on an interval by
+continuity. Hence reaching an extremal ratio requires a constant
+profile at that edge, possible exactly when both prescribed endpoints
+are there. If $a=0$, then $X=1$. If $\ell=u$, then $X=\ell^a$.
+
+\heading{Every interior target is possible}
+Shorten the three ramps of F03 to $\varepsilon$ seconds each, with
+no imposed derivative bound. All remaining time at one edge makes
+$X$ approach its power as $\varepsilon\to0^+$. The rates are bounded
+and the limiting denominator is positive. For small enough
+$\varepsilon$, the two extreme allocations bracket any interior $z$.
+Varying the wait continuously therefore realizes $z$.
+
+For an explicit construction multiply the equation $X-z=0$ by
+$\operatorname{sgn}(a)\int_0^T x^{k_B}\dif\tau$. Define
+\[
+ H(x)=\operatorname{sgn}(a)x^{k_B}(x^a-z),\qquad
+ L=-H(\ell)>0,\qquad U=H(u)>0.
+\]
+Let $J$ be the time integral of $H$ over the ramps, and set
+$S=T-3\varepsilon$. The signed integral must vanish, giving
+\[
+ J-tL+(S-t)U=0,\qquad \boxed{t=\frac{SU+J}{L+U}} .
+\]
+Here $J,S,t$ have units of seconds. With $m=\min(L,U)>0$ and
+$D\ge\max_{[\ell,u]}|H|$, take
+$0<\varepsilon<Tm/[3(D+m)]$. Then
+$|J|\le3\varepsilon D<Sm$, so $0<t<S$.
+
+\heading{A decreasing ratio}
+Take $(k_A,k_B)=(0,1)$, band $[1,2]$, both endpoints at 1 and
+$z=2/3$. Thus $H=2x/3-1$, $L=U=1/3$. Choose $D=2/3$ and
+$\varepsilon=T/12<T/9$. The first ramp stays at 1 and the other
+two average $3/2$ by reflection symmetry. Thus $J=-\varepsilon/3$.
+The lower wait is $T/3$, the upper wait $5T/12$. The mean of $x$
+is $3/2$, so the calibrated ratio is indeed $2/3$.
+
+\heading{Only the order is known}
+For monotone histories, use the span of the endpoints. Equal endpoints
+force constancy. If they differ and $a\ne0$, even smooth strictly
+monotone profiles fill the open interval between the endpoint powers.
+For $q>0$ take
+\[
+ x(Ts)=x_i+(x_f-x_i)\frac{s}{s+q(1-s)} .
+\]
+The fraction has positive derivative $q/[s+q(1-s)]^2$. At interior
+$s$ it tends to 1 or 0 as $q$ tends to zero or infinity. Bounded
+convergence and continuity of the quotient give the claim.
+
+For instance, take $(k_A,k_B)=(2,1)$. Two heating histories with
+the same endpoints give different readings.
+\[
+  x=1+s:\quad X=\frac{7/3}{3/2}=\frac{14}{9},
+  \qquad
+  x=1+s^2:\quad X=\frac{28/15}{4/3}=\frac75 .
+\]
+A fully specified history fixes a unique ratio through F02.
+
+\newpage
+\banner{THE THIRD TRANSITION}
+\titleline{Two count ratios can test constancy}
+\heading{05 \quad Three distinct powers \hfill F05}
+Different prescribed endpoints already exclude a constant. To isolate
+the information in the two ratios, first withhold the endpoint values.
+Assume three distinct calibrated power exponents. Put
+\[
+ a=k_A-k_B,\qquad b=k_C-k_B,\qquad w=x^a,\qquad p=b/a.
+\]
+Here $a,b\ne0$ and $p\notin\{0,1\}$. Since $x>0$,
+$w^p=x^b$. Apply F02 with the same positive weight to both readings.
+\[
+                 X=\int w\dif P,\qquad Y=\int w^p\dif P .
+\]
+The second derivative $p(p-1)w^{p-2}$ has constant sign. The difference between the curve and its tangent at $X$
+therefore has that strict sign everywhere except at $X$ itself.
+Averaging cancels the linear term in $w-X$, so
+\[
+  Y-X^p=\int\left[w^p-X^p-pX^{p-1}(w-X)\right]\dif P .
+\]
+For $p<0$ or $p>1$ this is nonnegative, and for $0<p<1$ it is
+nonpositive. Equality requires $w=X$ everywhere. Otherwise by
+continuity a whole interval with positive weight has a strict gap.
+Since $x\mapsto x^a$ is injective, for observations from this model
+\[
+                 \boxed{Y=X^p\quad\Longleftrightarrow\quad
+                         x(\tau)\equiv X^{1/a}.}
+\]
+Restore the band and endpoints. The inferred constant must agree
+with both. A wrong sign contradicts the assumptions. The correct
+sign alone does not establish joint feasibility of arbitrary data.
+
+\heading{A reference-independent expression}
+The F02 pulse gives $Y-X^2=13/2450>0$. Exchange $A,C$ and the new
+test is concave, with $Y_{\rm new}^2-X_{\rm new}=-13/2450$.
+Exchange $A,B$ instead and $X_{\rm new}Y_{\rm new}-1=13/3362$.
+The conclusion is unchanged. Set $f_j=\ln M(k_j)$,
+substitute $\ln X=f_A-f_B$ and $\ln Y=f_C-f_B$, and collect terms.
+\[
+ \mathcal D=\frac{\ln Y-p\ln X}{b(b-a)}
+  =\sum_{j\in\{A,B,C\}}\frac{f_j}{\prod_{i\ne j}(k_j-k_i)}.
+\]
+This symmetric second divided difference is insensitive to adding
+a linear function of $k$ to the log moments, as happens when
+$\theta_0$ changes. Since $b(b-a)=a^2p(p-1)$, the tangent argument
+gives $\mathcal D>0$ for variation and zero for constancy.
+Coincident exponents leave the expression undefined.
+
+\heading{Check by differentiating the moment}
+For $F(k)=\ln M(k)$, weight proper time by
+$\mathrm dP_k=x^k\dif\tau/[T M(k)]$. On every bounded interval of
+exponents the positive finite band bounds $x^k$ and both derivatives.
+Differentiating under the integral gives
+\[
+ F''(k)=\frac{M''(k)}{M(k)}-\left(\frac{M'(k)}{M(k)}\right)^2
+       =\int (\ln x-F'(k))^2\dif P_k .
+\]
+For a varying continuous profile this variance is positive. Thus the
+secant slopes strictly increase across the three ordered exponents,
+giving the same positive divided difference.
+
+\newpage
+\banner{AMBIGUITY AND CONTROLS}
+\titleline{What a third clock can miss}
+\heading{Repeated exponents}
+If $a=0$ then $X=1$. If $b=0$ then $Y=1$. If $a=b$ then $X=Y$.
+At most one independent ratio remains. With endpoints withheld,
+each feasible scalar value agrees with some constant in the band.
+A nontrivial scalar ratio at its extreme forces that constant by F04.
+Without a monotonicity restriction an interior value allows variation even with both endpoints
+at the candidate constant. Restoring the endpoints can reject that
+candidate. If all three exponents coincide, both ratios are 1 for
+every admissible history.
+
+Consider $(k_A,k_B,k_C)=(2,1,1)$ and
+\[
+ x(Ts)=\frac{13+\cos(2\pi s)+5\sin(2\pi s)}{14}.
+\]
+The endpoints are 1. The extrema $(13\pm\sqrt{26})/14$ lie in
+$[1/2,3/2]$. Here $M(1)=13/14$ and
+$M(2)=(169+13)/196=13/14$. Both ratios are 1, just as at constant
+$x=1$, while every absolute count is smaller by the same fraction.
+
+\heading{A quadratic clock measures variation}
+For exponents $(0,1,2)$, define the proper-time mean $\mu=M(1)$ and
+variance $V=M(2)-\mu^2$. The same ratios now satisfy
+\[
+       X=1/\mu,\qquad Y=M(2)/\mu,\qquad XY-1=V/\mu^2 .
+\]
+The pair $(2/3,4/3)$ lies within the separate ranges for the band
+$[1,2]$, yet has product $8/9<1$. No such history exists in this
+model. For a positive example on $[1/5,9/5]$, take
+$x(Ts)=1+d\sin(2\pi s)$, $|d|\le4/5$. The sine averages to zero
+and its square to $1/2$. Thus $X=1$ and $Y=1+d^2/2$. At $d=1/2$,
+$Y=9/8$ excludes a constant. Reversing $d$ reverses the order of
+heating and cooling without changing any count.
+
+\heading{An affine response can erase the distinction}
+Keep the normalized rates of $A$ and $B$ at $1,x$, and change the
+normalized rate of $C$ to $(1+x)/2$. Then $Y=(1+X)/2$ on every
+path. Every displayed sine profile now gives the same three counts as
+$x=1$. Without a response law the third reading alone has no
+general power to distinguish these histories.
+
+Even three varying rates can fail. The normalized functions $x$,
+$(1+x)/2$ and $(1+2x)/3$ have mean 1 along
+$x(Ts)=1+s(1-s)(2s-1)$ because the deviation is odd under
+$s\mapsto1-s$. Both endpoints are at 1.
+
+\heading{Sources and scope}
+{\small EUREKA R170/C, R171/F01, R178/F02, R189/F02 and R190/F01--F05.
+STO commit \texttt{27f8d86}, proofs of scale, duration and correspondence
+(E3). The accompanying record pins all sources. Exact checks cover
+selected identities and counterexamples. No noise model, calibration
+data, simulation, experimental validation or priority claim.
+The next question is how small a range could realize the observed
+variation.}
+\finalpage
+\end{document}

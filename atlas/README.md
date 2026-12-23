@@ -1052,6 +1052,19 @@ graph TD
     P098_A02 --> P098_F08
     P098_A03 --> P098_F08
     P097_F05 --> P098_F08
+    P099_A01 --> P099_F01
+    P099_A02 --> P099_F01
+    P099_A03 --> P099_F01
+    P099_A01 --> P099_F02
+    P099_A02 --> P099_F02
+    P099_A04 --> P099_F02
+    P099_A01 --> P099_F03
+    P099_A02 --> P099_F03
+    P099_A04 --> P099_F03
+    P099_F02 --> P099_F04
+    P099_F03 --> P099_F04
+    P099_F02 --> P099_F05
+    P099_F04 --> P099_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2284,3 +2297,18 @@ graph TD
 | F06 | Critical finite test | CONDITIONAL | norm(L_k,k≥3)₂ ≤ √2(4+D)W | Adjacent Chebyshev difference. At b+D=1 finite separation for B≠J/2. | R167 |
 | F07 | Exceptional limit | CONDITIONAL | A→M+Jr/2, G→βJr/2 | B=J/2, b+D=1, sufficiently small fixed J. Uniform approximation, exact agreement excluded for J nonzero. | R167 |
 | F08 | Two averaged settings | CONDITIONAL | abs(C)≤28W/325 vs 35W/325 | D=1. Magnitudes 4/5 and 12/13. Candidate B=J=3W/10. | R165 |
+
+## [P099](../papers/P099/paper.pdf) · revision 1
+
+- **A01** One prescribed timelike path with known proper duration T > 0 in s. Continuous x = θ/θ₀ in [ℓ,u], 0 < ℓ ≤ u < ∞. Temperatures in K and fixed compatible endpoints. No heating rate bound.
+- **A02** Separate gaps hνⱼ in J. Reversible local rates νⱼ = νⱼ₀ x^kⱼ in Hz, calibrated positive νⱼ₀, real exponents and fixed other inputs. Set a = k_A − k_B and b = k_C − k_B.
+- **A03** Alternative for F01 only. νⱼ = qⱼ E/h with fixed qⱼ > 0. One R189 balanced sphere family with wall power 0 < α ≤ 1 and total rest energy E in J.
+- **A04** Ideal unwrapped phase increments on the same events. Nⱼ in real cycles. Use calibrated ratios X = (ν_B₀/ν_A₀)N_A/N_B and Y = (ν_B₀/ν_C₀)N_C/N_B.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Endpoint comparison | CONDITIONAL | r = ν_A/ν_B. r_f/r_i = (θ_f/θ_i)^a for A02, or 1 for A03 with individual slope 8α/(2α−3). | A01 plus either A02 or A03. Compare at the endpoints only, with A03 restricted to equilibria. | R190 |
+| F02 | Reference weighting | CONDITIONAL | Nⱼ = ΔΦⱼ/(2π) = ∫νⱼ dτ. dP = ν_B dτ/N_B. X = ∫x^a dP, Y = ∫x^b dP. | Positive duration and rates. Independent gaps only. Angular increments in radians. | R190 |
+| F03 | Smooth dwell exchange | COUNTEREXAMPLE | Nⱼ(3T/8) − Nⱼ(T/8) = T[νⱼ(ℓ) − νⱼ(u)]/4. | Three fixed smooth ramps of duration T/6. Argument is lower dwell time. Variation iff ℓ < u and kⱼ ≠ 0. | R190 |
+| F04 | Sharp calibrated range | CONDITIONAL | min(ℓ^a,u^a) ≤ X ≤ max(ℓ^a,u^a). | For a = 0 every profile gives X = 1. For a ≠ 0 every interior value occurs and an edge requires the corresponding constant profile. For monotone paths use the endpoint span. | R190 |
+| F05 | Constant profile test | CONDITIONAL | p = b/a. p(p−1)(Y − X^p) ≥ 0 with equality iff x is constant. | Three distinct power exponents and compatible ideal observations. Repeated exponents or arbitrary response laws lack this guarantee. | R190 |
