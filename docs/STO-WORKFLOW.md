@@ -55,3 +55,7 @@ git diff --check
 ~~~
 
 Capture full output, versions, plan and execution commits, failures, reviewer findings and throughput. Update this page's start link and HANDOFF.md. Push the research branch, verify the PR head and required checks, merge preserving commits, then verify origin/main. A finished chapter may end in an obstruction. Empirical testing requires a separate protocol.
+
+## Coverage at every release
+
+Follow the [coverage gate and five research directions](STO-COVERAGE.md). Update the inventory after the chapter, reviews and paper registry are in place. Record changes in registered entries, shared run IDs, HTML steps and scoped chapter reviews separately. Regenerate with `python tools/atlas_coverage.py --write` before the final analytical check.
