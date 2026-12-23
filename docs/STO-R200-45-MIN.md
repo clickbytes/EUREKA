@@ -1,5 +1,7 @@
 # Chapter 31 · Two windows and their union
 
+[Completed session](../FINDINGS/session-21.md) · [Next 30 minutes](STO-R212-30-MIN.md)
+
 [Plan 1f25e00](../experiments/R200/PLAN.md) · [Starting obstruction](../experiments/R199/RUN-001.md) · [Chapter 30](../atlas/sto.html#R199-F05) · [Previous schedule](STO-R199-45-MIN.md)
 
 **Next 45 minutes.** Decide whether one set of latent readings can satisfy both the calibrated mixture and the union of two disjoint observation windows. This schedule adds no evidence. Retain the STO comparison at 27f8d868ed16cc121bd908dd641cb5859611d6a4.

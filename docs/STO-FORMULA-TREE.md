@@ -1,6 +1,6 @@
 # Special Theory of Objectivity · derivation tree
 
-[Next 45 minutes](STO-R200-45-MIN.md) · [R200 protocol](../experiments/R200/PLAN.md) · [Session 19 · R199](../FINDINGS/session-19.md) · [Earlier work graph](STO-45-MIN.md)
+[Next 30 minutes](STO-R212-30-MIN.md) · [R212 protocol](../experiments/R212/PLAN.md) · [Session 21 · R200](../FINDINGS/session-21.md) · [Earlier work graph](STO-45-MIN.md)
 
 Original design, 2026-12-23. The [chapter index](#chapter-index) tracks execution. The original graph below records proposed dependencies. Start with A12 (shared premises), A10 (constants), A09 (mass) and A08 (rates). Keep the [ranked queue](NEXT-FIVE.md) available for later comparison.
 
@@ -76,7 +76,8 @@ flowchart TD
  R193 --> R198
  R197 --> R199["30 · One calibration"]
  R198 --> R199
- R199 -. shared actions .-> R200["Plan · Two windows and their union"]
+ R199 --> R200["31 · Two windows and their union"]
+ R200 -. shared intersection .-> R212["Plan · Overlapping windows"]
 ~~~
 
 ## Subject areas
@@ -88,7 +89,7 @@ flowchart TD
 | [III · Radiation and cavities](../atlas/sto.html#part-cavities) | 11–16 | How do boundaries and stresses determine equilibrium? |
 | [IV · Photon transport](../atlas/sto.html#part-transfer) | 17–19 | How do direction and recoil affect energy transfer? |
 | [V · Thermometry](../atlas/sto.html#part-temperature) | 20–25 | Which thermal histories fit the readings? |
-| [VI · Clock models and inference](../atlas/sto.html#part-inference) | 26–30 | What can calibrated or uncertain data exclude? |
+| [VI · Clock models and inference](../atlas/sto.html#part-inference) | 26–31 | What can calibrated or uncertain data exclude? |
 
 ## Chapter index
 
@@ -126,3 +127,4 @@ Each row links to the run record with assumptions, exact controls, source pins a
 | 28 · Two energy scales | [R197](../experiments/R197/RUN-001.md) | 01, 27 | A four-count ratio cancels species and window gains. Rank two alone does not ensure the prescribed positive composition. |
 | 29 · A joint clock test | [R198](../experiments/R198/RUN-001.md) | 24, 27, 28 | Alternating cycles give the least log tolerance for fixed relative rates. Individual rectangles can understate it. |
 | 30 · One calibration | [R199](../experiments/R199/RUN-001.md) | 28, 29 | At most three independent windows witness incompatibility. A limiting fit can require a forbidden zero weight. |
+| 31 · Two windows and their union | [R200](../experiments/R200/RUN-001.md) | 28, 29, 30 | Joint ratio intervals reduce to affine constraints. Incompatible nominal order has an exact log-graph threshold. |

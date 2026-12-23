@@ -110,7 +110,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 .cycle-switch button[aria-pressed=true]{color:white;background:#07584e;border-color:#07584e}
 .cycle-switch button:focus-visible{outline:2px solid #b0440f;outline-offset:1px}
 .eq .term{display:inline-block;max-width:100%}
-@media(max-width:420px){section:is([id^="R191-"],[id^="R192-"],[id^="R193-"],[id^="R194-"],[id^="R195-"],[id^="R196-"],[id^="R197-"],[id^="R198-"],[id^="R199-"]) .eq{font-size:18px;padding:12px}}
+@media(max-width:420px){section:is([id^="R191-"],[id^="R192-"],[id^="R193-"],[id^="R194-"],[id^="R195-"],[id^="R196-"],[id^="R197-"],[id^="R198-"],[id^="R199-"],[id^="R200-"]) .eq{font-size:18px;padding:12px}}
 nav .domain{margin:0}
 nav .domain>summary{font-size:21px;padding:13px 0}
 .domain small{display:block;color:#526c69;font-size:11px;letter-spacing:1px}
@@ -138,18 +138,26 @@ nav .domain:last-of-type{margin-bottom:20px}
 #mix-plot .cycle-switch button{letter-spacing:normal;text-transform:none}
 @media(max-width:500px){#mix-plot{padding:12px}#mix-plot .cycle-switch button{font-size:13px}#mix-data{font-size:14px}}
 @media print{#mix-plot .cycle-switch{display:none}#mix-plot svg{max-height:250px}}
+#union-plot .union-buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:16px 0 10px}
+#union-plot .union-buttons button{cursor:pointer;background:#eef2ed;color:#173c3d;font:600 13px/1.3 system-ui,sans-serif;border:1px solid #879e95;padding:9px 5px;border-radius:4px;letter-spacing:normal;text-transform:none}
+#union-plot .union-buttons button[aria-pressed=true]{color:white;background:#07584e;border-color:#07584e}
+#union-plot button:focus-visible{outline:2px solid #b0440f;outline-offset:1px}
+#union-plot .union-data{display:flex;gap:4px 16px;flex-wrap:wrap;font-variant-numeric:tabular-nums;margin:12px 0}
+#union-plot .cycle-switch button{letter-spacing:normal;text-transform:none}
+@media(max-width:500px){#union-plot{padding:12px}#union-plot .union-buttons{grid-template-columns:repeat(2,1fr)}#union-plot .union-data{font-size:14px}}
+@media print{#union-plot .cycle-switch,#union-plot .union-buttons{display:none}}
 </style>
 <header><div>
 <div class="row"><small>Eureka &nbsp; / &nbsp; Special Theory of Objectivity</small><button onclick="window.print()">Print atlas</button></div>
 <h1>STO formula atlas</h1>
-<p>6 parts · 30 chapters · 150 derivation steps · Conditional models and counterexamples</p>
+<p>6 parts · 31 chapters · 155 derivation steps · Conditional models and counterexamples</p>
 <div class="chapters">
 <a href="#part-clocks"><small>Part 01 · 01–05</small>Clock metrology</a>
 <a href="#part-motion"><small>Part 02 · 06–10</small>Relativistic mechanics</a>
 <a href="#part-cavities"><small>Part 03 · 11–16</small>Radiation and cavities</a>
 <a href="#part-transfer"><small>Part 04 · 17–19</small>Photon transport</a>
 <a href="#part-temperature"><small>Part 05 · 20–25</small>Thermometry</a>
-<a href="#part-inference"><small>Part 06 · 26–30</small>Clock models and inference</a>
+<a href="#part-inference"><small>Part 06 · 26–31</small>Clock models and inference</a>
 </div>
 </div></header>
 <div class="jump"><div>
@@ -354,7 +362,7 @@ nav .domain:last-of-type{margin-bottom:20px}
 <a class="step" href="#R194-F05">05 · Lost sign</a>
 </details>
 </details>
-<details class="domain" name="domains"><summary><small>Part 06 · 26–30</small>Clock models and inference</summary>
+<details class="domain" name="domains"><summary><small>Part 06 · 26–31</small>Clock models and inference</summary>
 <details name="chapters"><summary>26 · Fixed-energy clocks</summary>
 <a class="step" href="#R195-F01">01 · Change of measure</a>
 <a class="step" href="#R195-F02">02 · Allowed moments</a>
@@ -389,6 +397,13 @@ nav .domain:last-of-type{margin-bottom:20px}
 <a class="step" href="#R199-F03">03 · Common intersection</a>
 <a class="step" href="#R199-F04">04 · Error threshold</a>
 <a class="step" href="#R199-F05">05 · Calibration assumptions</a>
+</details>
+<details name="chapters"><summary>31 · Two windows and their union</summary>
+<a class="step" href="#R200-F01">01 · Add actions</a>
+<a class="step" href="#R200-F02">02 · Ratio order</a>
+<a class="step" href="#R200-F03">03 · Joint count intervals</a>
+<a class="step" href="#R200-F04">04 · Graph threshold</a>
+<a class="step" href="#R200-F05">05 · Known equal gains</a>
 </details>
 </details>
 <a href="#sources">Sources &amp; checks</a>
@@ -1748,7 +1763,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R194">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-151</a></p>
 </section>
 <div class="part" id="part-inference" role="region" aria-labelledby="heading-inference">
-<b>Part 06 &nbsp; / &nbsp; Chapters 26–30</b>
+<b>Part 06 &nbsp; / &nbsp; Chapters 26–31</b>
 <h2 id="heading-inference">Clock models and inference</h2>
 <p>Which durations and scale ratios can we recover when calibration is incomplete or changes during a measurement?</p>
 <div><a href="#R195-F01"><b>26</b> Fixed-energy clocks</a>
@@ -1756,6 +1771,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <a href="#R197-F01"><b>28</b> Two energy scales</a>
 <a href="#R198-F01"><b>29</b> A joint clock test</a>
 <a href="#R199-F01"><b>30</b> One calibration</a>
+<a href="#R200-F01"><b>31</b> Two windows and their union</a>
 </div>
 </div>
 <section id="R195-F01">
@@ -2038,11 +2054,85 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P101/paper.pdf">P101 · Full derivation and equation sheet</a></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R199">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-156</a></p>
 </section>
+<section id="R200-F01">
+<b>Chapter 31 &nbsp; / &nbsp; R200 · F01 · Add actions</b>
+<h2>Can a third measurement cover precisely the first two?</h2>
+<div class="path">Builds on <a href="#R199-F01">R199/F01</a><a href="#R199-F03">R199/F03</a><a href="#R199-F04">R199/F04</a><a href="#R199-F05">R199/F05</a><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R200/RUN-001.md">Evidence E-167</a></div>
+<p>Take two disjoint windows of positive proper duration and a third covering their exact union. Use the same three stipulated responses as <a href="#R199-F01">chapter 30</a>. Let Nⱼ = (Aⱼ,Bⱼ,Cⱼ) be the true unwrapped counts in cycles. Each species has its stable positive factor in Hz/J, and a common positive gain gⱼ acts outside that window's two energy integrals in J s.</p>
+<div class="eq">Cⱼ = α Aⱼ + β Bⱼ<br>N₃ = r₁ N₁ + r₂ N₂<br>α, β, r₁, r₂ &gt; 0</div>
+<p>The first equation follows from the response to the sum Λ+v. The second follows from adding the two underlying actions before applying the union gain. In particular α = ρ<sub>C</sub>/ρ<sub>A</sub>, β = ρ<sub>C</sub>/ρ<sub>B</sub> and rᵢ = g₃/gᵢ. These four ratios are dimensionless.</p>
+<details><summary>Recover two real exposures</summary><p>Choose positive ρ<sub>C</sub> and g₃. Recover the other factors and gains by division. The two pure readings give the positive actions Lᵢ = Aᵢ/(ρ<sub>A</sub>gᵢ), Vᵢ = Bᵢ/(ρ<sub>B</sub>gᵢ). Choose any two positive durations Tᵢ and use constant energies Lᵢ/Tᵢ, Vᵢ/Tᵢ. Their union has the required integrals. Both constraints are sufficient within this model.</p></details>
+</section>
+<section id="R200-F02">
+<b>R200 · F02 · Ratio order</b>
+<h2>Which exact union ratios can be produced?</h2>
+<p>Normalize each column by A. Write xⱼ = Bⱼ/Aⱼ and yⱼ = Cⱼ/Aⱼ. Then the mixture is a single line of positive slope and intercept. The union ratio is the weighted mean of the constituent ratios, with both weights strictly positive.</p>
+<div class="eq">yⱼ = α + β xⱼ<br>x₃ = (1−λ)x₁ + λx₂<br>λ = L₂/(L₁+L₂) ∈ (0,1)</div>
+<p>If x₁ ≠ x₂, calculate β = (y₂−y₁)/(x₂−x₁) and α = y₁−βx₁. Require both positive, the third point on the same line, and x₃ strictly between x₁ and x₂. Then λ = (x₃−x₁)/(x₂−x₁). If x₁ = x₂, all three points must coincide. Any positive split α+βx=y and interior λ work.</p>
+<div class="note"><b>The earlier obstruction</b><br>Rows A = (1,1,1), B = (1,2,3), C = (2,3,4) pass C = A+B independently. They fail the prescribed union because 3 exceeds 1 and 2. A tie only at one constituent is also excluded.</div>
+<p>Recover the actual gain ratios r₁ = (1−λ)A₃/A₁ and r₂ = λA₃/A₂.</p>
+</section>
+<section id="R200-F03">
+<b>R200 · F03 · Joint count intervals</b>
+<h2>Can the same latent readings satisfy both conditions?</h2>
+<p>For a positive closed product box on A, B and C define l=B⁻/A⁺, u=B⁺/A⁻, m=C⁻/A⁺, n=C⁺/A⁻, s=C⁻/B⁺, t=C⁺/B⁻. The ratio domain is exactly</p>
+<div class="eq">l ≤ x ≤ u &nbsp; · &nbsp; m ≤ y ≤ n<br>sx ≤ y ≤ tx</div>
+<p>Recover A as the largest lower endpoint of the three intervals for A itself, B divided by x and C divided by y. Their intersection is nonempty exactly when all six inequalities hold. Then B=xA and C=yA.</p>
+<p>For fixed α,β &gt; 0, require β &lt; tⱼ. The line y=α+βx cuts each polygon in a closed interval [Lⱼ,Hⱼ].</p>
+<div class="eq">Lⱼ = max(lⱼ, (mⱼ−α)/β, α/(tⱼ−β))<br>Hⱼ = min(uⱼ, (nⱼ−α)/β, α/(sⱼ−β))</div>
+<p>Omit the final upper term if sⱼ ≤ β. Check each Lⱼ ≤ Hⱼ. Full coincidence requires max L ≤ min H. For either order i,3,j require Lᵢ &lt; H₃, L₃ &lt; Hⱼ and Lᵢ &lt; Hⱼ. Choose xᵢ=Lᵢ, xⱼ=Hⱼ and clamp their midpoint to the third interval. Recover the same latent counts in all constraints.</p>
+<div class="note"><b>A coupled obstruction</b><br>With unit weights and constituent columns (1,1,2),(1,2,3), let A₃ lie in [1,2], B₃ in [2,4] and C₃=3. Independent mixtures fit, and the pure ratio interval alone overlaps the required open interval. But C₃=A₃+B₃ forces x₃=2. Widening C₃ to [3,4] permits x₃=3/2 with counts (4/3,2,10/3).</div>
+</section>
+<section id="R200-F04">
+<b>R200 · F04 · Graph threshold</b>
+<h2>How much uncertainty allows one common calibration?</h2>
+<p>For unknown positive α,β, compare every lower term with every upper term in each required cross comparison. All nine comparisons for a pair simplify to scalar or affine inequalities. For example (mᵢ−α)/β ≤ α/(sⱼ−β) becomes α/mᵢ + β/sⱼ ≥ 1. It is automatic when β≥sⱼ. Use strict comparisons for earlier versus later windows and weak ones for each own interval or the coincidence branch.</p>
+<details><summary>The complete nine-comparison table</summary>
+<div class="eq">lᵢ ≤ uⱼ<br>α+lᵢβ ≤ nⱼ<br>α+lᵢβ ≥ lᵢsⱼ<br>α+uⱼβ ≥ mᵢ<br>mᵢ ≤ nⱼ<br>α/mᵢ+β/sⱼ ≥ 1<br>α+uⱼβ ≤ uⱼtᵢ<br>α/nⱼ+β/tᵢ ≤ 1<br>sⱼ ≤ tᵢ</div>
+<p>Strict comparison replaces ≤ or ≥ with its strict form. The own-pair condition α+uᵢβ≤uᵢtᵢ and α&gt;0 ensures β&lt;tᵢ. Hence three finite linear systems suffice, corresponding to the two orientations and all three points coincident.</p></details>
+<p>For common log half-width ε set q=exp(2ε); the count factors range from 1/√q to √q. Use nominal ratios X=B̂/Â, Y=Ĉ/Â, Z=Ĉ/B̂. If the nominal X already strictly brackets the union or all X are equal, the <a href="#R199-F04">chapter 30 threshold</a> suffices, preserving X by common scaling of both pure counts in each column.</p>
+<details open><summary>For incompatible nominal order, take a graph boundary</summary>
+<p>At an attained strict minimizer with q&gt;1, every independent column strip must be active. Otherwise an affine shift of α+βX makes one or two active strips interior while the strict cross inequalities survive. Active strips force the true pure ratio to its nominal value. So incompatible nominal order permits no attained strict minimizer. The relaxed limit hits α=0, β=0 or an adjacent tie. Any weak fit there can be perturbed into an allowed strict order inside a wider error box.</p>
+<p>Set Uⱼ=ln yⱼ, Vⱼ=ln zⱼ, where z=y/x. Then ln x=U−V. For each of the two orders impose weakly increasing U and weakly decreasing V. Try four boundary branches: all V equal, all U equal, first pair tied in both, or last pair tied in both. Each branch has a nonnegative calibration line.</p>
+<p>Use seven nodes O, U₁,U₂,U₃,V₁,V₂,V₃. The box bounds Uⱼ−O, Vⱼ−O and Uⱼ−Vⱼ are centered at ln Yⱼ, ln Zⱼ, ln Xⱼ with half-width ln q. Write each upper difference as an arc with weight ln d + k ln q. Box arcs have k=1, with d equal to the center's positive ratio or reciprocal. Order and tie arcs have d=1,k=0. Each simple cycle must have nonnegative total weight.</p>
+<div class="eq">q<sub>G</sub> = max(1, max<sub>cycles C with k&gt;0</sub> (∏ d)<sup>−1/k</sup>)<br>q<sub>*</sub> = min<sub>eight branches</sub> q<sub>G</sub><br>ε<sub>inf</sub> = ½ ln q<sub>*</sub></div>
+<p>Here k sums the box indicators along a cycle. Shortest path potentials satisfy all arcs if no cycle is negative. The fully tied graph gives q<sub>tie</sub>. Equality fits exactly when q<sub>tie</sub>=q<sub>*</sub> in the incompatible nominal order class. This is a finite radical test for rational observations.</p></details>
+<figure class="inference" id="union-plot" hidden>
+<figcaption><strong>When can three ratio intervals share a union?</strong><br>Choose a count table. The chart shows pure-ratio intervals before applying the mixture. The verdict uses the exact joint threshold.</figcaption>
+<div class="union-buttons" id="union-tables"><button type="button" aria-pressed="true" data-case="0">One end</button><button type="button" aria-pressed="false" data-case="1">Interior</button><button type="button" aria-pressed="false" data-case="2">All tied</button><button type="button" aria-pressed="false" data-case="3">Joint conflict</button></div>
+<p id="union-data" class="union-data"></p>
+<svg viewBox="0 0 360 172" role="img" aria-labelledby="union-title union-desc">
+<title id="union-title">Pure ratio intervals across two windows and union</title><desc id="union-desc"></desc>
+<g id="union-ticks" fill="#42616a" font-size="11" text-anchor="middle"></g>
+<g fill="#173c3d" font-size="14" font-weight="600"><text x="5" y="39">First</text><text x="5" y="78">Second</text><text x="5" y="117">Union</text></g>
+<g id="union-lines" fill="none" stroke-linecap="round" stroke-width="6"><line id="union-l0" y1="35" y2="35" stroke="#006862"/><line id="union-l1" y1="74" y2="74" stroke="#006862"/><line id="union-l2" y1="113" y2="113" stroke="#a44717"/></g>
+<g id="union-dots" stroke="#fffefa" stroke-width="1.5"><circle id="union-d0" cy="35" r="4.5" fill="#173c3d"/><circle id="union-d1" cy="74" r="4.5" fill="#173c3d"/><circle id="union-d2" cy="113" r="4.5" fill="#a44717"/></g>
+<text x="198" y="169" font-size="12" text-anchor="middle" fill="#42616a">Pure ratio B/A · logarithmic scale</text>
+</svg>
+<div class="cycle-switch" id="union-presets"><button id="union-below" type="button">Below</button><button id="union-equal" type="button">At limit</button><button id="union-above" type="button">Above</button></div>
+<div class="answer" id="union-answer" role="status"></div>
+<p>The dot is the nominal ratio. An interval overlap can be insufficient when it requires different latent counts or a forbidden zero coefficient.</p>
+</figure>
+<details open><summary>Four exact thresholds</summary>
+<p>Columns (1,1,2), (1,2,3), (1,3,4) require q² &gt; 3/2 because x₃≥3/q and x₂≤2q; at contact single-end equality is excluded. Columns (1,1,2), (1,3,7/2), (1,2,3) attain q²=12/11 using chapter 30's positive calibration. Columns (1,1,2), (1,1,2), (1,4,5) attain q=2 when all normalized points coincide.</p>
+<p>Finally (1,1,3), (1,2,1), (1,8,1) require q³ &gt; 12. For q&lt;√8, only first, union, second can be the weak order. Then 3/q≤y₁≤y₃=x₃z₃≤(2q)(q/8). At q=∛12 a weak constant-y fit exists, but no common point fits. At q=9/4 both separate tests pass, yet the joint test fails. This obstruction uses a cycle with three box arcs of product 1/12.</p>
+</details>
+</section>
+<section id="R200-F05">
+<b>R200 · F05 · Known equal gains</b>
+<h2>Does count addition change the conclusion?</h2>
+<p>With equal gains, the union counts must add directly. For unknown positive weights set aⱼ=αAⱼ, bⱼ=βBⱼ and cⱼ=Cⱼ. The constraints become linear simultaneously:</p>
+<div class="eq">α Aⱼ⁻ ≤ aⱼ ≤ α Aⱼ⁺<br>β Bⱼ⁻ ≤ bⱼ ≤ β Bⱼ⁺<br>Cⱼ⁻ ≤ cⱼ ≤ Cⱼ⁺<br>cⱼ=aⱼ+bⱼ &nbsp; · &nbsp; a₃=a₁+a₂ &nbsp; · &nbsp; b₃=b₁+b₂</div>
+<p>For constituents (1,1,2),(1,2,3) and union (8,12,20), free gains (1,1,4) fit at zero. Equal gains need ε≥ln 2: at equality double both constituents and halve the union. Equal gains and equal species response factors are distinct assumptions.</p>
+<div class="note"><b>Scope</b><br>These finite tests exclude combinations of the stipulated clock responses, gain laws, event sharing and uncertainty. A fit constructs possible positive histories without identifying the underlying physical dynamics. Partially overlapping windows require an additional intersection action.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P102/paper.pdf">P102 · Full proof and equation sheet</a></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R200">Proof, review and exact controls</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-167</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/REVIEW.md">Findings review index</a> · Follow the evidence records for proof conditions, review status and exact checks.</p>
 <small>Source records and verification</small>
-<p><a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/sto-v0.3.0/findings.pdf">Read the chapter 30 findings report</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P101/paper.pdf">P101 · Full derivations</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R200/PLAN.md">Next question · R200</a></p>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/sto-v0.4.0/findings.pdf">Read the chapter 31 findings report</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/papers/P102/paper.pdf">P102 · Full derivations</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R212/PLAN.md">Next question · R212</a></p>
 <p>Read each result with its stated assumptions. The source proposal, conditional extensions and exact checks have different roles. Neither a symbolic identity nor an example establishes experimental agreement or novelty.</p>
 <p>The derivations, search and graphs work offline. Evidence links open the corresponding EUREKA records online. See the <a href="https://github.com/clickbytes/EUREKA/blob/main/docs/STO-FORMULA-TREE.md#chapter-index">chapter index</a> for the full reading order.</p>
 <p><a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L67-L70">Special Theory of Objectivity · S1–S4 · 27f8d86</a> supplies the linear model and the minor. Chapter 06 adds the S3 dynamics. Chapter 07 uses the timelike action underlying <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/proofs/correspondence.py#L18-L24">STO E2</a>. The independent gap functions are a conditional extension.</p>
@@ -2076,6 +2166,7 @@ Y = (ν<sub>B0</sub>/ν<sub>C0</sub>)(N<sub>C</sub>/N<sub>B</sub>) = ∫&#8239;x
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R197">Chapter 28 · Two energy scales · R197</a> · <code>.venv/bin/python experiments/R197/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R198">Chapter 29 · A joint clock test · R198</a> · <code>.venv/bin/python experiments/R198/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R199">Chapter 30 · One calibration · R199</a> · <code>.venv/bin/python experiments/R199/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R200">Chapter 31 · Two windows and their union · R200</a> · <code>.venv/bin/python experiments/R200/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
@@ -2460,6 +2551,57 @@ document.getElementById('cycle-plot').hidden=false;
  slider.addEventListener('input',showBudget);
  select(0);
  get('plot').hidden=false;
+})();
+// R200/F04: compare exact radical thresholds and show projection intervals.
+(()=>{
+ const get=id=>document.getElementById('union-'+id);
+ const tables=[
+  {b:[1,2,3], x:[1,2,3], c:['2','3','4'], threshold:[3,2,2], limit:'√(3/2)', half:'ln(3/2)/4', near:[[6,5],[5,4]], attained:false, why:'At contact the union can meet only the end of one constituent.'},
+  {b:[1,3,2], x:[1,3,2], c:['2','7/2','3'], threshold:[12,11,2], limit:'√(12/11)', half:'ln(12/11)/4', near:[[1,1],[11,10]], attained:true, why:'The positive calibration reaches the limit with a strict interior union ratio.'},
+  {b:[1,1,4], x:[1,1,4], c:['2','2','5'], threshold:[2,1,1], limit:'2', half:'ln(4)/4', near:[[19,10],[21,10]], attained:true, why:'All three normalized points can coincide, with both constituent weights positive.'},
+  {b:[1,2,8], x:[1,2,8], c:['3','1','1'], threshold:[12,1,3], limit:'∛12', half:'ln(12)/6', near:[[9,4],[23,10]], attained:false, why:'The three-box-arc cycle reaches contact only in the relaxed model.'}
+ ];
+ const buttons=[...get('tables').querySelectorAll('button')];
+ const options=['below','equal','above'];
+ let mode=0;
+ function pos(x){return 62+280*Math.log(3*x)/Math.log(72)};
+ const ns='http://www.w3.org/2000/svg';
+ for(const [x,label] of [[1/3,'⅓'],[1,'1'],[2,'2'],[4,'4'],[8,'8'],[24,'24']]){
+  const line=document.createElementNS(ns,'line');
+  line.setAttribute('x1',pos(x));line.setAttribute('x2',pos(x));line.setAttribute('y1',17);line.setAttribute('y2',132);line.setAttribute('stroke','#c8d6d2');get('ticks').append(line);
+  const text=document.createElementNS(ns,'text');text.setAttribute('x',pos(x));text.setAttribute('y',146);text.textContent=label;get('ticks').append(text);
+ }
+ function show(which){
+  const table=tables[mode], [num,den,degree]=table.threshold;
+  let q, qLabel, comparison;
+  if(which===1){q=Math.pow(num/den,1/degree);qLabel=table.limit;comparison=0;}
+  else{
+   const [a,b]=table.near[which===0?0:1];q=a/b;qLabel=b===1?String(a):a+'/'+b;
+   const power=BigInt(degree), delta=BigInt(a)**power*BigInt(den)-BigInt(b)**power*BigInt(num);
+   comparison=delta<0n?-1:delta>0n?1:0;
+  }
+  options.forEach((name,i)=>get(name).setAttribute('aria-pressed',String(i===which)));
+  for(let i=0;i<3;i++){
+   const x=table.x[i],line=get('l'+i),dot=get('d'+i);
+   line.setAttribute('x1',pos(x/q));line.setAttribute('x2',pos(x*q));dot.setAttribute('cx',pos(x));
+  }
+  const valid=comparison>0||(comparison===0&&table.attained), strong=document.createElement('strong');
+  strong.textContent=valid?'Joint fit exists':comparison===0?'Contact is excluded':'No joint fit';
+  const detail=document.createElement('p');
+  detail.textContent='q = '+qLabel+'  ·  ε '+(comparison===0?'= '+table.half:'≈ '+(Math.log(q)/2).toFixed(5));
+  const note=document.createElement('p');
+  note.textContent=comparison===0?table.why:comparison<0?(mode===3?'At q = 9/4, independent mixture and pure-order tests both pass, but the joint cycle fails.':'This budget is below the exact threshold.'): 'This budget is above the threshold, permitting a positive history.';
+  get('answer').replaceChildren(strong,detail,note);
+  get('desc').textContent=strong.textContent+'. q = '+qLabel+'. '+table.x.map((x,i)=>['First','Second','Union'][i]+' interval from '+(x/q).toFixed(4)+' to '+(x*q).toFixed(4)).join('. ')+'. '+note.textContent;
+ }
+ function select(index){
+  mode=index;const table=tables[index];buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+  get('data').replaceChildren(...['A = (1, 1, 1)','B = ('+table.b.join(', ')+')','C = ('+table.c.join(', ')+')'].map(row=>{const span=document.createElement('span');span.textContent=row;return span}));
+  show(1);
+ }
+ buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)));
+ options.forEach((name,i)=>get(name).addEventListener('click',()=>show(i)));
+ select(0);get('plot').hidden=false;
 })();
 </script>
 </html>
