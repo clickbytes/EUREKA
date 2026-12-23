@@ -1,5 +1,7 @@
 # Research findings
 
+[R188 · Donor and receiver](../atlas/sto.html#R188-F01) · [Verification](../experiments/R188/RUN-001.md)
+
 [R187 · Tilted cap](../atlas/sto.html#R187-F01) · [Verification](../experiments/R187/RUN-001.md)
 
 [R186 · Photon transfer](../atlas/sto.html#R186-F01) · [Verification](../experiments/R186/RUN-001.md)
