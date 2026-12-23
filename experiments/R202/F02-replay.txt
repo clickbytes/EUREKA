@@ -1,0 +1,19 @@
++ git rev-parse HEAD
+7e0eeb7bdd8f5c150a467590ef1baff363781f5c
++ .venv/bin/python -V
+Python 3.12.16
++ .venv/bin/python -c 'import sympy;print(sympy.__version__)'
+1.14.0
++ .venv/bin/python -B experiments/R202/F02.py
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/R202/F02.py", line 17, in <module>
+    assert rot*field == q*(rot*position).cross(rot*n)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
++ .venv/bin/python -B experiments/R202/F02.py
+PASS F02 divergence, rotation, SI energy, integrated pressure and signed zz contrast, local pressure mismatch
++ .venv/bin/python -B experiments/R149/check.py
+PASS divergence-free compact radial curl and Maxwell trace identity
+PASS equal scalar energy, zero initial momentum, rotated distinct tensor
+PASS tensor constitutive form; compact support plus finite propagation implies zero wall flux
+PASS R145 trace mismatch with D=diag(1,-1,0) and radial angular factor

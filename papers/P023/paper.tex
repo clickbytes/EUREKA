@@ -1,5 +1,5 @@
 \documentclass[11pt]{article}
-\newcommand{\paperid}{P023 / REV 1}
+\newcommand{\paperid}{P023 / REV 2}
 \input{../style.tex}
 \begin{document}
 \banner{WORKING PAPER}
@@ -113,14 +113,19 @@ with all correction factors set to one is an upper bound
 within this TOV domain. Known independent bounds
 $\chi\le\chi_*<1$, $w\le w_*$, $\eta\le\eta_*$
 give the lower enclosure on the final sheet.
-Nonincreasing energy density implies $\eta\le3w$ by integrating
-the mass function. SIRA's code uses $1/(1+2.6w_*)$, explicitly an
-empirical guard. The inequality
-$(1+2.6w)^2\ge(1+w)(1+3w)$ verifies that it overcorrects
-the pressure-only factor under monotone density. The rigorous
-combined correction also contains compactness. Comparison with
-that incomplete factor neither proves nor refutes the fitted
-guard for its original data. R72 examines regular profiles.
+A uniform $w\le W$ also works without a supplied compactness cap
+(R202/F01). Since $P$ decreases, $r^3 P(r)\le3\int_0^r s^2P(s)\,ds
+\le3Wm(r)c^2/(4\pi)$, giving $\eta\le3W$. Put $D=m_N^2$,
+$C=(1+W)(1+3W)$ and $M=m(R)$. Then
+$(1-\chi)dD\le C\,d(m^2)$. Integration by parts gives
+\[
+ D(R)-CM^2\le\int_0^R\chi\,dD
+ \le\frac{16\pi M}{c^2}\left(3\int_0^R r^2P\,dr-R^3P(R)\right)
+ \le12WM^2 .
+\]
+This uses $m(r)\le M$ and permits $P(R)>0$. The resulting multiplier
+on the final sheet carries no sharpness claim. SIRA's empirical
+$1/(1+2.6W)$ guard is tested separately in R72.
 
 \heading{References and audit}
 {\small\raggedright Frozen R70 plan \texttt{30f7b79}.

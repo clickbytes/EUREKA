@@ -30,7 +30,9 @@ Thus \(\int E_iE_jdV=A\operatorname{diag}(1,1,0)\), and
  \qquad \int_V \Pi^{(z)}dV=\epsilon_0 A\operatorname{diag}(0,0,1).
 \]
 
-Rotating the whole preparation through a right angle to \(n=e_x\) preserves the energy-density profile under the same rotation, and preserves its integral \(A\); it does not assert equal pointwise \(|E|^2\) at fixed coordinates. The rotated tensor is \(\int\Pi^{(x)}dV=\epsilon_0 A\operatorname{diag}(1,0,0)\). In the chosen order \(I(t)=\int_V(\Pi^{(z)}-\Pi^{(x)})dV\), so \(I(0)=\epsilon_0 A\operatorname{diag}(-1,0,1)\), in particular \(I_{zz}(0)=+\epsilon_0 A\). Both preparations have \(\int p dV=U/3\), where \(U=\epsilon_0 A\) is their common conserved total field energy. Both have \(\int g dV=0\) initially.
+Rotating the whole preparation through a right angle to \(n=e_x\) preserves the energy-density profile under the same rotation, and preserves its integral \(U=\epsilon_0 A\) in J; it does not assert equal pointwise \(|E|^2\) at fixed coordinates. The rotated tensor is \(\int\Pi^{(x)}dV=\epsilon_0 A\operatorname{diag}(1,0,0)\). In the chosen order \(I(t)=\int_V(\Pi^{(z)}-\Pi^{(x)})dV\), so \(I(0)=\epsilon_0 A\operatorname{diag}(-1,0,1)\), in particular \(I_{zz}(0)=+\epsilon_0 A\). Both preparations have \(\int p dV=U/3\), where \(U=\epsilon_0 A\) is their common conserved total field energy. Both have \(\int g dV=0\) initially.
+
+**R202/F02 SI correction.** The original text at c6efa58 called the energy integral \(A\). Here \(A\) is a transverse squared-field integral in V² m. The energy includes the factor \(\epsilon_0\) as in [P095 §05](../../papers/P095/paper.pdf). See the [independent derivation](../R202/F02.md).
 
 ## Maxwell evolution and boundary
 
