@@ -7,7 +7,7 @@
 Open **Coverage** for the [subject inventory and five research directions](docs/STO-COVERAGE.md). The panel tracks registry links, derivation steps and scoped reviews.
 The atlas groups 33 chapters and 165 derivation steps into six subject areas. Download the HTML and open it locally. Search by formula ID, symbol or phrase with Ctrl/⌘ K. Select **LaTeX** to copy the source of the typeset equations. Rendering works offline in browsers with native MathML.
 
-[Next 30 minutes · R214](docs/STO-R214-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
+[Next 30 minutes · R214](docs/STO-R214-30-MIN.md) · [Candidate STO measurement note](docs/STO-S4-TRANSFER.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Work on the atlas](docs/STO-WORKFLOW.md) · [Atlas chapters and results](docs/STO-FORMULA-TREE.md#chapter-index)
 
 [Findings review index](FINDINGS/REVIEW.md)
 
