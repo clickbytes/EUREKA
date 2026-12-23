@@ -1,5 +1,9 @@
 # Research findings
 
+[Session 16 · STO formula atlas](session-16.md) · [Chapter index](../docs/STO-FORMULA-TREE.md#chapter-index)
+
+On GitHub the HTML links show source. For interactive navigation, [download the HTML](https://raw.githubusercontent.com/clickbytes/EUREKA/main/atlas/sto.html) and search by run ID locally.
+
 [R189 · Thermal endpoints](../atlas/sto.html#R189-F01) · [Verification](../experiments/R189/RUN-001.md)
 
 [R188 · Donor and receiver](../atlas/sto.html#R188-F01) · [Verification](../experiments/R188/RUN-001.md)
