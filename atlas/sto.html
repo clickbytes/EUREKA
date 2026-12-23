@@ -61,7 +61,7 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <div class="row"><small>Eureka &nbsp; / &nbsp; Formula atlas</small><button onclick="window.print()">Print atlas</button></div>
 <h1>Clocks &amp; scales</h1>
 <p>Special Theory of Objectivity &nbsp; · &nbsp; Conditional derivations</p>
-<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a></div>
+<div class="chapters"><a href="#X">01 · Mass &amp; clocks</a><a href="#R171-F01">02 · Three clocks</a><a href="#R172-F01">03 · Fourth clock</a><a href="#R173-F01">04 · Shared reference</a><a href="#R174-F01">05 · Unknown magnitude</a><a href="#R175-F01">06 · Differential fall</a><a href="#R176-F01">07 · Moving probes</a><a href="#R177-F01">08 · One metric</a><a href="#R178-F01">09 · Trace and duration</a><a href="#R179-F01">10 · Fixed energy</a><a href="#R180-F01">11 · Moving boundaries</a><a href="#R181-F01">12 · Wall energy</a><a href="#R182-F01">13 · Sphere rigidity</a><a href="#R183-F01">14 · Spheroidal walls</a><a href="#R184-F01">15 · Radial equilibrium</a></div>
 </div></header>
 <div class="jump"><div>
 <a href="#index">Index</a>
@@ -176,6 +176,13 @@ dialog input{width:100%;font:inherit;background:#f8f6ef;border:1px solid #9eb4ab
 <a class="step" href="#R183-F03">03 · Energy curve</a>
 <a class="step" href="#R183-F04">04 · Attainment</a>
 <a class="step" href="#R183-F05">05 · Limits</a>
+</details>
+<details><summary>15 · Radial equilibrium</summary>
+<a class="step" href="#R184-F01">01 · Work balance</a>
+<a class="step" href="#R184-F02">02 · Stiffness</a>
+<a class="step" href="#R184-F03">03 · Saturation</a>
+<a class="step" href="#R184-F04">04 · Power laws</a>
+<a class="step" href="#R184-F05">05 · Zero stiffness</a>
 </details>
 <a href="#sources">Sources &amp; checks</a>
 </nav>
@@ -856,6 +863,49 @@ The extra comparison must supply a separation larger than the admissible variati
 <p>Thus a ratio approaching 1/2 forces λ toward one within this family. The <a href="#R182-F05">localized cap example</a> permits more general shapes. No material law or stability conclusion follows from this static energy calculation.</p>
 <p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R183/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-140</a></p>
 </section>
+<section id="R184-F01">
+<b>Chapter 15 &nbsp; / &nbsp; R184 · F01 · Radial work</b>
+<h2>Does a balanced sphere resist a change in radius?</h2>
+<p>Keep the <a href="#R181-F04">spherical membrane</a> but now specify how its energy changes. Let R &gt; 0 be the radius in metres, A = 4πR² and V = 4πR³/3. Uniform radiation has energy U &gt; 0 in joules and pressure p = U/(3V) in Pa. Along reversible changes without heat exchange, dU = −p dV. Since dV/V = 3 dR/R,</p>
+<div class="eq">dU/U = −dR/R &nbsp; · &nbsp; U = K/R &nbsp; · &nbsp; K &gt; 0</div>
+<p>Fix K in J m and the amount and properties of wall material. Assume a smooth wall energy W(A) in joules, tension σ = W′(A) in N/m and surface density η = W/A ≥ |σ|. Let E(R) = U(R) + W(A(R)).</p>
+<div class="eq">dE/dR = (2Aσ − U)/R = −A(p − 2σ/R)</div>
+<p>Positive excess pressure gives an outward generalized force. Equilibrium requires U = 2Aσ, equivalently σ = pR/2. This determines a slope of W at one area.</p>
+</section>
+<section id="R184-F02">
+<b>R184 · F02 &nbsp; / &nbsp; Quadratic stiffness</b>
+<h2>Which extra derivative controls the sign?</h2>
+<p>At an equilibrium radius R₀, the numerator 2Aσ − U vanishes. Differentiate it using dA/dR = 2A/R and dU/dR = −U/R. Divide by R and evaluate there. Subscript zero denotes equilibrium values.</p>
+<div class="eq">k = E″(R₀) = [4A₀σ₀ + 4A₀²W″(A₀) + U₀]/R₀²<br>= [3U₀ + 4A₀²W″(A₀)]/R₀²</div>
+<p>Here W″ is the second area derivative in J/m⁴. Stiffness k has units J/m² or N/m. To first order the radial force is −k(R − R₀). Positive k gives a strict local minimum with a restoring force. Negative k gives a strict local maximum. At zero the quadratic test is silent. An oscillation frequency would also require a dynamical inertia model.</p>
+</section>
+<section id="R184-F03">
+<b>R184 · F03 &nbsp; / &nbsp; Saturating the wall bound</b>
+<h2>What if the wall costs exactly half the radiation energy?</h2>
+<p>Suppose W(A₀) = U₀/2. Equilibrium implies W(A₀) = A₀σ₀. If η ≥ |σ| holds throughout a two-sided neighborhood, the function B(A) = W(A) − AW′(A) has a local minimum of zero at A₀.</p>
+<div class="eq">B′(A₀) = −A₀W″(A₀) = 0<br>k = 3U₀/R₀² &gt; 0</div>
+<p>Equality at a single area cannot force this derivative. To see the difference, set z = R/R₀ − 1 and prescribe E = U₀(3/2 − z²), defining W = E − U₀/(1 + z). This smooth local law has positive wall energy near zero and matches the saturated energy and tension at zero. Yet k = −2U₀/R₀². It violates the bound on the smaller-radius side because W″(A₀) &lt; 0 makes B′(A₀) &gt; 0.</p>
+</section>
+<section id="R184-F04">
+<b>R184 · F04 &nbsp; / &nbsp; Comparing material laws</b>
+<h2>Which power laws balance the pressure?</h2>
+<p>Use positive reference scales A<sub>*</sub> = 4πR<sub>*</sub>² and W<sub>*</sub>. Assume W = W<sub>*</sub>(A/A<sub>*</sub>)<sup>α</sup> for real α. Since Aσ = αW, the bound is equivalent to |α| ≤ 1. Nonpositive α cannot balance positive pressure. For every α &gt; 0 the increasing 2αW crosses K/R once.</p>
+<div class="eq">R₀/R<sub>*</sub> = [K/(2αW<sub>*</sub>R<sub>*</sub>)]<sup>1/(2α+1)</sup><br>W(A₀)/U₀ = 1/(2α)<br>k = (2α + 1)U₀/R₀²</div>
+<p>Thus 0 &lt; α ≤ 1 gives admissible strict radial minima. Larger exponents fail the energy inequality.</p>
+<details open><summary>Same energy and tension, opposite stiffness</summary>
+<p>Choose fixed R₀ and energy scale U₀ = K/R₀ for this preparation. Write z = √(A/A₀) − 1. Construct two fixed area laws by specifying the total energy first.</p>
+<div class="eq">E = U₀[2 + f(z)] &nbsp; · &nbsp; W(A) = U₀[2 + f(z) − 1/(1 + z)]<br>Aσ/U₀ = [(1 + z)f′(z) + 1/(1 + z)]/2</div>
+<p>For f = ±z² both have W(A₀) = U₀ and A₀σ₀ = U₀/2, but k = ±2U₀/R₀². Throughout |z| ≤ 1/10, |f| ≤ 1/100 and |f′| ≤ 1/5 imply W/U₀ &gt; 0.87 and |Aσ|/U₀ &lt; 0.67. Both satisfy the inequality strictly.</p></details>
+</section>
+<section id="R184-F05">
+<b>R184 · F05 &nbsp; / &nbsp; Zero stiffness</b>
+<h2>Can identical quadratic data hide different outcomes?</h2>
+<p>Keep the construction in F04. Each function below satisfies the same bounds on |z| ≤ 1/10. Each has f(0) = f′(0) = f″(0) = 0. Radius, pressure, energy and tension agree, with k = 0 throughout this comparison at equilibrium.</p>
+<div class="eq">f = z⁴ &nbsp; · &nbsp; strict minimum<br>f = −z⁴ &nbsp; · &nbsp; strict maximum<br>f = z³ &nbsp; · &nbsp; stationary inflection<br>f = 0 &nbsp; · &nbsp; flat energy interval</div>
+<p>The exact force is −(U₀/R₀)f′(z). The cubic gives an inward force on both sides, whereas the positive quartic restores from both sides. A one-sided test can miss the distinction.</p>
+<div class="note"><b>Scope</b><br>The <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/pressure-radiation-stress.md#L5">STO pressure note</a> compares residuals after a finite outward change in radius. Here each outcome follows from a specified energy law on both sides. The classification covers one quasistatic radial coordinate and leaves nonradial modes and time evolution open.</div>
+<p><a href="https://github.com/clickbytes/EUREKA/blob/main/experiments/R184/RUN-001.md">Run record and independent review</a> · <a href="https://github.com/clickbytes/EUREKA/blob/main/FINDINGS/EVIDENCE.md">E-141</a></p>
+</section>
 </article></main>
 <footer id="sources"><div>
 <small>Source records and verification</small>
@@ -874,6 +924,7 @@ The extra comparison must supply a separation larger than the admissible variati
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R181">Chapter 12 · Wall energy · R181</a> · <code>.venv/bin/python experiments/R181/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R182">Chapter 13 · Sphere rigidity · R182</a> · <code>.venv/bin/python experiments/R182/check.py</code></p>
 <p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R183">Chapter 14 · Spheroidal walls · R183</a> · <code>.venv/bin/python experiments/R183/check.py</code></p>
+<p><a href="https://github.com/clickbytes/EUREKA/tree/main/experiments/R184">Chapter 15 · Radial equilibrium · R184</a> · <code>.venv/bin/python experiments/R184/check.py</code></p>
 </div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];

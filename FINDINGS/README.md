@@ -1,5 +1,7 @@
 # Research findings
 
+[R184 · Radial equilibrium](../atlas/sto.html#R184-F01) · [Verification](../experiments/R184/RUN-001.md)
+
 [R183 · Spheroidal walls](../atlas/sto.html#R183-F01) · [Verification](../experiments/R183/RUN-001.md)
 
 [R182 · Sphere rigidity](../atlas/sto.html#R182-F01) · [Verification](../experiments/R182/RUN-001.md)
