@@ -164,6 +164,9 @@ flowchart LR
 | FR60 frequency of a superconducting junction | [R284](../experiments/R284/PLAN.md) |
 | FR61 work and free energy | [R285](../experiments/R285/PLAN.md) |
 | FR62 circulation in an ideal fluid | [R286](../experiments/R286/PLAN.md) |
+| FR63 two distances of a far source | [R287](../experiments/R287/PLAN.md) |
+| FR64 scattering straight ahead and total loss | [R288](../experiments/R288/PLAN.md) |
+| fourth synthesis | [R289](../experiments/R289/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 
