@@ -1454,3 +1454,16 @@ for n in 278 279 280 281; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: R282, then the sixth wave R283–R286.
+
+## 2026-12-24 · Session 40 · R282–R286
+
+[Summary](FINDINGS/session-40.md). Plans d0c24b7 and d1b2082. Evidence E-237–241, papers P171–P175. The plans of R283 and R284 cite some wrong case numbers; the run records carry the errata.
+
+Unresolved: independence of the entries outside the small quantum system, the phase rate of coupled superconductors (FR60), smoothness (FR62), local labels in FR33 that clash with ledger keys.
+
+~~~sh
+for n in 282 283 284 285 286; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: R287, R288, then the fourth synthesis R289.

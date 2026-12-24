@@ -1,0 +1,221 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P174 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\setlength{\parskip}{4pt}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the relations between work and free energy?}
+\textit{The work equality, the two-way relation and the average bound: a conditional reconstruction}
+
+\heading{Abstract}
+A system starts in a thermal state and is driven. The average of $e^{-W/kT}$ over many runs equals $e^{-\Delta F/kT}$. We ask which premises force this. The answer for two energy readings: a thermal start, exact readings, a process that does not depend on the first reading, a motion that keeps the count of states, start weight on every state, and no discarded runs. Unitary motion is not needed. The two-way relation can be had without time-reversal symmetry if the inverse motion is run, but not in general if the same protocol is run backwards: then the motion and both end energies must be unchanged by time reversal. The average bound needs a positive temperature and does not need full start weight. All results are conditional. The relations are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+The second law was stated as an inequality for averages. Jarzynski (1997) obtained the equality, Crooks (1999) the two-way relation, Tasaki and Kurchan (2000) quantum forms with two readings. These are recalled from memory; no original was opened. These relations and the second law are not used as premises. Domain: quantum systems with discrete spectrum and finite partition functions, and classical phase space. The expected results were visible before the work, so this is a reconstruction.
+
+\heading{Symbols}
+$H_0,H_1$: energy operators (or functions) before and after, in J. $E_n,P_n$ and $E'_m,Q_m$: their levels and eigenprojectors. $\beta=1/kT$ (J$^{-1}$). $Z_i=\tr e^{-\beta H_i}$, $\Delta F=-\beta^{-1}\ln(Z_1/Z_0)$. $W=E'_m-E_n$, positive when energy goes into the system. $\Phi$: the completely positive, trace-preserving, normal map from the state after the first reading to the state before the second.
+
+\heading{Premises}
+\begin{description}
+\item[CSB] thermal start, $\rho_0=e^{-\beta H_0}/Z_0$.
+\item[WTR] both energy readings are exact; $W$ is their difference.
+\item[NFB] the process does not depend on the first reading.
+\item[MES] each motion that is run keeps the count of states: $\Phi(1)=1$, or the classical measure is carried to itself.
+\item[FUL] the start gives weight to every state on which the motion acts.
+\item[RUN] every run is counted. \quad \textbf{TPO} $\beta>0$. \quad \textbf{TRS} time-reversal symmetry of every step and of $H_0,H_1$.
+\end{description}
+CSB, MES, RUN and TRS are imported. WTR, NFB, FUL and TPO are new relative to the ledger at commit \texttt{1394edc}. The frame (quantum theory with projective readings, or classical phase space) is imported. A premise is called needed when a model breaks it, keeps every other listed premise and breaks the result. It is called redundant only with a proof.
+
+\newpage\banner{F01 / THE EQUALITY}\small
+\titleline{Two energy readings}
+The first reading gives $n$ and leaves $e^{-\beta E_n}P_n/Z_0$ (CSB). The same $\Phi$ follows every $n$ (NFB). So
+$p(n,m)=Z_0^{-1}e^{-\beta E_n}\tr[Q_m\Phi(P_n)]$. In $\avg{e^{-\beta W}}$ the factors $e^{\pm\beta E_n}$ cancel. The terms are non-negative, so the order of summation is free, and
+\[
+ \boxed{\avg{e^{-\beta W}}=\frac{\tr[e^{-\beta H_1}\Phi(\Pi)]}{Z_0}\quad\xrightarrow{\ \Pi=1\ ({\rm FUL}),\ \ \Phi(1)=1\ ({\rm MES})\ }\quad\frac{Z_1}{Z_0}=e^{-\beta\Delta F},}
+\]
+with $\Pi$ the projector on the states with start weight.
+No step uses the speed or shape of the driving, or a relation between the energies read and the generator of the motion.
+
+\heading{What is needed of the motion}
+With the other premises, the equality holds for one $H_1$ if and only if $\tr[e^{-\beta H_1}(\Phi(1)-1)]=0$. Unitary motion suffices; so does any unital map. For one $H_1$ unital is not necessary: a reset of a qubit to $(|0\rangle+|1\rangle)/\sqrt2$ passes for diagonal $H_1$. For every $H_1$, with $\beta\ne0$ in finite dimension, $\Phi(1)=1$ is necessary. In infinite dimension $\Phi(1)$ need not be bounded and the sum may be $+\infty$.
+
+A unital map that is not unitary describes a system that is not closed. The difference of readings may then contain heat. It need not: dephasing in the energy basis moves no energy. To call the difference \textit{work}, the system must be closed while it is driven. No step of the proof uses this. A closed quantum system moves unitarily, so closedness is one way to supply MES.
+
+\heading{Classical form}
+With start density $e^{-\beta H_0}/Z_0$ on $X_0=\{H_0<\infty\}$, a kernel $K$ and $\int\mu(dx)K(x,B)=\mu(B)$,
+\[
+ \avg{e^{-\beta W}}=\frac1{Z_0}\int_{X_0}\mu(dx)\int K(x,dy)\,e^{-\beta H_1(y)}\le\frac{Z_1}{Z_0},
+\]
+with equality under FUL.
+
+\heading{Strong coupling}
+If system and bath are closed together, the start is thermal in $H_{\rm tot}$ and $W$ is the change of the total energy, the ratio is $Z_{\rm tot}(\lambda_1)/Z_{\rm tot}(\lambda_0)$. With $H^*(\lambda)=-kT\ln[\tr_Be^{-\beta H_{\rm tot}}/\tr_Be^{-\beta H_B}]$ and $Z^*=\tr e^{-\beta H^*}=Z_{\rm tot}/Z_B$,
+\[
+ \boxed{\avg{e^{-\beta W}}=Z^*(\lambda_1)/Z^*(\lambda_0)=e^{-\beta\Delta F^*}.}
+\]
+Weak coupling is redundant. $\Delta F^*$ is not the free energy of the bare system: a two-unit example in \texttt{F01.py} shows it.
+
+\heading{Contact with a bath during the run}
+A second, classical route with finitely many states. Switch $H_{i-1}\to H_i$ at fixed state, then take a step $K_i$. Here $W=\sum_i[H_i-H_{i-1}](x_{i-1})$. Premises: CSB; KER (the next state depends on the present state and setting); KTH, $\sum_x\pi_i(x)K_i(y|x)=\pi_i(y)$ with $\pi_i\propto e^{-\beta H_i}$; WSW (the state is known at each switching); a schedule independent of the state; finite energies; all runs. Then
+\[
+ \sum_{x_0}\pi_0(x_0)e^{-\beta(H_1-H_0)(x_0)}K_1(x_1|x_0)=\frac{Z_1}{Z_0}\pi_1(x_1),
+\]
+and induction gives $\avg{e^{-\beta W}}=Z_N/Z_0$. Here $W$ is the energy change minus the heat; with closed motion between switchings it telescopes to the two-reading $W$. KTH is needed: with levels $(0,1),(0,2),(0,3)$, a reset between the two switchings breaks the result. KER and WSW were not tested.
+
+\newpage\normalsize\banner{F02 / A PROCESS AND ITS REVERSE}
+\titleline{Two forms of reversal}
+The reverse run is a new preparation, thermal in $H_1$ at the same $\beta$, with a map $\Psi$ and readings of $H_1$ then $H_0$. Put $T(m|n)=\tr[Q_m\Phi(P_n)]$ and $T_R(n|m)=\tr[P_n\Psi(Q_m)]$. Since $e^{-\beta E_n}/Z_0=e^{\beta(W-\Delta F)}e^{-\beta E'_m}/Z_1$, the equality $T_R=T$ gives
+\[
+ \boxed{P_F(w)=e^{\beta(w-\Delta F)}\,P_R(-w).}
+\]
+
+\heading{Form 1: run the inverse}
+Take $\Psi=\Phi^\dagger$, defined by $\tr[X\Phi^\dagger(Y)]=\tr[\Phi(X)Y]$. Then $T_R=T$. $\Phi^\dagger$ preserves the trace exactly when $\Phi(1)=1$. For unitary motion $\Psi(\rho)=U^\dagger\rho U$. No time-reversal symmetry is used. But the laboratory must apply $-H$ for each piece of $H$.
+
+\heading{Form 2: run the same protocol backwards}
+Let $U=e_k\cdots e_1$, $e_j=e^{-iH_j\tau_j/\hbar}$, and $U_R=e_1\cdots e_k$. TRS: an antiunitary $\Theta$ with $\Theta H_j\Theta^{-1}=H_j$ for every piece and for $H_0,H_1$. Then $\Theta e_j\Theta^{-1}=e_j^\dagger$, so $U_R=\Theta U^\dagger\Theta^{-1}$, and $\Theta$ keeps $P_n,Q_m$. Since $\tr(\Theta X\Theta^{-1})=(\tr X)^*$,
+\[
+ T_R(n|m)=\tr[P_nU_RQ_mU_R^\dagger]=\tr[P_nU^\dagger Q_mU]=T(m|n).
+\]
+With a magnetic field, the reverse run uses the reversed field.
+
+\heading{TRS is needed for Form 2}
+Let $H_0=H_1={\rm diag}(0,1,2)\,\epsilon$, and between the readings one constant Hermitian $H_c$ with $e^{-iH_c\tau/\hbar}=C$, the cycle $0\to1\to2\to0$. $H_c$ is complex. The protocol has one piece, so $U_R=C$, not $C^{-1}$. Forward, $P_F(+\epsilon)>0$. In reverse no transition lowers the energy by $\epsilon$, so $P_R(-\epsilon)=0$. The relation fails while the equality holds in both runs. With the field reversed, $H_c\to H_c^*$, $U_R=C^{-1}$ and the relation returns.
+
+With two levels, one constant piece and $H_1=H_0$, unitarity gives $|U_{01}|^2=|U_{10}|^2$ and no such model exists. With $H_1\propto\sigma_y$, $H_0\propto\sigma_z$ and the piece $e^{-i\pi\sigma_x/4}$ it does. With $H_1=H_0\propto\sigma_z$, two pieces are enough: $e_1=c-is\sigma_x$, $e_2=c-is(0.6\sigma_y+0.8\sigma_z)$, $(c,s)=(\frac35,\frac45)$.
+
+\heading{What the relation implies}
+Summing over finite $w$ gives $\avg{e^{-\beta W}}=e^{-\beta\Delta F}\times$(reverse weight at finite work). Under FUL that weight is 1. So the two-way relation implies the equality, and needs all that the equality needs except FUL. Without FUL the term-by-term identity still holds at every finite $w$: FUL is redundant for the ratio, and $P_R$ keeps some weight at infinite work.
+
+\heading{Bath contact}
+Run the steps in the opposite order with the reversed kernels
+\[
+ \hat K_i(x|y)=\pi_i(x)K_i(y|x)/\pi_i(y).
+\]
+Each step obeys
+\[
+ \pi_i(x_{i-1})K_i(x_i|x_{i-1})=\pi_i(x_i)\hat K_i(x_{i-1}|x_i),
+\]
+and the product along a path gives the same ratio. $\hat K$ plays the part of the inverse. If instead the same kernels are used, one needs $\hat K_i=K_i$, detailed balance. It is needed: switch on a three-level energy, take a biased cycle that keeps the thermal weight, switch off; the relation fails with $K$ and holds with $\hat K$.
+
+\newpage\banner{F03 / THE AVERAGE BOUND}
+\titleline{What convexity gives}
+With TPO and a finite mean, $e^{-\beta\avg W}\le\avg{e^{-\beta W}}$, so under the premises of F01
+\[
+ \boxed{\avg W\ge\Delta F.}
+\]
+In finite dimension, with $\rho_\tau=\Phi(\rho_0)$, $\rho_1=e^{-\beta H_1}/Z_1$, $S(\rho)=-\tr\rho\ln\rho$ and $D(\rho\|\sigma)=\tr\rho(\ln\rho-\ln\sigma)$, writing both mean energies through logarithms gives
+\[
+ \boxed{\avg W-\Delta F=kT\,[S(\rho_\tau)-S(\rho_0)+D(\rho_\tau\|\rho_1)]\ge0.}
+\]
+$D\ge0$, and unital maps do not lower $S$ (standard result, source not opened). FUL is not needed: without it $\avg{e^{-\beta W}}=\gamma e^{-\beta\Delta F}$ with $\gamma\le1$ (F04), and $\avg W\ge\Delta F-kT\ln\gamma$.
+
+\heading{Scope}
+The bound is on the mean. Single runs can give work: for a qubit with gap $\Delta$ and a swap, $W=-\Delta$ with probability $e^{-\beta\Delta}/(1+e^{-\beta\Delta})$. There is one system and one temperature, so no statement on two baths or efficiency. There is no entropy of one history and no approach to equilibrium. With $H_1=H_0$ it says that a unital cycle draws no mean work from one copy.
+
+\heading{Compared with the demand of no work}
+The case FR49 takes ``no work from a cycle, for any number of copies'' as a premise and derives the thermal weight. Its converse direction contains the cyclic bound here. Added to that case are processes that change the energy and the exact exponential average. No loop arises if CSB is taken from that demand, but then the cyclic second law for one copy is an input. The bound does not imply the equality: the weights $(\frac12,\frac3{10},\frac15)$ on three equally spaced levels are passive, $\avg W\ge0$ for every unitary cycle, and yet for each $\beta\ne0$ one of two swaps gives $\avg{e^{-\beta W}}\ne1$.
+
+\heading{A converse for one copy}
+Take finite dimension, $\beta>0$ and a start $\rho$ of full rank, diagonal in $H_0$. Demand the bound for every sudden change of the energy, and choose $H_1=-kT\ln\rho$. With $\rho_0=e^{-\beta H_0}/Z_0$,
+\[
+ \avg W-\Delta F=-kT\,D(\rho\|\rho_0)\le0,
+\]
+with equality only for $\rho=\rho_0$. So the demand forces the thermal start among such states. It restates the premise, since the demand is the second law at that temperature. A coherent start with thermal populations also obeys the two-reading bound.
+
+\heading{Direction of time}
+The declared state is the thermal one at the start. If the thermal state $\rho_1$ is declared at the end, with start $\Phi^\dagger(\rho_1)$, the bound for the inverse motion gives $\avg W\le\Delta F$ for the energy change read on average without a first reading, or for the reverse records read backwards. It does not hold for forward work with a first reading: for gaps 1 and 10, $e^{-\beta}=\frac12$ (per unit) and a $45^\circ$ rotation, that work averages $9/2$ while $\Delta F\approx0.58$. A count-keeping reversible motion gives no direction by itself (as in FR11); the direction comes from where the thermal state is declared.
+
+\newpage\banner{F04 / ONE COUNTERMODEL PER PREMISE}
+\titleline{How the relations fail}
+Qubit: levels $0,\Delta$, $q=e^{-\beta\Delta}<1$, $H_1=H_0$ unless stated.
+
+\textbf{CSB.} The three-level weights of F03. An inverted qubit with a swap gives $\avg W<0$.\\
+\textbf{MES.} Reset to the ground state: $\avg{e^{-\beta W}}=2/(1+q)$, $\avg W<0$. A pump to the upper state gives $2q/(1+q)$. Full thermal relaxation read by two readings gives $2(1+q^2)/(1+q)^2$. A one-sided shift $x\to x+1$ on $x\ge0$, $H=x$, keeps the size of every set but reaches no state below 1: $W=1$ in every run.\\
+\textbf{NFB.} Do nothing after reading 0, swap after reading $\Delta$: each branch is unitary, the average is $2/(1+q)$ and $\avg W<0$. MES is read branch by branch; the unread map of the whole procedure is a reset.\\
+\textbf{RUN.} A swap gives $e^{-\beta W}=q$ or $1/q$; keeping one result gives that value.\\
+\textbf{WTR.} A second reading too low by $\delta$: with no process, $\avg W=-\delta$ and $\avg{e^{-\beta W}}=e^{\beta\delta}$.\\
+\textbf{TPO.} For $\beta<0$ the upper level has more weight; a swap gives $\avg W<0$ while the equality holds.
+
+\heading{What the equality forces about the start}
+Take finite dimension, exact readings, $\beta\ne0$, $A=e^{-\beta H_1}$ not a multiple of 1, and let the equality hold for every unitary. With $D=\sum_ne^{\beta E_n}P_n\rho P_n$ the average is $\tr[AUDU^\dagger]$. Unitaries that map eigenvectors of $D$ to those of $A$ by a permutation $\pi$ give $\sum_ja_{\pi j}d_j$. Exchanging the images of $j,l$ changes it by $(a_{\pi l}-a_{\pi j})(d_j-d_l)$. Unless $D$ is a multiple of 1 some exchange changes the value. Hence $D=1/Z_0$:
+\[
+ \boxed{P_n\rho P_n=e^{-\beta E_n}P_n/Z_0.}
+\]
+The weight is uniform inside each level. Coherences between levels are not forced. One process forces nothing: $U=1$, $H_1=H_0$ gives $W=0$ for every start.
+
+\heading{Coherence}
+The state $\frac45|0\rangle+\frac35|1\rangle$ with $q=9/16$ has thermal populations. The first reading removes the coherence, so the two-reading statistics are thermal ones. Without that reading, the rotation to $|0\rangle$ changes the mean energy by $-\frac9{25}\Delta<0$. Absence of coherence is redundant for the read runs and needed for the unread system. No single measurement scheme serves both for all states and processes [2].
+
+\heading{Free expansion: FUL}
+Before: a box $0<x<L/2$, with $H_0=\infty$ on $L/2<x<L$. After: the box of length $L$. The wall goes at once, $\Phi={\rm id}$ on $L^2(0,L)$. Every mode $m$ of the large box has $\langle m|\Pi|m\rangle=\frac12$, so
+\[
+ \boxed{\avg{e^{-\beta W}}=\tfrac12\,Z_1/Z_0.}
+\]
+In general, for unital $\Phi$,
+\[
+ \avg{e^{-\beta W}}=\gamma e^{-\beta\Delta F},\qquad\gamma=\tr[\Phi^\dagger(\rho_1)\Pi]\in[0,1],
+\]
+the chance that the reverse run ends inside the states with start weight [3]. The verdict on FUL holds for the description with one space before and after. If the start space is only the half box, the same defect is a failure of MES. With a full-rank thermal state of a finite quantum system it cannot arise. A finite wall $V$ does not break the equality, but part of the sum then comes from runs of probability about $e^{-\beta V}$.
+
+\newpage\banner{F05 / PREMISE MATRIX, PRICE, EXPERIMENT}
+\titleline{Verdicts within the listed premises}
+E: equality. T: two-way relation at finite work. S: average bound. N needed, r redundant, ? unresolved.
+\begin{center}
+\small
+\begin{tabular}{llccc}\toprule
+premise & origin & E & T & S\\ \midrule
+CSB, thermal start (T: also the reverse start) & imported & N & N & N\\
+WTR, exact readings & new & N & N & N\\
+NFB, independent of the first reading & new & N & N & N\\
+MES, each motion keeps the count of states & imported & N & N & N\\
+FUL, start weight on every state & new & N & r & r\\
+RUN, all runs counted & imported & N & N & N\\
+TPO, $\beta>0$ (T and E: finite systems) & new & r & r & N\\
+TRS (steps, $H_0$, $H_1$), same protocol backwards & imported & r & N & r\\
+TRS, inverse motion run & imported & r & r & r\\
+frame: quantum or classical phase space & imported & ? & ? & ?\\
+unitary motion & imported & r & r & r\\
+slow process; equilibrium at the end; weak coupling & imported & r & r & r\\
+read energy generates the motion (part of GEN) & imported & r & r & r\\
+no coherence between energies (read runs) & imported & r & r & r\\ \bottomrule
+\end{tabular}
+\end{center}
+For T, the entries N for WTR, NFB, MES and RUN follow from F02: under FUL the relation implies the equality.
+
+\heading{Price}
+No existing case of the ledger gets shorter. This case uses CSB, MES and RUN and adds WTR, NFB and FUL; TPO and, for one form, TRS come in for the parts above; the bath route adds KTH and WSW. CSB can be traded for the five premises of FR18, only for a classical finite system weakly coupled to a large bath, so not in the quantum derivation; or for the four of FR49, which makes the cyclic second law an input. A finite bath gives a bent weight, and then some process breaks the equality. FR18, FR42 and FR49 are compatible with the premises here: in FR42 the rest state is thermal and its jump steps keep it; thermal states pass the test of FR49.
+
+\heading{Experiments}
+\textit{Fast driving} [4] (text extracted, Table I read): one trapped ion, start temperatures (effective) 316--480 nK, ramp 5 $\mu$s. $-\ln\avg{e^{-(W-\Delta F)/kT}}=-0.032(37),-0.033(35),-0.034(34)$ against 0; $\avg{W-\Delta F}/kT=2.6(3),2.0(2),1.6(2)$. This separates the equality from ``mean work equals $\Delta F$''. The averages are assembled from fitted start weights and fitted final distributions, not from single runs, and the thermal start was put in, not tested.\\
+\textit{Unital, not unitary} [5]: added dephasing noise on a two-level ion system; both sides agree within errors (figure values not read).\\
+\textit{Two-way, with a bath} [6] (abstract): unfolding and refolding of RNA.\\
+No opened experiment tests a lossy motion or a broken time-reversal symmetry against these premises.
+
+\newpage\banner{ROUTES, CHECKS AND OPEN QUESTIONS}
+\titleline{Constraints and failed attempts}
+\heading{Routes}
+The two-reading route and the bath route use different definitions of work and different premises on the motion. They are not independent confirmations of one another.
+
+\heading{Dimensions and limits}
+$\beta W$ and $\beta\Delta F$ are dimensionless. At $\beta\to0$ both sides of the equality tend to 1. At zero temperature a ground-state start has no weight elsewhere. What is left is that each run has $W\ge E'_{\min}-E_{\min}$, the lowest final level minus the lowest start level. For slow driving with no transitions the bound can still be strict.
+
+\heading{Verification}
+Run \texttt{python experiments/R285/check.py}. Exact rational and symbolic checks on small models, including the countermodels. They do not prove the general statements, which are derived above. No simulation and no new measurement was made. A separate worker reviewed the run and wrote its own checks; this is an internal review, not peer review.
+
+\heading{Corrections and failed attempts}
+The first version placed closedness inside the premise on readings, although a closed quantum motion already keeps the count of states. It said that one swap breaks the three-level model at every temperature, that a unital non-unitary map gives work plus heat, and that no one-piece qubit protocol can break the reversed relation without saying that $H_1=H_0$. An earlier draft also said that no qubit can break it at all. The bath premise KTH had no countermodel, and the bound with a thermal end did not say which work it meant. All were corrected.
+
+\heading{Open questions}
+Why the start is thermal. State spaces other than quantum and classical ones. Unbounded $\Phi(1)$ and continuous spectra. Work statistics for coherent systems. Whether KER and WSW can be removed. An experiment with the same protocol run backwards while time-reversal symmetry is broken. No search of STO was made in this run.
+
+\heading{References}
+\small
+{\sloppy [1] Jarzynski, arXiv:cond-mat/0407340 (abstract). [2] Perarnau-Llobet et al., arXiv:1606.08368 (search summary). [3] Murashita, Funo, Ueda, arXiv:1401.4494 (abstract). [4] An et al., arXiv:1409.4485. [5] Smith et al., arXiv:1708.01495. [6] Collin et al., arXiv:cond-mat/0512266.\par}
+Also used: case pages FR11, FR18, FR42, FR49; run R285.
+\finalpage
+\end{document}

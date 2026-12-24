@@ -1,0 +1,34 @@
+\titleline{What forces the relations between work and free energy?}
+\small
+All results are conditional on the premises named; the relations are known physics. $W$: final minus initial energy reading (J), positive into the system. $\beta=1/kT$, $\Delta F=-\beta^{-1}\ln(Z_1/Z_0)$. $\Phi$: the map between the readings.
+\heading{F01 \quad Equality (CSB, WTR, NFB, MES, FUL, RUN)}
+\[
+ \boxed{\langle e^{-\beta W}\rangle=\frac{\operatorname{tr}[e^{-\beta H_1}\Phi(\Pi)]}{Z_0}\ \xrightarrow{\ \Pi=1,\ \Phi(1)=1\ }\ e^{-\beta\Delta F}.}
+\]
+\heading{F02 \quad Reverse process (inverse motion, or same protocol, if steps and $H_0,H_1$ are time-reversal symmetric)}
+\[
+ \boxed{P_F(w)=e^{\beta(w-\Delta F)}\,P_R(-w).}
+\]
+\heading{F03 \quad Average bound ($\beta>0$; full start weight not needed)}
+\[
+ \boxed{\langle W\rangle\ge\Delta F.}
+\]
+\heading{F04 \quad Start weight on only part of the states (unital $\Phi$); forced start}
+\[
+ \boxed{\langle e^{-\beta W}\rangle=\gamma\,e^{-\beta\Delta F},\ \ \gamma\in[0,1];\qquad\text{equality for all unitaries}\Rightarrow P_n\rho P_n=\frac{e^{-\beta E_n}P_n}{Z_0}.}
+\]
+The second statement: finite dimension, $\beta\ne0$, one $H_1$ not a multiple of 1.
+\heading{F05 \quad Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & $\langle e^{-\beta W}\rangle$ & what is missing\\ \hline
+any unital motion, thermal start & $Z_1/Z_0$ & ---\\
+reset, qubit, $H_1=H_0$ & $2/(1+q)$ & count of states\\
+swap chosen by the first reading & $2/(1+q)$ & independence\\
+free expansion, double box & $Z_1/2Z_0$ & full start weight\\
+reading too low by $\delta$, no process & $e^{\beta\delta}$ & exact readings\\
+bath steps keeping the thermal weight & $Z_N/Z_0$ & (other definition of $W$)\\
+three-level cycle, run again in reverse & equality holds, ratio fails & time reversal\\
+\end{tabular}
+\end{center}
+Here $q=e^{-\beta\Delta}$, $\Delta$ the qubit gap. Unresolved: state spaces other than quantum and classical; work statistics of coherent systems.

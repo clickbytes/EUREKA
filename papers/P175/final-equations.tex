@@ -1,0 +1,37 @@
+\titleline{What forces circulation to be conserved?}
+\small
+All results are conditional on the premises named; the ingredients are known physics. $u$ velocity, $\rho$ density, $p$ pressure, $\eps$ energy density, $s$ entropy, $\Gamma=\oint_{C(t)}u\cdot dx$, $D_t$ rate of change following a parcel.
+\heading{F01 \quad Loop theorem (Newton per parcel, loop moves with the matter, pressure only, $p=P(\rho)$, forces $-\nabla\Phi$, smooth)}
+\[
+ \boxed{\frac{d\Gamma}{dt}=\oint_{C(t)}D_tu\cdot dx=0,\qquad D_tu=-\nabla\Big(\int\frac{dP}{\rho}+\Phi\Big).}
+\]
+\heading{F02 \quad Exchange of labels (action, Newtonian kinetic energy, potential forces; loops of one entropy, kept by each parcel)}
+\[
+ \boxed{\frac{d\Gamma}{dt}=0,\qquad D_t\frac{(\nabla\times u)\cdot\nabla s}{\rho}=0.}
+\]
+\heading{F03 \quad Relativity (conserved perfect-fluid stress, smooth)}
+\[
+ \boxed{\begin{gathered}\text{A (one $\sigma$, $n$ conserved):}\ \oint\frac{\eps+p}{n}u_\mu dx^\mu={\rm const};\\ \text{B ($p(\eps)$):}\ \oint wu_\mu dx^\mu={\rm const},\quad d\ln w=\frac{dp}{\eps+p}.\end{gathered}}
+\]
+\heading{F04 \quad Coefficient one ($u$ the velocity of the matter)}
+\[
+ \boxed{\text{with Newton per parcel, or Galilean invariance:}\quad c=1\ \text{in}\ \partial_tu+c(u\cdot\nabla)u.}
+\]
+\heading{F05 \quad Condensate (single-valued field, nonzero on the loop)}
+\[
+ \boxed{\oint\Big(v+\frac{qA}{m}\Big)\cdot dx=\frac{2\pi\hbar}{m}\,n,\qquad n\in\mathbb Z.}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & rate of the loop integral & what is missing\\ \hline
+ideal fluid, $p=P(\rho)$ & $0$ & nothing\\
+viscous shear flow & $\ne0$ & pressure as only force\\
+baroclinic gas & $-\oint dp/\rho=\oint T\,ds$ & $p=P(\rho)$, one entropy\\
+rotating frame & $-2\Omega\,dA_\perp/dt$ & force with a potential\\
+elastic solid & $\ne0$ & exchange of labels\\
+force $\lambda(\nabla\times u)\times u$ & $\ne0$ & action\\
+radiation gas, weight $1$ & $\ne0$ & the weight $w$\\
+\end{tabular}
+\end{center}
+Unresolved: whether smoothness is needed.

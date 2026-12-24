@@ -159,7 +159,7 @@ flowchart LR
 | FR56 low-energy massless quanta | [R279](../experiments/R279/PLAN.md) |
 | FR57 emission and absorption | [R280](../experiments/R280/PLAN.md) |
 | FR58 heaviest cold star from the gravity equation | [R281](../experiments/R281/PLAN.md) |
-| machine-checked independence in a small group | [R282](../experiments/R282/PLAN.md) |
+| machine-checked independence in a small group | [R282](../experiments/R282/PLAN.md) · [result](../reconstruction/INDEPENDENCE.md) |
 | FR59 heat with a finite speed | [R283](../experiments/R283/PLAN.md) |
 | FR60 frequency of a superconducting junction | [R284](../experiments/R284/PLAN.md) |
 | FR61 work and free energy | [R285](../experiments/R285/PLAN.md) |

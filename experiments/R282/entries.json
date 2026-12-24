@@ -1,0 +1,115 @@
+{
+ "commit": "1394edc",
+ "entries": {
+  "MES": {
+   "text": "The motion preserves the count of states",
+   "origin": "imported",
+   "class": "law"
+  },
+  "REV": {
+   "text": "A map reverses the motion",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "RVS": {
+   "text": "One reversal of the motion keeps the resting state and the chosen variables, up to signs",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "GRP": {
+   "text": "Evolution does not depend on the date",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "TRV": {
+   "text": "Evolution is defined for negative times",
+   "origin": "new",
+   "class": "law"
+  },
+  "NRM": {
+   "text": "The norm is preserved for every state",
+   "origin": "new",
+   "class": "law"
+  },
+  "ACT": {
+   "text": "The laws follow from an action, with energy and momentum as its conserved charges",
+   "origin": "imported",
+   "class": "law"
+  },
+  "EGN": {
+   "text": "The energy is a constant times the generator of the evolution",
+   "origin": "new",
+   "class": "law"
+  },
+  "BND": {
+   "text": "The energy is bounded below",
+   "origin": "new",
+   "class": "law"
+  },
+  "PSN": {
+   "text": "States have positive norm",
+   "origin": "new",
+   "class": "law"
+  },
+  "SVO": {
+   "text": "Probabilities depend on the state vector and the measurement only",
+   "origin": "new",
+   "class": "law"
+  },
+  "NOS": {
+   "text": "Nothing done to other systems changes the outcome probabilities of one system",
+   "origin": "new",
+   "class": "law"
+  },
+  "CND": {
+   "text": "A joint probability is the first probability times the rule on the conditional state",
+   "origin": "new",
+   "class": "law"
+  },
+  "CRT": {
+   "text": "A system already in the tested state gives that outcome with certainty",
+   "origin": "new",
+   "class": "law"
+  },
+  "OUT": {
+   "text": "A measurement has a single outcome with a probability",
+   "origin": "new",
+   "class": "law"
+  },
+  "POS": {
+   "text": "Shared causes have ordinary nonnegative probabilities",
+   "origin": "imported",
+   "class": "law"
+  },
+  "PIN": {
+   "text": "A result does not depend on the distant setting, for given shared causes",
+   "origin": "imported",
+   "class": "law"
+  },
+  "CPS": {
+   "text": "No cyclic process draws work from any number of copies of the state",
+   "origin": "new",
+   "class": "law"
+  },
+  "ALU": {
+   "text": "Every reversible operation is allowed",
+   "origin": "new",
+   "class": "law"
+  },
+  "EQW": {
+   "text": "States of equal total energy have equal weight",
+   "origin": "imported",
+   "class": "law"
+  },
+  "LFE": {
+   "text": "The free energy has four continuous derivatives in the order parameter",
+   "origin": "imported",
+   "class": "law"
+  },
+  "GDC": {
+   "text": "The number of lowest-energy states does not depend on the setting",
+   "origin": "new",
+   "class": "law"
+  }
+ }
+}

@@ -1,0 +1,163 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P175 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\eps}{\varepsilon}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces circulation to be conserved?}
+\textit{Kelvin's theorem from force balance and from the exchange of parcel labels: a conditional reconstruction}
+
+\heading{Abstract}
+In an ideal fluid the circulation around a loop that moves with the fluid does not change. We ask which premises force this. It holds when each parcel obeys Newton's law, the velocity is that of the matter and the loop moves with it, pressure is the only internal force, pressure depends on density alone, and outside forces have a single-valued potential; smoothness is assumed. A second derivation uses an action that is unchanged when parcel labels are exchanged. On the domain where both apply it is not independent of the first. In relativity there are two sufficient branches with two different weights. The coefficient one of the advective term, used elsewhere in this programme as a premise, follows from two other premises; this splits it and saves nothing. All results are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Helmholtz (1858) and Kelvin (1869) obtained the theorem; later authors derived it from relabelling symmetry, and Ertel gave its local form. These statements are recalled from memory; no historical source was opened. The expected results were visible before the work, so this is a reconstruction. Neither the theorem nor the vorticity equation is taken as an input. The domain is smooth classical flow. STO [1] was searched by keyword and supplies no premise on circulation.
+
+\heading{Definitions}
+$u$ velocity, $\rho$ density, $p$ pressure, $\Phi$ potential per unit mass, $D_t=\partial_t+u\cdot\nabla$. A material loop $C(t)$ is carried by $\partial_tX=u(X,t)$. The circulation is $\Gamma=\oint_{C(t)}u\cdot dx$ (m$^2$\,s$^{-1}$).
+
+\heading{Premises}
+\textbf{NWT} mass times acceleration of a parcel is the force on it. \textbf{MVL} $u$ is the velocity of the matter, and the loop moves with it. \textbf{ISP} the only internal force is $-\nabla p$. \textbf{BAR} $p=P(\rho)$, one function. \textbf{PTF} other forces are $-\nabla\Phi$ per unit mass, $\Phi$ single valued. \textbf{SMF} smooth motion. \textbf{ACT} the motion follows from an action. \textbf{RLB} exchanging labels of equal mass and entropy changes no energy and no equation. \textbf{ADB} each parcel keeps its entropy. \textbf{UNS} one entropy along the loop at the start. \textbf{FGR} internal energy depends on first derivatives of position only. \textbf{CNM} mass or particle number is conserved. \textbf{EOS} energy density is a function of particle density and entropy per particle. \textbf{PFT} energy and momentum conserved with a perfect-fluid stress. \textbf{BPE} pressure depends on energy density alone.
+
+A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Otherwise it is unresolved. Verdicts hold within the listed set; they do not say that a premise is necessary in nature.
+
+\newpage\banner{F01 / THE LOOP THEOREM}
+\titleline{Force balance}
+Write $x=X(c(\lambda),t)$. Then $\partial_t(u_i\partial_\lambda X_i)=(D_tu_i)\partial_\lambda X_i+\partial_\lambda\tfrac12|u|^2$, and the last term integrates to zero on a closed loop. Hence, from MVL and SMF alone,
+\[
+ \boxed{\frac{d\Gamma}{dt}=\oint_{C(t)}D_tu\cdot dx.}
+\]
+So every material loop keeps its circulation at all times exactly when $D_tu=\nabla\chi$ with $\chi$ a single-valued function.
+
+\textbf{Theorem.} NWT, ISP and PTF give $D_tu=-\nabla p/\rho-\nabla\Phi$. BAR gives $\nabla p/\rho=\nabla h$ with $h=\int P'(r)\,dr/r$. Hence $D_tu=-\nabla(h+\Phi)$ and $\Gamma$ is constant. $\square$
+
+Mass conservation, incompressibility, Galilean invariance, isotropy, conservation of energy and the dimension are not used.
+
+\heading{Countermodels}
+Each keeps the other premises.\\
+\textit{ISP.} $u=(0,e^{-\nu t}\sin x,0)$, uniform $\rho,p$, solves Navier--Stokes. On the rectangle $0\le x\le\pi/2$ of height $\pi$, $\Gamma=\pi e^{-\nu t}$.\\
+\textit{BAR.} At rest, $\rho=1+x$, $p=1+y$ (an ideal gas with non-uniform entropy). On the unit square $d\Gamma/dt=-\oint dp/\rho=\tfrac12$.\\
+\textit{PTF.} $f=k(-y,x,0)$ gives $2kA$, $A$ the area. $f=k\hat e_\varphi/r$ has zero curl and gives $2\pi k$ round the excluded axis. In a rotating frame, $f=-2\Omega\times u$ with $u=(x,y,0)$ gives $-4\Omega$ on the unit square.\\
+\textit{NWT.} Direction-dependent inertia $\rho MD_tu=-\nabla p$, $M={\rm diag}(1,2,1)$, with $\nabla p/\rho=\nabla(xy)$ gives $(\nabla\times D_tu)_z=\tfrac12$.\\
+\textit{MVL, the loop.} The exact Euler flow $u=(1-y/q,(x-t)/q,0)$, $q=1+(x-t)^2+y^2$, is a vortex in a uniform stream. A fixed unit circle has $\Gamma=\pi$ at $t=0$ and $\Gamma\to0$ later.\\
+\textit{MVL, the velocity.} $u=v/c$, where $v$ moves the matter (F04): for $u=(y,x^2)$ the loop carried with $u$ on the unit square has $d\Gamma/dt=1-c$.\\
+SMF is unresolved: no exact rough countermodel was built. Numerical work reports failure of the theorem on single realisations of viscous turbulence at high Reynolds number and conservation in an average sense [2] (abstract and start of introduction read).
+
+\heading{When the force has another form}
+In a rotating frame $\oint(u+\Omega\times x)\cdot dx$ is constant. For charge-to-mass ratio $q/m$, the same for all parcels, $f=(q/m)(E+u\times B)$ with $E=-\nabla\phi-\partial_tA$: then $(\partial_t+\mathcal L_u)(A\cdot dx)=(\partial_tA-u\times B+\nabla(u\cdot A))\cdot dx$, so $\oint(u+qA/m)\cdot dx$ is constant.
+
+The premise ISP is sufficient, not necessary. A capillary fluid with energy $\int e(\rho,\nabla\rho)\,d^3x$ has a stress that is not a pure pressure, and its acceleration is still a gradient (standard form, quoted).
+
+\newpage\banner{F02 / EXCHANGE OF LABELS}
+\titleline{The symmetry route}
+Parcels have labels $a$ and mass $dm=\rho_0d^3a$; $F=\partial x/\partial a$, $1/\rho=\det F/\rho_0$, entropy $s(a)$. Take
+\[
+ S=\int dt\,dm\,\big[\tfrac12|\partial_tx|^2-e-\Phi(x,t)\big].
+\]
+\textbf{Which energies have RLB.} For uniform labels and $e=W(F)$ (FGR), a relabelling with unit Jacobian changes $W(F)$ to $W(FG)$, $\det G=1$. Equality for all motions and $G=(\det F)^{1/3}F^{-1}$ give $W(F)=W((\det F)^{1/3}1)$. So, under FGR,
+\[
+ \boxed{\text{RLB}\iff e=e(\rho).}
+\]
+Without FGR this fails: $e(\rho,\nabla\rho)$ has the symmetry. For non-uniform $s$ the allowed relabellings keep $s$, so $\nabla_xs=F^{-T}\nabla_as$ is invariant too; with no preferred direction the energy may be $e(\rho,s,k)$, $k=|\nabla_xs|^2/2$.
+
+\textbf{Conservation law.} Put $u_A=\partial_tx\cdot\partial_Ax$. Then $\partial_tu_A=\partial_t^2x\cdot\partial_Ax+\partial_A\tfrac12|\partial_tx|^2$. With $p=\rho^2\partial_\rho e$, $T=\partial_se$, $\kappa=\rho\,\partial_ke$, $h=e+p/\rho$, the equation of motion reads
+\[
+ D_tu=-\nabla(h+\Phi)+\Big(T-\frac{\nabla\cdot(\kappa\nabla s)}{\rho}\Big)\nabla s .
+\]
+So $\Gamma$ is constant on every loop on which $s$ is constant, and ADB keeps such a loop such a loop. In Noether's form, a relabelling $\xi$ with $\nabla_a\cdot(\rho_0\xi)=0$, $\xi\cdot\nabla_as=0$ has the charge $\int dm\,\xi^Au_A$. A thin tube of current along a loop gives $\Gamma$, and $\rho_0\xi=\nabla_a\varphi\times\nabla_as$ gives
+\[
+ \boxed{D_tq=0,\qquad q=(\nabla\times u)\cdot\nabla s/\rho .}
+\]
+These are infinitely many uses of Noether's first theorem; the relabellings do not depend on time.
+
+\heading{Independence}
+With uniform entropy and FGR, \{ACT, NWT, RLB, CNM, PTF\} give NWT, ISP, BAR, PTF. Conversely \{NWT, ISP, BAR, PTF, CNM\} give an action with $e=\int P\,d\rho/\rho^2$ that has RLB. On this domain the routes are not independent. The theorem of F01 does not use CNM; the converse does. The symmetry route covers more in two places: capillary energies, and energies with $\nabla s$, where the stress is not a pressure but loops of one entropy keep their circulation.
+
+\heading{Countermodels}
+\textit{ACT.} $D_tu=-\nabla h+\lambda(\nabla\times u)\times u$, with $\lambda|u|$ below the sound speed. The extra force does no work, so entropy is kept, and it is unchanged by relabelling. For $u=(y,x^2)$, $d\Gamma/dt=\lambda$ on the unit square. The linearisation about uniform flow has speeds $U_k\pm c_s$ and $(1-\lambda)U_k$. No relabelling-invariant action with this kinetic energy gives it, since Noether would keep $\Gamma$. The term is counted here as an internal force, so NWT holds; in F04 the forces are fixed and a term of this kind counts against NWT. The force does not conserve momentum, which is not a premise of this route. A stress model tried in review is ill-posed and is not used.\\
+\textit{RLB.} A shear-elastic solid, $e=\tfrac12c^2(\tr F^TF-3-2\ln\det F)$, has the exact wave $x=(a,b+\sin(a-ct),z)$. On $a\in[\alpha,\beta]$, $b\in[0,L]$: $d\Gamma/dt=Lc^2[\partial_a^2f]_\alpha^\beta\ne0$, $f=\sin(a-ct)$.\\
+\textit{NWT.} Kinetic term $\tfrac12\dot x\cdot M\dot x$ keeps $\oint(Mu)\cdot dx$, not $\Gamma$.\\
+\textit{UNS.} The gas of F01: $d\Gamma/dt=\oint T\,ds\ne0$.\\
+\textit{ADB.} Prescribed heating from uniform entropy, $T=1+x$, $D_ts=y$: $d\Gamma/dt=0$ at the start and $d^2\Gamma/dt^2=1$ on the unit square.\\
+\textit{PTF, MVL.} As in F01. CNM within this route and SMF are unresolved.
+
+\newpage\banner{F03 / RELATIVITY}
+\titleline{Two branches, two weights}
+Metric $(-,+,+,+)$, $u^\mu u_\mu=-c^2$, $\eps$ energy density, $n$ particle density, $\sigma$ entropy per particle. PFT gives
+\[
+ a_\mu=u^\nu\nabla_\nu u_\mu=-c^2\,\frac{\partial_\mu p+u_\mu u^\nu\partial_\nu p/c^2}{\eps+p}.
+\]
+\textbf{Branch A: CNM and UNS.} Let $H=(\eps+p)/n$, the enthalpy per particle, with an equation of state $\eps(n,\sigma)$ (EOS, used and unresolved), $d\eps=H\,dn+nT\,d\sigma$. PFT and CNM give $u^\mu\partial_\mu\sigma=0$, $dp=n\,dH-nT\,d\sigma$, and
+\[
+ \boxed{\frac d{d\lambda}\oint Hu_\mu dx^\mu=c^2\oint T\,d\sigma=0\quad\text{on a loop of one entropy.}}
+\]
+\textbf{Branch B: BPE.} Let $d\ln w=dp/(\eps+p)$. Then $i_u d(wu_\mu dx^\mu)=0$, so
+\[
+ \boxed{\oint wu_\mu dx^\mu={\rm const.}}
+\]
+No particle number is used. $w$ is not the enthalpy per particle: for $p=\eps/3$ with independent $n$, $w=\eps^{1/4}$ while $H=4\eps/(3n)$. The branches overlap when the entropy is uniform everywhere.
+
+\heading{Charge and low speed (branch A)}
+For particles of one charge $q$ in a potential $A_\mu$, $\oint(Hu_\mu/c^2+qA_\mu)dx^\mu$ is constant. At low speed $H/c^2\to m$ and the integral on a loop at one time tends to $m\oint v\cdot dx+q\oint A\cdot dx$. In branch B the coupling $qn$ does not match the weight $w$ and no such statement is made.
+
+\heading{Countermodels}
+All are initial data at an instant of rest.\\
+\textit{The weight.} A radiation gas, $p=\eps/3$, rotating at $\Omega$ and expanding at $\alpha$: $d\oint u_\mu dx^\mu/d\tau=(4\alpha\Omega/3)\times$area. So $u_\mu$ alone is not conserved.\\
+\textit{UNS (A) and BPE (B).} $\eps=nmc^2+\tfrac32p$, $n=1+x$, $p=1+y$: $d\oint Hu/d\tau=c^2/2$ on the unit square, and $\nabla\times a\ne0$. In B the weight is not defined, and no weight of $\eps$ alone or $p$ alone works.\\
+\textit{CNM (A).} Uniform $\eps,p,n,\sigma$, rigid rotation, particles destroyed at rate $\lambda$ at fixed energy: $DH=\lambda H$, so $d\oint Hu/d\tau=2\lambda H\Omega\times$area.\\
+\textit{MVL.} Uniform state, $v=(V,kx^2)$: a loop fixed in this frame changes, with curl of the rate $-2HkV\gamma_0/c^2$ at $x=0$; the carried loop does not.\\
+\textit{PFT.} Uniform $\eps,p$ with a shear stress $\pi_{xy}=kx^2$: $\nabla\times a=-2kc^2/(\eps+p)$. This is initial data for a stress, not a constitutive law.
+
+Viscous relativistic theories, mixtures and shocks are not treated. A relativistic action route was not derived.
+
+\newpage\banner{F04 / THE COEFFICIENT ONE}
+\titleline{What a premise costs}
+The ledger of this programme, at commit \texttt{1394edc}, has 50 cases and 292 premise keys. ADV (``velocity is carried by the flow itself, with coefficient one'') and INC (incompressibility) are used only by the case on the four-fifths law, FR41; GIL (the flux law is the same in uniformly moving frames) only by the case on fluid equations, FR28.
+
+ADV concerns $\partial_tu+c\,(u\cdot\nabla)u=-\nabla p+\nu\Delta u+f$ and says $c=1$. It is not the statement that vorticity is carried: without friction $\partial_t\omega=c\nabla\times(u\times\omega)$, so vorticity is carried by $cu$ for every $c$.
+
+\textbf{List A: MVL and NWT.} A parcel's acceleration is $(\partial_t+u\cdot\nabla)u$ by the chain rule, so $c=1$.
+
+\textbf{List B: MVL and Galilean invariance of the momentum equation.} With $u'=u-V$ the boosted left side differs by $(1-c)V\cdot\nabla u$, so $c=1$. Invariance alone does not do it: with $u'=u-V/c$ the equation is covariant for every $c$.
+\[
+ \boxed{\text{MVL}+\text{NWT}\ \Rightarrow\ c=1,\qquad\text{MVL}+\text{Galilean invariance}\ \Rightarrow\ c=1.}
+\]
+So each of NWT and invariance is redundant given the other and MVL.
+
+\heading{Countermodels and a condition}
+\textit{MVL:} $u=v/c$ with $v$ obeying Newton's law. \textit{NWT in list A, invariance in list B:} matter of uniform density moves with $u$ while its momentum is carried at $cu$. As verdicts on the four-fifths law both rest on a force that depends on the viscosity, as the ADV verdict of FR41 does; with one white force for all viscosities they are unresolved. Here the forces are those of the FR41 equation, so a term proportional to $(u\cdot\nabla)u$ counts against NWT; F02 counts a term of this kind as an internal force.
+
+\heading{The price}
+The sentence of ADV has two halves: $c=1$, and $u$ is the velocity that carries it. MVL is the second half. So the change splits ADV and does not remove it. A change of the register would replace ADV in FR41 by MVL and NWT, the latter extended from a body to a parcel. The number of keys would stay 292. If MVL were filed as a definition, laws would go from 115 to 114 and definitions from 24 to 25. The register is not changed here. INC and GIL stay. The other new keys of this case would add to the total.
+
+\newpage\banner{F05 / CONDENSATES AND EXPERIMENT}
+\titleline{Constraints, tests, open questions}
+\heading{Quantised circulation is another statement}
+For a single-valued field $\Psi=|\Psi|e^{i\theta}$ that does not vanish on a loop, with $v=(\hbar\nabla\theta-qA)/m$ and mass $m$,
+\[
+ \boxed{\oint(v+qA/m)\cdot dx=2\pi n\hbar/m,\qquad n\in\mathbb Z.}
+\]
+This fixes a value. $n$ stays fixed by continuity while $\Psi\ne0$ on the loop: no force balance is used, friction does not matter and the loop need not move with the fluid. Kelvin's theorem fixes the change and allows any value: rigid rotation has $\Gamma=2\Omega A$. Neither implies the other.
+
+\heading{Relation to other cases}
+Relabelling is a continuous symmetry that acts on labels and changes no state, so the premises of the case on gapless waves (FR39) do not apply. In linear motion about rest, the part of $u$ that is not a gradient has zero frequency. The cases on refraction (FR37) and reciprocity (FR38) share no premise with this one.
+
+\heading{Experimental constraint (cited, not fitted)}
+Vortex rings were followed by particle image velocimetry [3] (PDF, the matched-impulse section read). The authors report that in water the ring circulation stays nearly constant during free travel, and that it falls in polyacrylamide solutions, which they attribute to the higher viscosity met by the ring. This separates the frictionless statement from friction, qualitatively. No uncertainty on the circulation was found in the text read; the circulation is taken over a part of the measurement plane, not a material loop; the solutions are also elastic. For superfluid helium a vibrating wire shows one quantum $2\pi\hbar/m_4$ of circulation [4] (first pages read); that tests quantisation, not Kelvin's theorem. Proposed, not performed: in a layered tank, compare $d\Gamma/dt$ with $-\oint dp/\rho$ on a tracked loop along and across the surfaces of constant density.
+
+\heading{Verification}
+Exact symbolic and rational checks: \texttt{python experiments/R286/check.py}. They cover the identities and the hand-coded countermodels, including the reviewer's own checks; they do not prove the general theorems. No simulation and no new measurement was made. An internal review by a separate worker derived the targets before reading the notes. This is not peer review.
+
+\heading{Corrections and failed attempts}
+The first version merged the two relativistic weights; used a viscous flow against ACT; omitted FGR and CNM from the equivalence; and did not give the two lists of F04. Two review rounds also added the convention on forces, the relativistic model for MVL and the premise EOS.
+
+\heading{Open questions}
+Whether the theorem can fail for rough ideal flows. Friction and shocks in relativity. Superfluid mixtures. A measurement of the rate of circulation against the pressure term, with uncertainty. Next step: settle SMF by an exact rough solution or a proof.
+
+\heading{References}
+\small
+{\sloppy [1] STO \texttt{27f8d86}. [2] Chen, Eyink, Wan, Xiao, arXiv:physics/0605016. [3] Hegde, Shashank, Sreenivas, arXiv:1911.12652. [4] Zieve, arXiv:2306.15528. Also used: FR28, FR33, FR37--FR39, FR41, R248/F01, R262/F01--F02, R286 (case page FR62).\par}
+\finalpage
+\end{document}

@@ -1,0 +1,57 @@
+{
+  "paper": "P171",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Finite system: states are rays with a Hermitian form, at most two measured parts in a tensor product, motion a composing family of maps on states, self-adjoint energy with a date-free zero, one resting state, positive temperature where a free energy is used; work is a mean.",
+    "A02": "A hidden description exists whose weighted responses give the outcome rule, its weights do not depend on the settings, and a setting is anything done to a part, including its absence.",
+    "A03": "Each of the 22 rows of the premise list at 1394edc is read as the exact statement of R282/F01."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "What cannot fail, and what positivity gives",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A03"],
+      "expression": "NRM holds in every model of the class; PSN implies BND and LFE",
+      "domain": "finite dimension, positive temperature; BND and LFE can fail for an indefinite form",
+      "check": "R282"
+    },
+    {
+      "id": "F02",
+      "model": "One common model",
+      "status": "PROVEN",
+      "parents": ["A01", "A02", "A03"],
+      "expression": "all 22 statements hold",
+      "domain": "two two-level parts",
+      "check": "R282"
+    },
+    {
+      "id": "F03",
+      "model": "Variants",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A01", "A02", "A03", "F02"],
+      "expression": "needed: RVS EGN PSN CRT CND OUT POS PIN CPS ALU EQW GDC",
+      "domain": "PSN, PIN, POS variants change nothing observable; OUT depends on the wording of PIN",
+      "check": "R282"
+    },
+    {
+      "id": "F04",
+      "model": "Dependence and bounds",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "F01", "F03"],
+      "expression": "MES REV TRV SVO NOS GRP ACT BND LFE follow from others; smallest generating subset has 13 members",
+      "domain": "hand proofs; subsets of the 22 only",
+      "check": "R282"
+    },
+    {
+      "id": "F05",
+      "model": "Range over readings",
+      "status": "CONDITIONAL",
+      "parents": ["F04"],
+      "expression": "chosen readings give 8 to 14, not a bound; 11, 12-13 and 13 checked by the program, the rest argued",
+      "domain": "not a count of laws of nature",
+      "check": "R282"
+    }
+  ]
+}

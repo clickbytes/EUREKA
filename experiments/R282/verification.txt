@@ -1,0 +1,48 @@
+PASS R282
+PASS F04 12 needed, 9 derived, 1 cannot fail; smallest generating set 13 (first wording of PIN: 12 to 13); assuming PSN, PIN, POS 11
+x = fails, . = holds
+   0 base: default model
+   1 PHASE: control: G = E + t (same motion)
+   2 RVS: one variable has a complex cycle
+   3 EGN: a second action constant for one level: W = diag(1,1,2,1), G = W^-1 E
+   4 DATE: energy, generator and family times (1 + t^2)
+   5 PSN: norm form replaced by minus itself
+   6 CRT: uniform outcome rule; uniform state
+   7 CND: transfer rule on two parts; uniform state
+   8 OUT: every possible outcome is recorded; uniform state
+   9 POS: hidden description with a negative weight
+  10 PIN: hidden description steered by the distant setting
+  11 CPS: inverted resting state
+  12 ALU: only operations that keep a number N
+  13 EQW: resting state is one of the two lowest states
+  14 GDC: a level that meets the lowest one at one setting
+  15 p4: outcome weights |amplitude|^4, normalised; uniform state
+  16 LABEL: a hidden label switches between the square and the fourth power
+  17 FLOW: nonlinear flow psi -> A psi/|A psi|, A = diag(1,e^-t,e^-t,e^-2t)
+  18 CHANNEL: dephasing channel, not unitary
+      0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18   kind of check (default model)
+MES   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  x  x   theorem
+REV   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  x   witness
+RVS   .  .  x  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  x   witness
+GRP   .  .  .  .  x  .  .  .  .  .  .  .  .  .  .  .  .  .  .   identity
+TRV   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  x   theorem
+NRM   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   cannot fail
+ACT   .  .  .  .  x  .  .  .  .  .  .  .  .  .  .  .  .  x  x   witness
+EGN   .  .  .  x  .  .  .  .  .  .  .  .  .  .  .  .  .  x  x   witness
+BND   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   theorem
+PSN   .  .  .  .  .  x  .  .  .  .  .  .  .  .  .  .  .  .  .   data
+SVO   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  x  .  .   identity
+NOS   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  x  x  .  .   identity
+CND   .  .  .  .  .  .  .  x  .  .  .  .  .  .  .  .  x  .  .   identity
+CRT   .  .  .  .  .  .  x  .  .  .  .  .  .  .  .  .  .  .  .   identity
+OUT   .  .  .  .  .  .  .  .  x  .  .  .  .  .  .  .  .  .  .   identity
+POS   .  .  .  .  .  .  .  .  .  x  .  .  .  .  .  .  .  .  .   data
+PIN   .  .  .  .  .  .  .  .  .  .  x  .  .  .  .  x  x  .  .   identity
+CPS   .  .  .  .  .  .  .  .  .  .  .  x  .  .  .  .  .  .  .   theorem
+ALU   .  .  .  .  .  .  .  .  .  .  .  .  x  .  .  .  .  .  .   data
+EQW   .  .  .  .  .  .  .  .  .  .  .  .  .  x  .  .  .  .  .   data
+LFE   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   theorem
+GDC   .  .  .  .  .  .  .  .  .  .  .  .  .  .  x  .  .  .  .   identity
+wrong codings caught: always false (all 22); always true (all but NRM, BND, LFE, which no column breaks); CND with the square rule, GRP on the matrix G, NOS tried with relabellings only, PIN as first worded (sum), PIN read off the rule, not the description
+wrong codings NOT caught: CPS one copy only, CRT on one system only, EQW on the lowest level only, POS on the weights only, REV without the date condition, RVS without the resting state
+PASS F03 12 statements have a variant that breaks only them

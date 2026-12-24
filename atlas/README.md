@@ -1991,6 +1991,62 @@ graph TD
     P170_F02 --> P170_F04
     P170_A05 --> P170_F05
     P170_F02 --> P170_F05
+    P171_A01 --> P171_F01
+    P171_A03 --> P171_F01
+    P171_A01 --> P171_F02
+    P171_A02 --> P171_F02
+    P171_A03 --> P171_F02
+    P171_A01 --> P171_F03
+    P171_A02 --> P171_F03
+    P171_A03 --> P171_F03
+    P171_F02 --> P171_F03
+    P171_A01 --> P171_F04
+    P171_A02 --> P171_F04
+    P171_A03 --> P171_F04
+    P171_F01 --> P171_F04
+    P171_F03 --> P171_F04
+    P171_F04 --> P171_F05
+    P172_A01 --> P172_F01
+    P172_A02 --> P172_F02
+    P172_F01 --> P172_F02
+    P172_A03 --> P172_F03
+    P172_F01 --> P172_F03
+    P172_F02 --> P172_F03
+    P172_A04 --> P172_F04
+    P172_A05 --> P172_F05
+    P172_F02 --> P172_F05
+    P173_A01 --> P173_F01
+    P173_A02 --> P173_F02
+    P173_F01 --> P173_F02
+    P173_A03 --> P173_F03
+    P173_F02 --> P173_F03
+    P141_F02 --> P173_F03
+    P173_A04 --> P173_F04
+    P173_F03 --> P173_F04
+    P142_F02 --> P173_F04
+    P173_F01 --> P173_F05
+    P173_F02 --> P173_F05
+    P173_F03 --> P173_F05
+    P173_F04 --> P173_F05
+    P174_A01 --> P174_F01
+    P174_A05 --> P174_F01
+    P174_A02 --> P174_F02
+    P174_F01 --> P174_F02
+    P174_A03 --> P174_F03
+    P174_F01 --> P174_F03
+    P174_A04 --> P174_F04
+    P174_F01 --> P174_F04
+    P174_F01 --> P174_F05
+    P174_F02 --> P174_F05
+    P174_F03 --> P174_F05
+    P174_F04 --> P174_F05
+    P175_A01 --> P175_F01
+    P175_A02 --> P175_F02
+    P175_A03 --> P175_F03
+    P175_A04 --> P175_F04
+    P151_F01 --> P175_F04
+    P175_A05 --> P175_F05
+    P141_F01 --> P175_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4397,3 +4453,80 @@ graph TD
 | F03 | Newtonian error | CONDITIONAL | (M_N-M)/M_* = 10.1 GM/(R c^2) - 2 eps | first order, near the limit | R281 |
 | F04 | Price | CONDITIONAL | FLX stays; if FR34 is revised: 103 -> 102, FLX and SRM leave | a revision of a case, not a derivation of its old claim | R281 |
 | F05 | Premise matrix | CONDITIONAL | NEEDED: KRE QKE XCL ATT NOF ZLA NMG CLD FXC; REDUNDANT: FLX SRM; rest UNRESOLVED | the revised claim; continuity arguments imported | R281 |
+
+## [P171](../papers/P171/paper.pdf) · revision 1
+
+- **A01** Finite system: states are rays with a Hermitian form, at most two measured parts in a tensor product, motion a composing family of maps on states, self-adjoint energy with a date-free zero, one resting state, positive temperature where a free energy is used; work is a mean.
+- **A02** A hidden description exists whose weighted responses give the outcome rule, its weights do not depend on the settings, and a setting is anything done to a part, including its absence.
+- **A03** Each of the 22 rows of the premise list at 1394edc is read as the exact statement of R282/F01.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | What cannot fail, and what positivity gives | CONDITIONAL | NRM holds in every model of the class; PSN implies BND and LFE | finite dimension, positive temperature; BND and LFE can fail for an indefinite form | R282 |
+| F02 | One common model | PROVEN | all 22 statements hold | two two-level parts | R282 |
+| F03 | Variants | COUNTEREXAMPLE | needed: RVS EGN PSN CRT CND OUT POS PIN CPS ALU EQW GDC | PSN, PIN, POS variants change nothing observable; OUT depends on the wording of PIN | R282 |
+| F04 | Dependence and bounds | CONDITIONAL | MES REV TRV SVO NOS GRP ACT BND LFE follow from others; smallest generating subset has 13 members | hand proofs; subsets of the 22 only | R282 |
+| F05 | Range over readings | CONDITIONAL | chosen readings give 8 to 14, not a bound; 11, 12-13 and 13 checked by the program, the rest argued | not a count of laws of nature | R282 |
+
+## [P172](../papers/P172/paper.pdf) · revision 1
+
+- **A01** Energy density and heat flux are the only slow quantities, their present values and first slopes fix their rates, first order in departures and gradients, isotropy, decay of every free mode; mirroring in the plane, or in space when the law is not taken as exact at all scales.
+- **A02** Energy conservation; the law exact at all scales; for the bound, causality in one frame's time for materials in any motion, the same laws for all inertial observers, a finite invariant speed and the Lorentz boost.
+- **A03** Entropy density that depends on energy and heat flux, largest at zero flux, with entropy current heat flux over temperature.
+- **A04** Flux with fading memory of finite first moment, fields slow over the whole past obeying mass, momentum and energy balance, one set of laws for uniformly moving frames, no internal spin or couple stress, slow list of density, temperature and velocity, isotropy and mirroring.
+- **A05** Sinusoidal temperature pattern with no initial heat flux.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Relaxation law | CONDITIONAL | tau dq/dt + q = -kappa grad T | small departures, body at rest; in d=3 mirroring redundant only if exact at all scales | R283 |
+| F02 | Speed, bound and temperature waves | CONDITIONAL | tau d2T/dt2 + dT/dt = D laplacian T; v^2=D/tau; v<=c iff tau>=D/c^2; wave mode if 2vk tau>1 | exact law at all scales; crystal case needs slow momentum loss and fast equilibration; two-fluid equations imported | R283 |
+| F03 | Second law | CONDITIONAL | s*=s(e)-tau q^2/(2 kappa T^2); production q^2/(kappa T^2) | second order in departures; the existence of s* is assumed | R283 |
+| F04 | Fading memory in place of present-state fluxes | CONDITIONAL | F=F0(rho,w)+Lambda(rho,w)[grad u, grad rho, grad w]+o(epsilon) | first order for slow fields; second-law signs not rechecked | R283 |
+| F05 | Sign change of a temperature pattern | CONDITIONAL | amplitude changes sign iff 4 tau D k^2 > 1; diffusion amplitude exp(-D k^2 t) | one Fourier mode; does not separate waves from free flight | R283 |
+
+## [P173](../papers/P173/paper.pdf) · revision 1
+
+- **A01** Energy is a constant times the generator; electron number is conserved; one condensate field per piece removes N_e electrons and does not vanish; each piece rests at one electrochemical potential that the voltmeter reads; minimal coupling where the voltage is induced.
+- **A02** The junction has no dynamical variable of its own and its law has period 2 pi in the phase difference, the voltage repeats once per turn of the phase difference, and no other source acts; a first harmonic for the line at the fundamental.
+- **A03** The condensed objects are electron pairs.
+- **A04** Junction and Hall sample carry electrons of one charge, couple to flux minimally and have one constant h.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Phase rate | CONDITIONAL | d gamma/dt = q V / lambda | decoupled pieces; the coupled junction is assumed as a limit, not proved | R284 |
+| F02 | Junction lines | CONDITIONAL | lines only at n &#124;q Vbar&#124;/h; line at n=1 iff first harmonic (constant voltage) | steady state; the period 2 pi in gamma is assumed | R284 |
+| F03 | Charge of pairs | CONDITIONAL | q=-2e; f=2e&#124;Vbar&#124;/h; flux step times f/&#124;V&#124; = 1 | pairing is an input | R284 |
+| F04 | One constant | CONDITIONAL | K_J^2 R_K = 4/h; K_J R_K Q_p = 2 Q_p/e | one h for permanently coupled samples is not established | R284 |
+| F05 | Premise matrix and price | CONDITIONAL | at least seven new entries (EQS, VMR, NJS, SST, HR1, SAM, JSS), none leaves | against premises.json at commit 1394edc | R284 |
+
+## [P174](../papers/P174/paper.pdf) · revision 1
+
+- **A01** Thermal start in H0 at beta; two exact energy readings, W their difference; the process does not depend on the first reading; each motion keeps the count of states; start weight on every state; every run counted. Quantum with projective readings or classical phase space; discrete spectra, finite partition functions.
+- **A02** A01 with a thermal reverse start in H1; either the inverse (adjoint) motion is run, or the same protocol backwards with time-reversal symmetry of every step and of H0 and H1.
+- **A03** A01 without the full-weight premise, with beta > 0 and a finite mean work.
+- **A04** A01 with one premise changed per model; for the converse finite dimension, beta nonzero, one final energy not a multiple of 1, all unitaries.
+- **A05** Classical bath-contact route: thermal start, Markov steps keeping the thermal weight of the present setting, state known at each switching, schedule independent of the state, finite energies, all runs.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Work equality | CONDITIONAL | <exp(-beta W)>=tr[exp(-beta H1) Phi(Pi)]/Z0 = exp(-beta dF) if Pi=1 and Phi(1)=1 | for one H1 the exact condition is tr[exp(-beta H1)(Phi(1)-1)]=0; bath route under A05 | R285 |
+| F02 | Two-way relation | CONDITIONAL | P_F(w)=exp(beta(w-dF)) P_R(-w) | finite work values; time reversal of every step and of H0, H1 needed for the same protocol run backwards (three-level countermodel) | R285 |
+| F03 | Average bound | CONDITIONAL | <W> >= dF | mean over runs, one start, one temperature | R285 |
+| F04 | Failures and forced start | CONDITIONAL | <exp(-beta W)>=gamma exp(-beta dF), 0<=gamma<=1; equality for all unitaries forces P_n rho P_n=exp(-beta E_n) P_n/Z0 | gamma for unital Phi; converse in finite dimension, coherences between levels not forced | R285 |
+| F05 | Premise matrix, price and experiment | CONDITIONAL | no ledger case gets shorter; new premises WTR, NFB, FUL | ledger at commit 1394edc; experiments cited, not fitted | R285 |
+
+## [P175](../papers/P175/paper.pdf) · revision 1
+
+- **A01** Newton's law for each parcel; u is the velocity of the matter and the loop moves with it; pressure is the only internal force; p=P(rho); other forces per unit mass are minus the gradient of a single-valued potential; smooth motion.
+- **A02** The motion follows from an action with kinetic energy |dx/dt|^2/2; exchanging labels of equal mass and entropy changes nothing; labels carry mass and entropy; one entropy along the loop at the start; single-valued potential; smooth motion.
+- **A03** Conserved perfect-fluid stress in any smooth spacetime, loops carried with the matter; either an equation of state eps(n,sigma), particle number conserved and one entropy along the loop, or pressure a function of energy density alone.
+- **A04** u is the velocity of the matter; either Newton's law for a parcel or Galilean invariance of the momentum equation.
+- **A05** One single-valued complex field, nonzero on the loop.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Loop theorem | CONDITIONAL | dGamma/dt=loop integral of D_t u=0, D_t u=-grad(int dP/rho+Phi) | smooth non-relativistic flow, d>=2; smoothness not tested for removal | R286 |
+| F02 | Exchange of labels | CONDITIONAL | dGamma/dt=0 on loops of one entropy; D_t((curl u).grad s/rho)=0 | equivalent to F01 only for uniform entropy, first-gradient energy and conserved mass | R286 |
+| F03 | Relativity | CONDITIONAL | loop integral of H u_mu dx^mu (branch A), or of w u_mu dx^mu with dln w=dp/(eps+p) (branch B), is constant | perfect fluid; H is the enthalpy per particle, w is not | R286 |
+| F04 | Coefficient one | PROVEN | c=1 in du/dt+c(u.grad)u; splits ADV and does not remove it | verdicts on the four-fifths law carry FR41's condition on the force | R286 |
+| F05 | Condensate and experiment | CONDITIONAL | loop integral of (v+qA/m).dx=2 pi n hbar/m | independent of F01; the ring experiment separates friction only qualitatively | R286 |

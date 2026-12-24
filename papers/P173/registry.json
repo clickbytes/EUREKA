@@ -1,0 +1,76 @@
+{
+  "paper": "P173",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Energy is a constant times the generator; electron number is conserved; one condensate field per piece removes N_e electrons and does not vanish; each piece rests at one electrochemical potential that the voltmeter reads; minimal coupling where the voltage is induced.",
+    "A02": "The junction has no dynamical variable of its own and its law has period 2 pi in the phase difference, the voltage repeats once per turn of the phase difference, and no other source acts; a first harmonic for the line at the fundamental.",
+    "A03": "The condensed objects are electron pairs.",
+    "A04": "Junction and Hall sample carry electrons of one charge, couple to flux minimally and have one constant h."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Phase rate",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "d gamma/dt = q V / lambda",
+      "domain": "decoupled pieces; the coupled junction is assumed as a limit, not proved",
+      "check": "R284"
+    },
+    {
+      "id": "F02",
+      "model": "Junction lines",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02",
+        "F01"
+      ],
+      "expression": "lines only at n |q Vbar|/h; line at n=1 iff first harmonic (constant voltage)",
+      "domain": "steady state; the period 2 pi in gamma is assumed",
+      "check": "R284"
+    },
+    {
+      "id": "F03",
+      "model": "Charge of pairs",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "F02",
+        "P141/F02"
+      ],
+      "expression": "q=-2e; f=2e|Vbar|/h; flux step times f/|V| = 1",
+      "domain": "pairing is an input",
+      "check": "R284"
+    },
+    {
+      "id": "F04",
+      "model": "One constant",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F03",
+        "P142/F02"
+      ],
+      "expression": "K_J^2 R_K = 4/h; K_J R_K Q_p = 2 Q_p/e",
+      "domain": "one h for permanently coupled samples is not established",
+      "check": "R284"
+    },
+    {
+      "id": "F05",
+      "model": "Premise matrix and price",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "expression": "at least seven new entries (EQS, VMR, NJS, SST, HR1, SAM, JSS), none leaves",
+      "domain": "against premises.json at commit 1394edc",
+      "check": "R284"
+    }
+  ]
+}

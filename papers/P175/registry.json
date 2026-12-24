@@ -1,0 +1,59 @@
+{
+  "paper": "P175",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Newton's law for each parcel; u is the velocity of the matter and the loop moves with it; pressure is the only internal force; p=P(rho); other forces per unit mass are minus the gradient of a single-valued potential; smooth motion.",
+    "A02": "The motion follows from an action with kinetic energy |dx/dt|^2/2; exchanging labels of equal mass and entropy changes nothing; labels carry mass and entropy; one entropy along the loop at the start; single-valued potential; smooth motion.",
+    "A03": "Conserved perfect-fluid stress in any smooth spacetime, loops carried with the matter; either an equation of state eps(n,sigma), particle number conserved and one entropy along the loop, or pressure a function of energy density alone.",
+    "A04": "u is the velocity of the matter; either Newton's law for a parcel or Galilean invariance of the momentum equation.",
+    "A05": "One single-valued complex field, nonzero on the loop."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Loop theorem",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "dGamma/dt=loop integral of D_t u=0, D_t u=-grad(int dP/rho+Phi)",
+      "domain": "smooth non-relativistic flow, d>=2; smoothness not tested for removal",
+      "check": "R286"
+    },
+    {
+      "id": "F02",
+      "model": "Exchange of labels",
+      "status": "CONDITIONAL",
+      "parents": ["A02"],
+      "expression": "dGamma/dt=0 on loops of one entropy; D_t((curl u).grad s/rho)=0",
+      "domain": "equivalent to F01 only for uniform entropy, first-gradient energy and conserved mass",
+      "check": "R286"
+    },
+    {
+      "id": "F03",
+      "model": "Relativity",
+      "status": "CONDITIONAL",
+      "parents": ["A03"],
+      "expression": "loop integral of H u_mu dx^mu (branch A), or of w u_mu dx^mu with dln w=dp/(eps+p) (branch B), is constant",
+      "domain": "perfect fluid; H is the enthalpy per particle, w is not",
+      "check": "R286"
+    },
+    {
+      "id": "F04",
+      "model": "Coefficient one",
+      "status": "PROVEN",
+      "parents": ["A04", "P151/F01"],
+      "expression": "c=1 in du/dt+c(u.grad)u; splits ADV and does not remove it",
+      "domain": "verdicts on the four-fifths law carry FR41's condition on the force",
+      "check": "R286"
+    },
+    {
+      "id": "F05",
+      "model": "Condensate and experiment",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "P141/F01"],
+      "expression": "loop integral of (v+qA/m).dx=2 pi n hbar/m",
+      "domain": "independent of F01; the ring experiment separates friction only qualitatively",
+      "check": "R286"
+    }
+  ]
+}

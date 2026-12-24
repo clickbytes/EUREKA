@@ -1,0 +1,37 @@
+\titleline{Can heat spread with a finite speed?}
+\small
+All results are conditional on the premises named; the ingredients are known physics. $q$ heat flux, $T$ temperature, $D=\kappa/c_v$, $c$ invariant speed. $\dagger$: the law holds at all wavelengths and times (EXA).
+\heading{F01 \quad Relaxation law (only slow $e,q$ with local rates, linear, first order, isotropic, decay; mirrors in the plane)}
+\[
+ \boxed{\tau\,\partial_tq+q=-\kappa\,\nabla T.}
+\]
+\heading{F02 \quad Speed (energy conserved; $\dagger$ for $v$ and the bound; causality, relativity, finite $c$)}
+\[
+ \boxed{\tau\,\partial_t^2T+\partial_tT=D\nabla^2T,\qquad v=\sqrt{D/\tau}\le c\iff\tau\ge D/c^2.}
+\]
+\heading{F03 \quad Second law (entropy depends on the flux; second order in departures)}
+\[
+ \boxed{s^*=s(e)-\frac{\tau|q|^2}{2\kappa T^2},\qquad\sigma=\frac{|q|^2}{\kappa T^2}\ge0.}
+\]
+\heading{F04 \quad Fading memory and slow fields (FR28's other premises stay; no spin)}
+\[
+ \boxed{F=F_0(\rho,w)+\Lambda(\rho,w)[\nabla u,\nabla\rho,\nabla w]+o(\varepsilon).}
+\]
+\heading{F05 \quad Temperature pattern $\cos kx$, no initial flux}
+\[
+ \boxed{{\rm amplitude\ changes\ sign}\iff4\tau Dk^2>1;\qquad{\rm diffusion:}\ e^{-Dk^2t}>0.}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & heat flow & what is missing\\ \hline
+Fourier & $q=-\kappa\nabla T$ & finite speed\\
+two carriers & two times & one slow vector\\
+second space slopes & Guyer--Krumhansl terms & first order\\
+plane, no mirrors & flux turns as it dies & mirroring\\
+phonon gas, slow loss & $v=c_s/\sqrt3$ & (extra premises)\\
+superfluid (imported) & $u_2^2=\rho_ss^2T/(\rho_nc_m)$ & decay of the flux\\
+free flight & $\sin(c_skt)/c_skt$ & fast collisions\\
+\end{tabular}
+\end{center}
+Unresolved: the form of the boost; the two-fluid equations.

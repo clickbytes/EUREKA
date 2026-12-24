@@ -1,0 +1,148 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P172 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Can heat spread with a finite speed?}
+\textit{A relaxation time for the heat flow, its front speed, temperature waves and their price: a conditional reconstruction}
+
+\heading{Abstract}
+Fourier's law lets a disturbance of temperature act everywhere at once. We ask which premises force a relaxation term in the heat flow. If energy density and heat flux are the only slow quantities and their present local values fix their rates, then linearity, first order in space, isotropy and decay give $\tau\partial_tq+q=-\kappa\nabla T$. If this holds at all scales, the front speed is $\sqrt{D/\tau}$. It does not exceed the invariant speed only if effects follow causes for moving observers, or if disturbances die away for them too. The second law holds with an entropy that depends on the flux. Temperature waves in crystals and superfluid helium follow under further premises. All results are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Fourier posited the heat law. Maxwell, Cattaneo and Vernotte added a time derivative; Tisza and Landau predicted heat waves in superfluid helium, and Peshkov observed them. That exact diffusion clashes with relativity is long known. These are recalled from memory. The parents and expected outcomes were visible, so this is a reconstruction. The domain is small departures from a uniform state of a body at rest. The relaxation law, a finite front speed and second sound are not taken as premises.
+
+\heading{Definitions}
+$e$ is energy density (J\,m$^{-3}$), $q$ heat flux (W\,m$^{-2}$), $T$ temperature with $\delta T=\delta e/c_v$, $c_v$ heat capacity per volume (J\,m$^{-3}$K$^{-1}$), $\tau$ a time, $\kappa$ heat conductivity (W\,m$^{-1}$K$^{-1}$), $D=\kappa/c_v$, $v$ a front speed, $c$ the invariant speed, $k$ a wavenumber, $d$ the space dimension.
+
+\heading{Premises}
+\textbf{HSL} $e$ and $q$ are the only slow quantities. \textbf{RTL} the rate of each slow quantity is fixed by present values nearby (the quantities and finitely many slopes). \textbf{TRN} first order in gradients. \textbf{LRS} first order in the departure from rest. \textbf{ISO} no preferred direction. \textbf{MIR} unchanged by mirroring. \textbf{DEC} every free mode decays. \textbf{EXA} the law holds as written at all wavelengths and times. \textbf{EAF} energy is conserved. \textbf{CAU} the material responds only after it is acted on, in the time of one given frame, in any state of motion. \textbf{REL} the laws are the same for all inertial observers. \textbf{FIN, BOO} a finite invariant speed and the Lorentz boost. \textbf{SLL} entropy is never destroyed. \textbf{EXE} entropy density depends also on $q$, is largest at $q=0$, and its current is $q/T$. \textbf{QMO, QEQ, TWF, FAD, SVC} are defined where used. STO supplies none of them.
+
+A premise is called needed when a model breaks it and keeps every other premise listed for that result. It is called redundant only with a proof. $\dagger$ marks a result that rests on EXA.
+
+Registry assumptions: A01 the heat law (F01); A02 speed and relativity (F02); A03 entropy (F03); A04 memory and slow fields (F04); A05 temperature patterns (F05).
+
+\newpage\banner{F01 / THE RELAXATION LAW}
+\titleline{One slow vector, one time}
+By HSL and RTL, $\partial_tq$ is a function of $e$, $q$ and finitely many slopes. TRN keeps the first ones and LRS makes it linear. ISO leaves, in $d=3$,
+\[
+ \partial_tq=-a\,q-b\,\nabla e+c_t\,\nabla\times q .
+\]
+$\dagger$ For $q\propto(\cos kz,\mp\sin kz,0)$ one has $\nabla\times q=\pm kq$ and $\nabla\cdot q=0$, so $\partial_tq=(-a\pm c_tk)q$. One sign grows at $k>a/|c_t|$ unless $c_t=0$. With $\partial_te+\nabla\cdot q=0$ the other modes obey $\lambda^2+a\lambda+bk^2=0$ and $\lambda=-a$, so DEC gives $a>0$, $b>0$. With $\tau=1/a$, $\kappa=bc_v\tau$ and $c_v>0$,
+\[
+ \boxed{\tau\,\partial_tq+q=-\kappa\,\nabla T,\qquad\tau>0,\ \kappa>0.}
+\]
+MIR is redundant in three dimensions given EXA. Without EXA it is needed: with $\ell^2\nabla^2q/\tau$ added and $\ell>|c_t|\tau/2$ every transverse mode has $\tau\lambda=-(1\pm c_t\tau k+\ell^2k^2)<0$, and the curl term stays in the long-wave law.
+
+The ledger premise INS, ``the fluxes depend on the present local state'', is not used: the law breaks it. The flux has become a state with its own rate.
+
+\heading{Countermodels}
+\textit{HSL with RTL.} (i) Two carriers $\tau_i\dot q_i+q_i=-\kappa_i\nabla T$, $\tau_1\ne\tau_2$, $q=q_1+q_2$. (ii) $\dot q=-aq-m[q(t)-q(t-\theta)]-b\nabla e$, $m,\theta>0$. Model (ii) decays: a root with ${\rm Re}\,\lambda\ge0$ of $\lambda^2+\lambda[a+m(1-e^{-\lambda\theta})]+K=0$, $K>0$, would give ${\rm Re}\,\lambda+a+m(1-{\rm Re}\,e^{-\lambda\theta})+K\,{\rm Re}\,\lambda/|\lambda|^2=0$, but the left side is at least $a>0$. The two premises are needed only together: which of them a model breaks depends on what counts as a slow quantity.
+
+\textit{TRN:} $\tau\dot q+q=-\kappa\nabla T+\ell^2(\nabla^2q+2\nabla\nabla\cdot q)$. \textit{LRS:} $\tau\dot q+(1+n|q|^2)q=-\kappa\nabla T$. \textit{ISO:} a different $\tau$ on each axis; in $d=1$, $\tau\dot q+q=-\kappa\partial_xT+g\,\delta e$, which decays at all $k$ when $g^2<D/\tau$. \textit{DEC:} $a=0$, a heat flux that never dies.
+
+\textit{MIR, $d=2$:} $\tau\dot q+q+\Omega\tau\,\epsilon q=-\kappa\nabla T$, $\epsilon$ a quarter turn. Its modes obey $\lambda^3+2a\lambda^2+(a^2+\Omega^2+bk^2)\lambda+abk^2=0$ and decay.
+
+\newpage\banner{F02 / SPEED AND WAVES}
+\titleline{The front, the bound and second sound}
+With EAF, the divergence of the law gives
+\[
+ \boxed{\tau\,\partial_t^2T+\partial_tT=D\nabla^2T,\qquad v^2=D/\tau .}
+\]
+A sink $-\gamma\delta e$ changes it, so EAF is needed. $\dagger$ For $E=\frac12\int(\tau\dot T^2+D|\nabla T|^2)$ over a ball of radius $v(t_1-t)$,
+\[
+ \dot E=-\int\dot T^2-\oint\Big[\tfrac{v\tau}{2}(\dot T-v\,\partial_nT)^2+\tfrac{vD}{2}|\nabla_\parallel T|^2\Big]\le0,
+\]
+so nothing moves faster than $v$. In $d=1$ the pulse response $(2v)^{-1}e^{-t/2\tau}I_0\big(\sqrt{t^2-x^2/v^2}/2\tau\big)\theta(vt-|x|)$ jumps at the front. A mode oscillates when $2vk\tau>1$. EXA is needed for $v$: a second, fast carrier keeps the long-wave law and has another front. In the plane without mirrors the equation is of third order, $\lambda[(\lambda+a)^2+\Omega^2]+k^2[b(\lambda+a)+\Omega b']=0$ ($b'$ a rotated gradient term), and the front speed stays $\sqrt b$.
+
+\heading{The invariant speed $\dagger$}
+F01 leaves $\tau$ free: $\tau=D/4c^2$ has $v=2c$. With CAU, REL, FIN and BOO: if $v>c$, the response reaches $x=wt$, $c<w<v$. By REL a copy of the body moving at $-V$, $c^2/w<V<c$, obeys the boosted law, and its response reaches $t'=\gamma t(1-Vw/c^2)<0$, before the cause. Hence
+\[
+ \boxed{v\le c\iff\tau\ge D/c^2 .}
+\]
+CAU: the body with $v=2c$ keeps the other premises. REL: a preferred frame in which $v=2c$ and every response is later than its cause. Without FIN there is nothing to bound. BOO was not tested.
+
+\textit{EXA is needed for the bound:} with $c_v=1$, $\dot q_1+q_1=-\partial_xT$ and $\dot q_2/10+q_2=\partial_xT/200$. The front speed is $\sqrt{19/20}=c$, every mode decays, and the long-wave law has $D=199/200$, $\tau=1999/1990<D/c^2=199/190$. With all $D_i>0$ the bound would hold.
+
+A second route: a uniform perturbation of a moving body grows at $\lambda=c^4/\gamma(DV^2-\tau c^4)$ when $\tau<DV^2/c^4$. So decay asked of every moving body gives the bound without CAU; CAU is needed when decay is asked at rest only. This agrees with the theorem that observers can disagree on stability only if perturbations leave the light cone [2]. Separately, the response of exact diffusion ($\tau=0$, with EAF and $c_v>0$) is positive everywhere, so it conflicts with CAU and REL.
+
+\heading{Temperature waves}
+Crystal: \textbf{QMO} the momentum $P$ of the vibrations is lost slowly, at rate $P/\tau_R$; \textbf{QEQ} collisions that keep energy and $P$ reach local equilibrium fast. Then ISO and LRS give $q=gP$, momentum flux $p_e\delta e$, and $\tau_R\partial_tq+q=-\tau_Rgp_e\nabla e$. For one sound speed $c_s$, $v=c_s/\sqrt3$. QMO is needed (diffusion with no slow momentum); QEQ is needed for this equation (free flight gives $\sin(c_skt)/c_skt$). HSL is contained in QEQ.
+
+Superfluid: \textbf{TWF}, the two-fluid equations (imported). A normal part $\rho_n$ carries the entropy $s$ per mass, a superfluid part $\rho_s$ is driven by the chemical potential; no net mass flow. Then $\partial_tq=-\rho sT(\rho_ss/\rho_n)\nabla T$ and $u_2^2=\rho_ss^2T/(\rho_nc_m)$, $c_m$ per mass. The flux is never lost: DEC fails and there is no finite $\kappa$.
+
+\newpage\banner{F03 / THE SECOND LAW}
+\titleline{Which entropy}
+\textbf{Energy alone.} Take $s(e)$, $ds=de/T$, in an insulated box with $q=0$ at the walls, uniform temperature and $q=\hat q\sin kx$ at $t=0$. Then $\delta T=A(t)\cos kx$, $A(0)=0$, $\dot A(0)\ne0$, and
+\[
+ S(t)-S(0)=-\frac{c_v}{2T_0^2}\int\delta T^2dx<0\quad(t>0\ {\rm small}).
+\]
+The total entropy falls for every $\tau>0$, whatever entropy current is used, if it vanishes with $q$. SLL fails.
+
+\textbf{With EXE.} To second order in the departure from rest,
+\[
+ \boxed{s^*=s(e)-\frac{\tau|q|^2}{2\kappa T^2},\qquad\sigma=\partial_ts^*+\nabla\cdot\frac qT=\frac{|q|^2}{\kappa T^2}\ge0 .}
+\]
+\textit{Proof.} $\sigma=-q\cdot\nabla T/T^2-\tau q\cdot\dot q/\kappa T^2$; insert $\tau\dot q=-q-\kappa\nabla T$. The coefficient is forced: with $-\alpha|q|^2/2$ one gets $\sigma=(\alpha/\tau)|q|^2+q\cdot\nabla T(\alpha\kappa/\tau-1/T^2)$, nonnegative for all states only if $\alpha=\tau/\kappa T^2$.
+
+\heading{What the second law can replace}
+From $\dot q=-aq-b\nabla e+c_t\nabla\times q$ and $s^*=s-|q|^2/2\mu$,
+\[
+ \sigma=q\cdot\Big[-\frac{\nabla e}{c_vT^2}+\frac{aq+b\nabla e-c_t\nabla\times q}{\mu}\Big]\ge0
+\]
+for all independent values exactly when $b=\mu/c_vT^2$, $c_t=0$ and $a\ge0$. It gives the sign of $\kappa$ and removes the curl term, but allows $a=0$; in the plane the turning term produces no entropy and survives. SLL is redundant for the law of F01 itself.
+
+\heading{Consistency}
+The entropy slope $-\tau q/\kappa T^2$ is odd under reversal of motion. With Einstein's weight $\exp(V\Delta s^*/k_B)$ for a volume $V$ (imported), $\langle q_x^2\rangle=k_B\kappa T^2/V\tau$, and exponential decay of the correlation returns $\kappa=V\!\int_0^\infty\langle q_x(t)q_x(0)\rangle dt/k_BT^2$. This checks signs and units; it derives nothing.
+
+\newpage\banner{F04 / THE PRICE}
+\titleline{A flow that answers at once}
+One case of the ledger (50 cases, commit \texttt{1394edc}) uses INS: the fluid equations (FR28). Here $X=(\rho,w)$ (density, internal energy per mass), $U$ is the past velocity along the particle path relative to the present one, $G$ the first gradients, $F$ the stress or heat flux, $\varepsilon$ a small number.
+
+FR28's other premises stay: EAF in every uniformly moving frame, no internal spin or couple stress (AMB), only density, temperature and velocity slow (FLD), the same laws in uniformly moving frames (GIL), ISO and MIR.
+
+\textbf{FAD.} $F$ depends on the histories of $X,U,G$; at a constant past without gradients it has weights $\mu_X,\mu_U,\mu_G$ on past ages, possibly with a point weight at the present, with $\int(1+s)|\mu|(ds)<\infty$ and remainder $o(\varepsilon)$. \textbf{SVC.} The fields are $f(\varepsilon t,\varepsilon x)$, $f$ smooth and bounded over the whole past; they obey the balance laws; the slopes of $F-F_0$ are $o(\varepsilon)$. $F_0$ is the flux of the constant past.
+\[
+ \boxed{F=F_0(X(t))+\Lambda(X(t))[\nabla u,\nabla\rho,\nabla w]+o(\varepsilon),\qquad\Lambda\ {\rm linear}.}
+\]
+\textit{Proof.} $F_0$ is a pressure for the stress and zero for $q$. The balance laws give $D\rho/Dt=-\rho\nabla\cdot u$, $Dw/Dt=-(p/\rho)\nabla\cdot u+o(\varepsilon)$, $Du/Dt=-\nabla p/\rho+o(\varepsilon)$. Over an age $s$, $X$ and $U$ change by their present rate times $-s$, plus a smaller part, and are bounded by $C\varepsilon s$. Dominated convergence with $\int s|\mu|<\infty$ turns both memory terms into present first gradients. $G$ changes by $o(\varepsilon)$. $\square$
+
+This is the object that INS with smoothness and first order provides, so with ISO, MIR and AMB two viscosities and $q=-\kappa\nabla T-\chi\nabla\rho$ follow. Without AMB a rotational stress $\eta_r\omega\epsilon$ survives. Memory of the state changes coefficients: a pressure $\beta[\rho(t)-\int_0^\infty e^{-s/\tau}\rho(t-s)ds/\tau]$ adds the bulk viscosity $\beta\tau\rho$. FR28's later use of the second law was not rechecked.
+
+\heading{Needed, and what it costs}
+SVC: at $\omega\tau=1$ the relaxation law lags and halves the in-phase flux. Fading: $q=-b\int_0^tg$ grows without limit for constant $g$. First moment: with weight $(1+s)^{-2}$ on density the first-order term grows like $\varepsilon\ln(1/\varepsilon)$. For one relaxation time the error is explicit:
+\[
+ |q+\kappa g|\le e^{-t/\tau}|q(0)+\kappa g(0)|+\kappa\tau\sup|\dot g|,\qquad g=\nabla T.
+\]
+INS is replaced by FAD, a law, and SVC, a domain clause. Both contain parts of the smoothness and truncation premises of FR28, so no gain in number is claimed, and the result is weaker than an exact law.
+
+\newpage\banner{F05 / MATRIX AND TEST}
+\titleline{Verdicts, experiment, checks}
+\begin{center}
+\small
+\begin{tabular}{ll}\toprule
+result & needed premises\\ \midrule
+relaxation law & HSL with RTL (jointly), TRN, LRS, ISO, DEC; MIR ($d=2$)\\
+temperature equation & the same, and EAF\\
+front speed $\dagger$ & EXA, EAF (MIR redundant for it)\\
+$v\le c$ $\dagger$ & CAU (decay at rest only), REL, FIN, EXA\\
+second law & EXE\\
+crystal wave equation & QMO, QEQ\\
+first-order fluid laws & FAD, SVC, AMB and FR28's others\\ \bottomrule
+\end{tabular}
+\end{center}
+Redundant: MIR in $d=3$ given EXA; SLL for the law; $q\propto P$ given QEQ. Unresolved: BOO; HSL for crystals; TWF.
+
+\heading{Separating experiment (cited, not fitted)}
+A pattern $\cos kx$ with no initial flux fades as $e^{-Dk^2t}$ by Fourier's law; by the relaxation law it changes sign exactly when $4\tau Dk^2>1$. In graphite [1] the signal decays without a sign change at 300 K and goes below zero at 85 K, with phase velocity about 3200 m\,s$^{-1}$; no uncertainty was found in the text read (first pages and searched passages of the arXiv version; figures not viewed). This excludes diffusion at 85 K. It does not by itself exclude free flight, which also changes sign; the authors use calculations for that. No premise is tested one by one. Older heat pulses in very pure NaF showed an extra pulse with the behaviour of second sound [3].
+
+\heading{Verification, corrections, open questions}
+\texttt{python experiments/R283/check.py} runs exact symbolic checks and those of an internal reviewer; limit proofs are not machine checked. No simulation and no new measurement. After review: a false step from fading memory to the fluid laws was replaced by the proof above; the rate premise got its own key; EXA was stated; CAU and REL were split; countermodels and crystal verdicts were corrected. A second round added AMB, weakened the slopes in SVC, fixed the reading of CAU and made EXA needed for the bound. Open: why $q$ is the only other slow quantity; heat in a moving body; the two-fluid equations from stated premises.
+
+\heading{References}
+\small
+{\sloppy [1] Huberman et al., arXiv:1901.09160. [2] Gavassino, arXiv:2111.05254 (abstract). [3] McNelly et al., Phys.\ Rev.\ Lett.\ 24, 100 (1970) (abstract).\par}
+Also used: R248 (case page FR28), R258, R272, R283 (case page FR59).
+\finalpage
+\end{document}

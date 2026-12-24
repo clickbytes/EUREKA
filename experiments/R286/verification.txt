@@ -1,0 +1,11 @@
+R286 verification, 2026-12-24
+python 3.12.16 sympy 1.14.0
+HEAD 603cc890fb72f533f819ed84f6e5d2311b722915
+command: .venv/bin/python experiments/R286/check.py
+PASS R286 F01-F05 and review checks
+PASS F01
+PASS F02
+PASS F03
+PASS F04
+PASS F05
+PASS R286 independent review checks

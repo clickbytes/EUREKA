@@ -1,0 +1,59 @@
+{
+  "paper": "P172",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Energy density and heat flux are the only slow quantities, their present values and first slopes fix their rates, first order in departures and gradients, isotropy, decay of every free mode; mirroring in the plane, or in space when the law is not taken as exact at all scales.",
+    "A02": "Energy conservation; the law exact at all scales; for the bound, causality in one frame's time for materials in any motion, the same laws for all inertial observers, a finite invariant speed and the Lorentz boost.",
+    "A03": "Entropy density that depends on energy and heat flux, largest at zero flux, with entropy current heat flux over temperature.",
+    "A04": "Flux with fading memory of finite first moment, fields slow over the whole past obeying mass, momentum and energy balance, one set of laws for uniformly moving frames, no internal spin or couple stress, slow list of density, temperature and velocity, isotropy and mirroring.",
+    "A05": "Sinusoidal temperature pattern with no initial heat flux."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Relaxation law",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "tau dq/dt + q = -kappa grad T",
+      "domain": "small departures, body at rest; in d=3 mirroring redundant only if exact at all scales",
+      "check": "R283"
+    },
+    {
+      "id": "F02",
+      "model": "Speed, bound and temperature waves",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01"],
+      "expression": "tau d2T/dt2 + dT/dt = D laplacian T; v^2=D/tau; v<=c iff tau>=D/c^2; wave mode if 2vk tau>1",
+      "domain": "exact law at all scales; crystal case needs slow momentum loss and fast equilibration; two-fluid equations imported",
+      "check": "R283"
+    },
+    {
+      "id": "F03",
+      "model": "Second law",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01", "F02"],
+      "expression": "s*=s(e)-tau q^2/(2 kappa T^2); production q^2/(kappa T^2)",
+      "domain": "second order in departures; the existence of s* is assumed",
+      "check": "R283"
+    },
+    {
+      "id": "F04",
+      "model": "Fading memory in place of present-state fluxes",
+      "status": "CONDITIONAL",
+      "parents": ["A04"],
+      "expression": "F=F0(rho,w)+Lambda(rho,w)[grad u, grad rho, grad w]+o(epsilon)",
+      "domain": "first order for slow fields; second-law signs not rechecked",
+      "check": "R283"
+    },
+    {
+      "id": "F05",
+      "model": "Sign change of a temperature pattern",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F02"],
+      "expression": "amplitude changes sign iff 4 tau D k^2 > 1; diffusion amplitude exp(-D k^2 t)",
+      "domain": "one Fourier mode; does not separate waves from free flight",
+      "check": "R283"
+    }
+  ]
+}
