@@ -79,3 +79,5 @@ Why each direction was chosen. New entries are added at the end. Old ones are no
 **Chosen: decide and show.** The second option follows as roadmap 5, if the author wants STO to be more than an arrangement.
 **Starting point for it:** two postulates may be able to fix numbers. The Higgs postulate (O4) relates the Higgs mass to the top mass, but this is known since 2009 and fails in the Standard Model alone. The global closure (O5) needs closed space and a recollapse, but fixes no size. The first question is whether both together leave fewer free numbers than their sources do.
 **Risk:** the answer may be no. Then STO stays an interpretation, and that should be said.
+
+**Changed the same day:** roadmap 5 starts before the author has answered. Its question can be answered for both forms of the closure, so it does not depend on the choice. The decisions stay open, and nothing was sent outside.
