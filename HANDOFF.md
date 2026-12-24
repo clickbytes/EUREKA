@@ -1653,3 +1653,16 @@ Next action: the author of STO answers decisions 1 and 2 in [the list](experimen
 Warning: a full extract of STO takes about 15 GB. Leave out docs/material-time.
 
 Next action: the author of STO answers the list. Then apply the accepted items in the STO repository.
+
+## 2026-12-24 · Session 53 · R348, roadmap 8 finished
+
+[Summary](FINDINGS/session-53.md). [New letter](experiments/R348/letter-2.md), not sent. Evidence E-303. Plan: a81c459. P186 and LIST.md (C11) updated.
+
+~~~sh
+.venv/bin/python -B experiments/R348/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: the light-quark part of the alpha shift; tuning in the gluon case.
+
+Next action: the author of STO answers [the list](experiments/R347/LIST.md).
