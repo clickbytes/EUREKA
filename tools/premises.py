@@ -89,7 +89,7 @@ def render(data):
     rows += ["", f"**All {len(laws)} cases together use {len(total)} premises.** " + ", ".join(total) + ".", "",
              "By class: " + ", ".join(f"{sum(premises[k]['class'] == c for k in total)} {c}" for c in ("law", "symmetry", "domain", "definition")) + ". "
              "This count grows with every case and with every split of a premise. "
-             "[Synthesis](SYNTHESIS.md) explains why it is not a number of laws of physics, and gives the reduced count for the first eleven cases.", ""]
+             "[Synthesis](SYNTHESIS.md) explains why it is not a number of laws of physics, and gives the reduced count for the first eleven cases. The [second synthesis](SYNTHESIS-2.md) does the same for the first 36.", ""]
     return "\n".join(rows)
 
 

@@ -1,0 +1,44 @@
+\titleline{The four-fifths law}
+\small
+All results are conditional on the premises named; the ingredients are known physics. $u$ velocity, $\delta u=u(x+r)-u(x)$, $R=|r|$, $\hat n=r/R$, $S=\langle(\delta u\cdot\hat n)^3\rangle$, a bar the average over $\hat n$, $\varepsilon=\nu\langle|\nabla u|^2\rangle$ the energy loss and $I$ the power input per unit mass, $\Db=\langle\delta u|\delta u|^2\rangle$, $P$ the force--velocity correlation. Limits: $\nu\to0$ at fixed $R$, then $R\to0$.
+\heading{F01 \quad Balance (incompressible momentum equation, homogeneous, smooth, steady)}
+\[
+ \boxed{\nabla\cdot\Db=-4P+2\nu\Delta\langle|\delta u|^2\rangle,\qquad \overline{\Db\cdot\hat n}\simeq-\tfrac4d\,\varepsilon R}
+\]
+The second needs also $\nu\langle|u|^2\rangle\to0$ and a force at a fixed scale.
+\heading{F02 A \quad All directions averaged (no isotropy)}
+\[
+ \boxed{\overline{S}\simeq-\frac{12}{d(d+2)}\,\varepsilon R\qquad\Big(d=3:\ -\tfrac45\,\varepsilon R\Big)}
+\]
+\heading{F02 F \quad One fixed direction (statistics unchanged by rotations)}
+\[
+ \boxed{S\simeq-\frac{12}{d(d+2)}\,\varepsilon R}
+\]
+\heading{Plane, averages over directions (friction loss $\varepsilon_\alpha$, enstrophy input $\eta$; ranges assumed)}
+\[
+ \boxed{\overline{S}\simeq+\tfrac32\,\varepsilon_\alpha R\quad(\text{large }R),\qquad\overline{S}\simeq+\tfrac18\,\eta R^3\quad(\text{small }R)}
+\]
+\heading{F03 \quad Roughness forced by the flux}
+\[
+ \boxed{\tfrac4d\,\varepsilon\le\liminf_{R\to0}\limsup_{\nu\to0}\overline{\langle|\delta u|^3\rangle}(R)/R}
+\]
+\heading{F04 \quad With exact scaling of increments added, $\varepsilon>0$}
+\[
+ \boxed{\langle(\delta u\cdot\hat n)^2\rangle\propto R^{2/3}}
+\]
+Without it: a flow with every premise of the law has $\int_0^NE(k)\,dk\asymp\log N$ *.
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & $S/(\varepsilon R)$ & what is missing\\ \hline
+plane-wave Burgers, $d=3$ & $-12/5$ & incompressibility\\
+$c\,(u\cdot\nabla)u$, $d=3$ * & $-4/(5c)$ & coefficient one\\
+layered flow, along its axis, $d=3$ * & $0$ & isotropy (law F)\\
+layered flow, rotated, $d=4$ * & $-1/2$ & three dimensions\\
+one-mode shear, fixed force & $0$ & $\nu\langle|u|^2\rangle\to0$\\
+one-mode shear, fine force & $0$ & force at a fixed scale\\
+decaying fine shear & $0$ & steady state\\
+\end{tabular}
+\end{center}
+* Imported theorems and a viscosity-dependent force; unresolved under one white-noise force. Burgers rests on an imported theorem.\\
+Unresolved: the law at a point of an inhomogeneous flow; $\nu\langle|u|^2\rangle\to0$ for three-dimensional turbulence.

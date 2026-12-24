@@ -1,0 +1,168 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P146 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array,longtable}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What do thirty-six cases need together?}
+\textit{A second count of the premises behind known laws of physics, conditional on its list}
+
+\heading{Abstract}
+Thirty-six known laws of physics were each taken apart into premises. The shared list has 219 premises that some case needs or leaves unresolved. After the derivations accepted here, in which one case supplies what another assumes, 182 remain: 68 laws, 13 symmetries, 84 domain clauses and 17 definitions. There are 81 laws and symmetries; the alternative choices of classes and of conditional derivations that we examined give 70 to 106. The number depends on the wording of the premises and on the choice of cases. It is not the number of laws of nature. No minimality is shown. The logic and the physics used are known; no novelty is claimed.
+
+\heading{Question}
+R231 [1] counted the premises of eleven cases. How does the list change when all 36 reviewed cases are read together, and does a later case derive a premise that an earlier case needs? No new physical law may be added to shorten the list.
+
+\heading{Words used}
+A \textbf{case} is one law taken apart. A \textbf{premise} is an assumption it uses; the \textbf{ledger} is the list of all of them with a verdict per case: needed (a model breaks it, keeps the other premises and breaks the result), redundant (a proof), or unresolved. A premise is \textbf{used} if some case marks it needed or unresolved. Each case follows one route, so a count is a count of routes. Classes: a \textbf{definition} can be made true or false by the choice of description alone; a \textbf{domain} clause by the choice of system, state or regime; a \textbf{symmetry} states invariance under a group; a \textbf{law} is the rest. The classes are judgements.
+
+\heading{Inputs}
+The ledger at commit \texttt{a83195a}, copied byte for byte. It has 230 entries; 219 are used: 91 laws, 21 symmetries, 86 domain clauses, 21 definitions. The eleven unused entries are only redundant. The three-letter codes below are ledger keys; FR01--FR36 name the cases.
+
+\heading{The rule for removing a premise}
+An entry is removed only if (i) every replacing premise is in the list, (ii) the derivation covers the case that uses it, and (iii) the derivation graph has no loop. Two sentences under one name remove nothing. A premise stated about one system is not carried to another without a row that says so.
+
+\newpage\banner{PRIOR DERIVATIONS}
+\titleline{The first synthesis on a longer list}
+R231 derived, from premises that stay: boosts from relativity, isotropy, homogeneity and a finite speed (BOO); one constant for all processes (ONE); $p=\lambda k$ for waves (WAV, here resting on at least two dimensions, DGE2, not on three); the massless light of the Maxwell case (LGT); preservation of the count of states (MES); the divergence identity (DIV), the sole source of the metric (SRE) and vanishing torsion (TOR); equal fall (PFF); the universal flux law and its source (ALG, SRC); multiplication of state numbers (MUL); and the conserved gravitational flux (FLX).
+
+On 36 cases all of these hold except FLX. FR34 obtains the largest mass of a white dwarf from the threshold at which the energy stops being bounded below. That statement concerns radii down to zero, where the field is not weak. The derivation of the inverse square from Einstein's equation needs a weak field. So FLX stays.
+
+MES is not derived here. FR19 and FR30 use it for finite quantum models too, where an action and completeness give nothing, and the linearity (LIN) and norm (NRM) premises are rows of the free wave, not of an engine's working substance. So MES stays. R231 added a domain clause for a weak static field with negligible cosmological constant; the list now has it as FLT, STA and ZLA.
+
+\heading{Conservation from one action (CON)}
+Let one local action $L$ cover the whole process (ACT, WHL, LOC), and let translations change it at most by a total derivative $d\Lambda/dt$ (HOM). With Euler--Lagrange expressions $E_j$ and momenta $\Pi_j$,
+\[
+ \frac{d}{dt}\Big(\sum_j\Pi_j\cdot n-\Lambda_n\Big)=\sum_j n\cdot E_j=0,\qquad
+ \frac{d}{dt}\Big(\sum_j\Pi_j\cdot\dot q_j-L+\Lambda_0\Big)=0 .
+\]
+Separation (SEP) identifies early and late values with sums over free bodies, completeness (CLS) says none is missing, boosts give every frame, and strict invariance (STR) fixes the constant. Without one action for the event a Galilean contact law $v_1'=v_1+a(v_2-v_1)$, $v_2'=v_2+b(v_2-v_1)$ changes the momentum by $(m_1a+m_2b)(v_2-v_1)$. Caveat: ACT as worded already names energy and momentum as conserved charges, so part of this is rewording. The derivation does not use that clause; ``the laws follow from an action'' would be the better wording. The local form $\partial_\mu T^\mu{}_\nu=-\sum_aE_a\partial_\nu\phi_a$ gives the fluid premise of energy conservation in every frame (EAF).
+
+\newpage\banner{NEW DERIVATIONS}
+\titleline{What one case supplies to another}
+\textbf{One metric for linked matter (MET, LKS).} If species that interact share one metric (BLK) and all species are linked (LNK), the interaction graph is connected and all share one metric. This is close to a restatement of BLK.
+
+\textbf{Energy, step, confinement (KRE, EJO, QKE).} The strict first-order free action is $L=-(m/K)\sqrt{1-Kv^2}$, so $E^2-p^2/K=m^2/K^2$; the two cases that need it use only the mean energy, the average of $E(\lambda k)$ over the momentum statistics of the electron's wave (WAV, SHW, BOR, QNT, SPC). A linear translation-invariant mode has $E=J\omega$. The bound $\Delta x\,\Delta k\ge\frac12$ with $p=\lambda k$ and $\lambda>0$ gives a kinetic cost of confinement.
+
+\textbf{Two per state (XCL).} For free spin-$\frac12$ fields, locality, positive norm and bounded energy with relativity give anticommutators (FR21), so $b_f^{\dagger2}=0$; two spin states give two electrons per state of motion.
+
+\textbf{Charge steps (CHS).} With the charged-lepton mass term, the four anomaly conditions and no right-handed neutrino without a Majorana mass, the charges are $2/3,-1/3,0,-1$ up to exchange of the two quarks. Carriers have charges in steps of $e/3$ (FR23).
+
+\textbf{Gravity.} With $G_{\mu\nu}+\Lambda g_{\mu\nu}=\kappa T_{\mu\nu}$ (SRE, DIV, MTO, ORD, DIM, LOC): the FR16 form of the equation (TEQ), the empty-space equation (EIV), the source $R_{00}=4\pi G(\rho+3p/c^2)/c^2$ for a fluid at rest (AMS), one Newton constant for non-spinning holes and bodies by Birkhoff's theorem (GSM, imported) and, with an isotropic flow about every comoving observer (IEO), $\dot\rho+3H(\rho+p/c^2)=0$ (EBL).
+
+\textbf{Instances of symmetries.} Date and translation independence of the free wave are homogeneity (GRP, TRA); its rotation invariance is isotropy (ROT). Gravity and matter share a cone by relativity, since two cones break under one boost (CNH; as contested as ONE). At low speed relativity gives the Galilean covariance of the free wave (GBO), of the flux law of an isolated fluid (GIL) and, with the outcome rule, the transport of $|\psi|^2$ (DEN).
+
+\textbf{Others.} No signalling (NOS) follows from independence of the other setting at fixed cause (PIN), independent settings (SET) and probabilities (POS): $P(a|x,y)=\sum_\lambda p(\lambda)P(a|x,\lambda)$. Space having at least three dimensions (DGE3) follows from three (DIM); the clause of at least two (DGE2) is kept so that FR16, which concludes three, assumes nothing that contains it. The entropy $-k\sum p\ln p$ (GVN) on equally weighted states is $k\ln\Omega$, which gives three definitions of FR11 (OMG, ADD, MON).
+
+\newpage\banner{OBSTRUCTIONS}
+\titleline{What does not go through}
+\small
+\begin{center}
+\begin{tabular}{>{\raggedright}p{42mm}>{\raggedright\arraybackslash}p{107mm}}
+\toprule candidate & reason\\ \midrule
+three dimensions from FR16 & how the two laws look in other dimensions is an unlisted choice\\
+MES for FR19, FR30 & quantum models would need premises of the free wave carried to engines\\
+relativistic wave relation (REW) & the argument covers the wave of one body, not every free wave\\
+norm preservation from a conserved density (NRM) & that density is a premise about another, massive relativistic equation\\
+isotropy from a homogeneous universe & a universe uniform on average may show a preferred direction beside a clump\\
+equal weight from uniform cells (EQW) & it is the same preparation for other cells, and contradicts the spreading those cells require\\
+thermal states from a bath (CAN, CWT, CSB) & each use needs a new larger bath with a premise equivalent to the result; quantum uses are not covered\\
+massless spin-two field (GIT) from Einstein's equation & that equation is derived with one metric assumed, which FR17 sets out to derive\\
+Higgs--curvature coupling (CUR) from minimal coupling & true classically; in quantum theory the coupling is generated, so this is a reading, not counted\\
+outcome rule from FR15 & needs interval tests as projective tests, not listed\\
+local entropy production from the statistical rise & a four-state cycle returns to its initial entropy\\
+attraction from bounded energy & the premise on bounded energy would have to be widened\\
+minimal coupling from spin two & a curvature coupling keeps the spin-two result\\
+locality implies commuting observables & wrong statistics gives local equations and non-commuting bilinears\\
+actions from local laws & $\ddot x=-\dot y$, $\ddot y=-y$ has no first-order action\\
+simple coupling from gauge identity & a Pauli term keeps the identity\\
+\bottomrule
+\end{tabular}
+\end{center}
+\normalsize
+The models are those of the cited case runs or are given in [2], with their checks.
+
+\heading{Premises that cannot hold together}
+Read as exact statements, the list has no common model; consistency within cases is not checked. The premises for the Bell bound $|S|\le2$ (FR25) contradict the quantum premises that reach $2\sqrt2$: with the quantum state as the shared cause, independence of the other result (OIN) fails. A finite invariant speed (FIN) and none (GAL) are negations if both are read as exact. A count without ``the conflicting group'' is not well defined, because different sets can be dropped and no remaining set is shown consistent. Dropping OIN alone, the smallest choice for the first conflict, would give 80 laws and symmetries. Each premise is read in its own case.
+
+\newpage\banner{COUNT}
+\titleline{The count and its range}
+\begin{center}
+\begin{tabular}{lrr}
+\toprule class & used & after derivations\\ \midrule
+law & 91 & 68\\ symmetry & 21 & 13\\ domain & 86 & 84\\ definition & 21 & 17\\ \midrule all & 219 & 182\\ \bottomrule
+\end{tabular}
+\end{center}
+One rule applies at both ends of the range: an end may change which derivations are accepted and how an entry is classed, but it may not join sentences, add a clause or weaken a case's statement.
+\begin{center}
+\begin{tabular}{lr}
+\toprule reading & laws and symmetries\\ \midrule
+listed & 81\\
+low: SCL, NOF as regime clauses & 79\\
+low: DFS, FGR, INS, AGR, LFE, ONZ, NBO as material clauses & 72\\
+low: EQW as preparation; IEO as statement about the state & \textbf{70}\\
+high: all priced and contested derivations refused & 101\\
+high: UNQ as a group property & 102\\
+high: CEL, KER, STR, REG as laws & \textbf{106}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Not counted: folding TRV into REV or WHL into ACT (joined sentences), folding BOR into FR15 (adds a clause) and weakening FR34 to drop FLX. All four would give a low end of 66. Other readings of the same kind were not taken (low: GDC, ONF, QFD; high: NMM, LIN, GAL); they would move the ends to 67 and 109. The range is over the choices examined and is not a mathematical bound: a finite list can be joined into one sentence or split into many [3].
+
+\heading{The same eleven cases}
+R231 found 52 entries and 26 laws and symmetries. The same cases now give 67 and 31, keeping R231's derivation of MES for them (refusing it would give 32). The ledger of those cases grew from 65 to 79 used entries, with sixteen rows that state premises the case pages already used, and two entries became redundant there. The five extra laws and symmetries are phase matching, minimal coupling, two continuity clauses and the reversing map (PHM, MIN, CTX, CTV, REV). No later case removes a further premise of the eleven that is counted here.
+
+\heading{Corrections after review}
+The first version gave 172 entries and 75 laws and symmetries, range 62 to 100. An internal review by a separate worker (not peer review) rejected the derivations of DIM, REW, NRM, EQW, IEO, CAN, CWT and CSB and completed several parent lists. Each finding was accepted after checking. GIT and CUR were examined and not counted. The merged loads of the first version (26 for the symmetries of space and time) are withdrawn. A second round withdrew the derivations of MES and DGE2 (WAV had made FR16 assume three dimensions) and completed five parent lists; the second version's 180, 80 and 69 to 106 are withdrawn.
+
+\newpage\banner{LOAD AND CLUSTERS}
+\titleline{Which premises carry the cases}
+The direct load of a premise is the number of cases whose rows name it: finite speed 8, three dimensions 7, locality 6, then isotropy, boosts and action 5. After derivations a case also counts for the parents.
+\begin{center}
+\begin{tabular}{ll}
+\toprule merged load & laws and symmetries\\ \midrule
+17 & HOM\\ 16 & ISO, ACT\\ 15 & REL, FIN, CTX, CTV\\ 14 & LOC\\ 11 & DIM\\ 7, 6 & BLK, WHL\\ 5 & QNT, ORD, NBG, MTO, BND\\
+\bottomrule
+\end{tabular}
+\end{center}
+41 of the 81 laws and symmetries serve one case. These are properties of this list: one route per case, background assumptions not listed, and our choice of 36 laws.
+
+\heading{Clusters}
+Quantum: FR04, 05, 14, 15, 21, 22, 25. Thermal: FR11, 18, 19, 20, 29, 30, 31. Spacetime and gravity: FR01--03, 07--10, 16, 17, 26, 27. Fields: FR06, 12, 13, 23, 24. Matter: FR28, 32--36. Premises named by both members of each pair:
+\begin{center}
+\begin{tabular}{ll}
+\toprule pair & shared premises\\ \midrule
+quantum, thermal & DIM QNT SPC\\
+quantum, spacetime & ACT BOO CON DIM FIN LOC\\
+quantum, fields & ACT BND BOO DIM FIN LOC\\
+quantum, matter & DIM MCP\\
+thermal, spacetime & CLS DIM\\
+thermal, fields & CLS DIM SCL\\
+thermal, matter & DIM\\
+spacetime, fields & ACT BOO CLS DIM FIN HOM LOC STR\\
+spacetime, matter & ATT DIM FLX ISO KRE NOF\\
+fields, matter & DIM\\
+\bottomrule
+\end{tabular}
+\end{center}
+By named rows each cluster has some case using three dimensions. After derivations each has some case using ACT, CLS, DIM and HOM (not every case does); the thermal cluster reaches ACT and HOM through FR20 only. By named rows FR13 (which laws have an action), FR36 (critical exponents), the pair FR15 and FR25 (probabilities) and the pair FR29 and FR31 (friction, third law) share nothing with the rest. After derivations the last pair joins through the entropy definition; the others stay apart.
+
+\newpage\banner{NEXT, CHECKS, REFERENCES}
+\titleline{Open questions and verification}
+\heading{Leading open target}
+Suppose a field mode obeys the wave rules of a particle: a wave over its amplitude, outcomes by its squared modulus, momentum by its wave number with one constant $\lambda$ for all fields. Then $E_n=\lambda\omega(n+\frac12)$ and a coupling $g\,a^k$ changes $n$ by $k$ at first order. No row contains that statement. The potential energy of the mode is taken from its classical energy. It could remove at most four premises (QNT, SPC, CNT, OSP), and only if it were derived from rows that do not include QNT or SPC. No such derivation is known here. Taken over from the particle wave rule it presupposes QNT and SPC and could remove at most CNT and OSP and must itself be counted, a net gain of at most one; added as a new law it must also be counted. It does not give a vanishing lowest action.
+
+\heading{Other questions}
+FR17 for all matter would remove BLK. A law about one material or flow mostly lengthens the list. Candidates that could bear on listed premises are the CPT theorem, reciprocity of transport coefficients and uncertainty relations; this ranking is judgement [4].
+
+\heading{Verification}
+\texttt{python experiments/R257/check.py} checks the copy of the ledger, evidence paths, that the graph has no loop and rests on kept entries, the counts and loads, exact algebra for the derivations and countermodels with negative controls, and it runs the reviewer's separate graph. It cannot check that a proof matches its parent list, the classes, or the price of a conditional derivation. No simulation and no new measurement was made.
+
+\heading{Weakest step}
+CON is partly a rewording of ACT as worded; MET is close to BLK.
+
+\heading{References}
+\small
+{\sloppy [1] P120 and experiments/R231 (ledger at commit \texttt{0d718c1}). [2] experiments/R257: F01--F05, subs.py, review.md and the case pages reconstruction/FR01--FR36 at commit \texttt{a83195a}. [3] experiments/R231/F03. [4] reconstruction/CANDIDATES.md and experiments/R257/F05. No external source was opened for this paper; Noether's and Birkhoff's theorems are used as standard results from memory.\par}
+\finalpage
+\end{document}

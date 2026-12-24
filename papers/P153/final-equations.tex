@@ -1,0 +1,41 @@
+\titleline{What forces the uncertainty relation?}
+\small
+All results are conditional on the premises named; they are known physics. $\Delta$ standard deviation, $p=\lambda k$, $|\lambda|\ge\lambda_0>0$, $R+iI=\langle(A-a)\psi,(B-b)\psi\rangle$, $H$ energy with spread $\Delta E$, $c=|\langle[A,B]\rangle|$. $X,Z$ Pauli observables; $\theta$ an angle, $L=-i\lambda\,d/d\theta$ its angular momentum, $\Delta_U^2=1-|\langle e^{i\theta}\rangle|^2$. In F02, F04 and F05, $\lambda>0$ is one constant.
+\heading{F01 \quad Spread (whole line, outcomes $|\psi|^2$ and $|\hat\psi|^2$, one wave; then $p=\lambda k$ with a floor)}
+\[
+ \boxed{\Delta x\,\Delta k\ge\tfrac12,\qquad\Delta x\,\Delta p\ge\lambda_0/2.}
+\]
+\heading{F02 \quad Pairs (complete outcome rule)}
+\[
+ \boxed{\Delta_A^2\Delta_B^2\ge R^2+I^2,\qquad\Delta_L\,\Delta_U\ge\tfrac\lambda2|\langle e^{i\theta}\rangle|,\qquad h_X+h_Z\ge\ln2\ \text{(one qubit; $h$ entropy)}.}
+\]
+\heading{F03 \quad Rms noise error $\epsilon$ and disturbance $\eta$ (finite dimension, meter model)}
+\[
+ \boxed{\epsilon\eta+\epsilon\Delta_B+\Delta_A\eta\ge c/2;\qquad\epsilon\eta\ge c/2\ \text{if mean error and disturbance are state-independent}.}
+\]
+Worst-case errors of one joint qubit measurement of $X,Z$ with outputs $\pm1$:
+\[
+ \boxed{\delta_X+\delta_Z\ge2-\sqrt2.}
+\]
+\heading{F04 \quad Time (complete outcome rule, energy generates evolution, no explicit time)}
+\[
+ \boxed{|d\langle A\rangle/dt|\le2\Delta_A\Delta E/\lambda,\qquad t_\perp\ge\pi\lambda/(2\Delta E)\ \ (H\ \text{constant}).}
+\]
+\heading{F05 \quad Second moments of $x,p$: $V=\Delta x^2$, $W=\Delta p^2$, covariance $K$}
+\[
+ \boxed{\{\text{quantum}\}=\{\text{classical moments with }VW-K^2\ge\lambda^2/4\}.}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & what happens & what is missing\\ \hline
+circle eigenstate & $\Delta\theta\,\Delta L=0$ & whole line\\
+two unrelated waves & product $\to0$ & one wave\\
+$\lambda_\psi\to0$ & product $\to0$ & floor\\
+sharp qubit measurement & $\epsilon\eta=0<c/2$ & state-independent disturbance\\
+idle meter & $\epsilon\eta=0<c/2$ & state-independent error\\
+strong brief coupling & known energy read at once & (no duration bound)\\
+restricted classical Gaussians & same second moments & (no quantum selection)\\
+\end{tabular}
+\end{center}
+Unresolved: why outcomes follow $|\psi|^2$, why one wave serves both, why action has a floor.

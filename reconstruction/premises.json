@@ -1253,6 +1253,81 @@
    "text": "A charge is conserved",
    "origin": "new",
    "class": "law"
+  },
+  "INC": {
+   "text": "The fluid is incompressible",
+   "origin": "imported",
+   "class": "law"
+  },
+  "ADV": {
+   "text": "Velocity is carried by the flow itself, with coefficient one",
+   "origin": "imported",
+   "class": "law"
+  },
+  "SIS": {
+   "text": "The statistics have no preferred direction",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "STS": {
+   "text": "The flow is statistically steady",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "FSC": {
+   "text": "The force acts at a fixed large scale; its statistics may depend on viscosity",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "WAD": {
+   "text": "Viscosity times the mean squared velocity vanishes with viscosity",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "MRS": {
+   "text": "The statistics are unchanged by mirroring",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "ZRL": {
+   "text": "The energy loss stays above zero as viscosity vanishes",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "NIM": {
+   "text": "Molecules do not interact",
+   "origin": "new",
+   "class": "domain"
+  },
+  "DIL": {
+   "text": "States are counted as for a dilute gas",
+   "origin": "new",
+   "class": "domain"
+  },
+  "UNF": {
+   "text": "The vessel is uniform",
+   "origin": "new",
+   "class": "domain"
+  },
+  "RCH": {
+   "text": "The weighted compositions are closed under the reaction in both directions",
+   "origin": "new",
+   "class": "domain"
+  },
+  "LNM": {
+   "text": "Numbers of molecules are large",
+   "origin": "new",
+   "class": "domain"
+  },
+  "EPR": {
+   "text": "Every species of the reaction can be present",
+   "origin": "new",
+   "class": "domain"
+  },
+  "FLO": {
+   "text": "The ratio of momentum to wave number is never smaller in size than some positive number",
+   "origin": "new",
+   "class": "law"
   }
  },
  "laws": {
@@ -3085,6 +3160,128 @@
     "HOM": [
      "UNRESOLVED",
      "experiments/R261/F03.md"
+    ]
+   }
+  },
+  "FR41": {
+   "title": "Four-fifths law (number times the energy loss)",
+   "answer": "Incompressible flow in three dimensions, driven at a large scale and steady, has a third moment of velocity differences fixed by the energy loss. Along one fixed direction this also needs isotropy. The 5/3 spectrum does not follow.",
+   "status": "reviewed",
+   "page": "reconstruction/FR41.md",
+   "run": "experiments/R262/RUN-001.md",
+   "review": "experiments/R262/review.md",
+   "verdicts": {
+    "INC": [
+     "NEEDED",
+     "experiments/R262/F02.md"
+    ],
+    "ADV": [
+     "NEEDED",
+     "experiments/R262/F02.md"
+    ],
+    "DIM": [
+     "NEEDED",
+     "experiments/R262/F02.md"
+    ],
+    "SIS": [
+     "NEEDED",
+     "experiments/R262/F02.md"
+    ],
+    "STS": [
+     "NEEDED",
+     "experiments/R262/F03.md"
+    ],
+    "FSC": [
+     "NEEDED",
+     "experiments/R262/F03.md"
+    ],
+    "WAD": [
+     "NEEDED",
+     "experiments/R262/F03.md"
+    ],
+    "MRS": [
+     "REDUNDANT",
+     "experiments/R262/F02.md"
+    ],
+    "ZRL": [
+     "REDUNDANT",
+     "experiments/R262/F03.md"
+    ]
+   }
+  },
+  "FR42": {
+   "title": "Law of mass action (large numbers)",
+   "answer": "Thermal weights for dilute molecules that do not interact fix the ratio of concentrations. Rates are not fixed by equilibrium; they need one elementary step and good mixing.",
+   "status": "reviewed",
+   "page": "reconstruction/FR42.md",
+   "run": "experiments/R263/RUN-001.md",
+   "review": "experiments/R263/review.md",
+   "verdicts": {
+    "CSB": [
+     "NEEDED",
+     "experiments/R263/F01.md"
+    ],
+    "NIM": [
+     "NEEDED",
+     "experiments/R263/F01.md"
+    ],
+    "DIL": [
+     "NEEDED",
+     "experiments/R263/F01.md"
+    ],
+    "UNF": [
+     "NEEDED",
+     "experiments/R263/F01.md"
+    ],
+    "RCH": [
+     "NEEDED",
+     "experiments/R263/F01.md"
+    ],
+    "LNM": [
+     "NEEDED",
+     "experiments/R263/F01.md"
+    ],
+    "EPR": [
+     "NEEDED",
+     "experiments/R263/F01.md"
+    ],
+    "TRS": [
+     "REDUNDANT",
+     "experiments/R263/F01.md"
+    ]
+   }
+  },
+  "FR43": {
+   "title": "Uncertainty relation (position and momentum)",
+   "answer": "One wave with squared outcome rules and momentum proportional to wave number bounds the product of spreads. Neither dynamics nor a rule about disturbance is used.",
+   "status": "reviewed",
+   "page": "reconstruction/FR43.md",
+   "run": "experiments/R264/RUN-001.md",
+   "review": "experiments/R264/review.md",
+   "verdicts": {
+    "LNE": [
+     "NEEDED",
+     "experiments/R264/F01.md"
+    ],
+    "WAV": [
+     "NEEDED",
+     "experiments/R264/F01.md"
+    ],
+    "FLO": [
+     "NEEDED",
+     "experiments/R264/F01.md"
+    ],
+    "SHW": [
+     "NEEDED",
+     "experiments/R264/F01.md"
+    ],
+    "BOR": [
+     "NEEDED",
+     "experiments/R264/F01.md"
+    ],
+    "QNT": [
+     "REDUNDANT",
+     "experiments/R264/F01.md"
     ]
    }
   }

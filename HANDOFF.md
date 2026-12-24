@@ -1374,3 +1374,16 @@ for n in 258 259 260 261; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: finish the synthesis R257, then R262–R267.
+
+## 2026-12-24 · Session 34 · R257, R262–R264
+
+[Summary](FINDINGS/session-34.md). Plans e7d0116 and 723bd36. Evidence E-212 and E-217–219, papers P146 and P151–P153. The synthesis reads the ledger at a83195a, so FR37 and later are not in its counts.
+
+Unresolved: joint consistency and independence of the 182 entries, an ergodic three-dimensional counterexample to the 5/3 spectrum (FR41), an experiment that separates the counted from the concentration form of mass action (FR42), the position–momentum disturbance bound (FR43, cited only).
+
+~~~sh
+for n in 257 262 263 264; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: finish R265–R267.

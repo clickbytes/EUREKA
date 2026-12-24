@@ -1,0 +1,193 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P153 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\eps}{\epsilon}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\mean}[1]{\langle #1\rangle}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the uncertainty relation?}
+\textit{Spread, disturbance and time: a conditional reconstruction}
+
+\heading{Abstract}
+We ask which premises give a smallest product of the spreads of position and momentum, and what that says about measurement. For one wave with finite spreads, the spreads of position and wave number obey $\Delta x\,\Delta k\ge1/2$; this is wave mathematics without Planck's constant. It bounds position and momentum once outcomes follow the squared wave, one wave serves both, momentum is proportional to wave number and the constant has a positive floor. Quantum theory gives no product of error and disturbance that holds for every definition of error: for a qubit, with Ozawa's noise measure, it fails. Nor does it give a shortest time for measuring a known energy if the coupling may be arbitrarily strong. A classical Gaussian model with a restriction on knowledge reproduces every second moment of position and momentum. All results are conditional. They are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Heisenberg argued from the disturbance caused by a measurement; Kennard and Weyl derived the bound for standard deviations; Robertson and Schr\"odinger derived it from operators; Mandelstam and Tamm gave a time--energy form. These are recalled from memory. An earlier run in this program (case FR05, P114) treated position and momentum, stated an angle bound with its boundary term, a product bound for unbiased joint errors and a rate-of-change time relation. The present note adds general proofs for pairs of observables, a periodic angle form, a proof of a three-term disturbance inequality, a tight qubit error bound and time--energy countermodels. The forbidden inputs are the uncertainty relation and the commutator as an unexamined premise. The parents and expected outcomes were visible, so this is not a blind derivation. The search for prior work was short.
+
+\heading{Definitions}
+$x$ is position (m), $k$ wave number (m$^{-1}$), $\lambda$ an action (J\,s), $p=\lambda k$ momentum. In the angle, time and second-moment results $\lambda>0$ is one constant. $\Delta$ denotes a standard deviation. For an observable $A$ and a unit state $\psi$, $a=\mean A=\ip{\psi}{A\psi}$ and $\Delta_A=\|(A-a)\psi\|$. $H$ is the energy, $E$ its mean, $\Delta E$ its spread. $X,Y,Z$ are the Pauli matrices and $\sigma=(X,Y,Z)$.
+
+\heading{Premises}
+\textbf{LNE} position lies on the whole line. \textbf{BOR} position outcomes follow $|\psi|^2$ and momentum outcomes follow $\lambda k$ with $k$ distributed as $|\hat\chi|^2$, for normalized waves $\psi,\chi$. \textbf{SHW} $\chi=\psi$. \textbf{WAV} a plane wave $e^{ikx}$ has momentum $\lambda k$, with $\lambda$ independent of $k$. \textbf{FLR} $|\lambda|\ge\lambda_0>0$ for every preparation. \textbf{PSN} the inner product is positive. \textbf{RUL} a complete outcome rule: each observable has outcomes $a$ and operators $E_a$ with $\sum_aE_a=1$, probabilities $\ip\psi{E_a\psi}\ge0$ in every state, and $A=\sum_aaE_a$; means and variances are those above. \textbf{GNR} $i\lambda\,\partial_t\psi=H\psi$ with the self-adjoint energy $H$. \textbf{NXT} the observable has no explicit time dependence.
+
+A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Verdicts hold within the listed set.
+
+\newpage\banner{F01 / SPREAD}
+\titleline{One wave, two distributions}
+Let $\psi,\psi',x\psi\in L^2$ and $\|\psi\|=1$. Shift $x$ and multiply by a phase so that $\mean x=\mean k=0$; the spreads do not change. The function $x|\psi|^2$ has the integrable derivative $|\psi|^2+2x\,{\rm Re}(\psi^*\psi')$, so it has limits at $\pm\infty$. A nonzero limit would make $|\psi|^2$ fall off like $1/|x|$, which is not integrable. Hence
+\[
+ 1=\int|\psi|^2=-2\,{\rm Re}\int x\,\psi^*\psi'\le2\,\|x\psi\|\,\|\psi'\|,\qquad \boxed{\Delta x\,\Delta k\ge\tfrac12 .}
+\]
+The last step uses Plancherel, $\int k^2|\hat\psi|^2=\int|\psi'|^2$. Equality needs $\psi'=-cx\psi$ with $c>0$, a Gaussian. With WAV, $\Delta p=|\lambda|\Delta k$, so FLR gives
+\[
+ \boxed{\Delta x\,\Delta p\ge\lambda_0/2 .}
+\]
+The two spreads are measured on separate copies of the same preparation. For a complex signal envelope $f(t)$, weighted in time by $|f|^2$ and in angular frequency by $|\hat f|^2$, the same proof gives $\Delta t\,\Delta\omega\ge1/2$ (Gabor). No probability and no $\hbar$ enter. For a real signal the mean frequency is zero and $\Delta\omega$ is not the width about a carrier.
+
+\heading{Countermodels, each keeping the other premises}
+\textit{LNE.} On a circle, $\psi=e^{im\theta}/\sqrt{2\pi}$ has $\Delta\theta=\pi/\sqrt3$ and $\Delta p=0$.\\
+\textit{BOR.} One wave for both, but position distributed as $|\psi|^4/\int|\psi|^4$. A Gaussian then has product $\lambda/(2\sqrt2)$; with $|\psi|^{2n}$ it is $\lambda/(2\sqrt n)$. Here $\Delta p$ is computed as before.\\
+\textit{SHW.} A Gaussian $\psi$ with $\Delta x=s$ and another Gaussian $\chi$ whose density $|\chi|^2$ has spread $u$: the product is $\lambda s/(2u)$.\\
+\textit{WAV.} $p=\lambda\kappa\tanh(k/\kappa)$ has $\Delta p\le\lambda\kappa$, so a Gaussian narrower than $1/(2\kappa)$ violates the bound.\\
+\textit{FLR.} $\lambda_\psi\to0$ along a family of preparations.
+
+One constant $\lambda$ is more than the bound needs: preparations with $\lambda_\psi$ anywhere above $\lambda_0$ obey it. A wave equation, linear dynamics and action steps are not used, and no disturbance by a measurement enters. The value $\lambda=\hbar$ is not derived here.
+
+\heading{Where the quantum enters}
+The inequality for $k$ is a property of functions and their transforms. The physics lies in three readings: $k$ is momentum divided by an action, that action has a positive floor, and $|\psi|^2$ and $|\hat\psi|^2$ are probabilities of single results.
+
+\newpage\banner{F02 / GENERAL PAIRS}
+\titleline{Robertson--Schr\"odinger, and when it says nothing}
+Let $\psi$ lie in the domains of self-adjoint $A,B$, and put $f=(A-a)\psi$, $g=(B-b)\psi$. Cauchy--Schwarz, which uses PSN, gives
+\[
+ \boxed{\Delta_A^2\Delta_B^2\ge|\ip fg|^2=R^2+I^2,\quad R={\rm Re}\ip fg,\quad I=\frac{\ip{A\psi}{B\psi}-\ip{B\psi}{A\psi}}{2i}.}
+\]
+$R$ is the symmetrized covariance, and $I=\mean{[A,B]}/2i$ when $\psi$ is in the domain of the commutator. No dynamics and no $p=\lambda k$ are used, and a real space suffices (then $I=0$).
+
+The bound vanishes exactly when $f\perp g$. The commutator part alone can vanish while $R$ does not: for a qubit with Bloch vector $(\sin\vartheta,0,\cos\vartheta)$ and $A=X$, $B=Z$, $I=0$ and $\Delta_X\Delta_Z=|R|=|\sin\vartheta\cos\vartheta|$. At an eigenstate of $A$ both sides vanish. So a pair in which one observable has an eigenvector, which includes every pair in finite dimension, has no positive floor for all states. A canonical pair $[A,B]=i\lambda1$ cannot exist in finite dimension, since the trace of a commutator is zero.
+
+A floor for all states can take another form. For a qubit with Bloch vector $r$, $|r|\le1$, the outcomes of $X$ have entropy $h_X=h(r_x)$, with
+\[
+ h(t)=\ln2-\sum_{n\ge1}\frac{t^{2n}}{2n(2n-1)}=\sum_{n\ge1}\frac{1-t^{2n}}{2n(2n-1)}\ge(1-t^2)\ln2 .
+\]
+Since $r_x^2+r_z^2\le1$,
+\[
+ \boxed{h_X+h_Z\ge\ln2,\qquad\Delta_X^2+\Delta_Z^2\ge1 .}
+\]
+This is a case of the Maassen--Uffink relation (cited from memory).
+
+\heading{Angle and angular momentum}
+Take $\theta\in[0,2\pi)$ and $L=-i\lambda\,d/d\theta$ on periodic waves. An eigenstate of $L$ has $\Delta_L=0$ and finite $\Delta_\theta=\pi/\sqrt3$, so $\Delta_\theta\Delta_L\ge\lambda/2$ is false: $\theta\psi$ is not periodic. Integration by parts gives the correct $I=\frac\lambda2(1-2\pi|\psi(0)|^2)$, hence
+\[
+ \boxed{\Delta_\theta\,\Delta_L\ge\tfrac{\lambda}{2}\,\big|1-2\pi|\psi(0)|^2\big| .}
+\]
+With $U=e^{i\theta}=C+iS$ and $\Delta_U^2=1-|\mean U|^2=\Delta_C^2+\Delta_S^2$, the periodic functions $C,S$ obey $[L,C]=i\lambda S$, $[L,S]=-i\lambda C$. Squaring and adding the two bounds gives
+\[
+ \boxed{\Delta_L\,\Delta_U\ge\tfrac{\lambda}{2}\,|\mean{e^{i\theta}}| ,}
+\]
+which needs no cut and is empty for every eigenstate of $L$.
+
+\heading{Countermodels and their limits}
+\textit{RUL.} Let each preparation give one fixed value of $A$ and of $B$: the spreads vanish while $I\ne0$.\\
+\textit{PSN is redundant given RUL.} Take finite dimension, a nondegenerate Hermitian form $x^\dagger\eta y$ and as states all $x$ with $x^\dagger\eta x=1$. Let $\eta$ be indefinite. The matrices $M_a=\eta E_a$ are Hermitian, and $x^\dagger\eta x\ge0$ implies $x^\dagger M_ax\ge0$ (null vectors are limits of positive ones). The S-lemma (cited from memory) gives $\mu_a\ge0$ with $M_a-\mu_a\eta\succeq0$. Summing, $(1-\sum\mu_a)\eta\succeq0$, so $\sum\mu_a=1$, the positive terms vanish and $E_a=\mu_a1$. Then $A$ is a multiple of 1, $f=0$, and the inequality holds. So an indefinite form costs nothing for this bound: it only forces trivial observables. Infinite dimension and degenerate indefinite forms are not treated. If the rule is cut down to the two formulas at one state, a model with metric ${\rm diag}(1,1,-1)$ violates the bound, but its operators have no outcomes.
+
+\newpage\banner{F03 / DISTURBANCE}
+\titleline{Error and disturbance are not spreads}
+A meter in state $\xi$ is coupled by a unitary $U$; afterwards the meter observable $M$ is read. Put $M_{\rm out}=U^\dagger(1\otimes M)U$, $B_{\rm out}=U^\dagger(B\otimes1)U$, $N=M_{\rm out}-A$, $D=B_{\rm out}-B$ and $\Psi=\psi\otimes\xi$. Ozawa defines the error $\eps=\|N\Psi\|$ and the disturbance $\eta=\|D\Psi\|$. Let $c=|\mean{[A,B]}|$. The dimension is finite.
+
+The two outputs commute: $[A+N,B+D]=0$, so $[A,B]+[N,D]+[N,B]+[A,D]=0$. Using $|\mean{[P,Q]}|\le2\|P\Psi\|\,\|Q\Psi\|$, with $A$ and $B$ shifted by their means,
+\[
+ \boxed{\eps\,\eta+\eps\,\Delta_B+\Delta_A\,\eta\ge c/2 .}
+\]
+\textbf{When the simple product holds.} Let $\bar N=\mean{\xi|N|\xi}$ and $\bar D=\mean{\xi|D|\xi}$, operators on the system. If both are multiples of 1 (the mean error and mean disturbance do not depend on the state), then $\mean{\Psi|[N,B]|\Psi}=\mean{\psi|[\bar N,B]|\psi}=0$ and likewise for $[A,D]$. Only $[N,D]$ survives:
+\[
+ \boxed{\eps\,\eta\ge c/2 .}
+\]
+\textbf{It fails otherwise.} Take $A=Z$, $B=X$, $\psi=(1,i)/\sqrt2$, so $c/2=1$. A sharp measurement of $Z$ (controlled NOT) has $\eps=0$, $\eta=\sqrt2$, $\bar N=0$, $\bar D=-X$. A meter that does nothing and reads 1 has $\eta=0$, $\eps=\sqrt2$, $\bar D=0$, $\bar N=1-Z$. Each breaks one half of the condition only, and each gives product 0.
+
+\heading{Other definitions}
+\textit{Distance between outcome distributions in one state.} Read both outputs from one sharp measurement of $(X+Z)/\sqrt2$ in the $Y$ eigenstate. All distributions are even, so both errors vanish.
+
+\textit{Worst case over states} (Busch, Lahti, Werner). One joint measurement with outputs $a,b=\pm1$ and effects $E_{ab}=k_{ab}+m_{ab}\cdot\sigma$ has $C=\sum aE_{ab}=c_0+\mathbf c\cdot\sigma$ and $D'=\sum bE_{ab}=d_0+\mathbf d\cdot\sigma$. Let $\delta_X=\max_\rho|\mean C-\mean X|=|c_0|+|\mathbf c-\hat x|$ and $\delta_Z$ likewise. Positivity, $|m_{ab}|\le k_{ab}$ with $\sum k_{ab}=1$, gives $|\mathbf c+\mathbf d|+|\mathbf c-\mathbf d|\le2$. The sum $|\mathbf c-\hat x|+|\mathbf d-\hat z|$ and this constraint are convex and unchanged by $(\mathbf c,\mathbf d)\to(T\mathbf d,T\mathbf c)$, where $T$ exchanges $\hat x$ and $\hat z$. So some minimiser has $\mathbf c=(u,y,v)$, $\mathbf d=(v,y,u)$. Then $\sqrt2(|u+v|+|u-v|)\le2$, hence $|u|\le1/\sqrt2$, and
+\[
+ \boxed{\delta_X+\delta_Z\ge2-\sqrt2 .}
+\]
+It is attained by $E_{ab}=\frac14[1+(aX+bZ)/\sqrt2]$. Both premises are needed: two sharp measurements on separate ensembles give $\delta=0$, and so does the attaining joint measurement if its outcomes are relabelled $\pm\sqrt2$. No product bound exists: measure $X$ sharply and toss a fair coin for $Z$, giving $\delta_X=0$, $\delta_Z=1$.
+
+For position and momentum, worst-case errors over all states do obey $\Delta Q\,\Delta P\ge\hbar/2$ (Busch, Lahti, Werner 2013; cited, proof not checked). So for qubits the product $\ge c/2$ fails under all three definitions; the definition decides which other bound replaces it.
+
+\newpage\banner{F04 / TIME AND ENERGY}
+\titleline{What is a theorem}
+With GNR, NXT, PSN and RUL, for bounded $A$ and $\psi$ in the domain of $H$ one has
+\[
+ \frac{d}{dt}\mean A=\frac{2}{\lambda}\,{\rm Im}\ip{(A-a)\psi}{(H-E)\psi},
+\]
+and Cauchy--Schwarz gives
+\[
+ \boxed{\Big|\frac{d}{dt}\mean A\Big|\le\frac{2}{\lambda}\,\Delta_A\,\Delta E .}
+\]
+When the mean moves this reads $\Delta E\,\tau_A\ge\lambda/2$ with $\tau_A=\Delta_A/|d\mean A/dt|$, the time to move by one spread. It is not a spread of times. $H$ may depend on $t$, and no lower bound of the energy is used.
+
+For constant $H$, take $A=|\psi_0\rangle\langle\psi_0|$ and $P=\mean A=\cos^2\varphi$. The bound says $|\dot\varphi|\le\Delta E/\lambda$, hence
+\[
+ \boxed{P(t)\ge\cos^2(\Delta E\,t/\lambda)\quad(0\le t\le\pi\lambda/2\Delta E),\qquad t_\perp\ge\frac{\pi\lambda}{2\Delta E}.}
+\]
+Two equal levels saturate it. The Margolus--Levitin bound uses the mean energy above the lowest level (cited from memory).
+
+\heading{Countermodels}
+\textit{GNR.} Zero energy observable while an eigenstate of $X$ rotates under $Z$: $\Delta E=0$, the mean of $X$ moves.\\
+\textit{RUL.} Every preparation shows the sharp energy $\mean H$, with the usual statistics of $A$.\\
+\textit{NXT.} $H=0$, $\psi=(1,0)$, $A_t=X+t$: $\Delta_A=1$, rate 1, $\Delta E=0$.\\
+\textit{PSN} is redundant given RUL, as in F02: an indefinite form makes $A$ a multiple of 1, so the rate is zero.
+
+\heading{Forms that are not theorems}
+\textit{Duration of an energy measurement.} Couple a system with known levels $E_n$ to a pointer by $g(t)H_s\pi_q$, with $g=G/T$ on $[0,T]$:
+\[
+ \textstyle\sum_nc_n|n\rangle\phi(q)\ \to\ \sum_nc_ne^{-iE_nT/\lambda}|n\rangle\,\phi(q-GE_n).
+\]
+A pointer of support width below $G|E_2-E_1|$ separates two levels exactly, for any $T$. This assumes a known Hamiltonian built into the coupling, no free pointer Hamiltonian, sharp switching, unbounded coupling strength and a prepared narrow pointer (Aharonov and Bohm). For an unknown Hamiltonian a time--accuracy bound returns [5].
+
+\textit{A time operator.} A self-adjoint operator that shifts the energy by every real amount makes the spectrum of $H$ the whole line. With energy bounded below none exists (Pauli). Non-projective time measurements are not excluded.
+
+\textit{Line width times lifetime.} A Lorentzian energy density of full width $\Gamma$ on the whole line has the Fourier transform $e^{-iE_0t/\lambda-\Gamma|t|/2\lambda}$, so $|a(t)|^2=e^{-t/\tau}$ with $\Gamma\tau=\lambda$. It has infinite $\Delta E$. A Gaussian line has full width times $1/e$ time equal to $2\sqrt{2\ln2}\,\lambda\approx2.355\lambda$. With finite $\Delta E$, $P=1-O(t^2)$ at short times, so decay is not exactly exponential. $\Gamma\tau\approx\lambda$ holds at intermediate times for nearly Lorentzian lines.
+
+\newpage\banner{F05 / ALTERNATIVES AND EXPERIMENT}
+\titleline{The bound does not select quantum theory}
+Let $V=\Delta x^2$, $W=\Delta p^2$, $K$ their covariance. Pure states obey $VW-K^2\ge\lambda^2/4$. Mixtures do too: their covariance matrix is $\sum p_i\Sigma_i$ plus the covariance of the means, and $\sqrt{\det}$ is monotone and concave on positive $2\times2$ matrices. Conversely $\psi\propto\exp[-(1-2iK/\lambda)x^2/4V]$ realizes $V$, $K$ and $W=(\lambda^2/4+K^2)/V$, and mixing its momentum translates raises $W$ alone. A classical Gaussian density has the same moments. Hence
+\[
+ \boxed{\{\text{quantum second moments}\}=\{\text{classical moments with }VW-K^2\ge\lambda^2/4\}.}
+\]
+Linear canonical flows keep $\det\Sigma$. This is the restricted Liouville mechanics of Bartlett, Rudolph and Spekkens [6], where the restriction is a postulate. Without it, classical spreads have no floor. Second moments of $x$ and $p$ therefore cannot separate the two.
+
+\heading{Relation to earlier cases of the program}
+$p=\lambda k$ comes from the covariance argument of FR04, which needs action steps for one common $\lambda$ and does not fix its value. Linear reversible evolution $i\partial_t\psi=G\psi$ comes from the premises of FR14. The probability rule comes from the premises of FR15, which assume a positive inner product. None of these explains single outcomes, the floor, or why one wave serves position and momentum.
+
+\heading{Experimental constraint (cited, not fitted)}
+Erhart et al.\ [1] measured neutron spin. The state is $+z$, $A=X$, $B=Y$, and the apparatus measures $\sigma_\varphi=X\cos\varphi+Y\sin\varphi$. The predictions are
+\[
+ \eps=2\sin\frac\varphi2,\qquad\eta=\sqrt2\cos\varphi,\qquad c/2=1 .
+\]
+On the scanned range $0\le\varphi\le\pi/2$ the product $\eps\eta$ is at most $4/\sqrt{27}<1$, while the three-term sum is at least $\sqrt2$. The authors report data following these curves; their text gives no numerical uncertainty for them. Here $\bar N$ depends on the state for $\varphi\ne0$ and $\bar D$ for $\varphi\ne\pi/2$, so the condition for the product fails, as it must. A photon experiment with weak values [2] reports the bound $0.80\pm0.02$ and a product below it at all settings. Both test one definition of error against quantum predictions. Busch, Lahti and Werner [3] dispute that these quantities are measurement errors. Neither experiment tests $\Delta x\,\Delta p$ or separates quantum theory from a rival.
+
+\newpage\banner{VERDICTS, CHECKS AND OPEN QUESTIONS}
+\titleline{Constraints, failed attempts, open questions}
+\begin{center}\small
+\begin{tabular}{lll}\toprule
+result & needed & redundant or untested\\ \midrule
+$\Delta x\,\Delta k\ge1/2$ (outcome spreads) & LNE, BOR, SHW & dynamics redundant\\
+$\Delta x\,\Delta p\ge\lambda_0/2$ & also WAV, FLR & action steps redundant\\
+pair bound & RUL & PSN, complex numbers redundant\\
+$\eps\eta\ge c/2$ (rms noise) & state-independent means & meter model untested\\
+three-term bound & & state independence redundant\\
+$\delta_X+\delta_Z\ge2-\sqrt2$ & joint, values $\pm1$ & qubit, orthogonal: untested\\
+rate bound & GNR, RUL, NXT & PSN, constant $H$ redundant\\ \bottomrule
+\end{tabular}
+\end{center}
+PSN is redundant in finite dimension with a nondegenerate form. Self-adjointness, domains, finite dimension in F03 and the definition of error are assumptions that were not tested.
+
+\heading{Verification}
+Exact symbolic and rational checks: \texttt{python experiments/R264/check.py}. They cover the witnesses and identities, not the functional-analytic steps. No simulation and no new measurement was made. A separate worker derived the targets from the frozen plan and reviewed the notes; this is not peer review.
+
+\heading{Corrections and failed attempts}
+The first version called the bound empty when the commutator mean vanishes, although the covariance term survives. A triangle-inequality estimate gave only $\delta_X+\delta_Z\ge\sqrt2-1$. After review: the outcome rule was given a second wave; one constant $\lambda$ was replaced by a floor; the output values $\pm1$ were added as a premise; the limits of the indefinite-metric models and the case of mixed states were added; a range was given for the neutron product; positivity was then shown redundant under a complete outcome rule; and a claim that the failure of the disturbance relation concerns one definition was withdrawn.
+
+\heading{Open questions}
+Why outcomes follow $|\psi|^2$, why one wave serves both statistics and why action has a floor. Positivity under a complete outcome rule in infinite dimension. A state-by-state notion of error that is generally accepted. The worst-case bound for non-orthogonal axes. Time--energy statements for unbounded observables and relativistic fields. A next step is a model of position and momentum measurement in which worst-case and rms errors are computed side by side.
+
+\heading{References}
+\small
+{\sloppy [1] Erhart et al., arXiv:1201.1833 (read). [2] Rozema et al., arXiv:1208.0034 (read). [3] Busch, Lahti, Werner, arXiv:1311.0837 (read in part). [4] Busch, Lahti, Werner, arXiv:1306.1565 (abstract and introduction). [5] Aharonov, Massar, Popescu, arXiv:quant-ph/0110004 (introduction). [6] Bartlett, Rudolph, Spekkens, arXiv:1111.5057 (abstract). Cases FR04, FR05, FR14, FR15 and run R264 (case page FR43). Other historical attributions are from memory.\par}
+\finalpage
+\end{document}

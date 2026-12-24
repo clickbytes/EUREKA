@@ -1,0 +1,73 @@
+{
+  "paper": "P146",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "The premise list and verdicts of experiments/R257/ledger-snapshot.json (reconstruction/premises.json at commit a83195a, cases FR01-FR36).",
+    "A02": "Class criterion: definition (description), domain (system, state or regime), symmetry (invariance), law (the rest). A judgement, not a theorem.",
+    "A03": "An entry is removed only if all replacing premises are in the list, the derivation covers the case using it, and the graph has no loop.",
+    "A04": "Each premise is read in the domain of its case; read as exact statements the list has no common model; consistency within cases is not checked."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Substitution in the premise list",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A03",
+        "P120/F01"
+      ],
+      "expression": "219 used entries, 37 derived, 182 kept",
+      "domain": "many derivations are conditional on their case; one route per case",
+      "check": "R257"
+    },
+    {
+      "id": "F02",
+      "model": "Count by class and range",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02",
+        "A04",
+        "F01"
+      ],
+      "expression": "68 laws + 13 symmetries + 84 domain + 17 definitions; 81 laws and symmetries; the alternatives we examined give 70 to 106",
+      "domain": "range over the examined readings only, not all reasonable ones; not minimal; not the number of laws of nature",
+      "check": "R257"
+    },
+    {
+      "id": "F03",
+      "model": "Load",
+      "status": "DERIVED",
+      "parents": [
+        "F01"
+      ],
+      "expression": "merged loads HOM 17, ISO 16, ACT 16, REL 15, FIN 15, CTX 15, CTV 15, LOC 14, DIM 11; 41 entries serve one case",
+      "domain": "property of this list",
+      "check": "R257"
+    },
+    {
+      "id": "F04",
+      "model": "Clusters",
+      "status": "DERIVED",
+      "parents": [
+        "F01"
+      ],
+      "expression": "all five clusters share DIM by rows and ACT, CLS, DIM, HOM after derivations",
+      "domain": "grouping of cases is a choice",
+      "check": "R257"
+    },
+    {
+      "id": "F05",
+      "model": "Leading open target",
+      "status": "UNRESOLVED",
+      "parents": [
+        "F01"
+      ],
+      "expression": "E_n=lambda omega (n+1/2); at most QNT, SPC, CNT, OSP",
+      "domain": "the premise that field amplitudes obey particle wave rules is not listed",
+      "check": "R257"
+    }
+  ]
+}

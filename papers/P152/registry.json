@@ -1,0 +1,59 @@
+{
+  "paper": "P152",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "State weight exp(-E/kT), non-interacting molecules, g^N/N! counting, uniform vessel z=Vq(T), one weight on a composition set closed under the reaction in both directions.",
+    "A02": "Large numbers: one reaction with both sides nonempty, no species on both sides, a composition with every concentration positive.",
+    "A03": "One elementary step, reaction probability of each reactant group independent of other molecules and time, equal for all groups at each instant, large sharp numbers.",
+    "A04": "Markov jumps of composition; the channel-labelled stationary history reverses with compositions even and each channel kept; the equilibrium weight for the ratio of rate constants.",
+    "A05": "Ideal quantum gas to first order in c lambda^3."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Equilibrium ratio",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "P127/F01"],
+      "expression": "<N^(beta)>=V^dnu K(T) <N^(alpha)>; large numbers: c^nu=K(T)",
+      "domain": "classical counting; limit proved for one reaction",
+      "check": "R263"
+    },
+    {
+      "id": "F02",
+      "model": "Rates",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01"],
+      "expression": "dc/dt=nu(k+ c^alpha - k- c^beta); one channel with stationary equilibrium weight: k+/k-=K",
+      "domain": "equilibrium alone does not fix the rate law",
+      "check": "R263"
+    },
+    {
+      "id": "F03",
+      "model": "Cycles",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F01", "F02"],
+      "expression": "pi a_r+ = pi' a_r-; k_r+/k_r-=K_r; complex balance gives c^nu=c*^nu",
+      "domain": "Markov compositions; complex balance sufficient, not necessary for a ratio law",
+      "check": "R263"
+    },
+    {
+      "id": "F04",
+      "model": "Exits",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F01"],
+      "expression": "c^nu=K(1-sum eta nu c lambda^3/(2^(3/2) g))",
+      "domain": "first order in degeneracy; real-gas and Saha formulas are standard results, not reopened",
+      "check": "R263"
+    },
+    {
+      "id": "F05",
+      "model": "Linear response",
+      "status": "CONDITIONAL",
+      "parents": ["F02", "F03", "P148/F01"],
+      "expression": "L=(1/k) sum R_r nu_r nu_r^T symmetric and nonnegative",
+      "domain": "linearised mass action at a detailed-balanced state",
+      "check": "R263"
+    }
+  ]
+}
