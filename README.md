@@ -22,6 +22,8 @@ Reviewed cards by status: IDENTICAL 4 · REWRITTEN 5 · RESPONDS 23 · SILENT 13
 A pass counts after review by a separate worker. The bar measures coverage, not whether STO is true. [Roadmap and meaning of the statuses](docs/STO-TRANSLATION-ROADMAP.md).
 <!-- translation:end -->
 
+**What comes next:** [Work graph](docs/WORK-GRAPH.md)
+
 ## Research
 
 [**Fundamental reconstruction**](reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](reconstruction/CANDIDATES.md)

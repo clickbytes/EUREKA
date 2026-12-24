@@ -1539,3 +1539,5 @@ for n in $(seq 298 314); do .venv/bin/python -B experiments/R$n/check.py; done
 ~~~
 
 Next action: the author picks one field for pass 4. Recommended: heat, with the question which rule for states STO can accept (open targets F04 and F05 of R296 belong to it).
+
+**Next work, 24 December 2026.** The order is now in the [work graph](docs/WORK-GRAPH.md). It puts the second helium review, the recomputed numbers of STO and the rest of R296 first, in parallel. This replaces the single next action above.
