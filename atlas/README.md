@@ -1404,6 +1404,28 @@ graph TD
     P124_F04 --> P124_F05
     P114_F02 --> P124_F05
     P123_F01 --> P124_F05
+    P125_A01 --> P125_F01
+    P125_A02 --> P125_F01
+    P125_A06 --> P125_F01
+    P116_F01 --> P125_F01
+    P125_A01 --> P125_F02
+    P125_A03 --> P125_F02
+    P125_A06 --> P125_F02
+    P123_F02 --> P125_F02
+    P125_A04 --> P125_F03
+    P125_A06 --> P125_F03
+    P125_A05 --> P125_F04
+    P125_A06 --> P125_F04
+    P115_F03 --> P125_F04
+    P117_F02 --> P125_F04
+    P117_F03 --> P125_F04
+    P125_A01 --> P125_F05
+    P125_A03 --> P125_F05
+    P125_A05 --> P125_F05
+    P125_A06 --> P125_F05
+    P125_F02 --> P125_F05
+    P125_F04 --> P125_F05
+    P123_F03 --> P125_F05
     P126_A01 --> P126_F01
     P126_A02 --> P126_F01
     P112_F03 --> P126_F01
@@ -3090,6 +3112,23 @@ graph TD
 | F03 | Independent systems | CONDITIONAL | g(r)+g(1-r)=1 and g(rs)=g(r)g(s) give g(r)=r | local rules only; normalized p rules factorize for every p; product rule redundant if the same g is normalized on three or more outcomes | R235 |
 | F04 | No signalling | CONDITIONAL | P(b&#124;chi)=&#124;<b&#124;chi>&#124;^2; joint p rule gives P_B(0)=2/3 or 2^p/(2^p+2) | finite dimensions; normalization derived; at most four parts, at most two measured; of A03 only certainty is used | R235 |
 | F05 | Comparison and three-path test | CONDITIONAL | I3=0 for fixed additive path amplitudes and quadratic count | ideal paths; non-classical paths give a correction; why a measurement has one result is unresolved | R235 |
+
+## [P125](../papers/P125/paper.pdf) · revision 1
+
+- **A01** Flat R^D at all scales, D≥1 whole; isotropy; static compact source; the force field itself has zero divergence outside the source.
+- **A02** Newtonian motion of one body with no other force.
+- **A03** Atoms: potential energy is charge times potential; free generator −∇² or √(−∇²+κ²) with positive frequency; static point charge; charges, matter and gravity share the same space.
+- **A04** Waves: u_tt+2γu_t+μu=c²∇²u with constant coefficients.
+- **A05** Either one one-form with an action quadratic in F without derivatives of F, or a metric as the only gravitational field with a local symmetric tensor equation E=κT of at most second derivatives, E identically divergence-free, and Λ=0.
+- **A06** Existence and observation premises, not laws: stable circle, escaping orbit, atom with ground state and ionization, sharp or shape-keeping signals, gravity waves, attraction of static bodies.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Orbits under the flux law | CONDITIONAL | stable circle iff D=2,3; escape iff D≥3; both iff D=3 | integer D; Newtonian; one static source; isotropy and Newtonian motion not shown needed | R236 |
+| F02 | Non-relativistic atom | CONDITIONAL | bounded iff D≤3 or D=4 with Z≤1; ground state and ionization iff D=3 | finite kinetic energy at the charge; standard spectral theorems imported | R236 |
+| F03 | Sharp and shape-keeping waves | CONDITIONAL | sharp iff D odd ≥3; shape kept iff D=1,3; both iff D=3 | constant-coefficient class, μ=γ²; descent rule imported | R236 |
+| F04 | Maxwell and metric gravity | CONDITIONAL | Weyl invariant iff D=3; waves iff D≥3; unique equation iff D≤3 | second-order massless gravity; Lovelock imported; P115/F03 needs D≥3 only | R236 |
+| F05 | Stability and attraction | CONDITIONAL | relativistic atom bounded for some Z>0 and static attraction imply D=3 (known pair, Tegmark gr-qc/9702052) | shared flat space, point charge, Λ=0; one-particle model; couplings non-zero | R236 |
 
 ## [P126](../papers/P126/paper.pdf) · revision 1
 

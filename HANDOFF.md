@@ -1302,10 +1302,10 @@ Unresolved: one model of all premises, independence of the shared symmetries, st
 
 Next action: finish and review FR15 to FR18 (R235–R238).
 
-## 2026-12-24 · Session 28 · R235, R237, R238
+## 2026-12-24 · Session 28 · R235–R238
 
-[Summary](FINDINGS/session-28.md). Plans 3e6f570 and edccd8d. Evidence E-190, E-192, E-193, papers P124, P126, P127. E-191 and P125 are reserved for R236. R239–R243 are frozen.
+[Summary](FINDINGS/session-28.md). Plans 3e6f570 and edccd8d. Evidence E-190–193, papers P124–P127. R239–R243 are frozen.
 
 Unresolved: single outcomes and infinite dimension in FR15, gauge and derivative interactions in FR17, equal weight of states in FR18.
 
-Commands as in session 27. Next action: finish R236, then R239–R243.
+Commands as in session 27. Next action: finish R239–R243.

@@ -613,6 +613,41 @@
    "text": "Each matter species has a standard gradient term",
    "origin": "new",
    "class": "domain"
+  },
+  "RSA": {
+   "text": "For some charge the energy of a relativistic atom is bounded below",
+   "origin": "new",
+   "class": "law"
+  },
+  "PTC": {
+   "text": "The nucleus is a point charge",
+   "origin": "new",
+   "class": "domain"
+  },
+  "KRE": {
+   "text": "The electron has the relativistic kinetic energy",
+   "origin": "imported",
+   "class": "law"
+  },
+  "FFX": {
+   "text": "The electric force is the conserved flux",
+   "origin": "imported",
+   "class": "law"
+  },
+  "SSP": {
+   "text": "Charges, matter and gravity live in the same space",
+   "origin": "imported",
+   "class": "law"
+  },
+  "TEQ": {
+   "text": "The gravity equation equates a divergence-free tensor to the stress of matter",
+   "origin": "imported",
+   "class": "law"
+  },
+  "ZLA": {
+   "text": "The cosmological constant is negligible",
+   "origin": "imported",
+   "class": "domain"
   }
  },
  "laws": {
@@ -883,8 +918,8 @@
      "experiments/R226/F03.md"
     ],
     "DIM": [
-     "UNRESOLVED",
-     "experiments/R226/F03.md"
+     "NEEDED",
+     "experiments/R236/F04.md"
     ],
     "LOC": [
      "UNRESOLVED",
@@ -1443,6 +1478,64 @@
     "ACT": [
      "UNRESOLVED",
      "experiments/R237/F01.md"
+    ]
+   }
+  },
+  "FR16": {
+   "title": "Three space dimensions (law route)",
+   "answer": "No single law used here selects three dimensions. A stable relativistic atom allows at most three, and attraction in Einstein gravity needs at least three. Together they give three. Both halves are known.",
+   "status": "reviewed",
+   "page": "reconstruction/FR16.md",
+   "run": "experiments/R236/RUN-001.md",
+   "review": "experiments/R236/review.md",
+   "verdicts": {
+    "RSA": [
+     "NEEDED",
+     "experiments/R236/F05.md"
+    ],
+    "ATT": [
+     "NEEDED",
+     "experiments/R236/F05.md"
+    ],
+    "PTC": [
+     "NEEDED",
+     "experiments/R236/F05.md"
+    ],
+    "KRE": [
+     "NEEDED",
+     "experiments/R236/F05.md"
+    ],
+    "FFX": [
+     "NEEDED",
+     "experiments/R236/F05.md"
+    ],
+    "SSP": [
+     "NEEDED",
+     "experiments/R236/F05.md"
+    ],
+    "ORD": [
+     "NEEDED",
+     "experiments/R236/F05.md"
+    ],
+    "MTO": [
+     "NEEDED",
+     "experiments/R236/F05.md"
+    ],
+    "TEQ": [
+     "NEEDED",
+     "experiments/R236/F05.md"
+    ],
+    "ZLA": [
+     "UNRESOLVED",
+     "experiments/R236/F05.md"
+    ],
+    "FLT": [
+     "UNRESOLVED",
+     "experiments/R236/F05.md"
+    ],
+    "ISO": [
+     "UNRESOLVED",
+     "experiments/R236/F05.md"
     ]
    }
   }
