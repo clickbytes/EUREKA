@@ -70,6 +70,17 @@ Added on 2026-12-24. Each law has a short known derivation and at least one clea
 | FR45 | Mechanics | Kepler’s laws and closed orbits | Other central forces, relativistic corrections |
 | FR46 | Quantum fluids | Superfluid flow and critical speed | Free condensates, disorder, solids |
 
+## Third wave · Laws that could shorten the list
+
+Added on 2026-12-24 after the [second synthesis](SYNTHESIS-2.md). It found that a law of one material or flow mostly lengthens the list. The first three candidates aim at premises that several cases already use. The fourth tests whether listed premises fit together.
+
+| ID | Field | Law | Premises it could replace | Alternative to test |
+|---|---|---|---|---|
+| FR47 | Quantum fields | Energy steps ħω with one ħ | QNT, SPC, CNT, OSP | Classical field with quantum matter |
+| FR48 | Field theory | Gauge symmetry | IDN, part of GIT | Massive fields, negative-norm states |
+| FR49 | Thermodynamics | Thermal states | CSB, CAN, CWT | Extra conserved quantities, steady states |
+| FR50 | Electrodynamics | Radiation of an accelerated charge | none expected | Bound charges that do not radiate |
+
 ## Constants that a reconstruction cannot fix
 
 A premise set can explain why c, ħ, k_B or G appears and why it is universal. Its number in SI units is a convention or a measurement. Dimensionless numbers such as the fine-structure constant, mass ratios and v/M_Pl are different. A theory could predict them, and none of the present cases does.
