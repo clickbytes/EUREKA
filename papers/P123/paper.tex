@@ -1,0 +1,172 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P123 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the Schr\"odinger equation?}
+\textit{A conditional reconstruction of the free law, and where it stops}
+
+\heading{Abstract}
+We ask whether linearity, conservation of probability and symmetry force $i\hbar\,\partial_t\psi=H\psi$, and which $H$, without assuming that equation, $[x,p]=i\hbar$ or a quantum Hamiltonian. A linear, reversible, continuous group preserving every norm has the form $i\partial_t\psi=G\psi$ with $G$ self-adjoint (Stone). At $K=0$, translations, rotations and boosts that carry $|\psi|^2$ along and compose up to a phase give $G=-\nabla^2/2\mu+E_0$. At $K>0$ with a scalar phase and positive frequency, $G=c\sqrt{-\nabla^2+\kappa^2}$. Interactions are not fixed: a velocity-dependent coupling respects gauge covariance, Galilean covariance, second order and locality. Linearity does not follow from norm conservation and Galilean symmetry. All results are conditional, and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+Schr\"odinger (1926) used the analogy between mechanics and optics; Born (1926) gave $|\psi|^2$ its probability reading; Stone (1930) gave the generator theorem; Wigner (1931) derived linearity from preserved transition probabilities; Bargmann (1954) found the mass phase of the Galilei group. These are recalled from memory; those sources were not opened. Bia{\l}ynicki-Birula and Mycielski (1976) proposed the logarithmic nonlinearity, and Jordan [1] reviews it and its tests. Giulini [2] examines Bargmann's superselection rule. We claim no novelty. The note separates premises and records which were shown to be needed within this list. The search for prior work was short.
+
+\heading{Definitions}
+$\psi(t,x)\in\mathbb C$, $x\in\mathbb R^3$. $G$ is a frequency operator (s$^{-1}$). $\mu$ (s m$^{-2}$) is a phase constant. $K$ (s$^2$m$^{-2}$) is the boost constant of P110; $c=K^{-1/2}$ when $K>0$. $\kappa$ (m$^{-1}$), $E_0$ (s$^{-1}$). $\lambda$ (J s) is the action step of P112. $\beta$ in F05 is a rate (s$^{-1}$); $\beta$ in F04 has units m$^2$s. Boosts are active.
+
+\heading{Assumptions}
+\textbf{A01} (evolution): complex Hilbert states; complex-linear maps $U_t$; $\|U_t\psi\|=\|\psi\|$ for every $\psi$; $U_{t+s}=U_tU_s$ for all real $t,s$; $U_t\psi$ continuous.\\
+\textbf{A02} (free particle): translations $T_a$ and rotations commute with $U_t$; for each velocity $v$ a linear unitary $B_v$ takes solutions to solutions with $|\psi'(t,x)|=|\psi(t,x-vt)|$; \emph{at $t=0$} the $T_a$, rotations and $B_v(0)$ obey the Galilei composition law (without time translations) up to constant phases, and $B_v(0)$ is continuous in $v$.\\
+\textbf{A03} ($K>0$): boosts unitary in an invariant norm; the plane-wave phase is a scalar, so $(\omega,\mathbf k)$ is a covector; $\omega=g(\mathbf k)>0$ for $\mathbf k\ne0$, $g$ differentiable.\\
+\textbf{A04} (fields): smooth bounded $a,a_0$; gauge covariance; a Galilean boost moves $(a_0,a)$ as a one-form.\\
+\textbf{A05} (two systems): a nonlinear term, if any, is evaluated on the joint configuration amplitude.
+
+\newpage\banner{F01 / EVOLUTION}
+\titleline{Where $i\partial_t\psi=G\psi$ comes from}
+Under A01 the $U_t$ form a strongly continuous unitary group. Stone's theorem [3] gives a unique self-adjoint $G$ with $U_t=e^{-itG}$, and on its domain
+\[
+ \boxed{i\,\partial_t\psi=G\psi,\qquad G=G^\dagger .}
+\]
+The sign is a convention ($\psi\to\psi^*$ sends $G\to-G^*$). No $\hbar$ appears. Without the date independence in the group law, a differentiable propagator still gives $i\partial_t\psi=G(t)\psi$.
+
+\heading{Countermodels, each keeping the rest of A01}
+\begin{center}\small
+\begin{tabular}{p{0.26\linewidth}p{0.66\linewidth}}
+dropped & model\\ \hline
+linearity & $U_t\psi=\psi\,e^{i\beta t\ln(|\psi|^2\ell^3)}$, $\ell$ a length: keeps every $|\psi(x)|$, not additive\\
+norm for all states & $G=\mathrm{diag}(0,-i\gamma)$, $\gamma>0$: one state keeps its norm, another decays\\
+negative times & shift $f(x)\to f(x-t)$ on $L^2(0,\infty)$: isometric, $G=-i\,d/dx$ symmetric, deficiency indices $(1,0)$\\
+continuity & $U_t=e^{if(t)}$, $f$ additive and discontinuous (axiom of choice)
+\end{tabular}
+\end{center}
+A conserved density for one solution gives no self-adjointness. On a separable space measurability suffices for continuity (von Neumann; statement only [3]).
+
+\heading{Linearity from transition probabilities}
+Replace norm preservation by the stronger premise that every $|\langle\phi|\psi\rangle|^2/(\|\phi\|^2\|\psi\|^2)$ is preserved, and continuity by continuity of these numbers. The group law and reversibility make each ray map onto. Wigner's theorem [4] gives a unitary or antiunitary $V_t$; $V_t\propto V_{t/2}^2$ is unitary; a continuous projective unitary group of $\mathbb R$ can be rephased into a unitary group (Bargmann; standard, source not opened). Linearity is then redundant as a statement about rays. The nonlinear map above does not preserve transition probabilities (F05).
+
+\newpage\banner{F02 / FREE PARTICLE, K = 0}
+\titleline{The free generator}
+A unitary map keeping $|\psi|$ pointwise up to the shift is a phase: $\psi'(t,x)=e^{i\theta_t(v,x)}\psi(t,x-vt)$.
+
+\textbf{1.} An operator commuting with all translations is a multiplier in $\mathbf k$ (standard), so $U_t=e^{-itg(\mathbf k)}$ with $g$ real and, by rotations, $g=g(|\mathbf k|)$. \textbf{2.} At $t=0$, $T_aB_vT_a^{-1}$ equals $B_v$ up to a phase, so $\theta_0=q(v)\cdot x+$const. Composition of two boosts makes $q$ additive; rotations leave $q=\mu v$. \textbf{3.} ``Solutions to solutions'' reads $B_v(t)U_t=U_tB_v(0)$, so $e^{i\theta_t}=U_te^{i\mu v\cdot X}U_t^{-1}T_{-vt}$. The right side is a momentum shift times a function of $\mathbf k$; the left side depends on $x$. That function is therefore constant:
+\[
+ g(\mathbf k)-g(\mathbf k-\mu v)=(\mathbf k-\mu v)\cdot v+C(v)\quad\text{a.e.}
+\]
+\textbf{4.} $\mu=0$ would make $\mathbf k\cdot v$ constant, so $\mu\ne0$. Then $g-|\mathbf k|^2/2\mu$ has constant differences under every shift, so it is affine; rotations remove the linear part. No differentiability is used.
+\[
+ \boxed{i\partial_t\psi=\Big(-\frac{\nabla^2}{2\mu}+E_0\Big)\psi,\qquad\psi'(t,x)=e^{i\mu(v\cdot x-v^2t/2)}\psi(t,x-vt)}
+\]
+With $n$ components and one common boost phase the same steps give $|\mathbf k|^2/2\mu+M_0$, $M_0$ a constant Hermitian matrix.
+
+\heading{Mass}
+P112 gives $p=\lambda k$. With the Newtonian $p=mv$ this is $\mu=m/\lambda$, and with $\lambda=\hbar$ (imported) the law is Schr\"odinger's. A free particle fixes only $\mu$. Its sign is a convention for one species; $\mu>0$ is not derived. Boost, translation and inverses compose here to $e^{i\mu v\cdot a}$. If the symmetry is the Galilei group, states of different $\mu$ cannot be superposed; if it is the central extension with mass an operator, they can [2].
+
+\heading{Why complex}
+Take $n$ real functions, a first-order norm-preserving translation-invariant law $\partial_tu=Au$, and rotations acting on $x$ only. Then $A(\mathbf k)$ is anti-Hermitian, even, and $A(-\mathbf k)=A(\mathbf k)^*$: real antisymmetric. For $n=1$ nothing moves. For $n=2$, $A=a(|\mathbf k|)J$ with $J^2=-1$, so the law is complex linear for $\psi=u_1+Ju_2$; boosts with $|\psi|$ carried along are pointwise rotations and F02 applies. For $n\ge3$ the question is unresolved. The single real function $\mathrm{Re}\,\psi$ obeys a second-order equation; complex notation is not forced. One real field is static; with exactly two, $J$ follows.
+
+\newpage\banner{F02 / PREMISES}
+\titleline{Which premises the free form needs}
+\begin{center}\small
+\begin{tabular}{p{0.22\linewidth}p{0.71\linewidth}}
+dropped & countermodel keeping the others, or status\\ \hline
+rotations & $g=|\mathbf k|^2/2\mu+\mathbf b\cdot\mathbf k$, $b\ne0$; boost phase $\mu v\cdot x-t(\mu v^2/2+\mu\,b\cdot v)$; operators at $t=0$ unchanged\\
+translations & $G=(-i\nabla-Cx)^2/2\mu$, $C\ne0$; $\theta_t=\mu(v\cdot x-v^2t/2)+C(v\cdot x\,t-v^2t^2/2)$\\
+boosts & $g=|\mathbf k|^4$\\
+density carried & $g=|\mathbf k|^4$ with $B_v=1$: unitary, maps solutions to solutions, obeys the composition law\\
+linearity & logarithmic term (F05)\\
+composition up to a phase & unresolved\\
+$K=0$ & unresolved: the $K>0$ model changes what boost and density mean
+\end{tabular}
+\end{center}
+The translation model equals $e^{i\Lambda}(-\nabla^2/2\mu)e^{-i\Lambda}$, $\Lambda=C|x|^2/2$, and has the same position statistics. So translations fix the written form of $G$; in this model they add no dynamics. Date independence is redundant for the kinetic term: with $G(t)$ the same steps give $G(t)=|\mathbf k|^2/2\mu+E_0(t)$, and $E_0(t)$ is a removable phase.
+
+Its boost phase is linear in $x$ at every $t$, so translations and boosts compose up to a phase without $x$ at every $t$; that phase, $(\mu+Ct)\,v\cdot a$, depends on $t$. The model fails only if the phase must also be independent of $t$.
+
+\newpage\banner{F03 / K > 0}
+\titleline{Positive frequency and a finite speed}
+Translations and rotations give $G=g(|\mathbf k|)$. Keeping the graph $\omega=g(\mathbf k)$ under an infinitesimal boost, $\delta\mathbf k=K\boldsymbol\beta g$, $\delta g=\boldsymbol\beta\cdot\mathbf k$, gives
+\[
+ K\,g\,\nabla g=\mathbf k .
+\]
+$K=0$ has no solution (a scalar phase then means $\omega'=\omega+v\cdot k$ at fixed $k$). $K<0$ gives $g$ not real for all $k$. So within A03 a finite speed is redundant, and
+\[
+ \boxed{i\partial_t\varphi=c\sqrt{-\nabla^2+\kappa^2}\,\varphi,\qquad\kappa\ge0 .}
+\]
+For $\psi=(2\pi)^{-3/2}\int f\,e^{i(k\cdot x-gt)}d^3k$ the boost $\psi'(x')=\psi(x)$ is unitary in $\int2g|f|^2d^3k$, and $\varphi=\mathcal F^{-1}[\sqrt{2g}\,f]$ is the state vector with that norm. With $\kappa=\mu c$, $g=\mu/K+|\mathbf k|^2/2\mu+O(K)$; removing $e^{-i\mu t/K}$, the Lorentz point map leaves exactly the Galilean phase of F02 as $K\to0$.
+
+\heading{What is lost}
+\textbf{Locality.} $\sqrt{k^2+\kappa^2}$ is not a polynomial. More components do not help if all frequencies are positive: for any $n\times n$ symbol with eigenvalues $c\sqrt{k^2+\kappa_a^2}$ the trace grows as $nc|s|$ at both ends of a line, so it is no polynomial. A Dirac symbol $c(\alpha\cdot k+\beta_D\kappa)$ is local with a positive density $\psi^\dagger\psi$ and has both signs of frequency.\\
+\textbf{Density.} The Klein--Gordon equation is local and second order. Its conserved density is not positive even for positive frequencies: in units $c=\kappa=1$,
+\[
+ \psi=e^{-it}+\tfrac12e^{i(\sqrt8x-3t)},\qquad\rho=i(\psi^*\dot\psi-{\rm c.c.})=-\tfrac12\ \text{at }t=0,\ x=\pi/\sqrt8 .
+\]
+$|\varphi|^2$ is positive and conserved but $\varphi'(x')\ne\varphi(x)$ (Newton--Wigner; source not opened). That no other bilinear current is positive and covariant is not proved.
+
+\heading{Premises}
+Boosts with a scalar phase are needed (without them any $g(|k|)$). Positive frequency is needed ($-g$, or both signs). The finite speed is redundant given those two. Translations and differentiability of $g$: unresolved.
+
+\newpage\banner{F04 / INTERACTIONS}
+\titleline{Symmetry does not fix the coupling}
+Let $B=\nabla\times a$, $E=-\nabla a_0-\partial_ta$, $V=(-i\nabla-a)/\mu$ with $\mu>0$, and
+\[
+ F=E+\tfrac12(V\times B-B\times V).
+\]
+$F$ is gauge covariant. Under an active boost $V\to V+v$, $B\to B$, $E\to E-v\times B$, so $F$ is unchanged. Hence for every $\beta>0$ (m$^2$s)
+\[
+ \boxed{G=\frac{(-i\nabla-a)^2}{2\mu}+a_0+\beta\sum_jF_j^\dagger F_j}
+\]
+is symmetric, second order, local, rotation, gauge and Galilean covariant, and free when the fields vanish. For smooth fields bounded with all derivatives, $G-a_0$ is nonnegative and uniformly elliptic, hence essentially self-adjoint at each time (standard, source not opened). Propagator existence for time-dependent fields is not proved. $\beta<0$ is not claimed: the leading symbol degenerates at $\beta B^2=-\mu/2$. A bounded function $\beta/(1+\ell^2\sum F_j^\dagger F_j)$, $\ell$ of units m\,s, gives a nonlocal coupling with the same covariance.
+
+So gauge covariance, Galilean covariance, second order and locality do \textbf{not} give $(-i\nabla-a)^2/2\mu+a_0$.
+
+\heading{A remark that does not count}
+The relation $[X_i,(i[G,X])_j]=i\delta_{ij}/\mu$ is $[x,mv]=i\lambda$, the commutator this study forbids as an input. On one component it is equivalent to the minimal form: that form implies it; conversely $\mu\,i[G,X]+i\nabla$ and then $G-(-i\nabla-a)^2/2\mu$ commute with every position, so both are multiplications. It restates the conclusion. The minimal form is \emph{unresolved} from admissible premises.
+
+\heading{What stays free}
+The fields and their equations, every invariant built from $E$, $B$ and $V$, any Galilean scalar potential, and spin terms: $(-i\nabla-a)^2$ and $(\sigma\cdot(-i\nabla-a))^2$ differ by $\sigma\cdot B$.
+
+\newpage\banner{F05 / LINEARITY}
+\titleline{A nonlinear alternative and its price}
+\[
+ i\partial_t\psi=\sum_j\Big(-\frac{\nabla_j^2}{2\mu_j}\Big)\psi+W\psi-\beta\ln(|\psi|^2\ell^{3N})\,\psi
+\]
+keeps every norm and the group law; for $W=0$, or an invariant $W$, it keeps the Galilean symmetries with the F02 phase. Independent systems stay independent. Rescaling $\psi$ changes only a phase. For smooth solutions $\frac{d}{dt}\|\psi_2-\psi_1\|^2\le4|\beta|\,\|\psi_2-\psi_1\|^2$, from $|\mathrm{Im}[(z_2\ln|z_2|^2-z_1\ln|z_1|^2)(z_2-z_1)^*]|\le2|z_2-z_1|^2$. For $\beta\mu>0$, $W=0$, a Gaussian of variance parameter $\sigma^2=1/(2\mu\beta)$ does not spread. Global existence is a standard result, source not opened.
+
+\heading{Price}
+Superposition fails. On two sites, $i\partial_t\Psi(a,b)=-\beta\ln|\Psi(a,b)|^2\Psi(a,b)$, start from $(|00\rangle+|11\rangle)/\sqrt2$. If A does nothing, B has $\langle\sigma_y\rangle=0$. If A applies a local unitary so that $\Psi(a,b)=e_a(b)/\sqrt2$, $e_0=(3,4)/5$, $e_1=(-4,3)/5$,
+\[
+ \boxed{\langle\sigma_y\rangle_B=\tfrac{24}{25}\sin\big(\beta t\ln\tfrac{16}{9}\big).}
+\]
+No collapse is used; the Born rule reads the statistic. The premise at work is A05. A term built on B's reduced density matrix would not signal this way. Mielnik [5] reports Gisin's argument as one about measurements of EPR type (Gisin's papers not opened).
+
+\heading{Experiment}
+In a two-beam interferometer, with transmission $\tau$ in one beam and a field-free flight time $T$, the term adds the phase $\beta T\ln(1/\tau)$, up to sign. We quote no bound from that set-up. Published neutron bounds on $b=\lambda\beta$, as quoted in [1] (originals not opened, no confidence level given):
+
+\begin{center}\small
+\begin{tabular}{lll}
+set-up & bound & original\\ \hline
+two-slit (as called in [1]) & $b<3.4\times10^{-13}$ eV & Shull et al. 1980\\
+Fresnel diffraction & $b<3.3\times10^{-15}$ eV & G\"ahler, Klein, Zeilinger 1981
+\end{tabular}
+\end{center}
+They bound this one nonlinearity, not linearity in general.
+
+\newpage\banner{CHECKS AND OPEN QUESTIONS}
+\heading{Verification}
+Exact symbolic and rational checks; no simulation and no new measurement. They cover chosen states and identities. They do not cover the multiplier theorem, the almost-everywhere step of F02, the functional analysis of F01 or self-adjointness in F04.\\
+Replay: \texttt{python experiments/R234/check.py}.
+
+\heading{Corrections and failed attempts}
+An internal review by a separate worker, not peer review, found errors in the first version. The minimal coupling had been reported as derived from the forbidden commutator. The rotation countermodel broke the composition law. The complex-number argument was circular and proved only two components. A finite speed had been marked needed with a model that broke the scalar phase. The signalling witness assumed collapse, which is not needed. An earlier attempt also claimed that gauge covariance, boosts and second order fix the mass term; the $F$ coupling refutes it. All are recorded in the R234 run.
+
+\heading{Open}
+Whether composition up to a phase is needed; an admissible premise that selects minimal coupling; three or more real components; why states add and why all norms are conserved; a positive local covariant density at $K>0$.
+
+\heading{References}
+\small
+{\sloppy [1] T. F. Jordan, arXiv:quant-ph/0702171 (text read in part). [2] D. Giulini, Ann. Phys. 249, 222 (1996), arXiv:quant-ph/9508002 (abstract, introduction). [3] Stone's theorem, en.wikipedia.org (page summary). [4] Wigner's theorem, en.wikipedia.org (page summary). [5] B. Mielnik, arXiv:quant-ph/0012041 (abstract, introduction).\par}
+
+Also used: EUREKA P110 (boost constant), P112 ($p=\lambda k$, scalar phase), P114 (outcome premises). Pinned upstream modules were not used.
+\finalpage
+\end{document}

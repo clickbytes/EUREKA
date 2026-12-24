@@ -1,288 +1,513 @@
 {
- "summary": "Eleven laws are taken apart into premises. Each premise is then removed to see whether the law survives. The results reconstruct known physics and are conditional on the listed premises.",
+ "summary": "Known laws, and the premises that they share, are taken apart into premises. Each premise is then removed to see whether the law survives. The results reconstruct known physics and are conditional on the listed premises.",
  "premises": {
   "REL": {
-   "text": "All inertial frames are equivalent and their changes form one group",
-   "origin": "imported"
+   "text": "All inertial frames are equivalent for all processes, and their changes form one group",
+   "origin": "imported",
+   "class": "symmetry"
   },
   "ISO": {
-   "text": "No preferred direction (reflection symmetry)",
-   "origin": "imported"
+   "text": "No preferred direction (rotations; reflection in one space dimension)",
+   "origin": "imported",
+   "class": "symmetry"
   },
   "HOM": {
    "text": "Space and time are homogeneous, up to a choice of coordinates",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "symmetry"
   },
   "UNQ": {
    "text": "Exactly one change of frame per velocity, with fixed units",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "definition"
   },
   "GLO": {
    "text": "Velocity changes can be composed without limit",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "symmetry"
   },
   "FIN": {
    "text": "A finite invariant speed exists (K > 0)",
-   "origin": "new"
+   "origin": "new",
+   "class": "symmetry"
   },
   "BOO": {
    "text": "Boosts with one constant K in all directions",
    "origin": "imported",
-   "from": "FR02"
+   "from": "FR02",
+   "class": "symmetry"
   },
   "ONE": {
    "text": "All processes share the same K and the same local symmetry",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "symmetry"
   },
   "ACT": {
    "text": "The laws follow from an action, with energy and momentum as its conserved charges",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "FST": {
    "text": "The free action has first derivatives only",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "CLS": {
    "text": "The system is complete, with every participant listed",
-   "origin": "new"
+   "origin": "new",
+   "class": "domain"
   },
   "CON": {
    "text": "Energy and momentum are conserved in every frame",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "STR": {
    "text": "The free action is strictly invariant, which removes a conserved offset B",
-   "origin": "new"
+   "origin": "new",
+   "class": "definition"
   },
   "PER": {
    "text": "The clock has a periodic solution at rest",
-   "origin": "new"
+   "origin": "new",
+   "class": "domain"
   },
   "PRE": {
    "text": "The moving clock is prepared in the boosted solution",
-   "origin": "new"
+   "origin": "new",
+   "class": "domain"
   },
   "CEN": {
    "text": "An accelerating force acts on the centre only",
-   "origin": "new"
+   "origin": "new",
+   "class": "domain"
   },
   "PHA": {
    "text": "The phase of a wave is a scalar",
-   "origin": "new"
+   "origin": "new",
+   "class": "definition"
   },
   "LIN": {
    "text": "The wave equation is linear",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "domain"
   },
   "QNT": {
    "text": "Action is transferred in fixed steps",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "CNT": {
    "text": "The number of steps in an event equals the exponent in the coupling",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "SPC": {
    "text": "The step depends on the species only",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "LNK": {
    "text": "Species are linked by enough non-collinear events",
-   "origin": "new"
+   "origin": "new",
+   "class": "domain"
   },
   "MET": {
    "text": "All matter follows one metric",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "RAT": {
    "text": "Ratios of rest energies are constant",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "NOF": {
    "text": "No other force acts, including one-form couplings",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "LOR": {
    "text": "The speed of light is constant",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "symmetry"
   },
   "CLK": {
    "text": "Moving clocks obey a clock postulate",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "ORI": {
    "text": "All masses have a common origin",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "WAV": {
    "text": "Momentum follows the wave vector, p = λk",
    "origin": "imported",
-   "from": "FR04"
+   "from": "FR04",
+   "class": "law"
   },
   "SHW": {
    "text": "One wave describes both the position and the momentum statistics",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "BOR": {
-   "text": "Outcomes of position and momentum follow |ψ|² and |ψ̂|²",
-   "origin": "new"
+   "text": "Position outcomes follow |ψ|² of a wave ψ, and momentum outcomes follow |χ̂|², the transform of a wave χ",
+   "origin": "new",
+   "class": "law"
   },
   "LNE": {
    "text": "Position lies on the whole line",
-   "origin": "new"
+   "origin": "new",
+   "class": "domain"
   },
   "DIM": {
    "text": "Space has three dimensions at all scales",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "LOC": {
    "text": "The field equations are local",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "VEC": {
    "text": "Light is one vector field with transverse waves and no other field present",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "SCL": {
    "text": "The theory of light contains no fixed scale",
-   "origin": "new"
+   "origin": "new",
+   "class": "symmetry"
   },
   "ANA": {
    "text": "The Lagrangian is analytic at zero field",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "BND": {
    "text": "The energy is bounded below",
-   "origin": "new"
+   "origin": "new",
+   "class": "law"
   },
   "GAU": {
    "text": "Gauge symmetry of light",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "symmetry"
   },
   "FLT": {
    "text": "Space is flat",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "domain"
   },
   "FLX": {
    "text": "A flux is conserved in empty space",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "ALG": {
    "text": "That flux is a universal algebraic function of the force field",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "SRC": {
    "text": "The flux of a body is proportional to its additive mass",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "PFF": {
    "text": "Bodies of every kind fall equally in the field of every other body",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "ATT": {
    "text": "Gravity attracts",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "MTO": {
    "text": "The metric is the only gravitational field",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "NBG": {
    "text": "No fixed background structure exists",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "symmetry"
   },
   "ORD": {
    "text": "The gravitational equation has at most second derivatives",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "DIV": {
    "text": "The left side of the gravitational equation has zero divergence identically",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "SRE": {
    "text": "The metric responds to the stress tensor alone, E = κT, with a curvature term present",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "TOR": {
    "text": "The connection has no torsion",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "OMG": {
    "text": "Entropy depends only on the number of states",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "definition"
   },
   "MUL": {
    "text": "Numbers of states of independent systems multiply",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "definition"
   },
   "ADD": {
    "text": "Entropies of independent systems add",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "definition"
   },
   "MON": {
    "text": "Entropy does not fall when the number of states grows",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "definition"
   },
   "CGR": {
    "text": "A division of states into coarse cells is chosen",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "definition"
   },
   "MES": {
    "text": "The motion preserves the count of states",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "CEL": {
    "text": "The state is uniform inside each cell at one end of the history",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "domain"
   },
   "SPR": {
    "text": "The evolved state is not uniform inside the cells",
-   "origin": "new"
+   "origin": "new",
+   "class": "domain"
   },
   "KER": {
    "text": "Coarse states evolve forward with fixed transition probabilities",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "domain"
   },
   "TRS": {
    "text": "The law is symmetric under time reversal",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "symmetry"
   },
   "LGT": {
    "text": "Light is massless and moves on the shared cone",
    "origin": "imported",
-   "from": "FR06"
+   "from": "FR06",
+   "class": "law"
   },
   "ALP": {
    "text": "Dimensionless couplings do not vary",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "law"
   },
   "REG": {
    "text": "Quantum cut-off scales follow the same factor as the masses",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "definition"
   },
   "COS": {
    "text": "The universe is homogeneous and isotropic on large scales",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "domain"
   },
   "RAY": {
    "text": "Light follows rays while the universe expands slowly",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "domain"
   },
   "PHN": {
    "text": "The number of photons is conserved",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "domain"
   },
   "CUR": {
    "text": "Coupling of the Higgs field to curvature is negligible",
-   "origin": "new"
+   "origin": "new",
+   "class": "domain"
   },
   "COM": {
    "text": "Source and observer move with the expansion",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "domain"
   },
   "EVO": {
    "text": "The sources do not evolve",
-   "origin": "imported"
+   "origin": "imported",
+   "class": "domain"
+  },
+  "WHL": {
+   "text": "One action covers the whole process, interactions included",
+   "origin": "new",
+   "class": "law"
+  },
+  "SEP": {
+   "text": "Bodies are free and unmixed before and after the event",
+   "origin": "new",
+   "class": "domain"
+  },
+  "GIV": {
+   "text": "The given variables are kept: none added, no velocity-dependent change",
+   "origin": "new",
+   "class": "definition"
+  },
+  "AMU": {
+   "text": "The multiplier of the equations is algebraic and invertible",
+   "origin": "new",
+   "class": "definition"
+  },
+  "CTX": {
+   "text": "The frame change is continuous in the event",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "CTV": {
+   "text": "The frame change is continuous in the velocity",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "PHM": {
+   "text": "Phases match at an event",
+   "origin": "imported",
+   "class": "law"
+  },
+  "DGE2": {
+   "text": "Space has at least two dimensions; in one dimension, parity holds and p is parallel to k",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NSG": {
+   "text": "The body has negligible self-gravity",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "STA": {
+   "text": "The sources are static or slow",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "MIN": {
+   "text": "Matter couples minimally to the metric",
+   "origin": "imported",
+   "class": "law"
+  },
+  "PLG": {
+   "text": "The Planck mass grows by the same factor as the other masses",
+   "origin": "imported",
+   "class": "definition"
+  },
+  "LAG": {
+   "text": "Lambda grows by the square of the factor",
+   "origin": "imported",
+   "class": "definition"
+  },
+  "GRG": {
+   "text": "The gravity action keeps its gradient term",
+   "origin": "imported",
+   "class": "definition"
+  },
+  "HGG": {
+   "text": "The Higgs field keeps its gradient term",
+   "origin": "imported",
+   "class": "definition"
+  },
+  "REV": {
+   "text": "A map reverses the motion",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "ALLS": {
+   "text": "All states are admitted as initial states",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "EVN": {
+   "text": "The state function is even under the reversal",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "FMS": {
+   "text": "The total measure is finite",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "MSB": {
+   "text": "The state function is measurable",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "GRP": {
+   "text": "Evolution does not depend on the date",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "TRA": {
+   "text": "Free wave evolution commutes with translations",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "ROT": {
+   "text": "Free wave evolution commutes with rotations",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "NRM": {
+   "text": "The norm is preserved for every state",
+   "origin": "new",
+   "class": "law"
+  },
+  "TRV": {
+   "text": "Evolution is defined for negative times",
+   "origin": "new",
+   "class": "law"
+  },
+  "CTY": {
+   "text": "Evolution is continuous in time",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "DEN": {
+   "text": "Boosts carry the density |ψ|² along",
+   "origin": "new",
+   "class": "law"
+  },
+  "PRJ": {
+   "text": "Translations, rotations and boosts compose up to a constant phase",
+   "origin": "new",
+   "class": "symmetry"
+  },
+  "GAL": {
+   "text": "No finite invariant speed for the free particle (K = 0)",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "ONC": {
+   "text": "The wave has one component",
+   "origin": "new",
+   "class": "domain"
+  },
+  "GBO": {
+   "text": "Free wave evolution is covariant under Galilean boosts",
+   "origin": "imported",
+   "class": "symmetry"
   }
  },
  "laws": {
@@ -349,8 +574,8 @@
      "experiments/R221/F02.md"
     ],
     "GLO": [
-     "NEEDED",
-     "experiments/R221/F02.md"
+     "REDUNDANT",
+     "experiments/R231/F01.md"
     ],
     "FIN": [
      "NEEDED",
@@ -358,6 +583,14 @@
     ],
     "LOR": [
      "REDUNDANT",
+     "experiments/R221/F01.md"
+    ],
+    "CTX": [
+     "UNRESOLVED",
+     "experiments/R221/F01.md"
+    ],
+    "CTV": [
+     "UNRESOLVED",
      "experiments/R221/F01.md"
     ]
    }
@@ -379,8 +612,8 @@
      "experiments/R222/F01.md"
     ],
     "ONE": [
-     "NEEDED",
-     "experiments/R222/F03.md"
+     "REDUNDANT",
+     "experiments/R231/F01.md"
     ],
     "PER": [
      "NEEDED",
@@ -447,6 +680,22 @@
     "REL": [
      "REDUNDANT",
      "experiments/R223/F04.md"
+    ],
+    "FIN": [
+     "NEEDED",
+     "experiments/R223/F01.md"
+    ],
+    "BOO": [
+     "NEEDED",
+     "experiments/R223/F01.md"
+    ],
+    "PHM": [
+     "NEEDED",
+     "experiments/R223/F03.md"
+    ],
+    "DGE2": [
+     "NEEDED",
+     "experiments/R223/F01.md"
     ]
    }
   },
@@ -501,8 +750,8 @@
      "experiments/R226/F03.md"
     ],
     "ONE": [
-     "NEEDED",
-     "experiments/R226/F04.md"
+     "REDUNDANT",
+     "experiments/R231/F01.md"
     ],
     "HOM": [
      "NEEDED",
@@ -581,6 +830,14 @@
     "ORI": [
      "REDUNDANT",
      "experiments/R224/F02.md"
+    ],
+    "FIN": [
+     "UNRESOLVED",
+     "experiments/R224/F05.md"
+    ],
+    "NSG": [
+     "UNRESOLVED",
+     "experiments/R224/F04.md"
     ]
    }
   },
@@ -627,6 +884,10 @@
     "ATT": [
      "NEEDED",
      "experiments/R227/F04.md"
+    ],
+    "STA": [
+     "UNRESOLVED",
+     "experiments/R227/F02.md"
     ]
    }
   },
@@ -681,6 +942,10 @@
     "CON": [
      "REDUNDANT",
      "experiments/R228/F02.md"
+    ],
+    "MIN": [
+     "UNRESOLVED",
+     "experiments/R228/F05.md"
     ]
    }
   },
@@ -729,6 +994,22 @@
      "experiments/R229/F05.md"
     ],
     "EVO": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "PLG": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "LAG": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "GRG": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "HGG": [
      "NEEDED",
      "experiments/R229/F05.md"
     ]
@@ -781,6 +1062,152 @@
     "TRS": [
      "REDUNDANT",
      "experiments/R230/F03.md"
+    ],
+    "REV": [
+     "NEEDED",
+     "experiments/R230/F02.md"
+    ],
+    "ALLS": [
+     "NEEDED",
+     "experiments/R230/F02.md"
+    ],
+    "EVN": [
+     "NEEDED",
+     "experiments/R230/F02.md"
+    ],
+    "FMS": [
+     "NEEDED",
+     "experiments/R230/F02.md"
+    ],
+    "MSB": [
+     "NEEDED",
+     "experiments/R230/F02.md"
+    ]
+   }
+  },
+  "FR12": {
+   "title": "Symmetry and conservation",
+   "answer": "Symmetry alone does not force energy and momentum balance. It follows if one action covers the whole process and the bodies are free before and after.",
+   "status": "reviewed",
+   "page": "reconstruction/FR12.md",
+   "run": "experiments/R232/RUN-001.md",
+   "review": "experiments/R232/review.md",
+   "verdicts": {
+    "WHL": [
+     "NEEDED",
+     "experiments/R232/F03.md"
+    ],
+    "HOM": [
+     "NEEDED",
+     "experiments/R232/F05.md"
+    ],
+    "SEP": [
+     "NEEDED",
+     "experiments/R232/F05.md"
+    ],
+    "CLS": [
+     "NEEDED",
+     "experiments/R232/F05.md"
+    ],
+    "STR": [
+     "UNRESOLVED",
+     "experiments/R232/F05.md"
+    ],
+    "LOC": [
+     "UNRESOLVED",
+     "experiments/R232/F02.md"
+    ],
+    "BOO": [
+     "REDUNDANT",
+     "experiments/R232/F02.md"
+    ],
+    "ISO": [
+     "REDUNDANT",
+     "experiments/R232/F02.md"
+    ],
+    "FST": [
+     "REDUNDANT",
+     "experiments/R232/F02.md"
+    ]
+   }
+  },
+  "FR13": {
+   "title": "When laws have an action",
+   "answer": "Not every law of motion has an action in its own variables. Added variables or a wider multiplier can restore one, so the premise needs both fixed.",
+   "status": "reviewed",
+   "page": "reconstruction/FR13.md",
+   "run": "experiments/R233/RUN-001.md",
+   "review": "experiments/R233/review.md",
+   "verdicts": {
+    "GIV": [
+     "NEEDED",
+     "experiments/R233/F02.md"
+    ],
+    "AMU": [
+     "NEEDED",
+     "experiments/R233/F02.md"
+    ],
+    "FST": [
+     "REDUNDANT",
+     "experiments/R233/F02.md"
+    ]
+   }
+  },
+  "FR14": {
+   "title": "Schrödinger equation",
+   "answer": "Linear, reversible, norm-keeping evolution and Galilean symmetry give the free equation. They do not give ħ, linearity or the usual coupling to fields.",
+   "status": "reviewed",
+   "page": "reconstruction/FR14.md",
+   "run": "experiments/R234/RUN-001.md",
+   "review": "experiments/R234/review.md",
+   "verdicts": {
+    "LIN": [
+     "NEEDED",
+     "experiments/R234/F05.md"
+    ],
+    "NRM": [
+     "NEEDED",
+     "experiments/R234/F01.md"
+    ],
+    "TRV": [
+     "NEEDED",
+     "experiments/R234/F01.md"
+    ],
+    "CTY": [
+     "NEEDED",
+     "experiments/R234/F01.md"
+    ],
+    "GRP": [
+     "NEEDED",
+     "experiments/R234/F01.md"
+    ],
+    "TRA": [
+     "NEEDED",
+     "experiments/R234/F02.md"
+    ],
+    "ROT": [
+     "NEEDED",
+     "experiments/R234/F02.md"
+    ],
+    "GBO": [
+     "NEEDED",
+     "experiments/R234/F02.md"
+    ],
+    "DEN": [
+     "NEEDED",
+     "experiments/R234/F02.md"
+    ],
+    "PRJ": [
+     "UNRESOLVED",
+     "experiments/R234/F02.md"
+    ],
+    "GAL": [
+     "UNRESOLVED",
+     "experiments/R234/F02.md"
+    ],
+    "ONC": [
+     "REDUNDANT",
+     "experiments/R234/F02.md"
     ]
    }
   }

@@ -16,9 +16,9 @@ SHELVES = {
     "Thermometry": [99, 100, 119],
     "Clock models and inference": [67, 83, 92, 93, 96, 101, 102, 103, 104, 105, 111],
     "Gravity and compact stars": [23, 24, 25, 26, 27, 28, 29, 31, 32, 68, 116, 117, 118],
-    "Fields and sources": [35, 36, 37, 38, 39, 40, 41, 42, 88, 95, 106, 107, 108, 112, 113, 114, 115],
+    "Fields and sources": [35, 36, 37, 38, 39, 40, 41, 42, 88, 95, 106, 107, 108, 112, 113, 114, 115, 121, 123],
     "Matter and equations of state": [46, 47, 48],
-    "Inverse problems and methods": [16, 30, 69, 89, 91],
+    "Inverse problems and methods": [16, 30, 69, 89, 91, 120, 122],
 }
 
 

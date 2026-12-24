@@ -2,6 +2,8 @@
 
 [**Fundamental reconstruction**](reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](reconstruction/CANDIDATES.md)
 
+[Session 27 · How many premises, and what the shared ones rest on](FINDINGS/session-27.md) · [Synthesis](reconstruction/SYNTHESIS.md) · [P120](papers/P120/paper.pdf)–[P123](papers/P123/paper.pdf)
+
 [Session 26 · Six more laws taken apart](FINDINGS/session-26.md) · [P114](papers/P114/paper.pdf)–[P119](papers/P119/paper.pdf)
 
 [Session 25 · Five laws taken apart](FINDINGS/session-25.md) · [P109](papers/P109/paper.pdf)–[P113](papers/P113/paper.pdf)

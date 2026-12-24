@@ -1,0 +1,14 @@
+$ .venv/bin/python experiments/R231/check.py
+{'signed': 26, 'route B': 23, 'one class rule': 25, 'CON traded': 25, 'low': 23, 'high': 35}
+PASS F01
+PASS F02
+PASS F03
+PASS F04
+PASS F05
+PASS R231 independent review
+PASS R231
+exit 0
+Python 3.12.16 SymPy 1.14.0
+$ .venv/bin/python tools/premises.py
+PASS premise ledger
+exit 0

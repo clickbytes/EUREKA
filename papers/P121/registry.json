@@ -1,0 +1,61 @@
+{
+  "paper": "P121",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Laws of motion invariant under time and space translations, rotations, reflections and Galilean or Lorentz boosts.",
+    "A02": "Contact locality: bodies move freely except at an event, and outgoing velocities depend only on incoming velocities and species.",
+    "A03": "Local action of finite order with Hamilton's principle.",
+    "A04": "One action for the whole process, events included; its free coefficients define inertia; boost quasi-invariant with the same free terms in every frame.",
+    "A05": "The interaction or event term is invariant under time or space translations.",
+    "A06": "Incoming and outgoing bodies are free, the interaction adds nothing to the charges beyond a constant, and every participant is listed.",
+    "A07": "First-order action of class C³ with an invertible velocity Hessian."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Symmetric laws without an action",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A01", "A02"],
+      "expression": "contact laws: Σ f(v) balanced for all events implies f constant",
+      "domain": "Galilean and Lorentz; C² additive functions of free velocities; non-additive invariants not excluded",
+      "check": "R232"
+    },
+    {
+      "id": "F02",
+      "model": "Translation charges of a local action",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "P109/F01"],
+      "expression": "P=ΣΠ0·n−Λn, H=ΣΠj·q(j+1)−L+Λ0 are constant; one body, K>0, D≥2: time translation and boosts give L=L0(v)+dχ/dt",
+      "domain": "classical point bodies; quasi-symmetries identically in paths; the one-body statement needs C³ and no explicit time",
+      "check": "R232"
+    },
+    {
+      "id": "F03",
+      "model": "Exception for an identical pair",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "F2=−F1 for an isolated identical pair",
+      "domain": "Galilean, instantaneous forces, exchange and inversion symmetry; momentum only",
+      "check": "R232"
+    },
+    {
+      "id": "F04",
+      "model": "Converse with a regular action",
+      "status": "CONDITIONAL",
+      "parents": ["A07"],
+      "expression": "ξ=W⁻¹∂Q/∂v is a quasi-symmetry with charge Q",
+      "domain": "regular first-order actions; ξ may depend on velocity",
+      "check": "R232"
+    },
+    {
+      "id": "F05",
+      "model": "Balance at a reaction",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "A05", "A06", "F02", "P109/F02", "P112/F03", "P113/F04", "P116/F02"],
+      "expression": "Δp=∇Φ, ΔE=−∂TΦ; with ∂TΦ=0, boosts and K>0: ΔE=0, Δp=0, ΔΣB=0",
+      "domain": "contact events or charges of a whole-process action; free in and out states; complete system; no reduction of premise count claimed",
+      "check": "R232"
+    }
+  ]
+}

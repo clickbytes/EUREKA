@@ -1,0 +1,181 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P120 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{How many premises do eleven reconstructed laws need together?}
+\textit{A count, what moves it, and what it does not mean}
+
+\heading{Abstract}
+Eleven earlier cases split known laws into premises. We ask how many of them are laws. A smallest number is not defined without a fixed list: the same theory can be presented by one premise or by arbitrarily many independent ones. In our list, 26 entries are laws or symmetries, 23 to 35 depending on convention. They are not shown to be independent or minimal, and we know no single model of all of them. The list entries alone do not give all eleven results. The results are conditional and the ingredients are known physics.
+
+\heading{Research question and scope}
+What is the smallest number of independent premises from which the eleven results follow, and in what sense is that number well defined? The input is one premise list (the \textit{ledger}) of 70 entries for the eleven cases FR01--FR11, frozen as \texttt{experiments/R231/ledger-snapshot.json}, an exact copy of \texttt{reconstruction/premises.json} at commit \texttt{0d718c1} [1]. \textbf{All counts here refer to that snapshot.} Later cases are not counted. The cases concern mass and energy, Lorentz transformations, moving clocks, energy and phase, uncertainty, light, equal fall, the inverse square, Einstein's equations, redshift and entropy [2].
+
+\heading{Established knowledge}
+That a finite list of premises is equivalent to one conjunction is elementary logic. The physics used here (Ignatowsky's route to Lorentz transformations, Noether's theorem, Lovelock's theorem, Liouville's theorem, Newton's limit of general relativity) is textbook material, recalled from memory unless a case paper says otherwise. We claim no novelty and no empirical confirmation. No search for a prior count of this kind was made.
+
+\heading{Definitions}
+A theory $T$ is a set of worlds. A list $\{P_1,\dots,P_n\}$ \textit{presents} $T$ if its common models are exactly $T$; it is \textit{independent} if each member can fail while the others hold. An entry is \textit{used} if some case marks it needed or unresolved. $K$ is the boost constant (s$^2$/m$^2$), $1/\sqrt K$ the invariant speed; $\kappa=8\pi G/c^4$; $\Lambda$ (m$^{-2}$) is the cosmological term. Entry keys such as REL or CON are the ledger's short names; Sec.~F01 lists them.
+
+\heading{Classes}
+Hold the laws of the world fixed and ask what can make a statement true or false. A \textit{definition}: the choice of description alone. A \textit{domain} clause: the choice of system, state, regime or approximation. A \textit{symmetry}: neither; it says the laws are unchanged under a group, or names a property of that group. A \textit{law}: the rest. These assignments are judgements. No script checks them.
+
+\newpage\banner{F01 / SUBSTITUTION}
+\titleline{From 70 entries to 52}
+65 entries are used; five (LOR, CLK, ORI, GAU, TRS) are only redundant. Three are already results of another case (BOO, WAV, LGT), which gives 62. We remove an entry only if it follows from entries that stay and from mathematics. A domain clause that a derivation needs and the list lacks is added and counted. Putting two entries under one name removes nothing.
+
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.34\linewidth}p{0.36\linewidth}}
+removed & from & price\\ \hline
+BOO & REL, ISO, HOM, UNQ, FIN & continuity (unresolved, unlisted)\\
+WAV, LGT & FR04 and FR06 premises & conditions of those cases\\
+GLO & REL, FIN & none\\
+ONE & REL, ISO, HOM, UNQ, FIN & REL must cover all processes\\
+MES & ACT, CLS & Liouville; regular action\\
+DIV & ACT, NBG & gravity has that action\\
+SRE, TOR & ACT, MTO, MET & matter sees only the metric\\
+PFF & MET, RAT, NOF & weak self-gravity\\
+FLX, ALG, SRC & FR09 entries, LOC, WSF & WSF added\\
+MUL & counting & product state space
+\end{tabular}
+\end{center}
+\textbf{GLO.} With $K=1/c^2>0$, closure for small velocities gives one $K$, and
+\[
+ c^2-w^2=\frac{c^2(c^2-u^2)(c^2-v^2)}{(c^2+uv)^2}>0,\qquad w=\frac{u+v}{1+uv/c^2}.
+\]
+The case countermodel to GLO is a rotation group, which has $K<0$ and breaks FIN.\\
+\textbf{ONE.} If one coordinate change maps all laws to themselves, FR02 gives one $K$ for all [3]. A boost with $K$ changes $-t^2+K'x^2$ by a cross term $v(K-K')/(1-Kv^2)$. The present ledger text of REL does not say ``all processes''; it should.\\
+\textbf{FLX, ALG, SRC.} With $G+\Lambda g=\kappa T$, $g_{00}=-(1+2\Phi/c^2)$, linear order and $\Lambda=0$,
+\[
+ \nabla^2\Phi=4\pi G\,(T_{00}+T_{ii})/c^2 .
+\]
+$-\nabla\Phi$ is a conserved linear flux outside matter. For an isolated stationary body $\int T_{ij}=0$ (von Laue), so the flux measures its total energy. WSF says the field is weak and static and $\Lambda$ negligible.
+
+\heading{What is not removed}
+\textbf{MET} (one metric). For point bodies with a shared local symmetry, species metrics share their cone, so $g_X=\Omega_X^2h$; constant ratios of local rest energies then give $S_X=-a_X\int d\tau_g$ with one $g$. FR09 uses MET for all matter. That is not derived, so MET stays.\\
+\textbf{CON} (conservation) follows from one action covering whole events, its boosts and translations, and free, separate, complete in and out states [4]. These are stronger premises; no reduction is shown. A second case reaches the same conclusion for replacing the action [5].\\
+\textbf{SHW} (one wave for both statistics). The outcome-rule entry writes both rules with one $\psi$, but folding two entries is rewording.\\
+\textbf{Attraction.} The sign of $\kappa$ is free in Lovelock's theorem. \textbf{$\Lambda$} is free.
+
+\newpage\banner{F01 / THE LIST}
+\titleline{52 entries, and what moves the count}
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.72\linewidth}}
+class & entries\\ \hline
+20 laws & ACT action, CON conservation, MET one metric, FST first derivatives, QNT steps of action, CNT steps counted by the coupling, SPC step depends on species, RAT constant rest-energy ratios, NOF no other force, BOR outcome rule, SHW one wave, DIM three dimensions, LOC locality, VEC light is a vector field, ANA smooth weak field, BND bounded energy, ATT attraction, MTO metric only, ORD second order, ALP constant couplings\\
+6 symmetries & REL relativity, ISO isotropy, HOM homogeneity, FIN finite invariant speed, NBG no fixed background, SCL light has no scale\\
+18 domain & CLS, PER, PRE, CEN, LNK, LIN, LNE, FLT, SPR, CEL, KER, RAY, CUR, COM, EVO, COS, PHN, WSF\\
+8 definitions & UNQ, STR, PHA, OMG, ADD, MON, CGR, REG
+\end{tabular}
+\end{center}
+\begin{center}\small
+\begin{tabular}{p{0.74\linewidth}r}
+reading & laws and symmetries\\ \hline
+as listed & \textbf{26}\\
+one class rule: UNQ a group property; SCL, NOF regime clauses & 25\\
+CON traded for strictness and separation (unresolved) & 25\\
+CON traded, SCL and NOF as domain & 23\\
+eight contested derivations refused (ONE, MES, DIV, SRE, TOR, FLX, ALG, SRC), UNQ in & 35\\
+one metric as premise in place of REL, ISO, HOM (UNQ also goes) & 23
+\end{tabular}
+\end{center}
+The range is over these choices. It is not a mathematical bound.
+
+The last row is an alternative route, not a derivation. One expects that minimal coupling to one Lorentzian metric, with nothing else that picks a frame, gives relativity, isotropy and homogeneity locally. We have not proved it. It assumes the signature and the quadratic cone that FR02 reconstructs.
+
+\heading{The count is not sufficient by itself}
+The cases use further premises with no ledger entry: continuity of frame changes (FR02); phase matching and two or more dimensions (FR04); negligible self-gravity (FR07); static sources (FR08); minimal coupling (FR09); growth of the Planck mass and of $\Lambda$ and two gradient terms (FR10); six premises of the no-go theorem for a time arrow and a start below equilibrium (FR11); position dependence of a scalar passive mass (FR07); reversibility of the finite models (FR11). Substitution parents are sufficient, not shown necessary. NBG, LOC and RAY are not shown to be needed by any case.
+
+\newpage\banner{F02 / INDEPENDENCE}
+\titleline{No single model, and limited independence}
+\heading{Consistency}
+Universal statements hold in an empty world, so a contradiction needs an existence premise. PER asserts a localized periodic clock with finite energy. (i) ``Light is one vector field and no other field is present'', read literally, excludes such a clock, since free light in open space does not give one. (ii) Read ``space is flat'' as flat spacetime with global frames, which is stronger than the text. Then $G=0$. With $G+\Lambda g=\kappa T$, $\kappa\ne0$ and a clock at rest with $\rho>0$ and zero mean stress, the spatial equations give $\Lambda=0$ and then $\rho=0$.
+
+Each premise is therefore meant in a domain. With domains, the 21 classical entries have a model: general relativity with $G>0$, Maxwell's field and matter with constant parameters (standard theory, not checked here). The five quantum entries (QNT, CNT, SPC, BOR, SHW) have one in quantum theory on a fixed background. These are two theories. Quantum matter there does not source the metric. \textbf{We know no single model of all 26}, and so no entry is proven independent of all 25 others.
+
+\heading{Within the classical 21}
+Each model changes the reference theory in one place and was compared with the other classical laws and symmetries only.
+\begin{center}\small
+\begin{tabular}{p{0.12\linewidth}p{0.8\linewidth}}
+ATT & $G<0$\\
+ORD & $R+\alpha R^2$, $\alpha>0$\\
+NBG & unimodular gravity; same field equations for conserved matter\\
+DIM & Einstein--Maxwell in five spacetime dimensions\\
+SCL, ANA & Born--Infeld; ModMax\\
+BND, VEC & wrong-sign vector action; an added scale-free scalar\\
+FST & a squared-acceleration term for a body\\
+ALP, NOF & a varying quartic coupling; a second massless vector
+\end{tabular}
+\end{center}
+These 11 are independent in this limited sense. Two more are conditional on a convention: RAT (a scalar that shifts one species' mass exerts a force; ``no other force'' survives only if it counts as matter) and MTO (Brans--Dicke makes $Gm^2/\hbar c$ drift; ``constant couplings'' survives only if it excludes gravity). Eight are unresolved: ACT, CON, MET, LOC, REL, ISO, HOM, FIN. Flat-space countermodels exist for REL, ISO and HOM, but with gravity each needs a background or a new field.
+
+\heading{Negative controls}
+Without FIN a Galilean boost satisfies relativity, isotropy and homogeneity and keeps no cone with $K>0$. Without RAT, ratios $\mu^{k_1}/\mu^{k_2}$ admit no single metric with geodesic motion.
+
+\newpage\banner{F03 / MEANING OF THE NUMBER}
+\titleline{Why there is no smallest number}
+\heading{Down to one}
+$\mathrm{Mod}\{P_1,\dots,P_n\}=\mathrm{Mod}\{P_1\wedge\dots\wedge P_n\}$. One premise presents the same theory, and a one-item list is independent if $T$ is not everything.
+\heading{Up to any number}
+Let $q\in\{0,1\}^k$ be statements that $P$ leaves free and that remain free when $P$ fails, and put $S_v=P\vee(q\ne v)$. Then
+\[
+ \bigwedge_{v\in\{0,1\}^k}S_v=P,
+\]
+and each $S_v$ fails alone, in the world with $\neg P$ and $q=v$. So $P$ is presented by $2^k$ independent premises; joining some of them gives every number from 1 to $2^k$.
+
+\heading{What survives rewording}
+The set of worlds allowed, up to a translation of vocabulary; which lists imply which; and, for a fixed theory class, the dimension of the family of free constants, as the rank of a smooth map from parameters to observables at generic points. The number of premises does not survive. Within one fixed vocabulary and candidate list a minimal subset is defined, but minimal subsets can differ in size.
+
+\heading{F04 / Free constants}
+$c$, $\hbar$, $k_B$ are unit conversions; that they are finite and universal is physics, not their SI numbers. $G$, $\Lambda$, rest energies and couplings stay free. In $c=\hbar=k_B=1$, with $n$ independent mass scales and $k$ couplings, there are
+\[
+ N=n+1+k
+\]
+dimensionless combinations. The premises fix neither $n$ nor $k$. This is a dimensional count, not the rank above, which was not computed. The cases fix pure numbers only: the exponent $D-1$, $8\pi$ in $\kappa c^4/G$, $\gamma=\beta=1$ in the weak field, $\sqrt{1-v^2/c^2}$ and $\Delta x\,\Delta k\ge\frac12$.
+
+\heading{Alternative routes and numerical verification}
+The one-metric route is the only alternative examined. No numerical study was made and no data were fitted. Exact symbolic checks cover the algebra, the list bookkeeping (no circular derivation, class counts) and a truth-table version of F03, under Python 3.12 and SymPy 1.14 [1]. They do not check the class assignments, the domain readings or the consistency of the changed field theories.
+
+\newpage\banner{F05 / DISTANCE TO KNOWN PHYSICS}
+\titleline{What does not follow, and how premises fail}
+\heading{Absent or assumed}
+The outcome rule and quantization are assumed. Absent: unitary dynamics and atomic Hamiltonians, composite systems and entanglement, other observables and state update, spin and statistics, quantum field theory, antimatter and running couplings, charge quantization and conservation, gauge group and matter content, the Higgs mechanism, neutrino masses, thermal radiation, temperature and the Boltzmann law, baryon asymmetry, dark matter, structure formation, inflation, horizon entropy, quantum gravity. The low-entropy past and three dimensions are assumed.
+
+\heading{Experimental constraints (quoted from the case papers, nothing fitted)}
+\begin{center}\small
+\begin{tabular}{p{0.16\linewidth}p{0.76\linewidth}}
+entry & test and status\\ \hline
+CON & active against passive mass of Al and Fe, lunar ranging: $3.9\times10^{-14}$, model dependent\\
+RAT, NOF & two-composition free fall, $\eta\sim10^{-15}$; does not say which fails\\
+DIM, ORD & short-range torsion balances: tens of micrometres\\
+MTO & Shapiro delay, $\gamma-1=(2.1\pm2.3)\times10^{-5}$\\
+ISO & bound $|b|<10^{-26}$, quoted\\
+VEC & photon mass $<10^{-18}$ eV\\
+SPC & Rb and Cs recoil differ by about $5.5\sigma$, unexplained; not evidence for two constants\\
+NBG & no local test for conserved matter
+\end{tabular}
+\end{center}
+The run notes give one test for each law and symmetry and a failure condition for each domain clause [1].
+
+\heading{Several premises hold only in a domain}
+Electromagnetic forces act (NOF); parity is violated (mirror reading of ISO); the universe expands (HOM); matter and the metric are fields (VEC); with $\Lambda>0$ the weak-field acceleration $-GM/r^2+\Lambda c^2r/3$ points outward at large $r$ (ATT, if that term counts as gravity). Light scatters light: ATLAS reports 59 events against $12\pm3$ background, $8.2\sigma$ [6] (search result by the author; abstract page opened by the reviewer). That refutes the conjunction used for Maxwell's theory (one free linear light field, no other field), not scale freedom alone.
+
+\newpage\banner{REVIEW / OPEN}
+\titleline{Corrections, open questions, sources}
+\heading{Corrections and failed attempts}
+The first version gave 49 entries and 24 laws and symmetries. An internal review by a separate worker (not peer review) found that MET had been removed although one of its uses is not derived, that SHW had been reworded away, and that a needed weak-field clause was not counted. It also showed that the ``no model'' argument lacked an existence premise. All are corrected above [1]. A second round found that the low end of the range, first given as 21, is 23. An earlier draft also removed conservation.
+
+\heading{Comparison and first divergence}
+The counts 70, 65 and 62 follow from the list alone. The first choice that changes the answer is whether a premise counts as derived when its parents are stronger in scope (ACT read as one action for every law, matter seeing only the metric). The second is the classing of regime-like statements.
+
+\heading{Open questions}
+One model of all premises, or a proof that there is none. Independence of the eight unresolved entries. The sign of $G$ from an energy condition stated for every field. A proof of the one-metric route. A case that needs NBG or locality.
+
+\heading{References}
+\small
+{\sloppy [1] EUREKA R231: plan, notes F01--F05, ledger snapshot, review and checks, \texttt{experiments/R231}; snapshot of commit \texttt{0d718c1}. [2] EUREKA P109--P119. [3] EUREKA P110 (R221). [4] EUREKA P121 (R232). [5] EUREKA P122 (R233). [6] ATLAS, Phys. Rev. Lett. 123, 052001 (2019), arXiv:1904.03536.\par}
+
+Replay: \texttt{python experiments/R231/check.py}.
+\finalpage
+\end{document}

@@ -1,0 +1,58 @@
+{
+  "paper": "P120",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "The premise list and verdicts of experiments/R231/ledger-snapshot.json (reconstruction/premises.json at commit 0d718c1, cases FR01-FR11).",
+    "A02": "Class criterion: definition (description), domain (system, state or regime), symmetry (invariance), law (the rest). A judgement, not a theorem.",
+    "A03": "An entry is removed only if it follows from kept entries and mathematics; a needed domain clause is added and counted.",
+    "A04": "Each premise is read in the domain of its case."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Substitution in the premise list",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "P109/F01", "P110/F01", "P112/F01", "P115/F03", "P117/F02", "P121/F05"],
+      "expression": "70 entries, 65 used, 52 kept = 20 laws + 6 symmetries + 18 domain + 8 definitions; 26 laws and symmetries, 23 to 35 by convention",
+      "domain": "ledger snapshot only; class and reading choices move the number; not minimal",
+      "check": "R231"
+    },
+    {
+      "id": "F02",
+      "model": "Independence and joint models",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F01", "P117/F03", "P115/F01"],
+      "expression": "classical 21: 11 independent, 2 conditional, 8 unresolved; no model of all 26 known",
+      "domain": "countermodels compared with classical laws and symmetries only; field consistency from standard results",
+      "check": "R231"
+    },
+    {
+      "id": "F03",
+      "model": "Presentations of one theory",
+      "status": "DERIVED",
+      "parents": ["F01"],
+      "expression": "Mod{P1..Pn}=Mod{P1 and .. and Pn}; the conjunction of (P or q!=v) over v in {0,1}^k equals P",
+      "domain": "elementary logic; q must be free of P and of each other when P fails",
+      "check": "R231"
+    },
+    {
+      "id": "F04",
+      "model": "Free constants",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "P115/F04", "P117/F05"],
+      "expression": "in c=hbar=kB=1 there are n+1+k dimensionless combinations of G, Lambda, n masses and k couplings",
+      "domain": "n and k are not fixed by the premises; dimensional count, not an observable rank",
+      "check": "R231"
+    },
+    {
+      "id": "F05",
+      "model": "Distance to known physics",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02"],
+      "expression": "each listed law or symmetry has a named test or a stated lack of one; outcome rule and quantization are assumed",
+      "domain": "a list, not a proof of completeness; values quoted from case papers",
+      "check": "R231"
+    }
+  ]
+}

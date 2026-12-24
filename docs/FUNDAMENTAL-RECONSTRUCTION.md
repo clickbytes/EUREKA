@@ -107,6 +107,14 @@ flowchart LR
 | FR09 Einstein's equations | [R228](../experiments/R228/PLAN.md) |
 | FR10 redshift | [R229](../experiments/R229/PLAN.md) |
 | FR11 entropy and time's arrow | [R230](../experiments/R230/PLAN.md) |
+| Synthesis: how many premises | [R231](../experiments/R231/PLAN.md) · [result](../reconstruction/SYNTHESIS.md) |
+| FR12 symmetry and conservation | [R232](../experiments/R232/PLAN.md) |
+| FR13 when laws have an action | [R233](../experiments/R233/PLAN.md) |
+| FR14 Schrödinger equation | [R234](../experiments/R234/PLAN.md) |
+| FR15 outcome rule | [R235](../experiments/R235/PLAN.md) |
+| FR16 three dimensions | [R236](../experiments/R236/PLAN.md) |
+| FR17 one shared metric | [R237](../experiments/R237/PLAN.md) |
+| FR18 Boltzmann distribution | [R238](../experiments/R238/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 

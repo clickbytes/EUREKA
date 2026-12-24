@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 HOME = ROOT / "reconstruction"
 ORIGINS = {"STO", "imported", "new"}
+CLASSES = {"law", "symmetry", "domain", "definition"}
 VERDICTS = {"NEEDED": "N", "REDUNDANT": "r", "UNRESOLVED": "?"}
 
 
@@ -22,8 +23,8 @@ def load(path=HOME / "premises.json"):
 def check(data):
     premises, laws = data["premises"], data["laws"]
     for key, row in premises.items():
-        if row["origin"] not in ORIGINS or not row["text"].strip():
-            raise ValueError(f"Premise {key}: origin or text")
+        if row["origin"] not in ORIGINS or row["class"] not in CLASSES or not row["text"].strip():
+            raise ValueError(f"Premise {key}: origin, class or text")
         if row.get("from") and row["from"] not in laws:
             raise ValueError(f"Premise {key}: unknown source case {row['from']}")
     for case, law in laws.items():
@@ -72,22 +73,23 @@ def render(data):
              "**N** needed, shown by a countermodel. **r** redundant, shown by a proof. **?** unresolved. "
              "An empty cell means that the case did not test the premise. "
              "A verdict holds only relative to the premises listed for that case.", "",
-             "| Premise | Origin | " + " | ".join(laws) + " |", "|---|---|" + ":-:|" * len(laws)]
+             "| Premise | Class | Origin | " + " | ".join(laws) + " |", "|---|---|---|" + ":-:|" * len(laws)]
     for key, row in premises.items():
         cells = []
         for law in laws.values():
             hit = law["verdicts"].get(key)
             cells.append(f"[{VERDICTS[hit[0]]}](../{hit[1]})" if hit else "")
         origin = row["origin"] + (f", result of {row['from']}" if row.get("from") else "")
-        rows.append(f"| **{key}** · {row['text']} | {origin} | " + " | ".join(cells) + " |")
+        rows.append(f"| **{key}** · {row['text']} | {row['class']} | {origin} | " + " | ".join(cells) + " |")
     rows += ["", "## What remains after substitution", "",
              "Premises that another case derives are replaced by the premises of that case.", "",
              "| Case | Independent premises used |", "|---|---|"]
     for case, keys in bases.items():
         rows.append(f"| {case} | {len(keys)}: " + ", ".join(k for k in premises if k in keys) + " |")
     rows += ["", f"**All {len(laws)} cases together use {len(total)} premises.** " + ", ".join(total) + ".", "",
-             "This count depends on how premises are worded and split. It is an upper bound for this list, "
-             "not the smallest possible number for physics.", ""]
+             "By class: " + ", ".join(f"{sum(premises[k]['class'] == c for k in total)} {c}" for c in ("law", "symmetry", "domain", "definition")) + ". "
+             "This count grows with every case and with every split of a premise. "
+             "[Synthesis](SYNTHESIS.md) explains why it is not a number of laws of physics, and gives the reduced count for the first eleven cases.", ""]
     return "\n".join(rows)
 
 

@@ -1,6 +1,6 @@
 {
   "paper": "P117",
-  "revision": 1,
+  "revision": 2,
   "state": "working-paper",
   "assumptions": {
     "A01": "Flat space, symmetric h, linear Lorentz-covariant constant-coefficient operator of order at most two with symmetric output and identically zero divergence.",
@@ -15,7 +15,7 @@
       "model": "Linear divergence-free operators",
       "status": "COUNTEREXAMPLE",
       "parents": ["A01"],
-      "expression": "E=alpha B[h]+gamma(dd-eta box)h; gauge invariance or an action gives gamma=0; gamma!=0 has no second-order completion",
+      "expression": "E=alpha B[h]+gamma(dd-eta box)h; gauge invariance, or E itself an Euler-Lagrange expression, gives gamma=0; gamma!=0 has no second-order completion",
       "domain": "flat background; the second-order statement is for expansions g=eta+h with E[eta]=0",
       "check": "R228"
     },

@@ -1,0 +1,165 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P122 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{When do laws of motion have an action?}
+\textit{A conditional account of what the premise ``there is an action'' adds}
+
+\heading{Abstract}
+Several earlier cases assume an action. We ask what that premise excludes. A second-order law has a first-order Lagrangian in its own variables, locally, exactly when an invertible velocity-Hessian multiplier obeys the Helmholtz conditions. In one variable this always holds. The law $\ddot x=-\dot y$, $\ddot y=-y$ has no such multiplier. It does have an action with added variables, or through a differential operator. Different actions for one law give different energies, brackets and spectra. The free-body result of the mass--energy case can be derived without an action from premises that are stronger than the action. The wave relations $E=J\omega$, $\mathbf P=J\mathbf k$ follow from a symplectic structure with its generators, shown for one linear mode, without an action in the field variables. All results are conditional on the premises named, and the ingredients are known physics and mathematics.
+
+\heading{Question, prior knowledge and scope}
+Helmholtz asked which equations are Euler--Lagrange equations. Douglas solved the problem for two degrees of freedom in 1941 [1]. A survey [2] gives the conditions in the form used below, which it credits to Sarlet. Bateman doubled the variables to include friction [3]; Caldirola and Kanai used an explicit time factor (recalled from memory). Alternative Lagrangians and their quantization are studied subjects [4, 5]. Reading depth is stated under References. We claim no novelty. The search for prior work was short.
+
+Domain: smooth, local, finitely many variables unless stated. No action is an input. No quantum path integral is used. There is no simulation and no new measurement.
+
+\heading{Definitions}
+$q^i$, $i=1\dots n$; $v=\dot q$; $a=\ddot q$. The law is $a=f(t,q,v)$. An action means $S=\int L(t,q,v)\,dt$, and $E_i[L]=\frac{d}{dt}\partial_{v^i}L-\partial_{q^i}L$. A multiplier $g_{ij}$ satisfies $E_i=g_{ij}(a^j-f^j)$ with $\det g\ne0$; it has units of $L/v^2$. $D_0=\partial_t+v^k\partial_{q^k}$, $\Gamma=D_0+f^k\partial_{v^k}$, $N^i{}_j=-\frac12\partial_{v^j}f^i$, $\Phi^i{}_j=-\partial_{q^j}f^i-N^k{}_jN^i{}_k-\Gamma N^i{}_j$. $K$ is the boost constant in s$^2$/m$^2$; $1/\sqrt K$ is not identified with the speed of light here. $J$ is a wave action in J\,s.
+
+\heading{Assumptions}
+\textbf{A01} (local test): $f$ is $C^3$ on a product of an interval and two balls; $L$ is first order in the same variables.\\
+\textbf{A02} (ambiguity): the isotropic oscillator $\ddot x_i=-\omega^2x_i$ in two dimensions; canonical quantization (imported).\\
+\textbf{A03} (structures): an autonomous law, its vector field $X$ on $(q,v)$, a local neighbourhood with contractible fibres.\\
+\textbf{A04} (bodies): boosts with one $K>0$, rotations and reflections; smooth additive $E_s(v)$, $\mathbf p_s(v)\not\equiv0$ per species, conserved in every frame by every allowed reaction of a complete system; no further additive invariants (SPN); $dE_s=\mathbf v\cdot d\mathbf p_s$ (WRK).\\
+\textbf{A05} (waves): a closed nondegenerate 2-form $\Omega$ on the solution space, invariant under translations (SYM); $E$, $\mathbf P$ generate the translations (GEN); linear field equations (LIN).
+
+STO [6] takes matter actions as input. A keyword search found no entry deriving that one exists.
+
+\newpage\banner{F01 / LOCAL TEST}
+\titleline{The conditions for an action}
+Since $E_i$ is affine in $a$, $g_{ij}=\partial^2L/\partial v^i\partial v^j$. Put $h_i=-g_{ij}f^j$. Then $L$ exists locally iff there is a symmetric invertible $g$ with
+\[
+\begin{aligned}
+&\partial_{v^k}g_{ij}=\partial_{v^j}g_{ik},\qquad
+\partial_{v^j}h_i+\partial_{v^i}h_j=2D_0g_{ij},\\
+&\partial_{q^j}h_i-\partial_{q^i}h_j=\tfrac12D_0(\partial_{v^j}h_i-\partial_{v^i}h_j).
+\end{aligned}
+\]
+\textit{Necessity.} With $p_i=\partial L/\partial v^i$ one has $h_i=D_0p_i-\partial_{q^i}L$. Differentiation gives $\partial_{v^j}h_i=D_0g_{ij}+\partial_{q^j}p_i-\partial_{q^i}p_j$, and the last two lines follow.\\
+\textit{Sufficiency.} By the first line there is $L_0$ with velocity Hessian $g$. The difference $r=h-h^0$ obeys $\partial_{v^j}r_i+\partial_{v^i}r_j=0$, the Killing equation in velocity space. So $r_i=F_{ij}(t,q)v^j+b_i(t,q)$ with $F$ antisymmetric. The third line gives $dF=0$ and $\partial_jb_i-\partial_ib_j=\partial_tF_{ij}$: the homogeneous Maxwell equations. Hence there are potentials with $L=L_0+a\cdot v-\varphi$. $\square$
+
+\heading{The usual form}
+\[
+ \boxed{\Gamma g=gN+N^Tg,\quad g\Phi=(g\Phi)^T,\quad\partial_{v^k}g_{ij}=\partial_{v^j}g_{ik},\quad g=g^T,\ \det g\ne0.}
+\]
+The first two follow from self-adjointness of the linearized operator $g\,\delta\ddot q+2gN\,\delta\dot q-g\,\partial_qf\,\delta q$. So they hold for a variational expression of any derivative order. The converse uses a jet identity that turns $g\Phi=(g\Phi)^T$ and the first condition back into the third line above (checked for $n=2$; standard theorem [1, 2]).
+
+\heading{One degree of freedom}
+One equation remains, $\partial_tg+v\,\partial_qg+\partial_v(fg)=0$ (Jacobi's last multiplier). The method of characteristics gives a positive local solution. So every smooth law in one variable has a local Lagrangian, possibly time dependent. Examples: $a=-\gamma v-\omega^2q$ with $g=me^{\gamma t}$; $a=-\gamma v$ on $v>0$ with $L=v\ln v-\gamma q$.
+
+\newpage\banner{F02 / A LAW WITHOUT AN ACTION}
+\titleline{The obstruction and what escapes it}
+\[
+ \ddot x=-\dot y,\qquad\ddot y=-y .
+\]
+All solutions are global: $y=A\cos t+B\sin t$, $x=C+Dt-A\sin t+B\cos t$. Here $N^x{}_y=\frac12$, $N^2=0$, $\Phi={\rm diag}(0,1)$. Symmetry of $g\Phi$ gives $g_{xy}=0$. The off-diagonal part of $\Gamma g=gN+N^Tg$ then reads $0=g_{xx}/2$. So $\det g=0$, for any dependence of $g$ on $(t,x,y,v)$.
+
+\textit{Two stronger forms} (from the internal review [7]). No first-order $L$, degenerate ones included, has this solution set: if every solution solves $E[L]=0$ then $E=M(a-f)$ with $M$ the velocity Hessian; rank 1 leaves one equation for two accelerations, rank 0 none. And no $L$ of finite order gives $E=g(a-f)$ with invertible algebraic $g$, since the two conditions used follow from self-adjointness alone.
+
+\heading{What still works, and the price}
+\textbf{Added variables.} $L_2=-\dot\lambda_i\dot q^i-\lambda_if^i$ returns $a=f$ for any law. Here $\ddot\lambda_1=0$, $\ddot\lambda_2-\dot\lambda_1+\lambda_2=0$. The new variables have free initial data. The energy $-\dot\lambda\cdot\dot q-\lambda_2y$ is unbounded and vanishes at $\lambda=0$.\\
+\textbf{A differential operator.} With $X=x-\dot y$,
+\[
+ L_3=\tfrac12(\dot x-\ddot y)^2+\tfrac12\dot y^2-\tfrac12y^2
+\]
+has equations equivalent to the law. Its energy on solutions is $\frac12\dot X^2+\frac12(\dot y^2+y^2)\ge0$. Its highest-derivative Hessian is singular. The equations are not $g(a-f)$.\\
+\textbf{Phase-space variables.} $u=\dot x+y$, $X$, $y$, $w=\dot y$ give $S=\int(u\dot X+w\dot y-\frac12u^2-\frac12(w^2+y^2))dt$. The price is $\{x,y\}=-1$: the positions do not commute.
+
+Here the given variables means $(x,y)$: none added, no velocity-dependent change. So the premise ``there is an action'' excludes something only after the variables and the multiplier class (algebraic or differential) are fixed.
+
+\heading{Explicit time}
+The damped oscillator has $L=e^{\gamma t}\frac m2(\dot q^2-\omega^2q^2)$. The energy function is $e^{\gamma t}$ times the mechanical energy, and it is not conserved. With $p=me^{\gamma t}\dot q$, $[q,m\dot q]=i\hbar e^{-\gamma t}$. No autonomous regular action exists near equilibrium: there $v\,\partial_qg+f\,\partial_vg=\gamma g$ forces $g(0,0)=0$.
+
+\newpage\banner{F03 / AMBIGUITY}
+\titleline{One law, different physics}
+For any smooth $F(v)$ with invertible Hessian, $L=F(\dot q)$ gives free motion. So $p=\nabla F$ and $E=v\cdot\nabla F-F$ are not fixed by the equations. For the isotropic oscillator
+\[
+ L_1=\tfrac m2(\dot x_1^2+\dot x_2^2)-\tfrac{m\omega^2}{2}(x_1^2+x_2^2),\qquad L_2=m\dot x_1\dot x_2-m\omega^2x_1x_2 .
+\]
+\begin{center}\small
+\begin{tabular}{lll}
+ & $L_1$ & $L_2$\\ \hline
+energy & nonnegative & any sign\\
+momentum $p_1$ & $mv_1$ & $mv_2$\\
+$m(x_1v_2-x_2v_1)$ generates & rotations & $x_1\to e^sx_1$, $x_2\to e^{-s}x_2$\\
+brackets & $\{x_1,mv_1\}=1$ & $\{x_1,mv_2\}=1$
+\end{tabular}
+\end{center}
+With $u=(x_1+x_2)/\sqrt2$, $w=(x_1-x_2)/\sqrt2$ one has $H_2=h(u)-h(w)$ for the standard oscillator $h$. Hence
+\[
+ \boxed{{\rm spec}\,H_1=\hbar\omega(n_1+n_2+1),\qquad{\rm spec}\,H_2=\hbar\omega(n_u-n_w).}
+\]
+$H_2$ has no ground state, its levels are infinitely degenerate and $e^{-H_2/k_BT}$ has no finite trace. What decides between $L_1$ and $L_2$ is the coupling to a third system.
+
+\heading{F04 \quad An action against a phase-space structure}
+Autonomous, local, regular:
+\[
+ \boxed{L(q,\dot q)\iff\omega\ \text{invariant with}\ \{q^i,q^j\}=0\implies\omega\ \text{invariant}\implies\text{volume invariant}.}
+\]
+$\Rightarrow$: take $\omega=d(\partial_{v^i}L\,dq^i)$. $\Leftarrow$: $\omega$ vanishes on the fibres, so $\omega=dp_i\wedge dq^i$. Invariance gives $i_X\omega=-dH$. With $L=p\cdot v-H$ the $dv$ part yields $\partial_vL=p$ and the $dq$ part the Euler--Lagrange equations. $\square$
+
+At regular points an invariant symplectic form and volume exist for every law (flow box). The strict separations are these. The F02 law has a symplectic form and none with $\{x,y\}=0$. The pair $\ddot x=3\dot x-2x$, $\ddot y=-3\dot y-5y$ preserves volume, but its eigenvalues $1,2,-\frac32\pm i\sqrt{11}/2$ are not symmetric under $\lambda\to-\lambda$, so it has no autonomous symplectic form at the equilibrium.
+
+Earlier cases: the moving-clock and wave cases use a symplectic structure; the entropy case uses a preserved measure; the mass--energy case uses $L(v)$ itself. A harmonic clock with $H=\sqrt{\omega_0^2J^2+P^2/K}$ has a singular Hessian in $(P,J)$, so that argument works without a regular Lagrangian.
+
+\newpage\banner{F05 / REPLACING THE ACTION}
+\titleline{Free bodies}
+Covariance of $\ddot x=0$ plus conserved additive quantities is not enough: in a network where bodies of one species only exchange velocities, $E=\frac M2v^2-B$, $\mathbf p=M\mathbf v$ are conserved in every frame and $m\ne K(E_0+B)$. Add SPN and WRK (A04). A first-order boost changes a function by $D_{\mathbf n}F=-\mathbf n\cdot\nabla F+K(\mathbf n\cdot\mathbf v)(\mathbf v\cdot\nabla F)$. Conservation in every frame makes $D_{\mathbf n}F$ invariant, so
+\[
+ D_{\mathbf n}E_s=\alpha\,\mathbf n\cdot\mathbf p_s,\qquad D_{\mathbf n}p_{s,j}=n_j(\beta E_s+d_s).
+\]
+For $n\ge2$ write $\mathbf p=q(r)\mathbf v$, $r=|v|$. The second equation separates into $-q=\beta E+d$ and $q'(1-Kr^2)=Krq$. So $q=\mu_s\gamma$, $E_s=A_s\gamma-B_s$, and the first gives $\alpha\beta=K$. Hence $m_s=(-\beta)(E_{0s}+B_s)$ with one $\beta$ for all species. WRK fixes $-\beta=K$:
+\[
+ \boxed{\mathbf p_s=m_s\gamma\mathbf v,\qquad E_s=\frac{m_s}{K}\gamma-B_s,\qquad\sum B\ \text{balances}.}
+\]
+\textit{One space dimension} (proof from the internal review [7]; $K=1$, $v=\tanh\theta$): $p'=-(\beta E+d)$, $E'=-\alpha p$, $E'=\tanh\theta\,p'$. Then $p'=C\cosh^{-\beta}\theta$ and $1-(1+\beta)\tanh^2\theta=-\alpha$, so $\alpha=\beta=-1$.
+
+\heading{What this trade is}
+These premises imply the free action of every body and add SPN, which an action does not give. So the replacement is \textbf{stronger} than the action, not weaker. No weakest premise was found.
+\begin{center}\small
+\begin{tabular}{ll}
+dropped & model keeping the other premises\\ \hline
+SPN & the exchange network\\
+WRK & $\mathbf p\to2\mathbf p$: then $m=2K(E_0+B)$\\
+$K>0$ & $K=0$ elastic gas: $E_0=-B$ free of $M$
+\end{tabular}
+\end{center}
+Whether BOO, ADD, rotations or conservation in every frame are needed inside this list is unresolved.
+
+\newpage\banner{F05 / WAVES AND GRAVITY}
+\titleline{Wave relations from a symplectic structure}
+Work in a periodic box of volume $V$ and take one plane-wave family ${\rm Re}(ze^{i(\mathbf k\cdot\mathbf x-\omega t)}B)$, $(\omega,\mathbf k)\ne0$. Invariance makes the restriction of $\Omega$ equal to $f(|z|)\,d^2z$. Put $J=\frac1{2\pi}\int_{\rm disc}\Omega$. GEN, $\delta E=-\Omega(\delta\phi,\partial_t\phi)$, $\delta P_j=\Omega(\delta\phi,\partial_j\phi)$, zero at $\phi=0$, gives $dE=\omega\,dJ$, $d\mathbf P=\mathbf k\,dJ$. LIN makes $\omega,\mathbf k$ independent of $|z|$:
+\[
+ \boxed{E=J\omega,\qquad\mathbf P=J\mathbf k .}
+\]
+For a field-independent $\Omega=\Sigma$ the cross terms of finite sums vanish [8]. This identity is close to the definitions; the content is the shared $J$ and that $E$ is the physical energy. SYM with GEN is itself a phase-space action. What is removed is the action with commuting field variables. Example: $\partial_t^2x-\partial_z^2x+\partial_ty=0$, $(\partial_t^2-\partial_z^2+\mu^2)y=0$ has no constant multiplier, yet $X=x-\partial_ty/\mu^2$ is a free wave, so $\Sigma$ exists. A higher-derivative action exists too.
+
+GEN is needed for a given $\Sigma$: $E'=E[\partial_t\phi]$ is conserved and $E'=\omega^3J$. $\Sigma$ is not unique: $\Sigma(u,-\partial_t^2v)$ gives $J'=\omega^2J$, $E'=J'\omega$. Whether SYM is needed is unresolved, since $J$ is defined through it. LIN is needed (one mode): add $-ag|\phi|^4$ to a complex field with Lagrangian $a(|\dot\phi|^2-|\nabla\phi|^2-\mu^2|\phi|^2)$, $c=1$. For the plane wave $Ae^{i(\mathbf k\cdot\mathbf x-\omega t)}$ this keeps SYM and GEN, but $E=J\omega-agV|A|^4$.
+
+\heading{The multiplier in linear gravity}
+Revision 1 of P117 found two linear divergence-free operators, $E=\alpha B[h]+(\beta-\alpha)(\partial\partial-\eta\Box){\rm tr}\,h$, and stated that an action forces $\beta=\alpha$. That is true when $E_{\mu\nu}$ itself is the Euler--Lagrange expression and $h$ couples to $T$. For $\alpha\ne0$ take
+\[
+ E'=E+\lambda\,\eta\,{\rm tr}E,\qquad\lambda=\frac{\beta-\alpha}{2\alpha}.
+\]
+$E'$ is self-adjoint and invertibly related to $E$ when $\beta\ne\alpha/2$. So $\int(\frac12h^{\mu\nu}E'_{\mu\nu}-\kappa h^{\mu\nu}T'_{\mu\nu})$, $T'=T+\lambda\eta\,{\rm tr}T$, is an action for $E=\kappa T$ with $\beta\ne\alpha$. Its source $T'$ is not conserved. At $\beta=\alpha/2$ no invertible constant multiplier exists: the constant $M$ with $ME$ self-adjoint form a one-dimensional space, and its elements have rank at most 9 [7]. Gauge invariance still selects $\beta=\alpha$. The nonlinear theorem is unaffected.
+
+\heading{One experiment}
+Equations of motion do not fix the sign of $[q,m\dot q]$. With canonical quantization and the standard coupling to position, sidebands do. With $+i\hbar$ the extreme state lacks the red sideband; with $-i\hbar$ it would lack the blue. Monroe et al. [9] cooled one $^9$Be$^+$ ion: the red sideband is suppressed and the blue grows, $\langle n_x\rangle=0.47(5)$ before and $0.014(10)$ after Raman cooling; in three dimensions $(0.033,0.022,0.029)$. The modes (11.2, 18.2, 29.8 MHz) were not degenerate, so this tests signs mode by mode and not the pair $L_1$, $L_2$. Nothing is fitted.
+
+\newpage\banner{STATUS AND REFERENCES}
+\titleline{Verification, corrections and open questions}
+\heading{Verification}
+Exact symbolic and rational checks only: \texttt{python experiments/R233/check.py}, which also runs the reviewer's script. The checks cover identities and witnesses. They do not prove the existence theorems used (Poincar\'e lemma, characteristics, flow box), and finite sums with a field-dependent $\Omega$ were not treated.
+
+\heading{Corrections}
+An internal review by a separate worker, not peer review, found no error and several gaps. The wave premises were restated so that the nonlinear countermodel satisfies them; a bundled premise was split; the wave result is stated as removing only the action with commuting field variables; the body replacement is stated as stronger than the action. The review also supplied the two stronger forms of the obstruction, the one-dimensional proof and the rank-9 statement.
+
+\heading{Open questions}
+A replacement weaker than an action; a derivation of SPN from reaction dynamics; whether BOO, ADD and conservation in every frame are needed; fields and gauge systems, where $\det g=0$; nonlocal actions; the mass-ratio and flux cases, which were not re-derived.
+
+\heading{References}
+\small
+{\sloppy [1] J. Douglas, Trans. AMS 50, 71 (1941); not opened. [2] T. Do, G. Prince, survey, arXiv:2001.06771; first part read. [3] H. Bateman, Phys. Rev. 38, 815 (1931); search result only. [4] G. Morandi et al., Phys. Rep. 188, 147 (1990); search result only. [5] A. Degasperis, S. Ruijsenaars, Ann. Phys. 293, 92 (2001); search result only. [6] STO \texttt{27f8d86}, rows E2, P1. [7] EUREKA R233 internal review, experiments/R233/review.md. [8] EUREKA P112/F04. [9] C. Monroe et al., Phys. Rev. Lett. 75, 4011 (1995), tf.nist.gov/general/pdf/1100.pdf; abstract and results pages read. Also used: P109/F01--F02, P112/F04, P115/F01, P117/F01.\par}
+\finalpage
+\end{document}
