@@ -118,3 +118,17 @@ Why each direction was chosen. New entries are added at the end. Old ones are no
 
 **Outcome of 8:** two known theories realise the model closely. The first letter would have asked about something known. [Session 53](../../FINDINGS/session-53.md)
 **Lesson:** answer a question ourselves before we ask someone else.
+
+## 9 · Answer what we had left to the author · 2026-12-24
+
+The owner asked for one more hour of work while the decisions wait.
+
+| Option | What it could give | Problem |
+|---|---|---|
+| Q1: the closure in a bounce (R349) | an answer by derivation to a question the author may not remember | may end as a real choice |
+| Text for C1 to C11, and C5 from the record (R350) | a "yes" could be applied at once | no new physics |
+| All subsets of postulates by a structural argument (R351) | replaces "four pairs, not a proof" by an argument | the expected answer is no |
+| The first useful measurement (R352) | says which experiment tests the one number of STO | the test belongs to the known mass model |
+
+**Chosen: all four, side by side.** They do not depend on each other. Each removes something from the list that a person without training in physics cannot decide.
+**Risk:** a proposal may look like a decision. STO is not edited, and every proposal is marked.

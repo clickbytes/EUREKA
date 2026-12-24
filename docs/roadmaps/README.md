@@ -12,6 +12,7 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | 6 | Which clock bound is right, 8.4 × 10⁻¹⁷ or 1.04 × 10⁻¹⁶ per year? One run, [R346](../../experiments/R346/NOTES.md) | finished: 1.04 × 10⁻¹⁶ |
 | 7 | Can the author accept or reject every correction in one place? One run, [R347](../../experiments/R347/LIST.md) | finished: 25 corrections, 10 choices |
 | 8 | Is there a known field theory behind STO's two-origin model? One run, [R348](../../experiments/R348/NOTES.md) | finished: yes, two, with a small drift of alpha |
+| 9 | Can we answer the questions left to the author ourselves? Runs R349 to R352 | running |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 
