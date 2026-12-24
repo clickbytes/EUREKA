@@ -30,3 +30,20 @@ Why each direction was chosen. New entries are added at the end. Old ones are no
 
 **Chosen: the global closure.** The first recommendation after roadmap 1 was three clocks. It was changed after this comparison. One reviewer had already preferred the closure.
 **Risk:** the closure may turn out to be allowed but impossible to test in our time. The roadmap has a gate for that.
+
+**Outcome of 2:** the closure is possible, but no natural history is known (ours was built on purpose), and it is not testable today beyond the sign of the curvature. Two limits with best constants came out and form paper P185. [Session 48](../../FINDINGS/session-48.md)
+**Lesson:** search the literature first. A paper of 2015 already had the conclusion of our R326. Also, a gate whose answer is known when it is written is not a gate.
+
+## 3 · Three clocks · 2026-12-24
+
+**Options:** test the number of roadmap 2; the local form with a law for v/Λ; three clocks.
+
+| Test | Test the number | Law for v/Λ | Three clocks |
+|---|---|---|---|
+| Can it fail? | no number exists | no law was found in session 46 | yes, clocks have been compared for decades |
+| STO's own claim? | – | partly | yes: O6 says when time carried by matter can be seen |
+| Unblocks a decision? | no | no | yes: whether O6 must include clocks made of gravity |
+| Groundwork | R339 | R311 to R320 | R310, R317, R332 |
+
+**Chosen: three clocks.** If STO takes the local form, O6 is its one statement that measurements can reach. Roadmap 1 showed that gravity also makes clocks, and O6 does not mention them. In the comparison of roadmap 2 this option lost, because the closure had to be settled first.
+**Risk:** the likely result is an upper limit and not a new effect.

@@ -1571,3 +1571,18 @@ for n in $(seq 327 332); do .venv/bin/python -B experiments/R$n/check.py; done
 Unresolved: whether an exact vacuum solution approximates the binary of two black holes; how far atoms, holes and orbits may drift apart by published limits.
 
 Next action: [roadmap 2](docs/roadmaps/ROADMAP-02.md), boxes A1 and A2, then A3. Chosen in the [decision log](docs/roadmaps/DECISIONS.md). This replaces "Current plan" above.
+
+## 2026-12-24 · Session 48 · R333 to R340, roadmap 2 finished
+
+[Summary](FINDINGS/session-48.md). [Roadmap 2](docs/roadmaps/ROADMAP-02.md). [T02](docs/STO-T02-CLOSURE.md). Paper [P185](papers/P185/README.md). Evidence E-288 to E-295. Plans: 7c3db73, 8d17d49, 18145d7, eb04d5b.
+
+~~~sh
+for n in $(seq 333 340); do .venv/bin/python -B experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: whether matter in a black hole keeps counting in the average; homogeneity through the collapse; whether the two limits of R339 are known; the sharper H8 in [review-sto.md](experiments/R340/review-sto.md), unchecked; the second potential in R336, unreviewed.
+
+Waiting for the author: global or local form of O5; whether to send the [letter](experiments/R340/letter.md).
+
+Next action: [roadmap 3](docs/roadmaps/ROADMAP-03.md), boxes A1 and A2, then A3 with its review.

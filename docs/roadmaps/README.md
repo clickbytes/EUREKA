@@ -5,8 +5,9 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | No. | Question | State |
 |---|---|---|
 | [1](ROADMAP-01.md) | Is duration carried by matter, and order by space and light? | finished at gate K1: stopped |
-| [2](ROADMAP-02.md) | Does any universe satisfy the global closure and look like ours? | running |
-| 3 | chosen by the last gate of roadmap 2 | open |
+| [2](ROADMAP-02.md) | Does any universe satisfy the global closure and look like ours? | finished: possible by construction, not testable today |
+| [3](ROADMAP-03.md) | Do atoms, orbits and black holes keep one time? | planned |
+| 4 | chosen by the last gate of roadmap 3 | open |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 

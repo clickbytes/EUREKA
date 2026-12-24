@@ -316,3 +316,11 @@ The following statements are narrower than their evidence entries. These specifi
 | E-285 | CONDITIONAL | [R330](../experiments/R330/RUN-001.md) · [plan](../experiments/R330/PLAN.md) · [check](../experiments/R330/check.py) | [Independent review](../experiments/R330/review.md) |
 | E-286 | CONDITIONAL | [R331](../experiments/R331/RUN-001.md) · [plan](../experiments/R331/PLAN.md) · [check](../experiments/R331/check.py) | [Independent review](../experiments/R331/review.md) |
 | E-287 | CONDITIONAL | [R332](../experiments/R332/RUN-001.md) · [plan](../experiments/R332/PLAN.md) · [check](../experiments/R332/check.py) | [Independent review](../experiments/R332/review-2.md) |
+| E-288 | CONDITIONAL | [R333](../experiments/R333/RUN-001.md) · [plan](../experiments/R333/PLAN.md) · [check](../experiments/R333/check.py) | [Independent review](../experiments/R333/review.md) |
+| E-289 | CONDITIONAL | [R334](../experiments/R334/RUN-001.md) · [plan](../experiments/R334/PLAN.md) · [check](../experiments/R334/check.py) | [Independent review](../experiments/R334/review.md) |
+| E-290 | CONDITIONAL | [R335](../experiments/R335/RUN-001.md) · [plan](../experiments/R335/PLAN.md) · [check](../experiments/R335/check.py) | [Independent review](../experiments/R335/review.md) |
+| E-291 | CONDITIONAL | [R336](../experiments/R336/RUN-001.md) · [plan](../experiments/R336/PLAN.md) · [check](../experiments/R336/check.py) | [Independent review](../experiments/R336/review.md) |
+| E-292 | CONDITIONAL | [R337](../experiments/R337/RUN-001.md) · [plan](../experiments/R337/PLAN.md) · [check](../experiments/R337/check.py) | [Independent review](../experiments/R337/review.md) |
+| E-293 | CONDITIONAL | [R338](../experiments/R338/RUN-001.md) · [plan](../experiments/R338/PLAN.md) · [check](../experiments/R338/check.py) | [Independent review](../experiments/R338/review.md) |
+| E-294 | CONDITIONAL | [R339](../experiments/R339/RUN-001.md) · [plan](../experiments/R339/PLAN.md) · [check](../experiments/R339/check.py) | [Independent review](../experiments/R339/review.md) |
+| E-295 | CONDITIONAL | [R340](../experiments/R340/RUN-001.md) · [plan](../experiments/R340/PLAN.md) · [check](../experiments/R340/check.py) | [Independent review](../experiments/R340/review.md) |

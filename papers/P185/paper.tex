@@ -1,0 +1,246 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P185 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array,fancyhdr}
+\pagestyle{fancy}\fancyhf{}\cfoot{\thepage}
+\lhead{\sffamily\bfseries\color{sea}EUREKA \quad / \quad \paperid}
+\newcommand{\Om}{\Omega_m}
+\newcommand{\eps}{\epsilon}
+\newcommand{\amax}{a_{\max}}
+\begin{document}
+\thispagestyle{plain}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{How large and how long-lived is a universe whose Ricci scalar averages to zero?}
+\textit{Bounds, one excluded potential and the limits of the result, for a uniform closed universe under an imported global condition}
+
+\heading{Abstract}
+Global vacuum-energy sequestering requires the average of the Ricci scalar $R$ over the whole history of the universe to vanish. We ask what this forces on a closed, homogeneous universe that expands once and collapses once and carries at least today's dust with nothing of negative $\rho+p$ beside it. In general relativity, with ends that converge or are cut on both sides of the maximum, its largest size relative to today is at least $0.5159\,\Om/|\Omega_K|$. With convergent ends its whole life is at least $0.912\,\Om|\Omega_K|^{-3/2}$ Hubble times ($0.910$ for cuts at or below a hundredth of the largest size). Within a stated window on today's parameters, a linear dark-energy potential cannot meet the condition and match today (given here in outline); Ferreira and Avelino reported this conclusion first. One explicit history does meet it; it is not a prediction. A continuity argument for fluids indicates that, among quantities measured today, the condition itself limits only the sign of the curvature of the whole space. Black holes are the main open objection. All results are conditional. No novelty is claimed.
+
+\heading{Setting and imported conditions}
+The question came from STO, a speculative framework that has not adopted the condition. The setting is the global sequestering mechanism of Kaloper and Padilla [1,2]. There the trace of the field equation averages to
+\[
+ \langle R\rangle\equiv\frac{\int d^4x\sqrt{-g}\,R}{\int d^4x\sqrt{-g}}=0 .
+\]
+We import three things and derive none of them: the sequestering action, a history of finite four-volume, and a future collapse. With Einstein's equation and a constant $\Lambda$, $\langle R\rangle=0$ is the same as $\Lambda=\langle T^\mu{}_\mu\rangle/4$ (with $8\pi G=1$). The local version of sequestering leaves a free constant and none of what follows applies to it [3].
+
+The average is over the whole history. If a region or a cut could be chosen freely, the condition could be met almost always and would select nothing.
+
+\bigskip\titleline{One integral}
+Units: $8\pi G=1$, $c=1$, $H_0=1$. The scale factor is $a$, with $a=1$ today; a ``size'' always means $a$ relative to today. $\amax$ is its largest value. $\Omega_K=-k/(aH)^2$ today, so a closed universe has $\Omega_K<0$; we write $\eps=-\Omega_K>0$. $\Om$ is today's dust density parameter. The Friedmann equation is
+\[
+ a'^2+\eps=\frac{a^2\rho}{3},
+\]
+with $\rho$ the total density, $\Lambda$ included.
+
+\heading{Premises of the two bounds}
+\textbf{G} general relativity; closed, homogeneous, isotropic space. \textbf{B} one expansion from a bang and one collapse, with one maximum. \textbf{D} $\rho+p\ge3\Om/a^3$: conserved dust, plus anything else with $\rho+p\ge0$, such as radiation, a canonical scalar or $\Lambda$. No window on $w$ is assumed. \textbf{C} $\langle R\rangle=0$. \textbf{E} the ends are convergent, or cut while expanding before $\amax$ and while contracting after it. An end is \emph{convergent} if the integral $J$ below converges there and $a^2a'\to0$.
+
+\newpage
+\heading{The closure integral}
+Here $R=6(a''/a+a'^2/a^2+\eps/a^2)$, so $a^3R=6\,[\,d(a^2a')/dt+a(\eps-a'^2)\,]$. The condition is therefore
+\[
+ \boxed{J=\int a\,(\eps-a'^2)\,dt+\big[a^2a'\big]=0 .}
+\]
+Slow expansion, $a'^2<\eps$, raises $J$; fast expansion lowers it. So a universe that meets the condition must linger. The end term vanishes when $a^2a'\to0$ at both ends, and is zero or negative for cuts as in E.
+
+\heading{The slowest history}
+Put $v=|a'|$ and $f=v^2+\eps=a^2\rho/3$. Energy conservation gives $d\rho/da=-3(\rho+p)/a$, so on each half
+\[
+ \frac{d}{da}\Big(\frac{f}{a^2}\Big)=-\frac{\rho+p}{a}\le-\frac{3\Om}{a^4}.
+\]
+Write $a_1=\amax$. At the turnaround $v=0$, so $f(a_1)=\eps$. Integrating from $a$ up to $a_1$,
+\[
+ f\ge f_*(a)=\frac{\Om}{a}+La^2,\qquad L=\frac{\eps}{a_1^2}-\frac{\Om}{a_1^3},\qquad v\ge v_*=\sqrt{f_*-\eps}.
+\]
+The equality case is closed dust with a constant $L$. With $x=a/a_1$ and $\kappa=\eps a_1/\Om$,
+\[
+ v_*^2=\frac{\Om}{a_1}\,q(x),\qquad q(x)=\frac1x-\kappa+(\kappa-1)x^2 .
+\]
+Here $q(1)=0$ and, for $\kappa<3/2$, $q'<0$, so $v_*>0$ below $a_1$.
+
+\bigskip\titleline{The largest size}
+\textbf{Theorem 1.} Under G, B, D, C and E, \quad $\boxed{\amax\ge\kappa_*\,\Om/\eps,\quad\kappa_*=0.51599\ldots}$
+
+\textit{Proof.} If $\kappa\ge3/2$ there is nothing to prove, so let $\kappa<\kappa_*$; we show $J<0$. Take one half of the history, with its cut at $a_c\ge0$. Its contribution is
+\[
+ J_{\rm half}=\int_{a_c}^{a_1}a\Big(\frac{\eps}{v}-v\Big)da-a_c^2\,v(a_c).
+\]
+Both terms fall when $v$ grows. Since $v\ge v_*$, $J_{\rm half}\le J_*(a_c)$, the same expression with $v_*$. \emph{The closure prefers the slowest history.}
+
+\textit{Cuts do not help.} A direct differentiation gives
+\[
+ \frac{dJ_*}{da_c}=-\frac{a_c}{v_*(a_c)}\Big(\frac{\Om}{2a_c}+2La_c^2\Big).
+\]
+For $\kappa<1$ one has $L<0$, and the bracket changes sign at most once. So $J_*$ can only fall and then rise, or be monotonic; it ends at $J_*(a_1)=0$. Hence $J_*(a_c)\le\max\{J_*(0),0\}$, and it is negative for every $a_c<a_1$ when $J_*(0)<0$.
+
+\textit{The sign of $J_*(0)$.} Scaling,
+\[
+ J_*(0)=\sqrt{\Om}\,a_1^{3/2}\,I(\kappa),\qquad I(\kappa)=\int_0^1\frac{x\,(\kappa-q(x))}{\sqrt{q(x)}}\,dx .
+\]
+At fixed $x$, $q$ falls as $\kappa$ rises, so $I$ rises strictly. It has one zero,
+\[
+ \kappa_*=0.5159949\ldots,
+\]
+enclosed in $(0.51599,\,0.51600)$ by interval arithmetic. For $\kappa<\kappa_*$ both halves are negative, so $J<0$, against C. $\square$
+
+\heading{How sharp, and by whom the extreme history was found}
+Dust plus a negative constant with $\kappa=\kappa_*$ meets every premise with equality. It is the closed dust solution that Avelino found numerically [4]: at maximum, matter is $1.938$ times the curvature term. So $\kappa_*$ cannot be improved when today's $H_0$ is not imposed; that history does not have today's expansion rate. We expect histories that match today to approach it as $\eps\to0$ (compare the fluid construction below); this is not proved here, and the best constant at finite $\eps$ was not computed. That $\amax$ scales as $\Om/\eps$ for closed dust is textbook. The content of Theorem 1 is that no other matter with $\rho+p\ge0$ can do better.
+
+\bigskip\titleline{The lifetime}
+Let $T$ be the whole time from bang to collapse, in units $1/H_0$.
+
+\textbf{Theorem 2.} Under G, B, D and C, with convergent, uncut ends,
+\[
+ \boxed{T\ge K\,\Om\,\eps^{-3/2},\qquad K=0.912846\ldots}
+\]
+
+\textit{Proof.} Now $J=0$ reads $\sum\int_0^{a_1}a(\eps/v-v)\,da=0$, summed over both halves, while $T=\sum\int_0^{a_1}da/v$. So for any number $\lambda\ge0$,
+\[
+ T\ge\sum\int_0^{a_1}h(a)\,da,\qquad h(a)=\min_{v\ge v_*}\Big[\frac1v-\lambda a\Big(\frac{\eps}{v}-v\Big)\Big].
+\]
+By Theorem 1, $\kappa\ge\kappa_*$.
+
+\textit{Case $\kappa\le3/4$.} Take $\lambda=1/(\eps a_1)$. The bracket is $(1-a/a_1)/v+\lambda av$. It rises with $v$ where $v^2+\eps\ge\eps a_1/a$. This holds at $v_*$, because $L<0$ and so $af_*=\Om+La^3$ decreases to $\eps a_1$ at $a_1$. So $h$ is the value at $v_*$, and $T\ge F(\kappa)\,\Om\,\eps^{-3/2}$ with
+\[
+ F(\kappa)=2\kappa^{3/2}\int_0^1\frac{1-x}{\sqrt q}dx+2\sqrt{\kappa}\int_0^1x\sqrt{q}\,dx .
+\]
+The first term rises with $\kappa$. In the second, $\partial(\kappa q)/\partial\kappa=(1-x)(1+x+x^2-2\kappa x(1+x))/x\ge0$ for $\kappa\le3/4$. So $F(\kappa)\ge F(\kappa_*)$. At $\kappa_*$ one has $J_*=0$, so $F(\kappa_*)$ is the lifetime of the extreme history itself: $K=F(\kappa_*)\in(0.9128,\,0.9129)$.
+
+\textit{Case $\kappa>3/4$.} Drop $v\ge v_*$ and take $\lambda=1/(1.3\,\eps a_1)$. The minimum over all $v>0$ is $2\sqrt{\lambda a(1-\lambda\eps a)}$. Integrating over both halves gives \[
+ T\ge1.68554\,a_1/\sqrt{\eps}\ge1.26\,\Om\eps^{-3/2}>K\Om\eps^{-3/2}.\qquad\square
+\]
+
+\textbf{Corollary (deep cuts).} Under G, B, D, C and E, let both cuts lie at $a_c\le\amax/100$, and let $T$ be the time kept. Then $T\ge0.910\,\Om\eps^{-3/2}$.
+
+\textit{Proof.} The end terms are not positive, so $J=0$ gives $\sum\int_{a_c}^{a_1}a(\eps/v-v)\,da\ge0$. Hence $T\ge\sum\int_{a_c}^{a_1}h\,da$ with $h$ as above, which is the integral over the full range less the removed pieces, $x_c=a_c/a_1\le0.01$. For $\kappa\le3/4$ one has $0.99/x\le q\le1/x$ on $x\le x_c$, so the two halves remove at most
+\[
+ \tfrac43\big(\kappa^{3/2}/\sqrt{0.99}+\kappa^{1/2}\big)x_c^{3/2}\,\Om\eps^{-3/2}\le2.1\,x_c^{3/2}\,\Om\eps^{-3/2}\le0.0021\,\Om\eps^{-3/2}.
+\]
+The full range gives at least $K\,\Om\eps^{-3/2}$, as in Theorem 2, so $T\ge(K-0.0021)\,\Om\eps^{-3/2}>0.910\,\Om\eps^{-3/2}$.
+For $\kappa>3/4$ one has $h\le2\sqrt{x/(1.3\,\eps)}$, so they remove at most $2.34\,x_c^{3/2}a_1/\sqrt\eps$, which leaves $T\ge1.68\,a_1/\sqrt\eps\ge1.26\,\Om\eps^{-3/2}$. $\square$
+
+The constant $K$ is best possible in the same sense as $\kappa_*$. Premise D matters: without it the future may brake and accelerate again freely, and the best earlier bound of this project grew only as $\eps^{-3/4}$ [8].
+
+\heading{Numbers}
+These are illustrations with $H_0=67.4$\,km/s/Mpc [5], so $1/H_0=14.51$\,Gyr; lifetimes are rounded down. Planck 2018 with baryon oscillations gives $\Omega_K=0.0007\pm0.0019$ [5], so the closed side reaches $\eps\approx0.0031$ at two standard deviations.
+\begin{center}
+\begin{tabular}{llll}\toprule
+$\eps=|\Omega_K|$ & $\Om$ & $\amax$ at least & whole life at least\\ \midrule
+$0.001$ & $0.315$ & $162$ & $131\,000$ Gyr\\
+$0.0031$ & $0.29$ & $48$ & $22\,000$ Gyr\\ \bottomrule
+\end{tabular}
+\end{center}
+The time already passed, $\int_0^1da/v\le\int_0^1da/v_*$, is at most $1.25$ Hubble times in both rows, so nearly all of this lies ahead. DESI DR2 with the microwave background, $\Lambda$CDM and free curvature, gives $1000\,\Omega_K=2.3\pm1.1$, on the open side at two standard deviations [6]. A closed history relies on the Planck combination or on evolving dark energy. This is a real tension.
+
+\bigskip\titleline{No straight slope meets the condition and matches today}
+Ferreira and Avelino [7] reported first that a linear potential which drives both the present acceleration and the collapse has no solution compatible with observations in non-local sequestering, using analytic estimates and numerics. The priority is theirs. Avelino [4] had already noted a difficulty for this potential. What follows is the outline of a proof under listed premises; the full steps are in the project notes [8].
+
+\heading{Premises}
+G, B and C; radiation, conserved dust and one canonical scalar $\phi$ without interaction; $V=V_0-g\phi$ with $g>0$. Today $0<\eps\le0.0031$, $0.29\le\Om\le0.345$, $\Omega_r=9.2\times10^{-5}$, and $-1\le w\le-0.9$ for $0.5\le a\le1$, where $w$ belongs to field plus $\Lambda$. Both ends are cut: the past one at $a\le0.001$, the future one anywhere in the collapse.
+
+Let $u=\dot\phi$. Then $u'=g-3Hu$, and it is necessary that $J_+\ge J_-$, where $J_+$ and $J_-$ are the sizes of the positive and negative parts of $\int a(\eps-a'^2)dt$.
+
+\heading{Key steps}
+\textbf{1. Today's numbers.} The field density today lies between $1.96$ and $2.14$, $V\ge1.86$, and the window on $w$ gives $g<2.5$.
+
+\textbf{2. The fall.} Let $t_h$ be the first time after today with $\rho\le g/4$, and $\eta=\sqrt{g/12}$. Then $u>0$ there (otherwise $V$ has only risen), and $H\le\eta$ afterwards. So $u'\ge g-3\eta u$, giving $u\ge\min(gs/2,\sqrt{g/3})$ at time $s$ after $t_h$. Within $s=g^{-1/2}$ the potential falls by $g/4$ and becomes non-positive. Then $u^2\ge g/4$. From then on $a''\le-ag/12$ until the end.
+
+\textbf{3. The gain is small.} By step 4, $t_h$ exists and no slow time ($a'^2<\eps$) comes before it. After the fall $a'$ only decreases. The stretch of length $g^{-1/2}$ and the later slow times give
+\[
+ J_+\le\frac{\eps\,a_1}{\sqrt g}+\frac{16\,\eps^{3/2}}{g},\qquad a_1\le3.63\,a_h,\quad a_h=a(t_h).
+\]
+Here $\ln(a_1/a_h)\le\eta\,(1+\sqrt{12})/\sqrt g<1.29$: at most $g^{-1/2}$ of expansion at $H\le\eta$, and then $H'\le-g/12$ (using $g\ge24\,\eps/a^2$).
+
+\textbf{4. Expansion before the fall is fast.} $H\ge\sqrt{g/24}$ and $a'^2\ge\eps$ from today to $t_h$, and $t_h$ exists before the turnaround. For $g\ge0.08$ this follows from $\rho>g/4$ before $t_h$ and $a\ge1$ (at the turnaround $\rho=3\eps/a_1^2\le g/4$). For $g<0.08$ the potential needs a time of at least $1.5/g^2$ to fall from $1.86$ to $0.9$, with $H\ge0.54$; so $a$ grows by $e^{125}$ first, and curvature is negligible.
+
+\textbf{5. The debt is larger.} The past alone contributes $J_->0.45$. For $g\ge0.08$ the future up to $t_h$ adds at least $\sqrt{g/24}\,z^2$, $z=a_h-1$, while $J_+\le0.075+0.040\,z$; the difference exceeds $0.3$. For $g<0.08$ one has $J_-\ge\sqrt{g/24}\,a_h^3/4$, far above $J_+$.
+
+Hence $J_->J_+$: \textbf{no history of this class meets the condition.} The margin does not depend on the cuts. Curved potentials, shelves, inhomogeneity, interaction, a bounce and $w$ outside the window are not covered.
+
+\bigskip\titleline{It exists, and it predicts nothing}
+Keep the class above with a general potential. Choose the field density
+\[
+ \rho_f(a)=\frac{\rho_b}{1+(a/a_t)^6},\qquad\rho_b=3(1+\eps-\Om-\Omega_r)(1+a_t^{-6}).
+\]
+Energy conservation gives $\dot\phi^2=2\rho_b\,y/(1+y)^2$ and $V=\rho_b/(1+y)^2\ge0$, $y=(a/a_t)^6$; reading $V$ against $\phi$ gives the potential. Today's expansion rate holds by construction and $1+w\le0.1$ today needs $a_t\ge1.64$. The closure integral $J(a_t)$ is continuous, is positive at $a_t=2$ and tends to $-\infty$ for large $a_t$ (proved in the project notes, R336; not reproduced here). So a root exists. The roots and sizes below, for $\Om=0.315$, are quadratures.
+\begin{center}
+\begin{tabular}{lllll}\toprule
+$\eps$ & $a_t$ & $\amax$ & life in $1/H_0$ & life in Gyr\\ \midrule
+$0.001$ & $10.17$ & $335$ & $2.7\times10^4$ & $3.9\times10^5$\\
+$0.0031$ & $6.19$ & $111$ & $4.9\times10^3$ & $7.0\times10^4$\\ \bottomrule
+\end{tabular}
+\end{center}
+The field acts as a constant until the universe is some 6 to 10 times larger, then fades, and a closed dust universe turns and collapses. Both bounds are respected.
+
+\heading{Why this is not a prediction}
+The potential was read off from the history. It must mirror itself about a centre, and the universe must turn exactly when the field is there; the floor is zero by choice; $V$ is only once differentiable at the start, so the potential does not fix when the field begins to roll. A change of $0.1$ per cent in $\eps$ with $V$ fixed destroys the clean collapse (a numerical control in the notes, not rerun here). The history shows that ``no model exists'' is false for this class. It gives no support to the condition, and the numbers 6 to 10 belong to this family only.
+
+
+\bigskip\titleline{What the final collapse does to the average}
+\begin{center}
+\begin{tabular}{lll}\toprule
+end & closure integral & condition for it\\ \midrule
+dust or radiation & finite & field's motion dies out\\
+moving free field, $w=1$ & diverges as $\ln a$ & generic\\
+steep negative exponential, $w>1$ & diverges as a power & \\ \bottomrule
+\end{tabular}
+\end{center}
+With bounded $V'$ the quantity $a^3\dot\phi$ has a limit $P$ at each end, and any $P\ne0$ beats dust and radiation. The field equation gives
+\[
+ \int a^3\,V'(\phi)\,dt=P_{\rm bang}-P_{\rm end}.
+\]
+So if $V'$ is bounded and nowhere zero on the values visited, at least one end is kinetic and the condition needs a cut. A straight line is such a case. A finite answer without a cut needs one tuned condition at each end. Stopping the integral at a chosen density gives a number that grows with the logarithm of that density.
+
+What survives a cut:
+\begin{itemize}
+\item Theorem 1 holds for any cuts as in premise E.
+\item Theorem 2 holds for uncut ends, and with $0.910$ in place of $0.912$ for cuts at $a\le\amax/100$. For shallow cuts it fails for the time that is kept: dust plus a constant with $\kappa=0.70$, cut at $0.81\,a_1$, meets $J=0$ in $0.793\,\Om\eps^{-3/2}$.
+\item The linear-potential result holds for every pair of cuts stated there.
+\end{itemize}
+In a class where an end is kinetic, the value of the condition depends on the cut and only inequalities are cut-free. Loop-type bounces and repeated cycles are outside premise B.
+
+\heading{Black holes: the main open objection}
+Matter that reaches a singularity may or may not go on counting in the average. \textbf{This choice is open}; we found nothing in general relativity with a cut, or in the texts we searched, that makes it. If each hole counts for ever as a point mass, it contributes like dust at rest and nothing changes. If instead it stops counting at the singularity, and (assumed) the interior adds nothing else, the outside is a Swiss-cheese copy of the uniform history and the field stays uniform, then, with $J$ still computed from the outer $a(t)$ by the formula above, the swallowed dust is missing from the average and C reads
+\[
+ J=\tfrac12\,b\,\Om\,T\ge0,
+\]
+with $T$ the time kept and $b\ge0$ the time average over it of the swallowed fraction of dust. Both theorems (and the corollary) still hold. Theorem 1 shows $J<0$ for $\kappa<\kappa_*$. In Theorem 2,
+\[
+ T=\sum\int\Big[\frac1v-\lambda a\Big(\frac\eps v-v\Big)\Big]da+\lambda\sum\int a\Big(\frac\eps v-v\Big)da\ge\sum\int h\,da,
+\]
+since $\lambda\ge0$ and the last integral equals $J$ minus the end terms, hence is not negative. The linear-potential argument shows $J<0$. All this holds only under the assumptions just listed.
+
+It can fail in real collapses. Mass inflation inside black holes may add a large term to the integral [9], which could undo the inequality. Real holes move, feed and merge, and then no uniform outside exists. Matter turned into radiation by stars or evaporation breaks premise D, because radiation dilutes faster than dust. The theorems ask homogeneity and conserved dust over at least some 1500 Hubble times and through the collapse. That is where the model is least credible.
+
+\bigskip\titleline{Why nothing today is limited but the sign}
+The past enters $J$ as one finite number, and the future can repay it. Take a past with premise D, a convergent or cut bang end and a dark component today large compared with $\Om/\amax^3$, and any small $\eps>0$. Continue it with a fall of the extra component ($w\le1$), then a constant through the collapse, with $\amax$ near $\kappa\,\Om/\eps$. At $\kappa=\kappa_*$ one has $J\le0$; as $\kappa\to3/2$ the history hovers near the static point and $J\to+\infty$; in between $J=0$. This is a continuity argument for a fluid, not a potential, and the continuation is built for the purpose.
+
+So, at this level, the condition itself adds no limit on $w_0$, $w_a$, their present rate of change, $\Om$ nor $H_0$. It does require a closed space: for $\eps\le0$ the integrand $a(\eps-a'^2)$ and the end terms are not positive, so a finite history of flat or open space gives $J<0$. A secure measurement of $\Omega_K>0$, read as the curvature of the whole space, would refute it. Flat data cannot refute it; they only push the bounds up. Recollapse alone, without the condition, also requires the dark energy to fade: at the turnaround everything beside dust is $\eps/a_1^2-\Om/a_1^3$ in units of today's critical density, which is at most $4\eps^3/(27\,\Om^2)$, about $5\times10^{-8}$ for $\eps=0.0031$ and $\Om=0.29$.
+
+\heading{Relation to Kaloper and Padilla, ``The End''}
+Their paper [2] takes a closed universe, a linear potential, the same global constraint and cuts at Planck densities, and argues that collapse is imminent, with a turnover near the Hubble age. Their matter and scalar satisfy premise D. They fix the sign of $\Omega_K$ but give it no size, and they meet the constraint by an order-of-magnitude estimate. The deep-cut form of Theorem 2 covers cuts at Planck density if the density at $\amax/100$ is below it; we expect this for their histories but did not check it. It adds measured inputs, $|\Omega_K|\le0.0031$ and $\Om\ge0.29$; with them, uniform space, one turn and cuts that deep, the life is at least $22\,000$ Gyr. With curvature of order one there is no conflict. \textbf{This is not a refutation of their mechanism.} That the acceleration must be transient, and that space is closed, are their statements [1,2].
+
+\heading{Searches made}
+Web searches, read as result summaries: six looked for bounds of the form of Theorems 1 and 2, and five earlier ones for closure histories fitted to today. Neither appeared. Citations of the sources were not walked through, so \textbf{this does not show novelty}.
+
+\bigskip\titleline{What was not done}
+\heading{Verification}
+Exact symbolic identities, quadratures and interval enclosures for $\kappa_*$ and $K$, run as \texttt{python experiments/Rnnn/check.py} for R334, R335, R336, R338, R339 and R340. They do not prove the steps made in words. No simulation and no new measurement. Separate workers reviewed the notes; this paper's text is a new summary of them.
+
+\heading{Open questions}
+What a black-hole interior contributes to the average. An average through merging holes. A continuation by one potential. The matched constant at finite $\eps$. Whether a potential without built-in symmetry and without a cut can give a finite answer that also matches today. The smallest next step is the second bound with a stated model of swallowed matter.
+
+\heading{References}
+\small
+{\sloppy
+[1] N. Kaloper, A. Padilla, \emph{Vacuum Energy Sequestering: The Framework and Its Cosmological Consequences}, arXiv:1406.0711 (parts read); \emph{Sequestering the Standard Model Vacuum Energy}, arXiv:1309.6562 (abstract).\\
+{}[2] N. Kaloper, A. Padilla, \emph{The End}, arXiv:1409.7073 (parts read).\\
+{}[3] N. Kaloper, A. Padilla, D. Stefanyszyn, G. Zahariade, \emph{A Manifestly Local Theory of Vacuum Energy Sequestering}, arXiv:1505.01492 (parts read).\\
+{}[4] P. P. Avelino, \emph{Vacuum energy sequestering and cosmic dynamics}, arXiv:1410.4555 (parts read).\\
+{}[5] Planck Collaboration, \emph{Planck 2018 results. VI. Cosmological parameters}, arXiv:1807.06209 (parts read).\\
+{}[6] DESI Collaboration, \emph{DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints}, arXiv:2503.14738 (Table V).\\
+{}[7] R. Z. Ferreira, P. P. Avelino, \emph{The fate of a Universe driven by a linear potential}, arXiv:1508.00631.\\
+{}[8] Project notes R325 and R333 to R340, with their reviews and checks; available from the author on request.\\
+{}[9] P. P. Avelino, \emph{Could the dynamics of the Universe be influenced by what is going on inside black holes?}, arXiv:1411.0104 (read).\par}
+\newpage\thispagestyle{plain}\banner{FINAL MATHEMATICAL FORMULATIONS}\input{final-equations.tex}
+\end{document}

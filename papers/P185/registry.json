@@ -1,0 +1,95 @@
+{
+  "paper": "P185",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "The average of R over the whole history vanishes (imported from global sequestering, with finite four-volume and future collapse); general relativity; closed, homogeneous, isotropic space; one expansion from a bang and one collapse.",
+    "A02": "rho+p at least that of conserved dust, 3 Omega_m/a^3; ends convergent, or cut while expanding before a_max and while contracting after it; for the lifetime uncut convergent ends, or cuts at a<=a_max/100.",
+    "A03": "Radiation, conserved dust and one canonical scalar without interaction; today Omega_r=9.2e-5, 0<-Omega_K<=0.0031, 0.29<=Omega_m<=0.345, -1<=w<=-0.9 for 0.5<=a<=1; for the linear potential the past cut is at a<=0.001 and the future cut is in the collapse.",
+    "A04": "Black holes: matter ends at the singularity, the interior adds nothing else, Swiss-cheese exterior, uniform field."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Largest size",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "a_max >= 0.5159 Omega_m/|Omega_K|",
+      "domain": "a relative to today; best constant when H0 is not imposed",
+      "check": "R339"
+    },
+    {
+      "id": "F02",
+      "model": "Lifetime",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01"
+      ],
+      "expression": "T >= 0.912 Omega_m |Omega_K|^(-3/2)/H0",
+      "domain": "convergent uncut ends; 0.910 for cuts at a<=a_max/100; fails for shallow cuts",
+      "check": "R339"
+    },
+    {
+      "id": "F03",
+      "model": "Linear potential",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A03"
+      ],
+      "expression": "V=V0-g phi: J_- > J_+ for every g>0, so <R> is not zero",
+      "domain": "match and cuts of A03; conclusion first reported by Ferreira and Avelino",
+      "check": "R335"
+    },
+    {
+      "id": "F04",
+      "model": "One history that closes",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A03"
+      ],
+      "expression": "rho_f=rho_b/(1+(a/a_t)^6); J(a_t)=0 has a root",
+      "domain": "potential read off from the history; not a prediction",
+      "check": "R336"
+    },
+    {
+      "id": "F05",
+      "model": "The end of time",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "int a^3 V' dt = P_bang - P_end; nonzero P gives a logarithmic divergence",
+      "domain": "one canonical scalar, bounded V'",
+      "check": "R334"
+    },
+    {
+      "id": "F06",
+      "model": "Black holes",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A04"
+      ],
+      "expression": "J = b Omega_m T/2 >= 0",
+      "domain": "open choice; extension to F01 and F02 one-line proof in the paper, checked by the R340 referee",
+      "check": "R338"
+    },
+    {
+      "id": "F07",
+      "model": "Today",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A02"
+      ],
+      "expression": "only the sign Omega_K<0 is limited today",
+      "domain": "fluid-level continuation",
+      "check": "R339"
+    }
+  ]
+}

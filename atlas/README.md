@@ -2165,6 +2165,18 @@ graph TD
     P184_F02 --> P184_F04
     P184_F02 --> P184_F05
     P184_F03 --> P184_F05
+    P185_A01 --> P185_F01
+    P185_A02 --> P185_F01
+    P185_F01 --> P185_F02
+    P185_A01 --> P185_F03
+    P185_A03 --> P185_F03
+    P185_A01 --> P185_F04
+    P185_A03 --> P185_F04
+    P185_A01 --> P185_F05
+    P185_A01 --> P185_F06
+    P185_A04 --> P185_F06
+    P185_F01 --> P185_F07
+    P185_A02 --> P185_F07
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4784,3 +4796,20 @@ graph TD
 | F03 | No change | CONDITIONAL | rho=0 or beta(g)=0 at the actual g | listed models, two imported | R295 |
 | F04 | Scale freedom against charged matter | CONDITIONAL | a measured strength without any scale is constant, so rho=0 | SCL read as a statement about the measured strength | R295 |
 | F05 | Measured change | CONDITIONAL | Delta alpha(-6.07)-Delta alpha(-1.81)=(440+-58+-43+-30)e-5 | quoted from the OPAL abstract; spacelike momenta in GeV^2 | R295 |
+
+## [P185](../papers/P185/paper.pdf) · revision 1
+
+- **A01** The average of R over the whole history vanishes (imported from global sequestering, with finite four-volume and future collapse); general relativity; closed, homogeneous, isotropic space; one expansion from a bang and one collapse.
+- **A02** rho+p at least that of conserved dust, 3 Omega_m/a^3; ends convergent, or cut while expanding before a_max and while contracting after it; for the lifetime uncut convergent ends, or cuts at a<=a_max/100.
+- **A03** Radiation, conserved dust and one canonical scalar without interaction; today Omega_r=9.2e-5, 0<-Omega_K<=0.0031, 0.29<=Omega_m<=0.345, -1<=w<=-0.9 for 0.5<=a<=1; for the linear potential the past cut is at a<=0.001 and the future cut is in the collapse.
+- **A04** Black holes: matter ends at the singularity, the interior adds nothing else, Swiss-cheese exterior, uniform field.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Largest size | CONDITIONAL | a_max >= 0.5159 Omega_m/&#124;Omega_K&#124; | a relative to today; best constant when H0 is not imposed | R339 |
+| F02 | Lifetime | CONDITIONAL | T >= 0.912 Omega_m &#124;Omega_K&#124;^(-3/2)/H0 | convergent uncut ends; 0.910 for cuts at a<=a_max/100; fails for shallow cuts | R339 |
+| F03 | Linear potential | CONDITIONAL | V=V0-g phi: J_- > J_+ for every g>0, so <R> is not zero | match and cuts of A03; conclusion first reported by Ferreira and Avelino | R335 |
+| F04 | One history that closes | CONDITIONAL | rho_f=rho_b/(1+(a/a_t)^6); J(a_t)=0 has a root | potential read off from the history; not a prediction | R336 |
+| F05 | The end of time | CONDITIONAL | int a^3 V' dt = P_bang - P_end; nonzero P gives a logarithmic divergence | one canonical scalar, bounded V' | R334 |
+| F06 | Black holes | CONDITIONAL | J = b Omega_m T/2 >= 0 | open choice; extension to F01 and F02 one-line proof in the paper, checked by the R340 referee | R338 |
+| F07 | Today | CONDITIONAL | only the sign Omega_K<0 is limited today | fluid-level continuation | R339 |

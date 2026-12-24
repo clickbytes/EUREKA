@@ -86,5 +86,52 @@ assert sp.integrate(k - v**2, (v, -sp.sqrt(k), sp.sqrt(k))) == sp.Rational(4, 3)
 
 # Negative control: a static stage at a = 2 with dust would need negative kinetic energy.
 assert 2*mpf('0.0031')/4 - 3*Om/8 < 0
+# Review fixes. Sign proof J(2) > 0: constants at the worst corner of the window.
+Obm = (1 + mpf('0.0031') - om)*(1 + mpf(2)**-6)
+G1 = Obm*(mpf(2)**(mpf(1)/6)*2)**4/3
+assert G1/sqrt(om/10 - kk) < 39 and 128*Obm/1000 < mpf('0.1') and om - mpf('0.1') >= mpf('0.19') - mpf('1e-15')
+assert mpf('0.345')/10 + 64*Obm/10**4 + mpf('1e-5') <= mpf('0.04') and om/kk >= 93 and mpf('0.19')*83/mpf('0.2') > 78
+assert mpf(124)/4225 >= mpf('1.8')/64
+# the second form of J: integrands differ by an exact derivative
+s_, Om_, Or_, k_ = sp.symbols("s Om Or k", positive=True)
+g_ = sp.Function("g")(s_)
+f_ = Om_/s_ + Or_/s_**2 + g_ - k_
+assert sp.simplify((s_*(k_ - f_) - (Om_ + (s_**2*g_).diff(s_))/2 + (2*s_*f_ + s_**2*f_.diff(s_)/2)).expand()) == 0
+# F03: static solution at phi_b needs V'(0) = 0; fitted hilltop
+assert sp.diff(rb/sp.cosh(sp.sqrt(sp.Rational(3, 2))*ph)**4, ph, 2).subs(ph, 0) == -6*rb
+
+# F06. Exponent 4: V >= 0, w <= 1/3, G monotone, V'(phi_b) != 0.
+assert sp.simplify(Vx.subs(n, 4) - rb*(1 + y.subs(n, 4)/3)/(1 + y.subs(n, 4))**2) == 0
+y4 = y.subs(n, 4)
+assert sp.simplify((x**4*rb/(1 + y4)/3).diff(x) - 4*rb*x**3/(3*(1 + y4)**2)) == 0
+Or_, z4 = sp.Symbol("Or", positive=True), None
+u_ = sp.sqrt(F2.subs(n, 4))
+phi_lead = sp.integrate(sp.sqrt(sp.Rational(4, 3)*rb)*x**3/(at**2*sp.sqrt(Or_)), (x, 0, x))
+V_lead = -sp.Rational(5, 3)*rb*x**4/at**4
+assert sp.simplify(V_lead/phi_lead + 10*sp.sqrt(rb*Or_)/(sp.sqrt(3)*at**2)) == 0
+# mix of 4 and 6
+y6 = y.subs(n, 6)
+D = 1 + y4 + y6
+F2m = -x/3*(rb/D).diff(x)
+assert sp.simplify(F2m - rb*(4*y4 + 6*y6)/(3*D**2)) == 0
+assert sp.simplify(rb/D - F2m/2 - rb*(1 + y4/3)/D**2) == 0
+def Jmix(kk, A_t):
+    r_b = 3*(1 + kk - Om - Or)*(1 + A_t**-4 + A_t**-6)
+    f = lambda s: Om/s + Or/s**2 + s*s*r_b/(1 + (s/A_t)**4 + (s/A_t)**6)/3 - kk
+    lo, hi = Om/(2*kk), Om/kk
+    while f(hi) > 0:
+        hi *= 2
+    for _ in range(55):
+        m = (lo + hi)/2
+        lo, hi = (m, hi) if f(m) > 0 else (lo, m)
+    A = lo
+    def h(th):
+        s = A*sin(th)**2
+        v = f(s) if s > 0 else 0
+        return s*(kk - v)/sqrt(v)*2*A*sin(th)*cos(th) if v > 0 else mpf(0)
+    cut = [asin(sqrt(z/A)) for z in (mpf(1), A_t/2, A_t, 2*A_t, 5*A_t, A/2) if z < A]
+    return 2*quad(h, sorted(set([mpf(0), pi/2] + cut)), maxdegree=5)
+for kk_ in (mpf('0.001'), mpf('0.0031')):
+    assert Jmix(kk_, mpf(2)) > 0 > Jmix(kk_, mpf(50))
 print(f"cost>={float(cost):.3f} a_max>={float(a_min):.2f}")
 print("PASS R336")

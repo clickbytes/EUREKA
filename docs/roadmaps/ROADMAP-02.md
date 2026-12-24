@@ -1,6 +1,27 @@
 # Roadmap 2 · Does any universe satisfy the closure?
 
-2026-12-24 · State: running · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
+2026-12-24 · State: **finished: possible, not testable today** · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
+
+## How it ended
+
+Added on 2026-12-24 after the run. The rest of this page is the original plan.
+
+```mermaid
+flowchart LR
+    A["A · claim, literature,<br/>failure conditions ✓"]:::done --> K0{"K0<br/>within limits"}:::gate
+    K0 --> B["B · simplest field fails,<br/>one built history works ✓"]:::done
+    B --> K1{"K1<br/>yes, by construction"}:::gate
+    K1 --> C["C · price, black holes,<br/>limits on size and life ✓"]:::done
+    C --> K2{"K2<br/>nothing measurable today<br/>but the curvature sign"}:::gate
+    K2 --> D["D2 · said plainly ✓"]:::done
+    D --> E1["E1 · paper P185 ✓"]:::done
+    E1 --> E2["E2 · outside cosmologist<br/>waits for the author"]:::author
+    classDef done fill:#d5e8d4,stroke:#4d7c4a,color:#111
+    classDef gate fill:#fff,stroke:#333,color:#111
+    classDef author fill:#cfe2ff,stroke:#2f5fa8,color:#111
+```
+
+B4 was not needed. [Session 48](../../FINDINGS/session-48.md) has the results, [T02](../STO-T02-CLOSURE.md) the note to the author of STO, [P185](../../papers/P185/paper.pdf) the paper.
 
 ## Question
 
