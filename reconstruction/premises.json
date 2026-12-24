@@ -1328,6 +1328,71 @@
    "text": "The ratio of momentum to wave number is never smaller in size than some positive number",
    "origin": "new",
    "class": "law"
+  },
+  "ONR": {
+   "text": "The source radiates no other field at its frequency",
+   "origin": "new",
+   "class": "law"
+  },
+  "SLW": {
+   "text": "The source moves much slower than light",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "NIW": {
+   "text": "No waves come in from outside",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NCC": {
+   "text": "Orbits near every stable circle close, at all radii",
+   "origin": "new",
+   "class": "domain"
+  },
+  "EXS": {
+   "text": "An open set of bounded orbits that are not circles exists",
+   "origin": "new",
+   "class": "domain"
+  },
+  "XPO": {
+   "text": "The pull depends on position only",
+   "origin": "imported",
+   "class": "law"
+  },
+  "FTI": {
+   "text": "The pull does not change with time",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "NWT": {
+   "text": "A body moves by the law of Newton",
+   "origin": "imported",
+   "class": "law"
+  },
+  "CBF": {
+   "text": "Energy and momentum of body and fluid are conserved, with no third party",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NEX": {
+   "text": "The fluid starts without excitations",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SPE": {
+   "text": "Every excitation the body can make costs at least a fixed speed times its momentum",
+   "origin": "new",
+   "class": "law"
+  },
+  "CVX": {
+   "text": "The energy of the body is a convex function of its momentum",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NSE": {
+   "text": "The body releases no stored energy",
+   "origin": "new",
+   "class": "domain"
   }
  },
  "laws": {
@@ -3282,6 +3347,132 @@
     "QNT": [
      "REDUNDANT",
      "experiments/R264/F01.md"
+    ]
+   }
+  },
+  "FR44": {
+   "title": "Quadrupole formula (sources not held together by gravity)",
+   "answer": "A massless spin-2 field with full gauge symmetry loses energy through the quadrupole at leading order, if no other field can be radiated, the source is slow and no waves come in. For bodies bound by gravity two steps are imported.",
+   "status": "reviewed",
+   "page": "reconstruction/FR44.md",
+   "run": "experiments/R265/RUN-001.md",
+   "review": "experiments/R265/review.md",
+   "verdicts": {
+    "GIT": [
+     "NEEDED",
+     "experiments/R265/F04.md"
+    ],
+    "ONR": [
+     "NEEDED",
+     "experiments/R265/F04.md"
+    ],
+    "ATT": [
+     "NEEDED",
+     "experiments/R265/F04.md"
+    ],
+    "DIM": [
+     "NEEDED",
+     "experiments/R265/F04.md"
+    ],
+    "SLW": [
+     "NEEDED",
+     "experiments/R265/F01.md"
+    ],
+    "NIW": [
+     "NEEDED",
+     "experiments/R265/F02.md"
+    ],
+    "ACT": [
+     "UNRESOLVED",
+     "experiments/R265/F02.md"
+    ],
+    "CON": [
+     "REDUNDANT",
+     "experiments/R265/F01.md"
+    ]
+   }
+  },
+  "FR45": {
+   "title": "Closed orbits (the two-law theorem)",
+   "answer": "If every bound orbit near a stable circle closes, at all radii, a static isotropic pull is one over distance squared or grows like the distance. Flat space and motion by Newton are used.",
+   "status": "reviewed",
+   "page": "reconstruction/FR45.md",
+   "run": "experiments/R266/RUN-001.md",
+   "review": "experiments/R266/review.md",
+   "verdicts": {
+    "NCC": [
+     "NEEDED",
+     "experiments/R266/F02.md"
+    ],
+    "EXS": [
+     "NEEDED",
+     "experiments/R266/F02.md"
+    ],
+    "ISO": [
+     "NEEDED",
+     "experiments/R266/F02.md"
+    ],
+    "XPO": [
+     "NEEDED",
+     "experiments/R266/F02.md"
+    ],
+    "FTI": [
+     "NEEDED",
+     "experiments/R266/F02.md"
+    ],
+    "FLT": [
+     "NEEDED",
+     "experiments/R266/F02.md"
+    ],
+    "NWT": [
+     "UNRESOLVED",
+     "experiments/R266/F02.md"
+    ],
+    "ACT": [
+     "REDUNDANT",
+     "experiments/R266/F02.md"
+    ],
+    "ATT": [
+     "REDUNDANT",
+     "experiments/R266/F02.md"
+    ]
+   }
+  },
+  "FR46": {
+   "title": "Flow without friction (no drag on a moving body)",
+   "answer": "A body below a certain speed creates nothing if energy and momentum cannot both balance. That a current lasts is a separate statement about a winding number.",
+   "status": "reviewed",
+   "page": "reconstruction/FR46.md",
+   "run": "experiments/R267/RUN-001.md",
+   "review": "experiments/R267/review.md",
+   "verdicts": {
+    "CBF": [
+     "NEEDED",
+     "experiments/R267/F01.md"
+    ],
+    "NEX": [
+     "NEEDED",
+     "experiments/R267/F01.md"
+    ],
+    "SPE": [
+     "NEEDED",
+     "experiments/R267/F01.md"
+    ],
+    "CVX": [
+     "NEEDED",
+     "experiments/R267/F01.md"
+    ],
+    "NSE": [
+     "NEEDED",
+     "experiments/R267/F01.md"
+    ],
+    "REL": [
+     "REDUNDANT",
+     "experiments/R267/F01.md"
+    ],
+    "OPR": [
+     "REDUNDANT",
+     "experiments/R267/F01.md"
     ]
    }
   }

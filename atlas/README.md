@@ -1817,6 +1817,29 @@ graph TD
     P153_A04 --> P153_F04
     P153_A05 --> P153_F05
     P153_F02 --> P153_F05
+    P154_A01 --> P154_F01
+    P154_A01 --> P154_F02
+    P154_F01 --> P154_F02
+    P154_A02 --> P154_F03
+    P154_F02 --> P154_F03
+    P154_A03 --> P154_F04
+    P154_F01 --> P154_F04
+    P154_F02 --> P154_F04
+    P155_A01 --> P155_F01
+    P155_A02 --> P155_F01
+    P155_A03 --> P155_F02
+    P155_A04 --> P155_F03
+    P155_A05 --> P155_F04
+    P156_A01 --> P156_F01
+    P156_A02 --> P156_F02
+    P156_F01 --> P156_F02
+    P156_A03 --> P156_F03
+    P156_A04 --> P156_F04
+    P156_A05 --> P156_F04
+    P156_F01 --> P156_F05
+    P156_F02 --> P156_F05
+    P156_F03 --> P156_F05
+    P156_F04 --> P156_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -3961,3 +3984,47 @@ graph TD
 | F03 | Error and disturbance | CONDITIONAL | e n+e DB+DA n>=c/2; e n>=c/2 under state-independent means; dX+dZ>=2-sqrt(2) | finite dimension; simple product false in general | R264 |
 | F04 | Time and energy | PROVEN | &#124;d<A>/dt&#124;<=2 DA DE/lambda; t_perp>=pi lambda/(2 DE) for constant H | rate statement; no bound on the duration of measuring a known energy | R264 |
 | F05 | Second moments | CONDITIONAL | quantum second moments = classical moments with VW-K^2>=lambda^2/4 | one degree of freedom; second moments only | R264 |
+
+## [P154](../papers/P154/paper.pdf) · revision 1
+
+- **A01** One massless symmetric tensor field with full gauge symmetry and a free action of at most two derivatives, coupled to the source, from an action, on the light cone; gravity attracts; no other field that the source can radiate at its frequency; three space dimensions; retarded solution without incoming waves; slow compact source not held together by gravity. For bound bodies the conserved total source is imported.
+- **A02** A01 for a two-body orbit; nothing else changes the orbital energy; adiabatic Newtonian orbit.
+- **A03** Linear prescribed-source models that each change one premise of A01.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Far field and lowest multipole | CONDITIONAL | h_TT_ij=(2G/c^4 r) Lambda_ij,kl ddot Q_kl | leading order in v/c; higher multipoles omitted | R265 |
+| F02 | Radiated power | CONDITIONAL | P=(G/5c^5) <dddot Q_ij dddot Q_ij> | leading order; proven for sources not held together by gravity, two imported steps for bound strong-field bodies | R265 |
+| F03 | Binary orbit | CONDITIONAL | da/dt=-64 G^3 mu M^2/(5 c^5 a^3); df/dt=(96/5) pi^(8/3) (G Mc/c^3)^(5/3) f^(11/3); eccentric factor F(e) | point bodies, v<<c | R265 |
+| F04 | Exits | CONDITIONAL | P_dip=(G/3c^3)<&#124;ddot D&#124;^2>; circular binary ratios: scalar 1/6, massive tensor 19/24 (G inside the range), R+aR^2 19/24 (G inside) or 19/18 (G far beyond); D dimensions: omega^(D+3) | linear theory; massive tensor without screening; R+aR^2 above the scalar threshold | R265 |
+
+## [P155](../papers/P155/paper.pdf) · revision 1
+
+- **A01** Newtonian motion with constant mass in flat space; total force on the planet along the line to a fixed point for areas; in addition a bound orbit and a static inverse-square pull with no other force for the ellipse; equal fall and light planets for one third-law constant.
+- **A02** Flat space, D>=2; C1 acceleration independent of velocity; at every point and time a non-empty open set of velocities whose orbits lie on conics with a focus at O.
+- **A03** Flat space, Newtonian motion; static isotropic position-only radial law f in C1(0,inf); bounded non-circular orbits for an open set of starts; every orbit close enough to any stable circle closes.
+- **A04** Radial acceleration; conserved vector of the form v x h - lambda(r) rhat.
+- **A05** Radial change of an inverse-square law, first order in the change, non-circular orbit.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Three laws and the converse from conics | CONDITIONAL | h const iff x cross a=0; r=p/(1+e cos th); T^2=4 pi^2 a^3/(G(M+m)); converse: a=-mu x/r^3 with constant nonzero mu | laws under A01, converse under A02 (flat space, D>=2, about acceleration) | R266 |
+| F02 | Closed orbits | CONDITIONAL | f=mu/r^2 or f=k r | flat space, Newtonian motion, C1 laws, exact closure; relativistic motion and weaker smoothness unresolved | R266 |
+| F03 | Extra vector | CONDITIONAL | v x h - mu rhat conserved on all orbits iff f=mu/r^2 | non-circular orbits | R266 |
+| F04 | Precession | CONDITIONAL | domega per orbit=(mu e)^-1 int_0^2pi r^2 df cos nu dnu | first order, e nonzero | R266 |
+
+## [P156](../papers/P156/paper.pdf) · revision 1
+
+- **A01** Energy and momentum of body plus fluid are conserved with no third party or outside force; no excitation at the start; a state set fixed beforehand, containing all states the body can create, has E>=v*|P| with v*>0; convex differentiable body energy; no stored energy released; uniform motion. For flow past walls, the flowing fluid is the boosted resting one.
+- **A02** Mean-field condensate on a ring with contact repulsion; a static wall takes angular momentum and may take energy.
+- **A03** One single-valued complex field, nonzero on the loop, with v=hbar grad(theta)/m*; for conservation, continuous in time and never zero on the loop.
+- **A04** Momentum response of an excitation gas in equilibrium with slowly moving walls; the state without excitations is not dragged; low-energy and growth conditions for the occupation used; each excitation has a true momentum; order of limits w->0, size->infinity, T->0.
+- **A05** Particles with kinetic energy p^2/2m in a static potential carried by the walls, real ground state, one dimension.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Speed limit | CONDITIONAL | &#124;V&#124;<v*=inf E/&#124;P&#124; implies no excitation is created | uniform motion, momentum state; flow past walls needs boost covariance; the state set is not derived | R267 |
+| F02 | Ring condensate | CONDITIONAL | winding 1 is a local energy minimum iff U>(3/2)hbar^2/(2mR^2) | mean field; energetic, not dynamical, stability | R267 |
+| F03 | Circulation | CONDITIONAL | oint v.dl = n h/m*, n constant while the field has no node on the loop | lifetimes not derived | R267 |
+| F04 | Two densities | CONDITIONAL | rho_s->rho as T->0; with a static potential rho_s/rho<=L^2/(N int dx/n) | the first result rests mostly on the premise that the ground state is not dragged; the bound is one dimensional | R267 |
+| F05 | Comparison | CONDITIONAL | v*>0 does not supply a current; a current can persist with v*=0 (nodal fermion pairs) | listed model cases; some entries recalled | R267 |

@@ -1,0 +1,36 @@
+\titleline{What forces the quadrupole law?}
+\small
+All results are leading order in $v/c$ and conditional on the premises named; the ingredients are known physics. $Q_{ij}=\int\rho(x_ix_j-\frac13\delta_{ij}r^2)\,d^3x$ at the retarded time, $\langle\ \rangle$ time average, $G>0$.
+\heading{F01 \quad Far field (massless spin-2, conserved source, retarded, slow)}
+\[
+ \boxed{h^{TT}_{ij}=\frac{2G}{c^4r}\,\Lambda_{ij,kl}\ddot Q_{kl}}
+\]
+\heading{F02 \quad Power (adds: two derivatives, attraction, no other radiated field, $D=3$)}
+\[
+ \boxed{P=\frac{G}{5c^5}\big\langle\dddot Q_{ij}\dddot Q_{ij}\big\rangle}
+\]
+Proven for sources not held together by gravity; for bound, strong-field bodies two steps are imported.
+\heading{F03 \quad Circular binary (adds: energy balance, nothing else changes the orbit energy)}
+\[
+ \boxed{\dot a=-\frac{64}{5}\frac{G^3\mu M^2}{c^5a^3},\qquad\dot f=\frac{96}{5}\pi^{8/3}\Big(\frac{G\mathcal M}{c^3}\Big)^{5/3}f^{11/3}}
+\]
+$f$ wave frequency, $\mathcal M=\mu^{3/5}M^{2/5}$; one redshifted signal gives $(1+z)\mathcal M$.
+\heading{F04 \quad Exits}
+\[
+ \boxed{P_{\rm dip}=\frac{G}{3c^3}\big\langle|\ddot{\mathbf D}|^2\big\rangle,\qquad D_i=\sum_a\alpha_am_ax_{a,i}}
+\]
+\begin{center}
+\begin{tabular}{lll}
+model (circular binary) & power / quadrupole law & premise dropped\\ \hline
+scalar coupled to the trace, no tensor & $1/6$ & massless spin 2\\
+tensor plus scalar, equal charges & $(1+\alpha^2/6)/(1+\alpha^2)$ & no other field\\
+massive tensor, linear, $G$ inside range & $19/24$ & massless, gauge\\
+$R+\alpha R^2$, $G$ inside / far beyond range${}^*$ & $19/24$ / $19/18$ & no other field\\
+repulsive sign${}^*$ & $-1$ & attraction\\
+half advanced, half retarded & $0$ & no incoming waves\\
+$D=4$ & $\propto\omega^7$ & three dimensions\\
+\end{tabular}
+\end{center}
+${}^*$ Binary held by other forces.
+
+Unresolved: need for an action; two derivatives as a separate premise; whether gravity's stresses in the source are a separate premise; strong internal gravity; the adiabatic orbit.

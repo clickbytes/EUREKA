@@ -1,0 +1,59 @@
+{
+  "paper": "P155",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Newtonian motion with constant mass in flat space; total force on the planet along the line to a fixed point for areas; in addition a bound orbit and a static inverse-square pull with no other force for the ellipse; equal fall and light planets for one third-law constant.",
+    "A02": "Flat space, D>=2; C1 acceleration independent of velocity; at every point and time a non-empty open set of velocities whose orbits lie on conics with a focus at O.",
+    "A03": "Flat space, Newtonian motion; static isotropic position-only radial law f in C1(0,inf); bounded non-circular orbits for an open set of starts; every orbit close enough to any stable circle closes.",
+    "A04": "Radial acceleration; conserved vector of the form v x h - lambda(r) rhat.",
+    "A05": "Radial change of an inverse-square law, first order in the change, non-circular orbit."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Three laws and the converse from conics",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "h const iff x cross a=0; r=p/(1+e cos th); T^2=4 pi^2 a^3/(G(M+m)); converse: a=-mu x/r^3 with constant nonzero mu",
+      "domain": "laws under A01, converse under A02 (flat space, D>=2, about acceleration)",
+      "check": "R266"
+    },
+    {
+      "id": "F02",
+      "model": "Closed orbits",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03"
+      ],
+      "expression": "f=mu/r^2 or f=k r",
+      "domain": "flat space, Newtonian motion, C1 laws, exact closure; relativistic motion and weaker smoothness unresolved",
+      "check": "R266"
+    },
+    {
+      "id": "F03",
+      "model": "Extra vector",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04"
+      ],
+      "expression": "v x h - mu rhat conserved on all orbits iff f=mu/r^2",
+      "domain": "non-circular orbits",
+      "check": "R266"
+    },
+    {
+      "id": "F04",
+      "model": "Precession",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A05"
+      ],
+      "expression": "domega per orbit=(mu e)^-1 int_0^2pi r^2 df cos nu dnu",
+      "domain": "first order, e nonzero",
+      "check": "R266"
+    }
+  ]
+}

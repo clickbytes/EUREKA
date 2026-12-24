@@ -1,0 +1,238 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P155 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array,needspace}
+\newcommand{\hx}{\hat{x}}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces closed orbits?}
+\textit{Kepler's three laws, the two closed-orbit force laws and the extra conserved vector: a conditional reconstruction}
+
+\heading{Abstract}
+We ask which premises give Kepler's three laws and closed orbits. Equal areas need Newtonian motion, flat space and a radial total force. The ellipse with the Sun at a focus needs in addition a bound orbit, a static inverse-square pull and no other force. One constant in the third law needs equal fall and light planets. Read backwards: in flat space of dimension two or more, let the acceleration be $C^1$ and independent of velocity, and at every point and time let an open set of starts lie on conics with a focus at a fixed point; then the acceleration is inverse square, and no central force is assumed. In flat space with Newtonian motion, let a static isotropic $C^1$ force on all radii depend on position only, have bounded non-circular orbits for an open set of starts, and close every orbit near each stable circle; then it is inverse square or linear. All results are conditional. The results are classical and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Kepler found the three laws in planetary data. Newton derived the inverse square from them. Hooke's linear force also gives closed ellipses, centred at the force centre. Bertrand stated that only these two central forces close all bounded orbits. The vector of Laplace, Runge and Lenz is a further constant of the inverse square. These are recalled from memory; no historical source was opened. This is a reconstruction with visible parents, not a blind derivation. The domain is point bodies (or exterior spheres) in non-relativistic mechanics, except where a premise is removed. The earlier case FR08 records what STO supplies for the inverse square; no sibling module was opened in this run.
+
+\heading{Notation}
+$x$ is the position from a fixed point O in m, $r=|x|$, $\hx=x/r$, $v=\dot x$, $h=x\times v$ in m$^2$/s. $\ddot x=a$ in m/s$^2$. A radial law is written $a=-f\,\hx$, so $f>0$ is attraction. $\mu$ is in m$^3$/s$^2$. $E=v^2/2+V$, $V'=f$.
+
+\heading{Premises}
+\textbf{NWT} force equals a constant mass times acceleration (imported). \textbf{FLT} flat space, absolute time (imported). \textbf{XPO} the force depends on position only (imported). \textbf{FTI} the force does not depend on time (imported). \textbf{ISO} no preferred direction (imported). \textbf{RAD} the total force on the planet points along the line to O (new). \textbf{INV} the Sun's pull on mass $m$ is $m\mu/r^2$, $r$ the distance (imported). \textbf{NOB} no other body or field (new). \textbf{BOU} bound orbit (imported). \textbf{PFF} the Sun gives all planets the same acceleration (imported). \textbf{LPL} planets much lighter than the Sun (new). \textbf{FOC} conics with a focus at O (new). \textbf{OPS} at every point and time an open set of starts has such orbits (new). \textbf{EXS} bounded non-circular orbits exist for an open set of starts (new). \textbf{NCC} every orbit starting close enough to a stable circle closes (new). \textbf{ALR} these hold at all radii (new).
+
+Registry models: A01 areas and laws (F01); A02 converse (F01); A03 closed orbits (F02); A04 extra vector (F03); A05 precession (F04). A premise is called needed for a result when a model breaks it, keeps the other premises listed for that result, and breaks the result. It is called redundant only with a proof. Verdicts hold within the listed set.
+
+\needspace{9\baselineskip}\bigskip\heading{F01 \ --- \ Which premise gives which law}
+\heading{Areas}
+In flat space the radius sweeps the vector area $dS=\frac12x\times dx$ and $\dot h=x\times a$. Hence
+\[
+ \boxed{\tfrac12 h\ \text{constant}\iff x\times a=0 .}
+\]
+The acceleration may depend on angle, time and velocity. A constant \textit{number} $|h|/2$ is not enough: uniform motion on a circle of latitude about O has it, with acceleration towards the axis. For two bodies with forces along the joining line, $x=x_1-x_2$ keeps a radial acceleration, so areas about the partner, and about the centre of mass, are equal.
+
+Given RAD the source of the force does not matter: a thin uniform cloud is another body and keeps equal areas, so NOB is redundant here. Models for the needed premises:\\
+RAD: a uniform field added, $a=-\mu x/r^3+g$, gives $\dot h=x\times g\ne0$. A drag $-\gamma v$ gives $\dot h=-\gamma h$.\\
+NWT: relativistically $x\times p$ is conserved, $p=\gamma mv$; so $\gamma h$ is constant and $h$ is not on a non-circular orbit.\\
+FLT: on a unit sphere a central potential conserves $\ell=\sin^2r\,\dot\theta$, but the area rate is $(1-\cos r)\dot\theta=\ell/(1+\cos r)$.
+
+In three dimensions XPO and ISO give RAD: a turn about the axis of $x$ fixes $x$, hence $F(x)$. In two dimensions a reflection is also needed.
+
+\heading{Ellipse}
+INV, NOB, FTI give $a=-\mu x/r^3$. Then $A=v\times h-\mu\hx$ is constant (F03), and $A\cdot x=h^2-\mu r$ gives
+\[
+ r=\frac{p}{1+e\cos\theta},\qquad p=\frac{h^2}{\mu},\quad e=\frac{|A|}{\mu},\quad |A|^2=\mu^2+2Eh^2 .
+\]
+For $h\ne0$ and $E<0$, $e<1$. PFF and LPL are redundant: the relative orbit is a conic for any mass ratio. Attraction is redundant given BOU, since $\mu<0$ gives $E>0$. BOU is needed (hyperbolas).
+
+\heading{Period}
+$T=2\pi ab/|h|$ with $b^2=ap$, and $\mu=G(M+m)$, give
+\[
+ \boxed{T^2=\frac{4\pi^2a^3}{G(M+m)} .}
+\]
+One constant for all planets needs PFF and LPL: a species factor $\sigma_i$ in the pull gives $T^2/a^3=4\pi^2/(GM\sigma_i)$, and two planet masses give two values of $G(M+m_i)$. INV is needed: if $\ddot x=-cr^n\hx$ then $\lambda x(\lambda^{(n-1)/2}t)$ is also a solution, so similar orbits have $T\propto a^{(1-n)/2}$; only $n=-2$ gives $a^{3/2}$. Conversely, circles of all radii with $T^2=4\pi^2r^3/\mu$ have pull $\mu/r^2$.
+
+\heading{Models against the other premises}
+FTI: let $\mu(t)$ rise from $\mu_1$ to $\mu_2$ and start on a circle of radius $R$. $\dot E=-\dot\mu/r<0$ and $h$ is fixed, so the orbit stays bound. Afterwards it is a conic with $p=R\mu_1/\mu_2\ne R$: not one ellipse, and another $T^2/a^3$. During the change no orbit is periodic. For the third law FTI is needed in this sense: one constant for all epochs.\\
+NOB: a uniform cloud, $\delta f=kr$, turns the pericentre and gives circles $T^2=4\pi^2r/(\mu/r^2+kr)$.\\
+NWT: a relativistic circle has $\gamma v^2=\mu/r$, so $\mu T^2/(4\pi^2r^3)=\gamma$, not constant.\\
+FLT: keep the pull $\mu/r^2$ on the hyperbolic plane. Circles have $h^2=\mu\sinh^3r/(r^2\cosh r)$, $T^2=4\pi^2r^2\sinh r\cosh r/\mu$, and small oscillations have
+\[
+ \beta^2=3\cosh^2r-\sinh^2r-\frac{2\sinh r\cosh r}{r}=1+\tfrac23r^2+O(r^4)\ne1,
+\]
+so near-circles are rosettes. INV here is the distance law; the conserved-flux law $\mu/\sinh^2r$ is another reading, and it closes orbits (F04).
+
+\needspace{9\baselineskip}\bigskip\heading{F01 \ --- \ From conics back to the force}
+\textbf{Theorem 1.} Flat space, $D\ge2$. Let $\ddot x=a(x,t)$, $a$ of class $C^1$ and independent of velocity. Suppose that at every $x\ne0$ and every $t$ there is a non-empty open set of velocities whose orbits lie, near $t$, on a conic with a focus at O. Then
+\[
+ \boxed{a=-\mu\,\frac{x}{r^3},\qquad\mu\ne0\ \text{constant}.}
+\]
+The premise names no force. The phrase ``all bound orbits are such conics'' would not do: it holds emptily when no orbit is bound, as for $a=x/r^5$.
+
+A conic with a focus at O lies in a plane through O and obeys $r=\alpha+\beta\cdot x$ with constants $\alpha,\beta$.
+
+\textit{Proof, $D\ge3$.} Velocity and acceleration lie in the orbit plane, so $a\in{\rm span}(x,v)$. Choose $v,v'$ in the open set with $x,v,v'$ independent: $a\in{\rm span}(x,v)\cap{\rm span}(x,v')={\rm span}(x)$. So $a=\lambda x$ and $h$ is constant. Then
+\[
+ \ddot r=\beta\cdot a=\lambda(r-\alpha),\qquad\ddot r=\frac{h^2}{r^3}+\lambda r ,
+\]
+so $\mu\equiv-\lambda r^3=h^2/\alpha$ is constant on the orbit: $\partial_t\mu+v\cdot\nabla\mu=0$ on an open set of $v$. An affine function of $v$ vanishing there is zero; $\mu$ is constant on $x\ne0$. $\square$
+
+\textit{Proof, $D=2$.} Write $a=-g\hx+\tau\hat\theta$, $v=u\hx+w\hat\theta$, $g,\tau$ functions of $(r,\theta,t)$, $w\ne0$; then $\dot u=-g+w^2/r$, $\dot w=\tau-uw/r$. The relation $r=\alpha+\beta\cdot x$ gives $(\hx-\beta)\cdot v=0$, so $\hx-\beta=\lambda Jv$ with $J$ the quarter turn, and
+\[
+ \beta=(1+\lambda w)\hx-\lambda u\,\hat\theta
+\]
+is constant. The radial part of $\dot\beta=0$ gives $\dot\lambda=-\lambda\tau/w$; the transverse part then gives $\lambda=-w^2/(rD)$, $D=gw+\tau u$. The two expressions for $\dot\lambda$ agree iff
+\[
+ 3\tau Dr-3uwD-rw\dot D=0,
+\]
+\[
+ \dot D=\Big(g_t+ug_r+\frac wrg_\theta\Big)w+g\dot w+\Big(\tau_t+u\tau_r+\frac wr\tau_\theta\Big)u+\tau\dot u .
+\]
+This polynomial in $(u,w)$ vanishes on an open set. The coefficient of $u$ is $3r\tau^2$, so $\tau=0$ everywhere. What remains is $-(2g+rg_r)uw^2-g_\theta w^3-rg_tw^2=0$, so $g=\mu/r^2$ with $\mu$ independent of angle and time. $\square$
+
+RAD, ISO, equal areas and FTI are results here. The two-dimensional step was found in review and rederived.
+
+The theorem is about acceleration. Newton's law with constant mass only turns it into a law of force: with $F=m(r)a$ the force is $-m(r)\mu x/r^3$ and the acceleration is unchanged.
+
+\heading{The other premises are needed}
+XPO: $a=-\mu(h^2)\hx/r^2$ with non-constant $\mu>0$ keeps $h$ constant; bound starts give ellipses with a focus at O.\\
+FOC: Hooke's $a=-kx$ gives ellipses with O at the centre.\\
+OPS: one circle of radius $R$ is given by any $f$ with $f(R)=h^2/R^3$; one ellipse fixes an isotropic $f=h^2/(pr^2)$ only between its two extreme radii.\\
+FLT: read a conic on the sphere as a curve whose central projection onto the tangent plane at O is one, $\tan r=p/(1+e\cos\theta)$. The pull $\mu/\sin^2r$ gives these, and is not inverse square in $r$. The two-focus conic $d(x,{\rm O})+d(x,F_2)={\rm const}$ on the sphere has the same form $\cot r=A+B\cos\theta$, so the reading does not rest on the projection. For the literal curve $r=p/(1+e\cos\theta)$ on a curved surface the question was not studied.
+
+\needspace{9\baselineskip}\bigskip\heading{F02 \ --- \ Only two force laws}
+\textbf{Class.} NWT, FLT, XPO, FTI, ISO: $\ddot x=-f(r)\hx$ with $f\in C^1(0,\infty)$; no sign assumed. A \textit{bounded} orbit has $0<r_{\min}\le r\le r_{\max}<\infty$ for all $t$; radial orbits are not considered. A circle of radius $r_0$ is \textit{stable} if $f(r_0)>0$ and $\beta^2(r_0)=3+r_0f'(r_0)/f(r_0)>0$.
+
+\textbf{Theorem 2.} EXS, NCC and ALR (every stable circle, at any radius) imply
+\[
+ \boxed{f(r)=\frac{\mu}{r^2}\quad\text{or}\quad f(r)=kr,\qquad\mu,k>0 .}
+\]
+Conversely both have these properties and close every bounded orbit with $h\ne0$.
+
+\heading{Step 0: a stable circle exists}
+$\ddot r=-U_h'$, $U_h=h^2/2r^2+V$. Circles satisfy $g(r)\equiv r^3f=h^2$, and $U_h''=f\beta^2/r$. By EXS the non-circular bounded orbits fill an interval of $h$. Each oscillates, or runs between two circles, or leaves a circle and returns; $U_h$ has an interior minimum. The critical values of the $C^1$ function $g$ have measure zero (Sard). At a regular $h^2$ the minimum has $U_h''>0$.
+
+\heading{Step 1: a power law}
+Let $J$ be a component of $\{f>0,\beta^2>0\}$; $h^2=g$ increases on $J$. By NCC each circle of $J$ has a connected box $|h-h_0|<d$, $0<E-E_{\rm circle}(h)<d'$ of closed orbits. The apsidal angle
+\[
+ \Phi=\int_{r_1}^{r_2}\frac{h\,dr}{r^2\sqrt{2(E-U_h)}}
+\]
+is continuous on the box, and closure means $\Phi\in\pi\mathbb Q$. So $\Phi$ is constant, equal to its small-oscillation limit $\pi/\beta$. Hence $\beta$ is constant and rational on each box, and on $J$. Then $rf'/f=\beta^2-3$, $f=cr^{\beta^2-3}$ on $J$. At a finite end $r_*>0$ of $J$, continuity of $f,f'$ keeps $f>0$ and the same $\beta^2$, so $r_*\in J$. Therefore
+\[
+ f=c\,r^{\beta^2-3}\ \text{on}\ (0,\infty),\qquad c>0,\ \beta\in\mathbb Q_{>0}.
+\]
+
+\heading{Step 2: only $\beta=1,2$}
+Scale the circle to $u=r_0/r=1$. The orbit equation is $u''+u=u^{1-\beta^2}$. With $u=1+y$,
+\[
+ y''+\beta^2y=-\tfrac12\beta^2(1-\beta^2)\,y^2+\tfrac16\beta^2(1-\beta^2)(1+\beta^2)\,y^3+\dots
+\]
+The Poincar\'e--Lindstedt series in the amplitude $A$ gives the frequency in $\theta$
+\[
+ \omega=\beta\Big[1-\frac{(1-\beta^2)(4-\beta^2)}{24}A^2+O(A^3)\Big].
+\]
+Since $\Phi=\pi/\omega$ must stay $\pi/\beta$, $(1-\beta^2)(4-\beta^2)=0$. $\square$ Sufficiency: Kepler's bound orbits are ellipses; Hooke's are ellipses centred at O.
+
+\heading{A second proof of Step 2, if every bounded orbit closes}
+\textbf{Lemma.} For $c>0$ let $G=1-z^2-\epsilon z^{-c}$ with roots $z_1<z_2$. Then $\int_{z_1}^{z_2}dz/\sqrt G\to\pi/2$ as $\epsilon\to0^+$. Indeed $G''\le-2$, so $G\ge(z-z_1)(z_2-z)$; with $z=z_1+(z_2-z_1)s$ the integrand is below $1/\sqrt{s(1-s)}$, and it tends to $1/\sqrt{1-s^2}$. $\square$
+
+Put $n=\beta^2-2\ne0$, $V=kr^n/n$; each $h$ has one well, so $\Phi=\pi/\beta$. For $n>0$, $E\to\infty$ gives $\Phi\to\pi/2$, so $\beta=2$. For $-2<n<0$, $E\to0^-$, the substitution $z=(u/\lambda)^{(2+n)/2}$, $\lambda^{2+n}=-2k/(nh^2)$, gives $\Phi\to\pi/(2+n)=\pi/\beta^2$, so $\beta=1$.
+
+\needspace{9\baselineskip}\bigskip\heading{F02 \ --- \ What each premise excludes}
+Each model keeps the other premises of Theorem 2.
+
+\textit{NCC.} $f=r^{-11/4}$, $\beta=1/2$. Circles close and near circles $\Phi\to2\pi$: orbits close in the linear approximation only, since $\omega\ne\beta$ at order $A^2$. So closure of circles, or of the linearised motion, is not enough. Orbits far from circles are not needed.
+
+\textit{EXS.} $f=r^{-4}$, $\beta^2=-1$. No circle is stable, so NCC holds emptily. The only bounded orbits are circles, and all close. ``All bounded orbits close'' alone proves nothing.
+
+\textit{ALR.} $f=r^{-2}$ for $r\le2$ and $r^{-2}+(r-2)^2$ beyond. This is $C^1$; orbits near circles with $r<2$ close. Closure in a shell does not fix the law outside.
+
+\textit{ISO.} $f=(1+\frac14(n_x^2-n_y^2))/r^2$, $n=x/r$. In every orbit plane the factor has no first harmonic, so $u=u_{\rm part}(\theta)+C\cos(\theta-\theta_0)$ with period $2\pi$: every bounded orbit closes. The force is radial, static, position-dependent and not conservative.
+
+\textit{XPO.} $a=-h^2(A/r^2-3/r^3)\hx$, $A>0$. Then $u''+4u=A$: all bounded orbits close.
+
+\textit{FTI.} $\ddot x=-k(t)x$, $\rho^2=1/(1+\frac12\cos t)$, $k=\rho^{-4}-\ddot\rho/\rho$. The solutions $x=\rho(a\cos\tau+b\sin\tau)$, $\tau=t+\frac12\sin t$, all have period $2\pi$. The law stays linear; only its strength moves. The model shows that a constant $k$ needs a static force, not more.
+
+\textit{FLT.} $V=-\mu\coth r$ on the hyperbolic plane, $f=\mu/\sinh^2r$: all bounded orbits close, and $f$ is neither law.
+
+
+\textbf{Redundant.} Attraction everywhere follows from Step 1. An action or potential follows from ISO and XPO with a radial force. The dimension plays no part ($D\ge2$). In three dimensions RAD follows from ISO and XPO.
+
+\textbf{Force and acceleration.} Theorem 2 is about acceleration. Constant mass only turns it into a law of force: with $F=m(r)a$ the force is $m(r)f$, neither law, and $f$ is unchanged.
+
+\textbf{Not decided.} Whether $C^1$ can be weakened. Which laws close orbits under a relativistic law of motion.
+
+\heading{Closure for one angular momentum}
+For $f=r^{-2}-cr^{-3}$, $u''+(1-c/h^2)u=h^{-2}$: all orbits with rational $\sqrt{1-c/h^2}$ close and the rest do not. Closure at one $h$, or at some $h$, is weak.
+
+\needspace{9\baselineskip}\heading{F03 \ --- \ The extra conserved vector}
+For a radial law, $\frac d{dt}(v\times h)=f\,(rv-\dot rx)=r^2f\,\dot{\hx}$. For a vector of the form $v\times h-\lambda(r)\hx$,
+\[
+ \dot A=(r^2f-\lambda)\,\dot{\hx}-\dot\lambda\,\hx .
+\]
+The two terms are orthogonal. So on non-circular orbits $A$ is constant iff $\lambda$ is constant and $f=\lambda/r^2$:
+\[
+ \boxed{A=v\times h-\mu\hx\ \text{conserved on all orbits}\iff f=\mu/r^2 .}
+\]
+Then $A\cdot h=0$ and $A$ points to the pericentre. Closure does not need $A$ as a premise: it follows from INV, and Hooke's force closes orbits without it, with its own constants $v_iv_j+kx_ix_j$. Remark, not proved here: every central force has local or many-valued constant directions; a single-valued one restates closure, so ``some extra constant exists'' is not an independent premise.
+
+\needspace{8\baselineskip}\heading{A vector without the inverse square}
+With a magnetic charge $q$ (MICZ--Kepler model, recalled from memory),
+\[
+ a=-\frac{\mu x}{r^3}+\frac{q^2x}{r^4}+q\,\frac{v\times x}{r^3},
+\]
+$J=x\times v-q\hx$ and $A=v\times J-\mu\hx$ are constant. $x\cdot J=-qr$ is a cone and $(A-\mu J/q)\cdot x=J^2-q^2$ a plane: bound orbits are closed conics, in a plane that generally misses O.
+
+\needspace{9\baselineskip}\bigskip\heading{F04 \ --- \ How an orbit turns}
+Let $f=\mu/r^2+\delta f(r)$. Exactly, $\dot A=r^2\delta f\,\dot{\hx}$. With $A=\mu e(\cos\omega,\sin\omega)$ and $\nu=\theta-\omega$, $d\omega/d\theta=r^2\delta f\cos\nu/(\mu e)$. To first order, $e\ne0$,
+\[
+ \boxed{\Delta\omega=\frac1{\mu e}\int_0^{2\pi}r^2\,\delta f(r)\cos\nu\,d\nu,\qquad r=\frac p{1+e\cos\nu},}
+\]
+positive in the sense of motion.
+\begin{center}
+\begin{tabular}{ll}\toprule
+change & advance per orbit\\ \midrule
+$\delta f=\kappa/r^3$ & $\pi\kappa/(\mu p)$\\
+$f\propto r^{-(2+\delta)}$, $|\delta|\ll1$ & $2\pi\delta/(1+\sqrt{1-e^2})$\\
+$\delta f=kr$ (uniform matter) & $-3\pi ka^3\sqrt{1-e^2}/\mu$, $a=p/(1-e^2)$\\
+$\delta f=3\mu h^2/(c^2r^4)$ & $6\pi\mu/(c^2p)$\\ \bottomrule
+\end{tabular}
+\end{center}
+The last line is the Schwarzschild geodesic equation $u''+u=\mu/h^2+3\mu u^2/c^2$, imported (standard, source not opened). Changes of opposite sign can cancel for one orbit, so one null advance does not fix the law.
+
+\heading{Relativistic motion}
+For potential $-m\mu/r$ in special relativity (a Coulomb-like model, not gravity), with $\gamma r^2\dot\theta=\ell$ and energy $\mathsf E$,
+\[
+ u''+\Big(1-\frac{\mu^2}{c^2\ell^2}\Big)u=\frac{\mu\mathsf E}{mc^2\ell^2}.
+\]
+For $\ell>\mu/c$ orbits are rosettes unless the root of the bracket is rational; to leading order the advance is $\pi\mu^2/(c^2\ell^2)$, one sixth of the Schwarzschild value.
+
+\heading{Curved surfaces}
+For constant curvature $K$, $ds^2=dr^2+S^2d\theta^2$, $u=S'/S$, $\ell=S^2\dot\theta$, one has $E=\frac12\ell^2(u'^2+u^2+K)+V$. $V=-\mu u$ gives $u''+u=\mu/\ell^2$; $V=k/(2u^2)$ gives $u''+u=k/(\ell^2u^3)$, solved by $u^2=P+Q\cos2\theta+R\sin2\theta$, $P^2-Q^2-R^2=k/\ell^2$. Both close. So closed orbits do not show flatness. Circles under $\mu/S^2$ have $T^2=4\pi^2S^3S'/\mu$.
+
+\heading{Other dimensions and forces}
+The flux force $r^{-(D-1)}$ has $\beta^2=4-D$: rosettes at $D=2$, closed at $D=3$, no stable circle for $D\ge4$. That a stable oscillating orbit with closure selects $D=3$ is in the earlier case FR16. An oscillator with frequencies $1:2$ closes all orbits without a central force; a uniform magnetic field alone closes all orbits, not about O. For $\mu=\mu_0/(1+\alpha t)$ there are exact solutions $x=(1+\alpha t)X(t/(1+\alpha t))$, with $X$ a Kepler orbit; for $\alpha>0$ they grow and do not close. Real planetary orbits do not close exactly.
+
+\needspace{9\baselineskip}\bigskip\heading{Comparison, test and limits}
+\heading{Roads to the inverse square}
+(1) A conserved flux in three dimensions (case FR08). (2) Theorem 1: conics with a focus, acceleration independent of velocity. (3) Theorem 2 plus one datum that removes the linear law: a focus at the Sun, $T^2\propto a^3$, or an escaping orbit. (4) Circles of all radii with $T^2\propto r^3$. These share premises and are not independent confirmations.
+
+\heading{Separating experiment (cited, not fitted)}
+Advance of Mercury's perihelion beyond the other planets and the Sun's shape: exact Newtonian inverse square 0; special-relativistic Coulomb-like pull about $7.16''$ per century; general relativity $42.98''$. Genova et al.\ [1] (parts read) fit MESSENGER ranging for the metric-theory parameter $\beta$ (1 in general relativity), with $\gamma$ held at 1 within its Cassini uncertainty. With the Nordtvedt relation $\eta=4\beta-\gamma-3$ as a prior, $\beta-1=(-1.6\pm1.8)\times10^{-5}$; the prior brings in a test of equal fall of self-gravitating bodies. Without it, $\beta-1=(-1.43\pm1.47)\times10^{-4}$, $J_2=(2.10\pm0.15)\times10^{-7}$, with $\beta$ and $J_2$ almost fully correlated. With $\gamma=1$ the advance is $(4-\beta)/3$ of $42.98''$ (standard, from memory); 0 and one sixth mean $\beta=4$ and $7/2$, excluded by either fit. The first two models are not metric theories and are excluded only as values of the advance, within this model, ephemeris and formal errors.
+
+The star S2 [2] (parts read): $f_{SP}=1.10\pm0.19$, $f_{SP}=0$ Newtonian, 1 relativistic; $12.1'$ per orbit at 1; $e=0.884649\pm0.000066$. Read as a change of power added on top of general relativity, $\delta$ lies between about $-0.7\times10^{-4}$ and $2.4\times10^{-4}$ (one standard error, centre $0.8\times10^{-4}$). This is our rough reading, not a published bound. Neither measurement shows an orbit to be exactly closed, and the advance does not test equal fall of ordinary bodies.
+
+\heading{Verification}
+Exact symbolic checks: \texttt{python experiments/R266/check.py}. They cover identities, countermodel solutions and negative controls, including the reviewer's own script. Sard's theorem, the connectedness argument and the limit lemma are proofs in the text and are not machine checked. No simulation and no new measurement was made. An internal review by a separate worker rederived the targets (not peer review).
+
+\heading{Corrections and failed attempts}
+The first version said equal areas hold for every central force; this needs flat space. It listed NOB as needed for areas; a radial total force suffices. It assumed a central force in two dimensions for Theorem 1, stated its premise so that it could hold emptily, and required closure of all bounded orbits in Theorem 2. It quoted only the constrained Mercury fit and called it independent of equal fall. An early statement of Theorem 2 lacked EXS. These were corrected, the last one before review.
+
+\heading{Open questions}
+Closed-orbit laws under relativistic motion. Forces that are only continuous. Literal plane conics on curved surfaces. Bodies of comparable mass with others present.
+
+\heading{References}
+\small
+{\sloppy [1] A. Genova et al., Solar System expansion and strong equivalence principle as seen by the NASA MESSENGER mission (2018), ntrs.nasa.gov/citations/20180000952. [2] GRAVITY Collaboration, arXiv:2004.07187.\par}
+Also used: cases FR08, FR12, FR16; run R266 (case page FR45).
+\finalpage
+\end{document}
