@@ -36,7 +36,11 @@ flowchart TD
 
     W6 --> G3{"G3<br/>Fewer free numbers<br/>than measurements?"}:::gate
     G3 -->|yes| W7["W7 · Prediction<br/>one number, written down<br/>before the comparison"]:::key
-    G3 -->|no| X3["Conclusion: STO is a consistent<br/>rewriting of known physics"]:::stop
+    G3 -->|no| X3["Conclusion: STO adds<br/>no law for v/Λ"]:::stop
+
+    S0 --> W8["W8 · The global closure<br/>closed space, future recollapse,<br/>dark energy that fades"]:::now
+    W8 --> G5{"G5<br/>Do the data allow it,<br/>and does it risk anything?"}:::gate
+    G5 --> V
 
     W7 --> G4{"G4<br/>Different from ordinary physics<br/>and measurable?"}:::gate
     G4 -->|yes| T["Frozen test<br/>against published data"]:::key
@@ -82,7 +86,7 @@ Green: done. Yellow: can start now, in parallel. Red: the decisive path. Blue: t
 
 If only one thing is done, do W1 and W2: they are short and every later box uses their numbers. If A2 is still open at round 3, run W6 for both answers.
 
-W6 may well end in "no". Limits on a universal coupling are already very tight, and [R311](../experiments/R311/NOTES.md) found no route from the principle to a law. That ending would be a clear answer about what STO is.
+W6 ended in "no" for v/Λ ([R319](../experiments/R319/NOTES.md)).
 
 ## Not on the path
 
