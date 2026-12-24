@@ -1,0 +1,59 @@
+{
+  "paper": "P145",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Stress is a function of the present strain, vanishes at the reference, is differentiable there with invertible derivative; the states considered tend to the reference with the load.",
+    "A02": "Linear local first-gradient law between symmetric stress and strain with a stated material symmetry group; an energy where stated.",
+    "A03": "Local first-gradient objective energy without further fields, or an objective stress without energy; stress means the force stress, the tensor in the local force balance, its antisymmetric part fixed by the moment balance where couple stresses are used; small displacement gradient where stated.",
+    "A04": "Isotropic linear stress-free solid with positive energy for every strain.",
+    "A05": "Central pair forces, affine motion, no thermal motion, no initial stress."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Linearity",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "e=C^-1 s+o(s) on the branch through the reference",
+      "domain": "no energy used; two unstretched springs show that a stable analytic energy does not give an invertible C",
+      "check": "R256"
+    },
+    {
+      "id": "F02",
+      "model": "Number of constants",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A05", "F01"],
+      "expression": "without/with energy: none 36/21; isotropic 2/2; cube 3/3; tetrahedral 4/3; plane rotations 3/2, with mirrors 2/2; central forces: Cauchy relations",
+      "domain": "d=3 and the plane; affine motion and zero temperature not tested for removal",
+      "check": "R256"
+    },
+    {
+      "id": "F03",
+      "model": "Rotation and stress symmetry",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01", "P137/F02"],
+      "expression": "sigma=F S F^T/det F symmetric; P=S0+(eps+omega)S0+C:eps+o(H)",
+      "domain": "force stress; a wider definition of stress is not analysed",
+      "check": "R256"
+    },
+    {
+      "id": "F04",
+      "model": "Bounds",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F02"],
+      "expression": "-1<nu<1/(d-1); real wave speeds need only mu>0 and lambda+2mu>0",
+      "domain": "isotropic linear solid, d>=2",
+      "check": "R256"
+    },
+    {
+      "id": "F05",
+      "model": "Fluid, thermal response and flat sheet",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "P136/F02", "P137/F02"],
+      "expression": "volume-only energy gives mu=0; d<x>/df=Var(x)/kT; flat sheet load=4 E(1) delta^3",
+      "domain": "Z finite near zero load and x not constant; Foppl sheet with E(1)>0; large-size limit of fluctuating sheets unresolved",
+      "check": "R256"
+    }
+  ]
+}

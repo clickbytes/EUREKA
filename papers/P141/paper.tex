@@ -1,0 +1,176 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P141 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the flux quantum $h/2e$?}
+\textit{A conditional reconstruction of flux steps, the factor two and the Josephson frequency}
+
+\heading{Abstract}
+We separate the premises behind the flux quantum without assuming it or the microscopic theory of superconductivity. One single-valued complex field of charge $q$, nonzero on a loop that carries no current, gives the flux $nh/q$ through the loop, if the current vanishes only where the gauge-invariant phase gradient does. A field made of electron operators has $q$ an even multiple of $e$, given Fermi statistics and parity superselection. The value $2e$ needs the further input that the condensed object is a pair. A period $h/2e$ of the energy needs more again: a free energy that is local in the pair field. All results are conditional, and the ingredients are known physics.
+
+\heading{Research question and established knowledge}
+Which premises give steps, which give the factor two, and which corrections do they exclude? London expected the unit $h/e$. Deaver and Fairbank and, separately, Doll and N\"abauer measured half of it in 1961 [1]. Byers and Yang [2] are credited, from memory, with the period $h/e$ for electrons and the link of $h/2e$ to pairing; the period is proved again below. Fractional flux with two condensates is known [3], as are $h/e$ periodicities of superconducting loops with nodal gaps [4]. History is partly recalled from memory. The depth of reading is stated with the references. No novelty is claimed. The search for prior work was short.
+
+\heading{Definitions}
+SI units, $h=2\pi\hbar$, $\hbar$ imported; $e>0$, electron charge $-e$. $\Psi=|\Psi|e^{i\theta}$ is a complex field on the material, $A$ the total vector potential (Wb/m), $C$ a closed loop in the material around the hole, $\Phi=\oint_CA\cdot dl$ (Wb), $J$ the current density, $q$ a charge (C), $k=\nabla\theta-qA/\hbar$ (m$^{-1}$). The current law is local: $J$ at a point depends on $\nabla\theta$ and $A$ there and on the material.
+
+\heading{Assumptions}
+\textbf{A01} one field $\Psi$. \textbf{A02} $\Psi$ is single-valued and continuous. \textbf{A03} $|\Psi|>0$ on $C$. \textbf{A04} $J=0$ on $C$. \textbf{A05} where $|\Psi|>0$, at given $A$, $J$ vanishes at one value of $\nabla\theta$ only. \textbf{A06} no built-in offset: where $|\Psi|>0$, at $A=0$, $\nabla\theta=0$ is a zero of $J$. \textbf{A07} gauge covariance: $J$ is unchanged under $A\to A+\nabla\chi$, $\theta\to\theta+q\chi/\hbar$, one constant $q\ne0$.\\
+\textbf{A08} $\Psi$ is the expectation value of $N$ electron and $M$ conjugate fields (this presumes a symmetry-broken or large-system description). \textbf{A09} electron fields anticommute and states commute with fermion parity. \textbf{A10} $|N-M|=2$.\\
+\textbf{A11} the free energy is a local, gauge-invariant functional of the charge-$2e$ field.\\
+\textbf{A12} in each electrode $\hbar\partial_t\theta+q\phi=-\mu$, with $\mu$ the chemical potential per condensed object. \textbf{A13} the junction current is a $2\pi$-periodic function of the phase step alone, with harmonics that have no common divisor.
+
+\newpage\banner{F01 / STEPS}
+\titleline{Where the steps come from}
+By A05 the current vanishes at $\nabla\theta=f(A)$. A07 gives $f(A+\nabla\chi)=f(A)+q\nabla\chi/\hbar$ for every $\chi$, so $f(A)=qA/\hbar+f(0)$, and A06 gives $f(0)=0$. Hence $J=0$ exactly when $k=0$. By A02 and A03 the phase returns to itself modulo $2\pi$ along $C$, so identically
+\[
+ \oint_Ck\cdot dl=2\pi n-\frac{q\Phi}{\hbar},\qquad n\in\mathbb Z .
+\]
+With A04, $k=0$ on $C$:
+\[
+ \boxed{\Phi=n\,\frac hq .}
+\]
+No pairing mechanism, functional, relativity or dimension enters, and no quantum premise: a classical complex field with coupling $g$ in $\nabla-igA$ has steps $2\pi/g$. Quantum theory enters in writing $g=q/\hbar$ with a particle charge.
+
+\heading{Flux and fluxoid}
+If $J=(q\rho/\hbar)k$ with $\rho>0$ (this replaces A04--A06), set $\mu_0\lambda_L^2=\hbar^2/q^2\rho$ (m$^2$). Then
+\[
+ \Phi+\oint_C\mu_0\lambda_L^2J\cdot dl=n\,\frac hq .
+\]
+The left side, the fluxoid, is stepped on every loop with $\Psi\ne0$. The flux is stepped only where the current term vanishes.
+
+\heading{A02--A07 each have a witness}
+\begin{center}\small
+\begin{tabular}{p{0.11\linewidth}p{0.50\linewidth}p{0.29\linewidth}}
+dropped & model keeping the others in A01--A07 & flux\\ \hline
+A02 & $\Psi(\varphi+2\pi)=-\Psi(\varphi)$, $J\propto k$ & $(n+\frac12)h/q$\\
+A03 & $|\Psi|=0$ on an arc of the ring; the phase jumps inside it & arbitrary, $J=0$\\
+A04 & wall $d\ll\lambda_L$ & continuous in the outer field\\
+A06 & energy $\rho(k-k_0)^2/2$, constant tangential $k_0$ & $(h/q)(n-k_0R)$\\
+A05 & energy $\rho(k^2-a^2)^2$; $J=0$ at $k=0,\pm a$ & also $(h/q)(n\mp aR)$\\
+A07 & $J=(q\rho/\hbar)k-\sigma A$ & $2\pi n/g$
+\end{tabular}
+\end{center}
+Here $R$ is the ring radius and $g=q/\hbar+\sigma\hbar/q\rho$ depends on the material. For the thin wall, with outer flux $\Phi_{\rm ext}$ and $\beta=2\lambda_L^2/Rd$,
+\[
+ \Phi=\frac{n\,h/q+\beta\,\Phi_{\rm ext}}{1+\beta}.
+\]
+A01 has no witness of this kind: A02--A06 speak of one phase. It is presupposed, and whether it is needed is unresolved.
+
+\newpage\banner{F02 / CHARGE}
+\titleline{What fixes the factor two}
+Under a gauge change each electron field in A08 acquires $e^{-ie\chi/\hbar}$ and each conjugate the inverse, so
+\[
+ q=-(N-M)e .
+\]
+A state that commutes with the parity $P$ has ${\rm tr}\,\rho O=0$ for every odd $O$, since $POP^{-1}=-O$. Thus $N+M$, and with it $N-M$, is even: $q\in2e\mathbb Z$. A one-mode vector $(|0\rangle+|1\rangle)/\sqrt2$, without superselection, has $\langle c\rangle\ne0$ and step $h/e$; so do electrons given Bose statistics and condensed singly.
+
+\textbf{Two is not forced.} The four-mode vector $(|0000\rangle+\eta|1111\rangle)/\sqrt2$, $\eta=\pm1$, is parity even, has no one-, two- or three-operator expectation and has $|\langle c_1c_2c_3c_4\rangle|=1/2$. It is the unique ground state of $-(Q+Q^\dagger)$, $Q=c_1c_2c_3c_4$. It gives steps $h/4e$. That attraction and Fermi statistics lead to pairs is not derived here.
+
+\heading{Two condensates}
+With charges $q_i$ and energy $\sum\rho_ik_i^2/2$, zero total current on $C$ gives
+\[
+ \Phi=h\,\frac{\sum\rho_iq_in_i}{\sum\rho_iq_i^2}.
+\]
+For equal charges and unequal windings this is a material-dependent fraction. Such states cost kinetic energy $\pi\rho_1\rho_2(n_1-n_2)^2/(\rho_1+\rho_2)R$ and are not ground states. Let $q_1=ga$, $q_2=gb$ with $a,b$ coprime. If a coupling holds the invariant $b\theta_1-a\theta_2$ fixed, then $n_1=as$, $n_2=bs$, $k_i=0$ and $\Phi=sh/g$. Charges $4e$ and $6e$ give $h/2e$.
+
+\heading{One electron knows only $h/e$}
+For electrons in a ring threaded by a flux that does not enter them, $U=\prod_je^{\pm i\varphi_j}$ is single-valued and $UH(\Phi)U^\dagger=H(\Phi+h/e)$ [2]. Spectra have period $h/e$ for any interaction.
+
+In a four-site ring with hopping $t$, two spins and chemical potential zero, the free ground energy is $-4t$ at $\Phi=0$ and $-4\sqrt2\,t$ at $h/2e$. An on-site interaction $U\sum(n_\uparrow-\frac12)(n_\downarrow-\frac12)$ moves each by at most $|U|$, so they differ for $|U|<2(\sqrt2-1)t$.
+
+\newpage\banner{F02 / PERIOD}
+\titleline{Why even and odd windings become equal}
+\textbf{A pair field that exists.} Take the four-site ring in mean field with $\Delta_j=\Delta e^{2\pi iMj/4}$, $t=1$, $U<0$, $x=\Delta^2$, and add the condensation cost $4x/|U|$. The electronic energies are
+\begin{center}\small
+\begin{tabular}{lll}
+flux & winding $M$ & electronic ground energy\\ \hline
+0 & 0 & $-2\sqrt{4+x}-2\Delta$\\
+0 & $\pm1$ & $-4\sqrt{1+x}$\\
+0 & 2 & $-4-2\Delta$ for $\Delta\le2$; $-4\Delta$ for $\Delta\ge2$\\
+$h/2e$ & 1 & $-4\sqrt{2+x}$
+\end{tabular}
+\end{center}
+The last is strictly below the values of all four windings at zero flux, at every $\Delta$. The minimum over $\Delta$ is therefore lower at $h/2e$. At $h/2e$ the minimiser has $\Delta\ne0$ only if $|U|>2\sqrt2$; at zero flux it has $\Delta\ne0$ for every $U$. So for $|U|>2\sqrt2\,t$ a pair field exists at both fluxes and the period is still not $h/2e$. At $h/2e$ winding 1 is the lowest of the four at every $\Delta$. Only profiles of uniform modulus were treated.
+
+\heading{Locality gives the period}
+Under A11, $\Psi\to e^{i\varphi}\Psi$ with a shift of the flux by $h/2e$ is a gauge change with a single-valued factor, so $F(\Phi+h/2e)=F(\Phi)$. The electron factor would be $e^{i\varphi/2}$, which is not single-valued.
+
+\heading{When A11 is nearly true}
+Continuum ring, fixed uniform $\Delta>0$ and $\mu>0$, energies in $\hbar^2/2mR^2$, $\Phi e/h=M/2+\delta$. The pairs have angular momenta $M/2\pm u$, symmetric energy $S=u^2-\mu'$, $\mu'=\mu-\delta^2$, and antisymmetric part $-2u\delta$. While $|\delta|<\Delta/2\sqrt\mu$ the gap is open and
+\[
+ E_M=\sum_{u\in\mathbb Z+M/2}g(u),\qquad g=S-\sqrt{S^2+\Delta^2}.
+\]
+By Poisson summation the two parity classes differ by $2\sum_{m\ {\rm odd}}\hat g(m)$. Since $g$ is integrable and analytic for $|{\rm Im}\,u|<y_0={\rm Im}\sqrt{\mu'+i\Delta}$, $|\hat g(m)|\le C(y)e^{-2\pi|m|y}$ for $y<y_0$. Hence
+\[
+ \boxed{\bigl|E_{M+1}(\Phi+h/2e)-E_M(\Phi)\bigr|\ \le\ \frac{4C(y)\,e^{-2\pi y}}{1-e^{-4\pi y}} .}
+\]
+Here $C(y)$ is the larger of $\int|g(x\pm iy)|dx$. For $\Delta\ll\mu$ the exponent $2\pi y_0$ is about the circumference times the gap divided by $\hbar v_F$. For a long ring the nearest winding lies in the range; that it minimises the energy is assumed. Nodal gaps are outside this bound [4]. $\Delta$ and $\mu$ are not solved self-consistently.
+
+\heading{An average can also give $h/2e$}
+For spinless free electrons the energy per particle of an odd and of an even ring differ by a half-period shift and a constant. Their mean has period $h/2e$ exactly. The mean of the energies keeps a small $h/e$ part.
+
+\newpage\banner{F03 / CORRECTIONS AND F04 / EXITS}
+\titleline{Which corrections are excluded}
+Under A01--A07 the value $nh/q$ contains no material constant, and $q$ is a multiple of $e$ under A08. A static metric with the material at rest changes nothing, since $\oint A_idx^i$ and the winding use no metric. Not excluded:
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item finite walls: in the planar approximation the mid-wall fluxoid term is $\pi R\lambda_LB_{\rm in}/\sinh(d/2\lambda_L)$, so A04 is a limit;
+\item rotation: $\Phi=nh/q-2M\,\Omega\cdot S/q$, with angular velocity $\Omega$, loop area $S$ and a condensed mass $M$ that the premises do not fix (measured for niobium in [5]);
+\item stationary gravity and relativistic motion: $q\Phi=nh-\oint(\mu_c/c^2)u_i\,dx^i$ for a comoving condensate, with $\mu_c$ including rest energy;
+\item a temperature gradient in a loop of two materials, through a normal current;
+\item small rings: the fluxoid stays stepped while $\Psi\ne0$, but the energy may have $h/e$ parts.
+\end{itemize}
+
+\heading{Fractional steps or none}
+A ring of junctions with energies $-s_jE_J\cos\gamma_j$ has an invariant sign $\prod s_j$. For one reversed junction, $\vartheta=2\pi\Phi q/h$ and $\beta_L=4\pi^2LE_Jq^2/h^2$,
+\[
+ \vartheta=\beta_L\sin\vartheta .
+\]
+Nonzero minima exist for $\beta_L>1$ and tend to half a quantum as $\beta_L\to\infty$. A junction current $\propto\sin\gamma$ vanishes at $0$ and at $\pi$; what moves to $\pi$ is the energy minimum. In a gauge with all couplings positive, $\Psi$ is antiperiodic (A02 fails); otherwise the minimum carries a built-in offset. At finite inductance $L$ the junction current crosses every loop, so A04 fails too. Half quanta in three-junction cuprate rings are reported in [6] (search result only).
+
+A built-in gradient gives an arbitrary offset. A cut ring or a normal ring has no steps. If slips change the winding, the equilibrium \emph{mean} flux is continuous in the applied field; a thick ring still gives a step in each measurement. A sector with weak screening is not stepped even alone, because it carries current. Condensates of anyons were not analysed.
+
+\newpage\banner{F05 / FREQUENCY AND EXPERIMENT}
+\titleline{The time component}
+The junction phase step $\gamma=\theta_2-\theta_1-(q/\hbar)\int_1^2A\cdot dl$ is gauge invariant. A12 and $E=-\nabla\phi-\partial_tA$ give
+\[
+ \frac{d\gamma}{dt}=\frac{qV}{\hbar},\qquad V=\int_1^2E\cdot dl-\frac{\mu_2-\mu_1}{q},
+\]
+so under A13 a constant $V$ gives the fundamental frequency
+\[
+ \boxed{f=\frac{|qV|}{h}} .
+\]
+A $\sin2\gamma$ junction keeps A12 and oscillates at $2f$. A shifted electrode law $\hbar\partial_t\theta_j+q\phi_j=-\mu_j-\delta_j$ with $\delta_2-\delta_1=-\kappa qV$ keeps the other premises and gives $f=|1+\kappa|\,|qV|/h$.
+
+\textbf{Relation to the flux.} In a ring with one junction, $\gamma=2\pi n-q\Phi/\hbar$ between slips, and A12 reduces to Faraday's law. The step $h/q$ and the ratio $f/V=q/h$ are the space and time parts of one phase rule. The flux needs A03--A06 on a loop; the frequency needs A12 and A13 at a junction. For exact eigenstates the pair amplitude turns at $\Delta E/\hbar$, which is $E=\lambda\omega$ for one pair; sharing $\lambda$ with radiation uses the linkage premises of P112.
+
+\heading{Experimental constraints}
+Tsai, Jain and Lukens [7] drove an indium microbridge and a niobium junction with a copper barrier and found the same voltage--frequency ratio to at least 2 parts in $10^{16}$. This separates a material-independent coupling from a material-dependent one for these junctions. It does not test the value of $q$, the flux premises, A11 or pairing. Two junctions 7.2 cm apart in height showed an emf below $10^{-22}$ V against a redshift term of $2.35\times10^{-21}$ V [8]. The value of $q$ rests on the observed flux steps $hc/2e$, in Gaussian units [1]; no uncertainty was read. Reported $h/4e$ and $h/6e$ magnetoresistance periods [9] do not by themselves separate higher charge from harmonics. A proposed test of A11, not performed: look for an $h/e$ part in a ring with circumference comparable to $\hbar v_F/\Delta$.
+
+\newpage\banner{VERIFICATION AND OPEN QUESTIONS}
+\heading{Alternative routes and comparison}
+The step follows either from the current-law premises above or from an energy density in $k$ that is even and strictly convex. The two share A01--A04 and A07, so they are not independent confirmations. The first divergence between a single charged particle and a pair condensate is the single-valued factor: $e^{i\varphi}$ for the pair field, $e^{i\varphi/2}$ for an electron.
+
+\heading{Verification}
+Exact symbolic, rational and finite-matrix checks only; no simulation and no new measurement. Run from the repository root:
+
+\texttt{.venv/bin/python experiments/R252/check.py}
+
+It covers the winding algebra, the countermodels, the four-mode states, the eight-level pair-field spectra, the inequalities and the reviewer's own checks. It does not check the contour estimate numerically, the Byers--Yang argument or any measurement.
+
+\heading{Corrections}
+An internal review by a separate worker, not peer review, led to these changes. The first premise list put gauge covariance inside the zero-current premise. The frequency result lacked A13; single-valuedness and gauge covariance are redundant for it. A second round corrected the description of the reversed junction. One order parameter had been marked as needed without a valid witness. The pair-field ring lacked the range where a condensate exists, and the exponential bound was shown only at multiples of $h/2e$.
+
+\heading{Open questions}
+Why do electrons condense in pairs in a given material? Can the premise of one field be tested on its own? Do flux steps agree between materials at high precision? A decisive next test is a self-consistent treatment of the finite ring, with non-uniform profiles, against a measured $h/e$ part.
+
+\heading{References}
+\small
+{\sloppy [1] B. Deaver, W. Fairbank, Phys. Rev. Lett. 7, 43; R. Doll, M. N\"abauer, ibid. 7, 51 (1961). [2] N. Byers, C. N. Yang, Phys. Rev. Lett. 7, 46 (1961). [3] E. Babaev, arXiv:cond-mat/0111192. [4] F. Loder et al., arXiv:0709.4111; Yu. Barash, arXiv:0711.4338. [5] J. Tate et al., Phys. Rev. Lett. 62, 845 (1989). [6] C. Tsuei et al., Phys. Rev. Lett. 73, 593 (1994). [7] J. Tsai, A. Jain, J. Lukens, Phys. Rev. Lett. 51, 316 (1983). [8] A. Jain, J. Lukens, J. Tsai, Phys. Rev. Lett. 58, 1165 (1987). [9] J. Ge et al., arXiv:2201.10352.\par}
+
+\textbf{How far the sources were read.} [1] and [6]: search results only. [2]: title page only. [3], [5], [7], [8]: abstracts. [4]: Loder et al.\ as an abstract summary, Barash as a search result. [9]: abstract summary. No full text was read.
+
+Parents: P112/F05 (shared action constant), P130/F01 (exchange sign).
+\finalpage
+\end{document}

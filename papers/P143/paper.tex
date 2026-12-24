@@ -1,0 +1,176 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P143 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces a largest mass for white dwarfs?}
+\textit{A conditional reconstruction of the mass limit, with the premises removed one at a time}
+
+\heading{Abstract}
+A white dwarf is a cold star held up by its electrons. We ask which premises give it a largest mass and which give the value. In a one-species quantum model with relativistic kinetic energy and Newtonian attraction in three dimensions, a finite largest particle number follows for either statistics. In the cold ideal gas the energy is bounded exactly when $M\le M_*$, and every static spherical star has $M<M_*$, with $M_*=1.456\,M_\odot$ for two nuclear mass units per electron. All results are conditional and the ingredients are known physics. No novelty and no new measurement is claimed.
+
+\heading{Research question and prior knowledge}
+Two premises could be confused: the one that makes a limit exist and the one that sets its size. Fowler (1926) supported white dwarfs by degenerate electrons without a limit; Anderson, Stoner and Chandrasekhar (1929--1935) added relativity and found one; Landau (1932) gave the scaling argument. These are recalled from memory; the sources were not opened. The many-body derivation of the Chandrasekhar theory is due to Lieb and Thirring and to Lieb and Yau [1], seen here only as a search summary. The excluded inputs are the Chandrasekhar mass and polytrope tables.
+
+\heading{Definitions}
+$n$ is the electron number density (m$^{-3}$), $\mu_e$ the nuclear mass per electron in atomic units, $\rho=\mu_em_un$, $m(r)$ the mass inside $r$, $M$ the total mass, $N=M/\mu_em_u$. $\Omega<0$ is the gravitational energy. $k$ is a wave vector, $p=\hbar k$. Two senses of ``largest mass'': \textit{energy}, above it the energy has no lower bound; \textit{static}, no spherical star in balance above it.
+
+\heading{Assumptions}
+\textbf{A01} momentum is a wave operator, $\hbar>0$.\\
+\textbf{A02} electron kinetic energy $t(p)=\sqrt{p^2c^2+m_e^2c^4}-m_ec^2$.\\
+\textbf{A03} at most two electrons per phase-space cell $(2\pi\hbar)^3$ (exclusion [2]).\\
+\textbf{A04} three flat space dimensions; Newtonian attraction $Gm_1m_2/r^2$.\\
+\textbf{A05} gravity comes from rest mass only.\\
+\textbf{A06} electrons stay with nuclei, which give mass and no pressure; $\mu_e$ is constant.\\
+\textbf{A07} zero temperature; no other force, no rotation, no magnetic field.\\
+\textbf{A08} local Fermi gas: each volume element is a filled Fermi sphere (semiclassical).
+
+The STO module supplies no premise here; nothing was looked up in it.
+
+\newpage\banner{F01 / EXISTENCE}
+\titleline{A limit without a gas law and without exclusion}
+Take a \textit{one-species model}: particles with kinetic mass $m_e$ and gravitating mass $m_b=\mu_em_u$,
+\[H=\sum_it(p_i)-Gm_b^2\sum_{i<j}|x_i-x_j|^{-1}.\]
+It uses A01, A02, A04--A07, not A03 or A08. Separate nuclei and Coulomb forces are not treated.
+
+\heading{Few particles are bounded}
+A standard inequality (Kato, Herbst; source not opened) is $\langle1/|x|\rangle\le(\pi/2)\langle|k|\rangle$. Apply it to each pair and average over the two particles. Each particle is in $N-1$ pairs. With $t\ge c|p|-m_ec^2$,
+\[H\ge\Big(\hbar c-\tfrac\pi4(N-1)Gm_b^2\Big)\sum|k_i|-Nm_ec^2 .\]
+So $H$ is bounded below for $N\le1+4\hbar c/\pi Gm_b^2$, whatever the statistics.
+
+\heading{Many particles collapse}
+In a cube of side $L$ all distances are at most $\sqrt3L$. For fermions fill the $N=2\nu^3$ lowest sine modes; then $\sum\langle|k_i|\rangle\le\sqrt3\pi\nu N/L$ and, with $t\le cp$,
+\[\langle H\rangle\le\frac1L\Big[\sqrt3\pi2^{-1/3}\hbar cN^{4/3}-\frac{Gm_b^2N(N-1)}{2\sqrt3}\Big].\]
+For large $N$ the bracket is negative and $\langle H\rangle\to-\infty$ as $L\to0$. For bosons the kinetic term grows as $N$ only, and collapse occurs once $N>1+6\pi\hbar c/Gm_b^2$. Boundedness at $N$ implies it at $N-1$. Hence
+\[\boxed{\text{a finite }N_{\max}\ge1+\frac{4\hbar c}{\pi Gm_b^2}\text{ exists for either statistics.}}\]
+
+\heading{What exclusion changes}
+The size. For hypothetical bosons with $m_b=2m_u$ the threshold mass lies between $1.8\times10^{11}$ and $2.7\times10^{12}$ kg. For fermions the collapse bound is of order $(\hbar c/Gm_b^2)^{3/2}$ particles; the matching lower bound is imported [1].
+
+\heading{Scaling picture}
+$N$ particles in radius $R$ have kinetic energy of order $\hbar cN^{4/3}/R$ and gravity $-Gm_b^2N^2/R$. The powers of $R$ are equal. So the sign of the sum, and not the size of the star, decides.
+
+\newpage\banner{F01 / THE SHARP THRESHOLD}
+\titleline{The cold gas}
+With A03 and A08, $n=p_F^3/3\pi^2\hbar^3$. The pressure is $P=Af(p_F/m_ec)$ with $f'=8x^4/\sqrt{1+x^2}\le8x^3$, $f(0)=0$. So
+\[P\le K\rho^{4/3},\qquad K=\frac{(3\pi^2)^{1/3}\hbar c}{4(\mu_em_u)^{4/3}},\]
+and the energy density obeys $3K\rho^{4/3}-nm_ec^2\le u\le3K\rho^{4/3}$.
+
+\heading{Reference star}
+For $P=K\rho^{4/3}$ write $\rho=\rho_c\theta^3$, $r=\alpha\xi$, $\alpha^2=K\rho_c^{-2/3}/\pi G$. Then $\xi^{-2}(\xi^2\theta')'=-\theta^3$, $\theta(0)=1$, and the mass $M_*=4\pi\omega(K/\pi G)^{3/2}$, $\omega=-\xi_1^2\theta'(\xi_1)$, does not depend on $\rho_c$.
+
+\heading{Balance theorem}
+\textit{A spherical star of finite radius, bounded density, absolutely continuous pressure $0<P\le K\rho^{4/3}$ (strict somewhere), $P(R_0)=0$ and $-P'\ge G\rho m/r^2$ has $m(R_0)<M_*$.}
+
+Take any bounded spherical $\rho_1$ of the same mass, non-increasing in a ball. Let $T(r)$ hold in $\rho_1$ the mass that $r$ holds in $\rho$; put $\lambda_1=T'$, $\lambda_2=T/r$, $t=\lambda_1/\lambda_2$, $\phi=1/\lambda_2$.
+
+1. $|\Omega_1|=G\int m\,dm/T\le\int(-P')\,\phi\,r\,d^3x$.
+
+2. By parts, using $3\phi+r\phi'=(4\lambda_2-\lambda_1)/\lambda_2^2$: $|\Omega_1|\le\int P\,(4-t)\lambda_2^{-1}d^3x$.
+
+3. Mass conservation gives $U_1\equiv\int3K\rho_1^{4/3}d^3x=\int3K\rho^{4/3}t^{-1/3}\lambda_2^{-1}d^3x$.
+
+4. With $s=t^{1/3}$, $s^4-4s+3=(s-1)^2(s^2+2s+3)\ge0$, so $4-t\le3t^{-1/3}$. Hence $|\Omega_1|\le U_1$, strictly if $P<K\rho^{4/3}$.
+
+If $m(R_0)\ge M_*$, take $\rho_1$ equal to the reference profile times $m(R_0)/M_*$. The virial identity and scaling give $|\Omega_1|=(m(R_0)/M_*)^{2/3}U_1\ge U_1$, a contradiction. $\square$
+
+\heading{Energy}
+Steps 1--4 with $\rho$ the reference star, and then a change of amplitude, give $|\Omega|\le(M/M_*)^{2/3}U$ for every non-increasing density; Riesz rearrangement (standard, not opened) gives it for every density. So $E\ge[1-(M/M_*)^{2/3}]U-Nm_ec^2$. Above $M_*$ squeezing the reference profile gives $E\to-\infty$. The step is a mass transport argument of a known kind.
+
+\heading{Every smaller mass occurs}
+With $a=1/(1+x_c^2)$ the balance equation is continuous in $a$. The mass tends to $M_*$ as $a\to0$ and to zero as $a\to1$. By continuity each $M\in(0,M_*)$ has a static star.
+
+\newpage\banner{F02 / THE NUMBER}
+\titleline{Number, constants, composition}
+Inserting $K$,
+\[\boxed{M_*=\frac{\sqrt{3\pi}}2\,\omega\,\Big(\frac{\hbar c}G\Big)^{3/2}\frac1{m_u^2\,\mu_e^2}},\qquad6.89684\le\xi_1\le6.89686,\quad2.0182359\le\omega\le2.0182360 .\]
+\heading{Numerical verification}
+$\omega$ is defined by a differential equation. It is enclosed by Taylor steps of order 14 in interval arithmetic with a Lagrange remainder over a verified box (Python 3.12, \texttt{mpmath} intervals, 40 digits). The same code encloses the exact $n=5$ solution. A separate worker's code gives an overlapping, tighter interval. A uniform ball as trial density proves $\omega<2.43$ without integration. No physical process is simulated. Command: \texttt{python experiments/R254/check.py}.
+
+\heading{Constants and composition}
+With CODATA 2018 values and $GM_\odot=1.3271244\times10^{20}$ m$^3$s$^{-2}$:
+\begin{center}
+\begin{tabular}{llr}
+matter & $\mu_e$ (atomic mass$/Z$) & $M_*/M_\odot$\\ \hline
+$^{12}$C & 2.0000 & 1.456\\
+$^{16}$O & 1.9994 & 1.457\\
+$^{56}$Fe & 2.1513 & 1.259
+\end{tabular}
+\end{center}
+For $g$ spin states $M_*\propto(2/g)^{1/2}$. $M_*$ is a supremum of the ideal model: it is approached as the central density grows and the radius shrinks to zero.
+
+\heading{Alternative route}
+F01 gives existence without the gas law. It uses A01, A02 and A04--A07, not A03 or A08, and a different inequality. It does not give the value.
+
+\newpage\banner{F03 / REMOVAL}
+\titleline{One premise at a time}
+\textbf{Non-relativistic electrons.} $P\propto\rho^{5/3}$. The energy is bounded for every mass, and $MR^3=4\pi\omega_{3/2}\xi_{3/2}^3(5K_5/8\pi G)^3$ with $P=K_5\rho^{5/3}$: a star of every mass. A finite threshold needs $t\propto p$ at large $p$.
+
+\textbf{$\hbar=0$.} Two classical particles at rest have no lowest energy; there is no static fluid star.
+
+\textbf{Exclusion.} Four states per cell keeps every other premise and gives $M_*/\sqrt2$. Bosons still have a limit (F01), so exclusion is not needed for existence in the one-species model.
+
+\textbf{Dimension $D$.} Squeezing by $\lambda$ multiplies the massless kinetic energy by $\lambda$ and flux-law gravity by $\lambda^{D-2}$. In $D=4$ there is no ground state at any mass. In $D=2$ the energy is bounded for every mass, by H\"older's inequality for the logarithm, and static stars of every mass exist.
+
+\textbf{Repulsion.} A long-range repulsion $km_1m_2/r^2$ replaces $G$ by $G-k$; at $k\ge G$ nothing binds. A stiff core $+a\int\rho^\gamma$, $\gamma>4/3$, bounds the energy for every mass, since $\int\rho^{4/3}\le M^{1-\vartheta}(\int\rho^\gamma)^\vartheta$, $\vartheta=1/3(\gamma-1)<1$.
+
+\textbf{Force law.} A softened potential $-(r^2+b^2)^{-1/2}$ has no threshold. An attraction never stronger than $1/r$ and equal to it at short distance, such as Yukawa, keeps the same energy threshold. For Yukawa static stars this is not shown: the inward field is at most $Gm/r^2$, the wrong side for the balance theorem. A finite range alone is not enough: a square well has no threshold.
+
+\heading{Counterexamples that failed}
+Exclusion was first expected to be needed for a limit; bosons refute that. The virial identity alone does not bound $M$. An orbit comparison of the differential equations gave no ordering.
+
+\newpage\banner{F04 / CORRECTIONS}
+\titleline{Which way each correction goes}
+\textbf{General relativity} (static, spherical; Tolman--Oppenheimer--Volkoff, imported). With $\rho$ the total mass-energy density, $-P'\ge G\rho m/r^2$, and $\rho\ge\rho_{\rm rest}$. So $P\le K\rho^{4/3}$, and $P/K\rho^{4/3}$ has a maximum below 1. Every static star of this matter has gravitational mass below $M_*$, with a strict margin. A Newtonian source that includes internal energy, with the force acting on it too, also obeys the static bound, but then $E\to-\infty$ for every $N$. No other source is examined.
+
+\textbf{Electric forces.} Wigner--Seitz spheres give $-\frac9{10}Z^{2/3}e^2/r_e$ per electron, $r_e^3=3/4\pi n$ (Gaussian units), so $K\to K(1-\beta)$, $\beta=\frac65(4/9\pi)^{1/3}\alpha Z^{2/3}$. Carbon: $\beta=0.0151$, limit $1.423\,M_\odot$. Exchange is not included.
+
+\textbf{Electron capture.} Fewer electrons at the same density lowers $P$: the limit falls. \textbf{Composition} varying with radius in any way still has $\mu_e\ge1$, so every such static star of electron pressure has $M<4M_*(\mu_e{=}2)\approx5.8\,M_\odot$. Matter at nuclear density is outside the premises.
+
+\textbf{Temperature}, fixed entropy per electron $s$: $u=\hbar cn^{4/3}C(s)$ for the massless gas and $\partial C/\partial s\ge0$. The energy threshold becomes $M_*[C(s)/C(0)]^{3/2}$, also for the massive gas by the two-sided bound on $t(p)$, and $C\to\infty$. At fixed temperature the $n^{4/3}$ coefficient does not change (standard, not derived).
+
+\textbf{Rotation} adds $E_{\rm rot}\ge0$. With only total angular momentum fixed the energy threshold stays at $M_*$: a small distant mass can carry it. With that of each element fixed, a uniform squeeze is halted, but equilibria above $M_*$ are not constructed. Literature values: about 3--4\% for uniform and factors up to 2--3 for differential rotation [3].
+
+\textbf{Magnetic field.} A frozen tangled field with $B\propto n^{2/3}$, treated as isotropic, adds $bn^{4/3}$: the limit becomes $M_*(1+b/C_0)^{3/2}$, $C_0=3K(\mu_em_u)^{4/3}$, without bound in $b$. Static stars then have masses from $M_*(b/C_0)^{3/2}$ to that limit. A fixed field does not change the leading coefficient (standard, not derived).
+
+\newpage\banner{F05 / EVIDENCE}
+\setlength{\parskip}{4pt}
+\titleline{One observation and its limits}
+Sirius B has a mass from its orbit of $1.018\pm0.011\,M_\odot$ and a radius $0.008098\pm0.000046\,R_\odot$ from a model atmosphere (internal errors) [4]. The cold ideal gas with $\mu_e=2$ at this mass gives
+\begin{center}
+\begin{tabular}{ll}
+electrons & radius\\ \hline
+non-relativistic & $0.01269\,R_\odot$\\
+relativistic, massive & $0.00802\,R_\odot$
+\end{tabular}
+\end{center}
+The first misses by 57\%. The second agrees within 1\%. Temperature, Coulomb forces and the envelope are omitted. The test separates A02 from its non-relativistic limit; it does not measure $M_*$. ZTF J1901+1458 has a radius of $2140^{+160}_{-230}$ km and a mass of 1.327--1.365 $M_\odot$ [5], but that mass is read from theory and is not an independent test. Type Ia supernovae arise from white dwarfs through several channels, some below the limit [6]; the theorem does not say where a star explodes.
+
+\textit{Relation to other cases.} The inverse square [7] enters through its short-distance form; the dimension count is that of atom stability [8]; exclusion is from [2], the energy--momentum relation from [9].
+
+\heading{Comparison of verdicts}
+Energy / static / value. N = needed, R = redundant, U = unresolved. A verdict holds within the premise set. Where S is U, V refers to the energy threshold only. Hot static stars are built only for the massless gas.
+\begin{center}\small
+\begin{tabular}{p{0.62\linewidth}ccc}
+premise & E & S & V\\ \hline
+relativistic kinetic energy; $\hbar>0$; three dimensions; attraction; no long-range repulsion & N & N & N\\
+exclusion (E: one-species model) & R & U & N\\
+no short-range repulsion; inverse square at short distance & N & U & N\\
+inverse square at large distance & R & U & R\\
+local Fermi gas (E: one-species model) & R & U & U\\
+gravity from rest mass only & N & R & N\\
+zero temperature, for one limit at all entropies & N & U & N\\
+no frozen magnetic field (idealised) & N & N & N\\
+no rotation, total angular momentum fixed & R & U & R\\
+no rotation, each element's angular momentum fixed & U & U & U\\
+fixed composition (S: electron pressure) & U & R & N
+\end{tabular}
+\end{center}
+\heading{Corrections, open questions and checks not performed}
+An internal review by a separate worker (not peer review) found that a claim for every finite-range attraction was false and that the static sense, temperature and composition were stated too broadly or too weakly; see the run record. Open: uniqueness and stability of the equilibria; the exact many-body constant; static stars under short-range changes of the force; rotating stars; matter at nuclear density. Not performed: any fit, any finite-temperature star model, any stability analysis.
+
+\heading{References}
+\footnotesize
+{\sloppy [1] E. Lieb, H.-T. Yau, Commun. Math. Phys. 112, 147 (1987), search summary. [2] EUREKA P130. [3] P. Ghosh, J. C. Wheeler, arXiv:1609.07742, introduction, citing Ostriker and Bodenheimer (1968). [4] H. Bond et al., arXiv:1703.10625. [5] I. Caiazzo et al., arXiv:2107.08458. [6] A. Ruiter, I. Seitenzahl, arXiv:2412.01766, abstract. [7] EUREKA P116. [8] EUREKA P125. [9] EUREKA P133.\par}
+\finalpage
+\end{document}

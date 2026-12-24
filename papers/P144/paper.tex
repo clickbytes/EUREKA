@@ -1,0 +1,169 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P144 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What makes critical exponents universal?}
+\textit{Which premises give equal exponents, and where they are proven}
+
+\heading{Abstract}
+Very different systems share critical exponents. We ask which premises force this, without assuming universality or a renormalization group. A sufficient condition is that two systems have the same leading singular free energy, in temperature and conjugate field, after smooth nonzero rescalings; the same zero-field free energy gives only the heat-capacity exponent. Mean field and homogeneity give the familiar relations. Exactly solvable models show that dimension, symmetry and range do not suffice. For $2<D<4$, equality of all exponents is proven here for the spherical model with any finite-range coupling whose dispersion is nonnegative, zero only at $q=0$ and quadratic there, and equality of the heat-capacity singularity for decorated diamond lattices. Nothing is proven for real materials. The results are conditional, the ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Mean field (van der Waals, Weiss, Landau), Onsager's solution, homogeneity (Widom, Kadanoff, Fisher) and Wilson's renormalization group are recalled from memory. Giuliani, Greenblatt and Mastropietro proved that weakly perturbed two-dimensional Ising models have the nearest-neighbour scaling limit of energy correlations [1] (abstract read). The search for prior work was short. A premise is called needed when a model breaks it, keeps the other listed premises and loses the result. Domain: classical equilibrium, static exponents.
+
+\heading{Definitions}
+$t=(T-T_c)/T_c$; $h$ is the conjugate field and $m$ the order parameter, in units that make $f$ an energy density. $D$ is the space dimension. $\alpha,\beta,\gamma,\delta,\nu,\eta$ are the leading powers of the heat capacity, spontaneous order, susceptibility, critical isotherm, correlation length and critical correlation decay. The \textit{singular part} of a free energy is what remains after removing its smooth background.
+
+\heading{Assumptions}
+{\small\textbf{A01} (imported): canonical weight $e^{-H/kT}$ (P127/F01).\\
+\textbf{A02} (mean field): $g=\min_m(f-hm)$ with $f\in C^4$; unique minimum at $t=0$; $f_{mm}(t,0)\simeq2at$, $a>0$; $f(0,m)-f(0,0)\simeq bm^4$, $b>0$; $f_m(t,0)=0$.\\
+\textbf{A03} (scaling): homogeneous singular free energy with nonzero amplitudes; homogeneous correlations; fluctuation formula for $\chi$; hyperscaling; stability.\\
+\textbf{A04} (flow): an exact map on finitely many couplings, a shared smooth hyperbolic fixed point, one relevant thermal and one relevant field direction, transverse controls ($u_t=ct+O(h^2)$, $u_h=kh(1+O(t,h^2))$, $c,k\ne0$), no dangerous irrelevant variable, nonzero amplitudes.\\
+\textbf{A05} (models): the stated Hamiltonians.\par}
+No premise on phase transitions from the pinned theory text (STO) was found or used.
+
+\heading{The sufficient condition}
+\[
+ f_{i,\rm sing}(t,h)\simeq c_iF(u_i(t),k_ih),\qquad c_i,k_i\ne0,\quad u_i(0)=0,\ u_i'(0)\ne0,
+\]
+for the leading term and the derivatives that define the observables. Then $\alpha,\beta,\gamma,\delta$ are equal where they exist. For $\nu,\eta$ the same is needed for the correlations. With $h=0$ alone only $\alpha$ follows: on a bipartite lattice the ferromagnet and the antiferromagnet share the zero-field free energy, and only the first has a divergent uniform susceptibility. The condition is close to the conclusion. The content is in proving it.
+
+\newpage\banner{F01 / MEAN FIELD}
+\titleline{An analytic free energy is not enough}
+Under A02, $f(t,m)-f(t,0)=A(t)m^2+C(t)m^3+B(t,m)m^4$ with $A\simeq at$ and $B\to b$. A unique minimum at $t=0$ forces $C(0)=0$. Global minimizers tend to zero with $t,h$ and solve
+\[
+ h=2Am+3Cm^2+4bm^3+o(m^3)+o(tm).
+\]
+\textbf{1.} $t<0$, $h=0$: with $m=\sqrt{|t|}\,u$ the scaled free energy tends to $-au^2+bu^4$, so $|m|\simeq\sqrt{a|t|/2b}$.\\
+\textbf{2.} $\chi^{-1}=f_{mm}$ equals $2at$ above and $4a|t|$ below.\\
+\textbf{3.} $t=0$: $h\simeq4bm^3$.\\
+\textbf{4.} $g=f(t,0)-a^2t^2\theta(-t)/4b+o(t^2)$; the heat capacity jumps.
+\[
+ \boxed{(\alpha,\beta,\gamma,\delta)=(0,\tfrac12,1,3).}
+\]
+The constants $a,b,T_c$ enter amplitudes only. Evenness $f(t,-m)=f(t,m)$ is not needed once $f_m(t,0)=0$: the two branches differ by $o(t^2)$. For the pointwise heat-capacity jump one branch must stay lower.
+
+\heading{Countermodels}
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.36\linewidth}p{0.34\linewidth}}
+broken & $f$ (others kept) & result\\ \hline
+$b>0$ & $tm^2+m^6$ & $\beta=\frac14$, $\delta=5$\\
+simple zero & $t^3m^2+m^4$ & $\beta=\frac32$, $\gamma=3$\\
+unique minimum & $tm^2+m^4(m^2-1)^2$ & first order\\
+$C^4$ & $tm^2+m^8/(m^4+|t|^{3/2})$ & $\beta=\frac5{12}$, $\gamma=1$, $\alpha'=\frac16$\\
+$f_m(t,0)=0$ & $tm^2+m^4-tm$ & $m(t,0)\simeq(t/4)^{1/3}$
+\end{tabular}
+\end{center}
+Smoothness is what matters, not analyticity: beyond $C^4$ it is redundant. The minimum form alone says little, since a Legendre transform always writes a concave $g$ as a minimum. Where fluctuations can be neglected is not derived.
+
+\newpage\banner{F02 / SCALING RELATIONS}
+\titleline{Which relation needs the dimension}
+Let $g_s=|t|^{2-\alpha}\Phi_\pm(h/|t|^\Delta)$ with nonzero $\Phi_\pm(0)$, $\Phi_-'(0^+)$, $\Phi_\pm''(0)$ and $\Phi(x)\simeq Bx^{(2-\alpha)/\Delta}$. Differentiation gives $\beta=2-\alpha-\Delta$, $\gamma=2\Delta+\alpha-2$, $\delta=\Delta/\beta$. Hence
+\[
+ \boxed{\alpha+2\beta+\gamma=2,\qquad\gamma=\beta(\delta-1).}
+\]
+Let $G=r^{-(D-2+\eta)}\Psi(r/\xi)$, $\xi\propto|t|^{-\nu}$, $\eta<2$, with finite nonzero $\int x^{1-\eta}\Psi\,dx$, and $\chi=\int G\,d^Dr/kT$. Then $\int G\,d^Dr\propto\xi^{2-\eta}$, so $\gamma=\nu(2-\eta)$. If $g_s\xi^D$ stays finite and nonzero (hyperscaling), then $2-\alpha=D\nu$. Only this relation contains $D$.
+
+\heading{Rushbrooke from stability}
+Take $T<T_c$ on the branch $h\to0^+$. There $C_H-C_M=T(\partial_TM)^2/\chi$, and stability gives $C_M\ge0$. With $-\partial_TM\ge c_1|t|^{\beta-1}$, $\chi\le c_2|t|^{-\gamma'}$, $C_H\le c_3|t|^{-\alpha'}$,
+\[
+ \boxed{\alpha'+2\beta+\gamma'\ge2.}
+\]
+Homogeneity is not used. $\alpha'$ belongs to the total $C_H$.
+
+\heading{Countermodels}
+\textbf{Widom.} Add a tricritical system, $(\beta,\gamma,\delta)=(\frac14,1,5)$, to the $D=3$ spherical model, $(\frac12,2,5)$. The sum has $(\frac14,2,5)$, with $\gamma$ above $T_c$: $\beta(\delta-1)=1\ne2$.\\
+\textbf{Strict Rushbrooke.} Mean field plus $-|t|^{3/2}$: $\alpha'+2\beta+\gamma'=\frac52$.\\
+\textbf{Stability.} $g=-h|t|^{1/4}-h^2/2|t|$ at small $h$ (hypothetical): $C_M<0$ and the sum is $\frac32$.\\
+\textbf{Amplitudes.} $g_s=-(t^6+h^4)^{1/3}$ is homogeneous and concave, but has no $\beta$ and no $\gamma$.\\
+\textbf{Correlations.} Two fields with $(\nu,\eta)=(1,\frac14)$, $(\frac12,0)$: $\gamma=\frac74$, but $\nu(2-\eta)=2$.\\
+\textbf{Fluctuation formula.} Noise $\propto1/(r+q^2)$, rate $r+q^2$, $D>4$: $G_q=(r+q^2)^{-2}$, $\chi=1/r$, so $\gamma=1\ne\nu(2-\eta)=2$.\\
+\textbf{Hyperscaling.} Spherical model, $D=5$, $t>0$: $2-\alpha=2$, $D\nu=\frac52$.
+
+\newpage\banner{F03 / EXACT MODELS}
+\titleline{Not mean field, and not fixed}
+\textbf{Mean spherical model.} Real spins on a cubic lattice, $H=-J\sum s_is_j-h\sum s_i$, with $\sum\langle s_i^2\rangle=N$ fixed by a multiplier. The weight is Gaussian: $m=h/r$, $G_q=kT/(r+E_q)$, $E_q=2J\sum_a(1-\cos q_a)$, and
+\[
+ m^2+kT\,W(r)=1,\qquad W(r)=\int_{BZ}\frac{d^Dq}{(2\pi)^D}\frac1{r+E_q}.
+\]
+With $kT_c=1/W(0)$: $W(0)-W(r)=W(0)(t+m^2)/(1+t)$. For $2<D<4$ small $q$ dominate and $W(0)-W(r)\propto r^{D/2-1}$, so $h\simeq cm(t+m^2)^{2/(D-2)}$. At $h=0$, $C=k/2-r'(T)/2$ above $T_c$ and $k/2$ below. Hence
+\[
+ \boxed{\alpha=\tfrac{D-4}{D-2},\ \beta=\tfrac12,\ \gamma=\tfrac{2}{D-2},\ \delta=\tfrac{D+2}{D-2},\ \nu=\tfrac1{D-2},\ \eta=0.}
+\]
+$\gamma,\nu,\alpha$ are read above $T_c$: below it the susceptibility is infinite and there is no correlation length. For $D>4$ mean-field values return; $D=4$ has logarithms.
+
+\heading{Exponents that vary continuously}
+A Gaussian spin wave in $D=2$, $H=\frac J2\int(\nabla\theta)^2$ with a short-distance cutoff, has
+\[
+ \langle\cos p[\theta(r)-\theta(0)]\rangle\propto r^{-\eta_p},\qquad\eta_p=p^2kT/2\pi J.
+\]
+This is a line of critical points without thermal exponents. Baxter's eight-vertex solution, quoted from eq.~(7) of [2], has $\alpha=2-\pi/\mu$, $\beta=\pi/16\mu$, $\gamma=7\pi/8\mu$, $\nu=\pi/2\mu$, with $\mu$ set by the couplings. It was not rederived.
+
+\heading{Range and degeneracy (spherical model)}
+For couplings $\propto r^{-D-\sigma}$, $0<\sigma<2$, $\sigma<D<2\sigma$, one has $E_q\propto|q|^\sigma$ and
+\[
+ \gamma=\frac\sigma{D-\sigma},\quad\delta=\frac{D+\sigma}{D-\sigma},\quad\nu=\frac1{D-\sigma},\quad\eta=2-\sigma,\quad\alpha=\frac{D-2\sigma}{D-\sigma}.
+\]
+The finite-range dispersion $E_q=[\sum_a2(1-\cos q_a)]^2\simeq q^4$ gives $\gamma=4/(D-4)$ for $4<D<8$: at $D=5$, $\gamma=4$ against $1$. Short range, dimension and symmetry are not enough.
+
+\newpage\banner{F04 / FIXED POINTS}
+\titleline{Where the condition is proven}
+Under A04, iteration of the recursion gives, for the leading term,
+\[
+ f_s=|u_t|^{D/y_t}\Phi_\pm\!\big(u_h/|u_t|^{y_h/y_t},\,u_{\rm irr}|u_t|^{|y_{\rm irr}|/y_t}\big),
+\]
+so $2-\alpha=D/y_t$, $\beta=(D-y_h)/y_t$, $\gamma=(2y_h-D)/y_t$, $\delta=y_h/(D-y_h)$. Exact model flows (linear maps built to obey the recursion) show that each of these is needed: a shared fixed point, transverse controls ($u=t^3$ triples $2-\alpha$; $u_h=h+t$ would give $\beta=\frac13$), one relevant thermal direction, nonzero amplitudes, and no dangerous irrelevant variable. For the last, $f=\min_m(tm^2+vm^4+wm^6)$ obeys $f(t,v,w)=b^{-5}f(b^2t,v/b,w/b^4)$; $v=1$ gives $\beta=\frac12$ and $v=0$ gives $\frac14$. Whether hyperbolicity can be dropped is unresolved.
+
+\heading{Spherical class: all exponents}
+Take any finite-range coupling with $E_q\ge0$, zero only at $q=0$, $E_q=q\cdot Cq+o(q^2)$, $C$ positive definite. The small-$q$ integral keeps its power with a factor $(\det C)^{-1/2}$, so the equation of state, $G_q$ and $C$ keep their forms. All exponents of F03 are unchanged for $2<D<4$.
+
+\heading{Decorated diamond lattices: heat capacity}
+Replace each bond by two chains of two bonds. Summing inner spins gives exactly $K'=\ln\cosh2K$, $K=J/kT$, with a fixed point $K_*=\ln z_*$, $z_*^3=z_*^2+z_*+1$, and slope $\lambda\approx1.679$. Now replace every bond of the lattice by one finite two-terminal graph $X$. At $h=0$,
+\[
+ \boxed{f_X(T)=g_X(T)+N_{\rm bonds}f_D(K_X(T)),}
+\]
+$g_X,K_X$ analytic. All $X$ with $K_X(T_c)=K_*$, $K_X'(T_c)\ne0$ share one heat-capacity singularity. Nothing follows for the other exponents. The value $\alpha=2-\ln4/\ln\lambda$ needs a nonzero amplitude, not proved here.
+
+\heading{When the control is not transverse}
+Put an antiferromagnetic bond $-J_1$ beside two chains of coupling $J_2$, so that
+\[
+ K_X=-J_1/kT+\ln\cosh(2J_2/kT).
+\]
+Its minimum runs from $0$ to $-\ln2$ and $K_*\approx0.609$, so some $J_1$ puts it at $-K_*$. Then $u\propto-(T-T_0)^2$ and, given the amplitude, $2-\alpha$ doubles.
+
+\heading{Real materials}
+No proof here shows that a short-range lattice magnet or fluid in $D=3$ meets the condition. A decimation there creates infinitely many couplings.
+
+\newpage\banner{F05 / DEPENDENCE AND TEST}
+\titleline{What exponents depend on}
+\begin{center}\small
+\begin{tabular}{p{0.3\linewidth}p{0.62\linewidth}}
+item & status\\ \hline
+couplings in the spherical class & no dependence (derived)\\
+dimension, range, degenerate minimum & dependence (derived, spherical)\\
+symmetry, lattice topology & $y_t$ differs on hierarchical lattices: $0.747$ (Ising), $0.830$ (3-state Potts), $0.738$ ($b=3$, three chains); exponents differ if amplitudes are nonzero\\
+homogeneous couplings & decoupled domains with a smooth spread of $T_c$ remove the singularity\\
+weak random disorder & Harris: irrelevant if $D\nu>2$ (heuristic)\\
+dynamics & same static exponents; Gaussian $z=2$ relaxational, $z=4$ conserved
+\end{tabular}
+\end{center}
+
+\heading{Experimental constraint}
+Lipa et al. measured the heat capacity of liquid helium in orbit to within 2 nK of the transition: $\alpha=-0.0127\pm0.0003$ [3]. Mean field has a finite jump and no power-law term. The conformal bootstrap for the three-dimensional $O(2)$ class gives $\Delta_s=1.51136(22)$ [4], hence $\alpha=2-3/(3-\Delta_s)=-0.0153\pm0.0003$. The gap is about 6 combined standard errors if the errors are independent; [4] states an $8\sigma$ tension in $\nu$. It is open. The test concerns the class of helium, not equality between two materials.
+
+\heading{Verification and corrections}
+Exact symbolic, rational and high-precision checks; no simulation, no new measurement. The limit arguments are not machine-checked. An internal review by a separate worker found errors in the first version: the zero-field condition gives only $\alpha$; two countermodels broke a second premise; the tuned bond doubles $2-\alpha$ only; the ordered side of the spherical model was missing; and two verdicts rested on an unproven amplitude. All were corrected (R255 run record).
+
+\heading{Open questions}
+A proof for a short-range magnet or fluid in three dimensions; a nonzero amplitude on the diamond lattice; the helium gap; hyperbolicity; disorder beyond Harris; multi-component order parameters; $D=4$; quantum critical points.
+
+\heading{References}
+\small
+{\sloppy [1] Giuliani, Greenblatt, Mastropietro, arXiv:1204.4040. [2] Krčmár, Šamaj, arXiv:1610.08657. [3] Lipa et al., Phys. Rev. B 68, 174518 (2003), arXiv:cond-mat/0310163. [4] Chester et al., arXiv:1912.03324.\par}
+
+Also used: P127/F01, R255. Standard results, sources not opened: Koenigs linearization, the small-$q$ form of power-law lattice sums, the identity for $C_H-C_M$, the difference of ferromagnetic and antiferromagnetic uniform susceptibility on a bipartite lattice.
+
+Replay: \texttt{python experiments/R255/check.py}.
+\finalpage
+\end{document}

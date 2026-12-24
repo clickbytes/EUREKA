@@ -6,6 +6,8 @@
 
 [**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
 
+[Session 32 · Flux steps, Hall plateaus, white dwarfs, critical points and springs](session-32.md) · [P141](../papers/P141/paper.pdf)–[P145](../papers/P145/paper.pdf)
+
 [Session 31 · Fluctuations, fluids, charge, erasure and the third law](session-31.md) · [P136](../papers/P136/paper.pdf)–[P140](../papers/P140/paper.pdf)
 
 [Session 30 · Heat radiation, Dirac, expansion and horizons](session-30.md) · [P132](../papers/P132/paper.pdf)–[P135](../papers/P135/paper.pdf)

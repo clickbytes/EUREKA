@@ -1,0 +1,36 @@
+\small
+All results are conditional on the premises named; the ingredients are known physics. $J_i=\sigma_{ij}E_j$, $\rho$ charge density, $h=2\pi\hbar$, $\theta_i=q\Phi_i/\hbar$.
+\heading{F01 \quad Shift invariance, no steady mean acceleration, any interaction}
+\[
+ \boxed{\sigma_{xy}=\frac\rho B;\qquad\text{no plateau at fixed density}.}
+\]
+\heading{F02 \quad Independent fermions, periodic, filled gapped bands, $T=0$, static}
+\[
+ \boxed{\sigma_{xy}=-\frac{q^2}{h}\,\frac1{2\pi}\int_{BZ}F\,d^2k=C\,\frac{q^2}h,\quad C\in\mathbb Z,\quad F=i\,{\rm tr}\,P[\partial_{k_x}P,\partial_{k_y}P].}
+\]
+\heading{F03 \quad Finite torus, charges in steps of $q$, unique ground state at every flux, $T=0$, static}
+\[
+ \boxed{\overline{\sigma_{xy}}=C\,\frac{q^2}h\ \ (\text{flux average});\qquad d\text{ ground states, equal mixture: }\overline{\sigma_{xy}}=\frac Cd\,\frac{q^2}h.}
+\]
+\heading{F04 \quad Thin-torus model at filling $1/3$ (three ground states)}
+\[
+ \boxed{\sigma_{xy}=\frac13\,\frac{q^2}h.}
+\]
+\heading{F05 \quad Corrections and relation}
+\[
+ \boxed{\delta_T\le\frac{e^{-\Delta/k_BT}}{1-e^{-\hbar|\omega_c|/k_BT}},\qquad\delta_L=O\big(e^{-a\min(L_x,L_y)}\big),\qquad K_J^2R_K=\frac4h .}
+\]
+$\delta_T,\delta_L$: errors in $\sigma_{xy}h/q^2$ for clean Landau levels at fixed $\mu$ and for filled bands at one flux. The relation uses $R_K=h/e^2$ and the pairing value $K_J=2e/h$.
+\heading{Comparison by model (plateau: constant $\sigma_{xy}$ and $\sigma_{xx}=0$)}
+\begin{center}
+\begin{tabular}{lll}
+model & $\sigma_{xy}$ in $q^2/h$ & plateau in density\\ \hline
+shift invariant & $\nu$, any real filling & none\\
+two-band lattice, partly filled & varies & none\\
+filled bands, or unique ground state & integer & --\\
+$d$ ground states & $C/d$ & --\\
+plus orbitals blind to the flux & integer & yes, one mechanism\\
+finite $T$, finite frequency, one flux at small size & need not be an integer & --
+\end{tabular}
+\end{center}
+Unresolved: a mobility gap with interactions; whether flux-blind states are necessary; gaps at Coulomb fractions; edges and contacts.

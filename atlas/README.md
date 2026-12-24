@@ -1635,6 +1635,86 @@ graph TD
     P140_F01 --> P140_F05
     P140_F02 --> P140_F05
     P140_A01 --> P140_F05
+    P141_A01 --> P141_F01
+    P141_A02 --> P141_F01
+    P141_A03 --> P141_F01
+    P141_A04 --> P141_F01
+    P141_A05 --> P141_F01
+    P141_A06 --> P141_F01
+    P141_A07 --> P141_F01
+    P141_A08 --> P141_F02
+    P141_A09 --> P141_F02
+    P141_A10 --> P141_F02
+    P141_A11 --> P141_F02
+    P141_F01 --> P141_F02
+    P130_F01 --> P141_F02
+    P141_F01 --> P141_F03
+    P141_A02 --> P141_F04
+    P141_F01 --> P141_F04
+    P141_A12 --> P141_F05
+    P141_A13 --> P141_F05
+    P112_F05 --> P141_F05
+    P142_A01 --> P142_F01
+    P142_A05 --> P142_F01
+    P142_A02 --> P142_F02
+    P142_A05 --> P142_F02
+    P142_A03 --> P142_F03
+    P142_A05 --> P142_F03
+    P142_F02 --> P142_F03
+    P142_A04 --> P142_F04
+    P142_F01 --> P142_F04
+    P142_F03 --> P142_F04
+    P142_F02 --> P142_F05
+    P142_F03 --> P142_F05
+    P141_F05 --> P142_F05
+    P143_A01 --> P143_F01
+    P143_A02 --> P143_F01
+    P143_A03 --> P143_F01
+    P143_A04 --> P143_F01
+    P143_A05 --> P143_F01
+    P143_A06 --> P143_F01
+    P143_A07 --> P143_F01
+    P143_A08 --> P143_F01
+    P130_F02 --> P143_F01
+    P143_F01 --> P143_F02
+    P116_F01 --> P143_F02
+    P143_F01 --> P143_F03
+    P143_F02 --> P143_F03
+    P116_F01 --> P143_F03
+    P125_F05 --> P143_F03
+    P143_F01 --> P143_F04
+    P143_F02 --> P143_F04
+    P143_F01 --> P143_F05
+    P143_F02 --> P143_F05
+    P130_F02 --> P143_F05
+    P133_F01 --> P143_F05
+    P116_F01 --> P143_F05
+    P125_F05 --> P143_F05
+    P144_A02 --> P144_F01
+    P144_A01 --> P144_F02
+    P144_A03 --> P144_F02
+    P127_F01 --> P144_F02
+    P144_A01 --> P144_F03
+    P144_A05 --> P144_F03
+    P144_A04 --> P144_F04
+    P144_A05 --> P144_F04
+    P144_F02 --> P144_F04
+    P144_F03 --> P144_F04
+    P144_F03 --> P144_F05
+    P144_F04 --> P144_F05
+    P145_A01 --> P145_F01
+    P145_A02 --> P145_F02
+    P145_A05 --> P145_F02
+    P145_F01 --> P145_F02
+    P145_A03 --> P145_F03
+    P145_F01 --> P145_F03
+    P137_F02 --> P145_F03
+    P145_A04 --> P145_F04
+    P145_F02 --> P145_F04
+    P145_F01 --> P145_F05
+    P145_F02 --> P145_F05
+    P136_F02 --> P145_F05
+    P137_F02 --> P145_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -3560,3 +3640,94 @@ graph TD
 | F03 | Heat statement and unattainability | CONDITIONAL | C>0 and equal S(0,X) give UN; UN with finite S(0,X) and all entropy-raising steps, or reversible steps between all settings with overlap, gives HS | finite chains of isothermal and adiabatic steps | R251 |
 | F04 | Finite-bath floor | CONDITIONAL | w≥(r-g0) λ+ e^{-βΔ_B}; full rank and canonical end: kT'≥W/(βΔ_B+ln[1/(g0 λmin)]) | finite dimensions, r=rank ρ_S>g0; exact ground space unreachable for any bath dimension when both starts are full rank | R251 |
 | F05 | Residual entropy and premise matrix | CONDITIONAL | frozen units keep h(p_X); ice calorimetry 0.82±0.05 cal K^-1 mol^-1 against R ln(3/2)=0.806 | freezing is assumed; the measured value is quoted from a review and does not decide equilibrium | R251 |
+
+## [P141](../papers/P141/paper.pdf) · revision 1
+
+- **A01** One complex order parameter Psi on the material.
+- **A02** Psi is single-valued and continuous.
+- **A03** |Psi|>0 on the loop C.
+- **A04** The current density vanishes on C.
+- **A05** Where |Psi|>0, at given A the local current law vanishes at one value of grad theta only.
+- **A06** No built-in offset: where |Psi|>0, at A=0, grad theta=0 is a zero of the current.
+- **A07** Gauge covariance of the current with one constant charge q.
+- **A08** Psi is the expectation value of a product of N electron and M conjugate fields, in a symmetry-broken or large-system description.
+- **A09** Electron fields anticommute and states commute with fermion parity.
+- **A10** Pairing, an input: |N-M|=2.
+- **A11** The free energy is a local gauge-invariant functional of the charge-2e field.
+- **A12** In each electrode hbar d_t theta + q phi = -mu, mu per condensed object.
+- **A13** The junction current is a 2pi-periodic function of the phase step alone, with harmonics that have no common divisor.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Flux steps from a single-valued field | CONDITIONAL | Phi=n h/q on C | local current law; C nonzero and current free; q not fixed; the need for A01 is unresolved | R252 |
+| F02 | Charge of the condensate and flux period | CONDITIONAL | q=-(N-M)e; q in 2eZ from A08 and A09; &#124;q&#124;=2e from A10; F(Phi+h/2e)=F(Phi) from A11 | electron charge universal; without A11 a four-site ring has different energies at 0 and h/2e | R252 |
+| F03 | Corrections to the step | CONDITIONAL | thin wall Phi=(n h/q+beta Phi_ext)/(1+beta); rotation Phi=n h/q-2M Omega.S/q | long thin cylinder, beta=2 lambda_L^2/Rd; nonrelativistic rigid rotation; M not fixed | R252 |
+| F04 | Sign-reversing junction ring | CONDITIONAL | theta=beta_L sin theta, theta=2 pi q Phi/h; half quantum as beta_L grows | lumped ring with one reversed junction, no applied field | R252 |
+| F05 | Josephson frequency | CONDITIONAL | d gamma/dt=qV/hbar; fundamental frequency f=&#124;qV&#124;/h | constant electrochemical voltage; current a function of gamma alone | R252 |
+
+## [P142](../papers/P142/paper.pdf) · revision 1
+
+- **A01** No force except uniform E and B and internal forces that sum to zero (no lattice, disorder or walls); B nonzero; no steady mean acceleration.
+- **A02** Independent fermions of charge q; periodic Hamiltonian with rational flux per cell; filled bands separated by a gap; T=0; static linear response; infinite size.
+- **A03** Finite torus; charge conserved and coupled only through p-QA; every charge a multiple of q; unique ground state at every boundary flux; T=0; static linear response.
+- **A04** Lowest-level occupation model with repulsion between first and second neighbouring orbitals, couplings independent of the fluxes; not derived from a pair potential.
+- **A05** Quantum mechanics with the constant h, imported.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Shift-invariant system | CONDITIONAL | sigma_xy=rho/B | any interaction; Newtonian mixtures with interaction energy bounded below, or any kinetic energy given bounded momentum; time average | R253 |
+| F02 | Filled gapped bands | CONDITIONAL | sigma_xy=C q^2/h, C integer | torus of momenta; gap between filled and empty states at every k | R253 |
+| F03 | Flux insertion on a torus | CONDITIONAL | average sigma_xy=C q^2/h; C/d for an equal mixture of d separated states | average over the two boundary fluxes; single flux value and mobility gap not proved | R253 |
+| F04 | Thin-torus fraction | CONDITIONAL | sigma_xy=(1/3) q^2/h | filling 1/3, three ground states, gap U2; not a local two-dimensional interaction | R253 |
+| F05 | Corrections and relation | CONDITIONAL | thermal error at most exp(-Delta/kT)/(1-exp(-hbar omega_c/kT)); size error O(exp(-a min(Lx,Ly))); KJ^2 RK=4/h | clean Landau levels at fixed chemical potential; filled bands; same e and h in both effects | R253 |
+
+## [P143](../papers/P143/paper.pdf) · revision 1
+
+- **A01** Particle momentum is a wave operator, p=hbar k, hbar>0.
+- **A02** Electron kinetic energy sqrt(p^2c^2+m^2c^4)-mc^2.
+- **A03** At most two electrons per phase-space cell.
+- **A04** Three flat space dimensions; Newtonian attraction between mass elements.
+- **A05** Gravity comes from rest mass only.
+- **A06** Electrons stay with nuclei, which give mass mu_e m_u per electron and no pressure; mu_e constant.
+- **A07** Zero temperature; no other force, rotation or magnetic field.
+- **A08** Local Fermi gas (semiclassical).
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Existence and sharp threshold | CONDITIONAL | energy bounded iff M<=M*; static spherical star has M<M* | existence: one-species model, any statistics, without A03 and A08; static: finite radius, bounded density, absolutely continuous pressure | R254 |
+| F02 | Value of the limit | CONDITIONAL | M*=(sqrt(3 pi)/2) omega (hbar c/G)^(3/2)/(mu_e m_u)^2, omega in [2.0182359,2.0182360] | supremum of the cold ideal model | R254 |
+| F03 | Removal of premises | CONDITIONAL | no limit for p^2/2m or D=2; no ground state for D=4; limit survives without exclusion | verdicts hold within the premise set; several only in the energy sense | R254 |
+| F04 | Corrections | CONDITIONAL | GR, Coulomb lattice, capture lower; entropy and frozen field raise; rotation does not lower | GR spherical static; magnetic field idealised as isotropic; rotation increase imported | R254 |
+| F05 | Premise matrix and Sirius B | CONDITIONAL | at 1.018 solar masses: radius 0.0127 (non-relativistic) against 0.0080 (relativistic) solar radii; observed 0.008098 | ideal cold gas; temperature, Coulomb and envelope omitted; does not measure M* | R254 |
+
+## [P144](../papers/P144/paper.pdf) · revision 1
+
+- **A01** Canonical weight e^{-H/kT}.
+- **A02** g=min_m(f-hm), f in C^4, unique minimum at t=0, simple zero of the quadratic coefficient, positive quartic term, no linear term along h=0.
+- **A03** Homogeneous singular free energy with nonzero amplitudes, homogeneous correlations, fluctuation formula, hyperscaling, thermodynamic stability.
+- **A04** Exact map on finitely many couplings, shared smooth hyperbolic fixed point, one relevant thermal and one relevant field direction, transverse controls that respect the symmetry (u_t=c t+O(h^2), u_h=k h(1+O(t,h^2))), no dangerous irrelevant variable, nonzero amplitudes.
+- **A05** Stated model Hamiltonians: mean spherical model, Gaussian spin wave, Ising models on diamond hierarchical lattices.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Mean field | CONDITIONAL | (alpha,beta,gamma,delta)=(0,1/2,1,3) | one scalar order parameter, leading powers; the pointwise heat-capacity jump without evenness needs one lower branch | R255 |
+| F02 | Scaling relations | CONDITIONAL | alpha+2beta+gamma=2; gamma=beta(delta-1); gamma=nu(2-eta); 2-alpha=D nu; from stability alpha'+2beta+gamma'>=2 | homogeneity assumed; only 2-alpha=D nu contains D; alpha' is that of the total heat capacity | R255 |
+| F03 | Spherical model and continuously varying exponents | COUNTEREXAMPLE | 2<D<4: gamma=2/(D-2), delta=(D+2)/(D-2), alpha=(D-4)/(D-2), beta=1/2; spin wave eta_p=p^2 kT/(2 pi J) | gamma, nu, alpha above Tc; eight-vertex exponents imported, not rederived | R255 |
+| F04 | Fixed points and exact maps | CONDITIONAL | 2-alpha=D/y_t; beta=(D-y_h)/y_t; spherical class, 2<D<4: all exponents equal; decorated diamond: f_X=g_X+N f_D(K_X(T)) | spherical class needs a nonnegative dispersion, zero only at q=0 and quadratic there; decorated lattices at h=0 only, value of alpha needs a nonzero amplitude; no proof for short-range D=3 magnets or fluids | R255 |
+| F05 | Dependence matrix and helium | CONDITIONAL | long range: gamma=sigma/(D-sigma); degenerate q^4 minimum: gamma=4/(D-4); helium alpha=-0.0127(3) against -0.0153(3) | spherical model, sigma<D<2 sigma and 4<D<8; disorder heuristic; helium gap open | R255 |
+
+## [P145](../papers/P145/paper.pdf) · revision 1
+
+- **A01** Stress is a function of the present strain, vanishes at the reference, is differentiable there with invertible derivative; the states considered tend to the reference with the load.
+- **A02** Linear local first-gradient law between symmetric stress and strain with a stated material symmetry group; an energy where stated.
+- **A03** Local first-gradient objective energy without further fields, or an objective stress without energy; stress means the force stress, the tensor in the local force balance, its antisymmetric part fixed by the moment balance where couple stresses are used; small displacement gradient where stated.
+- **A04** Isotropic linear stress-free solid with positive energy for every strain.
+- **A05** Central pair forces, affine motion, no thermal motion, no initial stress.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Linearity | CONDITIONAL | e=C^-1 s+o(s) on the branch through the reference | no energy used; two unstretched springs show that a stable analytic energy does not give an invertible C | R256 |
+| F02 | Number of constants | CONDITIONAL | without/with energy: none 36/21; isotropic 2/2; cube 3/3; tetrahedral 4/3; plane rotations 3/2, with mirrors 2/2; central forces: Cauchy relations | d=3 and the plane; affine motion and zero temperature not tested for removal | R256 |
+| F03 | Rotation and stress symmetry | CONDITIONAL | sigma=F S F^T/det F symmetric; P=S0+(eps+omega)S0+C:eps+o(H) | force stress; a wider definition of stress is not analysed | R256 |
+| F04 | Bounds | CONDITIONAL | -1<nu<1/(d-1); real wave speeds need only mu>0 and lambda+2mu>0 | isotropic linear solid, d>=2 | R256 |
+| F05 | Fluid, thermal response and flat sheet | CONDITIONAL | volume-only energy gives mu=0; d<x>/df=Var(x)/kT; flat sheet load=4 E(1) delta^3 | Z finite near zero load and x not constant; Foppl sheet with E(1)>0; large-size limit of fluctuating sheets unresolved | R256 |

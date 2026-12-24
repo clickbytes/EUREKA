@@ -1,0 +1,138 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P142 / REVISION 1}
+\input{../style.tex}
+\DeclareMathOperator{\tr}{tr}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the quantized Hall conductance?}
+\textit{A conditional reconstruction of $\sigma_{xy}=C\,q^2/h$ and of fractions}
+
+\heading{Abstract}
+We ask which premises give a whole number times $q^2/h$ for the Hall conductance, without assuming the quantized values or topology. In a system with continuous translation invariance $\sigma_{xy}=\rho/B$, whatever the interaction; the charge density over the field has no plateau at fixed density. For filled gapped bands, and more generally for the average over the two boundary fluxes of a finite torus with a unique ground state at every flux, $\sigma_{xy}=Cq^2/h$ with integer $C$. With $d$ ground states in an equal mixture it is $C/d$. An exact model gives $1/3$. All results are conditional. The ingredients are known physics, and no novelty is claimed. The mobility gap of a real disordered sample is not treated.
+
+\heading{Question, prior knowledge and scope}
+Von Klitzing, Dorda and Pepper (1980) observed integer steps; Tsui, St\"ormer and Gossard (1982) the fraction $1/3$. Laughlin (1981) argued from gauge invariance [1]; Thouless, Kohmoto, Nightingale and den Nijs (1982) gave the band integral [2]; Niu, Thouless and Wu (1985) averaged over boundary conditions [3]; Hastings and Michalakis removed the average for gapped interacting lattice systems [4]. The historical attributions of the observations are from memory; the depth at which each reference was opened is in the run record.
+
+\heading{Definitions}
+SI units. A two-dimensional system, field $B$ normal to it, electric field $E$ in the plane. $J_i=\sigma_{ij}E_j$, so $\sigma_{xy}$ is the $x$ current per unit $y$ field, in siemens. $\rho$ is the charge density, $q$ a signed charge, $h=2\pi\hbar$. A \textit{torus} is the sample with periodic boundaries; $\Phi_x,\Phi_y$ are magnetic fluxes through its two holes and $\theta_i=q\Phi_i/\hbar$.
+
+\heading{Premises}
+\textbf{A01} (shift invariance): no force except uniform $E$, $B$ and internal forces that sum to zero: no lattice, disorder or walls; $B\ne0$; no steady mean acceleration.\\
+\textbf{A02} (bands): independent fermions, periodic Hamiltonian with rational flux per cell, filled bands separated by a gap, $T=0$, static linear response, infinite size.\\
+\textbf{A03} (torus): finite torus; charge conserved and coupled only through $p-QA$; every charge a multiple of $q$; unique ground state at every flux; $T=0$; static linear response.\\
+\textbf{A04} (model): the thin-torus occupation model of F04.\\
+Quantum mechanics with the constant $\hbar$ is imported throughout.
+
+\newpage\banner{F01 / SHIFT INVARIANCE}
+\titleline{Density over field, and no plateau}
+With $\Pi=\sum(p_a-q_aA)$ and internal forces summing to zero,
+\[
+ \dot\Pi=\sum_aq_a\,(E+v_a\times B),\qquad v_a=\partial T_a/\partial\pi_a .
+\]
+This holds for any kinetic energy $T_a(\pi_a)$, since $[\pi_{ax},\pi_{ay}]=i\hbar q_aB$ is a number. If the long-time mean of $\dot\Pi$ vanishes, the mean current $J$ obeys $0=\rho E+J\times B$, so
+\[
+ \boxed{J=\rho\,\frac{E\times B}{B^2},\qquad\sigma_{xy}=\frac\rho B,\qquad\sigma_{xx}=0.}
+\]
+For Newtonian particles of any masses and charges the mean condition follows. With $u=E\times B/B^2$ one has $E=-u\times B$, and
+\[
+ H'=\sum\tfrac12m_a(v_a-u)^2+U
+\]
+is conserved. If $U$ is bounded below, $\Pi$ stays bounded in any state with finite $\langle H'\rangle$.
+
+\textbf{No plateau at fixed density.} At fixed $\rho$, $\rho/B$ is strictly monotone in $1/B$; at fixed $B$ it is linear in $\rho$. A plateau in the chemical potential or in $B$ is different: free fermions with a reservoir at $\mu$ between two Landau levels have $\sigma_{xy}=\pm k\,q^2/h$, $k$ the number of filled levels, over an interval of $\mu$ and of $B$.
+
+\textbf{Finite frequency.} For one species driven at $\omega\ne\pm\omega_c$, $\omega_c=qB/m$,
+\[
+ \sigma_{xy}(\omega)=\frac\rho B\,\frac{\omega_c^2}{\omega_c^2-\omega^2}.
+\]
+
+\textbf{Shift invariance is needed.} Bind each particle in a harmonic trap of frequency $\omega_0>0$. The static solution in $E$ is displaced, $r=r_0+qE/m\omega_0^2$, with $v=0$. So $\sigma_{xy}=0\ne\rho/B$. A perfect crystal is not shift invariant either, and F02 gives it $Cq^2/h$.
+
+\newpage\banner{F02 / BAND INTEGER}
+\titleline{Filled gapped bands}
+$H(k)$ acts on cell-periodic states, $H(k+G)=U_GH(k)U_G^\dagger$ with commuting unitaries $U_G$; $P(k)$ projects on the filled bands and is smooth by the gap. A uniform field gives $\hbar\dot k=qE$. Write the density operator as $P+\delta\rho$. To first order $i\hbar\,\partial_tP=[H,\delta\rho]$; since $\langle n|\partial H|m\rangle=(E_n-E_m)\langle n|\partial P|m\rangle$ for filled $n$, empty $m$,
+\[
+ \tr(\partial_{k_x}H\,\delta\rho)=-\hbar F\dot k_y,\qquad F=i\,\tr P[\partial_{k_x}P,\partial_{k_y}P].
+\]
+Filled bands may cross each other. The group velocity integrates to zero, so
+\[
+ \sigma_{xy}=-\frac{q^2}h\,c_1,\qquad c_1=\frac1{2\pi}\int_{BZ}F\,d^2k .
+\]
+\textbf{Integrality.} $F$ is the curvature of the determinant of the filled states; take one unit vector $\psi$ and $A=i\langle\psi|\partial\psi\rangle$ on the square $[0,1]^2$. Parallel transport gives a smooth $\psi$ on the closed square. Opposite edges differ by
+\[
+ \psi(1,y)=e^{i\alpha(y)}U_1\psi(0,y),\qquad\psi(x,1)=e^{i\beta(x)}U_2\psi(x,0).
+\]
+Reaching $\psi(1,1)$ both ways and using $U_1U_2=U_2U_1$ gives $\Delta\alpha-\Delta\beta=2\pi m$, $m$ an integer. Stokes' theorem gives $\int F=-\Delta\alpha+\Delta\beta=-2\pi m$. Hence
+\[
+ \boxed{\sigma_{xy}=C\,\frac{q^2}h,\qquad C=-c_1\in\mathbb Z.}
+\]
+\textbf{Exact example.} $H=d\cdot\boldsymbol\sigma$ with $d=(\sin k_x,\sin k_y,m+\cos k_x+\cos k_y)$, lower band filled. Counting preimages of the north pole with orientation $\mathrm{sign}(\cos k_x\cos k_y)$ gives $c_1=0,+1,-1,0$, hence $C=-c_1=0,-1,+1,0$ for $m<-2$, $-2<m<0$, $0<m<2$, $m>2$.
+
+\textbf{Needed here.} The gap: a half-filled clean Landau level gives $|\sigma_{xy}|=q^2/2h$. Zero temperature at fixed $\mu=\hbar|\omega_c|$: $|\sigma_{xy}|h/q^2=1+\sum_{n\ge2}f(E_n)$ ($f$ the Fermi function), between 1 and 2 at low $T>0$. The static limit: the formula of F01. Infinite size: on a $1\times1$ torus with $m=1$ and periodic boundaries there is one momentum, $F(0)=1/18$, and $\sigma_{xy}=-(\pi/9)\,q^2/h$.
+
+\newpage\banner{F03 / FLUX INSERTION}
+\titleline{Interacting and disordered tori}
+Every charge $Q$ is a multiple of $q$, so a flux $h/q$ is removed by a gauge transformation:
+\[
+ H(\theta+2\pi e_i)=U_iH(\theta)U_i^\dagger,\qquad U_i=\exp\Big(2\pi i\sum_a\frac{Q_a}q\frac{x_{a,i}}{L_i}\Big).
+\]
+A unique ground state at every flux of the compact torus of fluxes has a positive minimum gap. Adiabatic response to $\dot\theta_y=-qV_y/\hbar$ gives $I_x=-\partial E_0/\partial\Phi_x+\sigma_{xy}V_y$ with $\sigma_{xy}(\theta)=-(q^2/\hbar)F(\theta)$, $F$ the curvature of the ground state over $\theta$. The patching argument of F02 applies to the ground state over $\theta$:
+\[
+ \boxed{\overline{\sigma_{xy}}=C\,\frac{q^2}h,\qquad C\in\mathbb Z\qquad(\text{average over }\theta).}
+\]
+No free particles or periodicity are used. If instead $d$ states are separated by a gap at all fluxes and equally occupied, the same argument on their determinant gives $\overline{\sigma_{xy}}=(C/d)\,q^2/h$. A finite disordered torus with a unique ground state at every flux has the averaged integer only for drives slow compared with its smallest gap; the large-size mobility gap is not covered. At a single flux value the integer holds up to small corrections for finite-range lattice models with a gap uniform in size [4] (imported).
+
+\heading{Witnesses, each keeping the other premises of A03}
+{\sloppy
+\textbf{Unique ground state.} $H=\hat d\cdot\boldsymbol\sigma$ on a $1\times1$ torus ($m=1$) plus a flux-independent orbital at energy $-1$: two ground states, equally occupied, $\overline{\sigma_{xy}}=\frac12q^2/h$.\par
+\textbf{Common charge step.} Two independent filled systems with charges $q$, $\alpha q$, $\alpha^2$ irrational (e.g. $\alpha=\sqrt2-1$), averaged over all fluxes: $(1+\alpha^2)\,q^2/h$.\par
+\textbf{Zero temperature.} One thermal particle on the $1\times1$ two-band torus: $\sigma_{xy}(\theta)=-(q^2/\hbar)F_-\tanh(|d|/k_BT)$ ($F_-$ lower band). Its average runs continuously from $1$ to $0$.\par
+\textbf{Static limit.} A full Landau level at finite frequency.\par
+Charge conservation is presupposed by the definition of the response; whether it can be tested alone is unresolved.\par}
+
+\heading{Plateaus in the density at fixed $B$}
+A plateau here means an interval of density with constant $\sigma_{xy}$ and $\sigma_{xx}=0$. Shift invariance must be broken (F01). That is not sufficient: in the clean two-band lattice at one flux quantum per cell (same $H$, $B\ne0$) with a small filling, the Hall part is $-(q^2/h)(2\pi)^{-1}\int_DF\,d^2k$ over the occupied region $D$, strictly decreasing since $F>0$ near $k=0$. One sufficient mechanism is exact: add orbitals with no hopping. They do not respond to the fluxes, and filling them changes the density and not $\sigma_{xy}$. They may repeat periodically. Whether such flux-blind states are \textit{necessary} is unresolved; Anderson localization is not analysed. They would not be necessary if $\sigma_{xx}\ne0$ were allowed: a decoupled dispersive real band inside the gap of a filled band also leaves $\sigma_{xy}$ constant.
+
+\newpage\banner{F04 / FRACTIONS}
+\titleline{An exact model with one third}
+Lowest-level orbitals in the gauge $A_y=Bx+\Phi/L_y$ are centred at $x_j=(h/qBL_y)(j-q\Phi/h)$, $j$ mod $N_\phi=qBL_xL_y/h$ (take $q,B>0$). Let occupations $n_j$ obey
+\[
+ H=\sum_j(U_1n_jn_{j+1}+U_2n_jn_{j+2}),\qquad U_1\ge U_2>0 .
+\]
+At $N_\phi=3N$ a zero-energy state has all gaps between neighbouring particles equal to 3. So there are exactly three ground states, $100100\ldots$ and its two shifts, and a gap $U_2$. Changing $\Phi$ by $h/q$ moves every particle by one orbital. The charge through a line is $qN/N_\phi=q/3$:
+\[
+ \boxed{\sigma_{xy}=\frac13\,\frac{q^2}h.}
+\]
+One flux quantum leads to a \textit{different} ground state; three lead back. The premise dropped is the unique ground state.
+
+\heading{Forced degeneracy and limits}
+Magnetic translations obey $T_2T_1=e^{2\pi i\nu}T_1T_2$, $\nu=N/N_\phi$. A shift-invariant system at $\nu=p/d$ (lowest terms) therefore has levels of degeneracy a multiple of $d$ (Haldane 1985). The couplings above live in the orbital basis; they are not a pair potential, and each orbital spans the whole width, so the model is not local in two dimensions. It has only discrete orbital shifts, not the invariance of A01; its $1/3$ equals $\rho/B$ by the pumping count: it is a gapped state at a fraction, not a fractional plateau. The model has the form of the leading terms on a narrow torus [5]; no limit is derived here.
+
+The Laughlin function $\prod_{i<j}(z_i-z_j)^m$ times Gaussians ($z_i$ complex positions, $m$ odd) uses $m(N-1)+1$ orbitals, so $\nu\to1/m$. Its gap for Coulomb or contact interaction is not shown here.
+
+With weak disorder the three states can split. If the ground state then stays unique at all fluxes, F03 gives an integer for drives slow compared with the splitting. The value $1/3$ is read for drives fast compared with the splitting and slow compared with $U_2$.
+
+\newpage\banner{F05 / PRECISION AND TEST}
+\titleline{What carries the precision}
+The integer needs a charge step in the gauge phase, the constant $h$ in the same phase, a ground state single-valued over the flux torus, and $T=0$ in the static limit. Material, interaction and shape do not enter.
+
+\textbf{Temperature} (free fermions, $\mu$ fixed, $k$ filled levels, distance $\ge\Delta$ to the nearest level): the error in $|\sigma_{xy}|h/q^2$ is at most $e^{-\Delta/k_BT}/(1-e^{-\hbar|\omega_c|/k_BT})$.\\
+\textbf{Size} (filled bands, $L_x\times L_y$ cells): the value at one flux is a grid sum of the analytic periodic $F$, so by Poisson summation it differs from $C$ by at most a multiple of $e^{-a\min(L_x,L_y)}$, $a>0$.\\
+A measured bar gives $\rho_{xy}=\sigma_{xy}/(\sigma_{xx}^2+\sigma_{xy}^2)$. Why edges and contacts leave the torus value is not derived here.
+
+\heading{Relations}
+With $q=-e$, $R_K=h/e^2=25\,812.807\,45\ldots\,\Omega$, exact in the SI [6]. With the Josephson constant $K_J=2e/h$ of the pairing route [7]: $K_J^2R_K=4/h$. This assumes that both refer to the same $e$ and $h$.
+
+\heading{Experiment (cited, not fitted)}
+Graphene against GaAs/AlGaAs shows no difference in the quantized resistance at a relative standard uncertainty of $8.6\times10^{-11}$ [8]; a later comparison reaches $8.2\times10^{-11}$ [9]. This tests that the plateau value does not depend on the material. It cannot separate the integer law from $\rho/B$, which has no material property; a plateau that stays flat while $\rho/B$ varies would do that. No measurement with controlled density was used for this: the wide graphene plateau of [9] is attributed by its authors partly to a density that follows the field. The comparison does not test the value $h/e^2$.
+
+\heading{Verification, corrections and open questions}
+Exact symbolic and rational checks only; no simulation and no new measurement. The checks do not cover the patching proof or the many-body response formula. An internal review by a separate worker, not peer review, corrected: an overbroad statement about clean systems; the reading of the experiment; a redundant gap premise; a thermal sum and two countermodels; and the plateau verdicts. A second round corrected the irrational-charge witness, a sign in the example and two general table entries (R253 run record). Open: a proof with a mobility gap; necessity of flux-blind states; gaps at fractional filling; edges.
+
+\heading{References}
+\small
+{\sloppy [1] Phys. Rev. B 23, 5632 (1981). [2] Phys. Rev. Lett. 49, 405 (1982). [3] Phys. Rev. B 31, 3372 (1985). [4] arXiv:0911.4706. [5] Bergholtz, Karlhede, arXiv:0712.1927. [6] physics.nist.gov/cgi-bin/cuu/Value?rk. [7] EUREKA P141. [8] Janssen et al., arXiv:1105.4055. [9] Ribeiro-Palau et al., arXiv:1504.06511.\par}
+
+Replay: \texttt{python experiments/R253/check.py}.
+\finalpage
+\end{document}
