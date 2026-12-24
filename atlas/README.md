@@ -1882,6 +1882,64 @@ graph TD
     P160_F02 --> P160_F05
     P160_F03 --> P160_F05
     P160_F04 --> P160_F05
+    P161_A01 --> P161_F01
+    P161_A02 --> P161_F01
+    P161_A03 --> P161_F01
+    P146_F01 --> P161_F01
+    P161_A01 --> P161_F02
+    P161_A04 --> P161_F02
+    P161_A04 --> P161_F03
+    P161_F02 --> P161_F03
+    P161_A04 --> P161_F04
+    P161_F03 --> P161_F04
+    P161_F01 --> P161_F05
+    P161_F03 --> P161_F05
+    P161_F04 --> P161_F05
+    P163_A01 --> P163_F01
+    P163_A02 --> P163_F02
+    P163_A03 --> P163_F03
+    P163_F01 --> P163_F03
+    P163_F01 --> P163_F04
+    P163_F02 --> P163_F04
+    P163_F03 --> P163_F04
+    P163_F02 --> P163_F05
+    P164_A01 --> P164_F01
+    P164_A02 --> P164_F02
+    P164_F01 --> P164_F02
+    P164_A03 --> P164_F03
+    P164_F01 --> P164_F03
+    P164_A04 --> P164_F04
+    P164_A05 --> P164_F05
+    P164_F02 --> P164_F05
+    P165_A01 --> P165_F01
+    P137_F01 --> P165_F01
+    P165_A02 --> P165_F02
+    P109_F01 --> P165_F02
+    P165_A03 --> P165_F03
+    P165_F01 --> P165_F03
+    P165_F02 --> P165_F03
+    P165_A04 --> P165_F04
+    P165_F01 --> P165_F04
+    P165_F02 --> P165_F04
+    P165_F03 --> P165_F04
+    P109_F01 --> P165_F04
+    P112_F03 --> P165_F04
+    P165_A05 --> P165_F05
+    P165_F01 --> P165_F05
+    P165_F02 --> P165_F05
+    P165_F03 --> P165_F05
+    P121_F05 --> P165_F05
+    P166_A01 --> P166_F01
+    P166_A02 --> P166_F02
+    P166_A03 --> P166_F03
+    P166_A04 --> P166_F04
+    P115_F03 --> P166_F04
+    P128_F03 --> P166_F04
+    P130_F03 --> P166_F04
+    P150_F03 --> P166_F04
+    P158_F01 --> P166_F04
+    P160_F01 --> P166_F04
+    P166_A05 --> P166_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4133,3 +4191,80 @@ graph TD
 | F03 | Lowest moment | CONDITIONAL | nothing below l=s; equal q/m isolated: P_E2=<dddot Q dddot Q>/(80 pi eps0 c^5); scalar charge: P_s=g^2 a^2/(12 pi eps0 c^3) | leading order in v/c | R271 |
 | F04 | Reaction | CONDITIONAL | int F.v dt=-int m tau0 a^2 dt; a covariant total derivative stays free; a further premise fixes the local force | between unaccelerated states or periodic motion | R271 |
 | F05 | Matrix and loss per turn | CONDITIONAL | U0=q^2 beta^3 gamma^4/(3 eps0 rho) | circular motion, point charge; tests the size of the relativistic formula only | R271 |
+
+## [P161](../papers/P161/paper.pdf) · revision 1
+
+- **A01** The premise list and verdicts of experiments/R272/ledger-snapshot.json (reconstruction/premises.json at commit 1394edc, cases FR01-FR50).
+- **A02** Class criterion: definition, domain, symmetry, law. A judgement, not a theorem.
+- **A03** An entry is removed only if all replacing premises are in the list, the derivation covers the case using it, and the graph has no loop.
+- **A04** Reading rule: 'all', 'every', 'no' and bare existence claims bind the whole model; other sentences bind the system of their case.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Substitution and count | CONDITIONAL | 278 used entries, 38 derived, 240 kept; 87+16+117+20; 103 laws and symmetries, examined readings 79 to 130 | many derivations are conditional on their case; not a bound; not the number of laws of nature | R272 |
+| F02 | Conflicts | CONDITIONAL | two contradictions with stated auxiliaries; the others need a clause or are conflicts of wording | search by hand, not exhaustive | R272 |
+| F03 | Common models | CONDITIONAL | 22 of 134 for one system (shown); about 70 for one matter and light (judged); 84 for separate sectors (argued) | all three are lower bounds, not maxima; the 70 is an estimate | R272 |
+| F04 | Independence | CONDITIONAL | 84 = 25 dependent + 28 independent (26 without two weak claims) + 31 unresolved; at most 20 dependent removable together | relative to the set of 84; variants argued, not machine checked | R272 |
+| F05 | Smallest number | UNRESOLVED | smallest number of laws unknown; ranked candidates | judgement | R272 |
+
+## [P163](../papers/P163/paper.pdf) · revision 1
+
+- **A01** Space is a connected metric space in which, for every point, the symmetries of the whole space fixing it act transitively on every sphere about it.
+- **A02** Flat space-time, a finite invariant speed where stated, and invariance of the law under the rest-frame rotations of stated observers about stated events.
+- **A03** A law in flat space of two or more dimensions is unchanged by the rotations about the stated points.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Space | CONDITIONAL | d(m,p)=d(m,q) for some m, so a symmetry about m takes p to q | connected space; symmetries of the whole space; two centres need D>=2 and not mutually fixed | R274 |
+| F02 | Time and moving frames | CONDITIONAL | rest-frame rotations of two observers at two events generate the Poincare group | flat space-time, K>0; for K=0 boosts follow and time shifts do not | R274 |
+| F03 | Laws | CONDITIONAL | isotropy about two points = isotropy about one point and shift invariance | flat R^D, D>=2; time dependence is not fixed | R274 |
+| F04 | Premise recount | CONDITIONAL | adding isotropy everywhere and flatness for the direct use of HOM: entries 14 to 16 (HOM stays), 6 to 7, 12 to 13 | ledger rows of FR06, FR12, FR24 as listed; FR24 with the boost entry used by its evidence 17 to 19 | R274 |
+| F05 | Test of time independence | CONDITIONAL | dot(alpha)/alpha=(1.0+-1.1)e-18 per year (quoted) | one constant, present epoch, one place; no test of isotropy elsewhere | R274 |
+
+## [P164](../papers/P164/paper.pdf) · revision 1
+
+- **A01** A wave function on R^n obeys a linear, norm-preserving equation with one component, whose Weyl symbol H+lambda H1+lambda^2 R is smooth with derivative bounds uniform in lambda and in time on compact intervals; fixed finite times, lambda to zero.
+- **A02** The listed coordinates are all the positions of the wave, none added and none changed by velocity; the symbol is regular in momentum; the initial state is narrow; for energy the symbol is date free and for momentum the evolution commutes with translations.
+- **A03** Free field: mode amplitudes are wave positions with quadratic mode generators (the wave equation is an input).
+- **A04** Finitely many wave components and a constant positive matrix M with G dagger M = M G; phase-invariant first-order action.
+- **A05** Free particle with finite invariant speed c, symbol c sqrt(p^2+lambda^2 kappa^2), lambda kappa held fixed.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | One action from a quantum evolution | CONDITIONAL | observables follow the flow of H; delta integral (p dx - H dt)=0 | imported Egorov theorem, statement not opened; growth bound not tested for removal | R275 |
+| F02 | Ordinary Lagrangian and excluded laws | CONDITIONAL | L=p v-H with v=dH/dp | local; no attracting rest and no linear drag near rest for date-free H; one-way drag occurs; momentum of several species unresolved | R275 |
+| F03 | Free field mode by mode | CONDITIONAL | S=sum_k integral (&#124;qdot_k&#124;^2-omega_k^2 &#124;q_k&#124;^2)/2 dt | free modes; locality needs omega^2 polynomial in k; interaction unresolved | R275 |
+| F04 | Action of the wave itself | CONDITIONAL | linear evolution with a positive conserved norm M iff quadratic first-order action for psi; M not unique | finitely many components; not proved for fields; no ledger entry is removed | R275 |
+| F05 | Free relativistic particle | CONDITIONAL | L=-c lambda kappa sqrt(1-v^2/c^2) | K=1/c^2>0, positive frequency; premises of the free wave study | R275 |
+
+## [P165](../papers/P165/paper.pdf) · revision 1
+
+- **A01** Collisions at low speed: energy of the complete system conserved in every uniformly moving frame, one formula for a free body in all frames, total energy a sum over free bodies, velocities subtract.
+- **A02** The same with boosts of finite speed limit.
+- **A03** During an interaction: a stored energy with the same value in all frames (low speed), or energy density and flux as components of a local tensor, with no flux at infinity for totals.
+- **A04** The premise ledger of the project as registered at the run.
+- **A05** The premises of F01 to F03, compared with one preferred frame.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Slow frames | CONDITIONAL | Delta sum grad E=0; E=mv^2/2+U gives Delta sum mv=0, Delta sum m=0; one kind, d>=2, radial energy gives Delta sum v=0 | known energy, or one kind with continuous non-constant radial energy of power growth; d=1 and mixed kinds differ | R276 |
+| F02 | Finite speed limit | CONDITIONAL | A gamma+B gives Delta P=0; polynomial F(gamma) with one deflected head-on collision gives F=a gamma+b; gamma^2 is a counterexample without it | c=1; d+2 frames; energies not polynomial in gamma unresolved | R276 |
+| F03 | Interaction | CONDITIONAL | frame-independent store gives dP/dt=0; tensor energy density gives partial_a T^ab=0; totals need no flux at infinity | slow limit for the store; finite speed limit for the tensor | R276 |
+| F04 | Price | CONDITIONAL | momentum half of CON follows with premises not all listed; no entry counted as removed | cases that name CON or EAF at the run | R276 |
+| F05 | Comparison and test | CONDITIONAL | energy defect at frame velocity V is -V.Delta p at first order; a head-on in, head-on out deflected elastic scattering excludes higher polynomials in gamma | only processes and speeds tested; no measured value quoted | R276 |
+
+## [P166](../papers/P166/paper.pdf) · revision 1
+
+- **A01** Quantum states and self-adjoint energy; one normalised weight e^{-beta K}/Z for the whole system; beta positive; K is the energy that moves the system.
+- **A02** Quantum states; every reversible operation on the whole state space of H is allowed; the work from one state of finite mean energy is bounded.
+- **A03** Boosted states exist; finite invariant speed; standard energy-momentum transformation law without offset.
+- **A04** Each mode of the free or linearised field about the empty field, physical states, zero frequency excluded, has a normalised KMS state for its motion at one positive temperature.
+- **A05** Ideal Penning trap: uniform magnetic field and quadrupole potential of unlimited extent.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Thermal weight | CONDITIONAL | E_n >= -kT ln Z, with a ground state | finite quantum system; close to the premise; fails for classical weights; infinite lattice box energies have no floor per volume, but the energy from the filled sea has one | R277 |
+| F02 | Limit on work | CONDITIONAL | sup_U tr H(rho - U rho U^+) finite iff H bounded below | quantum; eigenvectors of rho in the domain of H; fails classically and for restricted operations | R277 |
+| F03 | Relativity | CONDITIONAL | E >= -C on all states iff E >= c&#124;p&#124; on all states | set of states closed under boosts; gives neither the floor nor its sign | R277 |
+| F04 | Thermal modes and the earlier cases | CONDITIONAL | n_boson=1/(exp(beta e)-1) needs e>0; n_fermion=1/(exp(beta e)+1) for any e | direct floor entry exchangeable one for one in P128 and P130; in P158 and P160 the floor stays through massless light (17 to 18, 21 to 22); not in P115 or P150; no count falls | R277 |
+| F05 | Negative-energy mode that stays put | CONDITIONAL | E_pm = m R^2 w_pm (w_pm - w_mp)/2, E_- < 0 | ideal trap; a real trap has a floor | R277 |

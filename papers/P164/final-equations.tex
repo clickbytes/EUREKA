@@ -1,0 +1,41 @@
+\titleline{What forces motion to follow an action?}
+\small
+All results are conditional on the premises named; the ingredients are known physics. $\hat p=-i\lambda\nabla$; limit $\lambda\to0$ at fixed momentum and fixed time.
+\heading{F01 \quad One action (linear, norm kept, controlled smooth symbol, one component)}
+\[
+ \boxed{U_t^\dagger\,\mathrm{Op}^w(a)\,U_t=\mathrm{Op}^w(a\circ\Phi_t)+O(\lambda),\qquad\delta\int(p\cdot dx-H\,dt)=0.}
+\]
+\heading{F02 \quad Ordinary action (variables kept, regular in momentum, narrow start)}
+\[
+ \boxed{L(x,v,t)=p\cdot v-H,\qquad v=\partial_pH.}
+\]
+A conserved energy also needs a date-free $H$; a conserved momentum needs translations.
+\heading{F03 \quad Free field, mode by mode (wave equation as input)}
+\[
+ \boxed{S=\sum_k\int\tfrac12\big(|\dot q_k|^2-\omega_k^2|q_k|^2\big)\,dt.}
+\]
+\heading{F04 \quad A wave's own action (finitely many components, $M=M^\dagger>0$)}
+\[
+ \boxed{i\dot\psi=G\psi,\ \ G^\dagger M=MG\iff S=\int\Big[\tfrac i2(\psi^\dagger M\dot\psi-\dot\psi^\dagger M\psi)-\psi^\dagger MG\psi\Big]dt.}
+\]
+$M$ is not unique. No ledger entry leaves because of this run.
+\heading{F05 \quad Free particle with finite invariant speed ($\lambda\kappa$ fixed)}
+\[
+ \boxed{H=c\sqrt{p^2+\lambda^2\kappa^2}\ \Rightarrow\ L=-c\lambda\kappa\sqrt{1-v^2/c^2}.}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & motion & what is missing\\ \hline
+state-dependent potential & $\ddot x=-\dot y$, $\ddot y=-y$ & linearity\\
+loss $-i\gamma x$ & width-dependent paths & norm conservation\\
+potential step & packet splits & smoothness\\
+Stern--Gerlach form & two branches & one component\\
+Bateman pair & friction & variables kept (added)\\
+$x=X+p_y$ & coupled law, $\{x,y\}=-1$ & variables kept (changed)\\
+$H=vp$ & $\dot x=v$ & regularity in momentum\\
+two packets & no single path & narrow start\\
+Caldirola--Kanai & damping & date-free generator\\
+\end{tabular}
+\end{center}
+Unresolved: interacting fields; the growth bound on $H$; whether all species need one constant for total momentum.

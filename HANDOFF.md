@@ -1413,3 +1413,16 @@ for n in 268 269 270 271; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: R273, then the third synthesis R272.
+
+## 2026-12-24 · Session 37 · R272, R274–R277
+
+[Summary](FINDINGS/session-37.md). Plans 04960a0 and dd8d213. Evidence E-227, E-229–232, papers P161, P163–P166.
+
+Unresolved: homogeneity of the frame changes without assuming boosts (FR51), a classical limit for interacting fields (FR52), the unknown energy of bodies of different kinds (FR53), the boost entry missing in the ledger row of FR24, a machine check of the independence claims (R272).
+
+~~~sh
+for n in 272 274 275 276 277; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: R273, then the fifth wave R278–R281.

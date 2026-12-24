@@ -1,0 +1,160 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P164 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\Op}{\mathrm{Op}^w}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces motion to follow an action?}
+\textit{Which premises on a quantum evolution give a stationary action for the slow motion: a conditional reconstruction}
+
+\heading{Abstract}
+Many derivations take as given that the laws follow from an action. We ask when a reversible quantum evolution supplies one. If the wave equation is linear, keeps the norm, has one component and has a symbol that is controlled together with its derivatives, then for every state the observables move, in the limit of small $\lambda$, along orbits that are stationary for one action $\int(p\cdot dx-H\,dt)$. A regular Lagrangian in positions and velocities needs further premises. Each premise we call needed has a model that breaks it alone. No premise list of an earlier study in this program gets shorter. All results are conditional. The ingredients are known semiclassical mechanics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Hamilton took mechanics as an analogue of ray optics; Ehrenfest showed that quantum means obey Newton-like equations; Egorov proved that observables are transported along classical flows. These are recalled from memory, sources not opened. The stationary action, the path sum and the canonical equations are not inputs. The domain is finitely many degrees of freedom on $\mathbb R^n$, fixed finite times, and free fields mode by mode.
+
+\heading{Definitions}
+$\psi(x,t)$ is a wave function, $\hat p=-i\lambda\nabla$, and $\lambda>0$ is a small parameter (a unit of action once $H$ is read as an energy). $\Op(a)$ is the Weyl operator of the function $a(x,p)$. \textit{Slow limit}: $\lambda\to0$ with momenta $p=\lambda k$ held fixed and the time $t$ fixed. It does not mean small speed. A \textit{narrow} initial state has variances of $x$ and $p$ that vanish as $\lambda\to0$ around a centre that converges.
+
+\heading{Premises}
+\textbf{LIN} the generator does not depend on the state. \textbf{NRM} the norm is preserved for every state. \textbf{SLS} $i\lambda\partial_t\psi=\Op(H_\lambda)\psi$ with $H_\lambda=H+\lambda H_1+\lambda^2R_\lambda$; bounded, uniformly in $\lambda$ and on bounded time intervals, are all derivatives of $H$ of order $\ge2$, of $H_1$ of order $\ge1$, and of $R_\lambda$. \textbf{ONC} one component. \textbf{GIV} the given variables are kept: none added, no velocity-dependent change. \textbf{HSR} $\det\partial_p^2H\ne0$. \textbf{PKT} the initial state is narrow. \textbf{GRP} $H$ does not depend on the date. \textbf{TRA} the evolution commutes with translations.
+
+Results: \textbf{A}, one action on $(x,p)$ (LIN, NRM, SLS, ONC). \textbf{B}, one regular first-order $L(x,\dot x,t)$ for the listed positions (A, GIV, HSR, PKT). \textbf{C}, B with a conserved energy (B, GRP). \textbf{D}, C with a conserved momentum (C, TRA). A premise is called needed when a model breaks it, keeps every other premise of the result, and breaks the result; redundant only with a proof. Verdicts hold within these lists.
+
+\newpage\banner{F01 / FROM EVOLUTION TO AN ACTION}
+\titleline{The commutator gives the flow}
+NRM makes $\Op(H_\lambda)$ symmetric, so $H_\lambda$ is real. The Weyl product is $fg+\frac{i\lambda}{2}\{f,g\}+O(\lambda^2)$ with $\{a,H\}=\partial_xa\cdot\partial_pH-\partial_pa\cdot\partial_xH$, and its even terms cancel in a commutator:
+\[
+ \frac d{dt}\langle\Op a\rangle=\Big\langle\tfrac i\lambda[\Op H_\lambda,\Op a]\Big\rangle,\qquad
+ \tfrac i\lambda[\Op H,\Op a]=\Op\big(\{a,H\}+O(\lambda^2)\big).
+\]
+Let $\Phi_t$ solve $\dot x=\partial_pH$, $\dot p=-\partial_xH$. The Egorov theorem (imported; for symbols of at most quadratic growth, Bouzouina and Robert [1]; abstract opened, statement recalled) gives, for observables with bounded derivatives and every initial state,
+\[
+ U_t^\dagger\,\Op(a)\,U_t=\Op(a\circ\Phi_t)+O(\lambda).
+\]
+With fixed end positions the variation of $S=\int(p\cdot\dot x-H)\,dt$ is
+\[
+ \delta S=\int\big[\delta p\cdot(\dot x-\partial_pH)-\delta x\cdot(\dot p+\partial_xH)\big]dt+[p\cdot\delta x]_{t_1}^{t_2},
+\]
+so $S$ is stationary exactly on the orbits of $\Phi_t$:
+\[
+ \boxed{\text{LIN, NRM, SLS, ONC}\ \Rightarrow\ \text{every state moves along orbits of one }S=\int(p\cdot dx-H\,dt).}
+\]
+With PKT the means follow one orbit $z(t)$: with $\hat w=\hat z-z(t)$ and $\mathcal M=\sum\|\hat w_i\psi\|^2$, commutators with linear observables are exact and bounded symbols give bounded operators (Calder\'on--Vaillancourt, standard, source not opened), so $\frac d{dt}\sqrt{\mathcal M}\le C(\sqrt{\mathcal M}+\lambda)$ and $\sqrt{\mathcal M}\to0$. With HSR, $v=\partial_pH$ can be solved for $p$ locally, and $L=p\cdot v-H$ has the same paths.
+
+\textbf{The phase route.} For $\psi=ae^{iS/\lambda}$ the leading orders are $\partial_tS+H(x,\nabla S,t)=0$ and a transport equation for $|a|^2$; along characteristics $dS/dt=p\cdot\dot x-H$. So the action is $\lambda$ times the phase. This route needs a smooth initial phase and times before caustics; the operator route needs neither.
+
+\textbf{Derivative control is needed.} $H_\lambda=p^2/2+\lambda\cos(x/\lambda)$ is within $\lambda$ of $p^2/2$, but its second derivative grows as $1/\lambda$. It couples wave numbers $\pm1/(2\lambda)$ resonantly with strength $1/2$, all else being far off resonance. A state of large fixed width with $p=1/2$ has $p\simeq-1/2$ at $t=\pi$. The resonance has width of order $\lambda$ in $p$, so narrow packets are not disturbed: this tests result A only.
+
+\textbf{Not needed.} Reversibility, for date-free $H$: the operator is then essentially self-adjoint for small $\lambda$ (standard, source not opened). Date independence, for A and B: the argument keeps $t$. One value of $\lambda$ for the existence of an action: rays of a frequency $\omega(x,k,t)$ are stationary for $\int(k\cdot dx-\omega\,dt)$. Operator ordering, inside the class of SLS: it changes $H_\lambda$ by $O(\lambda)$. Unresolved: the growth bound, and reversibility for date-dependent $H$.
+
+\textbf{The wave's own action.} For finitely many components and constant $M=M^\dagger>0$, the phase-invariant action $\int[\frac i2(\psi^\dagger M\dot\psi-\dot\psi^\dagger M\psi)-\psi^\dagger N\psi]dt$, $N=N^\dagger$, gives $iM\dot\psi=N\psi$. Conversely $i\dot\psi=G\psi$ preserving $\psi^\dagger M\psi$ has $N=MG$ Hermitian. So ``linear with a positive conserved norm'' and ``has such an action'' are the same statement. $M$, and hence the energy, is not unique. Nothing is claimed for fields.
+
+\newpage\banner{F02 / WHICH LAWS APPEAR}
+\titleline{One model for each premise}
+Every real $H$ inside SLS occurs, with $G=\Op(H)/\lambda$. The premises restrict the form of the law, not $H$. Each model keeps the other premises of its result.
+
+\textbf{LIN} (A, B, C). $H_\psi=\frac12(p_x^2+p_y^2)+x\langle p_y\rangle+y\langle y\rangle$. The means obey $\ddot x=-\dot y$, $\ddot y=-y$ exactly. Each solution has its own date-dependent symbol; there is no common one.
+
+\textbf{NRM} (A, B, C). $i\lambda\partial_t\psi=(\hat p^2/2-i\gamma x)\psi$. For Gaussians of initial width $s\sqrt\lambda$ the normalized mean is $x_0+(p_0-2\gamma s^2)t-\gamma t^3/(4s^2)$. Paths with equal $x(0),\dot x(0)$ differ: no second-order law.
+
+\textbf{SLS} (A, B, C). A potential step $V_0\theta(x)$, $0<V_0<E$: a narrow packet splits with transmission $4k_1k_2/(k_1+k_2)^2$, independent of $\lambda$. (A alone: the ripple of F01.) \textbf{ONC} (A, B, C). $H=p^2/2+bx\sigma_z$: a narrow packet splits into two, each with its own action. A scalar leading symbol would likely suffice (not proved here).
+
+\textbf{GIV}, added variables (B, C). $H=p_xp_{z_1}+p_yp_{z_2}+z_1p_{z_2}+z_2y$ is real, quadratic and regular, and gives $\ddot x=-\dot y$, $\ddot y=-y$. Bateman's $H=p_xp_z+\frac\gamma2(zp_z-xp_x)+(\omega^2-\gamma^2/4)xz$ gives $\ddot x+\gamma\dot x+\omega^2x=0$.
+\textbf{GIV}, changed variable (B, C). $H=\frac12p_X^2+\frac12(p_y^2+y^2)$ with the listed coordinate $x=X+\hat p_y$ gives the coupled law; here $\{x,y\}=-1$ and the energy is bounded below.
+
+\textbf{HSR} (B). $H=vp$: the law $\dot x=v$ is first order; no regular $L$ has it, and in one variable none linear in the velocity has it. \textbf{PKT} (B, C). $H=p^2/2+\ln\cosh x$, two equal packets at $0$ and $\ln3$: the mean force is $-2/5$, the force at the mean is $-1/2$. \textbf{GRP} (C). $H=e^{-\gamma t}p^2/2+e^{\gamma t}x^2/2$ gives $\ddot x+\gamma\dot x+x=0$ with no conserved energy of the motion. \textbf{TRA} (D). $H=(p^2+x^2)/2$: momentum is not conserved.
+
+\heading{What cannot happen}
+\textit{Attracting rest, under C.} $(x,p)\mapsto(x,\partial_pH)$ is locally invertible and the flow preserves $dx\,dp$, so a set of starts cannot shrink to a point.\\
+\textit{Linear drag near rest, under C.} For $\ddot x=-\gamma\dot x$ the preserved density $\rho=1/|\partial_p^2H|$ in $(x,v)$ obeys $v\partial_x\rho-\gamma v\partial_v\rho-\gamma\rho=0$, so $\rho=0$ at $v=0$.\\
+\textit{The coupled law, under B}, has no first-order Lagrangian with any invertible multiplier [2]; it has the second-order one $\frac12(\dot x-\ddot y)^2+\frac12\dot y^2-\frac12y^2$.\\
+\textit{But one-way drag occurs:} for $\dot x>0$, $L=\dot x\ln\dot x-\gamma x$ is regular and date free, with $H=e^{p-1}+\gamma x$ [2]; $p$ only decreases, so $H$ can be continued with bounded second derivatives above the start.
+
+Velocity dependence alone excludes nothing: Weber's force has $L=\frac12v^2+\frac kr(1+\dot r^2/2c^2)$. Unresolved: whether $-\mu(h^2)\hat x/r^2$ has an action.
+
+\heading{Momentum of several bodies: unresolved}
+With frequency $\lambda_1k_1^2/2m_1+\lambda_2k_2^2/2m_2+U(x_1-x_2)$, so that $\dot x_i=\lambda_ik_i/m_i$, one has $m_1\ddot x_1+m_2\ddot x_2=(\lambda_2-\lambda_1)U'$. This is also a one-constant model with the mass $m_2\lambda_1/\lambda_2$, and then momentum is conserved. It breaks the result only if masses are defined independently of this wave, and no such definition is a premise here.
+
+\newpage\banner{F03 AND F04 / FIELDS AND PRICE}
+\titleline{Free fields, interaction, and the ledger}
+\textbf{Free field.} With the mode amplitudes as wave positions and $H_k=\frac12|p_k|^2+\frac12\omega_k^2|q_k|^2$, F01 holds without error terms and
+\[
+ \boxed{S=\sum_k\int\tfrac12\big(|\dot q_k|^2-\omega_k^2|q_k|^2\big)\,dt.}
+\]
+It is a local field action if $\omega_k^2$ is a polynomial in $k$. The wave equation is an input here. In potential variables $-F^2/4$ has a velocity Hessian of rank 3 out of 4, so potentials with gauge redundancy are not wave positions.
+
+\textbf{Interaction.} The missing step is a quantum evolution of the interacting field with the needed symmetries and a proved limit $\lambda\to0$. None is supplied or checked: unresolved. A generator obtained by quantizing a chosen action makes that action an input.
+
+\heading{Price}
+ACT is the premise ``the laws follow from an action, with energy and momentum as its conserved charges''. The project ledger lists it in eleven studies.
+\begin{center}\small
+\begin{tabular}{l>{\raggedright\arraybackslash}p{30mm}>{\raggedright\arraybackslash}p{80mm}}\toprule
+study & ledger before & after this run\\ \midrule
+FR01 mass & unresolved & stays; a particle route would add more premises than it removes\\
+FR04 quanta & needed & stays; norm and current are not fixed by the wave route\\
+FR06 light & unresolved & stays; nonlinear field and potentials\\
+FR09 gravity & redundant & already out\\
+FR17 one metric & unresolved & stays; no interacting evolution\\
+FR24 gauge forces & unresolved & stays; no interacting evolution\\
+FR39 gapless modes & redundant; needed for a fixed speed & first already out; second stays\\
+FR44 radiation of gravity & unresolved & stays; action in potentials\\
+FR45 closed orbits & redundant & already out\\
+FR48 gauge symmetry & unresolved & stays; potentials are not wave positions\\
+FR50 charge radiation & unresolved & stays; no route built\\ \bottomrule
+\end{tabular}
+\end{center}
+\textbf{FR04.} For modes with norm $\psi^\dagger M\psi$, the energy is $\psi^\dagger MG\psi=\sum\omega_nJ_n$, with $J_n$ the norm of a mode. The second conserved energy $E[\partial_t\phi]$ preserves $\omega^2M$ and is the generator in that norm, so linearity, a norm and ``energy generates'' do not exclude it. $E=J\omega$ then only defines $J$. Momentum needs a further premise. No entry leaves because of this run.
+
+\newpage\banner{F05 / COMPARISON}
+\titleline{Other studies, alternatives and a test}
+\textbf{Symmetry and conservation.} $[G,\hat k]=0$ gives $d\langle k\rangle/dt=0$ directly; it does not say that this is the momentum of bodies.
+\textbf{When a law has an action} [2]. A quantum evolution fixes one symbol, hence one action. The converse fails: $\frac12(p^2+\omega^2q^2)$ and $p_xp_y+\omega^2xy$ give the same classical law and different spectra.
+\textbf{Free wave equations} [3]. With finite invariant speed, $H=c\sqrt{p^2+\lambda^2\kappa^2}$, $\lambda\kappa$ held fixed, gives
+\[
+ \boxed{L=-c\lambda\kappa\sqrt{1-v^2/c^2}.}
+\]
+This uses the premises of that study and the limit, not an assumed action for the particle.
+\begin{center}
+\begin{tabular}{lll}\toprule
+broken premise & example & what appears\\ \midrule
+LIN & state-dependent potential & no common action\\
+NRM & loss $-i\gamma x$ & width-dependent paths\\
+SLS & step, fast ripple, spin & splitting, reflection, no paths\\
+ONC & Stern--Gerlach form & one action per branch\\
+GIV & added or changed variables & friction; no first-order action\\
+HSR & $H=vp$ & first-order law\\
+GRP & Caldirola--Kanai & damping with a date-dependent action\\ \bottomrule
+\end{tabular}
+\end{center}
+Open systems with a density matrix do not evolve wave functions and are a further exit. These are examples, not a classification.
+
+\heading{One experiment}
+Linearity can be tested. Broz et al.\ [4] put a trapped ion into a superposition of motional states and report a limit of $5.4\times10^{-12}$ on the dimensionless strength of a state-dependent term of one electromagnetic type (abstract opened; no confidence level stated there). This does not bound a general state-dependent generator such as $\gamma\langle p\rangle x$, and says nothing about GIV or fields. A null result does not show that the evolution is linear. No new measurement is made or fitted.
+
+A second contrast is proposed, with no measurement quoted: in Bateman's model $x$ and $\dot x$ commute, so both spreads can vanish together, while a damped mode of a standard particle keeps $\Delta x\,\Delta\dot x\ge\lambda/2m$.
+
+\newpage\banner{ROUTES, CHECKS AND REFERENCES}
+\titleline{Failed attempts and open questions}
+\heading{Alternative routes}
+The phase route and the operator route give the same orbits under different premises on the initial state. Ehrenfest's equations alone close only for quadratic $H$ or narrow packets and are not yet an action.
+
+\heading{Verification}
+Exact symbolic and rational checks: \texttt{python experiments/R275/check.py}. They cover identities and the hand-coded models, not the imported theorems. No simulation was made. An internal review by a separate worker (not peer review) derived the targets first.
+
+\heading{Corrections and failed attempts}
+The first version controlled only the values of $H_\lambda$, not its derivatives; replaced the action in one study by premises that do not fix the norm; excluded all linear drag, which is wrong for one-way drag; said the coupled law has no action of any kind; counted the need for one constant in the momentum of bodies as settled; and listed hidden and changed variables as two new premises although one registered premise covers both. These were corrected after review. A one-variable friction law was first tried against linearity, but it has a date-dependent action.
+
+\heading{Open questions}
+A classical limit for interacting fields. Whether the growth bound is needed. Walls and many-component waves. A definition of mass that settles whether all species need one constant. Times that grow as $\lambda\to0$.
+
+\heading{References}
+\small
+{\sloppy [1] A. Bouzouina, D. Robert, Duke Math.\ J.\ 111, 223 (2002), web.ma.utexas.edu/mp\_arc-bin/mpa?yn=01-323.\\
+{}[2] P122 and R233/F02 (this repository).\\
+{}[3] P123 (this repository).\\
+{}[4] J. Broz et al., arXiv:2206.12976.\par}
+Also used: R275 (case page FR52).
+\finalpage
+\end{document}

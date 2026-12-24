@@ -1,0 +1,59 @@
+{
+  "paper": "P166",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Quantum states and self-adjoint energy; one normalised weight e^{-beta K}/Z for the whole system; beta positive; K is the energy that moves the system.",
+    "A02": "Quantum states; every reversible operation on the whole state space of H is allowed; the work from one state of finite mean energy is bounded.",
+    "A03": "Boosted states exist; finite invariant speed; standard energy-momentum transformation law without offset.",
+    "A04": "Each mode of the free or linearised field about the empty field, physical states, zero frequency excluded, has a normalised KMS state for its motion at one positive temperature.",
+    "A05": "Ideal Penning trap: uniform magnetic field and quadrupole potential of unlimited extent."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Thermal weight",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "E_n >= -kT ln Z, with a ground state",
+      "domain": "finite quantum system; close to the premise; fails for classical weights; infinite lattice box energies have no floor per volume, but the energy from the filled sea has one",
+      "check": "R277"
+    },
+    {
+      "id": "F02",
+      "model": "Limit on work",
+      "status": "CONDITIONAL",
+      "parents": ["A02"],
+      "expression": "sup_U tr H(rho - U rho U^+) finite iff H bounded below",
+      "domain": "quantum; eigenvectors of rho in the domain of H; fails classically and for restricted operations",
+      "check": "R277"
+    },
+    {
+      "id": "F03",
+      "model": "Relativity",
+      "status": "CONDITIONAL",
+      "parents": ["A03"],
+      "expression": "E >= -C on all states iff E >= c|p| on all states",
+      "domain": "set of states closed under boosts; gives neither the floor nor its sign",
+      "check": "R277"
+    },
+    {
+      "id": "F04",
+      "model": "Thermal modes and the earlier cases",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "P115/F03", "P128/F03", "P130/F03", "P150/F03", "P158/F01", "P160/F01"],
+      "expression": "n_boson=1/(exp(beta e)-1) needs e>0; n_fermion=1/(exp(beta e)+1) for any e",
+      "domain": "direct floor entry exchangeable one for one in P128 and P130; in P158 and P160 the floor stays through massless light (17 to 18, 21 to 22); not in P115 or P150; no count falls",
+      "check": "R277"
+    },
+    {
+      "id": "F05",
+      "model": "Negative-energy mode that stays put",
+      "status": "CONDITIONAL",
+      "parents": ["A05"],
+      "expression": "E_pm = m R^2 w_pm (w_pm - w_mp)/2, E_- < 0",
+      "domain": "ideal trap; a real trap has a floor",
+      "check": "R277"
+    }
+  ]
+}

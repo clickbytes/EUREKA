@@ -1,0 +1,59 @@
+{
+  "paper": "P164",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "A wave function on R^n obeys a linear, norm-preserving equation with one component, whose Weyl symbol H+lambda H1+lambda^2 R is smooth with derivative bounds uniform in lambda and in time on compact intervals; fixed finite times, lambda to zero.",
+    "A02": "The listed coordinates are all the positions of the wave, none added and none changed by velocity; the symbol is regular in momentum; the initial state is narrow; for energy the symbol is date free and for momentum the evolution commutes with translations.",
+    "A03": "Free field: mode amplitudes are wave positions with quadratic mode generators (the wave equation is an input).",
+    "A04": "Finitely many wave components and a constant positive matrix M with G dagger M = M G; phase-invariant first-order action.",
+    "A05": "Free particle with finite invariant speed c, symbol c sqrt(p^2+lambda^2 kappa^2), lambda kappa held fixed."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "One action from a quantum evolution",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "observables follow the flow of H; delta integral (p dx - H dt)=0",
+      "domain": "imported Egorov theorem, statement not opened; growth bound not tested for removal",
+      "check": "R275"
+    },
+    {
+      "id": "F02",
+      "model": "Ordinary Lagrangian and excluded laws",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01"],
+      "expression": "L=p v-H with v=dH/dp",
+      "domain": "local; no attracting rest and no linear drag near rest for date-free H; one-way drag occurs; momentum of several species unresolved",
+      "check": "R275"
+    },
+    {
+      "id": "F03",
+      "model": "Free field mode by mode",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01"],
+      "expression": "S=sum_k integral (|qdot_k|^2-omega_k^2 |q_k|^2)/2 dt",
+      "domain": "free modes; locality needs omega^2 polynomial in k; interaction unresolved",
+      "check": "R275"
+    },
+    {
+      "id": "F04",
+      "model": "Action of the wave itself",
+      "status": "CONDITIONAL",
+      "parents": ["A04"],
+      "expression": "linear evolution with a positive conserved norm M iff quadratic first-order action for psi; M not unique",
+      "domain": "finitely many components; not proved for fields; no ledger entry is removed",
+      "check": "R275"
+    },
+    {
+      "id": "F05",
+      "model": "Free relativistic particle",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F02"],
+      "expression": "L=-c lambda kappa sqrt(1-v^2/c^2)",
+      "domain": "K=1/c^2>0, positive frequency; premises of the free wave study",
+      "check": "R275"
+    }
+  ]
+}

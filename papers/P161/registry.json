@@ -1,0 +1,76 @@
+{
+  "paper": "P161",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "The premise list and verdicts of experiments/R272/ledger-snapshot.json (reconstruction/premises.json at commit 1394edc, cases FR01-FR50).",
+    "A02": "Class criterion: definition, domain, symmetry, law. A judgement, not a theorem.",
+    "A03": "An entry is removed only if all replacing premises are in the list, the derivation covers the case using it, and the graph has no loop.",
+    "A04": "Reading rule: 'all', 'every', 'no' and bare existence claims bind the whole model; other sentences bind the system of their case."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Substitution and count",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A03",
+        "P146/F01"
+      ],
+      "expression": "278 used entries, 38 derived, 240 kept; 87+16+117+20; 103 laws and symmetries, examined readings 79 to 130",
+      "domain": "many derivations are conditional on their case; not a bound; not the number of laws of nature",
+      "check": "R272"
+    },
+    {
+      "id": "F02",
+      "model": "Conflicts",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A04"
+      ],
+      "expression": "two contradictions with stated auxiliaries; the others need a clause or are conflicts of wording",
+      "domain": "search by hand, not exhaustive",
+      "check": "R272"
+    },
+    {
+      "id": "F03",
+      "model": "Common models",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F02"
+      ],
+      "expression": "22 of 134 for one system (shown); about 70 for one matter and light (judged); 84 for separate sectors (argued)",
+      "domain": "all three are lower bounds, not maxima; the 70 is an estimate",
+      "check": "R272"
+    },
+    {
+      "id": "F04",
+      "model": "Independence",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F03"
+      ],
+      "expression": "84 = 25 dependent + 28 independent (26 without two weak claims) + 31 unresolved; at most 20 dependent removable together",
+      "domain": "relative to the set of 84; variants argued, not machine checked",
+      "check": "R272"
+    },
+    {
+      "id": "F05",
+      "model": "Smallest number",
+      "status": "UNRESOLVED",
+      "parents": [
+        "F01",
+        "F03",
+        "F04"
+      ],
+      "expression": "smallest number of laws unknown; ranked candidates",
+      "domain": "judgement",
+      "check": "R272"
+    }
+  ]
+}
