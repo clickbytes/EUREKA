@@ -53,6 +53,23 @@ Prefer a candidate that replaces a premise used by several finished cases. That 
 | FR35 | Elasticity | Hooke's law | Nonanalytic response |
 | FR36 | Critical phenomena | Universality of critical exponents | Long-range interactions |
 
+## Second wave · Laws from fields not yet covered
+
+Added on 2026-12-24. Each law has a short known derivation and at least one clear alternative. FR37, FR38 and FR42 test the thermal and causal premises of the first wave. FR39 and FR40 test its symmetry premises.
+
+| ID | Field | Law | Alternative to test |
+|---|---|---|---|
+| FR37 | Optics | Kramers–Kronig relations | Active, nonlinear and time-dependent media |
+| FR38 | Transport | Onsager reciprocity | Magnetic fields, active matter, far from equilibrium |
+| FR39 | Symmetry breaking | Massless modes (Goldstone) | Long-range forces, gauge fields, low dimensions |
+| FR40 | Particle physics | CPT and equal masses | Nonlocal or Lorentz-violating models |
+| FR41 | Turbulence | Four-fifths law | Two dimensions, intermittency, vanishing energy loss |
+| FR42 | Chemistry | Law of mass action | Non-ideal, driven and few-molecule systems |
+| FR43 | Quantum measurement | Uncertainty relations | Classical waves, restricted states, error–disturbance models |
+| FR44 | Gravitational waves | Quadrupole formula | Scalar and massive gravity, dipole radiation |
+| FR45 | Mechanics | Kepler’s laws and closed orbits | Other central forces, relativistic corrections |
+| FR46 | Quantum fluids | Superfluid flow and critical speed | Free condensates, disorder, solids |
+
 ## Constants that a reconstruction cannot fix
 
 A premise set can explain why c, ħ, k_B or G appears and why it is universal. Its number in SI units is a convention or a measurement. Dimensionless numbers such as the fine-structure constant, mass ratios and v/M_Pl are different. A theory could predict them, and none of the present cases does.
