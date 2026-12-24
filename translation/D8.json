@@ -1,0 +1,232 @@
+{
+ "cards": [
+  {
+   "id": "D8-01",
+   "title": "Friedmann equation",
+   "formula": "H^2=\\dfrac{8\\pi G}{3}\\rho-\\dfrac{K}{a^2}+\\dfrac{\\Lambda}{3}",
+   "objective": "With $\\mathcal H=d\\ln(am_e)/(m_e\\,dt)$: $\\mathcal H^2=\\frac{8\\pi}{3}\\,\\frac{\\rho}{m_e^4}\\Big(\\frac{m_e}{M}\\Big)^2-\\frac{K}{(am_e)^2}+\\frac{\\Lambda}{3m_e^2}$, $G=M^{-2}$, $\\hbar=c=1$. This is exact only for constant ratios.",
+   "reader": "both",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, fp at the point of differentiation; ratios constant within the epoch; K=Λ=0 in the rows; dust: nucleon number per Bohr volume (dark matter not included); radiation: T/m_e and the species content",
+   "why": "The expansion rate counted by an atomic clock moves with the scale ratios at fixed matter content. STO E1 to E2 and E11 give the change of frame and L16 recovers dust Friedmann with Einstein gravity assumed.",
+   "responses": [
+    {
+     "of": "H/m_e, nucleon dust at fixed number per Bohr volume",
+     "v": "(1+fp)/2",
+     "L": "(1-fp)/2",
+     "M": "-1",
+     "dim": "0"
+    },
+    {
+     "of": "H/m_e, radiation at fixed T/m_e",
+     "v": "1",
+     "L": "0",
+     "M": "-1",
+     "dim": "0"
+    },
+    {
+     "of": "density parameter 8 pi G rho/(3 H^2)",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "H, same dust (not observable alone)",
+     "v": "(3+fp)/2",
+     "L": "(1-fp)/2",
+     "M": "-1",
+     "dim": "1"
+    }
+   ],
+   "note": "experiments/R305/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R305/review.md",
+    "2": "experiments/R305/review.md"
+   },
+   "silent_on": "the field equation behind the law; L16, E7 and T5 assume Einstein's equations."
+  },
+  {
+   "id": "D8-02",
+   "title": "Cosmological redshift",
+   "formula": "1+z=\\dfrac{a_{obs}}{a_{em}}",
+   "objective": "$1+z=\\dfrac{a_o\\,m(o)}{a_e\\,m(e)}$ for one common mass scale $m$. Both inputs, $a_o/a_e$ and the scale of matter at $o$ and $e$, are in this one ratio.",
+   "reader": "both",
+   "status": "REWRITTEN",
+   "held": "α, Yukawa couplings, fp at the point of differentiation; first row: the input a_o m(o)/(a_e m(e)). Extra rows hold instead a_o/a_e in the metric with constant Planck mass and today's scales, with v, Λ, M the values at emission; kp = d ln g_p/d ln(v/Λ); line shifts from motion and gravity left out",
+   "why": "STO E11 states it: the redshift is the ratio of the scale of matter between observation and emission. Counted against the references in that ratio, one line has no response. The extra rows bring in the Planck mass or a second line kind (S2); they move only if the scales at emission differed.",
+   "responses": [
+    {
+     "of": "(1+z_opt) a_e m_e(e)/(a_o m_e(o))",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "extra row: 1+z of an optical line at fixed a_o/a_e in Planck units",
+     "v": "-1",
+     "L": "0",
+     "M": "1",
+     "dim": "0"
+    },
+    {
+     "of": "extra row: (1+z_rot)/(1+z_opt), molecular rotation against optical",
+     "v": "-(1-fp)",
+     "L": "1-fp",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "extra row: (1+z_21)/(1+z_opt), hydrogen hyperfine against optical",
+     "v": "-(1-fp+kp)",
+     "L": "1-fp+kp",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R305/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R305/review.md",
+    "2": "experiments/R305/review.md"
+   }
+  },
+  {
+   "id": "D8-03",
+   "title": "Recombination temperature (Saha)",
+   "formula": "\\dfrac{x^2}{1-x}=\\dfrac{1}{n_b}\\Big(\\dfrac{\\mu T}{2\\pi}\\Big)^{3/2}e^{-B/T},\\quad n_b=\\eta\\,\\dfrac{2\\zeta(3)}{\\pi^2}T^3",
+   "objective": "With $y=B/T$, $B=\\alpha^2\\mu/2$: $\\dfrac{x^2}{1-x}=\\dfrac{\\sqrt\\pi}{4\\sqrt2\\,\\zeta(3)\\,\\eta}\\Big(\\dfrac{2y}{\\alpha^2}\\Big)^{3/2}e^{-y}$. So $T_{rec}=\\alpha^2\\mu/(2y_*)$ exactly; $\\mu$ is the reduced electron mass.",
+   "reader": "both",
+   "status": "SILENT",
+   "held": "ionised fraction x, baryon-to-photon ratio η, α, Yukawa couplings, fp at the point of differentiation. Extra rows: also today's photon temperature T_0 in Planck units (and today's m_e), with v, Λ, M the values at recombination; d = m_e/(m_e+m_p)",
+   "why": "The formula fixes T_rec against the binding energy B, and T_rec/B has no response; at fixed η the Saha logarithm does not respond at all. No STO proposition states Saha. The extra rows use m_e (only the reduced-mass term, about 1/1836) or today's temperature, which the formula does not contain.",
+   "responses": [
+    {
+     "of": "T_rec/B",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "extra row: 1+z_rec = T_rec/T_0 at fixed T_0/M",
+     "v": "1-d*(1-fp)",
+     "L": "d*(1-fp)",
+     "M": "-1",
+     "dim": "0"
+    },
+    {
+     "of": "extra row: T_rec/m_e at recombination",
+     "v": "-d*(1-fp)",
+     "L": "d*(1-fp)",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "T_rec (not observable alone)",
+     "v": "1-d*(1-fp)",
+     "L": "d*(1-fp)",
+     "M": "0",
+     "dim": "1"
+    }
+   ],
+   "note": "experiments/R305/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R305/review.md",
+    "2": "experiments/R305/review.md"
+   },
+   "silent_on": "the Saha equation, thermal statistics and the non-equilibrium kinetics of last scattering."
+  },
+  {
+   "id": "D8-04",
+   "title": "Primordial helium: neutron freeze-out",
+   "formula": "\\Big(\\dfrac np\\Big)_f=e^{-Q/T_f},\\quad G_F^2T_f^5\\sim\\dfrac{T_f^2}{M},\\quad Y_p\\simeq\\dfrac{2(n/p)}{1+n/p}",
+   "objective": "$x=Q/T_f=C\\,(Q/v)\\,(M/v)^{1/3}$ with $C$ a pure number; $(n/p)_f=e^{-x}$.",
+   "reader": "matter",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, g_A, V_ud, number of light species; q = share of Q = m_n - m_p that follows v (quark masses), electromagnetic share 1-q follows Λ; x = Q/T_f and Y at the point of differentiation; decay after freeze-out left out; high-temperature weak rate (corrections in Q/T and m_e/T left out, not small at freeze-out)",
+   "why": "Q/T_f is a pure number that moves with v/Λ and v/M. STO D1 uses the radiation-era rate T^2/M; it has no weak rate and no neutron-proton difference.",
+   "responses": [
+    {
+     "of": "Q/T_f",
+     "v": "q-4/3",
+     "L": "1-q",
+     "M": "1/3",
+     "dim": "0"
+    },
+    {
+     "of": "(n/p) at freeze-out",
+     "v": "-x*(q-4/3)",
+     "L": "-x*(1-q)",
+     "M": "-x/3",
+     "dim": "0"
+    },
+    {
+     "of": "Y from freeze-out n/p, decay left out",
+     "v": "-(1-Y/2)*x*(q-4/3)",
+     "L": "-(1-Y/2)*x*(1-q)",
+     "M": "-(1-Y/2)*x/3",
+     "dim": "0"
+    },
+    {
+     "of": "T_f (not observable alone)",
+     "v": "4/3",
+     "L": "0",
+     "M": "-1/3",
+     "dim": "1"
+    },
+    {
+     "of": "Q (not observable alone)",
+     "v": "q",
+     "L": "1-q",
+     "M": "0",
+     "dim": "1"
+    }
+   ],
+   "note": "experiments/R305/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R305/review.md",
+    "2": "experiments/R305/review.md"
+   },
+   "silent_on": "the weak rate, the freeze-out criterion, the neutron-proton difference and nuclear reactions."
+  },
+  {
+   "id": "D8-05",
+   "title": "Closure of the cosmological constant",
+   "formula": "\\Lambda=\\dfrac{\\kappa\\langle T\\rangle}{4}",
+   "objective": "Dust: $\\Lambda/m^2=-2\\pi\\,(\\langle\\rho\\rangle/m^4)\\,(m/M)^2$, $\\kappa=8\\pi/M^2$. Closed self-consistent history: $u=|\\Lambda|a_{max}^2/(3k)$ solves $3(1+u)J_1=8J_2$, $J_n=\\int_0^1 a^n\\,da/\\sqrt{a(1-a)(ua^2+ua+1+u)}$.",
+   "reader": "matter",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, fp at the point of differentiation; first and last rows: history average of the nucleon number per Bohr volume; second row: closed dust history, a_max and k; all dust taken as nucleons (dark matter response unknown)",
+   "why": "This is STO's own closure (T4, C1, postulate O5), not established physics. Λ against an atomic scale moves with the ratios at fixed matter content; the self-consistent |Λ|a_max^2/k of H3 is a pure number that does not move.",
+   "responses": [
+    {
+     "of": "Λ/m_e^2 at fixed mean nucleon number per Bohr volume",
+     "v": "1+fp",
+     "L": "1-fp",
+     "M": "-2",
+     "dim": "0"
+    },
+    {
+     "of": "|Λ| a_max^2/k, self-consistent closed dust history",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "Λ, held as first row (not observable alone)",
+     "v": "3+fp",
+     "L": "1-fp",
+     "M": "-2",
+     "dim": "2"
+    }
+   ],
+   "note": "experiments/R305/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R305/review.md",
+    "2": "experiments/R305/review.md"
+   }
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "cards": [
+  {
+   "id": "D9-01",
+   "title": "Density of a solid",
+   "formula": "\\rho=\\frac{Z_c\\,m_{\\rm at}}{V_c},\\qquad V_c\\propto a_0^3",
+   "objective": "$\\rho/m_e^4=\\alpha^3\\,(m_{\\rm at}/m_e)\\,n$, with $n=Z_c a_0^3/V_c$ a pure structure number ($\\hbar=c=1$, $Z_c$ atoms in the cell of volume $V_c$). The scales enter through $m_{\\rm at}/m_e$.",
+   "reader": "matter",
+   "status": "RESPONDS",
+   "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers; same crystal phase and isotopes, zero temperature and pressure; binding and electron mass in the atom neglected; reference m_e^4",
+   "why": "Counted against the electronic unit m_e^4, the density is the atomic mass over the electron mass, which moves with v/Lambda. Against another solid it does not move at this order.",
+   "silent_on": "why a solid has a spacing of a few Bohr radii (the many-electron Schroedinger problem and the existence of the crystal)",
+   "responses": [
+    {
+     "of": "rho/m_e^4",
+     "v": "fp-1",
+     "L": "1-fp",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "density ratio of two solids (leading order)",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "rho (not observable alone)",
+     "v": "3+fp",
+     "L": "1-fp",
+     "M": "0",
+     "dim": "4"
+    }
+   ],
+   "note": "experiments/R306/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R306/review.md",
+    "2": "experiments/R306/review.md"
+   }
+  },
+  {
+   "id": "D9-02",
+   "title": "Speed of sound",
+   "formula": "c_s=\\sqrt{C/\\rho}",
+   "objective": "$c_s/c=s\\,\\alpha\\sqrt{m_e/m_{\\rm at}}$, $s$ a pure number of the structure and mode. A mechanical resonator of $N$ cells has $f/\\nu_{\\rm opt}\\propto\\sqrt{m_e/m_{\\rm at}}/N$ against an electronic optical clock $\\nu_{\\rm opt}$.",
+   "reader": "both",
+   "status": "RESPONDS",
+   "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers; same crystal, mode, isotopes and number of cells; zero temperature; leading Born-Oppenheimer order",
+   "why": "c_s/c counts the electron mass against the atomic mass, so it moves with half the response of m_e/m_p. STO states no proposition about sound.",
+   "silent_on": "lattice dynamics: the Born-Oppenheimer separation and elasticity",
+   "responses": [
+    {
+     "of": "c_s/c",
+     "v": "(1-fp)/2",
+     "L": "(fp-1)/2",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "quartz-type resonator frequency / optical clock frequency",
+     "v": "(1-fp)/2",
+     "L": "(fp-1)/2",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "resonator frequency (not observable alone)",
+     "v": "(3-fp)/2",
+     "L": "(fp-1)/2",
+     "M": "0",
+     "dim": "1"
+    }
+   ],
+   "note": "experiments/R306/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R306/review.md",
+    "2": "experiments/R306/review.md"
+   }
+  },
+  {
+   "id": "D9-03",
+   "title": "Josephson and von Klitzing constants",
+   "formula": "K_J=\\frac{2e}{h},\\qquad R_K=\\frac{h}{e^2},\\qquad K_J^2R_K=\\frac4h",
+   "objective": "$R_K c\\,\\varepsilon_0=1/(2\\alpha)$; in natural units $K_J=e/\\pi=\\sqrt{4\\pi\\alpha}/\\pi$. Pure numbers with no scale in them. A Kibble balance uses them to give $mc^2/(h\\nu_{\\rm Cs})$ for a body.",
+   "reader": "both",
+   "status": "SILENT",
+   "held": "alpha (so e in natural units); Yukawa couplings, strong-interaction pure numbers; for the mass rows: same artefact atoms, binding neglected, caesium nuclear g-factor response kg unknown",
+   "why": "The two constants do not move at fixed alpha, and no STO proposition states the laws behind them. The rows for an artefact mass concern the body weighed by a balance, not the constants.",
+   "silent_on": "the Josephson relation, the quantized Hall conductance and the charge of the pair",
+   "responses": [
+    {
+     "of": "R_K c eps0",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "K_J in natural units",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "artefact mass / (h nu_Cs/c^2): artefact read in SI kilograms",
+     "v": "2*fp-2-kg",
+     "L": "2-2*fp+kg",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "artefact mass / (h nu_opt/c^2), electronic optical clock",
+     "v": "fp-1",
+     "L": "1-fp",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "nu_Cs (not observable alone)",
+     "v": "2-fp+kg",
+     "L": "fp-1-kg",
+     "M": "0",
+     "dim": "1"
+    }
+   ],
+   "note": "experiments/R306/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R306/review.md",
+    "2": "experiments/R306/review.md"
+   }
+  },
+  {
+   "id": "D9-04",
+   "title": "Elastic modulus (Hooke's law)",
+   "formula": "\\sigma=C\\,\\varepsilon,\\qquad C\\sim\\frac{\\alpha^2m_e}{a_0^3}",
+   "objective": "$C/m_e^4=\\alpha^5\\,\\kappa$, $\\kappa$ a pure number of the structure ($\\hbar=c=1$); strain and Poisson's ratio are pure. A solid length against an optical wavelength, $L\\,\\nu_{\\rm opt}/c$, and a cavity resonance against an optical clock carry no scale either.",
+   "reader": "matter",
+   "status": "SILENT",
+   "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers; same crystal, zero temperature, leading Born-Oppenheimer order; slow change (below the mechanical resonances); reference m_e^4",
+   "why": "Against the electronic unit the modulus does not move, and STO has no premise for Hooke's law or for electronic binding. Against rho c^2 it would move: that is card D9-02.",
+   "silent_on": "Hooke's law and the electronic origin of the elastic constants",
+   "responses": [
+    {
+     "of": "C/m_e^4",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "solid length x optical clock frequency / c",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "cavity resonance / optical clock frequency",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "C (not observable alone)",
+     "v": "4",
+     "L": "0",
+     "M": "0",
+     "dim": "4"
+    },
+    {
+     "of": "solid length (not observable alone)",
+     "v": "-1",
+     "L": "0",
+     "M": "0",
+     "dim": "-1"
+    }
+   ],
+   "note": "experiments/R306/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R306/review.md",
+    "2": "experiments/R306/review.md"
+   }
+  },
+  {
+   "id": "D9-05",
+   "title": "Superconducting gap",
+   "formula": "\\Delta\\simeq 2\\hbar\\omega_D\\,e^{-1/\\lambda_{\\rm eff}}",
+   "objective": "$\\Delta/(\\alpha^2m_ec^2)=F(\\alpha,\\;m_e/m_{\\rm at})$; $d\\ln F=\\beta_i\\,d\\ln(m_e/m_{\\rm at})$ with $\\beta_i$ the isotope exponent of the gap. $2\\Delta/k_BT_c$ is pure in weak coupling.",
+   "reader": "matter",
+   "status": "RESPONDS",
+   "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers; same material and isotopes, zero pressure, phonon pairing, all nuclear masses scaled together; bi is the isotope exponent of the gap, material dependent and not taken from any opened source; equal to the measured T_c exponent only if 2 Delta/(k T_c) does not change with mass",
+   "why": "For phonon pairing the gap over an electronic energy depends on m_e over the atomic mass. The size is bi(1-fp) with bi unknown here; it vanishes if bi = 0.",
+   "silent_on": "pairing, the BCS law and the value of the effective coupling",
+   "responses": [
+    {
+     "of": "Delta / (alpha^2 m_e)",
+     "v": "bi*(1-fp)",
+     "L": "-bi*(1-fp)",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "Delta / Debye frequency (coupling response, unknown)",
+     "v": "(bi-1/2)*(1-fp)",
+     "L": "-(bi-1/2)*(1-fp)",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "2 Delta / (k T_c), weak coupling",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "Delta (not observable alone)",
+     "v": "1+bi*(1-fp)",
+     "L": "-bi*(1-fp)",
+     "M": "0",
+     "dim": "1"
+    }
+   ],
+   "note": "experiments/R306/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R306/review.md",
+    "2": "experiments/R306/review.md"
+   }
+  }
+ ]
+}

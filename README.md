@@ -3,21 +3,21 @@
 ## Progress
 
 <!-- translation:start -->
-**Known physics translated into STO: 0 of 180 card passes (0%)** `▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱`
+**Known physics translated into STO: 90 of 180 card passes (50%)** `▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱`
 
 | Field | 1 · form and status | 2 · response to scales | 3 · measurement | 4 · extension |
 |---|---|---|---|---|
-| D1 · Mechanics and special relativity | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| D2 · Gravitation | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| D3 · Electromagnetism and optics | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| D4 · Heat and statistics | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| D5 · Quantum and atomic physics | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| D6 · Nuclei and particles | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| D7 · Astrophysics | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| D8 · Cosmology | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| D9 · Condensed matter and metrology | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| [D1 · Mechanics and special relativity](translation/D1.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| [D2 · Gravitation](translation/D2.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| [D3 · Electromagnetism and optics](translation/D3.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| [D4 · Heat and statistics](translation/D4.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| [D5 · Quantum and atomic physics](translation/D5.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| [D6 · Nuclei and particles](translation/D6.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| [D7 · Astrophysics](translation/D7.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| [D8 · Cosmology](translation/D8.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| [D9 · Condensed matter and metrology](translation/D9.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
 
-Reviewed cards by status: IDENTICAL 0 · REWRITTEN 0 · RESPONDS 0 · SILENT 0.
+Reviewed cards by status: IDENTICAL 4 · REWRITTEN 5 · RESPONDS 23 · SILENT 13. STO is silent on the law behind 42 of 45.
 
 A pass counts after review by a separate worker. The bar measures coverage, not whether STO is true. [Roadmap and meaning of the statuses](docs/STO-TRANSLATION-ROADMAP.md).
 <!-- translation:end -->

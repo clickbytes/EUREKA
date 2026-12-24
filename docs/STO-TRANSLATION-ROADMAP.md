@@ -18,6 +18,10 @@ Each established formula gets one card with four answers.
 | RESPONDS | a dimensionless observable built from it moves when the scale ratios move |
 | SILENT | STO has no premise that bears on the formula or on the law behind it |
 
+**Which status wins** (added during the first hour, after R299 found an overlap). The first that applies: RESPONDS if the quantity that the formula determines, counted against a stated reference, moves with the scale ratios under the held-fixed list; then REWRITTEN; then SILENT; then IDENTICAL. **What counts as the reference.** Only quantities that the objective form of the formula already contains. A second kind of matter brought in from outside does not count towards the status; it is an extra row in the response table. Otherwise almost every formula with a mass would "respond". This stricter reading was adopted after the review of [R299](../experiments/R299/review.md), and all cards were set by it.
+
+The scaling and the law are separate questions. If STO gives no premise for the law, the card says so in the field "STO is silent on", whatever its status.
+
 A card can be exact standard physics and still be SILENT. A status says what STO adds. It does not say that STO is true.
 
 ## The response rule

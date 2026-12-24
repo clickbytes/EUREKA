@@ -71,7 +71,8 @@ def panel(cards):
             cells.append(f"{bar(n, size[f], 5)} {n}/{size[f]}")
         rows.append(f"| {label} | " + " | ".join(cells) + " |")
     counted = [c for c in cards if "1" in c.get("reviewed", {})]
-    rows += ["", "Reviewed cards by status: " + " · ".join(f"{s} {sum(c['status'] == s for c in counted)}" for s in STATUS) + ".", "",
+    rows += ["", "Reviewed cards by status: " + " · ".join(f"{s} {sum(c['status'] == s for c in counted)}" for s in STATUS)
+             + f". STO is silent on the law behind {sum(bool(c.get('silent_on')) for c in counted)} of {len(counted)}.", "",
              "A pass counts after review by a separate worker. The bar measures coverage, not whether STO is true. "
              "[Roadmap and meaning of the statuses](docs/STO-TRANSLATION-ROADMAP.md)."]
     return "\n".join(rows)
@@ -86,6 +87,8 @@ def page(field, cards):
         seen = ", ".join(sorted(c.get("reviewed", {}))) or "none yet"
         rows += [f"## {c['id']} · {c['title']}", "", f"$${c['formula']}$$", "", f"**Objective form.** {c['objective']}", "",
                  f"**Status {c['status']}.** {c['why']} Read by: {c['reader']}. Held fixed: {c['held']}.", ""]
+        if c.get("silent_on"):
+            rows += [f"**STO is silent on:** {c['silent_on']}", ""]
         if c.get("responses"):
             rows += ["| Quantity | v | Λ | M | mass dimension |", "|---|---|---|---|---|"]
             rows += [f"| {r['of']} | {r['v']} | {r['L']} | {r['M']} | {r['dim']} |" for r in c["responses"]] + [""]

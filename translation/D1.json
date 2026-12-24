@@ -1,0 +1,177 @@
+{
+ "cards": [
+  {
+   "id": "D1-01",
+   "title": "Momentum and the second law",
+   "formula": "\\frac{d(m u^\\mu)}{d\\tau}=F^\\mu-c^2\\,\\partial^\\mu m,\\qquad \\vec p=\\gamma m\\vec u",
+   "objective": "$a^\\mu=F^\\mu/m-c^2(\\eta^{\\mu\\nu}+u^\\mu u^\\nu/c^2)\\,\\partial_\\nu\\ln m$, with $F^\\mu$ a four-force obeying $F^\\mu u_\\mu=0$ (true for the Lorentz force); the three-force is $F^i/\\gamma$. For two kinds the difference of the gradient terms is set by $(f_A-f_B)\\,\\partial\\ln(v/\\Lambda)$.",
+   "reader": "matter",
+   "status": "REWRITTEN",
+   "held": "same force for both bodies at rest (same size of charge, same electric field); for momentum rows the speed; alpha, Yukawa couplings, strong-interaction pure numbers",
+   "why": "STO S3 states the case at rest with no other force, a = -c^2 grad ln m, and E2 says a common factor in all masses is a metric for matter. The relativistic form with another force is derived in the note from the point-particle action. The two-species rows bring in a second body, so they are extra rows and do not make the status RESPONDS.",
+   "responses": [
+    {
+     "of": "a_e/a_p in one electric field, from rest",
+     "v": "fp-1",
+     "L": "1-fp",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "p_e/p_p at one speed",
+     "v": "1-fp",
+     "L": "fp-1",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "proton momentum at fixed speed (not observable alone)",
+     "v": "fp",
+     "L": "1-fp",
+     "M": "0",
+     "dim": "1"
+    }
+   ],
+   "note": "experiments/R299/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R299/review.md",
+    "2": "experiments/R299/review.md"
+   },
+   "silent_on": "The ordinary force and the equation of motion with it. S3 covers only the mass-gradient term for a body released at rest."
+  },
+  {
+   "id": "D1-02",
+   "title": "Energy, momentum and mass",
+   "formula": "E^2=p^2c^2+m^2c^4",
+   "objective": "For $m>0$: $(E/mc^2)^2-(p/mc)^2=1$; with $E=\\hbar\\omega$, $p=\\hbar k$: $\\omega^2-c^2k^2=(mc^2/\\hbar)^2$. For light $pc/E=1$.",
+   "reader": "both",
+   "status": "IDENTICAL",
+   "held": "speed p c/E, alpha, Yukawa couplings, strong-interaction pure numbers; binding neglected",
+   "why": "The relation follows from the metric-coupled point action that STO uses (P1). No STO proposition read here restates it. The scales enter only through m. The electron/proton row brings in a second species: it is S2 about masses, not a property of the relation.",
+   "responses": [
+    {
+     "of": "E/(m c^2) at fixed speed",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "rest energy ratio electron/proton",
+     "v": "1-fp",
+     "L": "fp-1",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "proton rest energy (not observable alone)",
+     "v": "fp",
+     "L": "1-fp",
+     "M": "0",
+     "dim": "1"
+    }
+   ],
+   "note": "experiments/R299/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R299/review.md",
+    "2": "experiments/R299/review.md"
+   },
+   "silent_on": "The dynamics behind the relation: STO states no mass-shell relation and takes the point action as input."
+  },
+  {
+   "id": "D1-03",
+   "title": "Time dilation",
+   "formula": "d\\tau=dt\\,\\sqrt{1-\\beta^2}",
+   "objective": "$d\\tau/dt=\\sqrt{1-\\beta^2}$ for identical clocks, one moving with $\\beta=v/c$: a ratio with no scale in it.",
+   "reader": "matter",
+   "status": "IDENTICAL",
+   "held": "beta measured by light signals; the two clocks are of one kind. The status refers to fixed beta. The second row is another preparation: a proton starting at rest, a fixed chemical voltage, cell temperature and concentrations neglected",
+   "why": "STO keeps Lorentzian intervals (change 1) and uses proper time (P1); it adds no term to the factor. At fixed beta the factor cannot move with any scale. STO does not derive that all processes share the factor.",
+   "responses": [
+    {
+     "of": "dtau/dt at fixed beta",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "gamma-1 of a proton after a fixed chemical (battery-like) voltage",
+     "v": "1-fp",
+     "L": "fp-1",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R299/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R299/review.md",
+    "2": "experiments/R299/review.md"
+   }
+  },
+  {
+   "id": "D1-04",
+   "title": "Action of a free particle",
+   "formula": "S=-mc^2\\int d\\tau",
+   "objective": "$S/\\hbar=-\\int (mc^2/\\hbar)\\,d\\tau$, minus the Compton phase in radians: $2\\pi$ times the number of Compton cycles.",
+   "reader": "matter",
+   "status": "REWRITTEN",
+   "held": "number of ticks of an electronic clock carried with the particle (tick rate follows m_e alpha^2); alpha, Yukawa couplings, strong-interaction pure numbers",
+   "why": "STO P1 states that the integral of -T over space-time is m tau, hbar times the Compton phase; E3 is the same identity. P3: zero for massless particles.",
+   "responses": [
+    {
+     "of": "electron phase per electronic tick",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "proton phase per electronic tick",
+     "v": "fp-1",
+     "L": "1-fp",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R299/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R299/review.md",
+    "2": "experiments/R299/review.md"
+   },
+   "silent_on": "The variational law. P1 states the value identity, not that the action is stationary."
+  },
+  {
+   "id": "D1-05",
+   "title": "Doppler effect",
+   "formula": "\\frac{f_{\\rm obs}}{f_{\\rm src}}=\\frac{\\sqrt{1-\\beta^2}}{1-\\beta\\cos\\theta}",
+   "objective": "A ratio of two frequencies, fixed by $\\beta$ and $\\theta$ alone; $\\theta$ is measured in the observer frame between the source velocity and the line from source to observer.",
+   "reader": "both",
+   "status": "IDENTICAL",
+   "held": "beta, theta, same kind of emitter and reference clock, same place-and-time value of the scales. The second row holds instead the two lines that are tuned to resonance",
+   "why": "STO keeps the causal structure and intervals (change 1, O1). E11 states the expansion redshift, not this formula. At fixed beta there is no scale at all.",
+   "responses": [
+    {
+     "of": "f_obs/f_src at fixed beta and theta",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "factor f_obs/f_src that shifts an electronic line (source) down onto a molecular rotation line (absorber)",
+     "v": "1-fp",
+     "L": "fp-1",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R299/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R299/review.md",
+    "2": "experiments/R299/review.md"
+   },
+   "silent_on": "The light wave itself: STO keeps intervals and light cones and supplies no Maxwell equations."
+  }
+ ]
+}
