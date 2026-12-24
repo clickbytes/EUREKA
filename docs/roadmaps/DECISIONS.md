@@ -81,3 +81,12 @@ Why each direction was chosen. New entries are added at the end. Old ones are no
 **Risk:** the answer may be no. Then STO stays an interpretation, and that should be said.
 
 **Changed the same day:** roadmap 5 starts before the author has answered. Its question can be answered for both forms of the closure, so it does not depend on the choice. The decisions stay open, and nothing was sent outside.
+
+**Outcome of 5:** no relation of STO's own was found. The Higgs postulate needs a clearer wording. [Session 51](../../FINDINGS/session-51.md)
+**Lesson:** "fails" and "holds" depend on the exact reading of a postulate. Write out the readings first.
+
+## 6 · Settle the disputed clock bound · 2026-12-24
+
+**Options:** settle the bound (decision 8 of [the list](../../experiments/R344/decisions.md)); study triples of postulates; translate more fields of physics.
+**Chosen: the bound.** It is small. Published sources can probably answer it, the answer is not known here, and it removes one decision that the author cannot make without training. Triples have low odds after four empty pairs. More translation makes nothing testable.
+**Risk:** the published papers may not say what was subtracted. Then the cautious number stays, marked as unresolved.

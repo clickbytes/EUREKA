@@ -1,6 +1,6 @@
 # Roadmap 5 · Does STO itself fix any number?
 
-2026-12-24 · State: running · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
+2026-12-24 · State: **finished: no relation found** · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
 
 ## Question
 
@@ -45,3 +45,7 @@ flowchart TD
 ## Shortened before the start, 2026-12-24
 
 The [review before freezing](../../experiments/R345/pre-review.md) showed that the gate is nearly answered: STO's own text says that its Higgs postulate predicts no observable and that its closure is imported. The roadmap is therefore one run, [R345](../../experiments/R345/PLAN.md). It checks the pairs of postulates, and it lists which single extra premise would make STO testable. The expected answer to K1 is no.
+
+## How it ended
+
+K1: no relation found in the four pairs, for either form of the closure. The Higgs postulate turned out to depend on its reading. [Session 51](../../FINDINGS/session-51.md) · [T04](../STO-T04-NUMBERS.md)

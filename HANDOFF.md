@@ -1614,3 +1614,16 @@ Next action: [roadmap 4](docs/roadmaps/ROADMAP-04.md), box A1.
 Unresolved: STO fixes no number of its own that data could contradict; the clock bound N5 (8.4e-17 or 1.04e-16 per year).
 
 Next action: the author of STO answers decisions 1 and 2. Then roadmap 5 can be planned.
+
+## 2026-12-24 · Session 51 · R345, roadmap 5 finished
+
+[Summary](FINDINGS/session-51.md). [T04](docs/STO-T04-NUMBERS.md). Evidence E-300. Plan: fa28fdf.
+
+~~~sh
+.venv/bin/python -B experiments/R345/check.py
+.venv/bin/python -B experiments/R345/control_rg.py
+~~~
+
+Unresolved: triples of postulates; the reading of O4 that the author wants.
+
+Next action: [R346](experiments/R346/PLAN.md), the disputed clock bound.
