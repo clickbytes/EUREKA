@@ -1,0 +1,50 @@
+command: .venv/bin/python experiments/R257/check.py
+base commit: a83195a; date: 2026-12-24; python: 3.12.16 sympy 1.14.0
+note: includes the third check by the reviewer
+PASS F01
+('listed', 81)
+('SCL and NOF read as regime clauses', 79)
+('material and sample clauses read as domain', 72)
+('EQW read as a preparation', 71)
+('IEO read as a statement about the state', 70)
+('priced and contested substitutions refused', 101)
+('UNQ read as a group property', 102)
+('CEL, KER, STR, REG read as laws', 106)
+final list:
+law 68 ACT FST QNT CNT SPC RAT NOF SHW BOR DIM LOC VEC ANA BND FLX ATT MTO ORD MES ALP WHL PHM MIN NRM TRV SVO CND CRT OUT EQW GIT SLF BLK ONF RSA FFX SSP IDP LBC PSN POS PIN OIN OSP NOO CLN REW EVF NDF MCP QFD MGE HEN GEN INS AGR SLL GFL ANM LMT NRN GDC SGV ONZ NBO LFE DFS FGR
+symmetry 13 REL ISO HOM FIN SCL NBG CTX CTV REV PRJ IDN IEO MIR
+domain 84 CLS PER PRE CEN LIN LNK LNE FLT CEL SPR KER COS RAY PHN CUR COM EVO SEP DGE2 NSG STA ALLS EVN FMS MSB CTY GAL ONC ENT SHE ADE IBS SLP KNT PTC ZLA CAN IND RET BPS FLB LAB FRF FNC KNV OVF SET RUN CWT LCA MSS SPN RBH THB CSB LRS AMB FLD TRN UNB INT DSP OPR NZR CFL PRS UGS TZE DCL SRM CLD NMG FXC NOR LFG UMN TLN QRT NLT NMM SFR SMG NXF MIS
+definition 17 UNQ STR PHA CGR REG GIV AMU PLG LAG GRG HGG BIN SZR FRC RST GVN FAV
+PASS F02
+direct [(8, 'FIN'), (7, 'DIM'), (6, 'LOC'), (5, 'ISO'), (5, 'BOO'), (5, 'ACT'), (4, 'HOM'), (4, 'CON')]
+after merging [(17, 'HOM'), (16, 'ISO'), (16, 'ACT'), (15, 'REL'), (15, 'FIN'), (15, 'CTX'), (15, 'CTV'), (14, 'LOC'), (11, 'DIM'), (7, 'BLK'), (6, 'WHL'), (5, 'QNT'), (5, 'ORD'), (5, 'NBG'), (5, 'MTO'), (5, 'BND')]
+one case only: CNT ALP PHM REV NRM TRV PRJ SVO CND CRT EQW GIT SLF ONF RSA FFX SSP IDP OIN OSP NOO CLN REW EVF NDF QFD MGE HEN IEO GEN INS AGR MIR SLL GDC SGV ONZ NBO LFE DFS FGR
+PASS F03
+quantum thermal ['DIM', 'QNT', 'SPC']
+quantum spacetime ['ACT', 'BOO', 'CON', 'DIM', 'FIN', 'LOC']
+quantum fields ['ACT', 'BND', 'BOO', 'DIM', 'FIN', 'LOC']
+quantum matter ['DIM', 'MCP']
+thermal spacetime ['CLS', 'DIM']
+thermal fields ['CLS', 'DIM', 'SCL']
+thermal matter ['DIM']
+spacetime fields ['ACT', 'BOO', 'CLS', 'DIM', 'FIN', 'HOM', 'LOC', 'STR']
+spacetime matter ['ATT', 'DIM', 'FLX', 'ISO', 'KRE', 'NOF']
+fields matter ['DIM']
+quantum 57 57 26
+thermal 43 41 33
+spacetime 74 69 40
+fields 24 27 5
+matter 48 72 36
+PASS F04
+PASS F05
+first round (earlier version):
+headline 80 kept 180 (67, 13, 83, 17)
+load [(19, 'ACT'), (17, 'HOM'), (16, 'ISO'), (15, 'REL'), (15, 'FIN'), (14, 'LOC'), (14, 'DIM'), (12, 'CTX'), (12, 'CTV'), (7, 'BLK'), (6, 'WHL')]
+one case only 40
+shared by all five ['ACT', 'CLS', 'DIM', 'HOM']
+current: kept 182 (68, 13, 84, 17) headline 81 range 70 106
+current load [(17, 'HOM'), (16, 'ISO'), (16, 'ACT'), (15, 'REL'), (15, 'FIN'), (15, 'CTX'), (15, 'CTV'), (14, 'LOC'), (11, 'DIM'), (7, 'BLK'), (6, 'WHL'), (5, 'QNT'), (5, 'ORD'), (5, 'NBG'), (5, 'MTO'), (5, 'BND')]
+current shared by all five ['ACT', 'CLS', 'DIM', 'HOM']
+current cluster sizes [(57, 26), (41, 33), (69, 40), (27, 5), (72, 36)]
+PASS R257 review
+PASS R257

@@ -1,0 +1,248 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P152 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the law of mass action?}
+\textit{Equilibrium ratios, reaction rates and cycles: a conditional reconstruction}
+
+\heading{Abstract}
+We ask which premises give a fixed ratio of concentrations at equilibrium and which give the reaction rates. For classical, non-interacting molecules in a uniform vessel with Boltzmann weight, many more states than molecules, and a set of compositions closed under the reaction, a mean of falling factorials of the product numbers is a fixed multiple of the same mean for the reactants, for any number of molecules. For one reaction, with large numbers and every species able to be present, this becomes $\prod_ic_i^{\nu_i}=K(T)$. Conservation of atoms is not used. Equilibrium does not fix the rate law. Mass-action rates follow from separate premises on encounters, and the link between forward and backward constants needs further premises when there are cycles. All results are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Guldberg and Waage proposed the law from rates, van 't Hoff and Gibbs obtained the equilibrium constant from thermodynamics, and Wegscheider stated the cycle condition. These are recalled from memory; no historical source was opened. Product-form stationary laws for reaction networks are treated by Anderson, Craciun and Kurtz [1]. The search for prior work was short and targeted. The law of mass action and unexamined chemical potentials are not used as inputs. STO [2] was searched by keyword and supplies no premise used here. The domain is one uniform phase and classical counting; quantum gases appear only as an exit.
+
+\heading{Notation}
+Species $i$, volume $V$, temperature $T$, molecule numbers $N_i$, concentrations $c_i=N_i/V$ (m$^{-3}$). A reaction $\alpha\to\beta$ has reactant numbers $\alpha_i$, product numbers $\beta_i$ and net change $\nu=\beta-\alpha$; $\Delta\nu=\sum_i\nu_i$. Forward is $\alpha\to\beta$.
+\[
+ N^{(a)}=\prod_i\frac{N_i!}{(N_i-a_i)!}\quad(0\text{ if some }N_i<a_i),\qquad K(T)=\prod_iq_i^{\nu_i}.
+\]
+$q_i$ (m$^{-3}$) is the one-molecule partition function per volume. $K$ has unit m$^{-3\Delta\nu}$. For internal energies measured from one common zero, $q_i=(2\pi m_ikT/h^2)^{3/2}\sum e^{-\varepsilon/kT}$ (standard, source not opened).
+
+\heading{Premises}
+\textbf{CSB} weight $e^{-E/kT}$ (imported; see P127). \textbf{NIM} energies of molecules add and their states do not depend on each other. \textbf{DIL} $N$ equal molecules with $g$ one-molecule states have $g^N/N!$ states. \textbf{UNF} $z_i=Vq_i(T)$. \textbf{RCH} one weight covers a set $S$ closed under the reaction in both directions: $N\in S$, $N\ge\alpha$ give $N+\nu\in S$, and $N\in S$, $N\ge\beta$ give $N-\nu\in S$. \textbf{LNM} large numbers, sharp composition. \textbf{EPR} every species of the reaction can be present.
+
+For rates: \textbf{ELM} one step with reactants $\alpha$. \textbf{IEH} a group of reactant molecules reacts with a probability per time independent of other molecules and of time. \textbf{MIX} at each instant that probability is the same for every group. \textbf{KER} compositions jump with fixed rates. \textbf{TRS} the stationary history, each jump labelled by its channel, has the same probabilities backwards, compositions even. \textbf{CHR} the reversal turns a step of a channel into the reverse step of the same channel.
+
+A premise is called needed for a result when a model breaks it, keeps the other premises listed for that result and breaks the result. It is called redundant only with a proof. Verdicts hold within the listed set.
+
+\newpage\banner{F01 / THE EQUILIBRIUM IDENTITY}
+\titleline{A relation for any number of molecules}
+CSB, NIM, DIL and UNF give each composition the weight $w(N)=\prod_iz_i^{N_i}/N_i!$, and RCH sets $P(N)=w(N)/\sum_Sw$. The sum is bounded by $e^{\sum z_i}$.
+
+\textbf{Proposition 1.}
+\[
+ \boxed{\langle N^{(\beta)}\rangle=V^{\Delta\nu}K(T)\,\langle N^{(\alpha)}\rangle .}
+\]
+\textit{Proof.} By RCH, $N\mapsto N+\nu$ maps $\{N\in S:N\ge\alpha\}$ one to one onto $\{N\in S:N\ge\beta\}$. On this set
+\[
+ w(N+\nu)(N+\nu)^{(\beta)}=\frac{z^{N+\nu}}{(N+\nu-\beta)!}=z^\nu\frac{z^N}{(N-\alpha)!}=z^\nu w(N)N^{(\alpha)}.
+\]
+Sum over $N$ and use $z^\nu=V^{\Delta\nu}K$. $\square$
+
+No conservation law enters. $S$ may be all compositions; then the $N_i$ are independent Poisson variables. Conserved atoms fix the amounts, not the relation. No rate, reversal or balance condition enters either. With several reactions the identity holds for each reaction under which $S$ is closed.
+
+\heading{Why $1/N!$}
+Label the atoms. For $A+B\rightleftharpoons C$ with $a$ atoms of one kind and $b$ of the other, the number of ways to form $N_C$ pairs is
+\[
+ \binom a{N_C}\binom b{N_C}N_C!=\frac{a!\,b!}{N_A!\,N_B!\,N_C!}.
+\]
+Quantum identity of particles is therefore not the source. The weight counts distinct arrangements. What is needed is dilute counting: identical bosons have $\binom{N+g-1}N$ states, close to $g^N/N!$ only for $g\gg N^2$, and per molecule only for $g\gg N$.
+
+\heading{Large numbers}
+\textbf{Proposition 2.} Take one reaction with $\alpha,\beta\ne0$, no species on both sides, compositions $N=Vc_0+k\nu$, and a point $x=k/V$ with all $c_i(x)=c_{0i}+x\nu_i>0$. Then $\langle c_i\rangle\to c_{*i}$ and
+\[
+ \boxed{\prod_ic_{*i}^{\nu_i}=K(T).}
+\]
+\textit{Proof.} $h(x)=Kc(x)^\alpha/c(x)^\beta$ falls strictly from $\infty$ to 0 on the allowed interval, so $h(x_*)=1$ once. Since $N^{(\alpha)}\le N^\alpha$ and $(N_i+\beta_i)!/N_i!\ge N_i^{\beta_i}$,
+\[
+ \frac{P(k+1)}{P(k)}=z^\nu\frac{N^{(\alpha)}}{(N+\nu)^{(\beta)}}\le h(x_k),\qquad\frac{P(k)}{P(k+1)}\le\frac1{h(x_{k+1})}.
+\]
+Beyond $x_*+\epsilon$ the weights fall by at least $\rho=h(x_*+\epsilon)<1$ per step. With $O(V)$ compositions, $P(x>x_*+2\epsilon)\le O(V)\rho^{\epsilon V-1}\to0$; the lower side is equal. $x$ is bounded, so all moments factorize in the limit. $\square$
+
+For finite numbers the concentration form can fail. One A and one B in $A+B\rightleftharpoons C$ give
+\[
+ \frac{\langle N_C\rangle/V}{(\langle N_A\rangle/V)(\langle N_B\rangle/V)}=K\Big(1+\frac KV\Big).
+\]
+EPR is needed: $A+B\rightleftharpoons2A$ started with no A has a closed set, large numbers and all premises of Proposition 1; the identity reads $0=0$ and $c_A/c_B=0\ne K$ at any size. The limit for several reactions is standard and is not reproved.
+
+\newpage\banner{F01 / COUNTERMODELS}
+\titleline{Each premise is used}
+Each model keeps the other premises.
+
+\textbf{CSB.} $A\rightleftharpoons B$, equal energies and state counts ($K=1$), thermal rates 1 and 1, and a light-driven step $A\to B$ at rate 3. One molecule has $\langle N_B\rangle/\langle N_A\rangle=4$. With a second thermal channel $2A\rightleftharpoons2B$ the stationary ratio depends on the total amount (F03).
+
+\textbf{NIM.} Add the energy $JN_C(N_C-1)/2V$, $J>0$. The step ratio gains $e^{-JN_C/VkT}$, and in the limit
+\[
+ \frac{c_C}{c_Ac_B}=K\,e^{-Jc_C/kT}.
+\]
+
+\textbf{DIL.} Bosons with $g_i=V\gamma_i$ states of energy $\epsilon_i$, $x_i=e^{-\epsilon_i/kT}$, not dilute. Now $w(N+1)/w(N)=x(g+N)/(N+1)$, and for large numbers
+\[
+ \prod_i\Big(\frac{c_i}{\gamma_i+c_i}\Big)^{\nu_i}=\prod_ix_i^{\nu_i}.
+\]
+The product $c^\nu$ changes with the total amount. The finite identity fails too.
+
+\textbf{UNF.} $2A\rightleftharpoons A_2$ in a column of height $H$ in gravity $g$, masses $m$ and $2m$. Proposition 1 holds with $z_i=\mathrm{area}\int_0^Hq_ie^{-m_igy/kT}dy$, but with $u=mgH/kT$
+\[
+ \frac{z_2}{z_1^2}=\frac KV\,\frac u2\coth\frac u2 .
+\]
+The constant of the whole vessel depends on its height; at each height $c_2/c_1^2=K$.
+
+\textbf{RCH.} With no path for the reaction (no catalyst, too slow) the weighted set is the prepared composition and is not closed under the step; prepared with every species, the ratio is as prepared. Also, let only $2A\rightleftharpoons2B$ run from two A molecules with $z_B/z_A=2$: the identity for $2A\rightleftharpoons2B$ holds (ratio 4), but $\langle N_B\rangle/\langle N_A\rangle=4$, not 2. Closure does not require that all weighted compositions reach each other: a mixture of disconnected closed sets keeps the identity.
+
+\textbf{LNM}, needed only for the concentration form: the pair example on the previous page.
+
+\heading{Verdicts for equilibrium}
+\begin{center}
+\begin{tabular}{lll}\toprule
+premise & identity (Prop.\ 1) & concentration law\\ \midrule
+CSB, NIM, DIL, UNF, RCH & needed & needed\\
+conserved atoms & redundant & redundant\\
+rates, reversal, detailed balance & redundant & redundant\\
+large numbers & redundant & needed\\
+every species can be present (EPR) & redundant & needed\\ \bottomrule
+\end{tabular}
+\end{center}
+NIM is a sufficient form of the premise: some special interactions, for instance energies depending only on conserved totals, would keep the law.
+
+\newpage\banner{F02 / RATES}
+\titleline{Equilibrium does not fix the rate law}
+Let $dc/dt=\nu r(c)$. Equilibrium needs $r=0$ where $c^\nu=K$. The second law in the ideal mixture adds the sign of $r$. With $k_+/k_-=K$ all of
+\[
+ r=k_+c^\alpha-k_-c^\beta,\qquad F(c)\,(k_+c^\alpha-k_-c^\beta),\qquad(k_+c^\alpha)^p-(k_-c^\beta)^p
+\]
+with $F>0$, $p>0$, have both properties. A net rate also does not split uniquely into a forward and a backward part. For finite numbers, multiplying the two probabilities per time $a_+(N)$, $a_-(N+\nu)$ of one pair of jumps by the same positive factor leaves the equilibrium distribution unchanged.
+
+\heading{What gives mass action}
+The number of reactant groups is $N^{(\alpha)}/\alpha!$. ELM, IEH and MIX give, with $\alpha!$ absorbed in $k_+$,
+\[
+ \boxed{a_+(N)=k_+V^{1-|\alpha|}N^{(\alpha)},\qquad a_-(N)=k_-V^{1-|\beta|}N^{(\beta)},}
+\]
+$|\alpha|=\sum\alpha_i$. Then $d\langle N\rangle/dt=\nu(\langle a_+\rangle-\langle a_-\rangle)$. With LNM the factorial moments factorize (Kurtz's law of large numbers, standard, source not opened) and
+\[
+ \frac{dc}{dt}=\nu\,(k_+c^\alpha-k_-c^\beta).
+\]
+The equilibrium weight is not used; CSB is redundant for the form of the rate.
+
+\heading{Countermodels}
+\textbf{ELM.} $E+S\rightleftharpoons ES\rightleftharpoons E+P$, each step mass action, enzyme scarce, intermediate quasi-steady:
+\[
+ r=E_0\frac{k_1k_2S-k_{-1}k_{-2}P}{k_{-1}+k_2+k_1S+k_{-2}P}.
+\]
+The zero is at $P/S=k_1k_2/(k_{-1}k_{-2})$, the form is not mass action.\\
+\textbf{IEH.} Multiply $a_+(N)$ and $a_-(N+\nu)$ by $1/[1+h(N_{\rm tot}+N'_{\rm tot})/V]$, totals before and after. At each instant all groups are hindered equally; equilibrium is unchanged.\\
+\textbf{MIX.} Two equal compartments without exchange with $(c_A,c_B)=(2,0)$ and $(0,2)$: the mean rate of $A+B\to C$ is $k\langle c_Ac_B\rangle=0$, while $k\langle c_A\rangle\langle c_B\rangle=k$.\\
+\textbf{LNM.} $2A\to A_2$ with exactly two molecules: $\langle N(N-1)\rangle=2$, not $\langle N\rangle^2=4$.
+
+\heading{The relation between the two constants}
+For one channel the compositions form a chain, so a stationary weight has zero net flux across each link. With the weight of F01, $P(N+\nu)/P(N)=z^\nu N^{(\alpha)}/(N+\nu)^{(\beta)}$, and so
+\[
+ \boxed{P(N)a_+(N)=P(N+\nu)a_-(N+\nu)\iff\frac{k_+}{k_-}=K(T).}
+\]
+Here CSB is needed: a chain with $k_+/k_-=2K$ is still reversible, but it rests in the weight of another constant. Reversal is redundant for one channel, given a stationary rest state.
+
+\newpage\banner{F03 / CYCLES}
+\titleline{Detailed balance and currents}
+For channels $r$ a positive state with $k_r^+c^{\alpha_r}=k_r^-c^{\beta_r}$ solves the linear system $\nu_r\cdot\ln c=\ln(k_r^+/k_r^-)$. It exists exactly when (Wegscheider; standard)
+\[
+ \prod_r\Big(\frac{k_r^+}{k_r^-}\Big)^{\sigma_r}=1\quad\text{whenever}\quad\sum_r\sigma_r\nu_r=0.
+\]
+\textbf{Proposition 3.} KER, TRS and CHR give detailed balance in every channel. \textit{Proof.} The number of $r+$ steps $N\to N+\nu_r$ per time in the reversed history is the number of $r-$ steps $N+\nu_r\to N$ forward. Hence
+\[
+ \pi(N)a_r^+(N)=\pi(N+\nu_r)a_r^-(N+\nu_r)
+\]
+for the stationary $\pi$. No channel carries a steady current; CSB is not used. $\square$
+
+With CSB, $\pi$ is the weight of F01, and the balance gives for every channel
+\[
+ \boxed{k_r^+/k_r^-=K_r=\prod_iq_i^{\nu_{ri}},}
+\]
+so the cycle condition holds identically.
+
+\heading{Currents}
+\textit{Without the reversal of the history.} Three isomers of equal energy, $A\to B\to C\to A$ at rate 2, backwards at rate 1. The equilibrium multinomial with equal shares is stationary, the law is mass action and $c_B/c_A=1=K$, yet $k_+/k_-=2$ and every step carries a net current. For a general ring the current per molecule is $J=(k_1k_2k_3-m_1m_2m_3)/D$, $D>0$ the sum of nine spanning-tree products. This is a rate model; no closed physical system is claimed to realise it. A step coupled to a fuel held away from its own equilibrium drives the same current.
+
+\textit{Without CHR.} $A\rightleftharpoons B$ by two channels with rates $(2,1)$ and $(1,2)$. The summed rates are $(3,3)$, so the composition history is reversible, but the channels carry opposite currents.
+
+Whether KER itself is needed is unresolved.
+
+\heading{A ratio law without detailed balance}
+$c_*>0$ is \textit{complex balanced} if each reactant or product group $y$ has equal total rate in and out.
+
+\textbf{Proposition 4.} For mass action with such a $c_*$, every positive stationary $c$ has $c^{\nu_r}=c_*^{\nu_r}$. \textit{Proof.} Put $u_y=(c/c_*)^y$, $J_{yy'}=k_{yy'}c_*^y$, $G=\sum_ic_i[\ln(c_i/c_{*i})-1]$. Then
+\[
+ \dot G=\sum_{y\to y'}J_{yy'}u_y\ln\frac{u_{y'}}{u_y}\le\sum_{y\to y'}J_{yy'}(u_{y'}-u_y)=0 .
+\]
+At a stationary state $\dot G=0$, which forces $u_{y'}=u_y$ on every reaction. $\square$
+
+The ring above is complex balanced, with a constant that is not $k_+/k_-$. Such networks have product-Poisson stationary laws [1, Theorems 4.1 and 4.3], so the identity of Proposition 1 holds with $c_*^\nu$ for $K$.
+
+\textit{Needed in the listed set.} With detailed balance removed, the premises are mass action, a positive stationary state and complex balance. Thermal $A\rightleftharpoons B$ and $2A\rightleftharpoons2B$ (all rates 1) with light $A\to B$ at rate 3 give $\dot a=-4a+b-2a^2+2b^2$: $(1/3,2/3)$ and $(1/16,3/16)$ are stationary, with ratios 2 and 3.
+
+\textit{Not a necessary condition.} $A\rightleftharpoons B$ (1, 1), $2A\to A+B$ and $2B\to A+B$ (rate 1) give $\dot a=(b-a)(1+a+b)$, so $a=b$ always, while group $2A$ has outflow and no inflow.
+
+\newpage\banner{F04 / EXITS}
+\titleline{Which premise each exit drops}
+\begin{center}
+\begin{tabular}{lll}\toprule
+exit & premise dropped & what is left\\ \midrule
+interacting molecules, ions & NIM & $\prod(\gamma_ic_i)^{\nu_i}=K$\\
+few molecules & LNM & Proposition 1\\
+light, fuel & CSB & stationary rates\\
+quantum gases & DIL & a law in the fugacities\\
+field, gravity & UNF & local law if $\sum_i\nu_iU_i(x)=0$\\
+blocked reaction & RCH & no relation\\ \bottomrule
+\end{tabular}
+\end{center}
+\textbf{Interactions.} With $\mu_i=kT\ln(\gamma_ic_i/q_i)$ the law reads $c^\nu=K/\gamma^\nu$. This defines $\gamma_i$; the content is in computing it (virial, Debye--H\"uckel; standard, not reopened).
+
+\textbf{Few molecules.} With $m$ molecules A, $n$ molecules B and $r=K/V$, the number $k$ of pairs obeys $P(k+1)/P(k)=r(m-k)(n-k)/(k+1)$.
+
+\textbf{Quantum gases.} With $\lambda_i=h/\sqrt{2\pi m_ikT}$, internal degeneracy $g_i$, $\eta_i=+1$ for fermions and $-1$ for bosons, the fugacity is $\xi=y(1+\eta y/2^{3/2}+\dots)$, $y=c\lambda^3/g$. Equilibrium fixes $\prod\xi_i^{\nu_i}$, so
+\[
+ \boxed{c^\nu=K\Big(1-\sum_i\eta_i\nu_i\frac{c_i\lambda_i^3}{2^{3/2}g_i}+O((c\lambda^3)^2)\Big).}
+\]
+For ionisation the leading term is Saha's equation (standard). A Bose condensate takes further molecules at fixed fugacity.
+
+\textbf{Field.} If the reaction keeps mass (or charge) and the potential acts through it, $c(x)^\nu=K$ at each point. A potential acting on B and not on A in $A\rightleftharpoons B$ changes the local ratio by $e^{-U/kT}$.
+
+\heading{F05 \quad Relation to other cases}
+CSB comes from P127, which needs equal weight on an energy shell. As for fluctuation and friction (P136), equilibrium ties two coefficients and fixes neither. At a detailed-balanced state with exchange rates $R_r=k_r^+c_*^{\alpha_r}$, linearised mass action is
+\[
+ \dot{\delta c}=LX,\qquad X_i=-\frac{k\,\delta c_i}{c_{*i}},\qquad L=\frac1k\sum_rR_r\nu_r\nu_r^{\mathsf T}=L^{\mathsf T}\ge0,
+\]
+the reciprocity of P148. In the ring without reversal $L$ is proportional to a matrix with rows $(3,-1,-2)$, $(-2,3,-1)$, $(-1,-2,3)$, which is not symmetric. A factor $F(c)$ only rescales $R_r$, so symmetry does not fix the rate law.
+
+\textbf{Consistent alternatives.} Other kinetics with the same equilibria; complex-balanced currents; driven states; activities; lattice gases in which each species has its own $s$ sites per volume, where $c/(s-c)$ replaces $c$ (stated, not derived; on one shared lattice $A\rightleftharpoons B$ keeps $c_B/c_A=K$); point-by-point laws in a field.
+
+\newpage\banner{EXPERIMENT, CHECKS, LIMITS}
+\titleline{A test with few molecules}
+Shon and Cohen [3] sealed small numbers of DNA strands in dimples (abstract read). The numbers here are from Shon's thesis [4], sections 1.4--1.6, read as text; figures were not viewed. Dimple occupancy was Poisson. At one nominal bulk concentration (30 nM) and one size the bound fraction rose with the number of molecules; at fixed occupancy it was larger in smaller dimples. A global fit at 250 nm radius gave one dissociation constant, $56\pm4$ nM, for all occupancies; per-size estimates use low joint occupancy.
+\begin{center}
+\begin{tabular}{lc}\toprule
+source (thesis Table 1.9) & $K_d$ (nM)\\ \midrule
+dimples of 550, 450, 250, 150 nm & $54\pm3$, $51\pm4$, $56\pm4$, $74\pm4$\\
+correlated occupancy, 250 nm dimples & $63\pm12$\\
+bulk fluorimeter & $57\pm12$\\ \bottomrule
+\end{tabular}
+\end{center}
+The thesis states 95\,\% confidence intervals for the correlated-occupancy fit and for per-size estimates of its distribution fit; the table does not say which fit its four values come from. They equal $k_{\rm off}/k_{\rm on}$ of the same table.
+
+The data are consistent with the finite-number law. No fit of the concentration form was found in the pages read, and both forms give more binding for more molecules. The following comparison is ours: with $K/V=1$ the bound fraction is 0.500 (counted) against 0.382 (concentrations) with one molecule of each, and 0.618 against 0.566 with three. So no reported test rejects the concentration form. The experiment does not test DIL, UNF, the rate premises or reversal. The fit assumes mass-action jump probabilities; no goodness-of-fit number was found in the pages read; the smallest dimple differs, which the author puts down to possible surface effects. The erratum was not read; nothing was refitted here.
+
+\heading{Verification}
+\texttt{python experiments/R263/check.py} runs exact rational and symbolic checks of hand-coded identities and countermodels, and the checks of an internal review by a separate worker. It does not check the limit proofs. No simulation; not peer review.
+
+\heading{Corrections and failed attempts}
+The idea that a missing $1/N!$ means distinguishable particles was dropped: labelled atoms give the factorials. The review found the closure premise stated backwards on the case page, a dimple value called a bulk value, our comparison presented as part of the experiment, complex balance marked unresolved, and missing conditions for the limit, the field law and the mixing premise. These were corrected.
+
+\heading{Open questions}
+Why the weight is Boltzmann and closed under the reaction. Independent encounters and Markov composition dynamics from mechanics. A necessary and sufficient condition for a ratio law. The limit for several reactions, proved here only for one. Next decisive step: fit both forms to the same few-molecule counts.
+
+\heading{References}
+\small
+{\sloppy [1] D. F. Anderson, G. Craciun, T. G. Kurtz, Product-form stationary distributions for deficiency zero chemical reaction networks, people.math.wisc.edu/\textasciitilde dfanderson/papers/ACKProdFormFinal.pdf. [2] STO \texttt{27f8d86}. [3] M. J. Shon, A. E. Cohen, J. Am. Chem. Soc. 134, 14618 (2012), doi 10.1021/ja3062425. [4] M. J. Shon, Harvard thesis (2013), nrs.harvard.edu/urn-3:HUL.InstRepos:11744428. Also used: P127, P136, P148, R263 (case page FR42).\par}
+\finalpage
+\end{document}

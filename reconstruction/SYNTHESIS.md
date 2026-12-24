@@ -1,5 +1,7 @@
 # Synthesis · How many premises do the cases need together?
 
+Later version for 36 cases: [second synthesis](SYNTHESIS-2.md).
+
 **This page asks how few assumptions are needed, taken together, to rebuild eleven known results of physics. A smallest number of laws is not defined without a fixed list. In our list, about 26 entries are laws or symmetries, 23 to 35 depending on convention. They are not shown to be independent or minimal. We know no single model of all of them.** The other entries of the list say which systems are meant, or fix words or the choice of description. The number counts entries of the list (the "ledger"), and those entries alone do not give all eleven results.
 
 The eleven results: the link between mass and energy, the transformation between moving observers, the slowing of moving clocks, the energy and momentum of quantum waves, the uncertainty relation, the laws of light, equal fall of bodies, the inverse-square law of gravity, Einstein's equations of gravity, the redshift of distant light, and the growth of entropy.

@@ -108,6 +108,7 @@ flowchart LR
 | FR10 redshift | [R229](../experiments/R229/PLAN.md) |
 | FR11 entropy and time's arrow | [R230](../experiments/R230/PLAN.md) |
 | Synthesis: how many premises | [R231](../experiments/R231/PLAN.md) · [result](../reconstruction/SYNTHESIS.md) |
+| Second synthesis: 36 cases | [R257](../experiments/R257/PLAN.md) · [result](../reconstruction/SYNTHESIS-2.md) |
 | FR12 symmetry and conservation | [R232](../experiments/R232/PLAN.md) |
 | FR13 when laws have an action | [R233](../experiments/R233/PLAN.md) |
 | FR14 Schrödinger equation | [R234](../experiments/R234/PLAN.md) |
@@ -144,6 +145,11 @@ flowchart LR
 | FR44 quadrupole formula | [R265](../experiments/R265/PLAN.md) |
 | FR45 Kepler’s laws and closed orbits | [R266](../experiments/R266/PLAN.md) |
 | FR46 superfluid flow and critical speed | [R267](../experiments/R267/PLAN.md) |
+| FR47 energy steps | [R268](../experiments/R268/PLAN.md) |
+| FR48 gauge symmetry | [R269](../experiments/R269/PLAN.md) |
+| FR49 thermal states | [R270](../experiments/R270/PLAN.md) |
+| FR50 radiation of a charge | [R271](../experiments/R271/PLAN.md) |
+| third synthesis | [R272](../experiments/R272/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 

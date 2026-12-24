@@ -1,0 +1,59 @@
+{
+  "paper": "P151",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Incompressible flow of unit density with momentum balance du/dt+c(u.grad)u=-grad p+nu Lap u+f, c=1, smooth fields, statistics unchanged by shifts (or box averages on a periodic box).",
+    "A02": "A force given as a prescribed random family, possibly depending on viscosity, with bounded input and correlation uniformly continuous at zero separation; viscosity times mean kinetic energy tends to zero.",
+    "A03": "A steady state, or a time window with mean square velocity differences small at small separations uniformly in viscosity.",
+    "A04": "Statistics unchanged by proper rotations.",
+    "A05": "Exact scale invariance of longitudinal velocity differences at small separations, with finite third absolute moment."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Two-point balance",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "P137/F02"],
+      "expression": "sphere average of <du_L |du|^2> = -(4/d) eps R",
+      "domain": "nu to 0 then R to 0; no isotropy",
+      "check": "R262"
+    },
+    {
+      "id": "F02",
+      "model": "The number, averaged over directions",
+      "status": "CONDITIONAL",
+      "parents": ["F01"],
+      "expression": "sphere average of S = -12 eps R/(d(d+2))",
+      "domain": "d>=2; no isotropy; the number multiplies the loss; in the plane there is no steady forward energy flux",
+      "check": "R262"
+    },
+    {
+      "id": "F05",
+      "model": "The number in one fixed direction",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F02"],
+      "expression": "S = -12 eps R/(d(d+2)) in every direction",
+      "domain": "d>=2; statistics unchanged by proper rotations",
+      "check": "R262"
+    },
+    {
+      "id": "F03",
+      "model": "Limits and countermodels",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A03", "F01"],
+      "expression": "(4/d) eps <= liminf of sphere average <|du|^3>/R",
+      "domain": "bounded loss; the premise on viscosity times energy is unproved for three-dimensional turbulence",
+      "check": "R262"
+    },
+    {
+      "id": "F04",
+      "model": "Spectrum",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F05"],
+      "expression": "h=1/3 and S_LL proportional to R^(2/3); without scale invariance a model has cumulative spectrum log N",
+      "domain": "eps>0; the counterexample uses imported theorems and a viscosity-dependent force",
+      "check": "R262"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P151 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\Db}{\mathbf D}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the four-fifths law of turbulence?}
+\textit{Which premises give the law, which give its number, and why the 5/3 spectrum does not follow: a conditional reconstruction}
+
+\heading{Abstract}
+Take the difference of the velocity between two nearby points, along the line that joins them, cube it and average. In strong turbulence this average is said to be $-4/5$ times the energy loss times the separation. We ask which premises force this. The average over all directions of the line needs no isotropy; the value in one fixed direction does. The number multiplies the energy loss, which equals the input only in a steady state. Incompressibility, the unit coefficient of the advective term, three dimensions, a steady state (or, for a time average, uniformly small velocity differences and a bounded loss), a force at a fixed scale and a vanishing product of viscosity and mean kinetic energy are needed. A finite energy loss is not enough. A flow that keeps every premise has a $k^{-1}$ spectrum, so the $5/3$ spectrum needs one more premise. Several countermodels rest on imported theorems and on a force that depends on the viscosity. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+K\'arm\'an and Howarth wrote the balance for two-point correlations. Kolmogorov obtained $4/5$ for locally isotropic turbulence, and later work removed isotropy by averaging over directions. These statements are recalled from memory or from the introductions of [1,6]; no historical source was opened. A rigorous version for randomly forced flows is in [1]. The present notes are a reconstruction with the answer visible, not a blind derivation. The domain is incompressible flow of unit density with statistical averages, in $\mathbb R^d$ or a periodic box, $d\ge2$. STO [11] was searched by keyword and supplies no premise on turbulence.
+
+\heading{Definitions}
+$u$ is the velocity (m/s), $u'=u(x+r)$, $\delta u=u'-u$, $\hat n=r/R$, $R=|r|$, $\nu$ the viscosity (m$^2$/s), $f$ the force per unit mass. Averages are $\av{\cdot}$. Set
+\[
+ C=\av{u\cdot u'},\quad S_2=\av{|\delta u|^2},\quad\Db=\av{\delta u\,|\delta u|^2},\quad S=\av{(\delta u\cdot\hat n)^3},\quad P=\tfrac12\av{f\cdot u'+u\cdot f'}.
+\]
+$I=P(0)$ is the power put in by the force and $\eps=\nu\av{|\nabla u|^2}$ the energy loss, both per unit mass (m$^2$/s$^3$). A bar is the average over all directions $\hat n$. $S$ is the third moment: the mean cube of the velocity difference along the line.
+
+\heading{Premises}
+\textbf{NSV} momentum balance $\partial_tu+c\,(u\cdot\nabla)u=-\nabla p+\nu\Delta u+f$. \textbf{ADV} $c=1$. \textbf{INC} $\nabla\cdot u=0$. \textbf{LDS} linear dissipation. \textbf{SHM} statistics unchanged by shifts. \textbf{SIS} unchanged by proper rotations. \textbf{MRS} unchanged by mirroring. \textbf{STS} steady state. \textbf{UCP} $S_2(r,t)\to0$ as $r\to0$, uniformly in $\nu$, at the ends of a time window. \textbf{SMF} smooth fields. \textbf{FSC} the force is a prescribed random family, which may depend on $\nu$ and need not be white in time, with bounded input and $\sup_\nu|P(r)-I|\to0$ as $r\to0$. \textbf{WAD} $\nu\av{|u|^2}\to0$ as $\nu\to0$ [1]. \textbf{ZRL} the energy loss has a nonzero limit. \textbf{DIM} $d=3$. \textbf{SSF} exact scaling of velocity differences at small separations.
+
+A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Otherwise it is unresolved. NSV is the frame of the question and was not tested for removal.
+
+\newpage\banner{F01 / THE BALANCE}
+\titleline{An exact relation between two points}
+Use INC, SHM, SMF and $c=1$. By SHM a two-point average depends on $r$ only, so a derivative on the first point is $-\partial_r$ and on the second is $+\partial_r$. The advective part of $\partial_tC$ is
+\[
+ -\av{u'_i\partial_j(u_ju_i)}-\av{u_i\partial'_j(u'_ju'_i)}=-\partial_{r_j}\av{(u\cdot u')\,\delta u_j}.
+\]
+Expand $\delta u_j|\delta u|^2=(u'_j-u_j)(|u'|^2+|u|^2-2u\cdot u')$. The one-point terms are constant, and $\av{u'_j|u|^2}$, $\av{u_j|u'|^2}$ have zero divergence by INC. So the advective part is $\frac12\nabla\cdot\Db$. The pressure terms vanish by INC. Viscosity gives $2\nu\Delta C$ and the force $2P$:
+\[
+ \boxed{\partial_tC=\tfrac12\nabla\cdot\Db+2\nu\Delta C+2P.}
+\]
+At $r=0$ this is $\partial_t\frac12\av{|u|^2}=I-\eps$. With $C=\av{|u|^2}-S_2/2$,
+\[
+ \nabla\cdot\Db=4(I-P)-4\eps-\partial_tS_2+2\nu\Delta S_2 .
+\]
+In a steady state $\eps=I$ and $\nabla\cdot\Db=-4P+2\nu\Delta S_2$. Without it the leading term is the loss, not the input.
+
+For a force white in time with $\av{dW(x)\cdot dW(x+r)}=Q(r)\,dt$, It\^o's formula gives $P=Q/2$ and $I=Q(0)/2$.
+
+\heading{The flux over a sphere}
+Integrate over the ball of radius $R$. In a steady state, with $\bar D_L=\overline{\Db\cdot\hat n}$,
+\[
+ \boxed{\bar D_L(R)=-\frac4{R^{d-1}}\int_0^R\bar P(s)\,s^{d-1}ds+2\nu\,\bar S_2'(R).}
+\]
+The viscous term is small: $|\nabla S_2|\le2\sqrt{S_2\av{|\nabla u|^2}}$ and $S_2\le4\av{|u|^2}$, so
+\[
+ \nu|\bar S_2'|\le4\sqrt{\nu\av{|u|^2}\cdot\eps}\longrightarrow0
+\]
+uniformly in $R$ by WAD, with $\eps$ bounded. FSC then gives
+\[
+ \lim_{R\to0}\limsup_{\nu\to0}\Big|\frac{\bar D_L(R)}R+\frac4d\,\eps\Big|=0 .
+\]
+No rotation or mirror symmetry is used, and $\eps>0$ is not used.
+
+\heading{Two removals}
+\textit{Homogeneity on a periodic box.} Shift the whole solution and its force by a uniform random vector. The new ensemble satisfies the equations and SHM, and its averages are the box averages of the old one. So SHM is redundant for the box-averaged law. At a single point of an inhomogeneous flow the question is unresolved.
+
+\textit{The form of the viscosity.} Replace $\nu\Delta$ by $\nu\mathcal L$, a constant-coefficient linear differential operator that annihilates constants. The balance contains $\nu(\mathcal L+\mathcal L^T)C$. Since $|C|\le\av{|u|^2}$, WAD makes it vanish as a distribution in $r$. The law holds in that sense. Nonlinear and memory stresses are not covered.
+
+\newpage\banner{F02 / THE NUMBER}
+\titleline{Two laws, and where isotropy enters}
+\heading{Law A: the average over directions, without isotropy}
+Let $B_{ij,k}(r)=\av{u_iu_j\,u'_k}$, so $\partial_kB_{ij,k}=0$. Put $a=B_{ij,k}n_in_jn_k$, $g=B_{ij,i}n_j$, $t_k=B_{ii,k}$.
+
+(1) $t$ is regular and divergence free, so its flux through a sphere vanishes: $\overline{t\cdot\hat n}=0$. (2) $w_k=B_{ij,k}n_in_j$ has $w\cdot\hat n=a$ and $\nabla\cdot w=B_{ij,k}\partial_k(n_in_j)=\frac2R(g-a)$. Gauss on the ball gives $(R^{d-1}\bar a)'=2R^{d-2}(\bar g-\bar a)$, hence $\bar g=\frac12(R\bar a'+(d+1)\bar a)$. (3) Exchanging the two points gives $S=3(a(r)+a(-r))$ and $D_L=2(g(r)+g(-r))$ plus terms in $t$ that average to zero. Hence $\bar S=6\bar a$, $\bar D_L=4\bar g$ and
+\[
+ \boxed{\bar D_L=\frac{R\bar S'+(d+1)\bar S}{3},\qquad\bar S(R)=\frac3{R^{d+1}}\int_0^Rs^d\bar D_L(s)\,ds.}
+\]
+The constant of integration is zero since $S$ is regular. With the flux law,
+\[
+ \boxed{\lim_{R\to0}\limsup_{\nu\to0}\Big|\frac{\bar S(R)}R+\frac{12\,\eps}{d(d+2)}\Big|=0 .}
+\]
+In three dimensions $\bar S=-\frac45\eps R$. This spherically averaged law is Theorem 1.3 of [1].
+
+\heading{Law F: one fixed direction}
+Add SIS. Then $a$, $g$ and $S$ do not depend on $\hat n$: for fields with $w(Rr)=Rw(r)$ one has $\nabla\cdot w=R^{1-d}(R^{d-1}w\cdot\hat n)'$, and in the plane an azimuthal part has no divergence. The same steps give
+\[
+ \boxed{S(R)=-\frac{12}{d(d+2)}\,\eps R+o(R)\qquad\text{in every direction.}}
+\]
+MRS is not used, so it is redundant. With isotropy and INC one also has $S_2=dS_{LL}+RS_{LL}'$ for the longitudinal $S_{LL}=\av{(\delta u\cdot\hat n)^2}$, and the viscous term becomes $6\nu S_{LL}'$, as in Kolmogorov's equation.
+
+\heading{The plane}
+In $d=2$, $\av{\omega^2}=-\av{u\cdot\Delta u}$ and $\av{|\Delta u|^2}=\av{|\nabla\omega|^2}$, so $\eps^2\le\nu\av{|u|^2}\cdot\nu\av{|\nabla\omega|^2}$. In a steady state the last factor is at most the enstrophy input. With WAD and a smooth force, $\eps\to0$: there is no forward energy flux. Add friction $-\alpha u$ with loss $\eps_\alpha=\alpha\av{|u|^2}$. The balance becomes $\nabla\cdot\Db=-4P+2\nu\Delta S_2+4\eps_\alpha-2\alpha S_2$. If there is a range above the force scale $\ell_f$ where $\int_0^R\bar Ps\,ds$ stays bounded and $\alpha S_2\ll\eps_\alpha$, then $\bar S\simeq+\frac32\eps_\alpha R$: energy goes to large scales. Below $\ell_f$, with $\eta$ the enstrophy input and friction negligible there, $\bar S\simeq+\frac18\eta R^3$. The bars are averages over directions, so no isotropy is used. The existence of these ranges is assumed. Both laws agree with [2].
+
+\newpage\banner{F02 / COUNTERMODELS FOR THE NUMBER}
+\titleline{What breaks it}
+\heading{Model A: a layered flow (imported solutions)}
+Let $u=(v(x,y,t),w(x,y,t))$ on the three-torus. It solves the equations with viscosity $\mu$ when $v$ solves the plane equations and $w$ is a passive scalar with diffusivity $\mu$. Take for $v$ the stochastic plane Navier--Stokes flow with fixed viscosity $\nu_0$; the three-dimensional force is its noise plus $(\nu_0-\mu)\Delta v$. Drive $w$ by $b(x,y)\dot\beta$, with $b$ smooth, nonzero, of zero mean, and $\beta$ independent of the velocity noise, which forces every Fourier mode with amplitude of order $|k|^{-\alpha}$, $\alpha>5$ (Assumption 1 of [3]). Under these conditions [3] gives a unique steady state, input $I_w=\|b\|^2/2$ from the scalar, and $\mu\av{w^2}=O(\mu|\log\mu|)$. Shift the noises by a uniform random vector and add the mirror images.
+
+The force term $(\nu_0-\mu)\Delta v$ is built from the noise alone, so it is a prescribed random field. FSC allows it. It depends on $\mu$ and is not white in time. Under the stricter premise of one white force for all viscosities, the verdicts that use model A would be unresolved. The loss is $I_w+\mu\av{|\nabla v|^2}\to I_w>0$, and WAD holds.
+
+\heading{Isotropy}
+Increments along $z$ vanish, so $S=0$ there. Horizontal increments see only $v$, so $S=O(R^3)$. At polar angle $\theta$, terms odd in $w$ vanish, and after averaging over the azimuth
+\[
+ -6\,I_wR\,\sin^2\theta\cos^2\theta+o(R).
+\]
+So law F fails without SIS. Its average over the sphere is $-6\cdot\frac2{15}I_wR=-\frac45I_wR$, as law A requires.
+
+\heading{Dimension}
+Embed model A in $d\ge3$ dimensions and average over all rotations. Then $S=-6I_wR\av{(n_1^2+n_2^2)n_3^2}=-\frac{12}{d(d+2)}I_wR$. At $d=4$ this is $-\frac12I_wR$.
+
+\heading{The coefficient of the advective term}
+Let $v$ be a model of the law with input $I_v>0$, for example model A averaged over rotations, and $c\ne0$. Then $u=v/c$ solves
+\[
+ \partial_tu+c\,(u\cdot\nabla)u=-\nabla(p_v/c)+\nu\Delta u+f_v/c
+\]
+with the same viscosity. All other premises are kept, $I_u=\eps_u=I_v/c^2$, and
+\[
+ \boxed{S_u=S_v/c^3=-\tfrac45\,(\eps_u/c)\,R.}
+\]
+At $c=2$ this is half the law. So ADV is needed. At $c=0$ the balance is $2\nu\Delta C=-2P$; WAD and FSC then force $I\to0$.
+
+\heading{Model B: incompressibility}
+Let $U(s,t)$ solve the white-forced Burgers equation on a circle and $u=U(m\cdot x,t)\,m$, with $m$ a random unit vector and a random shift. It solves the momentum balance with $p=0$ and keeps SHM, SIS, MRS, STS, FSC and WAD [4]. In one dimension the balance reads $\frac16\partial_s\av{\delta U^3}=\nu\partial_s^2\av{\delta U^2}-2P$, so $\av{\delta U^3}\to-12Is$. Projecting,
+\[
+ S(R)=-12IR\,\av{(m\cdot\hat n)^4}=-\frac{36}{d(d+2)}IR,
+\]
+three times the incompressible value: $-\frac{12}5IR$ in three dimensions.
+
+\newpage\banner{F03 / LIMITS AND STEADINESS}
+\titleline{The order, and what must stay small}
+The order is: box fixed or large compared with the force scale; long time; $\nu\to0$ at fixed $R$; then $R\to0$. A time average of $\partial_tS_2$ vanishes at fixed $\nu$ if the energy stays bounded. At fixed $\nu$ a smooth field has $S=O(R^3)$, so $\lim_{R\to0}S/R=0$: the last two limits do not commute when $\eps>0$.
+
+For a white force the input does not depend on $\nu$. For a force without noise it depends on the flow; a laminar shear gives $I\propto1/\nu$. A nonzero limit of the loss in decaying turbulence is an assumption. The law does not need it: with $\eps\to0$ it reads $S=o(R)$. So ZRL is redundant. A bound on the loss is still used.
+
+\heading{Four one-mode solutions}
+Let $u=e(Z_1\cos k\,m\cdot x+Z_2\sin k\,m\cdot x)$ with $e\perp m$ and a random orthonormal pair $(e,m)$. The advective term vanishes, $p$ is constant, and Gaussian or random-phase statistics give $\Db=0$ and $S=0$.
+
+\textbf{C1, WAD needed.} White force at fixed $k$, $dZ_i=-\nu k^2Z_i\,dt+\sqrt{2I}\,dW_i$. Steady, loss $=I>0$ for every $\nu$, but $\nu\av{|u|^2}=I/k^2$. So a finite energy loss is not enough.
+
+\textbf{C2, FSC needed.} The same with $k=\nu^{-1/4}$. Now $\nu\av{|u|^2}=I\sqrt\nu\to0$ and the loss is $I$. Only the force has moved to small scales.
+
+\textbf{C3, STS needed for the law with $\eps$.} No force, $k^2=\gamma/\nu$, $Z$ of amplitude $A$ with $A^2=(2\eps_0/\gamma)e^{-2\gamma t}$. An exact decaying solution with loss $\eps_0e^{-2\gamma t}>0$ and $\nu\av{|u|^2}\to0$.
+
+\textbf{C4, STS needed for the law with $I$.} The force of C1 started from rest. The mode variance is $I(1-e^{-2\nu k^2t})/(\nu k^2)\to2It$. So increments are uniformly small, WAD holds, the input is $I>0$ and the loss tends to zero.
+
+\heading{What can replace the steady state}
+Integrate the balance over a time window. The force term $4(I-P)$ vanishes as $r\to0$ by FSC. Assume a bounded average loss over the window, and $\nu\av{|u|^2}\to0$ on average; in a window FSC does not give the first. Under UCP the term $[S_2]$ at the two ends adds only $o(R)$ to the flux over a sphere. So the time average obeys the law with the average \emph{loss}. STS is redundant given UCP for this law. It is false with $I$ in place of $\eps$ (C4). C3 violates UCP.
+
+\heading{Smoothness}
+For a periodic box, a fixed white-in-time force, stationary martingale solutions with the energy inequality and WAD, [1] proves the direction-averaged law with $I$ without assuming smoothness. Existence of such solutions of the three-dimensional equations with WAD is open (Remark 1.6 there).
+
+\heading{Roughness}
+Since $|\bar D_L|\le\overline{\av{|\delta u|^3}}$, for a fixed loss
+\[
+ \boxed{\frac4d\,\eps\le\liminf_{R\to0}\limsup_{\nu\to0}\frac{\overline{\av{|\delta u|^3}}(R)}R .}
+\]
+If $\av{|\delta u|^3}\le CR^{3h}$ uniformly with $h>1/3$, then $\eps\to0$. This is the statistical form of Onsager's threshold.
+
+\newpage\banner{F04 / THE SPECTRUM}
+\titleline{Why 5/3 does not follow}
+The law fixes one number at third order. It does not fix the mean square $S_2$, and so not the spectrum.
+
+\heading{A flow with every premise and another spectrum}
+Average model A over all rotations and mirrors of the whole flow. Each realization is an exact periodic solution. The ensemble has ADV, INC, SHM, SIS, MRS, STS, SMF, FSC, WAD, $d=3$ and a nonzero loss, and $S=-\frac45I_wR+o(R)$. Rotations do not change $|k|$. Theorem 1.3 of [3] gives, uniformly in the diffusivity,
+\[
+ \mathbb E\,\|\Pi_{\le N}w\|^2\asymp\log N,\qquad N_0\le N\le\mu^{-1/2},
+\]
+where $\Pi_{\le N}$ keeps wavenumbers up to $N$. The part $v$ does not depend on $\mu$ and has bounded energy. A spectrum $E(k)\propto k^{-5/3}$ would keep the energy below $N$ bounded. Hence
+\[
+ \boxed{S=-\tfrac45\,\eps R\quad\text{together with}\quad\int_0^NE(k)\,dk\asymp\log N.}
+\]
+This is Batchelor's $k^{-1}$ spectrum in cumulative form. The model is a passive component in a smooth flow. It is not ergodic, since one realization keeps a fixed axis, and its force depends on $\mu$. No listed premise excludes it. Whether an ergodic, fully three-dimensional flow can do the same is unresolved.
+
+\heading{The missing premise}
+SSF: at small separations $\delta u\cdot\hat n$ at $\lambda r$ has the law of $\lambda^h$ times its value at $r$, with finite third absolute moment. Then $S(\lambda R)=\lambda^{3h}S(R)$. Since $S\simeq-\frac45\eps R$ with $\eps>0$, $3h=1$, so $S_{LL}=BR^{2/3}$ with $B>0$, because $B=0$ would make $S$ vanish:
+\[
+ \boxed{\text{law}+\text{SSF}+\eps>0\ \Rightarrow\ h=\tfrac13,\quad S_{LL}\propto R^{2/3}.}
+\]
+For a range reaching all small scales this corresponds to $E\propto k^{-5/3}$ (Fourier transform, standard, source not opened). The amplitude is not fixed. In grid turbulence up to $R_\lambda=1600$, [5] sees no clear approach to power-law scaling of the fourth-order structure function, also when plotted against the second.
+
+\heading{F05 / Relations}
+\textit{Fluid equations.} The case FR28 gives the momentum balance with a Newtonian stress from its premises; here incompressibility is added. The law needs from the viscous premises only that the dissipation is linear. A parity-odd viscosity cancels in $\mathcal L+\mathcal L^T$.\\
+\textit{Critical exponents.} In FR36 equal exponents follow from a shared scaling form, which is assumed. Here one exponent and its amplitude follow from a conservation law. Every other exponent needs a scaling premise again. No counterpart of a proven flow to a fixed point is offered.
+
+\newpage\banner{PREMISES, TEST AND CHECKS}
+\enlargethispage{2\baselineskip}
+\titleline{Verdicts, experiment, corrections}
+\begin{center}\footnotesize
+\renewcommand{\arraystretch}{0.9}
+\begin{tabular}{lll}\toprule
+result: premise & verdict & evidence\\ \midrule
+laws A, F: INC & needed & model B\\
+laws A, F: ADV & needed & $u=v/c$ *\\
+laws A, F: DIM (the number) & needed & $d=4$ *\\
+law F: SIS & needed & model A *\\
+law A: SIS; law F: MRS; flux law: SIS & redundant & proof\\
+box average: SHM & redundant & random shift\\
+one point of an inhomogeneous flow: SHM & unresolved & --\\
+laws A, F: Newtonian form of LDS & redundant (weak sense) & proof\\
+law with $\eps$: STS & needed & C3\\
+law with $\eps$, window: STS given UCP, bounded loss & redundant & proof\\
+law with $I$: STS, even given UCP & needed & C4\\
+laws A, F: FSC; WAD & needed; needed & C2; C1\\
+laws A, F: ZRL (nonzero loss) & redundant & proof\\
+law A, fixed white force: SMF & redundant (imported) & {[}1{]}\\
+$5/3$: SSF & needed & model A *\\ \bottomrule
+\end{tabular}
+\end{center}
+{\small * rests on model A or a rescaling of it: imported theorems and a viscosity-dependent force. Model B (INC) rests on an imported theorem on Burgers flow. All premises are imported; none is from STO.}
+
+\heading{One experiment}
+Counter-rotating disks in cold helium gas [6], $R_\lambda=120$--$1200$. Kolmogorov's equation with a force term holds within $\pm3\%$ over up to three decades. The maximum of $-S/(\eps R)$ is within $3\%$ of $4/5$ only above $R_\lambda\approx600$. The loss and the force scale are fitted from the same equation, so the data test the shape in $R$ and not the number. One probe gives one direction, and isotropy is assumed. [7] takes the loss from the law itself to test a superfluid. [8] (Appendix B) compares the $4/5$ estimate of the loss with tracked velocity gradients, without an uncertainty on the ratio. No opened experiment tests the number independently with a stated uncertainty.
+
+\heading{Verification}
+\texttt{python experiments/R262/check.py}: the balance on exact periodic fields in $d=2,3$, the tensor identities in $d=2,3,4$, coefficients, sphere averages, the one-mode solutions and an independent review script that checks the sphere relation on anisotropic fields. The imported theorems are not checked by script. No simulation or new measurement was made.
+
+\heading{Corrections and failed attempts}
+\small
+The first version said that the number $4/5$ needs isotropy; the average over directions does not. It wrote the input where the steady-state verdicts need the loss. It left the advective term unresolved. An internal review by a separate worker found these.
+
+\heading{Open questions}
+WAD for three-dimensional turbulence. An ergodic flow with the law and without $5/3$. Countermodels under one white force for all viscosities. The law at a point of an inhomogeneous flow. A measurement of the coefficient with an independent loss and an uncertainty.
+
+\heading{References}
+\footnotesize
+{\sloppy [1] Bedrossian, Coti Zelati, Punshon-Smith, Weber, arXiv:1803.09695. [2] the same authors, arXiv:1905.03299. [3] Bedrossian, Blumenthal, Punshon-Smith, arXiv:1911.11014. [4] Boritchev, arXiv:1201.5567. [5] Sinhuber, Bewley, Bodenschatz, arXiv:1703.02632. [6] Moisy, Tabeling, Willaime, arXiv:chao-dyn/9812002. [7] Salort et al., arXiv:1202.0710. [8] Ni, Kramel, Ouellette, Voth, arXiv:1411.6072. [9] Xie, B\"uhler, arXiv:1906.11935 (plane formulas compared). [10] case pages FR28, FR36, FR41. [11] STO \texttt{27f8d86}.\par}
+\finalpage
+\end{document}

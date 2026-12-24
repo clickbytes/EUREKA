@@ -1,0 +1,59 @@
+{
+  "paper": "P153",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Position on the whole line; outcomes follow |psi|^2 and lambda k with k distributed as |chi-hat|^2; one wave chi=psi; momentum lambda k with |lambda|>=lambda0>0 where momentum is used.",
+    "A02": "Positive inner product; self-adjoint observables with psi in their domains; means and variances given by the quantum formulas.",
+    "A03": "Finite dimension, Born rule, meter model, Ozawa rms noise definitions of error and disturbance; for the worst-case bound one joint qubit measurement with outputs +-1.",
+    "A04": "i lambda d psi/dt = H psi with self-adjoint energy H; bounded observable without explicit time dependence.",
+    "A05": "Second moments of one position and one momentum; classical phase-space Gaussians with the restriction VW-K^2>=lambda^2/4 as a postulate."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Spread",
+      "status": "PROVEN",
+      "parents": ["A01"],
+      "expression": "Dx Dk>=1/2; Dx Dp>=lambda0/2",
+      "domain": "normalizable waves with finite spreads on the whole line",
+      "check": "R264"
+    },
+    {
+      "id": "F02",
+      "model": "General pairs",
+      "status": "PROVEN",
+      "parents": ["A02"],
+      "expression": "DA^2 DB^2>=R^2+I^2; DL DU>=lambda/2 |<exp(i theta)>|; h_X+h_Z>=ln 2",
+      "domain": "psi in D(A) and D(B); periodic waves for the angle; one qubit for the entropy bound",
+      "check": "R264"
+    },
+    {
+      "id": "F03",
+      "model": "Error and disturbance",
+      "status": "CONDITIONAL",
+      "parents": ["A03"],
+      "expression": "e n+e DB+DA n>=c/2; e n>=c/2 under state-independent means; dX+dZ>=2-sqrt(2)",
+      "domain": "finite dimension; simple product false in general",
+      "check": "R264"
+    },
+    {
+      "id": "F04",
+      "model": "Time and energy",
+      "status": "PROVEN",
+      "parents": ["A02", "A04"],
+      "expression": "|d<A>/dt|<=2 DA DE/lambda; t_perp>=pi lambda/(2 DE) for constant H",
+      "domain": "rate statement; no bound on the duration of measuring a known energy",
+      "check": "R264"
+    },
+    {
+      "id": "F05",
+      "model": "Second moments",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F02"],
+      "expression": "quantum second moments = classical moments with VW-K^2>=lambda^2/4",
+      "domain": "one degree of freedom; second moments only",
+      "check": "R264"
+    }
+  ]
+}

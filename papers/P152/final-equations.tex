@@ -1,0 +1,42 @@
+\titleline{What forces the law of mass action?}
+\small
+All results are conditional on the premises named; the ingredients are known physics. $N^{(a)}$ falling factorial, $\nu=\beta-\alpha$, $\Delta\nu=\sum\nu_i$, $V$ (m$^3$), $c_i=N_i/V$ (m$^{-3}$), $K=\prod q_i^{\nu_i}$ (m$^{-3\Delta\nu}$). Forward is $\alpha\to\beta$.
+\heading{F01 \quad Equilibrium, any numbers (CSB, NIM, DIL, UNF, RCH)}
+\[
+ \boxed{\langle N^{(\beta)}\rangle=V^{\Delta\nu}K(T)\,\langle N^{(\alpha)}\rangle}
+\]
+\heading{F01 \quad Large numbers (one reaction, no species on both sides, all species able to be present)}
+\[
+ \boxed{\prod_ic_i^{\nu_i}=K(T)}
+\]
+\heading{F02 \quad Rates (ELM, IEH, MIX, large sharp numbers)}
+\[
+ \boxed{\dot c=\nu\,(k_+c^\alpha-k_-c^\beta)}\qquad\text{equilibrium alone does not give this.}
+\]
+\heading{F03 \quad Reversal channel by channel (KER, TRS, CHR); second relation also CSB, ELM, IEH, MIX}
+\[
+ \boxed{\pi a_r^+=\pi'a_r^-\ \ (\text{no current}),\qquad k_r^+/k_r^-=K_r .}
+\]
+\heading{F04 \quad Quantum ideal gas, first order in degeneracy}
+\[
+ \boxed{c^\nu=K\Big(1-\sum_i\eta_i\nu_i\frac{c_i\lambda_i^3}{2^{3/2}g_i}\Big)},\qquad\eta=+1\ \text{fermions},\ -1\ \text{bosons}.
+\]
+\heading{F05 \quad Linear response at a detailed-balanced state}
+\[
+ \boxed{L=\frac1k\sum_rk_r^+c_*^{\alpha_r}\,\nu_r\nu_r^{\mathsf T}=L^{\mathsf T}\ge0}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & relation & premise missing\\ \hline
+\rule{0pt}{2.8ex}%
+one A, one B & $\langle c_C\rangle/\langle c_A\rangle\langle c_B\rangle=K(1+K/V)$ & large numbers\\
+mean-field products & $c_C/c_Ac_B=Ke^{-Jc_C/kT}$ & no interaction\\
+dense bosons & $\prod[c_i/(\gamma_i+c_i)]^{\nu_i}$ fixed & dilute counting\\
+gravity column & $K'=K(u/2)\coth(u/2)$ & uniform vessel\\
+enzyme step & rational function of $S,P$ & one elementary step\\
+biased ring & $c_B/c_A=1$, $k_+/k_-=2$ & reversal\\
+driven network & ratio 2 or 3 by total & complex balance\\
+\end{tabular}
+\end{center}
+Unresolved: whether fixed jump rates (KER) are needed; a necessary and sufficient condition for a ratio law.

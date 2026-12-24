@@ -1715,6 +1715,16 @@ graph TD
     P145_F02 --> P145_F05
     P136_F02 --> P145_F05
     P137_F02 --> P145_F05
+    P146_A01 --> P146_F01
+    P146_A02 --> P146_F01
+    P146_A03 --> P146_F01
+    P120_F01 --> P146_F01
+    P146_A02 --> P146_F02
+    P146_A04 --> P146_F02
+    P146_F01 --> P146_F02
+    P146_F01 --> P146_F03
+    P146_F01 --> P146_F04
+    P146_F01 --> P146_F05
     P147_A01 --> P147_F01
     P147_A03 --> P147_F01
     P147_A01 --> P147_F02
@@ -1775,6 +1785,38 @@ graph TD
     P150_A01 --> P150_F04
     P150_A06 --> P150_F04
     P150_F04 --> P150_F05
+    P151_A01 --> P151_F01
+    P151_A02 --> P151_F01
+    P151_A03 --> P151_F01
+    P137_F02 --> P151_F01
+    P151_F01 --> P151_F02
+    P151_A04 --> P151_F05
+    P151_F02 --> P151_F05
+    P151_A02 --> P151_F03
+    P151_A03 --> P151_F03
+    P151_F01 --> P151_F03
+    P151_A05 --> P151_F04
+    P151_F05 --> P151_F04
+    P152_A01 --> P152_F01
+    P152_A02 --> P152_F01
+    P127_F01 --> P152_F01
+    P152_A03 --> P152_F02
+    P152_F01 --> P152_F02
+    P152_A04 --> P152_F03
+    P152_F01 --> P152_F03
+    P152_F02 --> P152_F03
+    P152_A05 --> P152_F04
+    P152_F01 --> P152_F04
+    P152_F02 --> P152_F05
+    P152_F03 --> P152_F05
+    P148_F01 --> P152_F05
+    P153_A01 --> P153_F01
+    P153_A02 --> P153_F02
+    P153_A03 --> P153_F03
+    P153_A02 --> P153_F04
+    P153_A04 --> P153_F04
+    P153_A05 --> P153_F05
+    P153_F02 --> P153_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -3792,6 +3834,21 @@ graph TD
 | F04 | Bounds | CONDITIONAL | -1<nu<1/(d-1); real wave speeds need only mu>0 and lambda+2mu>0 | isotropic linear solid, d>=2 | R256 |
 | F05 | Fluid, thermal response and flat sheet | CONDITIONAL | volume-only energy gives mu=0; d<x>/df=Var(x)/kT; flat sheet load=4 E(1) delta^3 | Z finite near zero load and x not constant; Foppl sheet with E(1)>0; large-size limit of fluctuating sheets unresolved | R256 |
 
+## [P146](../papers/P146/paper.pdf) · revision 1
+
+- **A01** The premise list and verdicts of experiments/R257/ledger-snapshot.json (reconstruction/premises.json at commit a83195a, cases FR01-FR36).
+- **A02** Class criterion: definition (description), domain (system, state or regime), symmetry (invariance), law (the rest). A judgement, not a theorem.
+- **A03** An entry is removed only if all replacing premises are in the list, the derivation covers the case using it, and the graph has no loop.
+- **A04** Each premise is read in the domain of its case; read as exact statements the list has no common model; consistency within cases is not checked.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Substitution in the premise list | CONDITIONAL | 219 used entries, 37 derived, 182 kept | many derivations are conditional on their case; one route per case | R257 |
+| F02 | Count by class and range | CONDITIONAL | 68 laws + 13 symmetries + 84 domain + 17 definitions; 81 laws and symmetries; the alternatives we examined give 70 to 106 | range over the examined readings only, not all reasonable ones; not minimal; not the number of laws of nature | R257 |
+| F03 | Load | DERIVED | merged loads HOM 17, ISO 16, ACT 16, REL 15, FIN 15, CTX 15, CTV 15, LOC 14, DIM 11; 41 entries serve one case | property of this list | R257 |
+| F04 | Clusters | DERIVED | all five clusters share DIM by rows and ACT, CLS, DIM, HOM after derivations | grouping of cases is a choice | R257 |
+| F05 | Leading open target | UNRESOLVED | E_n=lambda omega (n+1/2); at most QNT, SPC, CNT, OSP | the premise that field amplitudes obey particle wave rules is not listed | R257 |
+
 ## [P147](../papers/P147/paper.pdf) · revision 1
 
 - **A01** Linear continuous response, medium constant in time, no response before the drive.
@@ -3856,3 +3913,51 @@ graph TD
 | F03 | Countermodels | CONDITIONAL | two free species; P(E,k²)=((E−1)²−k²−4)(E²−k²−9)−1; Galilean fields; unfilled Dirac sea; free infinite-component fields keep equal masses | each model drops the premise named in the paper | R261 |
 | F04 | CPT for local couplings | CONDITIONAL | ΘL(x)Θ⁻¹=L(−x); G_X̄(z)=G_X(z); q→−q, J→−J | formal perturbative level; spins 0, 1/2 and vector fields; vector constraints not checked | R261 |
 | F05 | Partial widths | CONDITIONAL | A=Tr, Ā=Tr*, equal totals, unequal channels | two-channel amplitude model with CPT and unitarity; not a field theory | R261 |
+
+## [P151](../papers/P151/paper.pdf) · revision 1
+
+- **A01** Incompressible flow of unit density with momentum balance du/dt+c(u.grad)u=-grad p+nu Lap u+f, c=1, smooth fields, statistics unchanged by shifts (or box averages on a periodic box).
+- **A02** A force given as a prescribed random family, possibly depending on viscosity, with bounded input and correlation uniformly continuous at zero separation; viscosity times mean kinetic energy tends to zero.
+- **A03** A steady state, or a time window with mean square velocity differences small at small separations uniformly in viscosity.
+- **A04** Statistics unchanged by proper rotations.
+- **A05** Exact scale invariance of longitudinal velocity differences at small separations, with finite third absolute moment.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Two-point balance | CONDITIONAL | sphere average of <du_L &#124;du&#124;^2> = -(4/d) eps R | nu to 0 then R to 0; no isotropy | R262 |
+| F02 | The number, averaged over directions | CONDITIONAL | sphere average of S = -12 eps R/(d(d+2)) | d>=2; no isotropy; the number multiplies the loss; in the plane there is no steady forward energy flux | R262 |
+| F05 | The number in one fixed direction | CONDITIONAL | S = -12 eps R/(d(d+2)) in every direction | d>=2; statistics unchanged by proper rotations | R262 |
+| F03 | Limits and countermodels | CONDITIONAL | (4/d) eps <= liminf of sphere average <&#124;du&#124;^3>/R | bounded loss; the premise on viscosity times energy is unproved for three-dimensional turbulence | R262 |
+| F04 | Spectrum | CONDITIONAL | h=1/3 and S_LL proportional to R^(2/3); without scale invariance a model has cumulative spectrum log N | eps>0; the counterexample uses imported theorems and a viscosity-dependent force | R262 |
+
+## [P152](../papers/P152/paper.pdf) · revision 1
+
+- **A01** State weight exp(-E/kT), non-interacting molecules, g^N/N! counting, uniform vessel z=Vq(T), one weight on a composition set closed under the reaction in both directions.
+- **A02** Large numbers: one reaction with both sides nonempty, no species on both sides, a composition with every concentration positive.
+- **A03** One elementary step, reaction probability of each reactant group independent of other molecules and time, equal for all groups at each instant, large sharp numbers.
+- **A04** Markov jumps of composition; the channel-labelled stationary history reverses with compositions even and each channel kept; the equilibrium weight for the ratio of rate constants.
+- **A05** Ideal quantum gas to first order in c lambda^3.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Equilibrium ratio | CONDITIONAL | <N^(beta)>=V^dnu K(T) <N^(alpha)>; large numbers: c^nu=K(T) | classical counting; limit proved for one reaction | R263 |
+| F02 | Rates | CONDITIONAL | dc/dt=nu(k+ c^alpha - k- c^beta); one channel with stationary equilibrium weight: k+/k-=K | equilibrium alone does not fix the rate law | R263 |
+| F03 | Cycles | CONDITIONAL | pi a_r+ = pi' a_r-; k_r+/k_r-=K_r; complex balance gives c^nu=c*^nu | Markov compositions; complex balance sufficient, not necessary for a ratio law | R263 |
+| F04 | Exits | CONDITIONAL | c^nu=K(1-sum eta nu c lambda^3/(2^(3/2) g)) | first order in degeneracy; real-gas and Saha formulas are standard results, not reopened | R263 |
+| F05 | Linear response | CONDITIONAL | L=(1/k) sum R_r nu_r nu_r^T symmetric and nonnegative | linearised mass action at a detailed-balanced state | R263 |
+
+## [P153](../papers/P153/paper.pdf) · revision 1
+
+- **A01** Position on the whole line; outcomes follow |psi|^2 and lambda k with k distributed as |chi-hat|^2; one wave chi=psi; momentum lambda k with |lambda|>=lambda0>0 where momentum is used.
+- **A02** Positive inner product; self-adjoint observables with psi in their domains; means and variances given by the quantum formulas.
+- **A03** Finite dimension, Born rule, meter model, Ozawa rms noise definitions of error and disturbance; for the worst-case bound one joint qubit measurement with outputs +-1.
+- **A04** i lambda d psi/dt = H psi with self-adjoint energy H; bounded observable without explicit time dependence.
+- **A05** Second moments of one position and one momentum; classical phase-space Gaussians with the restriction VW-K^2>=lambda^2/4 as a postulate.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Spread | PROVEN | Dx Dk>=1/2; Dx Dp>=lambda0/2 | normalizable waves with finite spreads on the whole line | R264 |
+| F02 | General pairs | PROVEN | DA^2 DB^2>=R^2+I^2; DL DU>=lambda/2 &#124;<exp(i theta)>&#124;; h_X+h_Z>=ln 2 | psi in D(A) and D(B); periodic waves for the angle; one qubit for the entropy bound | R264 |
+| F03 | Error and disturbance | CONDITIONAL | e n+e DB+DA n>=c/2; e n>=c/2 under state-independent means; dX+dZ>=2-sqrt(2) | finite dimension; simple product false in general | R264 |
+| F04 | Time and energy | PROVEN | &#124;d<A>/dt&#124;<=2 DA DE/lambda; t_perp>=pi lambda/(2 DE) for constant H | rate statement; no bound on the duration of measuring a known energy | R264 |
+| F05 | Second moments | CONDITIONAL | quantum second moments = classical moments with VW-K^2>=lambda^2/4 | one degree of freedom; second moments only | R264 |
