@@ -9,7 +9,7 @@
 | **G1** Does a 1 % early shift of v survive? | Disfavoured, not excluded. Helium allows −0.35 % to +0.7 % if the deuteron response is negative. | [R315](../experiments/R315/NOTES.md) |
 | **G2** Does a rule for heat fit STO by itself? | No. The missing premise is the independence of separate systems. | [R318](../experiments/R318/NOTES.md) |
 | **G3** Does STO supply a law for v/Λ? | No. Four functions stay free, and no tested premise selects a moving law. | [R319](../experiments/R319/NOTES.md) |
-| **G5** Is the global closure allowed, and does it risk anything? | Present data allow it. The one model-independent claim that data could contradict is positive curvature of space, on average over all of space and time. In an uneven universe the link to the curvature measured today is missing ([R324](../experiments/R324/NOTES.md)). | [R321](../experiments/R321/NOTES.md) |
+| **G5** Is the global closure allowed, and does it risk anything? | Present data allow it. The one model-independent claim that data could contradict is positive curvature of space, on average over all of space and time. In an uneven universe the link to the curvature measured today is missing ([R324](../experiments/R324/NOTES.md)). Next question: can a fading field meet the long future that the closure demands ([R325](../experiments/R325/NOTES.md))? | [R321](../experiments/R321/NOTES.md) |
 
 Boxes W1 to W6 and W8 are done. **The graph now waits for the author of STO.** Four decisions are open:
 

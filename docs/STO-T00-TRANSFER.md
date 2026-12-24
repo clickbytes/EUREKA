@@ -58,7 +58,7 @@ $$\langle{}^{(3)}\!R\rangle=\tfrac34\,\kappa\,\langle\rho+p\rangle-\frac{\left[\
 
 The average spatial curvature is positive for matter with ρ + p ≥ 0, if volume does not shrink at the start or grow at the end. No symmetry is needed. This extends H5 and H6 to mixtures, shear and uneven matter. It supports the correction that H5 makes to Kaloper and Padilla. H5 cites their text after eq. 46. They also conclude, after eq. 47, that a large, old, nearly homogeneous universe needs closed space, and STO could mention that.
 
-What is missing: a proof that such a slicing exists when there are black holes, and a link from the average to the curvature measured today. The homogeneous case and the data are in [R321](../experiments/R321/NOTES.md), the general case in [R324](../experiments/R324/NOTES.md). Two smaller points: the limit of H8 does not apply to a linear potential, and `decision-o5.md` lists two refuters that no finite record can show.
+What is missing: a proof that such a slicing exists when there are black holes, and a link from the average to the curvature measured today. The homogeneous case and the data are in [R321](../experiments/R321/NOTES.md), the general case in [R324](../experiments/R324/NOTES.md). In the homogeneous case a small closed curvature also forces a long future: at least about 2900 billion years for a curvature of 0.001 today ([R325](../experiments/R325/NOTES.md)). A linear potential that ends soon may not fit this. That was not examined. Two smaller points: the limit of H8 does not apply to a linear potential, and `decision-o5.md` lists two refuters that no finite record can show.
 
 ## What STO does not contain
 
