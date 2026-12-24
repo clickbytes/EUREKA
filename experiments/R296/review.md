@@ -23,3 +23,31 @@ From the plan alone: a two-level part coupled to many two-level systems through 
 ## Verdict
 
 **Accept after corrections.** Section 1 is correct (items 3 and 4 are small). Section 2's derivation is correct but its boxed conclusion and the "necessary" sentence need the condition in item 7. "Necessary" is justified only with that condition and only for the every-start reading. Item 8 strengthens the result.
+
+## Second review, F01 and F02 · 2026-12-24
+
+Written by a separate worker. This is an internal review, not peer review. Reviewed: [F01](F01.md), [F02](F02.md), [F01.py](F01.py), [F02.py](F02.py) and section 1 of [F03](F03.md). `check.py` replayed, PASS.
+
+**Order of work.** The plan asks for a derivation before reading the notes. The plan and the notes were opened in successive commands without a written derivation in between, so this review is **not blind**. The identities below were rederived during the check.
+
+Rederived: (F01) the swap-operator second moment gives $\frac{d_R\,\mathrm{tr}\,\Omega_B^2-\mathrm{tr}\,\Omega_A^2}{d_R+1}$; $\Omega_B\le d_A/d_R$ because $P_R\le1$. (F02) matching frequencies give $\sum_{m\ne n}|\rho_{mn}|^2\,\mathrm{tr}(M_{mn}^\dagger M_{mn})$ with $M_{mn}=\mathrm{tr}_B|m\rangle\langle n|$, which equals the trace in the note; $\mathrm{tr}\,\rho_B^2\le d_A\,\mathrm{tr}\,\rho^2$ follows from Cauchy-Schwarz.
+
+### Findings
+
+1. **OK.** The F01 second moment, mean, boxed equality and both inequalities are correct. The F02 formula, both inequalities and the trace-norm statement are correct.
+2. **GAP (F01).** $A$, $B$, $d_A$ and the product structure are not declared. Add to the premises: "the whole is split as $\mathcal H_A\otimes\mathcal H_B$ (imported), $d_A=\dim\mathcal H_A$ and $R\subset\mathcal H_A\otimes\mathcal H_B$".
+3. **GAP (F01, F02).** Two inequalities are stated without their reasons. F01, after the box, add: "$\Omega_B\le(d_A/d_R)1$ since $P_R\le1$". F02, after the box, add: "the last step is $\mathrm{tr}\,\rho_B^2\le d_A\,\mathrm{tr}\,\rho^2$ for any state $\rho$".
+4. **WORDING (F01).** "Most states" needs the averaging step. Replace the sentence after the box by: "Hence $\langle\|\rho_A-\Omega_A\|_1^2\rangle\le d_A^2/d_R$, and the fraction of states with $\|\rho_A-\Omega_A\|_1\ge\epsilon$ is at most $d_A^2/(d_R\epsilon^2)$. So $d_R\gg d_A^2$ is sufficient." It is not shown to be necessary.
+5. **GAP (F01).** The countermodel for the measure fails if $\Omega_A=aa^\dagger$ (for example $R=a\otimes\mathcal H_B$). Replace by: "Take $R$ the whole space with $d_A\ge2$. A measure concentrated on $a\otimes b$ gives $\rho_A=aa^\dagger$ always, while $\Omega_A=1/d_A$."
+6. **WORDING (F01).** EQW speaks of states of equal total energy. A general $R$, or a window of finite width, is not that, and a measure on pure states says more than equal weights. Replace "It returns as the choice of measure" by "It returns, extended to a subspace or window, inside the choice of measure". The measure premise has no key in `premises.json` under EQW's text; count it, or state that it is counted as EQW's replacement in F04.
+7. **GAP (F02).** The first countermodel does not state what isolates the gap condition. Replace its first two sentences by: "Take $H=H_A\otimes1+1\otimes H_B$ with two distinct levels of $A$ and with $H_B$ chosen so that no level of $H$ is degenerate. Start from the product of an equal superposition of the two levels of $A$ and a state of $B$ spread over many of its levels." A correlated start need not rotate.
+8. **GAP (F02).** The second countermodel does not say that the two states are eigenstates. Replace its first sentence by: "Let $a\otimes b$ and $a'\otimes b$, with $a\perp a'$, be eigenstates of different energy of a Hamiltonian that meets both conditions on the levels, and start from their equal superposition. Then $\sum_np_n^2=\tfrac12$." Such a Hamiltonian exists: a product eigenbasis with energies $0,1,3,7$.
+9. **WORDING (F02).** The F03 claim is correct: flipping one outer spin changes the energy by an amount that does not depend on the other spins, so gaps repeat for $n\ge2$. It settles only under F03's conditions. Write "the model of F03 settles (for large $n$, independent $g_k$, $|x_k|\le x<1$) although its gaps repeat".
+10. **WORDING (F02).** Define the bar: "$\overline{f}=\lim_{T\to\infty}T^{-1}\int_0^Tf\,dt$". The plan asks how long as well as how far. Under "No time scale" write "This bound gives no time scale" and "So it contains no time"; finite-time bounds with further premises on the spectrum are not excluded and were not examined.
+11. **WORDING (scripts).** F02.py checks the matching-pair identity and the two bounds on one example; it does not compute a time average. Its rotating matrix is typed in, not derived from either countermodel. Say so in the run record. F01.py checks the exact second moment on three real subspaces.
+12. **WORDING (run record).** RUN-001 still says F01 and F02 were not executed, while `check.py` now runs them. Record their execution in a new dated entry (RUN-002) and keep RUN-001.
+13. **OK.** "Not yet Boltzmann's rule", "nothing here is about time", "settling is not becoming thermal", "no arrow of time" and the statement that the two conditions are not shown to be weakest do not overclaim.
+
+### Verdict
+
+**Accept after corrections.** No formula or inequality is wrong. Both outcomes CONDITIONAL stand. Items 5, 7 and 8 are needed for the countermodels to do what the notes say.

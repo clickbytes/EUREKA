@@ -1515,13 +1515,13 @@ Next action: the author decides the five choices in SYNTHESIS-4; then freeze a p
 
 ## 2026-12-24 · Session 44 · Five answers and two frozen plans
 
-[Five answers for FR01 to FR11](reconstruction/FIVE-ANSWERS.md), a condensation of the case pages with no new result. Protocols frozen: [R296](experiments/R296/PLAN.md) (why closed systems reach thermal states, FR71), of which only target F03 was executed ([partial run](experiments/R296/RUN-001.md)), and, not executed, [R297](experiments/R297/PLAN.md) (local equations from cause and relativity, FR72). No evidence ID was assigned.
+[Five answers for FR01 to FR11](reconstruction/FIVE-ANSWERS.md), a condensation of the case pages with no new result. Protocols frozen: [R296](experiments/R296/PLAN.md) (why closed systems reach thermal states, FR71), of which targets F01 to F03 were executed ([first part](experiments/R296/RUN-001.md), [second part](experiments/R296/RUN-002.md)), and, not executed, [R297](experiments/R297/PLAN.md) (local equations from cause and relativity, FR72). No evidence ID was assigned.
 
 ~~~sh
 .venv/bin/python experiments/B02/check.py
 .venv/bin/python tools/check.py --analytical --pins
 ~~~
 
-R296/F03: a system can settle without becoming thermal. Excluding conserved quantities on a part is necessary for one strong reading and not enough.
+R296/F01: equal weight is not removed; it returns in the choice of the measure over states. F02: a part settles if energy gaps do not repeat and the start is spread over many levels; the bound gives no time scale. F03: a system can settle without becoming thermal. Excluding conserved quantities on a part is necessary for one strong reading and not enough.
 
-Next action: execute R296 F01, F02, F04 and F05, and repeat F03 for starts in a narrow energy window.
+Next action: execute R296 F04 and F05 with case page and paper, and repeat F03 for starts in a narrow energy window.
