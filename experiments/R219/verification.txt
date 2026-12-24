@@ -1,0 +1,10 @@
+Thu Dec 24 01:20:43 AM UTC 2026
+176964b2a26e2f37c99dab5236398a81cee1f03b
+Python 3.12.16 SymPy 1.14.0
+Command: .venv/bin/python experiments/R219/check.py
+PASS R219 F01 and F05 scalar operator, curvature signs, affine/quadratic exceptions, exact scalar obstruction and Maxwell control
+R219 F02/F03 amplitude-phase, ray force, spacelike/null exclusions, conformal flux and signed density PASS
+PASS R219/F04 direct curvature sign, common operator, signed residual and third-row obstruction
+PASS R219 independent review: curvature, operator, weight, phase, current, species and F05 checks
+PASS R219 F01–F05
+exit 0

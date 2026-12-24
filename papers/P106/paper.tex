@@ -1,0 +1,156 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P106 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Composition-dependent release gradients}
+\textit{A second-order implication of the two-scale mass response in Special Theory of Objectivity}
+
+\heading{Abstract}
+We derive a local test combining composition-dependent acceleration gradients and clock-ratio curvature. Three distinct calibrated composition fractions recover the Hessian of the log scale ratio and the outer product of its gradient. The latter must be positive semidefinite and have rank at most one. A positive mass-preserving coordinate transformation shows why composition calibration matters. The results are implications of a prescribed response model.
+
+\heading{A01 \quad The two-scale mass law}
+On a neighborhood with smooth positive mass scales $\Lambda,v$ measured in kg, assume
+\[
+ m_i=a_i\Lambda+b_i v,\quad z=v/\Lambda,\quad
+ \delta=\ln z,\quad f_i=\frac{b_i z}{a_i+b_i z}.
+\]
+The dimensionless coefficient rows are nonnegative and nonzero. The symbol $v$ here denotes the second mass scale. In natural units the upstream theory uses the Higgs value and strong scale. A fixed conversion to mass units preserves $z$ and the fractions. Each fraction is in $[0,1]$.
+
+Write $h_{ij}=\ln(m_i/m_j)$ and use spatial coordinates in metres. In the static flat laboratory let $g=\nabla\delta$, $H=\nabla^2\delta$ and $Q=gg^\top$. Their units are respectively m$^{-1}$, m$^{-2}$ and m$^{-2}$.
+
+\heading{F01 \quad Differentiate S2}
+The first differential and its coefficient derivative are
+\[
+ dh_{ij}=(f_i-f_j)d\delta,\qquad
+ df_i=f_i(1-f_i)d\delta .
+\]
+Apply the product rule with the same connection throughout. Since
+$f_i(1-f_i)-f_j(1-f_j)=(f_i-f_j)(1-f_i-f_j)$,
+\[
+ \boxed{\nabla^2 h_{ij}=(f_i-f_j)\{H+(1-f_i-f_j)Q\}.}
+\]
+The nonlinear term changes sign at complementary fractions. Equal fractions give zero contrast. At a stationary point the outer product vanishes, and $H$ can remain nonzero. A ratio constant on a neighborhood removes both terms even when $\Lambda$ varies.
+
+\newpage\banner{F02 / DIFFERENTIAL RELEASE}
+\titleline{From the mass response to acceleration}
+\heading{A02 \quad Passive test probes}
+Use a common metric of signature $(-,+,+,+)$, one timelike mass action $-c^2\int m_i\,d\tau$ per species and no other forces. Fields and metric are prescribed. In a flat inertial frame at zero initial velocity its Euler--Lagrange equation yields $\vec{a}_i=-c^2\nabla\ln(m_i/m_*)$, with a fixed positive mass unit $m_*$. This agrees at rest with the low-speed S3 limit.
+
+At neighboring release positions use fresh co-located probes with zero initial spatial velocity on the same coordinate-time slice. The acceleration difference field and its Jacobian are
+\[
+ \Delta\vec{a}_{ij}=-c^2(f_i-f_j)g,\qquad
+ J_{ij}=-c^2(f_i-f_j)[H+(1-f_i-f_j)Q].
+\]
+The Jacobian is symmetric, in s$^{-2}$. These identities hold at release even for time-varying profiles on the slice.
+
+\heading{The curved comparison}
+Write $U$ for the common four-velocity, $\langle U,U\rangle=-c^2$ and $P=I+U\otimes U^\flat/c^2$. The prior covariant action derivation (P031, R177) gives
+\[
+ \Delta A_{ij}=-c^2 P\,\operatorname{grad}h_{ij}.
+\]
+For a common normalized velocity extension and $\xi\perp U$, differentiate the projector:
+\[
+ P\nabla_\xi\Delta A_{ij}
+ =-c^2P(\nabla^2h_{ij})^\sharp(\xi)
+   -(Uh_{ij})\nabla_\xi U .
+\]
+The derivative parallel to $U$ disappears on projecting, while the other term survives. With a locally parallel extension the correction is zero. It also vanishes when $Uh_{ij}=0$. A curved spatial slice's intrinsic Hessian may differ from the restricted spacetime covariant Hessian.
+
+For the convention $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$, commuting separation and velocity fields obey
+\[
+ \nabla_U\nabla_U\xi=R(U,\xi)U+\nabla_\xi A .
+\]
+At a matched initial comparison the curvature term cancels between species. Subsequent trajectories need a separate evolution calculation because their positions, velocities and separations can diverge.
+\newpage\banner{F03 / LOCAL INVERSION}
+\titleline{Separate two spatial derivatives}
+\heading{A03 \quad Known composition fractions}
+At a single event use three distinct fractions $f_i,f_j,f_k$. Divide the measured second-order contrasts by the known nonzero force factors,
+\[
+ B_{ij}=-\frac{J_{ij}}{c^2(f_i-f_j)}
+       =H+(1-f_i-f_j)Q
+\]
+and similarly for $B_{ik}$. Subtracting these relations gives
+\[
+ Q=\frac{B_{ij}-B_{ik}}{f_k-f_j},\qquad
+ H=B_{ij}-(1-f_i-f_j)Q.
+\]
+There are two distinct scalar coefficients on the same pair of unknown matrices. The inversion is unique because $f_k-f_j\ne 0$. All normalized matrices have units m$^{-2}$.
+
+\heading{Exact compatibility}
+$Q$ must be symmetric, positive semidefinite, rank at most one. If $Q=0$, then $g=0$. Otherwise its one nonzero eigenvalue $\lambda>0$ and its corresponding unit eigenvector $e$ give $g=\pm\sqrt{\lambda}e$. First-order releases settle this sign and must yield the same $g$ as $Q=gg^\top$. With first-order data, two distinct fractions already suffice for $g$ and $H$. Without first-order data one nonzero second-order contrast allows arbitrarily chosen $g$ with compensating $H$.
+
+Local sufficiency follows by taking
+$\delta(X)=\delta_0+g^\top X+\tfrac12X^\top H X$ near the event, any positive smooth $\Lambda$ and $v=\Lambda e^\delta$. Given attainable fractions, these realize every compatible jet (the value and its first two derivatives at the event). Further measured contrasts must agree with the same $g,H,Q$.
+
+\heading{A rational two-dimensional control}
+Take rows $(3,1),(1,1),(1,3)$, $z=1$ at the origin and use coordinates divided by a fixed length $L$. Let
+\[
+ Lg=(2,-1)^\top,\quad L^2H=\begin{pmatrix}2&3\\3&4\end{pmatrix}.
+\]
+The fractions are $1/4,1/2,3/4$ and direct differentiation of positive mass profiles gives
+\[
+ L^2B_{ij}=\begin{pmatrix}3&5/2\\5/2&17/4\end{pmatrix},\quad
+ L^2B_{ik}=\begin{pmatrix}2&3\\3&4\end{pmatrix}.
+\]
+Their normalized difference recovers $L^2Q=\left(\begin{smallmatrix}4&-2\\-2&1\end{smallmatrix}\right)$ exactly. Negative rank-one and positive rank-two alternatives each fail a different compatibility condition. A three-dimensional independent witness is recorded in R217.
+
+\newpage\banner{F04 / INSTANTANEOUS CLOCKS}
+\titleline{Recover a scale ratio with unknown clock gains}
+Assume co-located point rates $R_i=\kappa_i m_i$ with fixed positive factors $\kappa_i$ in Hz/kg and an optional common positive rate multiplier at each event. This specified response also cancels absolute scale in the clock ratio. Spatially constant relative gains give
+\[
+ J_{ij}=-c^2\nabla^2\ln(R_i/R_j).
+\]
+Spatially varying relative gains add an unknown Hessian to the observed log ratio. Integrated counts require the separate matching and weighting controls of R215.
+
+\heading{Calibrated pair}
+Set $q_i(z)=a_i+b_i z$. If the relative factor is known, the corrected ratio $r=R_i\kappa_j/(R_j\kappa_i)$ gives
+\[
+ z=\frac{a_i-r a_j}{r b_j-b_i}.
+\]
+Nonproportional rows make $q_i/q_j$ strictly monotone. Accept only finite positive $z$ with nonzero denominator. Proportional rows fix the ratio regardless of $z$.
+
+\heading{Two events with three known rows}
+At events $P,Q$, let the unknown relative gains be the same at both events. Define
+\[
+ D_i=\frac{(R_i/R_j)_Q}{(R_i/R_j)_P},\qquad
+ d_i=b_i a_j-a_i b_j,
+\]
+and analogously for row $k$. Expansion gives
+\[
+ D_i-1=\frac{d_i(z_Q-z_P)}{q_j(z_Q)q_i(z_P)}.
+\]
+For three pairwise nonproportional rows and nonzero drift,
+\[
+ \frac{q_k(z_P)}{q_i(z_P)}
+ =\frac{d_k}{d_i}\frac{D_i-1}{D_k-1}.
+\]
+Use the calibrated pair inverse to recover $z_P$, then recover $z_Q$ using $r_Q=D_i q_i(z_P)/q_j(z_P)$. Verify positivity and both double ratios. Two unit double ratios mean equal scale ratios and leave their value free. Exactly one unit double ratio is incompatible.
+
+For $i=(1,1)$, $j=(1,0)$ and $k=(1,2)$, the observed $(D_i,D_k)=(3/2,5/3)$ gives $z_P=1$, $z_Q=2$. This identifies two endpoints. It yields no absolute common mass scale or path profile.
+
+\newpage\banner{F05 / COMPOSITION AMBIGUITY}
+\titleline{Why calibration changes the inverse problem}
+Allow the coefficient rows to be unknown, and let $\epsilon>0$ be a constant with $\epsilon z<1$ throughout the neighborhood. Transform
+\[
+ \Lambda'=\Lambda-\epsilon v,\quad v'=v,\quad
+ a_i'=a_i,\quad b_i'=b_i+\epsilon a_i .
+\]
+Both scales stay positive and every transformed row is nonnegative and nonzero. Direct multiplication preserves every mass function, including its derivatives. Every stipulated point action and mass-proportional rate is therefore identical.
+
+The new gradient and Hessian can nevertheless change:
+\[
+ z'=\frac{z}{1-\epsilon z},\quad
+ g'=\frac{g}{1-\epsilon z},\quad
+ H'=\frac{H}{1-\epsilon z}+
+      \frac{\epsilon z}{(1-\epsilon z)^2}Q .
+\]
+For $\Lambda=1$ kg, $v=e^{x/L}$ kg, $\epsilon=1/2$ and $x<L\ln2$, at $x=0$ the scale-ratio derivatives change from $(1/L,0)$ to $(2/L,2/L^2)$ even though every mass agrees. Two linearly independent numerically fixed response rows forbid nonidentity linear mixing of this kind. Independent physical definitions of the scales can impose further restrictions.
+
+\heading{Evidence and scope}
+Exact symbolic checks differentiate the mass profiles directly and compare the reduced models, including a covariant velocity-extension term, opposite composition order, stationary branch, sign ambiguity, and pure rows. EUREKA uses a single metric in all comparisons and prescribed positive probe masses. Neither a source equation nor empirical evidence of the additional response is inferred. Local second derivatives may be expensive to measure and require matched release preparation.
+
+\heading{Sources and reproduction}
+STO \texttt{27f8d86}, \textit{docs/theory.md} S1--S3 and E2, \textit{proofs/scale.py}. EUREKA \texttt{987dd05}, P031/F01--F02, R175--R177, R197/R199/R215. R217 plan \texttt{cf68641}. Related scalar-charge context: Damour and Donoghue, arXiv:1007.2792 and arXiv:1007.2790 (abstract searches 2026-12-24). Novelty unresolved. Run \texttt{python experiments/R217/check.py} in the configured environment. See the run and full verification logs for detailed controls.
+\finalpage
+\end{document}

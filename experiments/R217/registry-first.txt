@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/EUREKA/tools/check.py", line 13, in <module>
+    papers = read_papers(ROOT)
+             ^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/EUREKA/tools/atlas.py", line 17, in read_papers
+    registry = (folder / "registry.json").read_text(encoding="utf-8")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ppotepa/git/labs/physics/EUREKA/papers/P107/registry.json'

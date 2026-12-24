@@ -1,0 +1,145 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P107 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Separating scalar and electromagnetic forces}
+\textit{Charge reversal and the two-scale mass response}
+\heading{Abstract}
+An explicit electromagnetic coupling to a prescribed variable mass action permits two independent local comparisons. Matched opposite-charge releases separate the scalar acceleration and the Lorentz force. A compatible table of odd acceleration vectors determines mass ratios even when the common field magnitude is unknown. A universal conformal mass profile preserves the charged test action and, under a source transformation, the four-dimensional Maxwell equations.
+\heading{A01 \quad Prescribed action and units}
+Take $x^0=ct$, metric signature $(-,+,+,+)$, positive $m_i=a_i\Lambda+b_i v$ in kg, two positive mass scales, fixed nonnegative response rows, signed constant $q$ in C. Write $A_\mu=(-\varphi/c,\vec A)$ in V s/m and $F=dA$, so $F_{i0}=E_i/c$ and $F_{ij}=\epsilon_{ijk}B_k$. Test bodies are passive, with no self-force, spin or feedback. The extra minimal coupling and external shared field are premises.
+\[
+ S=-c^2\int m\,d\tau+q\int A_\mu dx^\mu.
+\]
+Both terms have units J s. Under $A\mapsto A+d\chi$ the difference is the endpoint term $q(\chi_f-\chi_i)$, which does not affect fixed-endpoint variations.
+\heading{F01 \quad Vary the action}
+With $U=dx/d\tau$, the canonical momentum is $mU_\mu+qA_\mu$. Variation at fixed endpoints, followed by expansion of the potential derivative and the connection term, yields
+\[
+ \nabla_U(mU_\mu)=-c^2\partial_\mu m+qF_{\mu\nu}U^\nu.
+\]
+For $P=I+U\otimes U^\flat/c^2$, $g(U,U)=-c^2$,
+\[
+ \boxed{a=-c^2P\operatorname{grad}\ln(m/m_*)+
+    \frac{q}{m}F^\sharp(U).}
+\]
+Both terms are in m/s$^2$ and orthogonal to $U$ (the latter by antisymmetry of $F$). At rest the spatial acceleration is $-c^2\nabla\ln(m/m_*)+q\vec E/m$. Zero charge recovers the scalar force. Constant mass recovers ordinary Lorentz motion.
+The mass term is the P031/F01 force of the scalar action. The coupling $q\int A$ and the external field are new premises of this comparison. The mass law is the STO two-scale premise. Variational calculus and tensor identities are imported.
+
+\newpage\banner{F02 / CHARGE REVERSAL}
+\titleline{Charge-even and charge-odd releases}
+\heading{A02 \quad Matched pairs}
+Take charges $\pm Q$, $Q\ge0$, with the same positive mass profile $m$. Release both at one event with the same $U$, metric and external field. Write $W=F^\sharp(U)$, meaning $W^\mu=F^\mu{}_\nu U^\nu$; at rest its spatial part is $\vec E$. Let $A_\pm$ be the two four-accelerations. Half the sum and half the difference of F01 give
+\[
+ \boxed{B=\tfrac12(A_++A_-)=-c^2P\operatorname{grad}\ln(m/m_*),\qquad
+ D=\tfrac12(A_+-A_-)=\frac{Q}{m}W.}
+\]
+Both are in m/s$^2$ and orthogonal to $U$. If $Q=0$ or $W=0$, then $D=0$ and the odd channel carries no mass information at that event. The comparison concerns matched releases. Unequal forces separate the later trajectories. From here $B$ denotes this even acceleration, not the magnetic field.
+
+The scalar signal $B$ is defined relative to the prescribed laboratory metric $g$. For these test actions a universal mass profile is equivalent to a constant mass in $\Omega^2g$ (F05). Reading F02--F03 as scalar effects needs $g$ to be the metric of the laboratory clocks and rulers.
+
+\heading{Matching of the mass profiles is needed}
+For profiles $m_+,m_-$ the same subtraction gives
+\[
+\begin{aligned}
+ B&=-\tfrac{c^2}{2}P\operatorname{grad}\ln(m_+m_-/m_*^2)
+   +\tfrac Q2\Big(\frac1{m_+}-\frac1{m_-}\Big)W,\\
+ D&=-\tfrac{c^2}{2}P\operatorname{grad}\ln(m_+/m_-)
+   +\tfrac Q2\Big(\frac1{m_+}+\frac1{m_-}\Big)W.
+\end{aligned}
+\]
+Opposite charge alone gives neither parity. Countermodel: in a flat rest frame let $m_+=1$ kg, $m_-=2$ kg, both constant, $Q=1$ C and $E_x=2$ N/C. The accelerations are $2$ and $-1$ m/s$^2$. Thus $B_x=1/2$ m/s$^2$ although both true mass gradients vanish. Reading $B$ as a scalar response would assign $\partial_x\ln m=-1/(2c^2)$ in SI units.
+
+Equal masses at one point are also insufficient for derivatives. Let $m_\pm=m_0e^{\pm x/L}$, with $m_0>0$, $L>0$ and constant $E\ne0$ along $x$. These are pure rows with $\Lambda=m_0e^{x/L}$ and $v=m_0e^{-x/L}$. The masses agree at $x=0$, but
+\[
+ B_x=\frac{QE}{2m_0}\big(e^{-x/L}-e^{x/L}\big),\qquad
+ \partial_xB_x(0)=-\frac{QE}{m_0L}.
+\]
+This false term, in s$^{-2}$, survives although the mean scalar Hessian vanishes. Equal values remove the field term in $B$; reading $B$ as one common log gradient also needs equal first derivatives. Equal values and first derivatives remove the field term in $J(B)$, the spatial Jacobian, but $J(B)$ is then only $-c^2$ times the mean of the two log-mass Hessians. Reading it as one common Hessian needs equal second-order jets. Unequal charge magnitudes also leave an electromagnetic term in the arithmetic mean. Unequal velocities change both $P$ and $W$.
+
+\newpage\banner{F03 / NEIGHBORING RELEASES}
+\titleline{Gradients of the odd channel}
+In one flat inertial frame, use fresh matched rest releases on one time slice. Species $i$ has matched profile $m_i$ and known charge magnitude $Q_i>0$; $\vec E$ is common and may vary. Set $J(V)_{pq}=\partial_qV_p$. Then $\vec B_i=-c^2\nabla\ln(m_i/m_*)$, $\vec D_i=Q_i\vec E/m_i$ and
+\[
+ J(B_i)=-c^2\nabla^2\ln(m_i/m_*),\qquad
+ \boxed{J(D_i)=\frac{Q_i}{m_i}J(E)-\vec D_i\otimes\nabla\ln(m_i/m_*).}
+\]
+Both Jacobians are in s$^{-2}$. A field gradient and a mass gradient each change $D_i$. With $z=v/\Lambda$, $f_i=b_iz/(a_i+b_iz)$, $g=\nabla\ln z$ and $H=\nabla^2\ln z$, the even channel reproduces P106/F01--F02:
+\[
+ J(B_i-B_j)=-c^2(f_i-f_j)\{H+(1-f_i-f_j)gg^\top\}.
+\]
+
+\heading{A scalar contrast from field-dependent data}
+Let $\vec E\ne0$ near the event. The norms obey $\ln(\|D_j\|/\|D_i\|)=\ln(Q_j/Q_i)+\ln(m_i/m_j)$. Differentiation removes the constant charge ratio:
+\[
+ \boxed{G_{ij}=\frac{J(D_j)^\top D_j}{\|D_j\|^2}
+ -\frac{J(D_i)^\top D_i}{\|D_i\|^2}
+ =\nabla\ln(m_i/m_j)=(f_i-f_j)g.}
+\]
+The units are m$^{-1}$. Hence $B_i-B_j=-c^2G_{ij}$. The field direction may vary. If $f_i-f_j$ is known and nonzero, $g$ follows. Otherwise only the mass-ratio gradient is obtained.
+
+\heading{Limited gain invariance}
+Suppose the formed odd vectors are read as $D_i^{\rm obs}=\gamma_i\eta(x)D_i$, with constant $\gamma_i>0$ and a common positive factor $\eta$. Each logarithmic norm gradient acquires $\nabla\ln\eta$, which cancels in $G_{ij}$. Species-dependent gains that vary in space add the gradient of their log ratio. The result does not cover separate gains on the raw $A_+$ and $A_-$ readings, rotations or anisotropic gains.
+
+At $E=0$ the norm formula is undefined, although $J(E)$ may remain nonzero. Different fields for the two species add the gradient of their field-norm ratio. A common event, velocity and field remain premises; agreement of the even and odd relations at one point does not certify them.
+
+\newpage\banner{F04 / ODD-VECTOR INVERSE}
+\titleline{Which odd-vector tables are attainable?}
+\heading{A03 \quad Calibrated charges and rows}
+At one event in one orthonormal rest frame, matched pairs carry $\pm q_i$, where the signed $q_i$ of the first member is known. Rows $(a_i,b_i)$ are known, nonnegative and nonzero. The unknowns are $z=v/\Lambda>0$, $\Lambda>0$ and the shared $\vec E$. With $p_i(z)=a_i+b_iz$, the data must be $d_i=q_i\vec E/(\Lambda p_i(z))$.
+
+For $q_i=0$ require $d_i=0$. If every charge is zero, then $z,\Lambda,\vec E$ are free. If charges exist but all charged $d_i$ vanish, then $E=0$ and $z,\Lambda$ are free. This branch is excluded if $E$ is independently known to be nonzero.
+
+Otherwise set $y_i=d_i/q_i$ for charged rows. Choose a charged reference $j$. Every charged row must pass $y_i\cdot y_j>0$ and
+\[
+ \boxed{\rho_i=\frac{\|y_j\|^2}{y_i\cdot y_j},\quad\rho_iy_i=y_j,\quad
+ (a_i-\rho_ia_j)+(b_i-\rho_ib_j)z=0}
+\]
+for one common $z>0$. Here $\rho_i=m_i/m_j$. A zero $z$ coefficient requires a zero constant coefficient. Each other row must give the same finite positive root. If both coefficients vanish for every row, $z$ is free.
+
+\heading{Proof of necessity and sufficiency}
+The model gives $y_i=\vec E/m_i$, so $y_i=y_j/\rho_i$ with $\rho_i=p_i/p_j>0$; this proves necessity. Conversely, take an admissible $z$, any $\Lambda>0$, and $\vec E=\Lambda p_j(z)y_j$. Then $q_i\vec E/(\Lambda p_i)=q_iy_j/\rho_i=d_i$. Neutral rows vanish. Constant mass scales and a uniform $\vec E$ realize the raw releases $A_{i,\pm}=\pm d_i$. Scaling $(\Lambda,v,E)$ by a common $s>0$ preserves all $d_i$. If $z$ is determined, an independent mass or nonzero field magnitude fixes $\Lambda$ and $v$. If $z$ is free, it fixes only the charged masses: rows $(1,2),(2,4)$, unit charges, odd components $(2,1)$ and $E=30$ N/C admit both $(\Lambda,z)=(5\,\mathrm{kg},1)$ and $(3\,\mathrm{kg},2)$.
+
+Proportional rows $(a_i,b_i)=k(a_j,b_j)$ require $\rho_i=k$. For nonproportional rows, $d(p_i/p_j)/dz=(b_ia_j-a_ib_j)/p_j^2\ne0$, so there is at most one root; finite endpoint limits are excluded. A single charged row gives no ratio contrast.
+
+\heading{Exact controls and the even channel}
+Rows $(1,0),(0,1),(1,2),(3,1)$, charges $(2,-3,5,0)$ C, $\Lambda=2$ kg and $z=3/2$ give masses $(2,3,8,9)$ kg. For $E=(6,-2,4)$ N/C the odd vectors in m/s$^2$ are $(6,-2,4)$, $(-6,2,-4)$, $(15/4,-5/4,5/2)$ and $0$. Multiplying only the third by $5/4$ preserves its direction but gives $\rho_2=16/5$, incompatible with $1+2z=4$.
+
+Measured means $M_i=(A_{i,+}+A_{i,-})/2$ impose a further condition: at the same $z$, with $f_i=b_iz/p_i(z)$, there must be common vectors $\nabla\ln(\Lambda/\Lambda_*)$ and $\nabla\ln z$ such that
+\[
+ M_i=-c^2\{\nabla\ln(\Lambda/\Lambda_*)+f_i\nabla\ln z\}.
+\]
+Odd-vector compatibility does not certify it. No Maxwell source equation is imposed in this inverse.
+
+\newpage\banner{F05 / CONFORMAL COMPARISON}
+\titleline{A charged test action in a conformal metric}
+Let $m=m_0\Omega$, with constant $m_0>0$ and smooth $\Omega>0$. Define $\tilde g=\Omega^2g$ and keep $A$ and $q$ fixed. Since $d\tilde\tau=\Omega d\tau$,
+\[
+ \boxed{-c^2\int m\,d\tau+q\int A=-c^2\int m_0\,d\tilde\tau+q\int A.}
+\]
+The actions agree on every future-directed timelike path, so fixed-endpoint stationary paths agree. For the force, put $\phi=d\ln\Omega$, $\tilde U=U/\Omega$. The conformal connection gives $\tilde\nabla_{\tilde U}\tilde U=\Omega^{-2}[a+\phi(U)U+c^2\phi^\sharp]$. Inserting F01 and $\tilde F^\mu{}_\nu=\Omega^{-2}F^\mu{}_\nu$ yields $(q/m_0)\tilde F^\mu{}_\nu\tilde U^\nu$.
+
+For several species with prescribed constant reference masses $m_{i0}$, one metric works exactly when every $m_i/m_{i0}=\Omega$: the common $A$ term cancels, and the neutral densities must agree. With freely chosen constants this requires all mass ratios to be constant on the patch. Selected trajectories may coincide without equality of the actions.
+
+Hence, for these test actions and source-free Maxwell fields (below), a universal profile is equivalent to a constant mass in $\Omega^2g$. The scalar signal of F02--F03 is defined relative to the prescribed laboratory metric $g$.
+
+\heading{Maxwell equations and sources}
+The two-form $F=dA$ is unchanged, so $dF=0$. In four dimensions the Hodge map on two-forms is conformally invariant (standard result, source not opened). Directly, $\sqrt{|\tilde g|}=\Omega^4\sqrt{|g|}$ and $\tilde F^{\mu\nu}=\Omega^{-4}F^{\mu\nu}$, hence
+\[
+ \tilde\nabla_\mu\tilde F^{\mu\nu}=\Omega^{-4}\nabla_\mu F^{\mu\nu}.
+\]
+Source-free equations therefore agree. With the present signs a sourced equation is $\nabla_\mu F^{\mu\nu}=-\mu_0J^\nu$, where $J=(c\rho,\vec j)$ locally. Keeping $F$ and $\mu_0$ fixed, the transformed equation requires
+\[
+ \boxed{\tilde J^\mu=\Omega^{-4}J^\mu.}
+\]
+Then $\tilde\nabla_\mu\tilde J^\mu=\Omega^{-4}\nabla_\mu J^\mu$ and $\sqrt{|\tilde g|}\tilde J^\mu=\sqrt{|g|}J^\mu$. A normalized observer's charge density scales by $\Omega^{-3}$. A fixed nonzero vector $J^\mu$ generally violates the sourced equation when $\Omega\ne1$. This source law is a stated requirement. It does not follow from matter physics established here. Material laws, boundary conditions, detectors and gravitational equations need separate premises.
+
+\heading{Scope}
+F01--F05 are conditional on A01 and the stated additions. Test bodies are passive. There is no self-force, spin, radiation reaction or backreaction, and no closed energy balance for the prescribed scalar field. No charge preparation or field observation enters. No empirical confirmation or novelty is claimed. Preparation of matched opposite-charge probes remains unresolved.
+
+\heading{Sources and reproduction}
+STO \texttt{27f8d86}, \textit{docs/theory.md} S2, S3, E2 and T3. EUREKA \texttt{987dd05}, P031/F01, R177/F03, P106/F01--F04 (R217). R218 plan \texttt{fd49406}. The Lorentz force, conformal connection and four-dimensional Maxwell covariance are standard results, sources not opened.
+
+Replay in the configured environment with \texttt{python experiments/R218/check.py}. See the R218 run and independent review.
+\finalpage
+\end{document}

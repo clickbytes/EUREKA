@@ -11,6 +11,10 @@ The atlas groups 34 chapters and 170 derivation steps into six subject areas. Do
 
 [Findings review index](FINDINGS/REVIEW.md)
 
+[**Fundamental reconstruction program**](docs/FUNDAMENTAL-RECONSTRUCTION.md) · Which premises force the basic laws of physics?
+
+[Session 24 · When does a variable mass become a metric?](FINDINGS/session-24.md) · [P106](papers/P106/paper.pdf) · [P107](papers/P107/paper.pdf) · [P108](papers/P108/paper.pdf)
+
 [Session 23 · Sharing patterns and finite-window clocks](FINDINGS/session-23.md) · [P105](papers/P105/paper.pdf) · [S4 note](docs/STO-S4-TRANSFER.md) · [R216 plan](experiments/R216/PLAN.md)
 
 [Session 22 · Overlapping windows](FINDINGS/session-22.md) · [P103](papers/P103/paper.pdf) · [P104](papers/P104/paper.pdf) · [R214 plan](experiments/R214/PLAN.md)

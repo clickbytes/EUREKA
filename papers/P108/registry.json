@@ -1,0 +1,77 @@
+{
+  "paper": "P108",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "New premise: neutral complex test scalar obeying (Box_g−ξR−m²c²/ℏ²)ψ=0 on a prescribed smooth 4D Lorentzian metric (−+++), positive smooth mass field, constant real ξ, positive smooth Ω; no backreaction or detector coupling.",
+    "A02": "Local patch with ψ=A exp(iS/ℏ), A>0 and smooth real phase S.",
+    "A03": "STO two-scale linear masses with fixed nonnegative nonzero rows; one common Ω, ξ and field weight with fixed positive reference masses.",
+    "A04": "Separate source-free four-dimensional Maxwell equations with a fixed two-form."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Conformal scalar wave operator",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "P031/F01",
+        "P036/F01",
+        "P037/F01"
+      ],
+      "expression": "D(g~,ξ,m0)(ψ/Ω)=Ω^−3[D(g,ξ,m)+(m²−Ω²m0²)c²/ℏ²+(6ξ−1)Box_g Ω/Ω]ψ",
+      "domain": "operator equality on all smooth local fields; for m=m0 Ω exactly when (6ξ−1)Box_g Ω=0; power weight Ω^−1 forced for nonconstant Ω",
+      "check": "R219"
+    },
+    {
+      "id": "F02",
+      "model": "Exact amplitude-phase shell and rays",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A02"
+      ],
+      "expression": "p²+m²c²+ℏ²(ξR−Box A/A)=0; Div(A²p)=0; acceleration=−c² P grad ln M",
+      "domain": "ray form needs M²>0 and future timelike p; replacing M by m needs controlled corrections and derivatives",
+      "check": "R219"
+    },
+    {
+      "id": "F03",
+      "model": "Conserved phase current",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F02",
+        "A01"
+      ],
+      "expression": "Div j=0; j~=Ω^−4 j; leading Div(m A² U)=0",
+      "domain": "real potential; transport law on leading timelike rays; signed flux, not a general probability density",
+      "check": "R219"
+    },
+    {
+      "id": "F04",
+      "model": "Common metric for several species",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A03",
+        "P031/F02"
+      ],
+      "expression": "m_i²=M_i²Ω²+(1−6ξ)ℏ²(Box_g Ω/Ω)/c²",
+      "domain": "positive masses; M_i are comparison-operator masses; with two-scale rows and a varying mass ratio on a connected region at most two distinct rows",
+      "check": "R219"
+    },
+    {
+      "id": "F05",
+      "model": "Stipulated field map obstruction with Maxwell mapping",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F01",
+        "A04",
+        "P107/F05"
+      ],
+      "expression": "Ω=ℓ/z, m=m0 Ω, ψ~=Ω^−1 ψ: D(g~,ξ,m0)ψ~=2(6ξ−1)z³ℓ^−5 exp[ik(x1−x0)]",
+      "domain": "flat g, z>0, m0 c ℓ/ℏ=√2; nonzero for ξ≠1/6 under this field map only; at ξ=0 (z/ℓ)^n with n=(3±√17)/2 solves the constant-mass equation",
+      "check": "R219"
+    }
+  ]
+}

@@ -21,3 +21,7 @@ A dimensionless gain multiplies the whole integrated column. Bound each local ga
 Thirty minutes. Use exact rational inequalities with no rounding tolerance. For each of the two witnesses, check both arms and both error models at t=1 and at least three additional rational settings bracketing any finite threshold. Require a second derivation or a direct independent feasibility test on the underlying positive pieces. Record disagreements, singular cases and missing controls. If elimination stalls, publish only the verified decision procedure or an explicit obstruction. A failed control prevents promotion of the affected statement.
 
 Create experiments/R216/check.py during execution. Run it with .venv/bin/python and log versions and complete output. Replay experiments/R214/check.py, experiments/B02/check.py and tools/check.py --analytical --pins with the same interpreter. Classify each reviewed result CONDITIONAL, REFUTED or NEEDS_REVIEW. Keep dated amendments here and evidence in a separate run log.
+
+## Amendment · 2026-12-24
+
+The reserved number P106 was used by R217. Allocate the next free paper number when R216 is reviewed. The questions, tests and stopping rule are unchanged. The owner placed the [reconstruction program](../../docs/FUNDAMENTAL-RECONSTRUCTION.md) ahead of this run.
