@@ -1,6 +1,6 @@
 # Roadmap 1 · Order and duration
 
-2026-12-24 · State: planned · [All roadmaps](README.md)
+2026-12-24 · State: running · [All roadmaps](README.md)
 
 ## Question
 
