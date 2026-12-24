@@ -1,0 +1,76 @@
+{
+  "paper": "P134",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "The matter flow is isotropic about every comoving observer (all of O(D)); for the metric, local isometries preserve the matter velocity field.",
+    "A02": "Absolute time, flat space, local Gauss law, every particle accelerates by g alone up to a uniform frame term, mass conservation.",
+    "A03": "Energy balance of an expanding volume; active density rho+3p/c^2 imported from general relativity; Lambda=0.",
+    "A04": "Lovelock premises as in P117, with D=3 space dimensions.",
+    "A05": "Vacuum exterior, smooth junction, interior metric of F01, exterior mass of a small ball equal to rho times its volume."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Flow and metric from isotropy",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "v=H(t)x+b(t); FLRW metric with a(t) and K free",
+      "domain": "D>=2 for the flow; D=3 for the metric; topology not fixed",
+      "check": "R245"
+    },
+    {
+      "id": "F02",
+      "model": "Newtonian dust",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02",
+        "F01",
+        "P116/F01"
+      ],
+      "expression": "a''/a=-4 pi G rho/3; H^2=8 pi G rho/3-kappa/a^2",
+      "domain": "D=3; flat space; density uniformity follows; kappa free",
+      "check": "R245"
+    },
+    {
+      "id": "F03",
+      "model": "Pressure and constant term",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "F01"
+      ],
+      "expression": "a''/a=-4 pi G (rho+3p/c^2)/3; H^2=8 pi G rho/3-kappa/a^2",
+      "domain": "constraint implies acceleration only where adot!=0; kappa=Kc^2 not implied",
+      "check": "R245"
+    },
+    {
+      "id": "F04",
+      "model": "Other laws and matching to vacuum",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "A05",
+        "F01",
+        "P117/F02"
+      ],
+      "expression": "H^2=F(rho) consistent with a''/a=F-(3/2)F'(rho+p/c^2); matching gives H^2=8 pi G rho/3-K c^2/a^2",
+      "domain": "matching: pressureless matter only; E=kappa T needed only if premises are read on the equation in g",
+      "check": "R245"
+    },
+    {
+      "id": "F05",
+      "model": "Growing masses, averaging and light elements",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F02",
+        "P118/F01"
+      ],
+      "expression": "a_D''/a_D=sum f_i a_i''/a_i+2 f1 f2 (H1-H2)^2",
+      "domain": "two separate dust balls at one instant; BBN reading tests G rho at one epoch and not the pressure source",
+      "check": "R245"
+    }
+  ]
+}

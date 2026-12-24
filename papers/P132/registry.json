@@ -1,0 +1,59 @@
+{
+  "paper": "P132",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Large empty cavities whose walls exchange energy at every frequency; fixed linear lossless narrow-band two-ports that join channels; no sole heat transfer from colder to hotter; mean action per mode continuous in T.",
+    "A02": "A slow change of frequency keeps the action of a mode; second law Σ Q_i/T_i≤0; one filtered port brings all modes of its band to the bath value. For u=ω^D f also: waves with ω=c|k|.",
+    "A03": "For the total law: u_tot a function of T alone; isotropic radiation with pressure u_tot/D; u_tot finite and differentiable; second law.",
+    "A04": "Independent linear modes with E=Jω; canonical weight exp(−E/kT); one measure on J for all frequencies.",
+    "A05": "Quantum premise, not derived: J takes the values nλ, n=0,1,2,..., one λ>0 for all frequencies, each value one state."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Universality",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "P131/F02"],
+      "expression": "J(channel,ω,T)=J(ω,T), nondecreasing in T; u=g S_{D−1} ω^D J/(2πc)^D",
+      "domain": "linear two-ports give equal transmission and isotropy; universality across materials needs no linearity; almost every ω",
+      "check": "R243"
+    },
+    {
+      "id": "F02",
+      "model": "Scaling and total energy",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A03", "F01", "P131/F02"],
+      "expression": "J=J(ω/T); u=ω^D f(ω/T); u_tot=σ T^(D+1)",
+      "domain": "J(ω/T) holds for any dispersion on reachable frequencies; u=ω^D f needs ω=c|k|; the total law needs A03 and not the Wien form",
+      "check": "R243"
+    },
+    {
+      "id": "F03",
+      "model": "Equal steps with canonical weight",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "A05", "P112/F04", "P127/F01"],
+      "expression": "J=λ/(exp(λω/kT)−1); D=3: u=λω^3/(π^2 c^3 (exp(λω/kT)−1))",
+      "domain": "large cavity, two polarisations at D=3; λ is not fixed; continuous dJ gives kT/ω and an infinite total",
+      "check": "R243"
+    },
+    {
+      "id": "F04",
+      "model": "Fluctuation law",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F03"],
+      "expression": "Var J=−dJ/dx, x=ω/kT; Var J=J^2+λJ with J→∞ at x→0 gives J=λ/(exp(λx)−1)",
+      "domain": "λ>0; equivalent to equal steps with one state each; adds no explanation of the steps",
+      "check": "R243"
+    },
+    {
+      "id": "F05",
+      "model": "State measures with finite energy",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F02"],
+      "expression": "∫_1^∞ x^D J dx finite iff μ({0})>0 and ∫_(0,1] J^(−D) dμ finite; Z=1+24/(x(x+1)(x+2)(x+3)(x+4)) has finite total at D=3, no steps",
+      "domain": "lowest action 0; D≥1; high-frequency condition; with xJ→1 at x→0 it is also sufficient for a finite total",
+      "check": "R243"
+    }
+  ]
+}

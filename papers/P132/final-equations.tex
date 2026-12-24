@@ -1,0 +1,37 @@
+\titleline{What forces the spectrum of heat radiation}
+\small
+All results are conditional on the premises named. $\bar J$ is the mean action per mode, $x=\omega/k_BT$, $D$ space dimensions, $g$ polarisations, $\lambda$ the action step. No relation here is new physics.
+\heading{F01 \quad Universality (large empty cavity, all frequencies exchanged, linear lossless two-ports, no uphill heat, continuity in $T$)}
+\[
+ \boxed{u(\omega,T)=g\frac{S_{D-1}}{(2\pi c)^D}\,\omega^D\bar J(\omega,T),\quad\bar J\ \text{the same for all materials and channels.}}
+\]
+\heading{F02 \quad Scaling (slow expansion keeps $J$; second law; pressure $u_{\rm tot}/D$; finite $u_{\rm tot}(T)$)}
+\[
+ \boxed{\bar J=\bar J(\omega/T),\qquad u=\omega^Df(\omega/T)\ (\omega=c|k|),\qquad u_{\rm tot}=\sigma_uT^{D+1}.}
+\]
+\heading{F03 \quad Equal steps, one state each, canonical weight}
+\[
+ \boxed{u=\frac{g\,S_{D-1}}{(2\pi c)^D}\frac{\lambda\,\omega^D}{e^{\lambda\omega/k_BT}-1};\qquad d\mu=dJ:\ u\propto k_BT\,\omega^{D-1},\ u_{\rm tot}=\infty.}
+\]
+\heading{F04 \quad Fluctuations (canonical weight, one measure $\mu$; $\lambda>0$, $\bar J\to\infty$ as $x\to0$)}
+\[
+ \boxed{{\rm Var}\,J=\bar J^2+\lambda\bar J\iff\mu=\text{equal weights on }\lambda\{0,1,2,\dots\}.}
+\]
+\heading{F05 \quad Finite energy (lowest action 0, universal state measure $\mu$)}
+\[
+ \boxed{\int_1^\infty x^D\bar J\,dx<\infty\iff\mu(\{0\})>0,\ \int_{(0,1]}J^{-D}d\mu<\infty.}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{llll}
+state measure & $\bar J$ ($\lambda=1$) & low $x$ & total at $D=3$\\ \hline
+$dJ$ & $1/x$ & $1/x$ & infinite\\
+one per step & $1/(e^x-1)$ & $1/x$ & finite\\
+weights $1/n!$ & $e^{-x}$ & $1$ & finite\\
+steps $\{0,1\}$ & $1/(e^x+1)$ & $1/2$ & finite\\
+states $1,2,2,\dots$ & $2e^{-x}/(1-e^{-2x})$ & $1/x$ & finite\\
+rest state $+\,dJ$ above 1 & $\approx e^{-x}/x$ at large $x$ & $1/x$ & finite\\
+rest state $+\,(1-e^{-J})^4dJ$ & $\approx120/x^6$ at large $x$ & $1/x$ & finite
+\end{tabular}
+\end{center}
+The last row has no steps and no gap. Valid: independent linear modes of a large cavity.

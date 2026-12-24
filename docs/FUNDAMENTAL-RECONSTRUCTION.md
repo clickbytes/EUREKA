@@ -125,6 +125,11 @@ flowchart LR
 | FR26 horizon entropy | [R246](../experiments/R246/PLAN.md) |
 | FR29 friction and fluctuations | [R247](../experiments/R247/PLAN.md) |
 | FR28 fluids | [R248](../experiments/R248/PLAN.md) |
+| FR23 electric charge | [R249](../experiments/R249/PLAN.md) |
+| FR30 cost of erasure | [R250](../experiments/R250/PLAN.md) |
+| FR31 third law | [R251](../experiments/R251/PLAN.md) |
+| FR33 flux quantum | [R252](../experiments/R252/PLAN.md) |
+| FR32 Hall conductance | [R253](../experiments/R253/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 

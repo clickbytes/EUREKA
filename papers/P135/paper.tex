@@ -1,0 +1,162 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P135 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the entropy of a horizon?}
+\textit{A conditional reconstruction of $S=A/4$, forward and backward}
+
+\heading{Abstract}
+We ask which premises give the area law of black hole entropy and which give the factor $1/4$, without assuming the entropy formula, the temperature formula or a law of black hole mechanics. A static horizon with a stationary thermal state that is regular on both horizon sheets has $T=\hbar cf'(r_h)/4\pi k$. With the mass and $dE=T\,dS$, Einstein's vacuum equation then gives $S=A/4$ in Planck units up to a constant that these premises do not fix. Some other gravity theories give other functions, also in four dimensions. Read backward, the area law on small shear-free patches of horizons, with the Unruh temperature, matter heat, no extra entropy production and matter conservation, is equivalent to Einstein's equation. No premise used here counts states. All results are conditional and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+Bekenstein proposed an entropy proportional to the area, Hawking found thermal emission, Gibbons and Hawking used the Euclidean section, and Wald expressed the entropy of general theories as a Noether charge. These are recalled from memory except for abstracts [1]. Jacobson [2] derived Einstein's equation from the area law of local horizons. We claim no novelty. The note separates premises and records which were shown to be needed. Domain: semiclassical; static horizons forward, local horizons backward. No collapse, rotation, evaporation or back-reaction. The search for prior work was short and no historical paper before 1993 was opened.
+
+\heading{Definitions}
+Signature $(-,+,+,+)$. $ds^2=-f(r)c^2dt^2+dr^2/f+r^2d\Omega^2$, horizon at a zero $r_h$ of $f$; $\kappa=\tfrac12c^2f'(r_h)$. $A$ is the horizon area, $l_P^2=\hbar G/c^3$, $M$ the total mass. $S$ in F02, F03 and the final page is in units of $k$. ``Planck units'' means $\hbar=c=G=k=1$. For local horizons, $k^a$ is a null tangent, $\lambda$ its affine parameter (zero at $p$), $\theta,\sigma$ expansion and shear.
+
+\heading{Assumptions}
+\textbf{A01} (state): static metric with a simple zero; clock $t$ normalized where $f\to1$; a quantum field on this metric, shared by all fields; a stationary thermal state, regular on the past and future horizon, which is assumed to exist.\\
+\textbf{A02} (energy): the metric solves the gravity theory named; $E=Mc^2$ with the $G$ seen by orbits around the hole, equal to the laboratory $G$; $dS=dE/T$ is the horizon's entropy, counted with that of matter outside.\\
+\textbf{A03} (constant): $S=0$ without a horizon.\\
+\textbf{A04} (reverse): Lorentzian metric with Levi-Civita connection, $D\ge3$; a horizon patch at every $p$ and $k$ with $T=\hbar\kappa/2\pi$, matter heat, area entropy $\eta A$ with constant $\eta$, $\sigma_p=0$, $\delta Q=T\delta S$ without further production; $\nabla^aT_{ab}=0$.
+
+No A01--A04 premise names a set of states. STO [3] supplies no premise used here.
+
+\newpage\banner{F01 / TEMPERATURE}
+\titleline{One temperature for a regular equilibrium}
+Put $\tau=it$, $x=r-r_h$, $a=f'(r_h)>0$. The radial distance is $\rho\simeq2\sqrt{x/a}$ and
+\[
+ ds_E^2\simeq d\rho^2+\rho^2d(ac\tau/2)^2+r_h^2d\Omega^2 .
+\]
+There is no cone point only if $\tau$ has period $4\pi/ac$. A thermal (KMS) state at $T$ has period $\hbar/kT$ (imported). Hence
+\[
+ \boxed{T=\frac{\hbar c\,f'(r_h)}{4\pi k}=\frac{\hbar\kappa}{2\pi ck}.}
+\]
+The geometry gives the period. That the state has it is a premise. A static observer at $r$ reads $T/\sqrt{f(r)}$.
+
+\heading{An independent check in two dimensions}
+For a massless scalar on $-f\,du\,dv$, with $u=t-r_*$, $\hbar=c=k=1$, the conformal anomaly (standard, source not opened) gives for a thermal state
+\[
+ \langle T_{uu}\rangle=\frac{\pi T^2}{12}+\frac{2ff''-f'^2}{192\pi}.
+\]
+Regularity on the future horizon needs $T_{uu}=O(f^2)$. The value at $r_h$ vanishes only for $T=a/4\pi$, and the derivative of $2ff''-f'^2$, equal to $2ff'''$, vanishes there. The same holds for $T_{vv}$. So in this model a stationary thermal state is regular exactly at $T=a/4\pi$.
+
+\heading{Needed premises}
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.72\linewidth}}
+dropped & model keeping the others\\ \hline
+regularity & $T=0$ (Boulware): $T_{uu}(r_h)=-a^2/192\pi\neq0$\\
+thermal balance & a wave packet added to the thermal state: regular, no temperature\\
+one metric & two fields with speeds $c_A\neq c_B$: $T_i=\hbar c_if'/4\pi k$\\
+quantum field & a classical field: no imaginary period; regular Gibbs state has $T=0$\\
+clock normalization & $t\to bt$ rescales $T$ (a choice of clock)
+\end{tabular}
+\end{center}
+A thermal state is stationary, so stationarity is part of that premise. One regular sheet is not enough: the Unruh state is stationary and has no single temperature.
+
+\textbf{Unresolved.} Whether ``thermal'' follows from stationarity and regularity: Kay and Wald's uniqueness theorem says so on a subalgebra of a free field, under conditions not checked here (seen through [4], which proves existence). The degenerate case $f'(r_h)=0$: no period is fixed. For $f=(r-1)(3-r)/r^2$, with $|f'|=2$ and $2/9$, no stationary state of the 2D model is regular at both ends.
+
+\newpage\banner{F02 / ENTROPY}
+\titleline{The first law, the factor and the constant}
+Let $f=1-2GM/c^2r$. Then $T=\hbar c^3/8\pi GMk$ and $dS=c^2dM/T=(8\pi Gk/\hbar c)M\,dM$. With $A=16\pi G^2M^2/c^4$,
+\[
+ \boxed{S=\frac{kc^3A}{4G\hbar}+S_0 .}
+\]
+The $1/4$ is the $2\pi$ of the period against the $8\pi G$ of the field equation.
+
+\heading{The constant}
+The premises A01, A02 use only $dS$. A Gauss--Bonnet term in the 4D action changes no field equation; in Wald's approach (imported) it adds $4\pi\alpha/G$ to $S$ for a sphere. For charged holes $S=\pi r_+^2+S_0$ at $T=0$ equals $\pi Q^2+S_0$, so no constant makes the zero-temperature entropy vanish for all $Q$. A merger changes the number of horizons: $\Delta S=\Delta A/4-S_0+S_{\rm rad}$. The second law therefore bounds $S_0$, but does not fix it here: with the area theorem, a small negative $S_0$ passes mergers and the formation of large holes. So A03 is a declaration.
+
+\heading{Which premises matter}
+\textit{Entropy.} If the horizon is given zero entropy, A01 and energy balance still hold, $S\neq A/4$, and total entropy falls when hot matter falls in.\\
+\textit{Laboratory $G$.} In Brans--Dicke theory with constant $\phi=\phi_0$ and action $(16\pi G_b)^{-1}\int\phi R+\dots$ the Schwarzschild metric is a solution with the same $T$. Orbits around it see $G_b/\phi_0$ and $S=A\phi_0/4G_b$. Ordinary bodies attract with $G_N=(G_b/\phi_0)(4+2\omega)/(3+2\omega)$ (standard), so
+\[
+ S=\frac{A}{4G_N}\,\frac{4+2\omega}{3+2\omega}.
+\]
+\textit{Unresolved:} whether the energy could be other than $Mc^2$ for the $G$ of the hole's own orbits. The normalization comes from the action; no model was found.\\
+\textit{Field equations:} see F03.
+
+\newpage\banner{F03 / THE FUNCTION}
+\titleline{Area law and field equations}
+\heading{Einstein, with $\Lambda\le0$}
+$f=1-2GM/r-\Lambda r^2/3$, $c=\hbar=k=1$. Here $dM=(1-\Lambda r_h^2)dr_h/2G$ and $T=(1-\Lambda r_h^2)/4\pi r_h$, so $S=A/4G+S_0$. For $\Lambda<0$ the clock is a convention; $M$ and $T$ rescale together. For $\Lambda>0$ there are two temperatures and A01 fails.
+
+\heading{Another function in $D=4$}
+A scalar--tensor limit of Einstein--Gauss--Bonnet gravity [5], with its constant $\lambda=-1/\ell^2$, has with $G=1$
+\[
+ f=1+\frac{r^2}{2\alpha}\Big(1-\sqrt{1+\frac{8\alpha M}{r^3}}\Big),\quad M=\frac{r_h^2+\alpha}{2r_h},\quad
+ \boxed{S=\pi r_h^2+4\pi\alpha\ln r_h+{\rm const}} .
+\]
+It is asymptotically flat, with a simple outer zero for $r_h^2>\alpha>0$. The scalar $\phi=\log(r\cosh\psi/\ell)$, $\psi'=1/r\sqrt f$, is smooth at the horizon. We check the source's reduced equations, $dM=T\,dS$ and the integral. The price: $\phi$ grows like $2\ln r$ and there is no flat vacuum with constant scalar.
+
+\heading{Another function in $D=5$}
+For $L=(R+\alpha\mathcal G)/16\pi G$ the $tt$ equation is $-\frac{3}{2r^3}\frac{d}{dr}[r^2(1-f)+2\alpha(1-f)^2]=0$. With $M=3\pi\mu/8G$ (imported),
+\[
+ T=\frac{r_h}{2\pi(r_h^2+4\alpha)},\qquad S=\frac{A}{4G}\Big(1+\frac{12\alpha}{r_h^2}\Big)+S_0,\quad A=2\pi^2r_h^3 .
+\]
+
+\heading{Any function in two dimensions}
+For $(16\pi G)^{-1}\int\sqrt{-g}\,[XR+V(X)]$ [6]: $f=w(X)-\mu$, $w'=V$, $T=V/4\pi$, $M=\mu/16\pi G$ (imported). Then $S=X_h/4G$ while $M=w(X_h)/16\pi G$: $S(M)$ is any smooth increasing function on a range with $V>0$.
+
+\heading{Einstein is not necessary for the area form}
+For $(R+\alpha R^2)/16\pi G$ Schwarzschild is a solution with $S=A/4G+S_0$; for $\alpha>0$ it is the only static asymptotically flat black hole under the assumptions of [7]. Here the action is not Einstein's but the metric still solves Einstein's equation. Whether every horizon with $S\propto A$ must solve it is \textbf{unresolved}.
+
+\newpage\banner{F04 / REVERSE}
+\titleline{From local horizons to the field equations}
+Units $c=k=1$. With $\chi=-\kappa\lambda k$,
+\[
+ \delta Q=-\kappa\int\lambda\,T_{kk}\,d\lambda\,dA,\qquad
+ \delta S=\eta\int\big[\theta_p+\lambda\big(\tfrac{D-3}{D-2}\theta_p^2-\sigma_p^2-R_{kk}\big)\big]d\lambda\,dA_p .
+\]
+$\delta Q$ starts at second order in the patch length, so $\delta Q=T\delta S$ forces $\theta_p=0$: vanishing expansion is redundant. With $\sigma_p=0$, $T_{kk}=(\hbar\eta/2\pi)R_{kk}$ for all null $k$. A symmetric tensor that vanishes on the whole null cone is proportional to $g_{ab}$. Conservation and Bianchi then give
+\[
+ G_{ab}+\Lambda g_{ab}=8\pi G\,T_{ab},\qquad G=\frac{1}{4\hbar\eta},\quad\Lambda\ \hbox{free}.
+\]
+Conversely this equation implies conservation and, through Raychaudhuri, the Clausius relation on patches with $\theta_p=\sigma_p=0$. So, given A04's temperature and heat, the area law is equivalent to the field equation. It is not derived from something weaker, and $G$ is defined by $\eta$.
+
+\heading{Needed premises}
+\begin{center}\small
+\begin{tabular}{p{0.22\linewidth}p{0.70\linewidth}}
+dropped & model or proof\\ \hline
+zero shear ($D\ge4$) & flat space with uniform dust; patches with $\sigma_p^2=2\pi T_{kk}/\hbar\eta$. UNR and heat are then used formally: a sheared patch has no approximate boost symmetry\\
+constant $\eta$ & the model below\\
+Unruh factor & $T=F(t)T_U$, dust cosmology: $G+\Lambda(t)g=8\pi GT/F$, $\dot\Lambda=-8\pi G\rho\,\tfrac{d}{dt}F^{-1}$\\
+matter heat & the same model read with heat $\delta Q/F$\\
+conservation & $G+\Lambda(x)g=8\pi GT$ with $\nabla T\neq0$\\
+all directions & flat space with constant $T_{yy}$; only $\pm x$ horizons\\
+no production & an arbitrary production term admits every metric
+\end{tabular}
+\end{center}
+
+\heading{A variable entropy density}
+Let $S=\eta_0\int F\,dA$ and replace $\theta_p=0$ by a stationary entropy, $\theta_p=-\dot F/F$. Then, with $\varkappa=2\pi/\hbar\eta_0$ and $\omega=-(D-1)/(D-2)$,
+\[
+ FR_{ab}-\nabla_a\nabla_bF-\frac{\omega}{F}\partial_aF\partial_bF+\Phi g_{ab}=\varkappa T_{ab}.
+\]
+The action $(2\varkappa)^{-1}\!\int\!\sqrt{-g}[FR-\omega(\partial F)^2/F-\mu(F-1)^2]$ plus matter, in $D=4$, gives $F=1-\varkappa T/2\mu$ and keeps matter conserved. A dust universe has $H^2=\mu\delta(4+\delta)(1+\delta)/6(1-\delta/2)^2$, $\delta=F-1=\varkappa\rho/2\mu$, not Einstein's. In vacuum $F=1$ and the model is Einstein's.
+
+\newpage\banner{F05 / STATES AND TESTS}
+\titleline{What is counted, and what was observed}
+\heading{No counting premise}
+F01--F04 fix at most $dS$. The entanglement entropy of a free field is proportional to the area with a cut-off-dependent coefficient [8]. Imported theories count states: string theory for a class of extremal holes [9], loop gravity with a chosen parameter [10]. They are not used. If a hole is a bath with $\Omega=e^S$ and equal weights (not supplied), then ($\hbar=c=k=1$)
+\[
+ \frac{\Omega(M-\varepsilon)}{\Omega(M)}=e^{-8\pi GM\varepsilon+4\pi G\varepsilon^2}.
+\]
+The slope is $1/T$, and the Boltzmann form needs $4\pi G\varepsilon^2\ll1$. Since $dE/dT<0$ and $\int e^{4\pi GE^2-\beta E}dE$ diverges, there is no canonical ensemble of holes in unbounded flat space. The area theorem's direction refers to a future horizon; the reversed spacetime has a past horizon whose area does not rise.
+
+\heading{Experimental constraint (cited, not fitted)}
+GW250114 gives a final area larger than the sum of the initial ones at $4.4\sigma$, with the last strong cycles before merger excluded [11]. Areas are computed with general relativity's Kerr relation. This tests $A_f\ge A_1+A_2$. It involves neither $\hbar$ nor a temperature and does not test $1/4$. The second law would compare $S(A_f)$ with $S(A_1)+S(A_2)$, neglecting the radiation's entropy and taking the same $S(A)$ for spinning holes: every increasing superadditive function then passes, while $S\propto\sqrt A$ would fail at the central values (33.6, 32.2, 62.7 solar masses, final spin 0.68, initial spins set to zero; no error propagation). No observation separates the premises on the factor. A fluid analogue reports thermal emission [12]; it is not a test of gravity or entropy.
+
+\heading{Verification, corrections and open questions}
+Exact symbolic checks only; no simulation and no new measurement. An internal review by a separate worker found four errors in the first version: an observation claim about ``any increasing function'', a misreported source on $R+\alpha R^2$, a redundancy verdict for Einstein's equations whose witnesses solve them, and a headline that omitted stationarity and regularity on both sheets. A second round removed stationarity as a separate premise. All were corrected (R246 run record). Open: what the states are; what fixes $S_0$ and logarithmic terms; which theories keep the area law for all black holes; degenerate and rotating horizons; formation by collapse.
+
+\heading{References}
+\small
+{\sloppy [1] Wald, gr-qc/9307038; Jacobson and Myers, hep-th/9305016; abstracts. [2] Jacobson, gr-qc/9504004. [3] STO \texttt{27f8d86}, as searched in R238. [4] Sanders, arXiv:1310.5537, abstract. [5] L\"u and Pang, arXiv:2003.11552. [6] Grumiller, Kummer, Vassilevich, hep-th/0204253, abstract. [7] L\"u, Perkins, Pope, Stelle, arXiv:1502.01028, read in part. [8] Srednicki, hep-th/9303048, abstract. [9] Strominger and Vafa, hep-th/9601029, abstract. [10] Ashtekar et al., gr-qc/9710007, abstract. [11] LIGO, Virgo, KAGRA, arXiv:2509.08054, read in part. [12] Mu\~noz de Nova et al., arXiv:1809.00913, abstract.\par}
+
+Also used: P112/F04, P117/F02, P119/F03, P127/F01, R246.
+
+Replay: \texttt{python experiments/R246/check.py}.
+\finalpage
+\end{document}

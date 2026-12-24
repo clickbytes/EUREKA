@@ -1,0 +1,159 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P133 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the Dirac equation and $g=2$}
+\textit{A conditional reconstruction with countermodels}
+
+\heading{Abstract}
+We ask which premises force four components, a first-order equation and the magnetic factor $g=2$, without assuming the Dirac equation or gamma matrices. A complex-linear local equation, first order in time with no constraint, the relativistic frequency relation and a conserved positive density without derivatives is first order in space, has Clifford matrices and needs four complex components in three dimensions with mass. The bound of four survives constraints if the equation is rotation covariant. With the same conditions, one spin $\frac12$ and minimal coupling, $g=2$. A Pauli term keeps the symmetries and gives any $g$. A Galilean system also gives $g=2$, but another one gives $g=0$. All results are conditional and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+Dirac (1928) asked for a first-order equation with a positive density. Weyl, Majorana, Duffin and Kemmer, Pauli (the extra moment term), Feynman and Gell-Mann and L\'evy-Leblond gave alternatives. These are recalled from memory; the publisher page of L\'evy-Leblond [1] could not be opened and an encyclopedia page [2] was read. We claim no novelty. The note records which premise is shown to be needed within a stated list. The search for prior work was short. The parent results were visible, so this is a reconstruction and not a blind derivation.
+
+\heading{Definitions}
+$D$: space dimensions. $n$: number of complex components. $p=-i\nabla$, $E=i\partial_t$ in Sections F01--F03. $\kappa\ge0$ in m$^{-1}$ (inverse Compton length), $c$ in m/s, $\omega(k)=c\sqrt{k^2+\kappa^2}$ in s$^{-1}$. Section F04 uses SI units, $m=\hbar\kappa/c$, $E'=i\hbar\partial_t-q\phi$, $\pi=-i\hbar\nabla-qA$, $\mathbf B=\nabla\times A$, $\mathbf E=-\nabla\phi-\partial_tA$. $g$ is defined by the energy $-g\frac{q}{2m}S\cdot B$ with $S=\hbar\sigma/2$. $K$ is the boost constant [3]; $K=0$ is Galilean.
+
+\heading{Assumptions}
+\textbf{A01} (CLN, LOC): the equation is complex linear, with finitely many components, finitely many derivatives and constant coefficients.\\
+\textbf{A02} (frequency): every plane wave has $E^2=\omega(k)^2$, and for every $k$ there is one with $E=+\omega$.\\
+\textbf{A03} (EVF): $i\partial_t\psi=G\psi$ and every initial value is allowed.\\
+\textbf{A04} (NDF): a constant positive matrix $M$ exists with $\int\psi^\dagger M\psi$ conserved for every solution. This includes norm preservation.\\
+\textbf{A05} (ROT): a continuous representation $D(R)$ of $SU(2)$ on the components maps solutions at $k$ to solutions at $Rk$.\\
+\textbf{A06} (SPN): each frequency sign that occurs carries one spin-$\frac12$ doublet at each momentum.\\
+\textbf{A07} (MCP): a field enters only through $E'$ and $\pi$.
+
+A01--A04 are premises on the free equation. STO was not consulted for this note.
+
+\newpage\banner{F01 / FIRST ORDER}
+\titleline{The matrices and the number of components}
+Assume A01--A04 and rename $M^{1/2}\psi\to\psi$. A03 gives $G=h(-i\nabla)$ with $h(k)$ a polynomial matrix. A04 gives $h^\dagger=h$. Each eigenvector of $h(k)$ is a plane wave, so each eigenvalue is $\pm\omega$ and $h^2=\omega^2$. Then
+\[
+ \sum_{ij}|h_{ij}(k)|^2={\rm tr}\,h^2=n\,\omega(k)^2 .
+\]
+Each entry is a polynomial of at most linear growth, so it has degree at most one:
+\[
+ \boxed{i\partial_t\psi=c(-i\alpha\cdot\nabla+\beta\kappa)\psi,\quad\{\alpha_i,\alpha_j\}=2\delta_{ij},\ \kappa\{\alpha_i,\beta\}=0,\ \kappa^2(\beta^2-1)=0.}
+\]
+For $\kappa=0$ the constant term $h_0$ is Hermitian with $h_0^2=0$, so it vanishes. First order in space and Hermiticity are results.
+
+\heading{Least number of components}
+\begin{center}
+\begin{tabular}{lccc}
+ & $D=1$ & $D=2$ & $D=3$\\ \hline
+$\kappa=0$ & 1 & 2 & 2\\
+$\kappa\ne0$ & 2 & 2 & 4
+\end{tabular}
+\end{center}
+Two anticommuting matrices with square one are not numbers. For $D=3$, $\kappa\ne0$: $\beta\alpha_i\beta=-\alpha_i$ gives ${\rm tr}\,\alpha_i=0$, so $n$ is even. For $n=2$ the $\alpha_i$ are a rotated $\pm\sigma_i$, and $\beta=b_0+b\cdot\sigma$ with $\{\sigma_i,\beta\}=0$ for all $i$ vanishes. So $n\ge4$, attained by $\alpha_i=\bigl(\begin{smallmatrix}0&\sigma_i\\\sigma_i&0\end{smallmatrix}\bigr)$, $\beta={\rm diag}(1,-1)$. The four generators give all $4\times4$ matrices (standard), so $n=4N$. With $n$ real functions and the same premises the same algebra gives $n\ge4$ real components.
+
+\heading{Without A04}
+$h=c\bigl(\begin{smallmatrix}k_z&k_x^2+k_y^2+\kappa^2\\1&-k_z\end{smallmatrix}\bigr)$ squares to $\omega^2$ with two components (units of a fixed length are carried by $c$). It keeps the positive norm $\int\psi^\dagger(h^\dagger h+\omega^2)\psi$, which has derivatives. So norm preservation alone does not give Hermiticity or four components.
+
+\newpage\banner{F02 / ALTERNATIVES}
+\titleline{Other equations with the same frequency relation}
+Units $c=1$, $\kappa\ne0$, $\omega^2=p^2+\kappa^2$, $D=3$.
+\begin{center}\small
+\begin{tabular}{lll}
+model & components & premise dropped\\ \hline
+$E\psi=\omega\psi$ & 1 & locality\\
+Klein--Gordon & 1, second order & A03, A04\\
+$E\binom{E\psi}{\psi}=\binom{0\ \omega^2}{1\ 0}\binom{E\psi}{\psi}$ & 2 & A04\\
+Weyl with Majorana mass & 2 (4 real) & complex linearity\\
+Weyl & 2 & mass\\
+light-cone form below & 3 & no constraint; rotations\\
+Feynman--Gell-Mann & 2, second order & A03, A04\\
+Duffin--Kemmer spin 0 & 5 & no constraint
+\end{tabular}
+\end{center}
+\textbf{Majorana mass.} $\partial_t\chi=\sigma\cdot\nabla\chi+\kappa\sigma_2\chi^*$ implies $(\partial_t^2-\nabla^2+\kappa^2)\chi=0$ and $\partial_t(\chi^\dagger\chi)=\nabla\cdot(\chi^\dagger\sigma\chi)$. It is real linear only and has no phase symmetry.
+
+\textbf{Three components.}
+\[
+ (E+p_z)u_0+\kappa u_1=0,\quad p_+u_0+\kappa u_2=0,\quad-\kappa u_0-(E-p_z)u_1+p_-u_2=0,
+\]
+with $p_\pm=p_x\pm ip_y$. The determinant is $\kappa(E^2-\omega^2)$, and $u(\omega)^\dagger u(-\omega)=0$. So $\int u^\dagger u$ is conserved; $u^\dagger u$ obeys a local continuity equation. It is Klein--Gordon in light-front variables. After the constraint is solved the norm has derivatives.
+
+\heading{With rotation covariance nothing is below four}
+\textbf{Claim.} Assume A01, A02, A04, A05, $D=3$, $\kappa\ne0$, any order in time and any number of equations $P(E,k)u=0$. Then $n\ge4$.\\
+\textbf{Proof.} A04 applied to packets forces $u_+(k)^\dagger Mu_-(k)=0$ for almost every $k$. Let $n\le3$, $k=(0,0,s)$, $s>0$, $V(E,s)=\ker P$.
+(1) A non-scalar representation ($\frac12$, $\frac12+0$ or $1$): rotations about $z$ preserve $V$ and each helicity occurs once, so one helicity vector $e$ lies in $V(\omega,s)$ on a set of $s$ of positive length. Each entry of $P(E,s)e$ vanishes at $E=\omega$, hence at $E=-\omega$ (F03). So $u_+=u_-=De$ on those $k$ and their rotations, and $e^\dagger Me=0$.
+(2) All scalars: $V(E,s)=V(E,-s)$. Over the rational functions on the irreducible curve $E^2=s^2+\kappa^2$, the reduced echelon basis of $\ker P$ is unique and fixed by $s\to-s$. So it depends on $E$ only, and there is a polynomial $u(E)\ne0$ solving at $E=\pm\omega$. Then $p(x)=\bar u(x)^TMu(-x)$ vanishes for large real $x$, hence identically ($\bar u$ has conjugate coefficients). At $x=iy$, $p=u(-iy)^\dagger Mu(-iy)$, so $u\equiv0$. $\square$
+\[
+ \boxed{\text{A01, A02, A04, mass, }D=3\ \text{and (A03 or A05)}\Rightarrow n\ge4.}
+\]
+Without both A03 and A05 the three-component model exists. Two-component Klein--Gordon is rotation invariant, so A04 is needed here too.
+
+\newpage\banner{F03 / DENSITY AND SIGN}
+\titleline{What gives a positive density, and the sign of the frequency}
+With A03 and A04 the density $\rho=\psi^\dagger\psi$ obeys $\partial_t\rho+\nabla\cdot(c\psi^\dagger\alpha\psi)=0$. Its positivity is assumed in A04. It does not follow from A01--A03: Klein--Gordon has the charge density $i(\psi^*\partial_t\psi-{\rm c.c.})$, which takes negative values even with positive frequencies only [4].
+
+\heading{No local equation with one sign and this frequency relation}
+Assume A01 and A02, any order, constraints allowed. A plane wave exists where all maximal minors $m(E,k)$ of $P$ vanish. Divide by $E^2-\omega^2$: $m=a(E^2-\omega^2)+b_1(k)E+b_0(k)$. On the branch $E=+\omega$, $b_1\omega+b_0=0$. For $\kappa\ne0$, $\omega$ is not rational in $k$, so $b_1=b_0=0$. Hence
+\[
+ \boxed{\text{a solution with }E=+\omega(k)\ \text{for all }k\ \Rightarrow\ \text{one with }E=-\omega(k).}
+\]
+The same holds for $E=c|k|$ in $D\ge2$, and in $D=1$ with $E=c|k|$. With A03 also, ${\rm tr}\,h/\omega$ counts positive minus negative solutions; it is a continuous integer and ${\rm tr}\,h$ is a polynomial, so it vanishes. Half the solutions have each sign.
+
+\heading{Comparison with the positive-frequency form}
+P123/F03 kept the positive sign and found $c\sqrt{-\nabla^2+\kappa^2}$, which is not a differential operator [4]. Here locality is kept and the sign is given up. Projecting onto one sign uses $(1+h/\omega)/2$, which is nonlocal. What the negative solutions mean needs a theory of many particles; for free fields P130 treats the link with statistics [5]. That link is not reproved here.
+
+\newpage\banner{F04 / MAGNETIC MOMENT}
+\titleline{Minimal coupling and its alternatives}
+Assume A01--A04, mass, $D=3$, A06 and A07. A03 with A06 gives $n=4$. Then $E'\psi=(c\alpha\cdot\pi+\beta mc^2)\psi$, with no ordering choice. From $(\alpha\cdot\pi)^2=\pi^2-q\hbar\,\Sigma\cdot B$, on the upper positive branch for weak slowly varying fields,
+\[
+ \boxed{H-mc^2\simeq\frac{\pi^2}{2m}-\frac{q\hbar}{2m}\sigma\cdot B,\qquad g=2.}
+\]
+Exactly, $(E'^2-c^2\pi^2-m^2c^4+q\hbar c^2\sigma\cdot B-iq\hbar c\,\sigma\cdot\mathbf E)\psi_R=0$.
+
+\heading{A07 removed}
+\[
+ H=c\alpha\cdot\pi+\beta mc^2+q\phi-a\frac{q\hbar}{2m}\beta\Sigma\cdot B+a\frac{q\hbar}{2mc}i\beta\alpha\cdot\mathbf E,\qquad g=2(1+a).
+\]
+It is Hermitian, local, first order, gauge and Lorentz covariant, even under $P$, $T$, $C$, and keeps $\psi^\dagger\psi$ conserved. $a$ is a pure number. Quantum field theory would exclude it by renormalizability (standard), which is not a premise here.
+
+\heading{Other premises removed}
+Each model keeps A07. The first three also keep A06, with rotations acting on the label by $\sigma/2$.
+\textit{A04:} $E\binom{\Psi_1}{\Psi_2}=\binom{0\ \ c^2p^2+m^2c^4}{1\ \ \ \ 0}\binom{\Psi_1}{\Psi_2}$, $\Psi_i\in\mathbb C^2$, gives $g=0$. Writing $p^2$ as $(\sigma\cdot p)^2$ would give 2; mixing them gives any $g$.
+\textit{A03:} two copies of Duffin--Kemmer spin 0, with constraints and a positive energy norm, give $g=0$.
+\textit{Locality:} $\sqrt{c^2\pi^2+m^2c^4}$ on $\mathbb C^2$ gives $g=0$.
+\textit{A06:} if rotations also act on a copy label of spin 1, the states of total spin $\frac12$ have $g=-2/3$.
+These norms are conserved for free waves and static $B$, not for general fields.
+
+\heading{Galilean equations, $K=0$}
+L\'evy-Leblond: $E\varphi+\sigma\cdot p\,\chi=0$, $\sigma\cdot p\,\varphi+2m\chi=0$, with $E$ without rest energy. Under a boost $\chi\to\chi+\sigma\cdot v\,\varphi/2$. Minimal coupling gives $E'\varphi=(\sigma\cdot\pi)^2\varphi/2m$, so $g=2$. A second system, $E\varphi+p_i\chi_i=0$, $p_i\varphi+2m\chi_i=0$ with $\chi_i\in\mathbb C^2$, is also first order, rotation and Galilei covariant with $\int|\varphi|^2$ positive and conserved; it gives $E'\varphi=\pi^2\varphi/2m$, so $g=0$. It has eight components against four.
+
+So relativity is not necessary for $g=2$ to occur. No single premise list here forces $g=2$ at both $K$: A03 fails for L\'evy-Leblond, which has a constraint. What selects $\sigma\cdot p$ at $K=0$ is unresolved.
+
+\newpage\banner{F05 / PREMISES AND EXPERIMENT}
+\titleline{Which premises matter, and one measurement}
+\begin{center}\small
+\begin{tabular}{lll}
+premise & four components & $g=2$ at $K>0$\\ \hline
+complex linearity & needed & unresolved\\
+no constraint (A03) & needed without A05; redundant with it & needed\\
+rotations (A05) & needed without A03; redundant with it & not listed\\
+derivative-free norm (A04) & needed & needed\\
+locality & needed & needed\\
+mass & needed & defines $g$ here\\
+$D=3$ & needed & not treated\\
+one spin $\frac12$ (A06) & not listed & needed\\
+minimal coupling (A07) & not listed & needed
+\end{tabular}
+\end{center}
+``Needed'' means that a model drops that premise, keeps the others and breaks the result. Norm preservation alone is contained in A04. The finite invariant speed is unresolved as a removal.
+
+\heading{Experimental constraint (cited, not fitted)}
+A one-electron trap gives $g/2=1.001\,159\,652\,180\,59(13)$ [6]. So $g=2$ is not exact. The one-loop value $\alpha/2\pi=1.1614\times10^{-3}$ accounts for most of the difference; loops lie outside the premises. The source states agreement with the Standard Model to 1 part in $10^{12}$. The two best measurements of $\alpha$ disagree by $5.5\sigma$, and prediction and measurement agree to about $\delta(g/2)=0.7\times10^{-12}$. An extra Pauli moment is limited to about that size. The measurement does not test A01--A04.
+
+\heading{Checks, failed attempts and open questions}
+Exact symbolic checks only; no simulation and no new measurement. The checks do not prove the general claims of F01--F03 or check the sources. An internal review by a separate worker found: the first version said that a first-order equation with minimal coupling gives $g=2$ at any $K$, which is false; it listed rotations as redundant and A03 as needed without saying that each assumed the absence of the other; and it lacked A06. These were corrected. A second round of the same review confirmed the rotation theorem and found no error; its remarks were applied. A first expectation that a positive density and first order force four components failed on the three-component model. Open: a premise excluding the Pauli term; the choice $\sigma\cdot p$ at $K=0$; whether real linearity must be assumed.
+
+\heading{References}
+\small
+{\sloppy [1] J.-M. L\'evy-Leblond, Commun. Math. Phys. 6, 286 (1967); not opened. [2] en.wikipedia.org/wiki/L\'evy-Leblond\_equation. [3] EUREKA P110/F01. [4] EUREKA P123/F03, R234. [5] EUREKA P130/F03, R241. [6] X. Fan et al., arXiv:2209.13084v2.\par}
+
+Replay: \texttt{python experiments/R244/check.py}.
+\finalpage
+\end{document}

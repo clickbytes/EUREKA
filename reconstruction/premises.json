@@ -758,6 +758,121 @@
    "text": "Results lie between -1 and 1",
    "origin": "imported",
    "class": "definition"
+  },
+  "EJO": {
+   "text": "The energy of a wave mode is its action times its frequency",
+   "origin": "imported",
+   "class": "law"
+  },
+  "CWT": {
+   "text": "Every wave mode has Boltzmann weight at one temperature",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "OSP": {
+   "text": "Each step of action counts as one state",
+   "origin": "new",
+   "class": "law"
+  },
+  "NOO": {
+   "text": "The lowest action of a mode is zero",
+   "origin": "new",
+   "class": "law"
+  },
+  "LCA": {
+   "text": "The cavity is large and empty",
+   "origin": "new",
+   "class": "domain"
+  },
+  "CLN": {
+   "text": "The wave equation is linear over complex numbers",
+   "origin": "new",
+   "class": "law"
+  },
+  "REW": {
+   "text": "Every free wave has the relativistic relation between frequency and wavelength",
+   "origin": "imported",
+   "class": "law"
+  },
+  "EVF": {
+   "text": "Every starting value is allowed in an equation of first order in time",
+   "origin": "new",
+   "class": "law"
+  },
+  "NDF": {
+   "text": "The conserved positive density uses field values and no derivatives",
+   "origin": "new",
+   "class": "law"
+  },
+  "MSS": {
+   "text": "The particle has mass",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SPN": {
+   "text": "The components carry one spin 1/2 and no other label",
+   "origin": "new",
+   "class": "domain"
+  },
+  "MCP": {
+   "text": "Charge couples to fields in the simplest (minimal) way",
+   "origin": "imported",
+   "class": "law"
+  },
+  "RBH": {
+   "text": "The quantum state is regular on the whole horizon, past and future",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "THB": {
+   "text": "The field is in stationary thermal balance",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "QFD": {
+   "text": "Matter near the horizon is a quantum field",
+   "origin": "new",
+   "class": "law"
+  },
+  "EIV": {
+   "text": "Einstein’s equation holds in empty space",
+   "origin": "imported",
+   "class": "law"
+  },
+  "MGE": {
+   "text": "The energy of the black hole is Mc², with M read from orbits",
+   "origin": "imported",
+   "class": "law"
+  },
+  "GSM": {
+   "text": "Black holes and ordinary bodies have the same Newton constant",
+   "origin": "imported",
+   "class": "law"
+  },
+  "HEN": {
+   "text": "Heat over temperature counts as entropy of the horizon",
+   "origin": "new",
+   "class": "law"
+  },
+  "SZR": {
+   "text": "Without a horizon this entropy is zero",
+   "origin": "new",
+   "class": "definition"
+  },
+  "IEO": {
+   "text": "No comoving observer sees a preferred direction",
+   "origin": "new",
+   "class": "symmetry"
+  },
+  "EBL": {
+   "text": "The energy in an expanding volume changes only by pressure work",
+   "origin": "imported",
+   "class": "law"
+  },
+  "AMS": {
+   "text": "Pressure adds to the source of gravity as density plus three pressures",
+   "origin": "imported",
+   "class": "law"
   }
  },
  "laws": {
@@ -1842,6 +1957,182 @@
     "NOS": [
      "REDUNDANT",
      "experiments/R240/F01.md"
+    ]
+   }
+  },
+  "FR20": {
+   "title": "Heat radiation (Planck route)",
+   "answer": "Equal steps of action, one state per step and Boltzmann weight give Planck’s spectrum. A finite radiation energy alone does not force the steps.",
+   "status": "reviewed",
+   "page": "reconstruction/FR20.md",
+   "run": "experiments/R243/RUN-001.md",
+   "review": "experiments/R243/review.md",
+   "verdicts": {
+    "EJO": [
+     "NEEDED",
+     "experiments/R243/F03.md"
+    ],
+    "CWT": [
+     "NEEDED",
+     "experiments/R243/F05.md"
+    ],
+    "QNT": [
+     "NEEDED",
+     "experiments/R243/F05.md"
+    ],
+    "SPC": [
+     "NEEDED",
+     "experiments/R243/F05.md"
+    ],
+    "OSP": [
+     "NEEDED",
+     "experiments/R243/F03.md"
+    ],
+    "NOO": [
+     "NEEDED",
+     "experiments/R243/F03.md"
+    ],
+    "SCL": [
+     "NEEDED",
+     "experiments/R243/F05.md"
+    ],
+    "DIM": [
+     "NEEDED",
+     "experiments/R243/F05.md"
+    ],
+    "LCA": [
+     "NEEDED",
+     "experiments/R243/F05.md"
+    ]
+   }
+  },
+  "FR22": {
+   "title": "Dirac equation and g=2 (no-constraint route)",
+   "answer": "A relativistic wave equation that is linear, local, free of constraints and keeps a positive density of the field values needs four components. Simple coupling then gives g=2.",
+   "status": "reviewed",
+   "page": "reconstruction/FR22.md",
+   "run": "experiments/R244/RUN-001.md",
+   "review": "experiments/R244/review.md",
+   "verdicts": {
+    "CLN": [
+     "NEEDED",
+     "experiments/R244/F02.md"
+    ],
+    "REW": [
+     "NEEDED",
+     "experiments/R244/F02.md"
+    ],
+    "EVF": [
+     "NEEDED",
+     "experiments/R244/F02.md"
+    ],
+    "NDF": [
+     "NEEDED",
+     "experiments/R244/F02.md"
+    ],
+    "LOC": [
+     "NEEDED",
+     "experiments/R244/F02.md"
+    ],
+    "MSS": [
+     "NEEDED",
+     "experiments/R244/F02.md"
+    ],
+    "DIM": [
+     "NEEDED",
+     "experiments/R244/F01.md"
+    ],
+    "SPN": [
+     "NEEDED",
+     "experiments/R244/F04.md"
+    ],
+    "MCP": [
+     "NEEDED",
+     "experiments/R244/F04.md"
+    ]
+   }
+  },
+  "FR26": {
+   "title": "Horizon entropy (temperature route)",
+   "answer": "Regularity at the horizon fixes the temperature. With Einstein’s equation the entropy is a quarter of the area in Planck units, up to a constant. No premise here counts the states.",
+   "status": "reviewed",
+   "page": "reconstruction/FR26.md",
+   "run": "experiments/R246/RUN-001.md",
+   "review": "experiments/R246/review.md",
+   "verdicts": {
+    "RBH": [
+     "NEEDED",
+     "experiments/R246/F01.md"
+    ],
+    "THB": [
+     "NEEDED",
+     "experiments/R246/F01.md"
+    ],
+    "MET": [
+     "NEEDED",
+     "experiments/R246/F01.md"
+    ],
+    "QFD": [
+     "NEEDED",
+     "experiments/R246/F01.md"
+    ],
+    "EIV": [
+     "NEEDED",
+     "experiments/R246/F03.md"
+    ],
+    "MGE": [
+     "UNRESOLVED",
+     "experiments/R246/F02.md"
+    ],
+    "GSM": [
+     "NEEDED",
+     "experiments/R246/F02.md"
+    ],
+    "HEN": [
+     "NEEDED",
+     "experiments/R246/F02.md"
+    ],
+    "SZR": [
+     "NEEDED",
+     "experiments/R246/F02.md"
+    ]
+   }
+  },
+  "FR27": {
+   "title": "Cosmic expansion (Newtonian route with pressure)",
+   "answer": "Symmetry fixes the form of the expansion and leaves its law free. Newton’s gravity gives the law without pressure, and the role of pressure comes from Einstein’s theory.",
+   "status": "reviewed",
+   "page": "reconstruction/FR27.md",
+   "run": "experiments/R245/RUN-001.md",
+   "review": "experiments/R245/review.md",
+   "verdicts": {
+    "IEO": [
+     "NEEDED",
+     "experiments/R245/F01.md"
+    ],
+    "FLX": [
+     "NEEDED",
+     "experiments/R245/F02.md"
+    ],
+    "NOF": [
+     "NEEDED",
+     "experiments/R245/F02.md"
+    ],
+    "EBL": [
+     "NEEDED",
+     "experiments/R245/F03.md"
+    ],
+    "AMS": [
+     "NEEDED",
+     "experiments/R245/F03.md"
+    ],
+    "ZLA": [
+     "NEEDED",
+     "experiments/R245/F03.md"
+    ],
+    "HOM": [
+     "REDUNDANT",
+     "experiments/R245/F01.md"
     ]
    }
   }

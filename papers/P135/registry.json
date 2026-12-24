@@ -1,0 +1,58 @@
+{
+  "paper": "P135",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Static metric with a simple zero of f; clock normalized where f→1; a quantum field on the one metric shared by all fields; a stationary thermal state regular on the past and future horizon, assumed to exist.",
+    "A02": "The metric solves the named gravity theory; E=Mc² with the G of orbits around the hole, equal to the laboratory G; dS=dE/T is the horizon's entropy, counted with that of matter outside.",
+    "A03": "S=0 without a horizon.",
+    "A04": "Lorentzian metric with Levi-Civita connection, D≥3; at every point and null direction a shear-free horizon patch with the Unruh temperature, matter heat, entropy ηA with constant η and δQ=TδS without further production; matter stress is conserved."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Temperature of a static horizon",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "P112/F04"],
+      "expression": "T=ħ c f'(r_h)/(4πk)",
+      "domain": "static, non-extremal, linear test field; that thermality follows from the other premises is unresolved",
+      "check": "R246"
+    },
+    {
+      "id": "F02",
+      "model": "Entropy from the first law",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A03", "F01"],
+      "expression": "S=c³A/(4Għ)+S0 in units of k",
+      "domain": "vacuum Schwarzschild; S0=0 only with A03",
+      "check": "R246"
+    },
+    {
+      "id": "F03",
+      "model": "Function of the area in other theories",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01", "P117/F02"],
+      "expression": "4D: S=πr²+4πα ln r+const; 5D: S=(A/4G)(1+12α/r²)+S0; 2D: S=X_h/4G+S0",
+      "domain": "ħ=c=k=1; static vacuum horizons; 4D case G=1 and r_h²>α>0; masses and reduced 4D equations imported",
+      "check": "R246"
+    },
+    {
+      "id": "F04",
+      "model": "Field equations from local horizons",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F01", "P117/F02"],
+      "expression": "A04 holds with constant η iff G+Λg=8πG T with G=1/(4ħη) and Λ constant",
+      "domain": "D≥3, leading order in a small patch; A04's temperature and heat are assumed",
+      "check": "R246"
+    },
+    {
+      "id": "F05",
+      "model": "Horizon as a bath",
+      "status": "CONDITIONAL",
+      "parents": ["F02", "P127/F01", "P119/F03"],
+      "expression": "Ω(M−ε)/Ω(M)=exp(−8πGMε+4πGε²) if Ω=e^S",
+      "domain": "Ω and equal weight are assumed; which states are counted is unresolved",
+      "check": "R246"
+    }
+  ]
+}

@@ -1322,3 +1322,16 @@ for n in 239 240 241 242; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: finish R243–R248.
+
+## 2026-12-24 · Session 30 · R243–R246
+
+[Summary](FINDINGS/session-30.md). Plans 67e21a5 and 684615b. Evidence E-198–201, papers P132–P135. Plans R247–R253 are frozen.
+
+Unresolved: a principle that forces equal steps of action (FR20), what selects the Galilean equation with g=2 (FR22), the source law of gravity under the wider reading (FR27, FR09), the constant and the states of horizon entropy (FR26).
+
+~~~sh
+for n in 243 244 245 246; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: finish R247–R250, then R251–R253.

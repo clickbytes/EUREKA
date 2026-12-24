@@ -1,0 +1,199 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P132 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the spectrum of heat radiation?}
+\textit{A conditional reconstruction: universality, Wien's form, the $T^4$ law and Planck's formula}
+
+\heading{Abstract}
+A hot empty box holds radiation. We ask which premises fix its spectrum, and which of them carries the quantum step. Planck's formula, photons and the $T^4$ law are not inputs. Thermodynamic premises make the spectrum universal. With a slow expansion that keeps the action of each mode they give Wien's form. The $T^{D+1}$ law needs the second law, the radiation pressure and a finite total that depends on $T$ alone. Equal steps of action, of one size for all frequencies, one state per step and the canonical weight give Planck's form. A finite radiation energy does not force equal steps: an elementary counterexample is given. All results are conditional and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+Kirchhoff argued universality. Boltzmann derived Stefan's law from radiation pressure. Wien used adiabatic compression. Planck introduced energy steps in 1900, Einstein studied the fluctuations in 1909, and Ehrenfest and Poincar\'e argued that some discontinuity is unavoidable. These remarks are from memory, except Poincar\'e's argument, read in a modern account [1]. We claim no novelty. The note separates premises and records, within this list, which were shown to be needed. The search for prior work was short.
+
+\heading{Definitions}
+$D$ is the number of space dimensions, $T$ the temperature, $\theta=k_BT$, $\omega$ the angular frequency (s$^{-1}$). A \textit{mode} is one wave in the box; its \textit{action} $J$ (J s) is, for a linear mode, energy divided by frequency. $\bar J$ is its mean. A \textit{channel} is (cavity, port position, direction, polarisation, frequency). $u\,d\omega$ is energy per volume, $u_{\rm tot}=\int u\,d\omega$, $S_{D-1}=2\pi^{D/2}/\Gamma(D/2)$, $g$ the number of polarisations, $x=\omega/\theta$.
+
+\heading{Assumptions}
+\textbf{A01} (universality): large empty cavities; walls that exchange every frequency; fixed, linear, lossless narrow-band two-ports (filters, mirrors) joining any two channels; no process whose sole effect moves heat from colder to hotter; $\bar J$ continuous in $T$.\\
+\textbf{A02} (scaling): a slow change of frequency keeps $J$; second law $\sum Q_i/T_i\le0$ [2]; one filtered port brings all modes of its band to the bath's $\bar J$. For $u=\omega^Df$: $\omega=c|\mathbf k|$.\\
+\textbf{A03} (total): $u_{\rm tot}$ a function of $T$ alone; isotropy and $\mathbf P=J\mathbf k$, so pressure $u_{\rm tot}/D$; $u_{\rm tot}$ finite and differentiable; second law.\\
+\textbf{A04} (statistics): independent linear modes with $E=J\omega$ [3]; weight $e^{-E/\theta}$ [4]; one state measure $\mu$ on $J$ for all frequencies.\\
+\textbf{A05} (quantum, not derived): $J=n\lambda$, $n=0,1,2,\dots$, one $\lambda>0$ for all frequencies, one state per value.
+
+The STO module supplies no premise used here; it was not searched again.
+
+\newpage\banner{F01 / UNIVERSALITY}
+\titleline{Why the spectrum depends on $\omega$ and $T$ only}
+For $\omega=c|\mathbf k|$, a channel of cross section $dA$, angle $\vartheta$, solid angle $d\Omega$ and band $d\omega$ carries the power
+\[
+ dP=\omega\,\bar J\,\frac{\omega^{D-1}}{(2\pi c)^D}\,c\cos\vartheta\,dA\,d\Omega\,d\omega .
+\]
+Hold two cavities at $T_A$, $T_B$ by large baths and join channel $\chi$ of A to $\chi'$ of B through a device with transmissions $t_{12},t_{21}$. The net power is proportional to $\int\omega^D[t_{12}\bar J_A(\chi,\omega,T_A)-t_{21}\bar J_B(\chi',\omega,T_B)]d\omega$. For $T_A<T_B$ it is not positive, for every narrow band. Let $T_A\to T_B$ from below and then exchange the roles:
+\[
+ t_{12}\,\bar J_A(\chi,\omega,T)=t_{21}\,\bar J_B(\chi',\omega,T).
+\]
+\textbf{Across materials.} Take $\chi'=\chi$. The device is fixed, so it also joins two copies of material A: $t_{12}\bar J_A=t_{21}\bar J_A$. Hence $t_{12}=t_{21}$ if $\bar J_A>0$ (else use B), and $\bar J_A=\bar J_B$. No equal-transmission premise is used.\\
+\textbf{Across channels.} A linear lossless two-port has a unitary scattering matrix, so $|S_{11}|^2+|S_{21}|^2=1=|S_{11}|^2+|S_{12}|^2$: $t_{12}=t_{21}$ is a result, not a premise. Hence
+\[
+ \boxed{\bar J_A(\chi,\omega,T)=\bar J(\omega,T),\qquad u(\omega,T)=g\frac{S_{D-1}}{(2\pi c)^D}\,\omega^D\bar J(\omega,T).}
+\]
+So the radiation is homogeneous, isotropic and unpolarised, and $\bar J$ does not decrease with $T$. For $D=3$, $g=2$: $u=\omega^3\bar J/(\pi^2c^3)$.
+
+\heading{Removal tests}
+\begin{center}\small
+\begin{tabular}{p{0.24\linewidth}p{0.68\linewidth}}
+dropped & model keeping the others\\ \hline
+no uphill heat & material B has $\bar J_B=2\bar J_A$\\
+continuity & $\bar J_A=T$ for $T\le1$, $T+1$ above; $\bar J_B$ the same except $\bar J_B(1)=2$\\
+all frequencies & mirror box with a speck absorbing one band\\
+large cavity & a small cube has no mode below $\pi c/L$\\
+empty cavity & medium of index $n$: $u_n=n^3u_1$, flux still balances\\
+linear devices (isotropy) & intensity devices with factors $\tau/\gamma_\chi$ forward, $\tau/\gamma_{\chi'}$ back; $\bar J=\gamma_\chi B$
+\end{tabular}
+\end{center}
+Without continuity, universality still holds at all but countably many $T$. The large-and-empty premises are needed for $u$; $\bar J$ can stay universal.
+
+\newpage\banner{F02 / SCALING}
+\titleline{Wien's form from the second law}
+A mirror-walled cavity C holds $N$ modes of a narrow band. (1) Equilibrate with bath $T$ at frequency $a\omega$. (2) Expand slowly by $a$; the band moves to $\omega$ and keeps $J$. (3) Through a filter, equilibrate with bath $T'$; put $\delta J=\bar J(a\omega,T)-\bar J(\omega,T')$; that bath receives $N\omega\,\delta J$. (4) Compress back. (5) Equilibrate with bath $T$; C takes $Na\omega\,\delta J$ and is in its first state. The second law gives
+\[
+ \delta J\Big(\frac{a}{T}-\frac1{T'}\Big)\le0 .
+\]
+So $\bar J(a\omega,T)\le\bar J(\omega,T')$ for $T'>T/a$ and $\ge$ for $T'<T/a$. By continuity
+\[
+ \boxed{\bar J(a\omega,T)=\bar J(\omega,T/a)\ \Longrightarrow\ \bar J=\bar J(\omega/T),\qquad u=\omega^Df(\omega/T).}
+\]
+It need not be assumed that the expanded radiation is thermal. A maximum of $\omega^Df$ moves as $\omega_{\max}\propto T$. With another dispersion, the same cycle joins any two reachable frequencies and still gives $\bar J(\omega/T)$; the form $\omega^Df$ is then lost through the mode density.
+
+\heading{The total}
+With $U=u_{\rm tot}V$ and pressure $u_{\rm tot}/D$, exactness of $dS=(dU+p\,dV)/T$ gives $u_{\rm tot}'=(D+1)u_{\rm tot}/T$:
+\[
+ \boxed{u_{\rm tot}=\sigma_uT^{D+1},\qquad s=\tfrac{D+1}{D}\,u_{\rm tot}/T,\qquad VT^D={\rm const\ on\ adiabats}.}
+\]
+This uses neither Wien's form nor a quantum premise. $\sigma_u$ is not fixed.
+
+\heading{What does not help}
+\textit{Boosts.} $J$ is a scalar, so $\bar J(\omega,T)$, read in the cavity frame, has a covariant boosted form for any function. Neither derivation uses a boost.\\
+\textit{Literal scale freedom.} With only $\theta,\omega,c$ the one combination with the units of $u$ is $\theta\omega^{D-1}/c^D$, whose integral diverges. Any other shape needs a further constant; in $f$ it has the units of action.
+
+\heading{Removal tests}
+\begin{center}\small
+\begin{tabular}{p{0.24\linewidth}p{0.68\linewidth}}
+dropped & model\\ \hline
+adiabatic invariance & steps $\lambda\propto\omega^s$: $\bar J=\lambda(\omega)/(e^{\lambda\omega/\theta}-1)$\\
+second law (Wien) & $\bar J=c_0T/\omega^2$: with $a=1/4$, $T'=8T$ heat is pumped uphill with coefficient $1/3$, above Carnot's $1/7$\\
+$\omega=c|\mathbf k|$ (for $\omega^Df$) & massive waves\\
+pressure $u/D$ & $\lambda\propto\omega^s$: $u_{\rm tot}\propto T^{(D+1+s)/(1+s)}$\\
+second law (total) & $u_{\rm tot}=T^7$ has no entropy
+\end{tabular}
+\end{center}
+A volume-dependent $u_{\rm tot}$ with free energy $V^{-1/D}G(TV^{1/D})$ keeps pressure $u/D$ and breaks the total law. Whether narrow-band filters, and full exchange through one port, are needed is unresolved; so is the need for filters in universality.
+
+\newpage\banner{F03 / PLANCK}
+\titleline{The function $f$}
+Under A04, $\bar J$ follows from one function,
+\[
+ Z(x)=\int e^{-xJ}d\mu(J),\qquad\bar J=-\frac{d\ln Z}{dx},\qquad x=\omega/\theta .
+\]
+A universal $\mu$ already gives Wien's form. The measure is the whole shape of $f$. With A05, $Z=(1-e^{-\lambda x})^{-1}$ and
+\[
+ \boxed{u=\frac{g\,S_{D-1}}{(2\pi c)^D}\,\frac{\lambda\,\omega^D}{e^{\lambda\omega/k_BT}-1},\qquad D=3:\ \frac{\lambda\omega^3}{\pi^2c^3(e^{\lambda\omega/k_BT}-1)}.}
+\]
+The total is $g\,S_{D-1}\Gamma(D+1)\zeta(D+1)\,\theta^{D+1}/(2\pi c\lambda)^D$, which for $D=3$ is $\pi^2\theta^4/(15c^3\lambda^3)$. No premise here fixes $\lambda$.
+
+\heading{Continuous action}
+Liouville counting gives $d\mu=dJ$, $\bar J=\theta/\omega$ and $u\propto\theta\,\omega^{D-1}$ (Rayleigh--Jeans). Each mode is fine; the total is infinite at every $T>0$.
+
+\heading{Changed steps}
+\begin{center}\small
+\begin{tabular}{lll}
+states & $\bar J$ & what happens\\ \hline
+$J=\lambda(n+a)$ & $a\lambda+{}$Planck & thermal part unchanged; total infinite\\
+$n\in\{0,1\}$ & $\lambda/(e^{\lambda x}+1)$ & no Rayleigh--Jeans limit\\
+weights $(a/\lambda)^n/n!$ & $ae^{-\lambda x}$ & Wien's exponential law\\
+$1,2,2,\dots$ states & $2\lambda y/(1-y^2)$, $y=e^{-\lambda x}$ & right limits, not Planck\\
+$J=\lambda n^2$ & $\to1/(2x)$ & half of equipartition
+\end{tabular}
+\end{center}
+Equal steps and canonical weight do not suffice: ``one state per value'' is a separate premise.
+
+\heading{One step for all frequencies}
+Let the allowed values of $J$ be $\Sigma(\omega)$. If a slow change keeps $J$ for every allowed state, $\Sigma(\omega_1)\subset\Sigma(\omega_2)$ and conversely. So $\Sigma$ is independent of $\omega$.
+
+\newpage\banner{F04 / FLUCTUATIONS}
+\titleline{The fluctuation law restates the steps}
+For every $\mu$, with $m=\bar J$,
+\[
+ V={\rm Var}\,J=-\frac{dm}{dx},\qquad(\Delta E)^2=k_BT^2\,\partial\bar E/\partial T .
+\]
+So a formula $V(m)$ is a differential equation for $f$. For $V=m^2+\lambda m$, $\lambda>0$, with $m\to\infty$ as $x\to0$,
+\[
+ x=\int_m^\infty\frac{dm'}{m'^2+\lambda m'}\quad\Longrightarrow\quad\boxed{m=\frac{\lambda}{e^{\lambda x}-1}.}
+\]
+Then $Z\propto\sum e^{-n\lambda x}$, and a Laplace transform fixes its measure: $\mu$ is counting on $\lambda\{0,1,2,\dots\}$. So, with the boundary condition, the law is equivalent to equal steps with one state each. It determines $f$ without assuming steps, and does not explain them.
+
+\heading{The two terms}
+$V=m^2$ alone (a classical random wave) gives Rayleigh--Jeans. $V=\lambda m$ alone (independent particles) gives $ae^{-\lambda x}$, $a$ free. Independent wave and particle subsystems would give $m_1^2+\lambda m_2$, not $(m_1+m_2)^2+\lambda(m_1+m_2)$.
+
+\heading{Removal tests}
+\textit{Canonical weight:} at each $x$ let $J/\lambda$ be geometric with mean $h(x)/\lambda$; then $V=h^2+\lambda h$ and $h$ is arbitrary.\\
+\textit{Boundary condition:} $\lambda/(e^{\lambda x-C}-1)$ solves the equation.\\
+\textit{The whole function $V$:} take one state at $J=0$ and $dJ$ above $\lambda$. Then $Z=1+e^{-\lambda x}/x$. It has $V/m^2\to1$ at large $m$ and $V/m\to\lambda$ at small $m$, both of Einstein's limits, and is not Planck.
+
+\newpage\banner{F05 / FINITE ENERGY}
+\titleline{What finite energy forces, and what it does not}
+Let the lowest action be 0, $Z(x)<\infty$ for $x>0$, $D\ge1$. Then
+\[
+ \boxed{\int_1^\infty x^D\bar J\,dx<\infty\iff\mu(\{0\})>0\ \text{and}\ \int_{(0,1]}J^{-D}d\mu<\infty.}
+\]
+\textit{Proof.} $\bar J=-(\ln Z)'\ge0$. Finiteness makes $\ln Z(x)=\ln Z(1)-\int_1^x\bar J$ bounded below, and $Z(x)\to\mu_0=\mu(\{0\})$, so $\mu_0>0$. With $L=\ln(Z/\mu_0)=\int_x^\infty\bar J$, Tonelli gives $\int_1^\infty x^D\bar J=L(1)+D\int_1^\infty t^{D-1}L\,dt$. $L$ is comparable to $\nu=Z-\mu_0$, and $\int_1^\infty t^{D-1}\nu\,dt=\int_{J>0}d\mu\int_1^\infty t^{D-1}e^{-tJ}dt$. For $J\le1$ the inner integral lies between $\Gamma(D,1)J^{-D}$ and $\Gamma(D)J^{-D}$; the rest is finite since $Z(1)<\infty$. The converse reads the steps backwards. $\square$
+
+This is the high-frequency condition. It is necessary for a finite total and not sufficient: $Z=e^{x^{-9}}$ satisfies it, but $\bar J=9x^{-10}$ diverges too fast at $x\to0$. With $x\bar J\to1$ there it is also sufficient. The result is of Poincar\'e--Ehrenfest type [1].
+
+\heading{No steps and no gap}
+Take one state at $J=0$ and the density $(1-e^{-J/\lambda})^4dJ/\lambda$. With $\lambda=1$,
+\[
+ \boxed{Z=1+\frac{24}{x(x+1)(x+2)(x+3)(x+4)}.}
+\]
+Then $\bar J\approx1/x$ at small $x$ and $120/x^6$ at large $x$. For $D=3$ the total is finite and $\propto T^4$; the form is Wien's; the heat capacity is positive. So finiteness forces a weight for the mode at rest, not equal steps.
+
+\heading{Stability is weaker than a state measure}
+$\bar J=e^{-x^2}/x$ is decreasing, has finite energy and the Rayleigh--Jeans limit, and comes from no $\mu$: $Z-Z(\infty)$ would fall faster than any exponential.
+
+\newpage\banner{ROUTES, CHECKS AND EXPERIMENTS}
+\titleline{Premises, verification and tests}
+\heading{Alternative routes and shared premises}
+Universality also follows from A04 alone, since the formula contains no wall data; then no separate premise is needed. $\bar J(\omega/T)$ follows from the cycle (A01, A02) or from A04 with universal $\mu$. The total law needs only A03. Shared with earlier cases: $E=J\omega$ and steps [3]; $\omega=c|\mathbf k|$ and two polarisations [5]; the dimension, which nothing here selects; the canonical weight [4].
+
+\heading{Planck's formula: each premise removed}
+Massive waves; $D=2$; a small box; $E_n=\lambda\omega n+\kappa n^2$; weight $(1+E/q\theta)^{-q}$ with $q>D+2$; $\lambda\propto\omega^s$; $d\mu=dJ$; $1,2,2,\dots$ states; an offset. Each changes $u$ while keeping the other premises.
+
+\heading{Verification}
+Exact symbolic and rational checks only; no simulation and no new measurement. They test hand-coded identities, not the premises or the idealized cycle. Python 3.12, SymPy 1.14. Replay from the root:\\ \texttt{python experiments/R243/check.py}\\ An internal review by a separate worker, not peer review, ran two rounds; the findings were applied and are listed in the run record.
+
+\heading{Experiments (cited, not fitted)}
+\textit{Long wavelength.} Rubens and Kurlbaum [6], 51.2 $\mu$m, detector deflections relative to a detector at 293 K, scaled to agree at 1273 K; magnitudes, no stated uncertainties:
+\begin{center}\small
+\begin{tabular}{llll}
+$T$ & observed & Planck & exponential (Wien)\\ \hline
+85 K & 20.6 & 21.9 & 107.5\\
+1773 K & 196.8 & 200 & 147.5
+\end{tabular}
+\end{center}
+At high temperature the signal grows linearly with $T$. The authors find the exponential law outside their experimental errors. Models here with the same low-frequency limit were not fitted; no separation is claimed.\\
+\textit{Short wavelength.} Absolutely measured blackbody radiance follows one Planck curve within 0.5\% from 260 to 1050 nm [7] (abstract). The counterexample spectra were not fitted: unresolved.\\
+\textit{Cosmic background.} FIRAS measures sky minus a laboratory blackbody, with rms residual below 50 parts per million of the peak after fitting the temperature and the Galaxy [8]. Any universal spectrum gives the same null. It tests universality and that the sky is thermal, not the shape of $f$.
+
+\newpage\banner{OPEN QUESTIONS}
+\titleline{Open questions and references}
+Why does the mode at rest carry a weight of its own, and why are the steps equal and singly counted? Is there a derivation of the fluctuation law that does not assume them? Can universality and Wien's form be proved without narrow-band filters, and for small cavities? Do the counterexample spectra survive a fit to absolute radiometry? The second law is used as a premise; [2] derives it from others, including an uncorrelated start that is itself assumed.
+
+\heading{References}
+\small
+{\sloppy [1] T. Paul, Poincar\'e et les quanta, arXiv:0901.3209 (read in part). [2] EUREKA P131. [3] EUREKA P112. [4] EUREKA P127. [5] EUREKA P115. [6] H. Rubens, F. Kurlbaum, Astrophys. J. 14, 335 (1901), translation (read in part). [7] H. W. Yoon, C. E. Gibson, Metrologia 37, 429 (2000), abstract via nist.gov. [8] D. J. Fixsen et al., arXiv:astro-ph/9605054 (read in part).\par}
+
+Also used: P112/F04, P127/F01, P131/F02, R243.
+\finalpage
+\end{document}
