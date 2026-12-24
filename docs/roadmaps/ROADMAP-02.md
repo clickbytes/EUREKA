@@ -1,6 +1,6 @@
 # Roadmap 2 · Does any universe satisfy the closure?
 
-2026-12-24 · State: planned · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
+2026-12-24 · State: running · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
 
 ## Question
 
