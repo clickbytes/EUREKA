@@ -1,0 +1,174 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P154 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\n}{\mathbf n}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the quadrupole law of gravitational waves?}
+\textit{The leading energy loss of a slow source and the decay of a binary: a conditional reconstruction}
+
+\heading{Abstract}
+We ask which premises give the energy that a slow source loses to gravitational waves, and its factor. The quadrupole measures how far a mass distribution is stretched away from a round shape. At leading order in $v/c$ the power is $(G/5c^5)\langle\dddot Q_{ij}\dddot Q_{ij}\rangle$ if the equations come from an action with at most two derivatives, the wave field is a massless spin-2 field with full gauge symmetry on the light cone, the source can radiate no other field at its frequency, gravity attracts, space has three dimensions, the motion is slow and no waves come in from outside. The orbit law also needs that nothing else changes the orbital energy. The proof covers sources not held together by gravity. The observed systems used here are held by gravity and contain neutron stars; for them two steps are imported: gravity's own stresses in the source, and strong internal gravity. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Einstein derived the formula from the linearised field equation (1916, 1918), and Peters and Mathews applied it to orbits (1963). Both are recalled from memory; the papers were not opened. The formula and the full field equation are not used as inputs. The parents and expected results were visible, so this is a reconstruction and not a blind derivation. The treatment is classical. The full post-Newtonian theory of general sources [1] was read in abstract only. No upstream (STO) file was opened.
+
+\heading{Definitions}
+Signature $(-,+,+,+)$, $x^0=ct$, $g=\eta+h$, $\bar h=h-\frac12\eta\tr h$. $T^{\mu\nu}$ (J/m$^3$) is the stress tensor of the source, $T^{00}=\rho c^2$. $I_{ij}=\int\rho x_ix_j\,d^3x$ and $Q_{ij}=I_{ij}-\frac13\delta_{ij}I_{kk}$ (kg\,m$^2$). $S_{ij}=\int T_{ij}\,d^3x$. $\n$ is the unit vector to the observer at distance $r$, $\Lambda_{ij,kl}=P_{ik}P_{jl}-\frac12P_{ij}P_{kl}$ with $P_{ij}=\delta_{ij}-n_in_j$. $\langle\ \rangle$ is a time average. $P$ is the radiated power (W), taken positive when the source loses energy.
+
+\heading{Premises}
+\textbf{GIT} the wave field is one massless symmetric tensor with full gauge symmetry, on the light cone. \textbf{ONF} no other field that the source can radiate at its frequency; an extra state counts as another field, in whatever variables it is written. \textbf{TWO} at most two derivatives in the free action. \textbf{ATT} gravity attracts. \textbf{STA} slow source, size $d\ll c/\omega$. \textbf{NIW} no incoming waves. \textbf{DIM} three space dimensions. \textbf{ACT} the laws follow from an action. \textbf{NSG} the source is not held together by gravity. \textbf{SLF} for bound bodies the source includes gravity's own stresses and is conserved. \textbf{WIG} weak internal gravity of each body. \textbf{NDR} nothing else changes the orbital energy. \textbf{ADB} the orbit changes little per period and has Newtonian energy at leading order.
+
+Registry models: A01 linear field and source (F01, F02); A02 binary (F03); A03 exits (F04).
+
+A premise is called needed when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Verdicts hold within the listed set.
+
+\newpage\banner{F01 / THE LOWEST TERM}
+\titleline{Why the first term is the quadrupole}
+\textbf{Conservation.} $S=\int dt\,d^3x\,(\mathcal L_2[h]+\frac12h_{\mu\nu}T^{\mu\nu})$, with $\mathcal L_2$ gauge invariant. Under $h_{\mu\nu}\to h_{\mu\nu}+\partial_\mu\xi_\nu+\partial_\nu\xi_\mu$ the action changes by $-\int\xi_\nu\partial_\mu T^{\mu\nu}$. So $\partial_\mu T^{\mu\nu}=0$: energy, momentum and, since $T$ is symmetric, angular momentum are conserved.
+
+\textbf{Far field.} For $r\gg d$, $\bar h_{\mu\nu}=(4G/c^4r)\int T_{\mu\nu}(t-r/c+\n\cdot\mathbf x/c,\mathbf x)\,d^3x$. Expand in $\n\cdot\mathbf x/c$; each step costs $v/c$. $\int T^{00}$ and $\int T^{0i}$ are constant, the mass dipole grows at a constant rate, and the current dipole is the constant angular momentum. The first time-dependent term is $S_{ij}$, and two uses of $\partial_\mu T^{\mu\nu}=0$ give exactly
+\[
+ S_{ij}=\tfrac12\ddot I_{ij},\qquad\boxed{h^{TT}_{ij}=\frac{2G}{c^4r}\Lambda_{ij,kl}\ddot Q_{kl}(t-r/c).}
+\]
+The next order contains $\int T_{ij}x_k$: the mass octupole and the current quadrupole.
+
+\textbf{What removes what.} A massless spin-2 wave has no spherical or dipole part whatever is conserved: its transverse harmonics start at $\ell=2$. Momentum conservation makes the source consistent; in the scalar and vector exits it is what would remove a dipole. Energy conservation removes only the constant $\int T^{00}$. A pulsating body has $\tr S=\frac12\ddot I_{kk}\ne0$. It drops out only because $\Lambda\delta=0$. Scalar and massive tensor models radiate it.
+
+\heading{Slow motion, and the meaning of ``leading''}
+Take symmetric $f_{ij}$, twice continuously differentiable and zero outside a ball, and set ($c=1$)
+\[
+ T^{00}=\partial_i\partial_jf_{ij},\quad T^{0i}=-\partial_t\partial_jf_{ij},\quad T^{ij}=\partial_t^2f_{ij}.
+\]
+This is conserved identically, $\int T^{00}x_ix_j=2\int f_{ij}$, and the radiation amplitude is $-\omega^2\Lambda\tilde f(\omega,\n\omega)$ at every speed. Choose $f_{ij}=M_{ij}g(t)\,z\,b(r)$, $b=(1-r^2/d^2)^4$ inside $r<d$ and zero outside, $M$ an $xy$ shear, $g$ periodic. Parity gives $\int f_{ij}=0$, so $I_{ij}\equiv0$. At small $\omega d$, $\tilde f=-ik_zMg\int z^2b+O(k^3)$ with $\int z^2b>0$: the source radiates. A static dust of density $C(1-r^2/d^2)^2$ in the same ball, with $C$ large, keeps $T^{00}\ge0$ and does not radiate.
+
+The exact power is the quadrupole term plus higher multipoles, smaller by $(v/c)^2$ than the generic size $G(md^2\omega^3)^2/c^5$ ($m$ the moving mass). Where $Q$ vanishes or is suppressed, the formula gives zero or too little. At $\omega d/c\sim1$ this source radiates at the generic size and the formula gives zero. So STA is needed.
+
+\newpage\banner{F02 / THE FACTOR}
+\titleline{The normalisation and the work on the source}
+With TWO the gauge-invariant action is unique up to a constant $\kappa$ (Fierz--Pauli; standard, source not opened):
+\[
+ \mathcal L_2=\kappa\big[-\partial_\lambda h_{\mu\nu}\partial^\lambda h^{\mu\nu}+2\partial_\mu h^{\mu\nu}\partial^\lambda h_{\lambda\nu}-2\partial_\mu h^{\mu\nu}\partial_\nu h+\partial_\lambda h\,\partial^\lambda h\big],\quad h=\tr h.
+\]
+In the Lorenz gauge $\Box\bar h=-T/4\kappa$. A slow body feels $-c^2h_{00}/2$ and a static mass has $h_{00}=\bar h_{00}/2$. The static force $Gm_1m_2/r^2$ then fixes $\kappa=c^4/64\pi G$. Attraction is $\kappa>0$, and the same sign makes the radiated energy positive.
+
+\textbf{Power without a wave energy tensor.} $T$ is the only explicit time dependence, so the field energy changes at the rate $-\frac12\int h_{\mu\nu}\partial_tT^{\mu\nu}d^3x$. For $T e^{-i\omega t}+{\rm c.c.}$ and the retarded Green function the period average is
+\[
+ P=\frac{4G\omega}{c^4}\iint\frac{\sin(\omega|\mathbf x-\mathbf x'|/c)}{|\mathbf x-\mathbf x'|}N\,d^3x\,d^3x',\quad N=T_{\mu\nu}(\mathbf x)T^{\mu\nu*}(\mathbf x')-\tfrac12\tr T\,\tr T^*.
+\]
+With $\int e^{i\mathbf k\cdot\mathbf R}d\Omega=4\pi\sin kR/kR$ and $\mathbf k=\n\omega/c$,
+\[
+ P=\frac{G}{2\pi c^5}\int d\Omega\,\big\langle|\dot T_{\mu\nu}(\mathbf k)|^2-\tfrac12|\tr\dot T(\mathbf k)|^2\big\rangle=\frac{G}{2\pi c^5}\int d\Omega\,\langle|\Lambda\dot T(\mathbf k)|^2\rangle .
+\]
+This holds at all speeds. The flux $(c^3/32\pi G)\langle\dot h^{TT}\dot h^{TT}\rangle$ of the transverse wave gives the same result.
+
+\textbf{Long wavelength.} $T_{ij}(\mathbf k)\to S_{ij}$, and
+\[
+ \frac1{4\pi}\int d\Omega\,|\Lambda S|^2=\tfrac25\big(S_{ij}S_{ij}-\tfrac13S_{kk}^2\big),
+\]
+so that
+\[
+ \boxed{P=\frac{G}{5c^5}\big\langle\dddot Q_{ij}\dddot Q_{ij}\big\rangle}
+\]
+at leading order, with $\dddot Q$ at the retarded time. The first-order correction to the amplitude is odd in $\n$, so its cross term with the quadrupole vanishes.
+
+\textbf{NIW needed.} Half retarded plus half advanced fields solve the same equation; the sine terms cancel and $P=0$. The advanced solution gives $-P$.
+
+\heading{Bodies held together by gravity}
+Matter alone then has $\partial_\mu T^{\mu\nu}\ne0$, and the linear equation has no solution. SLF replaces $T$ by the conserved total $\tau$ (Einstein's equation in harmonic coordinates). Gravity's stresses reach to infinity, so the identity $\int\tau_{ij}=\frac12\ddot I_{ij}$ is used at leading order only, with $\tau^{00}=\rho c^2$ and the Newtonian field stress. There it is the tensor virial theorem, and the surface terms vanish. That a consistent theory supplies this source with the same $G$, and that strong-field bodies enter with their total masses, is imported [1] and not proven here.
+
+Keeping only the matter stress gives half the amplitude and a quarter of the power for a circular orbit. That source is not conserved, so it is not a countermodel. SLF stays unresolved as a separate premise.
+
+\newpage\banner{F03 / THE BINARY}
+\titleline{The shrinking orbit}
+Point bodies, $M=m_1+m_2$, $\mu=m_1m_2/M$, separation $a$, $\omega^2=GM/a^3$. Then $\dddot Q_{ij}\dddot Q_{ij}=32\mu^2a^4\omega^6$ and $P=32G^4\mu^2M^3/5c^5a^5$. With $E=-G\mu M/2a$ and the balance $\dot E=-P$ (energy conservation, NDR, ADB),
+\[
+ \boxed{\dot a=-\frac{64}{5}\frac{G^3\mu M^2}{c^5a^3},\qquad\dot P_b=-\frac{192\pi}{5}\Big(\frac{G\mathcal M}{c^3}\Big)^{5/3}\Big(\frac{P_b}{2\pi}\Big)^{-5/3},}
+\]
+with $\mathcal M=\mu^{3/5}M^{2/5}$ and $P_b=2\pi/\omega$. The time to $a=0$ in this approximation is $5c^5a^4/256G^3\mu M^2$; it fails before that, when $v\sim c$.
+
+\textbf{Eccentric orbit.} The average over the exact Kepler ellipse multiplies $P$ and $\dot P_b$, at fixed semi-major axis, by
+\[
+ F(e)=\frac{1+\frac{73}{24}e^2+\frac{37}{96}e^4}{(1-e^2)^{7/2}} .
+\]
+
+\heading{What one signal measures}
+The leading wave frequency is $f=\omega/\pi$ and
+\[
+ \boxed{\dot f=\frac{96}{5}\pi^{8/3}\Big(\frac{G\mathcal M}{c^3}\Big)^{5/3}f^{11/3}.}
+\]
+The two polarisations have amplitudes $h_0(1+\cos^2\iota)/2$ and $h_0\cos\iota$, $h_0=4(G\mathcal M)^{5/3}(\pi f)^{2/3}/c^4r$, with $\iota$ the inclination.
+
+$f$ and $\dot f$ give the time $G\mathcal M/c^3$; $G$ and $\mathcal M$ are not separated. The two amplitudes then give $\iota$ and the distance. The masses $m_1,m_2$ are not separated at this order. A redshift $z$ sends $f\to f/(1+z)$, $\dot f\to\dot f/(1+z)^2$, and the relation is unchanged with $\mathcal M\to(1+z)\mathcal M$. So one signal measures $(1+z)\mathcal M$ and not $z$. That the distance read from $h_0$ is the luminosity distance is a standard result, not derived here.
+
+\heading{Why NDR is a premise}
+Two masses on a light rod rotate with friction in the bearing. Every premise of the power law holds, with no imported step, but $\dot E=-P-P_{\rm fr}$ with $P_{\rm fr}>0$: the rotor slows faster than balance with $P$ alone gives. For a gravity-bound orbit the analogue is tidal friction of slowly spinning bodies, which rests on the imported step; a fast spinning body can instead feed energy into the orbit, as the Moon's recession shows.
+
+\heading{Where the premises come from}
+Relativity gives a finite speed, hence a wave, the factor $c^{-5}$ and the choice between retarded and advanced solutions. The spin of the field removes the spherical wave and gives $1/5$ and two polarisations. Universal coupling, forced here by gauge symmetry for linked species [2], makes the source the total energy and momentum. The full Einstein equation is not used for sources held together by other forces.
+
+\newpage\banner{F04 / EXITS}
+\titleline{One premise changed at a time}
+\textbf{Scalar (GIT).} $\nabla^2\Phi-\ddot\Phi/c^2=4\pi G\rho_s$. The same method gives $P=(G/4\pi c)\int d\Omega\langle|\dot\rho_s(\n\omega/c)|^2\rangle$. Coupled to the trace, $\rho_s=-\tr T/c^2$,
+\[
+ P=\frac{G}{c^5}\Big[\tfrac1{30}\langle\dddot Q\dddot Q\rangle+\tfrac19\langle(\dddot I_{kk})^2\rangle\Big]:
+\]
+the quadrupole factor is $1/6$ of the tensor's, and a pulsating sphere radiates.
+
+\textbf{Second radiated field (ONF).} A scalar with charges $\alpha_am_a$ beside the tensor, $D_i=\sum\alpha_am_ax_{a,i}$:
+\[
+ \boxed{P_{\rm dip}=\frac{G}{3c^3}\langle|\ddot{\mathbf D}|^2\rangle .}
+\]
+For a binary it vanishes only if $\alpha_1=\alpha_2$, and for small $\alpha$, $P_{\rm dip}/P\approx\frac5{96}(\alpha_1-\alpha_2)^2c^2/v^2$. With equal charges and static constant $G_N=G(1+\alpha^2)$ a circular binary radiates $(1+\alpha^2/6)/(1+\alpha^2)\ne1$ of the law. Electric charge behaves alike, but a vector repels like charges.
+
+\textbf{Mass (GIT).} Fierz--Pauli mass $m_g$: the trace coefficient $\frac12$ becomes $\frac13$ and there is a threshold $\hbar\omega=m_gc^2$. Far above it, at the same $G$,
+\[
+ \int\frac{d\Omega}{4\pi}N=\tfrac{19}{45}\big|S-\tfrac13\tr S\big|^2+\tfrac2{27}|\tr S|^2 .
+\]
+The quadrupole part is $19/18$ of the massless one. Slow motion above threshold puts the source deep inside the range ($d\ll c/\omega<\hbar/m_gc$), where the static force is $4/3$ times larger; with $G$ measured there the binary radiates $19/24$ of the law. The expression at equal $G$ agrees with [3]. Vainshtein screening may restore the massless behaviour; this model is the linear theory only.
+
+\textbf{Massive scalar (ONF).} Add to the tensor a scalar of mass $m$ coupled to the trace at one third of the tensor's static strength; in other variables this is the linear part of $R+\alpha R^2$, $m^2=1/6\alpha$ (imported decomposition). Its range is finite, but for $\hbar\omega\gg mc^2$ it is radiated:
+\[
+ P=\frac{G_\infty}{c^5}\Big[\big(\tfrac15+\tfrac1{90}\big)\langle\dddot Q\dddot Q\rangle+\tfrac1{27}\langle(\dddot I_{kk})^2\rangle\Big].
+\]
+A circular binary held by other forces radiates $19/18$ of the law with $G=G_\infty$, measured far beyond the range, and $19/24$ with the $G=\frac43G_\infty$ that the source itself feels. The model is excluded by ONF, so it does not show that two derivatives are needed on their own; TWO stays unresolved.
+
+\textbf{Sign (ATT).} $\kappa<0$ keeps the other premises; like masses repel and the source gains $(|G|/5c^5)\langle\dddot Q\dddot Q\rangle$.
+
+\textbf{Dimensions (DIM).} In $D$ space dimensions the trace coefficient is $1/(D-1)$,
+\[
+ \big\langle|\Lambda S|^2\big\rangle=\frac{(D-2)(D+1)}{(D-1)(D+2)}S_{ij}S_{ij}\quad(\tr S=0),\qquad P\sim G_DI^2\omega^{D+3}/c^{D+2}.
+\]
+Only the powers and the angular factor are derived, not the coefficient. The static force changes to $r^{1-D}$ as well, and circular orbits are unstable or marginal for $D\ge4$. For $D=2$ there are no local tensor waves.
+
+\newpage\banner{VERDICTS, TESTS AND CHECKS}
+\titleline{What can be removed}
+\begin{center}\small
+\begin{tabular}{p{0.46\textwidth}p{0.45\textwidth}}\toprule
+premise & verdict\\ \midrule
+GIT, ONF, ATT (for a loss), STA, NIW, DIM & needed (models above)\\
+NDR (orbit law) & needed\\
+conserved source & redundant given GIT, ACT\\
+one coupling strength for linked species & redundant given GIT, ACT [2]\\
+$G$ in the power is the static constant & redundant given GIT, ONF, TWO\\
+TWO, ACT, SLF, WIG, ADB & unresolved\\
+\bottomrule
+\end{tabular}
+\end{center}
+\heading{Experimental constraint (cited, not fitted)}
+PSR B1913+16: observed over predicted period decay $0.9983\pm0.0016$ [4] (abstract and tables). The double pulsar validates the quadrupole description at $1.3\times10^{-4}$, 95\% [5] (abstract). PSR J1738+0333, a pulsar with a white dwarf, tests dipole radiation: intrinsic $\dot P_b=-25.9\pm3.2$ fs/s, predicted $-27.7^{+1.5}_{-1.9}$, excess $2.0^{+3.7}_{-3.6}$ [6] (read in part). For the double neutron stars the masses come from timing effects computed in the tested theory; for J1738+0333 they come from optical observations. All rest on two imported steps: gravity's stresses in the source, and strong internal gravity. A small enough scalar coupling or a screened graviton mass is not excluded.
+
+\heading{Verification, corrections and failed attempts}
+Exact symbolic and rational checks: \texttt{python experiments/R265/check.py}. One arithmetic comparison uses the published orbit of B1913+16. No simulation and no new measurement was made. An internal review by a separate worker (not peer review) rederived the numbers. After it: the imported step was put in the short answer; a Gaussian slow-motion model was replaced by a compact one; the formula was restated as a leading term; TWO and ATT were added as premises; and statements about FR08, the J1738 masses, tidal spin, the virial identity and the dipole were corrected. A second round strengthened ONF to cover every radiated field, moved TWO to unresolved, stated which $G$ is meant for massive models and named both imported steps.
+
+\heading{Open questions}
+Whether SLF is logically separate. A route without an action. A tensor on a cone different from that of light. A derivation of the strong-field step. Next decisive step: derive the second-order source from gauge consistency and fix its normalisation.
+
+\heading{References}
+\small
+{\sloppy [1] Blanchet, arXiv:1310.1528. [2] R237, P126 (case page FR17). [3] Poddar, Mohanty, Jana, arXiv:2105.13335, Eq.~(2.29). [4] Weisberg and Huang, arXiv:1606.02744. [5] Kramer et al., arXiv:2112.06795. [6] Freire et al., arXiv:1205.1450.\par}
+Also used: R228 F03, R265 (case page FR44).
+\finalpage
+\end{document}

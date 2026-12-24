@@ -1,0 +1,229 @@
+\documentclass[10pt]{article}
+\newcommand{\paperid}{P156 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\eps}{\epsilon}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces flow without friction?}
+\textit{A speed limit, circulation steps and two densities: a conditional reconstruction}
+
+\heading{Abstract}
+Liquid helium passes narrow gaps without friction below a certain speed. We ask which premises give such flow. A body in a resting fluid creates no excitation below the speed $v_*=\inf E/|P|$ when energy and momentum are conserved between the two, the fluid starts without excitations, the body energy is convex and the body releases no stored energy. Flow past walls needs in addition that the moving fluid is the resting one seen from a moving frame. Circulation comes in steps when one single-valued field, nonzero on a loop, has a velocity fixed by its phase gradient. The two statements are independent: the speed condition supplies no current, and some current can persist without it. In a picture of independent excitations, the statement that the whole fluid is superfluid at zero temperature reduces mostly to one premise, that the state without excitations is not dragged by the walls. All results are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Flow without friction in helium was reported in 1938 by Kapitza and by Allen and Misener. London related it to Bose condensation, Tisza proposed two fluids, Landau gave the speed condition and the normal density, Onsager and Feynman the circulation steps, and Vinen measured a step. These statements are recalled from memory; no historical source was opened. The expected outcomes were visible while the work was done, so this is a reconstruction, not a blind derivation. Superfluidity is not assumed, and the speed condition is derived from conservation rather than used as given. The domain is a body or wall in a fluid, a ring of one complex field, and a gas of independent excitations. No premise of the STO text is used; the text was not searched. There is no simulation and no new measurement.
+
+\heading{Words and symbols}
+$E$, $P$: energy and momentum of a state of the fluid above its lowest state. $p$: momentum. $K(p)$: energy of the body; $V=\nabla K$ its velocity. $v$: flow velocity. $w$: velocity of slowly moving walls. $\rho,\rho_n,\rho_s=\rho-\rho_n$: total, normal and superfluid mass density. $T$: temperature in energy units. $\psi=|\psi|e^{i\theta}$: a complex field. $h=2\pi\hbar$: Planck's constant, imported.
+
+A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Otherwise it is unresolved. Verdicts hold within the listed set.
+
+\newpage\banner{F01 / THE SPEED LIMIT}
+\titleline{When a body can create nothing}
+\heading{Premises}
+\textbf{CON} energy and momentum of body plus fluid are conserved, nothing else takes them, no outside force acts. \textbf{TZE} no excitation is present at the start. \textbf{SPE} every state in a set, fixed beforehand and containing all states the body can create at any speed, has $E\ge v_*|P|$ with $v_*>0$. \textbf{CVX} $K$ is convex and differentiable. \textbf{NSE} the body releases no stored energy.
+
+The body moves uniformly and is in a momentum state. SPE must name its set: a rigid motion of $N$ particles of mass $m$ at speed $u$ has $E/P=u/2\to0$, and it is not something a small body can create. SPE is close to the result; its content is the reading of a spectrum.
+
+\heading{Proof}
+The body goes from $p$ to $p-P$. CON and NSE give $E=K(p)-K(p-P)$. CVX gives $K(p-P)\ge K(p)-V\cdot P$. Hence
+\[
+ E\le V\cdot P\le |V|\,|P| .
+\]
+With SPE a state with $P\ne0$ needs $|V|\ge v_*$, and $P=0$ forces $E=0$. So
+\[
+ \boxed{|V|<v_*=\inf\frac{E}{|P|}\ \Longrightarrow\ \text{nothing is created.}}
+\]
+For a Newtonian body of mass $M$, $E=V\cdot P-P^2/2M$: a finite mass only raises the threshold, so a heavy body is not needed for the bound. Several excitations are covered because SPE speaks of states; if each has $\eps_i\ge v_*|p_i|$ and energies add, $\sum\eps_i\ge v_*\sum|p_i|\ge v_*|\sum p_i|$. A wall of prescribed velocity $V$ conserves $H-V\cdot P$ with the wall potential, so an excitation that leaves it has $E=V\cdot P$. States bound to the wall are not covered. ``Nothing is created'' is not ``no force'': reversible forces remain possible.
+
+\heading{Flow past walls}
+\textbf{BCV}: the flowing fluid is the resting one seen from a moving frame. In the frame of the walls an excitation costs $\eps(p)+v\cdot p$ (Galilean) or $\gamma(\eps+v\cdot p)$ (Lorentz, $\gamma$ the Lorentz factor), positive for $p\ne0$ when $|v|<v_*$.
+
+\heading{Reading $v_*$ from a spectrum}
+\begin{center}
+\begin{tabular}{ll}\toprule
+$\eps(p)$ & $v_*$\\ \midrule
+$p^2/2m$ & $0$\\
+$\sqrt{(cp)^2+(p^2/2m)^2}$ & $c$\\
+$\Delta+p^2/2m$ & $\sqrt{2\Delta/m}$\\
+$\sqrt{(p^2/2m-\mu)^2+\Delta^2}$ & $\big[(\sqrt{\mu^2+\Delta^2}-\mu)/m\big]^{1/2}\approx\Delta/p_F$\\
+large vortex rings & $0$\\ \bottomrule
+\end{tabular}
+\end{center}
+Here $c$ is a sound speed, $\Delta$ a gap, $\mu$ a chemical potential and $p_F$ the Fermi momentum. A ring of radius $R$, core radius $a$ and circulation $\kappa$ has $E\simeq\frac12\rho\kappa^2R\ln(8R/a)$ and $P=\rho\kappa\pi R^2$ (classical formulas, source not opened), so $E/P\to0$. In a wide vessel conservation alone does not protect a body able to make a large ring at once. That this is rare is not derived.
+
+\heading{Each premise is needed}
+\textit{SPE:} in an ideal Bose gas at rest a body of mass $M$ gives one particle $p=2VmM/(m+M)$ at any $V>0$.\\
+\textit{TZE:} a phonon of momentum $-k$, with $\eps=c|p|$, is reflected by a heavy body at $0<V<c$ to $k'=k(c+V)/(c-V)$; momentum $k+k'$ enters the fluid.\\
+\textit{CON:} if a rough pipe takes momentum $G$, then $E=V\cdot(P+G)$ is solved by $G=P(c-V)/V$.\\
+\textit{CVX:} a body with $K=J(1-\cos p)$ on the whole line has $V=0$ at $p=\pi$, yet going to $p-P$ releases $J(1-\cos P)$, equal to $c|P|$ for $P=\pi/2$, $J=c\pi/2$. CVX is sufficient, not necessary: $K(p)-K(p-P)<v_*|P|$ is enough, and the same body with $J<v_*$ never emits.\\
+\textit{NSE:} a body with stored energy $(c-V)P$ emits a phonon $P$.\\
+\textit{BCV} (flow only): take a density $\rho\ge0$ and a phase with energy density $\rho f(q)+\rho^2/2$, $q=\partial_x\theta$,
+\[
+ f=\frac{q^2}2-\frac{q^4}4+\frac{q^6}{16}=\frac{q^2[(q^2-2)^2+4]}{16}\ge0 .
+\]
+Mass and momentum are conserved and the energy is bounded below, but no boost relates different flows. At $\rho=1$ the rest sound speed is 1. A flow has $v=q-q^3+\frac38q^5$ and excitations $\omega=vk\pm\sqrt{f''}\,|k|$. At $q=3/5$, $v\approx0.41$ and $v^2>f''>0$: $\omega$ takes both signs, and a static wall can create a pair of zero total energy below the rest-state speed. The model is invented for this purpose and is used for small excitations only.
+
+\par\medskip\banner{F02 / NOT THE SAME AS A CURRENT}
+\titleline{What the speed condition does not give}
+With the premises above, a uniform flow with $v<v_*$ past static walls emits nothing. The condition does not supply a current, and it is not the only way to keep one. In the rings below a static wall takes angular momentum and may also take energy.
+
+\heading{Condensate without interactions}
+Here $v_*=0$. A ring of radius $R$ with all particles of mass $m$ in winding 1 can lower its energy particle by particle, $E(f)=fe_1$ with $f$ the fraction left and $e_1=\hbar^2/2mR^2$. Without an energy sink the current is still not protected: windings $+1$ and $-1$ have equal energy and a static potential couples them.
+
+\heading{Repulsive condensate}
+Take the mean-field state $\sqrt{\bar n}\,e^{ix/R}$ with contact repulsion, $U=g\bar n$, $g$ the coupling and $\bar n$ the density. Excitations of relative winding $k\neq0$ have (Bogoliubov spectrum, standard)
+\[
+ E_k=2e_1k+\sqrt{e_1k^2(e_1k^2+2U)} .
+\]
+All are positive exactly when
+\[
+ \boxed{U>\tfrac32e_1,}
+\]
+so that the current state is a local minimum of the energy. These $E_k$ are also the mode frequencies times $\hbar$; they are real for every $U\ge0$, so below the threshold the state is still linearly stable in time; a decay needs a sink or a resonance ($e_1=1$, $U=105/128$ gives $2E_{-1}+E_{-2}=0$). The threshold equals the condition $v<v_*$ on the ring: the resting ring fluid has $v_*^2=c^2+(\hbar/2mR)^2$ with $c^2=U/m$, and here $v=\hbar/mR$.
+
+A two-mode path $\sqrt{1-f}+\sqrt f e^{i\theta}$ has energy $fe_1+Uf(1-f)$ per particle and would suggest $U>e_1$. It is a restricted path and overstates stability. It passes a node at $f=1/2$, $\theta=\pi$.
+
+\heading{Condition without a current}
+A filled tight-binding band on $N$ sites with twist $\phi$ and hopping $J$ has
+\[
+ E(\phi)=-2J\sum_{j<N}\cos\frac{2\pi j+\phi}N=0\quad\text{for all }\phi,
+\]
+so nothing responds to the twist. The vacuum of a relativistic theory has a positive $v_*$ and no fluid. These refute only the implication from $v_*>0$ to the existence of a current. The band lives on a lattice, which breaks CON and BCV; no statement about drag on a body in it is made. Neither example contradicts the flow statement of F01.
+
+\heading{Current without the condition}
+Fermion pairs with nodes, as in a $d$-wave state in a plane, have near a node at momentum $p_F$ the energy $\sqrt{(v_Fk_x)^2+(v_\Delta k_y)^2}$, $v_F,v_\Delta$ the two slopes, so $v_*=0$. In a flow $v$ the states of negative energy lie in an ellipse of area $\pi(p_Fv)^2/v_Fv_\Delta$. Each holds one fermion, and together they carry back a momentum of order $v^2$. The current $nv-Cv^2$, $n$ a density and $C$ a constant, stays positive for small $v$. A boson mode of negative energy could instead be filled without limit. The node example uses a given quasiparticle model; that real $d$-wave superconductors carry persistent currents is recalled.
+
+A warm superfluid is not an example here. Its spectrum can have $v_*>0$; what fails is TZE.
+
+\newpage\banner{F03 / CIRCULATION}
+\titleline{Steps, and what keeps them}
+\heading{Premises}
+\textbf{OPR} one complex field describes the flow. \textbf{SGV} it is single-valued. \textbf{NZR} it is nowhere zero on the loop $C$. \textbf{PHV} $v=\hbar\nabla\theta/m_*$ with a constant mass $m_*$. \textbf{NZA} NZR holds at all times and $\psi$ changes continuously.
+
+A field made of particles of total mass $m_*$ gets the phase $e^{im_*u\cdot x/\hbar}$ under a boost $u$, and with the usual gradient term its current is $|\psi|^2\hbar\nabla\theta/m_*$. That argument needs the particular gradient term, so PHV stays a premise.
+
+\heading{Result}
+SGV and NZR give $\oint_C\nabla\theta\cdot dl=2\pi n$ with whole $n$, and PHV gives
+\[
+ \boxed{\oint_Cv\cdot dl=n\,\frac h{m_*}.}
+\]
+With NZA, $n$ is a continuous whole number, so it is constant. No spectrum, interaction, temperature or statistics enters. $m_*$ is $m$ for bosons of mass $m$ and $2m$ for fermion pairs; that the objects are pairs is extra input (case FR33). For a charged fluid the same winding gives the flux steps of that case; there the value is read where no current flows, here the velocity itself is the measured quantity.
+
+\heading{Countermodels}
+\textit{SGV:} an antiperiodic field gives $(n+\frac12)h/m_*$.\\
+\textit{NZR:} $\psi=\sin^4(\varphi/2)e^{i\alpha\varphi}$ on a ring is single-valued with a node, and its circulation is $\alpha h/m_*$ for any real $\alpha$. No equation of motion is solved.\\
+\textit{PHV:} a built-in gradient shifts the steps. In a relativistic fluid $v=-c_l^2\nabla\theta/\partial_t\theta$, $c_l$ the light speed; in a static potential the local chemical potential varies. With winding 1 and chemical potential proportional to $2+a\cos\varphi$, $\oint v\cdot dl\propto2\pi/\sqrt{4-a^2}$, which changes continuously with $a$.\\
+\textit{NZA:} $\psi_t=(1-t)e^{i\varphi}+t$ vanishes at $t=1/2$, $\varphi=\pi$, and the winding goes from 1 to 0. This is a phase slip.\\
+\textit{OPR:} two fields or a spinor allow continuous circulation, but the other premises speak of ``the field''. OPR is unresolved.
+
+\heading{Is NZA forced?}
+Without interactions a node costs nothing extra. With repulsion it costs energy. In one dimension the static state $\sqrt n\tanh(x/\xi)$, $\xi=\hbar/\sqrt{mgn}$, solves the mean-field equation with energy
+\[
+ E_{\rm node}=\tfrac43\hbar nc,\qquad c=\sqrt{gn/m},
+\]
+independent of the length. It is computed for a fluid without current and is not shown to be the saddle point of a current-carrying ring. In a wide channel, with a ring of energy $aR$ and momentum $bR^2$ (logarithm held constant), the energy in a flow $aR-vbR^2$ has a maximum $a^2/4bv$. Both estimates give finite barriers. NZA is a premise; no lifetime is derived.
+
+\newpage\banner{F04 / TWO DENSITIES}
+\titleline{Normal and superfluid parts}
+\heading{Definition}
+Let the walls move slowly with velocity $w$ and the fluid reach equilibrium with them. The momentum density is $\rho_nw$ to first order. The walls must exchange momentum with the fluid, however weakly. The order of limits is fixed: at $T>0$ first $w\to0$, then the size to infinity, then $T\to0$. At fixed size and $T=0$ a gapped finite spectrum gives no response even for free fermions.
+
+\heading{Premises}
+\textbf{QPG} the response is that of the state without excitations plus that of independent excitations in equilibrium with the walls, each with energy $\eps$ and a true momentum $p$ (possibly zero) exchanged with them, the same in every direction. $\sum$ is the sum over excitation states per volume, $\int d^3p/(2\pi\hbar)^3$ for a momentum-labelled gas. \textbf{NDR} the state without excitations is not dragged. \textbf{NZD} few low states: Bose, $\sum_{\eps<E}p^2/\eps^2<\infty$; Fermi, $W(E)=\sum_{\eps<E}p^2=o(E)$. \textbf{GRW} $\sum p^2e^{-\eps/T_0}<\infty$ for some $T_0$. \textbf{TLM} $T\to0$.
+
+\heading{Result}
+The excitations are occupied as $n(\eps-p\cdot w)$, so
+\[
+ \boxed{\rho_n=\rho_n^{\rm ground}+\frac13\sum p^2\Big(-\frac{\partial n}{\partial\eps}\Big),}
+\]
+the second term being Landau's formula (times the spin count). NDR removes the first. For bosons $-\partial n/\partial\eps\le T/\eps^2$, because $x^2e^x\le(e^x-1)^2$, so the part $\eps<E$ is at most $T$ times a finite sum. Above $E$, $-\partial n/\partial\eps$ is at most a constant times $e^{-\eps/T}/T$, and GRW with $T<T_0$ sends that part to zero. For the fermion low part integration by parts gives a multiple of $\int_0^\infty\frac{W(Tx)}T\frac{e^x(e^x-1)}{(e^x+1)^3}dx\to0$. Hence $\rho_s\to\rho$. Galilean invariance is not used: it is redundant given QPG. With a quasimomentum label the weight $p^2$ would not be justified.
+
+\heading{How much this says}
+Little. NDR already says that the ground state is not dragged. The other premises add that the excitations contribute nothing. The statement left is: \textit{with independent excitations, if the state without excitations does not follow the walls, cooling removes the whole normal part, provided low states are few and the energy grows enough.}
+
+For phonons $\eps=cp$ the formula gives $\rho_n=2\pi^2T^4/45\hbar^3c^5$. For free bosons it gives $m$ times the density of excited particles, so $\rho_s$ is the condensate density although $v_*=0$.
+
+\heading{Countermodels}
+\textit{NDR:} a ring chain of $N$ distinct atoms with harmonic bonds, radius $R$: no fixed background, linear sound. Its centre of mass is a free rotor with $I=NmR^2$, counted here as part of the state without excitations (a choice of the split); vibrations carry no true momentum, so the other premises hold. At $T>0$, walls turning at rate $\Omega$, Poisson summation gives $\langle L\rangle=I\Omega$ up to relative terms of order $(IT/\hbar^2)e^{-2\pi^2IT/\hbar^2}$, and $IT\to\infty$ with size. So $\rho_n=\rho$ in the declared order. Identical atoms restrict the rotor to multiples of $N\hbar$ and need walls that hold the crystal (recalled).\\
+\textit{NZD:} a free Fermi gas has $-\partial n/\partial\eps\to\delta(\xi)$, $\xi=p^2/2m-\mu$, and $\rho_n=8\pi mp_F^3/3h^3=\rho$. A weaker condition, $W(E)=o(E)$, does not serve bosons: $\eps\propto p^4$ satisfies it while the integral diverges.\\
+\textit{GRW:} $\eps=p^2/(1+p^2)$ satisfies NZD and saturates, so $\rho_n$ diverges at every $T>0$.\\
+\textit{TLM:} phonons at $T>0$.
+
+\heading{A static potential}
+Let particles of kinetic energy $p^2/2m$, with forces depending on separations, sit in a static potential that moves with the walls, with a real ground state of density $n(x)$ on a ring of length $L$, $N$ particles. A trial state $\psi_0\exp(i\sum_j\theta(x_j))$ with a phase twist $\Phi$ raises the energy by $\frac{\hbar^2}{2m}\int n\theta'^2dx$. Minimising at $\theta'\propto1/n$,
+\[
+ \boxed{\frac{\rho_s}\rho\le\frac{L^2}{N\int_0^Ldx/n}\le1,}
+\]
+with equality on the right only for constant $n$ (Leggett's bound in one dimension; paper not opened). It holds in the declared order too: the same phase factor $U$ on the thermal state $\sigma$ gives $F(\Phi)\le F(0)+{\rm Tr}\,\sigma(U^\dagger H_\Phi U-H)=F(0)+\frac{\hbar^2}{2m}\int n_T\theta'^2dx$, the cross term vanishing for a real Hamiltonian; $n$ is then the limit of the thermal density $n_T$. Density $a$ on one half and $b$ on the other gives at most $4ab/(a+b)^2$. Part of the ground state follows the walls: NDR fails.
+
+A potential breaks Galilean invariance, NDR and the true-momentum label together, so it says nothing about Galilean invariance alone. QPG is unresolved.
+
+\par\medskip\banner{F05 / MATRIX AND EXPERIMENT}
+\titleline{Which premise serves what}
+A: no drag on a body. F: no drag for flow past walls. C: circulation steps. K: winding kept. D: $\rho_s\to\rho$.
+\begin{center}
+\footnotesize
+\begin{tabular}{lccccc}\toprule
+premise & A & F & C & K & D\\ \midrule
+CON, SPE, CVX, NSE & yes & yes & & & \\
+TZE & yes & yes & & & \\
+BCV & & yes & & & \\
+OPR & & & yes & yes & \\
+SGV, NZR, PHV & & & yes & & \\
+NZA & & & & yes & \\
+QPG, NDR, NZD, GRW, TLM & & & & & yes\\ \bottomrule
+\end{tabular}
+\end{center}
+\heading{Alternatives}
+Entries marked (r) are recalled, not derived.
+\begin{center}
+\footnotesize
+\begin{tabular}{llll}\toprule
+case & body & ring current & $\rho_s$ at $T\to0$\\ \midrule
+repulsive condensate & none below $c$ (weak) & local minimum & $\rho$ given NDR\\
+ideal Bose gas & emits & unprotected & $\rho$ given NDR\\
+roton spectrum & none below $\min\eps/p$ & metastable (r) & $\rho$ given NDR (r)\\
+paired fermions & none below about $\Delta/p_F$ & metastable (r) & $\rho$ given NDR (r)\\
+nodal pairs & emits & can persist, reduced & $\rho$ given NDR\\
+free Fermi gas & emits & no phase protection & 0\\
+filled band & not derived & none & 0\\
+crystal & rigid motion, $v_*=0$ & walls carry it & 0\\
+condensate in a potential & flow rule not applicable & possible & below $\rho$\\ \bottomrule
+\end{tabular}
+\end{center}
+A broken phase symmetry gives a gapless mode (case FR39), not by itself frictionless flow: a mode $\propto p^2$ has $v_*=0$. In a superfluid the phase is a further slow variable, so the premises of the one-fluid equations (case FR28) fail and two velocities appear. The occupations in $\rho_n$ are the canonical weights of case FR18.
+
+\heading{Experiment}
+A laser beam was moved through a sodium Bose--Einstein condensate [1] (text read in part). Heating was low at small speeds and rose above about 1.6 mm/s; the sound speed at peak density was 6.2 mm/s. No uncertainty is quoted. The comparison is with theory, since no ideal gas was measured: a threshold is unlike the ideal-gas value $v_*=0$. The onset lies about four times below sound. The authors argue that vortex nucleation dynamics sets it and quote estimates of about 0.7 mm/s (vortex) and 2.6 mm/s (local sound speed). So $v_*=\inf E/P$ is not tested quantitatively. The gas was trapped, inhomogeneous and about 60\% condensed, and finite dissipation is expected even at low speed. Persistence and $\rho_s$ were not measured.
+
+\textit{Other measurements, at smaller depth.} The critical speed for roton creation by ions in helium near 80 mK, 13--25 bar, agrees with Landau's excitation model within 1.5\% [2] (search summary only). Vinen's circulation data had sharp peaks at 0 and $h/m$, with $2h/m$ rare and unstable; in helium-3 the step is $h/2m_3$ [3] (read in part). No uncertainty was read.
+
+\newpage\banner{ROUTES, CHECKS AND LIMITS}
+\titleline{Checks, corrections, open questions}
+\heading{Routes}
+The winding argument has no threshold. The agreement of $v_*$ with the ring threshold of F02 is one computation seen in two frames, not two independent arguments.
+
+\heading{Verification}
+Exact symbolic checks: \texttt{python experiments/R267/check.py}. They cover the hand-coded identities and countermodels, not the physical premises or every limit argument. A separate worker derived the targets from the frozen plan before reading the notes and wrote independent checks, which the same command runs. This internal review is not peer review.
+
+\heading{Corrections and failed attempts}
+Before review: a heavy body was listed as a premise; a lattice served as the countermodel for BCV although it also breaks CON; a two-mode path gave the wrong ring threshold; the twisted ground energy of a translation-invariant fluid was taken to prove $\rho_s=\rho$, which would make a free Fermi gas superfluid.
+
+After review: the hypothesis that the ground state stays put was hidden in the quasiparticle premise and is now named; the low-energy condition was false for bosons; a fixed background and Galilean invariance were listed apart although the countermodel broke both; the order of limits was not fixed; the first flow countermodel had no lowest energy; a local energy minimum was called linear stability; the energy sink was not stated; a warm superfluid was given as an example with $v_*=0$; the filled band was given more weight than it has; convexity was not said to be only sufficient, and uniform motion and a speed-independent state set were not stated.
+
+A second review round found that the crystal countermodel was not taken in the declared order, that quasimomentum was allowed without its current, that a growth condition was missing, that the bound was not shown in the declared order, that a decay was said to need a sink although a resonance can serve, and that two statements were called independent although they are one computation.
+
+\heading{Limits}
+Strong obstacles are covered only if vortices and other local states belong to the set in SPE, and that set is not derived. Finite observation times, exact many-body ring states, interacting excitations and general backgrounds are not treated. ``Metastable'' is used for recalled results only.
+
+\heading{Open questions}
+Which states a given body or wall can reach. Why the state without excitations of a given fluid is not dragged. Lifetimes of persistent currents. Whether ``one field'' can be tested as a premise of its own. Next decisive step: a many-body condition, weaker than NDR, that separates a fluid from a crystal by its response.
+
+\heading{References}
+\small
+{\sloppy [1] C. Raman et al., arXiv:cond-mat/9909109. [2] T. Ellis and P. V. E. McClintock, Phil. Trans. R. Soc. A 315 (1985), doi:10.1098/rsta.1985.0041. [3] R. J. Zieve, ``Sixty years of quantized circulation'', arXiv:2306.15528.\par}
+Repository: cases FR18, FR28, FR33, FR39; run R267 (case page FR46).
+\finalpage
+\end{document}

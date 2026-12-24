@@ -1387,3 +1387,16 @@ for n in 257 262 263 264; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: finish R265–R267.
+
+## 2026-12-24 · Session 35 · R265–R267
+
+[Summary](FINDINGS/session-35.md). Plan 723bd36. Evidence E-220–222, papers P154–P156.
+
+Unresolved: the quadrupole law for bodies bound by gravity from the listed premises (FR44), the two-law theorem for relativistic motion and for less smooth pulls (FR45), the lifetime of a superfluid current and the premise on the undragged ground state (FR46).
+
+~~~sh
+for n in 265 266 267; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: R268–R271, then the third synthesis R272.

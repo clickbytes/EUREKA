@@ -1,0 +1,59 @@
+{
+  "paper": "P156",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Energy and momentum of body plus fluid are conserved with no third party or outside force; no excitation at the start; a state set fixed beforehand, containing all states the body can create, has E>=v*|P| with v*>0; convex differentiable body energy; no stored energy released; uniform motion. For flow past walls, the flowing fluid is the boosted resting one.",
+    "A02": "Mean-field condensate on a ring with contact repulsion; a static wall takes angular momentum and may take energy.",
+    "A03": "One single-valued complex field, nonzero on the loop, with v=hbar grad(theta)/m*; for conservation, continuous in time and never zero on the loop.",
+    "A04": "Momentum response of an excitation gas in equilibrium with slowly moving walls; the state without excitations is not dragged; low-energy and growth conditions for the occupation used; each excitation has a true momentum; order of limits w->0, size->infinity, T->0.",
+    "A05": "Particles with kinetic energy p^2/2m in a static potential carried by the walls, real ground state, one dimension."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Speed limit",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "|V|<v*=inf E/|P| implies no excitation is created",
+      "domain": "uniform motion, momentum state; flow past walls needs boost covariance; the state set is not derived",
+      "check": "R267"
+    },
+    {
+      "id": "F02",
+      "model": "Ring condensate",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01"],
+      "expression": "winding 1 is a local energy minimum iff U>(3/2)hbar^2/(2mR^2)",
+      "domain": "mean field; energetic, not dynamical, stability",
+      "check": "R267"
+    },
+    {
+      "id": "F03",
+      "model": "Circulation",
+      "status": "CONDITIONAL",
+      "parents": ["A03"],
+      "expression": "oint v.dl = n h/m*, n constant while the field has no node on the loop",
+      "domain": "lifetimes not derived",
+      "check": "R267"
+    },
+    {
+      "id": "F04",
+      "model": "Two densities",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "A05"],
+      "expression": "rho_s->rho as T->0; with a static potential rho_s/rho<=L^2/(N int dx/n)",
+      "domain": "the first result rests mostly on the premise that the ground state is not dragged; the bound is one dimensional",
+      "check": "R267"
+    },
+    {
+      "id": "F05",
+      "model": "Comparison",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03", "F04"],
+      "expression": "v*>0 does not supply a current; a current can persist with v*=0 (nodal fermion pairs)",
+      "domain": "listed model cases; some entries recalled",
+      "check": "R267"
+    }
+  ]
+}

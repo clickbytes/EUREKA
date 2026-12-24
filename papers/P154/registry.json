@@ -1,0 +1,48 @@
+{
+  "paper": "P154",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One massless symmetric tensor field with full gauge symmetry and a free action of at most two derivatives, coupled to the source, from an action, on the light cone; gravity attracts; no other field that the source can radiate at its frequency; three space dimensions; retarded solution without incoming waves; slow compact source not held together by gravity. For bound bodies the conserved total source is imported.",
+    "A02": "A01 for a two-body orbit; nothing else changes the orbital energy; adiabatic Newtonian orbit.",
+    "A03": "Linear prescribed-source models that each change one premise of A01."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Far field and lowest multipole",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "h_TT_ij=(2G/c^4 r) Lambda_ij,kl ddot Q_kl",
+      "domain": "leading order in v/c; higher multipoles omitted",
+      "check": "R265"
+    },
+    {
+      "id": "F02",
+      "model": "Radiated power",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "F01"],
+      "expression": "P=(G/5c^5) <dddot Q_ij dddot Q_ij>",
+      "domain": "leading order; proven for sources not held together by gravity, two imported steps for bound strong-field bodies",
+      "check": "R265"
+    },
+    {
+      "id": "F03",
+      "model": "Binary orbit",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F02"],
+      "expression": "da/dt=-64 G^3 mu M^2/(5 c^5 a^3); df/dt=(96/5) pi^(8/3) (G Mc/c^3)^(5/3) f^(11/3); eccentric factor F(e)",
+      "domain": "point bodies, v<<c",
+      "check": "R265"
+    },
+    {
+      "id": "F04",
+      "model": "Exits",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01", "F02"],
+      "expression": "P_dip=(G/3c^3)<|ddot D|^2>; circular binary ratios: scalar 1/6, massive tensor 19/24 (G inside the range), R+aR^2 19/24 (G inside) or 19/18 (G far beyond); D dimensions: omega^(D+3)",
+      "domain": "linear theory; massive tensor without screening; R+aR^2 above the scalar threshold",
+      "check": "R265"
+    }
+  ]
+}
