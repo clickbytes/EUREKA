@@ -1512,3 +1512,14 @@ for n in 294 295; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: the author decides the five choices in SYNTHESIS-4; then freeze a protocol for "why closed systems become thermal" (level 3) with a full session of its own.
+
+## 2026-12-24 · Session 44 · Five answers and two frozen plans
+
+[Five answers for FR01 to FR11](reconstruction/FIVE-ANSWERS.md), a condensation of the case pages with no new result. Protocols frozen and not executed: [R296](experiments/R296/PLAN.md) (why closed systems reach thermal states, FR71) and [R297](experiments/R297/PLAN.md) (local equations from cause and relativity, FR72). No evidence ID was assigned.
+
+~~~sh
+.venv/bin/python experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: execute R296. Target F03 decides whether the case can remove a ledger entry.

@@ -72,6 +72,8 @@ A choice is a change of wording or of what one case claims. None has been made.
 
 One more step needs an open question answered first: whether the case on the uncertainty relation ([FR43](FR43.md)) already fixes a smallest step of momentum. With it the numbers would be 123 and 283 ([details](../experiments/R289/F04.md)).
 
+The first eleven cases are put side by side in [five answers](FIVE-ANSWERS.md).
+
 ## The smallest number of laws
 
 It is not known here. What we can say is narrow. In one small quantum system, for one exact wording of 22 sentences, 13 of them give all 22 and no fewer of the 22 will do ([page](INDEPENDENCE.md)). Another wording gives another number.
