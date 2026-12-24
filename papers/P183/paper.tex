@@ -1,0 +1,130 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P183 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\eps}{\boldsymbol\epsilon}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What fixes how charge couples to slow light?}
+\textit{The zero-frequency limit, the next order, and why they do not force minimal coupling: a conditional reconstruction}
+
+\heading{Abstract}
+Light of very low frequency scatters from a free charged body in a way fixed by its total charge and mass. We derive this classically from Maxwell's equations, momentum conservation, Maxwell's momentum for light, a constant inertia, the absence of other forces and a bounded inner answer. The term linear in frequency depends also on spin and magnetic moment; this general statement is imported, and we check it at tree level for spin one half. Neither limit forces minimal coupling. All results are conditional. They are known physics (Thomson; Low; Gell-Mann and Goldberger), and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Five earlier cases of this project use the premise that charge couples to fields in the simplest way (MCP). We ask whether the low-frequency behaviour of light forces it, or only a part of it. Minimal coupling and the low-frequency formula are forbidden as unexamined premises. The parent results and the expected outcome were visible, so this is a reconstruction and not a blind derivation. Historical remarks are from memory. Domain: a body of size $R$ at rest on average, a weak plane wave $\mathbf E e^{-i\omega t}$ with $\omega R/c\ll1$, outgoing scattered waves, lowest order. SI units unless $\hbar=c=1$ is said.
+
+\heading{Premises}
+\textbf{MXW} light is a vector field obeying Maxwell's equations with some source (registered LGT, LIN, VEC, REL). \textbf{CON} energy and momentum are conserved. \textbf{MXS} the momentum that light carries through a surface is the one that Maxwell's theory gives. \textbf{NWT} the body as a whole has momentum $M\dot X$ for slow motion, $M$ constant, changed by the force on it. \textbf{NOF} nothing but the light field holds or pushes the body. \textbf{ISB} no matter or charge enters or leaves it. \textbf{IGP} the body's inner answer to the wave, electric and magnetic, stays bounded as $\omega\to0$. \textbf{NIW} no other wave comes in. For the linear term also \textbf{QM}, \textbf{GAU} and \textbf{ANR}: apart from one-particle poles the amplitude is analytic at zero frequency.
+
+That light is a vector field is read as part of the question. A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof or when the derivation does not use it. Otherwise it is unresolved.
+
+Registry models: A01 free charged body (F01); A02 linear term (F02); A03 field-strength couplings (F03).
+
+\newpage\banner{F01 / THE ZERO-FREQUENCY LIMIT}
+\titleline{Only charge and inertia survive}
+\textbf{Charge.} Maxwell's equations give $\partial_\mu J^\mu=0$; with ISB the total charge $q$ is constant. No separate conservation premise is used.
+
+\textbf{Force.} Take a sphere of radius $r$ with $R\ll r\ll c/\omega$. By CON and MXS the body gains the Maxwell stress through the sphere, less the change of field momentum inside. At first order in the wave the latter is a time derivative of products of static body fields and wave fields, so it carries a factor $\omega$. This is an order argument, not a bound. The cross stress of the uniform field $\mathbf E$ with the Coulomb field $\mathbf e=q\hat n/4\pi\epsilon_0r^2$ gives
+\[
+ \boxed{\oint\epsilon_0\big(\mathbf E\,\mathbf e+\mathbf e\,\mathbf E-{\bf 1}\,\mathbf E\cdot\mathbf e\big)\cdot\hat n\,dA=q\mathbf E.}
+\]
+A static multipole field of order $l\ge1$ gives a cross flux scaling as $r^{-l}$; the vacuum stress is divergence-free, so the flux is independent of $r$ and therefore zero. No force law is assumed.
+
+\textbf{Motion and wave.} NWT gives $\mathbf X=-q\mathbf E/M\omega^2$. The dipole is $\mathbf d=q\mathbf X+\mathbf d_{\rm int}$, and dipole radiation gives $f=\omega^2\,\eps'^*\!\cdot\mathbf d/4\pi\epsilon_0c^2E$. With IGP,
+\[
+ \boxed{f(0)=-\frac{q^2}{4\pi\epsilon_0Mc^2}\,\eps'^*\!\cdot\eps,\qquad\sigma=\frac{8\pi}{3}\Big(\frac{q^2}{4\pi\epsilon_0Mc^2}\Big)^2.}
+\]
+IGP asks slightly more than $\omega^2\mathbf d_{\rm int}\to0$, which is equivalent to the free value. It is close to the conclusion, but it is a condition on the inside and not a circle.
+
+\heading{Countermodels}
+\textit{IGP, electric:} a charged body with a permanent dipole $p$ free to turn (inertia $I$, perpendicular orientation) has $4\pi\epsilon_0c^2f=-q^2/M-p^2/I$.\\
+\textit{IGP, magnetic:} a free magnetic needle of moment $m$, without charge, is turned by the wave's magnetic field: $4\pi\epsilon_0f=-m^2/Ic^4$ at every small frequency.\\
+\textit{NOF:} a charge on a support spring $\omega_0$ has $\mathbf d\to q^2\mathbf E/M\omega_0^2$, so $f\to0$. Momentum including the support is conserved.\\
+\textit{NWT:} a body with momentum $\tau\ddot X$ and $\dot P=qE$ conserves momentum, and $f\propto1/\omega$.\\
+\textit{CON:} $M\ddot X=\lambda qE$, $\lambda\ne1$, while light carries Maxwell's momentum: $\lambda$ times the boxed value.\\
+\textit{MXS:} the same motion with light's momentum and energy $\lambda$ times Maxwell's: momentum is conserved. The field equations do not choose.\\
+\textit{So CON, MXS, NWT, NOF and IGP are needed.}\\
+\textit{Unresolved:} MXW for vector light, ISB, NIW. A scalar carrier with force $-g\nabla\phi$ would give $f\propto g^2\cos\theta/M$: $g^2/M$ survives, the polarisation factor does not.
+
+\newpage\banner{F02 / THE TERM LINEAR IN FREQUENCY}
+\titleline{Charge, mass, spin and magnetic moment}
+\heading{Imported theorem}
+Low and Gell-Mann--Goldberger (standard results, sources not opened): with relativity, a conserved current, quantum theory, ANR, the one-particle pole separated from all other states, parity and time reversal (otherwise an electric dipole moment also enters) and lowest order in the fine-structure constant $\alpha$, the term of order $\omega$ depends only on charge, mass, spin and magnetic moment. Polarisabilities start at $\omega^2$. No short general proof is given here.
+
+\heading{Exact tree check}
+Take $\hbar=c=1$, spin one half, mass $m$, charge $e$, $\alpha=e^2/4\pi$, vertex $\gamma^\mu+i\kappa\sigma^{\mu\nu}k_\nu/2m$ with incoming photon momentum $k$, so that $g=2(1+\kappa)$. The two tree diagrams, evaluated exactly at zero angle for a particle at rest, give
+\[
+ \boxed{f(\omega)=-\frac{\alpha}{m}\,\eps'^*\!\cdot\eps-i\,\frac{\alpha\kappa^2\omega}{2m^2}\,\boldsymbol\sigma\cdot(\eps'^*\times\eps)+O(\omega^2).}
+\]
+The first term does not contain $\kappa$. The second vanishes for the minimal Dirac particle and not for $\kappa\ne0$. So the linear term depends on the magnetic moment: two particles of equal charge, mass and spin with different $\kappa$ differ. The reviewer obtained the same slope in a second representation of the Dirac matrices.
+
+\heading{Limits of the statement}
+Only the forward value is checked; the angle dependence is taken from the theorem. Lowest order in the coupling matters: classical radiation damping also gives a linear term, of relative order $\omega q^2/4\pi\epsilon_0Mc^3$, which is of order $q^4$ in $f$. A moment precessing in the wave's magnetic field radiates an amplitude of order $\omega$; the spin-orbit part that turns $g$ into $g-2$ was not derived classically. Which of relativity, gauge invariance, quantum theory, analyticity, the separated pole, parity and time reversal are needed for this term is unresolved.
+
+\newpage\banner{F03 / THE CONVERSE}
+\titleline{The two limits do not force minimal coupling}
+MCP is registered as ``Charge couples to fields in the simplest (minimal) way''. It excludes added terms in the field strength $F$. The following keep relativity, gauge invariance, locality, charge conservation, Maxwell light, a gap and the zero-frequency value, and break MCP.
+
+\textbf{Pauli term,} $\propto\kappa\bar\psi\sigma^{\mu\nu}F_{\mu\nu}\psi$. The zeroth order is unchanged (F02). The linear term keeps the form given by the theorem, but its value changes with $\kappa$.
+
+\textbf{Field-squared terms} for a spin-zero charge, $F^2|\phi|^2$ or $(u^\mu F_{\mu\nu})^2$, $u$ the rest velocity. Their two-photon vertex is exactly of order $\omega^2$ at every angle:
+\[
+ \boxed{V(\omega,\theta)=\omega^2\,V(1,\theta),}
+\]
+so both the zeroth and the first order are unchanged.
+
+Hence the statement ``the two low-frequency limits imply minimal coupling'' is false. What the zeroth order fixes is $q^2/M$, with $q$ the Coulomb charge: not the sign of $q$, not the magnetic moment, not the response to $F$. For spin one half a measured Dirac value of the linear term would force $\kappa=0$; field-squared terms would still break MCP.
+
+\textbf{A structure the limits do not fix,} not a countermodel to MCP: a classical body with polarisability $\alpha_E$, which a composite of minimally coupled parts has, gives (equal polarisations)
+\[
+ f=-\frac{q^2}{4\pi\epsilon_0Mc^2}+\frac{\omega^2\alpha_E}{4\pi\epsilon_0c^2}+\dots
+\]
+
+\heading{The missing premise}
+``Charge couples to no field strength directly'' would close the gap, but it is MCP in other words. A route through renormalisability or the absence of a new length was not tried. The added terms are read as effective couplings at low energy; no claim is made that they are consistent at all energies.
+
+\newpage\banner{F04 / COHERENCE AND PRICE}
+\titleline{What this changes in the earlier cases}
+The ledger is read at commit \texttt{a276b31}. Five cases use MCP.
+\begin{center}
+\begin{tabular}{p{0.19\textwidth}p{0.36\textwidth}p{0.36\textwidth}}\toprule
+case & what it needs & what the limit gives\\ \midrule
+FR22 ($g=2$) & no Pauli term & nothing about $g$; MCP stays needed\\
+FR33 (flux step) & phase coupling $p-qA$, no extra loop current & $q^2/M$ only; effect of $F$ terms on the loop unresolved\\
+FR50 (radiation) & charge-only coupling at the motions allowed there & slow motion with a quiet interior only\\
+FR60 (junction) & flux couples to the phase & no phase\\
+FR32 (Hall) & the same & no phase; stays unresolved\\ \bottomrule
+\end{tabular}
+\end{center}
+FR48 leaves gauge invariance of interacting theories assumed; the quantum statement here assumes it, and the classical one assumes Maxwell's equations, which contain it. FR56 uses soft terms from external legs, a relative of ANR; no result of it is used and no loop arises. FR64 left the forward value at zero frequency free. For a free charged body with CON, MXS, NWT, NOF, ISB and IGP it is supplied by F01. This adds premises and removes none, and the recoiling body is treated at linear order only.
+
+\heading{Price}
+No ledger entry is removed, and MCP stays. CON, NWT and NOF are registered keys. New keys: \textbf{MXS}, ``The momentum that light carries through a surface is the one that Maxwell's theory gives''; \textbf{IGP}, ``The body's inner answer to the wave, electric and magnetic, stays bounded as the frequency goes to zero''; \textbf{ISB}, ``No matter or charge enters or leaves the body''; \textbf{ANR}, ``Apart from one-particle poles the scattering amplitude is analytic at zero frequency''.
+
+\heading{What can be removed}
+For the classical zero-frequency value: charge conservation is redundant given Maxwell and ISB (the second clause of ISB, that no charge leaves, does most of the work). MCP and quantum theory are redundant as inputs, since the derivation never uses them: the source in Maxwell's equations may contain any magnetisation and polarisation.
+
+\newpage\banner{F05 / ANSWER, CHECKS AND TESTS}
+\titleline{An experiment, and what it does not decide}
+\heading{Proton Compton scattering}
+The computed, not measured, zero-frequency cross section of the proton is $\sigma_T(m_e/m_p)^2\approx1.97\times10^{-35}$ m$^2$, with $\sigma_T=6.6524587051(62)\times10^{-29}$ m$^2$ from CODATA 2022 [1] and $m_p/m_e$ from memory. Mornacchi et al.\ [2] measured cross sections and a beam asymmetry at 86--140 MeV. The data depart from the Born term, a point charge with anomalous moment. Their fit, constrained by the Baldin sum rule, gives, in $10^{-4}$ fm$^3$,
+\[
+ \alpha_{E1}=10.99\pm0.16\pm0.47\pm0.17\pm0.34,\qquad\beta_{M1}=3.14\pm0.21\pm0.24\pm0.20\pm0.35
+\]
+(statistical, systematic, spin polarisability, model). At 100 MeV the forward term $k^2(\alpha_{E1}+\beta_{M1})$ is about a quarter of the Thomson length.
+
+The proton is composite, and its parts are taken to couple minimally. The data show structure that the slow-light value does not see; they are not evidence against MCP. The experiment decides no verdict of this paper: it tests neither $f(0)$ nor MCP for elementary charges. The extraction assumes the low-energy theorem and dispersion or effective-theory models.
+
+\heading{Verification, review and corrections}
+Exact symbolic checks: \texttt{python experiments/R294/check.py}; the reviewer's checks: \texttt{python experiments/R294/review\_independent.py}. No simulation and no new measurement was made. An internal review by a separate worker, not peer review, found a missing momentum premise, a countermodel that broke it, and an IGP that covered only the electric answer. These were corrected. A first list took charge conservation as a premise; a first sign in the tree check was wrong and the check caught it.
+
+\heading{Open questions}
+A proof of the quantum limit and linear term from stated premises. A premise that excludes field-strength couplings without restating MCP. Countermodels for MXW, ISB and NIW. A bound for the near-zone field momentum. Whether $F$ terms can change the flux step of FR33.
+
+\heading{References}
+\small
+{\sloppy [1] NIST, CODATA 2022, physics.nist.gov/cgi-bin/cuu/Value?sigmae (value page read). [2] Mornacchi et al., arXiv:2110.15691 (abstract, introduction and data passages read).\par}
+Thomson, Low, Gell-Mann and Goldberger: standard results, sources not opened. STO, the project's upstream theory text, was not searched. Also used: R294 (case page FR69).
+\finalpage
+\end{document}

@@ -2148,6 +2148,23 @@ graph TD
     P132_F02 --> P182_F04
     P118_F02 --> P182_F04
     P182_F01 --> P182_F05
+    P183_A01 --> P183_F01
+    P183_A02 --> P183_F02
+    P183_A03 --> P183_F03
+    P183_F01 --> P183_F03
+    P183_F02 --> P183_F03
+    P183_F01 --> P183_F04
+    P183_F02 --> P183_F04
+    P183_F03 --> P183_F04
+    P183_F01 --> P183_F05
+    P183_F03 --> P183_F05
+    P184_A01 --> P184_F01
+    P184_A02 --> P184_F02
+    P184_F01 --> P184_F03
+    P184_F02 --> P184_F03
+    P184_F02 --> P184_F04
+    P184_F02 --> P184_F05
+    P184_F03 --> P184_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4740,3 +4757,30 @@ graph TD
 | F03 | Distortions | CONDITIONAL | n=(1-p)n0(x)+(p/8)n0(x/2) with x=lambda0 w/(kB T); tired light reads s^3 n0(s lambda0 nu/(kB T_s)) by quantum energy or n0(lambda0 w/(kB T_s))/s by wave frequency | countermodels; no mechanism is claimed for the quantum-moving rule | R293 |
 | F04 | Coherence and price | CONDITIONAL | 324 to 328 base premises: EIK, FRE, SPA, TSL new to the ledger at a276b31 | bookkeeping of premises; not a physical law | R293 |
 | F05 | Temperature at redshift | CONDITIONAL | T(z)=T0(1+z); 5.13+-0.06 K measured at z=0.89 against 5.156 K | uniform isotropic universe; comoving cloud and observer; molecules excited by radiation alone; abstracts read | R293 |
+
+## [P183](../papers/P183/paper.pdf) · revision 1
+
+- **A01** Vector light obeying Maxwell's equations; energy and momentum conserved; light carries the momentum of Maxwell's theory; the whole body has momentum M v; no other force; nothing enters or leaves; bounded electric and magnetic inner answer; no other incoming wave.
+- **A02** Relativity, conserved current, quantum theory, analytic amplitude apart from a separated one-particle pole, parity and time reversal, lowest order in the coupling.
+- **A03** Gauge-invariant local effective couplings to the field strength added to a charged field or body.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Zero-frequency limit | CONDITIONAL | f(0)=-q^2/(4 pi eps0 M c^2) eps'*.eps | body at rest, weak wave, wavelength much larger than the body; near-zone step by order argument | R294 |
+| F02 | Linear term | CONDITIONAL | f=-(alpha/m) eps'*.eps - i alpha kappa^2 omega/(2 m^2) sigma.(eps'* x eps)+O(omega^2) | hbar=c=1; spin 1/2, forward, tree level; general dependence imported | R294 |
+| F03 | Field-strength couplings | COUNTEREXAMPLE | V(omega,theta)=omega^2 V(1,theta): the two limits do not imply minimal coupling | spin-0 F^2 and (u F)^2 terms; Pauli term keeps the zeroth order only | R294 |
+| F04 | Coherence and price | CONDITIONAL | no ledger premise removed; MCP stays in FR22, FR32, FR33, FR50, FR60 | ledger at commit a276b31 | R294 |
+| F05 | Proton Compton scattering | CONDITIONAL | sigma_p=sigma_T (m_e/m_p)^2 = 1.97e-35 m^2 (computed) | composite body; the experiment decides no verdict row | R294 |
+
+## [P184](../papers/P184/paper.pdf) · revision 1
+
+- **A01** One dimensionless strength defined at every momentum scale; its value at one scale fixes it at all others; no other dimensional constant in the window; differentiable; for the logarithm the rate is b g^2+O(g^3), b nonzero.
+- **A02** Static interaction of two point-like test charges through one neutral light field only; relativistic theory and vacuum with a finite invariant speed, gauge symmetry of light with its conserved current, quantum theory, homogeneity, positive norm, energy bounded below, unsubtracted spectral form; massive states for strict growth.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Flow between scales | CONDITIONAL | dg/dln mu=beta(g); g=g0/(1-b g0 ln(mu/mu0)) at lowest order | consistency alone allows beta=0 | R295 |
+| F02 | Direction of the change | CONDITIONAL | d(Q^2 D)/dQ^2=int s rho/(Q^2+s)^2 ds >=0 | neutral carrier; charged carriers imported | R295 |
+| F03 | No change | CONDITIONAL | rho=0 or beta(g)=0 at the actual g | listed models, two imported | R295 |
+| F04 | Scale freedom against charged matter | CONDITIONAL | a measured strength without any scale is constant, so rho=0 | SCL read as a statement about the measured strength | R295 |
+| F05 | Measured change | CONDITIONAL | Delta alpha(-6.07)-Delta alpha(-1.81)=(440+-58+-43+-30)e-5 | quoted from the OPAL abstract; spacelike momenta in GeV^2 | R295 |

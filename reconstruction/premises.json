@@ -1863,6 +1863,66 @@
    "text": "Along one ray, every place where the light last exchanged frequency with matter has the same temperature divided by 1+z",
    "origin": "new",
    "class": "domain"
+  },
+  "MXS": {
+   "text": "The momentum that light carries through a surface is the one that Maxwell’s theory gives",
+   "origin": "imported",
+   "class": "law"
+  },
+  "IGP": {
+   "text": "The body’s inner answer to the wave, electric and magnetic, stays bounded as the frequency goes to zero",
+   "origin": "new",
+   "class": "domain"
+  },
+  "ISB": {
+   "text": "No matter or charge enters or leaves the body",
+   "origin": "new",
+   "class": "domain"
+  },
+  "ANR": {
+   "text": "Apart from one-particle poles the scattering amplitude is analytic at zero frequency",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SCD": {
+   "text": "A dimensionless strength is defined at every momentum scale; for two test charges it is Q² times their static interaction",
+   "origin": "new",
+   "class": "definition"
+  },
+  "ONG": {
+   "text": "The strength at one scale fixes it at every other",
+   "origin": "new",
+   "class": "law"
+  },
+  "NOM": {
+   "text": "No other dimensional constant enters the rate in the stated momentum window",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "DRS": {
+   "text": "The relation between two scales is differentiable",
+   "origin": "new",
+   "class": "law"
+  },
+  "WCS": {
+   "text": "At weak strength the rate is bg² + O(g³) with b ≠ 0",
+   "origin": "imported",
+   "class": "law"
+  },
+  "FAL": {
+   "text": "The spectral form needs no subtraction and no added polynomial",
+   "origin": "new",
+   "class": "law"
+  },
+  "VPL": {
+   "text": "Light creates states of positive mass from the vacuum",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NEU": {
+   "text": "The carrier’s field strength is itself observable",
+   "origin": "imported",
+   "class": "domain"
   }
  },
  "laws": {
@@ -5211,6 +5271,158 @@
     "NOO": [
      "REDUNDANT",
      "experiments/R293/F02.md"
+    ]
+   }
+  },
+  "FR69": {
+   "title": "Charge and slow light",
+   "answer": "Very slow light pushes a free charged body as a whole. The light it scatters then depends only on its charge and mass, if field and body exchange momentum without loss, the body as a whole obeys Newton’s law, nothing holds it, and its inside answers in a bounded way. This does not force the rule of minimal coupling.",
+   "status": "reviewed",
+   "page": "reconstruction/FR69.md",
+   "run": "experiments/R294/RUN-001.md",
+   "review": "experiments/R294/review.md",
+   "verdicts": {
+    "CON": [
+     "NEEDED",
+     "experiments/R294/F01.md"
+    ],
+    "NWT": [
+     "NEEDED",
+     "experiments/R294/F01.md"
+    ],
+    "NOF": [
+     "NEEDED",
+     "experiments/R294/F01.md"
+    ],
+    "MXS": [
+     "NEEDED",
+     "experiments/R294/F01.md"
+    ],
+    "IGP": [
+     "NEEDED",
+     "experiments/R294/F01.md"
+    ],
+    "ISB": [
+     "UNRESOLVED",
+     "experiments/R294/F01.md"
+    ],
+    "ANR": [
+     "UNRESOLVED",
+     "experiments/R294/F02.md"
+    ],
+    "NIW": [
+     "UNRESOLVED",
+     "experiments/R294/F01.md"
+    ],
+    "LGT": [
+     "UNRESOLVED",
+     "experiments/R294/F01.md"
+    ],
+    "LIN": [
+     "UNRESOLVED",
+     "experiments/R294/F01.md"
+    ],
+    "VEC": [
+     "UNRESOLVED",
+     "experiments/R294/F01.md"
+    ],
+    "REL": [
+     "UNRESOLVED",
+     "experiments/R294/F01.md"
+    ],
+    "GAU": [
+     "UNRESOLVED",
+     "experiments/R294/F02.md"
+    ],
+    "CHG": [
+     "REDUNDANT",
+     "experiments/R294/F01.md"
+    ],
+    "MCP": [
+     "REDUNDANT",
+     "experiments/R294/F01.md"
+    ],
+    "QM": [
+     "REDUNDANT",
+     "experiments/R294/F01.md"
+    ]
+   }
+  },
+  "FR70": {
+   "title": "Strength of a force and scale",
+   "answer": "Agreement between scales does not force the strength of a force to change. With one nonzero coefficient it changes with the logarithm of the scale at weak strength. For a force carried by neutral quanta between point-like charges it grows, under listed premises on norms, relativity and the absence of other forces. For charged carriers the direction is imported.",
+   "status": "reviewed",
+   "page": "reconstruction/FR70.md",
+   "run": "experiments/R295/RUN-001.md",
+   "review": "experiments/R295/review.md",
+   "verdicts": {
+    "SCD": [
+     "UNRESOLVED",
+     "experiments/R295/F01.md"
+    ],
+    "ONG": [
+     "NEEDED",
+     "experiments/R295/F01.md"
+    ],
+    "NOM": [
+     "NEEDED",
+     "experiments/R295/F01.md"
+    ],
+    "DRS": [
+     "NEEDED",
+     "experiments/R295/F01.md"
+    ],
+    "WCS": [
+     "NEEDED",
+     "experiments/R295/F01.md"
+    ],
+    "PNT": [
+     "NEEDED",
+     "experiments/R295/F02.md"
+    ],
+    "PSN": [
+     "NEEDED",
+     "experiments/R295/F02.md"
+    ],
+    "NOF": [
+     "NEEDED",
+     "experiments/R295/F02.md"
+    ],
+    "FAL": [
+     "NEEDED",
+     "experiments/R295/F02.md"
+    ],
+    "VPL": [
+     "NEEDED",
+     "experiments/R295/F02.md"
+    ],
+    "NEU": [
+     "UNRESOLVED",
+     "experiments/R295/F02.md"
+    ],
+    "BOO": [
+     "UNRESOLVED",
+     "experiments/R295/F02.md"
+    ],
+    "FIN": [
+     "UNRESOLVED",
+     "experiments/R295/F02.md"
+    ],
+    "BND": [
+     "UNRESOLVED",
+     "experiments/R295/F02.md"
+    ],
+    "GAU": [
+     "UNRESOLVED",
+     "experiments/R295/F02.md"
+    ],
+    "QM": [
+     "UNRESOLVED",
+     "experiments/R295/F02.md"
+    ],
+    "HOM": [
+     "UNRESOLVED",
+     "experiments/R295/F02.md"
     ]
    }
   }

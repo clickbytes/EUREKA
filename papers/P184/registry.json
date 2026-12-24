@@ -1,0 +1,68 @@
+{
+  "paper": "P184",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One dimensionless strength defined at every momentum scale; its value at one scale fixes it at all others; no other dimensional constant in the window; differentiable; for the logarithm the rate is b g^2+O(g^3), b nonzero.",
+    "A02": "Static interaction of two point-like test charges through one neutral light field only; relativistic theory and vacuum with a finite invariant speed, gauge symmetry of light with its conserved current, quantum theory, homogeneity, positive norm, energy bounded below, unsubtracted spectral form; massive states for strict growth."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Flow between scales",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "dg/dln mu=beta(g); g=g0/(1-b g0 ln(mu/mu0)) at lowest order",
+      "domain": "consistency alone allows beta=0",
+      "check": "R295"
+    },
+    {
+      "id": "F02",
+      "model": "Direction of the change",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02"
+      ],
+      "expression": "d(Q^2 D)/dQ^2=int s rho/(Q^2+s)^2 ds >=0",
+      "domain": "neutral carrier; charged carriers imported",
+      "check": "R295"
+    },
+    {
+      "id": "F03",
+      "model": "No change",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "F02"
+      ],
+      "expression": "rho=0 or beta(g)=0 at the actual g",
+      "domain": "listed models, two imported",
+      "check": "R295"
+    },
+    {
+      "id": "F04",
+      "model": "Scale freedom against charged matter",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F02"
+      ],
+      "expression": "a measured strength without any scale is constant, so rho=0",
+      "domain": "SCL read as a statement about the measured strength",
+      "check": "R295"
+    },
+    {
+      "id": "F05",
+      "model": "Measured change",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F02",
+        "F03"
+      ],
+      "expression": "Delta alpha(-6.07)-Delta alpha(-1.81)=(440+-58+-43+-30)e-5",
+      "domain": "quoted from the OPAL abstract; spacelike momenta in GeV^2",
+      "check": "R295"
+    }
+  ]
+}
