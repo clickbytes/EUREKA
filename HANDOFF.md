@@ -1,5 +1,7 @@
 # Current checkpoint · 2026-12-24
 
+[Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Session 24](FINDINGS/session-24.md)
+
 [Next 30 minutes · R216](docs/STO-R216-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
 
 [Session 23 · Sharing patterns and finite-window clocks](FINDINGS/session-23.md) · [P105](papers/P105/paper.pdf) · [S4 note](docs/STO-S4-TRANSFER.md) · [R216 plan](experiments/R216/PLAN.md)
@@ -1241,3 +1243,16 @@ git diff 2aa4dcc HEAD --check
 ~~~
 
 Next action — execute [R216/F01](experiments/R216/PLAN.md) under 2579454. Normalize both channels using the same reciprocal gain per window. How much gain uncertainty removes separation, and does a shared reference change the threshold? No R216 result is asserted.
+
+## 2026-12-24 · Session 24 · R217–R219
+
+[Summary](FINDINGS/session-24.md). Plans cf68641, fd49406 and b2d325e. Evidence E-172–174, papers P106–P108, atlas chapter 35 for R217 only. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4 read only. Separate workers wrote and reviewed R218 and R219. Two scope corrections are recorded. `tools/render.sh` now accepts paper IDs. R216 needs a new paper number.
+
+~~~sh
+.venv/bin/python tools/atlas_coverage.py --write
+.venv/bin/python tools/check.py --analytical --write
+sh tools/render.sh P107 P108
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: the owner adopted the [reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md). Execute R220 to R230 under the protocols frozen in 176964b, then the joint premise matrix.

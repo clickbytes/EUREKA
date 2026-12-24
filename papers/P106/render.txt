@@ -1,0 +1,21 @@
+Thu Dec 24 00:34:51 UTC 2026
+cf6864148e13ad9b7e909998f624f950d072827f
+Tectonic 0.17.0
+pdftocairo version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
++ cd papers/P106
++ tectonic --only-cached paper.tex
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "paper.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper.pdf` (69.490234375 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+++ pdfinfo paper.pdf
+++ awk '/^Pages:/{print $2}'
++ pages=6
++ pdftocairo -f 6 -l 6 -singlefile -png -r 180 paper.pdf final-equations
++ pdftocairo -f 6 -l 6 -svg paper.pdf final-equations.svg
++ pdftoppm -scale-to 790 -png paper.pdf /tmp/r217/P106/page
++ pdftotext -layout paper.pdf /tmp/r217/P106/text

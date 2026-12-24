@@ -1,0 +1,6 @@
+PASS R218 F01 and F05: action, gauge, SI sign, orthogonality, conformal force and Maxwell flux
+R218 F02/F03 charge parity, false scalar witnesses, Jacobians, norm gradients and gain/zero branches PASS
+PASS R218/F04 signed-charge direction, composition inversion, scale and degenerate branches
+PASS independent raw release, odd mass ratio and gradient, common even-channel closure
+PASS R218 independent review F01-F05
+PASS R218 F01–F05

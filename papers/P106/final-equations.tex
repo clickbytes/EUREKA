@@ -1,0 +1,46 @@
+\titleline{Composition-dependent release gradient}
+\small
+Positive smooth scales $\Lambda,v$ in kg with fixed nonnegative response rows,
+$m_i=a_i\Lambda+b_i v$, $z=v/\Lambda$, $\delta=\ln z$,
+$f_i=b_i z/(a_i+b_i z)$. Write $g=\nabla\delta$,
+$H=\nabla^2\delta$ and $Q=gg^\top$ in a flat common laboratory.
+\heading{F01--02 \quad Second derivatives and fresh rest releases}
+Under the passive timelike action, with common metric and matched release,
+\[
+ \boxed{J_{ij}=-c^2\nabla^2\ln(m_i/m_j)
+ =-c^2(f_i-f_j)[H+(1-f_i-f_j)Q].}
+\]
+In curved spacetime use the restricted covariant Hessian with locally parallel
+common velocity extension, or retain the correction
+$-(U h_{ij})\nabla_\xi U$.
+\heading{F03 \quad Three calibrated composition fractions}
+For pairwise distinct fractions let $B_{ij}=-J_{ij}/[c^2(f_i-f_j)]$.
+\[
+ \boxed{Q=\frac{B_{ij}-B_{ik}}{f_k-f_j},\quad
+ H=B_{ij}-(1-f_i-f_j)Q.}
+\]
+$Q=Q^\top\succeq0$, $\operatorname{rank}Q\le1$;
+first-order release must reproduce $Q=gg^\top$ with its measured $g$.
+\heading{F04 \quad Point clock ratios}
+For $R_i=\kappa_i m_i$ with stable factors and common event multiplier,
+$J_{ij}=-c^2\nabla^2\ln(R_i/R_j)$.
+For corrected calibrated ratio $r$,
+\[
+ z=\frac{a_i-r a_j}{r b_j-b_i}.
+\]
+At two events with stable unknown gains define $D_i=(R_i/R_j)_Q/(R_i/R_j)_P$,
+$q_i(z)=a_i+b_i z$, $d_i=b_i a_j-a_i b_j$.
+\[
+ \boxed{\frac{q_k(z_P)}{q_i(z_P)}
+   =\frac{d_k}{d_i}\frac{D_i-1}{D_k-1}.}
+\]
+Use distinct rows, nonzero drift, nonzero denominators and positive finite inverses.
+\heading{F05 \quad Unknown composition coefficients}
+\[
+ \boxed{\begin{gathered}
+ \Lambda'=\Lambda-\epsilon v,\quad v'=v,\quad
+ (a_i',b_i')=(a_i,b_i+\epsilon a_i),\\
+ m_i'=m_i,\qquad z'=\frac{z}{1-\epsilon z},\quad 0<\epsilon z<1 .
+ \end{gathered}}
+\]
+The physical mass responses may agree with different ratio derivatives.

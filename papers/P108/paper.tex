@@ -1,0 +1,184 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P108 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{When a variable mass becomes a metric for waves}
+\textit{A scalar-wave test of the mass and metric correspondence in Special Theory of Objectivity}
+
+\heading{Abstract}
+A positive variable mass $m=m_0\Omega$ on a metric $g$ gives the same point-particle action as the constant mass $m_0$ on $\Omega^2g$. We add a linear scalar wave equation with curvature coupling $\xi$. With the field weight $\Omega^{-1}$, the two wave operators agree exactly when $(6\xi-1)\Box_g\Omega=0$. This holds for every $\Omega$ at $\xi=1/6$. At other $\xi$ it holds only for $\Box_g\Omega=0$. Among power weights, $\Omega^{-1}$ is forced for an operator identity. The results are implications of the added equation.
+
+\heading{A01 \quad Premises}
+\textit{STO:} positive masses $m_i=a_i\Lambda+b_iv$ with smooth positive scales, fixed nonnegative nonzero rows, and the point-mass action. \textit{New:} a neutral complex test field on a prescribed four-dimensional Lorentzian metric obeys
+\[
+ D_{g,\xi,m}\psi=\left(\Box_g-\xi R_g-\frac{m^2c^2}{\hbar^2}\right)\psi=0 .
+\]
+STO does not supply this equation. The signature is $(-,+,+,+)$, coordinates are in metres, $\Box_g=\nabla_\mu\nabla^\mu$, $\xi$ is a real dimensionless constant, and $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$. There is no backreaction or detector coupling. All operator coefficients have units m$^{-2}$.
+
+\heading{F01 \quad The exact operator identity}
+Let $\Omega>0$ be smooth and dimensionless, $\tilde g=\Omega^2g$, $\tilde\psi=\Omega^{-1}\psi$, $m_0>0$ constant and $W=\Box_g\Omega/\Omega$. The inverse metric scales by $\Omega^{-2}$ and the volume density by $\Omega^4$. Expanding the divergence cancels the crossed gradient terms:
+\[
+ \Box_{\tilde g}(\Omega^{-1}\psi)=\Omega^{-3}(\Box_g-W)\psi .
+\]
+With $\phi=d\ln\Omega$, the connection changes by $C^\rho_{\mu\nu}=\delta^\rho_\mu\phi_\nu+\delta^\rho_\nu\phi_\mu-g_{\mu\nu}\phi^\rho$. Contracting the changed Ricci tensor and using $\nabla_\mu\phi^\mu+\phi^2=W$ gives $\Omega^2R_{\tilde g}=R_g-6W$. Therefore
+\[
+ \boxed{D_{\tilde g,\xi,m_0}\tilde\psi=\Omega^{-3}
+ \left[D_{g,\xi,m}+\frac{m^2c^2}{\hbar^2}
+ -\Omega^2\frac{m_0^2c^2}{\hbar^2}+(6\xi-1)W\right]\psi .}
+\]
+\newpage\banner{F01 / CRITERION}
+\titleline{Which masses can be absorbed}
+The two operators agree on all smooth local test fields, after the stated weight, exactly when the added coefficient vanishes:
+\[
+ \frac{m^2c^2}{\hbar^2}=\Omega^2\frac{m_0^2c^2}{\hbar^2}+(1-6\xi)W .
+\]
+The right side must be positive. For the point-action choice $m=m_0\Omega$ the coefficient is $(6\xi-1)W$. So point-particle equivalence extends to this wave operator exactly when $(6\xi-1)\Box_g\Omega=0$: always at $\xi=1/6$, and otherwise only for $\Box_g\Omega=0$. The d'Alembertian is that of the original metric $g$.
+
+Equality on one selected wave is weaker than operator equality. Boundary and initial data must be carried through the same field map. Detector couplings need their own transformation law.
+
+\heading{The weight is forced}
+For a weight $\Omega^w$ the transformed box, up to the factor $\Omega^{w-2}$, contains the first-order term $2(w+1)\,g(\mathrm{grad}\ln\Omega,\mathrm{grad}\psi)$. Curvature and mass terms cannot cancel it. For nonconstant $\Omega$, an operator identity with a power weight forces $w=-1$.
+
+\heading{Flat-background controls}
+Take $g$ flat, $z$ a spatial coordinate, $\ell>0$ a length and a patch with $\Omega>0$.
+\begin{center}
+\begin{tabular}{lll}
+$\Omega$ & $W$ & $R_{\tilde g}$\\ \hline
+positive constant & $0$ & $0$\\
+$1+z/\ell$ & $0$ & $0$\\
+$1+z^2/\ell^2$ & $2/(\ell^2+z^2)$ & $-12\ell^4/(\ell^2+z^2)^3$\\
+$\ell/z,\quad z>0$ & $2/z^2$ & $-12/\ell^2$
+\end{tabular}
+\end{center}
+The affine profile changes the metric and still leaves no residual at any $\xi$. In a curved background the exception is the covariant equation $\Box_g\Omega=0$. It is not a flatness condition. A direct Christoffel computation confirms the sign and the factor six. A time-dependent profile checks the Lorentzian sign.
+
+\heading{What the premise adds}
+The point action fixes $m=m_0\Omega$. It says nothing about $\xi$. The value $\xi=1/6$ is therefore an extra choice, and nothing here derives it from STO.
+
+\newpage\banner{F02 / AMPLITUDE AND PHASE}
+\titleline{When phase gradients follow mass rays}
+\heading{A02 \quad A nonvanishing patch}
+Write $\psi=A e^{iS/\hbar}$ with smooth $A>0$ and real $S$ in J s. Set $p_\mu=\nabla_\mu S$ and $p^2=g^{\mu\nu}p_\mu p_\nu$. Nodes and patches without a smooth phase are excluded. The real and imaginary parts of the wave equation are exactly
+\[
+ \boxed{p^2+m^2c^2+\hbar^2\left(\xi R-\frac{\Box A}{A}\right)=0,
+ \qquad \nabla_\mu(A^2p^\mu)=0 .}
+\]
+
+\heading{Exact ray form}
+Define $M^2=m^2+(\hbar^2/c^2)(\xi R-\Box A/A)$. Where $M^2>0$ and $p^\sharp$ is future timelike, put $M>0$ and $U=p^\sharp/M$. Then $U\!\cdot U=-c^2$. Since $\nabla_\nu p_\mu=\nabla_\mu p_\nu$, differentiating $p^2=-M^2c^2$ gives
+\[
+ \nabla_UU=-c^2P\,\mathrm{grad}\ln M,
+ \qquad P=I+U\otimes U^\flat/c^2 .
+\]
+$M$ depends on the amplitude and the curvature. It is not the material mass $m$.
+
+\heading{Leading limit}
+The point-action force with $\ln m$ needs $P\,\mathrm{grad}\ln(M/m)\to0$, and the selected phase-gradient branch must converge. A small relative correction alone does not bound its derivative. One sufficient case: fixed smooth $g,m,\xi$ on a compact nonvanishing patch, a positive lower bound on $m$, and bounded $\Box A/A$ with bounded first derivatives as $\hbar\to0$.
+
+\heading{Null and spacelike branches}
+If $M^2=0$, normalization by $M$ is not available. On an open region with nonzero $p$ the rays are null. If $M^2<0$, $p^\sharp$ is spacelike. For $m=0$, a null geodesic is recovered only when $p$ is nonzero and the corrections are small against a chosen momentum scale.
+
+In flat spacetime take $\kappa>|k|>0$ in m$^{-1}$, $\psi=e^{\kappa x+iky}$ and $m^2c^2/\hbar^2=\kappa^2-k^2>0$. This solves the wave equation exactly, with $p^2=\hbar^2k^2>0$. A massive wave can thus have a spacelike phase gradient. The field $\psi=e^{\kappa y+ik(x-x^0)}$ with $m^2c^2/\hbar^2=\kappa^2$ has $p^2=0$. These are local witnesses, with no finite-energy claim.
+
+\newpage\banner{F03 / CURRENT}
+\titleline{Conserved flux and its conformal weight}
+For real $m^2$ and $\xi R$ the current
+\[
+ j^\mu=\frac{\hbar}{2i}\left(\psi^*\nabla^\mu\psi-\psi\nabla^\mu\psi^*\right),
+ \qquad\nabla_\mu j^\mu=0,
+\]
+is conserved. On an amplitude-phase patch $j^\mu=A^2p^\mu$. Under $\tilde g=\Omega^2g$, $\tilde\psi=\Omega^{-1}\psi$ the phase is unchanged and
+\[
+ \tilde j^\mu=\Omega^{-4}j^\mu,\qquad
+ \sqrt{|\tilde g|}\,\tilde j^\mu=\sqrt{|g|}\,j^\mu .
+\]
+On a spacelike slice with future unit normal $n$ and $\rho=-n_\mu j^\mu$ one has $\tilde\rho=\Omega^{-3}\rho$ and $d\tilde\Sigma=\Omega^3d\Sigma$. The integrated flux agrees when it exists. This weight is algebraic. Solving the transformed equation still requires the F01 criterion.
+
+\heading{Transport along leading rays}
+For $p^\sharp=mU$ on the leading shell,
+\[
+ \boxed{\nabla_\mu(mA^2U^\mu)=0,\qquad
+ U(\ln A)=-\tfrac12\left[\nabla_\mu U^\mu+U(\ln m)\right].}
+\]
+The variable mass enters the amplitude weight. An exact finite-wavelength timelike branch uses $M$ instead.
+
+\heading{An exact exponential witness}
+In flat coordinates let $u_n=x^0-x^1$, $v_n=x^0+x^1$, $\alpha>0$ in m$^{-1}$, $P_0=m_0c/2$ and
+\[
+ \Omega=e^{\alpha u_n/2},\quad m=m_0\Omega,\quad
+ S=-P_0\left(\frac{e^{\alpha u_n}}{\alpha}+v_n\right),\quad A=1 .
+\]
+Then $p^2=-m^2c^2$ and $\Box S=0$, so $e^{iS/\hbar}$ solves the variable-mass equation with no eikonal approximation. Also $\Box\Omega=0$. The field $\Omega^{-1}e^{iS/\hbar}$ therefore solves the constant-mass equation on $\Omega^2g$ for every $\xi$.
+
+\heading{No general probability density}
+In flat spacetime with constant $m>0$, superpose two positive-energy modes:
+\[
+ \psi=2e^{-iE_1t/\hbar}-e^{-iE_2t/\hbar+ip_2x/\hbar},\quad
+ E_1=mc^2,\ E_2=3mc^2,\ p_2=2\sqrt2\,mc .
+\]
+At $t=x=0$, $\psi=1$ and $j^0=-mc<0$. The current alone is not a local Born density. Positive norms on suitable restricted solution spaces are not excluded.
+
+\newpage\banner{F04 / SEVERAL SPECIES}
+\titleline{One metric for more than one mass}
+\heading{A03 \quad Shared geometry and fixed references}
+All species use one $\Omega$, one $\xi$, the weight $\Omega^{-1}$ and fixed reference masses $M_i>0$. F01 gives operator equivalence for every species exactly when
+\[
+ \boxed{m_i^2=M_i^2\Omega^2+B,\qquad
+ B=(1-6\xi)\frac{\hbar^2}{c^2}W .}
+\]
+The shift $B$ of mass squared is common to all species. It vanishes at $\xi=1/6$ or $W=0$, and then $m_i/m_j=M_i/M_j$. The $M_i$ are the constant masses of the comparison operator. They are not the source masses where $\Omega=1$ unless $B$ vanishes there. Requiring $M_i=m_i$ at such a point would require $W=0$ there for $\xi\ne1/6$. For $M_i\ne M_j$,
+\[
+ \Omega^2=\frac{m_i^2-m_j^2}{M_i^2-M_j^2}>0 .
+\]
+All pairs must give the same $\Omega$, and the residual equation must hold for it. Equal references require equal masses. Point actions on the same metric and references require $B=0$.
+
+\heading{A nonuniversal witness at every $\xi\ne1/6$}
+In flat space take a mass $M>0$, any length $L>0$, $\Omega=e^{x/L}$, $\Delta=(1-6\xi)[\hbar/(McL)]^2$ and
+\[
+ \Lambda=M\sqrt{\Omega^2+\Delta},\qquad v=M\sqrt{4\Omega^2+\Delta},
+\]
+on $\Omega^2>\max(0,-\Delta)$. Rows $(1,0),(0,1)$ with references $M,2M$ satisfy the criterion. Yet the mass ratio varies:
+\[
+ \frac{d}{dx}\ln\frac v\Lambda=
+ \frac{3\Delta\,\Omega^2}{L(\Omega^2+\Delta)(4\Omega^2+\Delta)}\ne0 .
+\]
+These profiles are prescribed. No source equation produces them. Here $m_1$ at $x=0$ is $M\sqrt{1+\Delta}$, not $M$, and $x=0$ leaves the domain if $\Delta\le-1$. For the choice $L=\hbar/(Mc)$, the reduced Compton length, the leading ray limit of F02 is not available. At fixed $M_i$ and $\Omega$, $B$ is of order $\hbar^2$, so no leading-order difference between rays follows.
+
+\heading{No third row when a ratio varies}
+Put $s=B/\Omega^2$, $r_1=M_1^2$, $r_2=M_2^2$ on a connected region where $m_1/m_2$ varies. Then $r_1\ne r_2$, $s$ varies and the two response rows are independent. Let $m_3=\alpha m_1+\beta m_2$ with $\alpha\beta\ne0$. The criterion gives
+\[
+ 2\alpha\beta\sqrt{(r_1+s)(r_2+s)}
+ =M_3^2-\alpha^2r_1-\beta^2r_2+(1-\alpha^2-\beta^2)s .
+\]
+So $(r_1+s)(r_2+s)=(q+ws)^2$ on an interval, for constants $q,w$. Hence $w^2=1$, $2qw=r_1+r_2$, $q^2=r_1r_2$, giving $(r_1-r_2)^2=0$. This is a contradiction. If $m_3=km_1$ with $k>0$, then $(k^2-1)s=M_3^2-k^2r_1$, so $k=1$, $M_3=M_1$. The same holds for the second row. At most two distinct rows exist. Three pairwise nonproportional rows force constant ratios. With equal references the ratios are 1 for any $s$, constant or not.
+
+\newpage\banner{F05 / SCALAR AND MAXWELL}
+\titleline{A wave the fixed field map does not carry}
+Take $g$ flat, $\Omega=\ell/z$ on $z>0$, $m=m_0\Omega$ and $m_0c\ell/\hbar=\sqrt2$. For real $k$ in m$^{-1}$,
+\[
+ \psi=(z/\ell)^2e^{ik(x^1-x^0)}
+\]
+solves $D_{g,\xi,m}\psi=0$ for every $\xi$. Its image $\tilde\psi=(z/\ell)^3e^{ik(x^1-x^0)}$ obeys
+\[
+ \boxed{D_{\tilde g,\xi,m_0}\tilde\psi
+ =2(6\xi-1)\frac{z^3}{\ell^5}e^{ik(x^1-x^0)} .}
+\]
+This is zero at $\xi=1/6$ and nonzero everywhere on the patch at $\xi=0$. No wavelength limit is used.
+
+The obstruction is for the stipulated map $\tilde\psi=\Omega^{-1}\psi$. For $\tilde\psi=(z/\ell)^ne^{ik(x^1-x^0)}$ the residual is $(n^2-3n+12\xi-2)z^n\ell^{-n-2}e^{ik(x^1-x^0)}$. At $\xi=0$ it vanishes for $n=(3\pm\sqrt{17})/2$. So this solution has an image in the constant-mass equation, but not through a power-weight operator identity.
+
+\heading{A04 \quad Source-free Maxwell comparison}
+Separately assume $dF=0$ and $d\star F=0$ in four dimensions with a fixed two-form $F=dA_{\rm em}$. The Hodge map on two-forms is conformally invariant. The field $A_{\rm em}=A_0\cos[k(x^1-x^0)]\,dx^2$, $k\ne0$, solves both descriptions on the same $\Omega$. So under the stipulated scalar map one geometry carries the light wave and not the minimally coupled massive wave. Both are carried when $(6\xi-1)W=0$, with correspondingly mapped data. P107/F05 treats the sourced case.
+
+\heading{What remains to be calibrated}
+Source preparation, detector coupling, clock transitions and amplitude normalization need their own laws. Scalar current and electromagnetic flux are distinct measurements. No phase measurement or detector model is claimed.
+
+\heading{Evidence, corrections and sources}
+Exact symbolic checks cover the curvature sign from Christoffel symbols, a nonflat base metric, the amplitude-phase split, the witnesses, the current weight and the third-row obstruction. The third-row proof covers all admissible rows; its code checks the polynomial step and one example row. A first control file named \textit{operator.py} shadowed a Python standard-library module and failed on import. Renaming it fixed the failure without changing a formula.
+
+{\sloppy STO \texttt{27f8d86}, S2, E2, T2--T3, E6d, E11. EUREKA \texttt{987dd05}, P031/F01--F02, P036/F01, P037/F01, P107/F05, R177. R219 plan \texttt{b2d325e}. The conformal transformation is a standard result, derived here; no external source was opened. Novelty is unresolved.\par}
+
+Replay: \texttt{python experiments/R219/check.py}.
+\finalpage
+\end{document}

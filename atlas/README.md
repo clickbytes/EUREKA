@@ -1150,6 +1150,42 @@ graph TD
     P105_A01 --> P105_F05
     P105_A04 --> P105_F05
     P105_F01 --> P105_F05
+    P106_A01 --> P106_F01
+    P031_F02 --> P106_F01
+    P106_F01 --> P106_F02
+    P106_A02 --> P106_F02
+    P031_F01 --> P106_F02
+    P106_F02 --> P106_F03
+    P106_A03 --> P106_F03
+    P106_F01 --> P106_F04
+    P106_A03 --> P106_F04
+    P106_F01 --> P106_F05
+    P106_F04 --> P106_F05
+    P107_A01 --> P107_F01
+    P031_F01 --> P107_F01
+    P107_F01 --> P107_F02
+    P107_A02 --> P107_F02
+    P107_F02 --> P107_F03
+    P106_F02 --> P107_F03
+    P107_F02 --> P107_F04
+    P107_A03 --> P107_F04
+    P106_F04 --> P107_F04
+    P107_F01 --> P107_F05
+    P107_A01 --> P107_F05
+    P108_A01 --> P108_F01
+    P031_F01 --> P108_F01
+    P036_F01 --> P108_F01
+    P037_F01 --> P108_F01
+    P108_F01 --> P108_F02
+    P108_A02 --> P108_F02
+    P108_F02 --> P108_F03
+    P108_A01 --> P108_F03
+    P108_F01 --> P108_F04
+    P108_A03 --> P108_F04
+    P031_F02 --> P108_F04
+    P108_F01 --> P108_F05
+    P108_A04 --> P108_F05
+    P107_F05 --> P108_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2502,3 +2538,46 @@ graph TD
 | F03 | One-way separation | CONDITIONAL | x=(1,1,1) gives pair range (1/2,2) and common range (1/3,3). | At u=5/2 the pair arm fails. At u=1 both arms admit the same raw triples with different gains. | R214 |
 | F04 | Box decision and tolerance | CONDITIONAL | lᵤ<Mₖ(H) and Hᵤ>1/Mₖ(1/l). Nominal line fit iff exp(4ε)>max(u/Mₖ(x),1/(u Mₖ(1/x))). | Require nonempty projected intervals [l,H]. For F03 at u=5/2 the pair arm requires ε>ln(5/4)/4. | R214 |
 | F05 | Minimum gate complexity | CONDITIONAL | Minimum sum of connected components across the three windows equals four in either arm. | One interrupted recording suffices. Three unbroken intervals realize neither arm. No inference of elapsed time. | R214 |
+
+## [P106](../papers/P106/paper.pdf) · revision 1
+
+- **A01** Positive twice differentiable mass scales Lambda and v, fixed nonnegative response rows and positive masses; delta=ln(v/Lambda).
+- **A02** Passive timelike mass action and common metric, co-located equal-velocity release; spatial interpretation in one inertial flat lab with equal rest initial velocities at neighboring points.
+- **A03** Known local composition fractions for differential inversion. For clock inversion, fixed mass-proportional rates with specified stable calibration factors and point samples.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Second derivatives of S2 | CONDITIONAL | Hess ln(m_i/m_j)=(f_i-f_j)[Hess delta+(1-f_i-f_j) grad delta⊗grad delta] | positive masses on smooth fields; distinct fractions only needed for division | R217 |
+| F02 | Differential release gradient | CONDITIONAL | D(a_i-a_j)=-c² Hess ln(m_i/m_j) in matched flat rest release | fresh release field, common metric and no other forces; no general worldline deviation inference | R217 |
+| F03 | Three composition contrasts | CONDITIONAL | B_ij=H+(1-f_i-f_j)Q; Q=(B_ij-B_ik)/(f_k-f_j); H=B_ij-(1-f_i-f_j)Q; Q=g gᵀ | three distinct known fractions; PSD and rank at most one; match g from first derivatives | R217 |
+| F04 | Calibrated point clock ratios | CONDITIONAL | z=(a_i-r a_j)/(r b_j-b_i), r=m_i/m_j; (D_i-1)/(D_k-1)=det(i,j) q_k(z1)/(det(k,j) q_i(z1)) | positive point samples; nonproportional rows; stable unknown row gains for the three-row drift comparison; nonzero drift | R217 |
+| F05 | Uncalibrated composition ambiguity | CONDITIONAL | Lambda'=Lambda-εv, v'=v, a_i'=a_i, b_i'=b_i+εa_i; z'=z/(1-εz) | ε>0, εz<1 on region, unknown response coefficients; fixed independent calibrated rows rule out mixing | R217 |
+
+## [P107](../papers/P107/paper.pdf) · revision 1
+
+- **A01** Common prescribed Lorentzian metric, positive smooth two-scale masses and minimally coupled point action with constant signed charge and external one-form A; fixed endpoints, no self-field or backreaction.
+- **A02** Matched opposite-charge pairs with identical mass profiles and common event, velocity and external field. Spatial derivatives use fresh rest releases in one flat inertial frame.
+- **A03** Known signed charges and nonnegative nonzero calibrated composition rows for the instantaneous odd-vector inverse; same field at the observation event.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Variable-mass Lorentz force | CONDITIONAL | a=−c² P grad ln m+(q/m) F^sharp(U) | positive mass, normalized timelike U, F=dA and fixed signed charge | R218 |
+| F02 | Charge reversal | CONDITIONAL | B=(A_++A_−)/2=−c² P grad ln m; D=(A_+−A_−)/2=q F^sharp(U)/m | equal positive mass profiles, common event and velocity, paired charges | R218 |
+| F03 | Odd gradient and scalar contrast | CONDITIONAL | J(D_i)=(q_i/m_i) J(E)−D_i⊗grad ln m_i; grad ln&#124;&#124;D_j&#124;&#124;−grad ln&#124;&#124;D_i&#124;&#124;=grad ln(m_i/m_j) | matching rest releases in same nonzero field, nonzero charges; stable gains on formed odd channels | R218 |
+| F04 | Exact odd-vector compatibility | CONDITIONAL | y_i=D_i/q_i, rho_i=&#124;&#124;y_j&#124;&#124;²/(y_i·y_j)>0, rho_i y_i=y_j; (a_i−rho_i a_j)+(b_i−rho_i b_j)z=0 | nonzero-field branch with charged rows; zero and neutral branches checked separately; shared positive z | R218 |
+| F05 | Charged conformal equivalence | CONDITIONAL | m=m0 Ω, gtilde=Ω²g, fixed A,q: point actions equal. In 4D divtilde Ftilde=Ω^−4 div F; source Jtilde=Ω^−4 J | positive Ω; common mass ratios for several species; same μ0 and prescribed transformed vector current for sourced equations | R218 |
+
+## [P108](../papers/P108/paper.pdf) · revision 1
+
+- **A01** New premise: neutral complex test scalar obeying (Box_g−ξR−m²c²/ℏ²)ψ=0 on a prescribed smooth 4D Lorentzian metric (−+++), positive smooth mass field, constant real ξ, positive smooth Ω; no backreaction or detector coupling.
+- **A02** Local patch with ψ=A exp(iS/ℏ), A>0 and smooth real phase S.
+- **A03** STO two-scale linear masses with fixed nonnegative nonzero rows; one common Ω, ξ and field weight with fixed positive reference masses.
+- **A04** Separate source-free four-dimensional Maxwell equations with a fixed two-form.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Conformal scalar wave operator | CONDITIONAL | D(g~,ξ,m0)(ψ/Ω)=Ω^−3[D(g,ξ,m)+(m²−Ω²m0²)c²/ℏ²+(6ξ−1)Box_g Ω/Ω]ψ | operator equality on all smooth local fields; for m=m0 Ω exactly when (6ξ−1)Box_g Ω=0; power weight Ω^−1 forced for nonconstant Ω | R219 |
+| F02 | Exact amplitude-phase shell and rays | CONDITIONAL | p²+m²c²+ℏ²(ξR−Box A/A)=0; Div(A²p)=0; acceleration=−c² P grad ln M | ray form needs M²>0 and future timelike p; replacing M by m needs controlled corrections and derivatives | R219 |
+| F03 | Conserved phase current | CONDITIONAL | Div j=0; j~=Ω^−4 j; leading Div(m A² U)=0 | real potential; transport law on leading timelike rays; signed flux, not a general probability density | R219 |
+| F04 | Common metric for several species | CONDITIONAL | m_i²=M_i²Ω²+(1−6ξ)ℏ²(Box_g Ω/Ω)/c² | positive masses; M_i are comparison-operator masses; with two-scale rows and a varying mass ratio on a connected region at most two distinct rows | R219 |
+| F05 | Stipulated field map obstruction with Maxwell mapping | COUNTEREXAMPLE | Ω=ℓ/z, m=m0 Ω, ψ~=Ω^−1 ψ: D(g~,ξ,m0)ψ~=2(6ξ−1)z³ℓ^−5 exp[ik(x1−x0)] | flat g, z>0, m0 c ℓ/ℏ=√2; nonzero for ξ≠1/6 under this field map only; at ξ=0 (z/ℓ)^n with n=(3±√17)/2 solves the constant-mass equation | R219 |

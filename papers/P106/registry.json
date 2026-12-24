@@ -1,0 +1,15 @@
+{
+  "paper": "P106", "revision": 1, "state": "working-paper",
+  "assumptions": {
+    "A01": "Positive twice differentiable mass scales Lambda and v, fixed nonnegative response rows and positive masses; delta=ln(v/Lambda).",
+    "A02": "Passive timelike mass action and common metric, co-located equal-velocity release; spatial interpretation in one inertial flat lab with equal rest initial velocities at neighboring points.",
+    "A03": "Known local composition fractions for differential inversion. For clock inversion, fixed mass-proportional rates with specified stable calibration factors and point samples."
+  },
+  "equations": [
+    {"id":"F01","model":"Second derivatives of S2","status":"CONDITIONAL","parents":["A01","P031/F02"],"expression":"Hess ln(m_i/m_j)=(f_i-f_j)[Hess delta+(1-f_i-f_j) grad delta⊗grad delta]","domain":"positive masses on smooth fields; distinct fractions only needed for division","check":"R217"},
+    {"id":"F02","model":"Differential release gradient","status":"CONDITIONAL","parents":["F01","A02","P031/F01"],"expression":"D(a_i-a_j)=-c² Hess ln(m_i/m_j) in matched flat rest release","domain":"fresh release field, common metric and no other forces; no general worldline deviation inference","check":"R217"},
+    {"id":"F03","model":"Three composition contrasts","status":"CONDITIONAL","parents":["F02","A03"],"expression":"B_ij=H+(1-f_i-f_j)Q; Q=(B_ij-B_ik)/(f_k-f_j); H=B_ij-(1-f_i-f_j)Q; Q=g gᵀ","domain":"three distinct known fractions; PSD and rank at most one; match g from first derivatives","check":"R217"},
+    {"id":"F04","model":"Calibrated point clock ratios","status":"CONDITIONAL","parents":["F01","A03"],"expression":"z=(a_i-r a_j)/(r b_j-b_i), r=m_i/m_j; (D_i-1)/(D_k-1)=det(i,j) q_k(z1)/(det(k,j) q_i(z1))","domain":"positive point samples; nonproportional rows; stable unknown row gains for the three-row drift comparison; nonzero drift","check":"R217"},
+    {"id":"F05","model":"Uncalibrated composition ambiguity","status":"CONDITIONAL","parents":["F01","F04"],"expression":"Lambda'=Lambda-εv, v'=v, a_i'=a_i, b_i'=b_i+εa_i; z'=z/(1-εz)","domain":"ε>0, εz<1 on region, unknown response coefficients; fixed independent calibrated rows rule out mixing","check":"R217"}
+  ]
+}

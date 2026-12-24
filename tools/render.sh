@@ -1,7 +1,9 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")/../papers"
-for dir in P*/; do
+# Pass paper IDs to rebuild a subset, for example: sh tools/render.sh P107
+[ "$#" -gt 0 ] || set -- P*/
+for dir in "$@"; do
   (
     cd "$dir"
     tectonic paper.tex

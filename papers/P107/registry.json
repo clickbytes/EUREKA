@@ -1,0 +1,15 @@
+{
+  "paper": "P107", "revision": 1, "state": "working-paper",
+  "assumptions": {
+    "A01": "Common prescribed Lorentzian metric, positive smooth two-scale masses and minimally coupled point action with constant signed charge and external one-form A; fixed endpoints, no self-field or backreaction.",
+    "A02": "Matched opposite-charge pairs with identical mass profiles and common event, velocity and external field. Spatial derivatives use fresh rest releases in one flat inertial frame.",
+    "A03": "Known signed charges and nonnegative nonzero calibrated composition rows for the instantaneous odd-vector inverse; same field at the observation event."
+  },
+  "equations": [
+    {"id":"F01","model":"Variable-mass Lorentz force","status":"CONDITIONAL","parents":["A01","P031/F01"],"expression":"a=−c² P grad ln m+(q/m) F^sharp(U)","domain":"positive mass, normalized timelike U, F=dA and fixed signed charge","check":"R218"},
+    {"id":"F02","model":"Charge reversal","status":"CONDITIONAL","parents":["F01","A02"],"expression":"B=(A_++A_−)/2=−c² P grad ln m; D=(A_+−A_−)/2=q F^sharp(U)/m","domain":"equal positive mass profiles, common event and velocity, paired charges","check":"R218"},
+    {"id":"F03","model":"Odd gradient and scalar contrast","status":"CONDITIONAL","parents":["F02","P106/F02"],"expression":"J(D_i)=(q_i/m_i) J(E)−D_i⊗grad ln m_i; grad ln||D_j||−grad ln||D_i||=grad ln(m_i/m_j)","domain":"matching rest releases in same nonzero field, nonzero charges; stable gains on formed odd channels","check":"R218"},
+    {"id":"F04","model":"Exact odd-vector compatibility","status":"CONDITIONAL","parents":["F02","A03","P106/F04"],"expression":"y_i=D_i/q_i, rho_i=||y_j||²/(y_i·y_j)>0, rho_i y_i=y_j; (a_i−rho_i a_j)+(b_i−rho_i b_j)z=0","domain":"nonzero-field branch with charged rows; zero and neutral branches checked separately; shared positive z","check":"R218"},
+    {"id":"F05","model":"Charged conformal equivalence","status":"CONDITIONAL","parents":["F01","A01"],"expression":"m=m0 Ω, gtilde=Ω²g, fixed A,q: point actions equal. In 4D divtilde Ftilde=Ω^−4 div F; source Jtilde=Ω^−4 J","domain":"positive Ω; common mass ratios for several species; same μ0 and prescribed transformed vector current for sourced equations","check":"R218"}
+  ]
+}
