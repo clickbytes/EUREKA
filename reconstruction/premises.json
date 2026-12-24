@@ -1923,6 +1923,81 @@
    "text": "The carrier’s field strength is itself observable",
    "origin": "imported",
    "class": "domain"
+  },
+  "PWW": {
+   "text": "The whole is in a pure state of a narrow energy window",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "SML": {
+   "text": "The part has a dimension whose square is small against that of the window",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "BDM": {
+   "text": "The start is drawn from a measure of bounded density against the uniform measure on the window",
+   "origin": "new",
+   "class": "domain"
+  },
+  "GPC": {
+   "text": "The energy levels are not degenerate and their differences do not repeat",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "SPD": {
+   "text": "The start is spread over many energy states",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "EAG": {
+   "text": "Every energy state of the window leaves the part close to one common state",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "EAV": {
+   "text": "The energy states of the window leave the part close to the equal-weight state on average",
+   "origin": "new",
+   "class": "domain"
+  },
+  "BWE": {
+   "text": "No energy state has a weight in the start above a fixed multiple of the uniform weight",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NQA": {
+   "text": "No conserved quantity other than a number acts on the part alone",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NBC": {
+   "text": "No effect precedes its cause in any frame (response of the field)",
+   "origin": "new",
+   "class": "law"
+  },
+  "FPS": {
+   "text": "Data inside a ball change later values only inside the ball widened at a fixed speed",
+   "origin": "new",
+   "class": "law"
+  },
+  "TMP": {
+   "text": "The response does not grow exponentially in time",
+   "origin": "new",
+   "class": "law"
+  },
+  "SDT": {
+   "text": "Finitely many fields and time derivatives at one time, freely chosen, fix the later fields",
+   "origin": "new",
+   "class": "law"
+  },
+  "CAE": {
+   "text": "The equation at a point depends on the fields only on and inside its past cone",
+   "origin": "new",
+   "class": "law"
+  },
+  "FOD": {
+   "text": "For one wave number the response obeys a finite ordinary differential equation in time",
+   "origin": "new",
+   "class": "law"
   }
  },
  "laws": {
@@ -5423,6 +5498,126 @@
     "HOM": [
      "UNRESOLVED",
      "experiments/R295/F02.md"
+    ]
+   }
+  },
+  "FR71": {
+   "title": "Closed systems and thermal states",
+   "answer": "A small part of a closed system settles if the energy gaps do not repeat and the start is spread. The settled state is the equal-weight state for most states of a window, or for every start if the energy states of the window already agree on the part, which is close to the result. If they agree only on average, the time average is near it for starts with bounded weights. No thermal premise of the ledger is removed.",
+   "status": "reviewed",
+   "page": "reconstruction/FR71.md",
+   "run": "experiments/R296/RUN-003.md",
+   "review": "experiments/R296/review-2.md",
+   "verdicts": {
+    "QM": [
+     "UNRESOLVED",
+     "experiments/R296/F05.md"
+    ],
+    "PWW": [
+     "UNRESOLVED",
+     "experiments/R296/F05.md"
+    ],
+    "SML": [
+     "NEEDED",
+     "experiments/R296/F05.md"
+    ],
+    "EQW": [
+     "REDUNDANT",
+     "experiments/R296/F04.md"
+    ],
+    "BDM": [
+     "NEEDED",
+     "experiments/R296/F05.md"
+    ],
+    "GPC": [
+     "NEEDED",
+     "experiments/R296/F05.md"
+    ],
+    "SPD": [
+     "NEEDED",
+     "experiments/R296/F05.md"
+    ],
+    "EAG": [
+     "NEEDED",
+     "experiments/R296/F05.md"
+    ],
+    "EAV": [
+     "NEEDED",
+     "experiments/R296/F05.md"
+    ],
+    "BWE": [
+     "NEEDED",
+     "experiments/R296/F05.md"
+    ],
+    "NQA": [
+     "REDUNDANT",
+     "experiments/R296/F05.md"
+    ],
+    "ADE": [
+     "NEEDED",
+     "experiments/R238/F01.md"
+    ],
+    "SLP": [
+     "NEEDED",
+     "experiments/R238/F01.md"
+    ],
+    "IBS": [
+     "NEEDED",
+     "experiments/R238/F01.md"
+    ]
+   }
+  },
+  "FR72": {
+   "title": "Local field equations",
+   "answer": "Cause before effect in every frame with relativity, stability and positivity does not force local equations. For linear equations that are the same at all places, locality follows from a finite state at one time with a sharp speed limit, or from an action with no other field and causal equations, or from a finite differential equation at one wave number. Each route assumes a premise that carries part of locality, and no premise of the ledger is removed.",
+   "status": "reviewed",
+   "page": "reconstruction/FR72.md",
+   "run": "experiments/R297/RUN-001.md",
+   "review": "experiments/R297/review.md",
+   "verdicts": {
+    "LIN": [
+     "UNRESOLVED",
+     "experiments/R297/F05.md"
+    ],
+    "HOM": [
+     "UNRESOLVED",
+     "experiments/R297/F05.md"
+    ],
+    "REL": [
+     "UNRESOLVED",
+     "experiments/R297/F05.md"
+    ],
+    "TMP": [
+     "UNRESOLVED",
+     "experiments/R297/F05.md"
+    ],
+    "NBC": [
+     "UNRESOLVED",
+     "experiments/R297/F05.md"
+    ],
+    "FPS": [
+     "NEEDED",
+     "experiments/R297/F03.md"
+    ],
+    "SDT": [
+     "NEEDED",
+     "experiments/R297/F03.md"
+    ],
+    "ACT": [
+     "NEEDED",
+     "experiments/R297/F05.md"
+    ],
+    "OFL": [
+     "NEEDED",
+     "experiments/R297/F03.md"
+    ],
+    "CAE": [
+     "NEEDED",
+     "experiments/R297/F05.md"
+    ],
+    "FOD": [
+     "NEEDED",
+     "experiments/R297/F03.md"
     ]
    }
   }

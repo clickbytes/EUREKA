@@ -194,7 +194,8 @@
    "note": "experiments/R301/NOTES.md",
    "reviewed": {
     "1": "experiments/R301/review.md",
-    "2": "experiments/R301/review.md"
+    "2": "experiments/R301/review.md",
+    "3": "experiments/R323/review.md"
    },
    "silent_on": "The index and polarizability laws: Maxwell in a medium, the Coulomb interaction and the Schroedinger equation."
   }

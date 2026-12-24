@@ -135,8 +135,8 @@ Added on 2026-12-24 from the [ranking of the fourth synthesis](../experiments/R2
 |---|---|---|---|---|---|
 | FR69 | Particle physics | What fixes how charge couples to slow light? | A | 2–3 | MCP |
 | FR70 | Particle physics | Why does the strength of a force change with the scale? | B | 2 | SCL |
-| FR71, planned | Statistical physics | Why do closed systems reach thermal states, or fail to? | A | 3 | CSB, CPS, EQW, CAN |
-| FR72, planned | Field theory | Do cause and effect with relativity force local equations? | A | 3 | LOC |
+| FR71 | Statistical physics | Why do closed systems reach thermal states, or fail to? | A | 3 | CSB, CPS, EQW, CAN |
+| FR72 | Field theory | Do cause and effect with relativity force local equations? | A | 3 | LOC |
 | open | Nuclear astrophysics | What fixes the first light elements? | B | 2 | CSB, DIM |
 | open | Fluid mechanics | Do the laws of fluids follow from moving molecules? | C | 3 | INS, FLD |
 

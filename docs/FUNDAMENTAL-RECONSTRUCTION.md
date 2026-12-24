@@ -173,8 +173,8 @@ flowchart LR
 | FR68 spectrum of old heat radiation | [R293](../experiments/R293/PLAN.md) |
 | FR69 charge and slow light | [R294](../experiments/R294/PLAN.md) |
 | FR70 strength of a force and scale | [R295](../experiments/R295/PLAN.md) |
-| FR71 thermal states of closed systems (plan only) | [R296](../experiments/R296/PLAN.md) |
-| FR72 local equations (plan only) | [R297](../experiments/R297/PLAN.md) |
+| FR71 thermal states of closed systems | [R296](../experiments/R296/PLAN.md) |
+| FR72 local equations | [R297](../experiments/R297/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 
