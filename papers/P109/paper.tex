@@ -1,0 +1,209 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P109 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Which premises force $E_0=mc^2$?}
+\textit{Rest energy, inertia and the energy zero from a first-order action}
+
+\heading{Abstract}
+Can rest energy and inertia come from one internal scale without using the mass shell? For a free point body with action $\int L(v)\,dt$ and boosts with one constant $K>0$, quasi-invariance gives $L=-A\sqrt{1-Kv^2}+B$ up to a velocity-linear total derivative. Then $m=KA$ and $E_0=m/K-B$. Conservation of energy and momentum in two frames forces $\sum B$ to balance in every reaction, so releases of kinetic energy equal $-\Delta\sum m/K$. The absolute relation $E_0=m/K$ is not forced by these premises. All results are conditional. The ingredients are known physics, and no novelty, empirical confirmation or peer review is claimed. $K$ is not identified with $1/c^2$.
+
+\heading{Question and established knowledge}
+We ask which of the listed premises can be removed. The proper-time action, the inertia of energy, the free additive constant in energy and the quasi-invariance of free Lagrangians are established subjects. L\'evy-Leblond (1969) studied the last; only a search result was seen. STO P1 takes the proper-time action as input. STO E6 (von Laue 1911) treats closed stationary bodies. EUREKA P095/F02 already has the offset balance used below, and P001 and P086 supply countermodels. The forbidden inputs are $E_0=mc^2$, $E^2-p^2/K=m^2/K^2$, a four-momentum norm and any emission law containing them. The outcomes were discussed before execution, so this is a reconstruction.
+
+\heading{Definitions}
+$v$ is the coordinate velocity in $n$ spatial dimensions ($n=3$ physically), with $Kv^2<1$; $K$ is in s$^2$/m$^2$. $L,E,B$ are in J, $p=\partial_vL$ in kg\,m/s. The inertial mass is $m=\partial p/\partial v$ at $v=0$. $E=p\cdot v-L$ and $E_0=E(0)$. $\gamma=(1-Kv^2)^{-1/2}$. In a reaction, $\Delta$ is the outgoing sum minus the incoming sum, $T=E-E_0$, and $Q=\Delta\sum T$.
+
+\newpage\banner{PREMISES}
+\titleline{What is assumed}
+\begin{itemize}
+\item[A01] \textit{New.} One free point body with a $C^2$ function $L(v)$, first order, no dependence on $x$ or $t$; $A\neq0$, and $A>0$ for positive inertia. Rotations are listed by the plan and used only at the end of F01.
+\item[A02] \textit{Imported.} Boosts in every direction with one $K$, velocity $u$, $\gamma_u=(1-Ku^2)^{-1/2}$:
+\[
+ x'_\parallel=\gamma_u(x_\parallel-ut),\quad x'_\perp=x_\perp,\quad t'=\gamma_u(t-Ku\cdot x).
+\]
+time-matters ARC-026 gives the collinear $1+1$ dimensional family and cites Ignatowski for uniqueness. The three-dimensional form is added here.
+\item[A03] \textit{New.} Quasi-invariance: the same $L$ in both frames, $L(v')\,dt'=L(v)\,dt+d\Lambda_u$.
+\item[A04] \textit{New.} In a reaction, a complete list of incoming F01 bodies turns into outgoing ones, at one event or asymptotically. $\sum E$ and $\sum p$ are conserved in every inertial frame. $B$ is fixed per species.
+\item[A05] \textit{New.} For F04: the totals of a complete isolated system, $H=E+B$ and $P$, transform together like one body's, with $H>0$ and $KH^2>P^2$.
+\item[A06] \textit{New, only for light.} Radiation totals $(H_r,P_r)$ transform in the same way, with their offset $B_r$ counted in the balance.
+\end{itemize}
+
+\heading{Models compared}
+(N) $K=0$, the Galilean arm. (R) $K>0$ with A01--A04. Controls: a second-order action, bodies without a boost law, incomplete reactions, open stress, and conservation in one frame.
+
+\newpage\banner{F01 / CLASSIFICATION}
+\titleline{All boost quasi-invariant $L(v)$}
+\heading{1. The derivative term}
+The difference $\Delta_u(v)=L(v')\gamma_u(1-Ku\cdot v)-L(v)$ contains no acceleration, $x$ or $t$. So $\Lambda_u=\Lambda_u(x,t)$ and $\Delta_u=\partial_t\Lambda_u+v\cdot\nabla\Lambda_u$ is affine in $v$ with constant coefficients.
+
+\heading{2. Infinitesimal boosts}
+For $u=\varepsilon n$, $v'=v-\varepsilon n+\varepsilon K(n\cdot v)v$ and $dt'/dt=1-\varepsilon Kn\cdot v$. Linearity in $n$ gives a constant vector $c$ and matrix $M$ with
+\[
+ \nabla L-Kv\,(v\cdot\nabla L-L)=c+Mv .
+\]
+
+\heading{3. Solution for $K>0$, without rotations}
+Put $w=\sqrt{1-Kv^2}$ and $L=w\varphi$. The left side is $w(I-Kvv^T)\nabla\varphi$, so
+\[
+ \nabla\varphi=\frac{c+Mv}{w}+\frac{Kv\,(v\cdot c+v^TMv)}{w^3}.
+\]
+Equality of mixed derivatives gives
+\[
+ (M_{ij}-M_{ji})w^2+K\big[v_i(M^Tv)_j-v_j(M^Tv)_i\big]=0 .
+\]
+Hence $M=M^T$ at $v=0$, then $Mv\parallel v$ for all $v$, so $M=\mu I$ for $n\ge2$ ($n=1$ is immediate). Integration on the ball gives $\varphi=\mu/(Kw)+c\cdot v/w-A$:
+\[
+ \boxed{L=-A\sqrt{1-Kv^2}+B+C\cdot v},\qquad B=\mu/K,\ C=c .
+\]
+
+\heading{4. Sufficiency and strictness}
+$\sqrt{1-Kv'^2}\,dt'=\sqrt{1-Kv^2}\,dt$. The other terms change by $\Lambda_u=B(t'-t)+C\cdot(x'-x)$. So there is no further $C^2$ solution. Rotations set $C=0$, which is itself $d(C\cdot x)/dt$: for $K>0$ the rotation premise is redundant. Two boosts generate a rotation at $K\neq0$, and A02 already leaves transverse coordinates unchanged. Boosts along two axes only would not suffice. Strict invariance ($\Lambda_u$ constant) forces $B=0$ and $C=0$.
+
+At $K=0$ the same equation gives $L=\tfrac12v^TMv+C\cdot v+B$ with symmetric $M$. Here rotations are needed for a scalar mass, and strict invariance would allow no motion.
+
+\newpage\banner{F02 / ONE SCALE}
+\titleline{Inertia, rest energy and the constant $B$}
+With $L=-A/\gamma+B$,
+\[
+ p=AK\gamma v,\qquad E=A\gamma-B,\qquad
+ \boxed{m=KA,\quad E_0=\frac mK-B .}
+\]
+$E=E_0+\tfrac12mv^2+\tfrac38mKv^4+\dots$. The term $B\,dt=d(Bt)$ does not enter the motion, but it shifts the Noether energy by $-B$. The energy zero and the total-derivative freedom are the same freedom.
+
+\heading{Two frames}
+The action gives $\gamma(v')=\gamma_u\gamma(v)(1-Ku\cdot v)$, so $H=E+B$ and $p$ transform linearly. Summing over a reaction with $\Delta\sum E=0$ and $\Delta\sum p=0$ in one frame,
+\[
+ \Delta\sum E'=(\gamma_u-1)\,\Delta\sum B,\qquad
+ \Delta\sum p'_\parallel=-\gamma_uKu\,\Delta\sum B .
+\]
+One other frame with $u\neq0$ therefore forces
+\[
+ \boxed{\Delta\sum B=0,\qquad Q=-\frac{\Delta\sum m}{K}.}
+\]
+
+\heading{What is physical in $B$}
+Let $S$ list the net species changes of all reactions. The vector $b$ of constants $B_i$ obeys $b^TS=0$. Adding any $b'$ with $b'^TS=0$ changes no trajectory and no balance, so it is not observable within A01--A04. If the network has no conserved count, $b=0$ is forced. If it conserves a count $N$, all $B_i=b$ for one unit each satisfy every premise, and $E_{0i}=m_i/K-b$. A species can then have zero rest energy and nonzero inertia.
+
+Strict invariance also gives $B=0$; it is a stronger premise. A term $\int B\,dt$ contains no metric, so a metric-defined source would ignore it. That needs a coupling premise not tested here. The algebra of $\Delta\sum B=0$ reproduces P095/F02; here the ordinary boost of the remainder follows from the point action.
+
+\heading{Light}
+Massless radiation is not of the form $L(v)$. A reaction emitting light needs A06. Without a transformation law for the emitted part the final mass is not fixed (P001/F07).
+
+\newpage\banner{F03 / GALILEAN ARM}
+\titleline{Mass and internal energy separate at $K=0$}
+With $L=\tfrac12mv^2+B$ one has $p=mv$, $E=\tfrac12mv^2+U$, $U=-B$. Under $v'=v-u$,
+\[
+ \Delta\sum p'=-u\,\Delta\sum m,\qquad \Delta\sum E'=\tfrac12u^2\,\Delta\sum m .
+\]
+So
+\[
+ \boxed{\Delta\sum m=0,\qquad Q=-\Delta\sum U .}
+\]
+A body of mass 2 units with $U=Q$ at rest splits into two bodies of mass 1, $U=0$, with velocities $\pm v$, $v^2=Q$. Every frame balances for every $Q\ge0$. $E_0$ and $m$ are independent.
+
+\heading{The limit $K\to0$}
+For one body at fixed $m$,
+\[
+ L=\Big(B-\frac mK\Big)+\tfrac12mv^2+\tfrac18mKv^4+O(K^2).
+\]
+A finite rest energy needs $B=m/K-U_K$ with $U_K$ finite; strict invariance has none. A reaction with $Q\neq0$ cannot keep every mass independent of $K$, because $\Delta\sum B=0$ gives $\Delta\sum m=K\,\Delta\sum U$. It needs
+\[
+ m_i(K)=m_i^{(0)}+Km_i^{(1)}+o(K),\quad m_i(K)=K(U_i+B_i(K)),\quad\Delta\sum B(K)=0 .
+\]
+Then $\Delta\sum m^{(0)}=0$, $\Delta\sum m^{(1)}=\Delta\sum U$ and $Q\to-\Delta\sum U$. One balance at $K>0$ splits into two.
+
+\newpage\banner{F04 / COMPOSITES}
+\titleline{Inertia of internal energy}
+Under A05 take the frame with velocity $u=P/(KH)$, where $P=0$ and $H=H_0$. Boosting back gives $H=\gamma_VH_0$, $P=K\gamma_VH_0V$. So
+\[
+ \boxed{M=\frac{\partial P}{\partial V}\Big|_0=KH_0=K(E_0+B_{\rm tot}).}
+\]
+No point-body or first-order premise enters. For constituents free at the time of the sum,
+\[
+ M=\sum_im_i+K\sum_iT_i,\qquad T_i=m_i(\gamma_i-1)/K .
+\]
+With binding or fields, $M=\sum m_i+K(\sum T_i+U_{\rm int})$, where $U_{\rm int}=H_0-\sum m_i\gamma_i/K$. The sum of masses differs unless $\sum T_i+U_{\rm int}=0$.
+
+A second route avoids A05 for a composite that is itself an F01 body and can break into free bodies: F02 in its rest frame gives $M=\sum_fm_f\gamma_f$. It does not cover a bound state that cannot break up or emit.
+
+\heading{Open subsystems}
+For a part of a stationary closed body, identify $c^2=1/K$ and let $\Sigma$ be its integrated stress (J). P086/F01 gives
+\[
+ H'=\gamma(E_0+KV^2\,\hat n^T\Sigma\hat n),\qquad
+ P'_\parallel=\gamma KV(E_0+\hat n^T\Sigma\hat n),
+\]
+\[
+ P'_\perp=\sqrt K\,(\sqrt K\,V)\,\big(\Sigma\hat n-(\hat n^T\Sigma\hat n)\hat n\big).
+\]
+The momentum coefficient is $K(E_0+\hat n^T\Sigma\hat n)$ and depends on direction. Radiation without its box, $\Sigma=(E_0/3)I$, gives $\tfrac43KE_0$ (P086/F02). For the closed stationary total $\Sigma=0$ (von Laue) and $M=KE_0$ with $B=0$.
+
+\newpage\banner{F05 / COUNTEREXAMPLES}
+\titleline{A second-order action}
+Take $K=1$, proper acceleration $\alpha$, a length $\ell$ and
+\[
+ S=-A\int(1+\ell^2\alpha^2)\,d\tau .
+\]
+It is strictly invariant, local and free, and drops only first order. Straight motion has $H=A\gamma$. A steady circle of speed $u$, $S_u=u/\sqrt{1-u^2}$, solves the equations when
+\[
+ \ell^2\alpha^2=\frac{S_u^2}{2+3S_u^2},\qquad r=S_u\sqrt{2+3S_u^2}\,\ell .
+\]
+These states have $P=0$ and
+\[
+ \boxed{H_0(u)=\frac{2A\sqrt{1-u^2}}{2+u^2}\in(0,A),\qquad H_0(\tfrac12)=\frac{4A}{3\sqrt3}.}
+\]
+The body moves in them. Its energy depends on a continuous internal state $u$, while $\ell$ sets the radius. The action is invariant, so $(H,P)$ is a four-vector and each state has inertia $KH_0$. Only ``one scale $A$ per body'' fails. Stability is not examined.
+
+\heading{No boost law}
+Conservation can then be stated in one frame only, and no frame supplies $K$. P001/F04 has $H=U[1+\log\cosh(ap/U)/a]$ (units $c=1$ in the ansatz), hence $E_0=U$, $m=U/a$. One body fits $E_0=m/K-B$ with any $K$, so two reactions are needed. A body at rest with $(a,m)=(2,3)$ gives two with $(1,1)$: $Q=4$, $-\Delta\sum m=1$. A body with $(a,m)=(3,3)$ gives the same products: $Q=7$, $-\Delta\sum m=1$. They require $K=1/4$ and $K=1/7$.
+
+\heading{Incomplete reaction}
+At $K=1$, $B=0$, a body with $m=3$ gives two listed bodies with $m=1$, $\gamma=5/4$, and one unseen body with $m=1/2$ at rest. The complete reaction conserves $(E,p)$ in all frames. The listed ledger has $Q=\tfrac12$ but $-\Delta m=1$. An unseen body can also have $B=m/K$: at rest it has $E=p=0$ and $H\neq0$.
+
+\newpage\banner{F05 / PREMISE MATRIX}
+\titleline{What can be removed}
+\begin{center}\small
+\begin{tabular}{p{0.40\linewidth}p{0.52\linewidth}}
+Premise & Verdict\\ \hline
+Point body & redundant for $M=KH_0$, given A05\\
+Complete system & needed (unseen body)\\
+First-order $L$ & needed for one scale; not for $M=KH_0$\\
+Time translation & redundant, $K>0$, $n\ge2$, given space translations\\
+Space translations, given time & unresolved\\
+Rotations & redundant for $K>0$; needed at $K=0$\\
+Boosts with one $K$ & needed (two reactions)\\
+$K>0$ & needed against $K=0$; $K<0$ not examined\\
+Strict invariance & not assumed; it would set $B=0$\\
+Conservation in every frame & needed for the release law\\
+Radiation law A06 & needed for emission
+\end{tabular}
+\end{center}
+
+\heading{Time translation}
+Keep $L(t,v)$ and boost quasi-invariance, and put $G=\nabla_vL-Kv(v\cdot\nabla_vL-L)$. The first-order defect is $-K(n\cdot x)\partial_tL-n\cdot G$. It must be $a+b\cdot v$ with $a\,dt+b\cdot dx$ closed. Affinity gives $\partial_tL=p(t)+q(t)\cdot v$ with $G$ affine; spatial closedness gives $n_iq_j=n_jq_i$ for every $n$, so $q=0$. The time dependence is a total derivative. In $1+1$ dimensions a uniform force evades this. If both translations are dropped, $-A(Kx^2-t^2)\sqrt{1-Kv^2}$ is invariant under boosts and rotations about the origin and has a mass that varies with the event.
+
+\heading{Conservation in one frame}
+At $K=1$ a body with $m=3$, $B=0$ gives two with $m=1$, $B=1/2$, $\gamma=2$ and opposite velocities. Energy is 3 before and after, but $Q=2$ while $-\Delta m=1$. Another frame shows an energy residual $\gamma_u-1$.
+
+\heading{Alternative routes and checks}
+{\sloppy The acceleration-free first integral of the second-order action was derived independently of the Ostrogradsky calculation. The review also derived F01 and F02 before reading the author notes. Exact SymPy checks cover the hand-coded identities and witnesses: \texttt{python experiments/R220/check.py}. They do not verify the functional arguments or physical truth. No numerical experiment or simulation was run.\par}
+
+\newpage\banner{EXPERIMENT AND SCOPE}
+\titleline{What a measurement could separate}
+\heading{Experimental constraint}
+$K=0$ predicts $\Delta\sum m=0$ for any release; $K>0$ predicts release $=-\Delta\sum m/K$. Rainville et al., \textit{Nature} 438, 1096 (2005), report $1-\Delta mc^2/E=(-1.4\pm4.4)\times10^{-7}$ for neutron capture. Only a search result was seen, and nothing was fitted here. The capture emits light, so the comparison needs A06, $K=1/c^2$, photon energy and momentum $hc/\lambda$ and $h/\lambda$ from a wavelength, and a complete ledger including recoil. It tests differences and cannot measure a conserved $B$.
+
+\heading{Comparison}
+Models N and R first differ in the frame residual: at $K=0$ it forces mass conservation, at $K>0$ it forces the balance of $B$. STO's metric-coupled point action is strictly invariant. We infer that it uses $B=0$; STO does not state it. STO supplies neither the action nor the three-dimensional boost family. The relation $E_0=m/K$ modulo an energy zero is a reduction to the listed premises, not a new law.
+
+\heading{Corrections and failed attempts}
+The first draft called the absolute relation forced; conservation gives $\Delta\sum B=0$, not $B=0$. The review found that an unseen agent with zero rest energy is an ordinary body, and that the Galilean limit cannot keep all masses fixed in a reaction with release. It also replaced a one-body control against boosts and an illustration without an action, and narrowed the translation and point-body verdicts. The history is kept in RUN-001.
+
+\heading{Open questions}
+A premise within the program that sets $B=0$; uniqueness of the boost family and $K<0$; whether all processes share one $K$; space translations given time translation; other higher-order and nonlocal actions.
+
+\heading{References}
+{\sloppy EUREKA P001/F03--F07, P086/F01, F02, F05, P095/F02, F05, R147, R176/F01. STO \texttt{27f8d86}, P1, E3, E6, E6c. time-matters \texttt{4ba4355}, ARC-026. J.-M. L\'evy-Leblond, \textit{Commun. Math. Phys.} 12, 64 (1969), search result only. Ignatowski's theorem, Noether's theorem and Ostrogradsky's construction are standard results; their sources were not opened. R220 plan and independent review.\par}
+\finalpage
+\end{document}

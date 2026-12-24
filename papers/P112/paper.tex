@@ -1,0 +1,142 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P112 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Energy, momentum and phase: what is classical and what is quantum}
+\textit{A conditional reconstruction of $E=\hbar\omega$ and $\mathbf p=\hbar\mathbf k$}
+
+\heading{Abstract}
+We ask which premises give $E=\hbar\omega$, $\mathbf p=\hbar\mathbf k$, without assuming either relation, a commutator or the Schr\"odinger equation. For $D\ge2$, covariance allows only $p=\lambda k$ for timelike and null waves. Each real-frequency plane-wave mode of a linear wave with a translation-invariant action obeys $E=J\omega$, $\mathbf P=J\mathbf k$ classically. A premise of state-independent action steps gives discreteness. Species then share the step if a nondegenerate set of events links them with unit counting. No listed premise fixes the number. All results are conditional, and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+De Broglie (1924) joined phase invariance, relativity and $E=h\nu$ to obtain the matter wavelength. The relation $E=J\omega$ is standard wave action (Whitham; adiabatic invariance), and equal action exchange between coupled waves is the Manley--Rowe relation. These are recalled from memory; those sources were not opened. Fischbach, Greene and Hughes [1] asked whether Planck's constant is unique and tied unequal constants to violated momentum and energy conservation. Llanes-Estrada [2] studied limits from muon $g-2$ and neutrino mixing. Both were read at abstract depth. We claim no novelty. The note separates premises and records which were shown to be needed within this list. The search for prior work was short.
+
+\heading{Definitions}
+$D$ is the number of space dimensions. $K>0$ is the boost constant in s$^2$/m$^2$; $1/\sqrt K$ is not identified with the speed of light here. $k=(\omega,\mathbf k)$ in (s$^{-1}$, m$^{-1}$), $p=(E,\mathbf p)$ in (J, kg m/s). A factor in $p=\lambda k$ has units J s. $J$ is the wave action in J s. An \textit{event} is one listed coupling configuration. Sections F01 and F03 use units $1/\sqrt K=1$ where convenient.
+
+\heading{Assumptions}
+\textbf{A01} (covariance): boosts with $K>0$ and rotations; the phase $\mathbf k\cdot\mathbf x-\omega t$ is a scalar; $p$ is a covector [3]; a map $k\mapsto p$ exists on a whole orbit and is equivariant.\\
+\textbf{A02} (velocity): one branch $\omega=W(\mathbf k)$, a particle law $H(\mathbf p)$ with velocity $\nabla H$, and equal velocities.\\
+\textbf{A03} (events): (A) phase matching $\sum n_ik_i=0$; (B) conservation $\sum m_ip_i=0$; (C) $p_i=\lambda_ik_i$; (D) $\lambda_i$ depends on species only; (E) transfers equal coupling exponents, $m=n$.\\
+\textbf{A04} (waves): real fields with a quadratic constant-coefficient first-order action in a periodic box; $E,\mathbf P$ are its Noether charges.\\
+\textbf{A05} (quantum, not derived): action is transferred in state-independent steps $\lambda_i$.
+
+STO [4] supplies none of these as a result about $\hbar$. It uses $\hbar$ as an input.
+
+\newpage\banner{F01 / COVARIANCE}
+\titleline{What covariance allows}
+An equivariant map on an orbit $G\cdot k_0$, $G=SO^+(1,D)$, is the same as a vector fixed by the stabilizer of $k_0$. For timelike $k_0$ the stabilizer is $SO(D)$. For null $k_0$ it contains the null rotations $n\to n$, $e_A\to e_A+a_An$, $m\to m+a_Ae_A+\tfrac12|a|^2n$. With $v=\alpha n+\beta m+\gamma_Ae_A$, invariance gives $\beta=0$ and $\gamma=0$. Hence for $D\ge2$
+\[
+ \boxed{p=\lambda\,k,\qquad \lambda=\lambda(\text{invariant labels, orbit}).}
+\]
+On the future null cone there is one orbit: at fixed labels $\lambda$ cannot depend on frequency or direction. The past cone is another orbit. On a timelike mass shell $\lambda$ is one constant at fixed labels. Positivity of energy, an extra premise, gives $\lambda>0$ for $\omega>0$.
+
+\heading{Dimension 1+1}
+The stabilizer is trivial. For timelike $k$: $E=\lambda\omega+\kappa k$, $p=\lambda k+\kappa\omega$. Parity sets $\kappa=0$ if the labels are parity even. A null right mover allows $p=\alpha k+\beta(1,-1)/\omega$, so $E^2-p^2=4\alpha\beta$. Parity only maps this to the left mover. There are four null orbits.
+
+\heading{Which premises matter}
+\begin{center}\small
+\begin{tabular}{p{0.25\linewidth}p{0.65\linewidth}}
+dropped & countermodel keeping the others\\ \hline
+scalar phase & $k'=\Lambda k+q-\Lambda q$, $p=\lambda(k-q)$, fixed $q\ne0$\\
+covector $p$ & $p'=\Lambda p+q-\Lambda q$, $p=\lambda k+q$\\
+equivariance & preferred frame, $p=h(\omega,\mathbf k)k$\\
+$K>0$ & $K=0$ massless: $\mathbf p=\lambda(|\mathbf k|)\mathbf k$, $E=\lambda(|\mathbf k|)\omega+b(|\mathbf k|)$\\
+\end{tabular}
+\end{center}
+The shifted phase is $e^{i(\theta_{\rm s}+q\cdot x)}$ with a scalar $\theta_{\rm s}$. It can be removed by redefining the wave, so this premise fixes which phase is meant. The shifted covector with $q=(-B,\mathbf0)$ is the energy zero left open in P109/F02. At $K=0$ a body of mass $m_b$ has no equivariant scalar-phase map for $D\ge2$. In $D=1$ the map $p=m_b\omega/k$ exists. $K<0$ is not treated.
+
+\heading{F02 \quad Velocity matching}
+Let $\mathbf p=P(\mathbf k)$ with invertible derivative and $\nabla H(P)=\nabla W$. Without an energy relation, $P$ is largely free. Add $E=\lambda\omega+E_0$, $\lambda\ne0$, and put $q=P-\lambda\mathbf k$. The chain rule gives velocity matching exactly when $(Dq)^T\nabla W=0$. For $D\ge2$, radial $W$, $W'\ne0$, this is
+\[
+ \boxed{\mathbf p=\lambda\mathbf k+\nabla s,\qquad s\ \text{homogeneous of degree one}.}
+\]
+This includes a constant momentum and a radial offset $\sigma\hat{\mathbf k}$. A nonlinear $E=f(\omega)$, $f'>0$, also matches, with $\mathbf p=g\hat{\mathbf k}$, $g'=f'(W)$, $g>0$. With a known relativistic particle of mass $m$ and a wave $W=\sqrt{\mu^2+k^2}$ ($c=1$), matching forces $\mathbf p=(m/\mu)\mathbf k$, $E=(m/\mu)\omega$. For light it fixes only the direction. Under A01, $D\ge2$ or parity, velocity matching holds automatically and is redundant.
+
+\newpage\banner{F03 / SHARED FACTOR}
+\titleline{When two waves must share a factor}
+(A), (B), (C), (E) give $\sum n_i\lambda_ik_i=0$ with $\sum n_ik_i=0$. The vector $(n_i\lambda_i)$ is a relation among the $k_i$. So one configuration forces all $\lambda_i$ equal exactly when $\mathrm{rank}\{k_1,\dots,k_N\}=N-1$. For three waves: $k_1,k_2$ independent in spacetime. For a list of events let $M$ have as columns the net wave covector $\sum n_ik_i$ of each species in each event. Then
+\[
+ \boxed{\lambda_1=\dots=\lambda_N\ \text{is forced}\iff\mathrm{rank}\,M=N-1.}
+\]
+A connected hypergraph of nondegenerate events is sufficient. Elastic scattering with momentum transfer $q$ gives $(\lambda_B-\lambda_A)q=0$. Connectedness is necessary: unlinked blocks of species have independent factors. Nondegeneracy of each event is not: two collinear events with different frequency ratios can force equality jointly.
+
+\heading{Countermodels}
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.72\linewidth}}
+dropped & model\\ \hline
+rank condition & rest frequencies $(1,2,3)$, $\lambda=(1,4,3)$; listed events: elementary $1+2\leftrightarrow3$ only, at threshold, so collinear\\
+connectedness & two sectors with factors $\lambda$ and $2\lambda$\\
+(A) & $\lambda=(1,2,1)$, $p_1=(5,3)$, $p_2=(10,-6)$, $p_3=(15,-3)$; a coefficient $e^{iq\cdot x}$ allows $k_1+k_2\ne k_3$\\
+(B) & $k_1+k_2=k_3$, $\lambda=(1,2,1)$, so $p_1+p_2-p_3=k_2\ne0$\\
+(D) & a state label: $\lambda=\hbar$ for all participants in one regime, $2\hbar$ in another\\
+(E) & $\lambda=(1,\frac12,1)$ with transfers $(1,2,1)$
+\end{tabular}
+\end{center}
+(D) is needed only to link events. One nondegenerate event already equates its participants.
+
+\heading{Limit of the threshold model}
+The same coupling also permits $1+2\to1+2$ with momentum transfer. If (A) and (B) are imposed on that composed event, then $\lambda_1=\lambda_2$ and the threshold relation gives $\lambda_3=\lambda_1$. The model therefore shows that the rank condition is needed only for the listed elementary events. We offer no collinear model closed under composed processes.
+
+\heading{The classical form}
+Couple complex fields by $-g(\phi_1\phi_2\phi_3^*+{\rm c.c.})$ in one action. The two phase symmetries give exact charges with
+\[
+ \dot J_1=\dot J_2=-\dot J_3 .
+\]
+Classical waves therefore already exchange equal amounts of action between species. They do not exchange it in fixed steps.
+
+\newpage\banner{F04 / WAVE ACTION}
+\titleline{The form of the relation is classical}
+\heading{One plane wave}
+For $\phi^a={\rm Re}(B^ae^{i\theta})$ put $J=-V\langle\pi_a\partial_\theta\phi^a\rangle$, the phase average. Since $\dot\phi=-\omega\partial_\theta\phi$ and $\nabla\phi=\mathbf k\,\partial_\theta\phi$, one has $\langle E\rangle=\omega J-V\langle\mathcal L\rangle$ and $\langle\mathbf P\rangle=\mathbf kJ$. A quadratic $\mathcal L$ is a total derivative on solutions, so $\langle\mathcal L\rangle=0$ and $E=J\omega$, $\mathbf P=J\mathbf k$, with $J$ proportional to $|B|^2$.
+
+\heading{Finite sums of modes}
+Let $\phi=\sum(u_n+\bar u_n)$, $u_n=B_ne^{i(\mathbf k_n\cdot\mathbf x-\omega_nt)}$, $\omega_n>0$, distinct $(\mathbf k_n,\omega_n)$. The form $\Sigma(u,v)=\int(u^a\pi_a[v]-v^a\pi_a[u])d^Dx$ is conserved, because $u^a\partial_a\mathcal L[v]+\partial_\mu u^a\Pi^\mu_a[v]$ is symmetric for a quadratic action. On solutions
+\[
+ E=-\tfrac12\Sigma(\phi,\dot\phi),\qquad P_j=\tfrac12\Sigma(\phi,\partial_j\phi).
+\]
+The first follows from $2\mathcal L=\partial_\mu(\phi\cdot\Pi^\mu)$. Conservation and the box integral remove every cross term between different modes, so
+\[
+ \boxed{E=\sum\omega_nJ_n,\qquad\mathbf P=\sum\mathbf k_nJ_n,\qquad J_n=-i\,\Sigma(u_n,\bar u_n).}
+\]
+$J_n$ is real and may be negative. Excluded: complex $\omega$, $\omega=0$, secular (Jordan) modes such as $q=vt$, gauge systems before gauge fixing, and infinite sums without convergence control. A sum has no single $\omega$.
+
+\heading{Needed premises}
+\textit{Linearity.} With $-ag|\phi|^4$ the plane wave has $\mathbf P=J\mathbf k$ but $E=J\omega-agV|A|^4$. At fixed $\mathbf k$, $dE=\omega\,dJ$.\\
+\textit{Action.} For a linear wave $E'=E[\partial_t\phi]$ is also conserved. For one mode $E'=\omega^3J$. So the identification of $E$ with the Noether charge matters.\\
+\textit{Relativity} is not used.
+
+\heading{Relation to covariance}
+The action $J$ of a finite free packet is a scalar, so it is an invariant label on which F01 lets $\lambda$ depend. Classical waves use that freedom. The quantum premise A05 says that a mode's action comes in equal steps independent of the state.
+
+\newpage\banner{F05 / STEPS AND NUMBER}
+\titleline{Universality, the number, and tests}
+With A05, (A), (B), (E) and $\mathrm{rank}\,M=N-1$, the steps of all species are equal. A separate postulate of one $\hbar$ is then redundant. Coupling alone is not enough. Replacing every action normalization and coupling by $\alpha$ times itself leaves the field equations unchanged and scales all steps by $\alpha$. So no premise here fixes the number. In the SI, $h=6.626\,070\,15\times10^{-34}$ J s is exact [5]; the physical content left is that $h_X/h_Y=1$ for all species.
+
+\heading{Experimental constraints (cited, not fitted)}
+Under (A), (B), (C) a photon and an atom cannot have different factors, so there is no parameter to vary. To read recoil as a comparison, drop (B): phase matching changes the atom wave number by $k_\gamma$, and $\Delta v=k_\gamma\lambda_X/m_X$. This reading does not conserve momentum when $\lambda_X\ne\lambda_\gamma$.
+\begin{center}\small
+\begin{tabular}{lll}
+route & published value & source\\ \hline
+Rb recoil & $\alpha^{-1}=137.035999206(11)$ & [6], search result only\\
+Cs recoil & $\alpha^{-1}=137.035999046(27)$ & [7], abstract\\
+electron $g-2$ & $\alpha^{-1}=137.035999166(15)$ & [8], abstract\\
+neutron $h/m_n$ & precision about $8\times10^{-8}$ & [9], search result only\\
+$E$ vs $\Delta mc^2$ & agreement $4\times10^{-7}$ & [10], summary page
+\end{tabular}
+\end{center}
+The $\alpha$ routes assume mass ratios, the Rydberg constant and one theory of spectra; $g-2$ assumes the Standard Model. If only $\lambda_X$ changed, $\delta\lambda/\lambda=2\delta\alpha/\alpha$. Rb and Cs then differ by $2.3\times10^{-9}$, about 5.5 combined standard uncertainties. This discrepancy is unresolved. It is not evidence for two constants.
+
+\heading{Verification, corrections and open questions}
+Exact symbolic and rational checks only; no simulation and no new measurement. An independent review found errors in the first version: unit counting was hidden inside (B); the countermodel for (D) broke (B); the scalar phase had no countermodel; and the rank condition was missing from the headline. All were corrected (R223 run record). Open: why action comes in steps; why transfers equal coupling exponents; a collinear model closed under composed processes; $K<0$, higher-derivative actions, media and dissipation.
+
+\heading{References}
+\small
+{\sloppy [1] Phys. Rev. Lett. 66, 256 (1991). [2] arXiv:1312.3566. [3] EUREKA P109/F01, P110. [4] STO \texttt{27f8d86}, E3, P1, F3, O1. [5] CODATA 2022, physics.nist.gov/cgi-bin/cuu/Value?h. [6] Morel et al., Nature 588, 61 (2020). [7] Parker et al., arXiv:1812.04130. [8] Fan et al., arXiv:2209.13084. [9] Kr\"uger, Nistler, Weirauch, h/m$_n$; arXiv:1105.3694. [10] Rainville et al., Nature 438, 1096 (2005), nist.gov/node/399321.\par}
+
+Also used: P043/F02, P044/F03, P046/F01, P108/F03, R223.
+
+Replay: \texttt{python experiments/R223/check.py}.
+\finalpage
+\end{document}

@@ -4,7 +4,9 @@
 
 [Findings review index](REVIEW.md)
 
-[**Fundamental reconstruction program**](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · Which premises force the basic laws of physics?
+[**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
+
+[Session 25 · Five laws taken apart](session-25.md) · [P109](../papers/P109/paper.pdf)–[P113](../papers/P113/paper.pdf)
 
 [Session 24 · When does a variable mass become a metric?](session-24.md) · [P106](../papers/P106/paper.pdf) · [P107](../papers/P107/paper.pdf) · [P108](../papers/P108/paper.pdf)
 

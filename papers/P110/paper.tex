@@ -1,0 +1,124 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P110 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Which premises force the Lorentz form}
+\textit{A conditional reconstruction with premise removal controls (run R221, case FR02)}
+
+\heading{Abstract}
+We ask whether causal structure forces the Lorentz transformations and which symmetries are needed. Linearity, relativity as one group with exactly one change per velocity, reflection and continuity give one boost family with a constant $K$. Closure for all its velocities gives $K\ge0$. Nothing here gives $K>0$: the Galilean case passes every premise. Maps that keep a quadratic cone and its future in two or more space dimensions, and are linear (or are global bijections preserving causal order), are Lorentz maps times a dilation, which needs further premises to remove. All ingredients are known physics. The results are conditional on the listed premises, and no novelty is claimed.
+
+\heading{Question, scope and established knowledge}
+The symmetry derivation is of Ignatowski type. The time-matters note ARC-026 verifies the family and cites that theorem without proof. Berzi and Gorini (1969) obtained reciprocity from symmetry premises (search result only, not read). Zeeman (1964) derived the Lorentz group with dilations from causal order (statement read, proof not checked). Constant light speed, the interval and $\gamma$ are not premises of the symmetry route. Expected outcomes were discussed before execution.
+
+\heading{A01 \quad Symmetry premises}
+Coordinates $(t,x)$, $t$ in s, $x$ in m. $B(v)$ is the change of coordinates with common origin event to a frame whose spatial origin moves on $x=vt$.
+\begin{itemize}
+\item H (imported): $T(X+a)-T(X)$ does not depend on $X$. Ct (imported): $T$ is continuous in $X$ and $B(v)$ in $v$.
+\item U (imported, with a unit convention): exactly one $B(v)$ for each $v$ in an open interval $V\ni0$, and $B(0)=1$.
+\item C (imported): $F=\{B(v)\}$ is a group under composition and inverses. This is relativity.
+\item P (imported): $PB P\in F$ for $B\in F$, $P:x\to-x$.
+\end{itemize}
+These premises are imported. None is derived from STO. That the changes keep the direction of $x$ and $t$ near rest follows from $B(0)=1$, continuity and invertibility.
+
+\newpage\banner{F01 / SYMMETRY ROUTE}
+\titleline{One constant}
+\heading{Linearity and reciprocity}
+H and Ct make $T$ additive and continuous, hence linear:
+\[x'=a(v)(x-vt),\qquad t'=d(v)\,t-e(v)\,x,\qquad a>0.\]
+The old origin moves at $\varphi(v)=-av/d$ in the new frame, and $B(v)^{-1}=B(\varphi(v))$. This velocity is finite, so $d>0$. P and U give $B(-v)=PB(v)P$, so $\varphi$ is odd. It is an involution, continuous and monotone. $\psi=-\varphi$ keeps sign and is an increasing involution: $\psi(v)>v$ would give $v=\psi\psi(v)>\psi(v)>v$. Hence $\psi=\mathrm{id}$, so $\varphi(v)=-v$ and $d=a$. Reciprocity is a result.
+
+\heading{Determinant and composition}
+$\det B(-v)=\det B(v)$ by P and $B(-v)=B(v)^{-1}$, so $\det B=1$. Thus $B=a\left(\begin{smallmatrix}1&-v\\-\kappa v&1\end{smallmatrix}\right)$ on $(x,t)$ with $a^2(1-\kappa v^2)=1$. The product $B(u)B(v)$ is in $F$, so its diagonals are equal:
+\[uv\,(\kappa(u)-\kappa(v))=0.\]
+So $\kappa=K$, a constant in s$^2$ m$^{-2}$, and
+\[\boxed{x'=\frac{x-vt}{\sqrt{1-Kv^2}},\quad t'=\frac{t-Kvx}{\sqrt{1-Kv^2}},\quad w=\frac{u+v}{1+Kuv},\quad 1+Kuv>0.}\]
+For $K>0$, $V=(-K^{-1/2},K^{-1/2})$; for $K=0$, $V=\mathbb R$. For $K<0$, repeated composition reaches $1+Kuv\le0$, against C. So $K\ge0$.
+
+\heading{Three dimensions}
+Add $O(3)$ in the group. Let $G_x$ be the identity component of the centralizer of the rotations and mirrors that fix $\hat x$, and ask U of $G_x$. Its element acts on $(y,z)$ by a number $\lambda(v)>0$. A half turn about $z$ shows $\lambda$ even; with $\lambda(v)\lambda(-v)=1$ this gives $\lambda=1$. Rotation covariance gives, with $\gamma=(1-Kv^2)^{-1/2}$,
+\[t'=\gamma(t-K\mathbf v\cdot\mathbf x),\qquad\mathbf x'=\mathbf x+(\gamma-1)\frac{\mathbf v\cdot\mathbf x}{v^2}\mathbf v-\gamma\mathbf vt .\]
+Boosts in different directions compose to a boost and a rotation.
+
+\heading{Why U is listed}
+Without U the set $\{\lambda B(v):\lambda>0\}$ satisfies H, C and P. For $K<0$ the whole group $SO(2)$ is then closed, and its half turn is a second change with $v=0$.
+
+\newpage\banner{F02 / SIGN OF K}
+\titleline{Zero is allowed}
+With $K=-k^2$ and $\tan\theta=kv$, $B(v)$ is the rotation by $\theta$ in the $(x,t/k)$ plane. Angles add. At $\theta_u=\theta_v=\pi/3$ the product is $-B(w)$ with $w=-\sqrt3/k$. Since $V$ contains an interval, the generated group contains infinite velocity and time reversal. No strict order $\prec$, invariant under all rotations and translations, relates any pair: $0\prec X$ gives $0\prec-X$ by the half turn, then $X\prec0$ by translation.
+
+So $K<0$ is excluded, given U, by closure for all velocities or by an invariant time order. Closure for small velocities only does not exclude it.
+
+For $K=0$, $x'=x-vt$, $t'=t$ is linear, has one map per velocity, composes to $B(u+v)$, is reflection symmetric and keeps the order of $t$. It satisfies every premise. A finite invariant speed is a separate input.
+
+\heading{F03 \quad Causal route}
+\textbf{A02.} At every event a cone $\eta(X,X)=0$, $\eta=\mathrm{diag}(-1,1,\dots,1)$, $X=(c_*t,\mathbf x)$, is preserved, with one $c_*$ (m/s) in all frames; the future cone goes to the future cone; changes are linear. STO O1 supplies a causal structure. The quadratic form and one $c_*$ are imported.
+
+Let $M=L^{\mathsf T}\eta L$. It vanishes on $(1,\mathbf n)$, $|\mathbf n|=1$. The difference of $\pm\mathbf n$ gives $M_{0i}=0$; then $\mathbf n=e_i$ and $(e_i+e_j)/\sqrt2$ give $M=\mu\eta$. For $d\ge2$ the signature gives $\mu>0$, so
+\[\boxed{L=\sigma\Lambda,\quad\sigma>0,\quad\Lambda^{\mathsf T}\eta\Lambda=\eta.}\]
+In $1+1$ without linearity, $\xi'=\xi+\xi^3/\ell^2$, $\zeta'=\zeta$ with $\xi=x-c_*t$, $\zeta=x+c_*t$, keeps the cones and the order and is not linear. For $d\ge2$, Zeeman's theorem removes the linearity premise for global bijections that preserve causal order both ways.
+
+\heading{Removing the dilation}
+A constant $\sigma$ is a change of units. A velocity-dependent one is not removed by units or by relativity alone: $e^{k\eta_r}B(\eta_r)$, with $\eta_r$ the rapidity, is a group with one map per velocity that keeps the cone. Relativity with isotropy removes it, since $\sigma(v)\sigma(-v)=1$ and $\sigma(v)=\sigma(-v)$.
+
+STO O1 as worded does not remove it. A preferred frame with $\sigma(|v|)=(1-v^2/c_*^2)^n$ keeps the cone and lets matter carry a scale. O1 with further premises does: one scale on the cone, $g=\Omega^2\eta$, independent of the clock's velocity; clocks reading the arc length of $g$; and every frame taking its units from that matter, so $g=\eta$. These assume the invariant interval. They do not derive it.
+
+STO does not derive the quadratic form, the dimension, homogeneity or the limiting speed. A square cone $c_*t\ge\max(|x|,|y|)$ admits only dilations and the symmetries of the square.
+
+\newpage\banner{F04 / REMOVAL CONTROLS}
+\titleline{What happens without each premise}
+\heading{No isotropy}
+With $\beta=\sqrt Kv$, the Bogoslovsky family $L_b=[(1-\beta)/(1+\beta)]^{b/2}B_K$ on $(t,x)$, $y'=y\,[\,\cdot\,]^{b/2}$, keeps H, Ct, U, C and reciprocity, and fails P for $b\ne0$. It is physical when each frame's clocks and rods are matter obeying the corresponding Finsler interval. The one-way rate $1-b\beta_x$ depends on synchronization: it vanishes with slowly transported clocks. A closed trip does not. Compare a trip and its mirror image, each defined by one home clock's records: a turnaround marker at the same two-way (radar) distance $L$, the turnaround seen at home at the same clock reading, and the return at the same clock reading. Light on the cone then gives the same speeds $\beta_1=v_1/c$ out and $\beta_2=v_2/c$ back in both. The first trip goes out toward $+x$, its mirror image toward $-x$. The traveller's clock obeys the clock hypothesis through the turnaround, and units and clocks are fixed by matter (A03). The difference of its readings is
+\[\boxed{\Delta\tau=\tau_+-\tau_-=\frac{b(1-b^2)}{3}\frac{L}{c}(\beta_1^2-\beta_2^2)+O(\beta^4),\quad c=K^{-1/2}.}\]
+It is second order in units of $L/c$ and of order $b\beta^3$ of the elapsed time. Lorentz theory ($b=0$) gives equal readings.
+
+\heading{No relativity}
+$x'=a(x-vt)$, $t'=a(t-\kappa vx)$, $a=(1-\kappa v^2)^{-1/2}$, $\kappa=K(1+\epsilon Kv^2)$, $\epsilon\ne0$, keeps H, Ct, U and P. Composites leave the family. It equals $B_K(v)$ followed by $x\to\mu x$, $t\to(t+hx)/\mu$, with $\mu=a\sqrt{1-Kv^2}$, $h=v(K-\kappa)/(1-\kappa v^2)$. It differs physically only if matter fixes each frame's units and a rule sets its clocks. Closure is part of relativity by definition and cannot be dropped alone.
+
+\heading{No homogeneity}
+$\phi(X)=X\sqrt{1+t^2/\ell^2}$ ($\ell$ in s) keeps every line through the origin. $\phi^{-1}B_K\phi$ keeps U, C, P, Ct and the velocity law and is not linear. So H is needed up to coordinates.
+
+On the cone $t>\sqrt K|x|$, let a one-parameter group $\Phi_\eta$ take the ray of rapidity $\theta$ to that of $\theta-\eta$. With $s$ the time of $\Phi_\theta X$ and $\varphi(X)=B_K(-\theta)(s,0)$ one has $\varphi\Phi_\eta=B_K(\eta)\varphi$. So, for the $K$ velocity law, in $1+1$, on the timelike cone, the group is flat boosts in other ray coordinates.
+
+If the changes are differentiable at the common event, with derivatives continuous in $v$, those derivatives satisfy the F01 premises, so the $K$ law holds without H. With continuity only it need not: for $c=1$, $g$ odd and increasing from $(-1,1)$ onto $\mathbb R$, $f_\eta(s)=g^{-1}(g(s)-\eta)$, the maps $(t,x)\to(t,tf_\eta(x/t))$ for $|x|\le|t|$ and $(xf_\eta(t/x),x)$ for $|x|\ge|t|$ form a reflection-symmetric group with $w=g^{-1}(g(u)+g(v))$. For $g=\mathrm{artanh}+\mathrm{artanh}^3$ no $K$ fits. So under the listed premises, with continuity only, H is needed outright for the $K$ law. ``Up to coordinates'' describes the differentiable case. In this family velocities are labels of rays, and free motion that misses the origin is not straight.
+
+De Sitter kinematics does not test H here: its changes at one event are $B_K$. It differs in displacements, $x'=(x-a)/(1+ax/\ell^2)$ with $c=1$ and $\ell$ in m.
+
+\newpage\banner{F05 / OPERATIONAL K}
+\titleline{Three relative velocities}
+For collinear frames $A,B,C$ with $u=v_{B|A}$, $v=v_{C|B}$, $w=v_{C|A}$ and $uvw\ne0$,
+\[\boxed{K=\frac{u+v-w}{uvw}.}\]
+For $u=v=s$ small and equal independent speed errors $\delta s$, $\sigma_K\simeq(\sqrt3/2)\,\delta s/s^3$. The required fractional precision is of order $Ks^2$. A common speed scale error $1+\epsilon$ multiplies $K$ by $(1+\epsilon)^{-2}$.
+
+Speeds depend on synchronization. Resetting every frame by $\tilde t=t-hx$ gives $\tilde K=K-2h/\tilde w-h^2$, so reflection-symmetric clocks ($h=0$) are needed. No light signal enters the formula. A speed is invariant only if it equals $K^{-1/2}$. That light has that speed is a further premise, not derived here (passed to FR06). With the preferred-frame law and clocks inherited from that frame the formula returns $\kappa(u)$.
+
+\heading{Verdicts}
+\begin{center}\small
+\begin{tabular}{lll}
+Premise & Origin & Verdict\\ \hline
+U, one change per velocity & imported & needed, also for $K\ge0$\\
+reciprocity; orientation near rest & imported & redundant\\
+homogeneity & imported & needed up to coordinates$^*$\\
+continuity of $T$; continuity in $v$ & imported & unresolved\\
+reflection or isotropy & imported & needed\\
+relativity & imported & needed (coordinate family)\\
+closure, given relativity & imported & redundant by definition\\
+closure for all velocities, for $K\ge0$ & imported & needed unless time order\\
+finite invariant speed, for $K>0$ & new & needed\\
+linearity, cone, $d\ge2$, global bijection & imported & redundant (cited theorem)\\
+linearity, cone, $d=1$ & imported & needed\\
+unit convention, constant dilation & STO change 2 & needed\\
+relativity with isotropy, other dilations & imported & needed, or metric premises
+\end{tabular}\\[3pt]
+{\footnotesize $^*$If the changes are differentiable at the common event. With continuity only it is needed outright for the $K$ law;\\ velocities in that witness are ray labels and free motion off the origin is not straight.}
+\end{center}
+
+\heading{Experiment, checks, corrections and open questions}
+No measurement is made or fitted. A bound $|b|<10^{-26}$ is quoted in the abstract of Gibbons, Gomis and Pope (arXiv:0707.2174); its coupling assumptions were not checked. Exact symbolic checks cover algebraic identities and witnesses, not the monotonicity argument or Zeeman's theorem. A first review round corrected the first run: U was missing from the case page, de Sitter did not test homogeneity, relativity alone does not remove a dilation, and a one-way clock test depended on synchronization. A second round on 24 December 2026 confirmed the homogeneity results and the closed-trip formula and found no errors. Both rounds were an internal review by a separate worker, not peer review. Open: the two continuity premises, the cone's quadratic form, $d=3$, and light on the cone.
+
+{\sloppy References: E. C. Zeeman, J. Math. Phys. 5, 490 (1964). G. W. Gibbons, J. Gomis, C. N. Pope, arXiv:0707.2174 (abstract). V. Berzi, V. Gorini, J. Math. Phys. 10, 1518 (1969) (not read). STO \texttt{27f8d86}, theory and correspondence pages. time-matters \texttt{4ba4355}, ARC-026. EUREKA base \texttt{176964b}, R177.\par}
+
+Replay: \texttt{python experiments/R221/check.py}.
+\finalpage
+\end{document}

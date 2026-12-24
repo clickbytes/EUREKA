@@ -1,0 +1,9 @@
+Command: .venv/bin/python experiments/R220/check.py
+Python 3.12.16, SymPy 1.14.0
+PASS R220 F01
+PASS R220 F02
+PASS R220 F03
+PASS R220 F04
+PASS R220 F05
+PASS R220 review_independent
+PASS R220 F01-F05 and independent review controls

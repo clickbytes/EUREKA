@@ -1,0 +1,60 @@
+{
+  "paper": "P113",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Imported: K>0 boost constant, c=K^−1/2, rest energy A>0 with inertia KA; L(x,v) C², first order and quasi-invariant under local boosts of the species metric (R220/F01 applied pointwise).",
+    "A02": "New: one Lorentzian metric (−+++) for all species; no other force on probes, including any one-form coupling.",
+    "A03": "New: constant rest-energy ratios A_X/A_Y. A common origin of mass is the question under test, not a premise.",
+    "A04": "STO S2 two-origin masses with fixed rows; imported response of ln(v/Λ) to U=GM/(rc²) of one source; α and other pure numbers fixed.",
+    "A05": "Imported: isolated slow point pair without field momentum, momentum conserved; universal free fall in the field of every source.",
+    "A06": "Domain: static weak field, and A depending on position through the lapse N where a scalar passive mass is named."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Rest release of a point body",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A06", "P031/F01", "P106/F02"],
+      "expression": "m_i=A/c²; m_p/m_i=1+dlnA/dlnN; a_X−a_Y=−c² grad ln(A_X/A_Y)",
+      "domain": "release from rest; m_p defined against the lapse N of the chosen metric with A=A(N); difference of accelerations covariant",
+      "check": "R224"
+    },
+    {
+      "id": "F02",
+      "model": "Common origin of mass",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["F01", "A03"],
+      "expression": "one mechanism is neither necessary nor sufficient; with one metric universality iff A_X/A_Y constant",
+      "domain": "point bodies; one dimensional scale with only fixed pure numbers is sufficient and already contains constant ratios",
+      "check": "R224"
+    },
+    {
+      "id": "F03",
+      "model": "Two-origin Eötvös parameter",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "A04", "P031/F02"],
+      "expression": "η_AB≈−(f_A−f_B) dln(v/Λ)/dU",
+      "domain": "leading order, accelerations toward the source; data bound only the product for that source",
+      "check": "R224"
+    },
+    {
+      "id": "F04",
+      "model": "Active mass of point bodies",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "A05", "P035/F01"],
+      "expression": "m_X g_Y=m_Y g_X implies F_XY=G(r) m_X m_Y",
+      "domain": "momentum-conserving pairs with universal free fall in every source field; self-gravitating bodies not covered",
+      "check": "R224"
+    },
+    {
+      "id": "F05",
+      "model": "Premise matrix",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03", "F04", "P042/F03"],
+      "expression": "needed: local boosts, one metric, constant ratios, no other force, momentum conservation; redundant: dτ form, static weak field, common origin, factorized force",
+      "domain": "minimality only within the listed premises; K>0 and self-gravity unresolved; one metric and constant ratios jointly testable for conformal species metrics",
+      "check": "R224"
+    }
+  ]
+}

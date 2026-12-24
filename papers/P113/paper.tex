@@ -1,0 +1,185 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P113 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Which premises give equal fall}
+\textit{Passive, inertial and active mass for point bodies, with the premises that can be removed. All results are conditional. The ingredients are known physics. This is not peer reviewed.}
+
+\heading{Abstract}
+For point bodies with one shared metric, local boost symmetry and no other force, the rest releases of all species agree exactly when the rest-energy ratios are constant. A common origin of mass, meaning one mechanism, is neither necessary nor sufficient. For active mass, universal free fall in every source's field and momentum conservation give a pair force proportional to both inertial masses. The shared metric and the constant ratios are assumed. Self-gravitating bodies are not covered.
+
+\heading{Question and established knowledge}
+Does $m_g=m_i$ follow from a common origin of mass, or does it need a coupling law? A mass that varies alike for all bodies is equivalent to a change of metric (Dicke; STO E2). Composition-dependent couplings of a scalar and their tests are the framework of Damour and Donoghue (2010). The one-metric condition for point actions is EUREKA R177.
+
+\heading{Definitions}
+$K>0$ in s$^2$/m$^2$ is the boost constant and $c=K^{-1/2}$; its identification with light is not used. $K<0$ is not treated. $A_X(x)>0$ is the rest energy of species $X$ in J. Signature $(-,+,+,+)$, $d\tau=\sqrt{-g_{\mu\nu}dx^\mu dx^\nu}/c$. Inertial mass $m_i$ is the response to a non-gravitational test force. Passive mass $m_p$ is the holding force per unit field $\hat g=-c^2\hat\nabla\ln N$ of a chosen metric. Active mass $m_a$ is the strength of a body as a source. Forbidden inputs: $m_p=m_i$, geodesic motion as a postulate, the equivalence principle.
+
+\heading{Premises}
+\begin{tabular}{llp{112mm}}
+id & origin & statement\\ \hline
+P1 & STO, imported & point action $S_X=-\int A_X\,d\tau$\\
+P1$'$ & imported & $L(x,v)$ is quasi-invariant under local boosts of the metric, $K>0$\\
+P2 & new & one metric $g$ for all species\\
+P3 & domain & static metric $-N^2c^2dt^2+h_{ij}dx^idx^j$, static $A_X$\\
+P4 & new & constant ratios $A_X/A_Y$\\
+P5 & new & no other force on a probe, including any one-form coupling\\
+P6 & question & a common origin of mass\\
+P7 & new & $A_X$ depends on position through $N$, $\nabla N\ne0$\\
+M1 & imported & pair force $F_2=-m_{a1}m_{p2}W(r)\,n$\\
+M2 & imported & isolated pair, no field momentum, $d(p_1+p_2)/dt=0$
+\end{tabular}
+
+\newpage\banner{F01 / PASSIVE AND INERTIAL MASS}
+\titleline{Release from rest}
+\heading{The velocity premise}
+P1$'$ says that the boost defect $L(x,v')\,dt'/dt-L(x,v)$ is affine in $v$. R220/F01 uses only this property. Applied at each event in a local inertial frame it gives
+\[
+ \boxed{L\,dt=-A_X(x)\,d\tau+\omega_{X\mu}(x)\,dx^\mu .}
+\]
+P5 removes the one-form $\omega_X$. So P1 is redundant given P1$'$ and P5. This exchanges one premise for another.
+
+\heading{Equation of release}
+Take $L=-A\sqrt{N^2-Kh_{ij}v^iv^j}-V$, with $V$ a test potential. At $v=0$ the Euler--Lagrange equation reads $KAh_{ij}\dot v^j/N=-\partial_i(AN)-\partial_iV$. In a local orthonormal frame, $\hat a=\sqrt h\,\dot v/N^2$, $\hat\nabla=h^{-1/2}\partial$ and $\hat F=-\hat\nabla V/N$:
+\[
+ KA\,\hat a=-A\,\hat\nabla\ln(AN)+\hat F .
+\]
+Hence $m_i=KA$. Holding the body at rest needs $\hat F_{\rm hold}=A\hat\nabla\ln(AN)=-m_p\hat g$. Under P7,
+\[
+ \boxed{\frac{m_p}{m_i}=1+\frac{d\ln A}{d\ln N} .}
+\]
+With $N^2=1+2\Phi/c^2$ this is $1+c^2\,d\ln A/d\Phi$ to leading order. With $U=-\Phi/c^2>0$ it is $1-d\ln A/dU$.
+
+\heading{Universality}
+Subtract two species at one event, with no test force:
+\[
+ \boxed{\hat a_X-\hat a_Y=-c^2\,\hat\nabla\ln(A_X/A_Y) .}
+\]
+The release is universal on a connected domain exactly when the ratio is constant. P7 is not used. The static domain is not needed either: the covariant law is $a_X^\mu=-c^2(g^{\mu\nu}+u^\mu u^\nu/c^2)\partial_\nu\ln A_X$.
+
+\heading{What depends on the choice of metric}
+Let $A_X=\Omega A_X^0$ with constant $A_X^0$. The same action is $-\int A^0_X d\tilde\tau$ on a metric proportional to $\Omega^2g$. There $m_p/m_i=1$. In $g$ it is $1+d\ln\Omega/d\ln N$ for every species. Equality between species does not depend on this choice. The value 1 needs a definition of the field that does not use the probes. A light signal fixes only the cone of $g$.
+
+Without P7 the extra force need not point along $\hat g$, and no scalar $m_p$ exists. The universality criterion is unchanged.
+
+\newpage\banner{F02 / COMMON ORIGIN}
+\titleline{Neither necessary nor sufficient}
+\heading{Not necessary}
+Take one metric and $A_1=a\Lambda_1$, $A_2=bv_2$ with unrelated constant scales. All releases agree. Scales that vary together, $\mu_k=\kappa_k\Omega(x)$, also give constant ratios.
+
+\heading{Not sufficient}
+Let one constant scale give all masses, $A_X=y_X\mu$, and give species the metrics $N_X^2=1+2(1+\beta_X)\Phi/c^2$. To leading order $\hat a_X-\hat a_Y=-(\beta_X-\beta_Y)\nabla\Phi$. Only P2 fails.
+
+Let one field give all masses on one metric, $A_X=y_X\mu_0(\mu/\mu_0)^{k_X}$. Then
+\[
+ \hat a_X-\hat a_Y=-(k_X-k_Y)\,c^2\hat\nabla\ln\mu .
+\]
+Only P4 fails. This model has one generating field and a second constant $\mu_0$.
+
+\heading{A stronger definition}
+If every $A_X$ depends on one dimensional scale and on fixed pure numbers only, dimensional analysis gives $A_X=y_X\mu$. With one metric the releases agree. This definition already contains P4. It is a stronger form of P4, not another route.
+
+\heading{Which premises can be told apart}
+Rest releases of species with their own $(N_X,h_X,A_X)$ agree exactly when $h_X^{ij}N_X^2\partial_j\ln(A_XN_X)$ is common. The two premises can fail together and cancel: $A_X=A_0/f_X$ and $g_X=f_X^2g$ give the same action. For conformal species metrics, motion of point bodies tests only that the $A_X^2g_X$ are proportional.
+
+\heading{Equal paths and equal cones}
+If the sets of timelike free paths of two species coincide in both directions, including equal cones, the effective metrics $A_X^2g_X$ are proportional (R177). Equal cones are part of the premise. Take constant $A_X$, $g_1$ Minkowski and
+\[
+ g_2=\eta/S-k\,(\eta x)(\eta x)/S^2,\qquad S=1+k\,\eta(x,x).
+\]
+This is the Beltrami chart of de Sitter or anti-de Sitter space. All geodesics of both metrics are straight lines in $x$. Bodies with equal initial data move together while both are timelike, although the metrics are not conformal.
+
+\newpage\banner{F03 / TWO MASS ORIGINS}
+\titleline{The STO signal and its bounds}
+\heading{Added premises}
+STO S2: $A_X=a_X\Lambda+b_Xv$ with fixed rows, $f_X=b_Xv/A_X$. Imported: $\delta=\ln(v/\Lambda)$ follows $U=GM/(rc^2)$ of a source, $\kappa=d\delta/dU$, $\sigma=d\ln\Lambda/dU$. STO N1: the fine-structure constant and other pure numbers are fixed. No premise here derives $\kappa$.
+
+\heading{E\"otv\"os parameter}
+With accelerations counted toward the source, $a_X=\hat g\,(1-\sigma-f_X\kappa)$. Therefore
+\[
+ \eta_{AB}=\frac{-(f_A-f_B)\kappa}{1-\sigma-\kappa(f_A+f_B)/2}
+ \simeq\boxed{-(f_A-f_B)\,\frac{d\ln(v/\Lambda)}{dU}} .
+\]
+A null result bounds only the product, for that source. Equal compositions give no bound. In Damour--Donoghue variables $\kappa=-d_q\alpha_E$. The source charge $\alpha_E$ is model dependent (STO L15, open): for a pure trace coupling $\kappa=0$ identically.
+
+\heading{Comparison with STO, no fit}
+MICROSCOPE, Ti--Pt: $\eta=[-1.5\pm2.3\,({\rm stat})\pm1.5\,({\rm syst})]\times10^{-15}$. STO N2 takes $|{\rm central}|+2\sigma=7.0\times10^{-15}$, a conservative convention and not a stated interval of the experiment. With the model charges $|f_{\rm Ti}-f_{\rm Pt}|=2.8\times10^{-3}$,
+\[
+ \left|\frac{d\ln(v/\Lambda)}{dU}\right|<2.5\times10^{-12}\quad(\mbox{Earth as source}).
+\]
+Clock comparisons test the same combination (STO S3). Lange et al. give $(c^2/\mu)\,d\mu/d\Phi=7(45)\times10^{-8}$ in the Sun's potential, $\mu=m_p/m_e$. With $d\ln\mu=-0.952\,d\delta$ this gives $|\kappa|\lesssim1.0\times10^{-6}$ at $2\sigma$.
+
+\newpage\banner{F04 / ACTIVE MASS}
+\titleline{What momentum conservation adds}
+\heading{With a factorized force}
+M1 and M2 give $(m_{a2}m_{p1}-m_{a1}m_{p2})W=0$. So $m_a/m_p$ is one constant. M2 says nothing about $m_p/m_i$.
+
+\heading{Factorization from free fall}
+Assume universal free fall in the field of every source, $F_{Y\to X}=m_Xg_Y(r)$ with $m_X$ inertial, and M2. Then $m_Xg_Y=m_Yg_X$, so $g_Y/m_Y$ is common:
+\[
+ \boxed{F_{XY}=G(r)\,m_Xm_Y .}
+\]
+M1 is redundant given these two. This needs more than free fall of test bodies in one external field. The field equation that makes a body's metric is not derived here.
+
+\heading{Countermodels}
+Without M2, two bodies with different $m_a/m_p$ joined by a rod accelerate themselves. Without M1 and free fall, take $V=-G(1+\alpha_X\alpha_Y)M_XM_Y/r$. Momentum is conserved and there is no self-force. Against a fixed reference body $t$ the third law still gives one ratio $m_a/m_p$. But $m_a$ and $m_p$ depend on $t$, so they are not properties of one body. Such a model is tested by free fall, not by a self-force.
+
+\heading{Pressure and self-gravity}
+In general relativity (imported, STO E10) a static spherical body has $m_ac^2=\int(\varepsilon+3P)N\,dV$. To first order, with $\int3P\,dV=-W$ and $\int\rho\Phi\,dV=2W$, the sum is rest energy plus internal energy plus $W$. Point bodies do not say this. If an extended body may be treated by P1 with $A=A_0+W$ and $W\propto G(x)$, then
+\[
+ \frac{m_p}{m_i}-1=-\eta_N\frac{E_g}{Mc^2},\qquad \eta_N=c^2\frac{d\ln G}{d\Phi},\quad E_g=-W .
+\]
+The reduction to P1 is assumed. Universality for planets needs a separate premise about the local $G$.
+
+\newpage\banner{F05 / PREMISE MATRIX}
+\titleline{What is needed}
+NEEDED: a model keeping the other premises breaks the target. REDUNDANT: proved without it. T1 is universal rest release, T2 universal $m_a/m_p$.
+\begin{center}\small
+\begin{tabular}{llp{75mm}}
+premise & verdict & evidence or countermodel\\ \hline
+$K>0$ & UNRESOLVED & domain in which P1 and P2 are stated\\
+P1 & REDUNDANT & from P1$'$ and P5\\
+P1$'$ & NEEDED (T1) & $-A\sqrt{1-Kv^2}+\mu v^2/2$, $\mu\propto A$\\
+P2 & NEEDED (T1) & species metrics, ratios fixed\\
+P3 & REDUNDANT (T1) & covariant force law\\
+P4 & NEEDED (T1) & species powers of one field; two origins\\
+P5 & NEEDED (T1) & second field $-q_X\chi\,dt$, $q_X/A_X$ unequal\\
+P6 & REDUNDANT (T1) & not used; one mechanism is insufficient\\
+P7 & NEEDED for $m_p$ & gradients of $A$ and $N$ not parallel\\
+M2 & NEEDED (T2) & self-accelerating pair\\
+M1 & REDUNDANT (T2) & given free fall in every source's field and M2\\
+no self-gravity & UNRESOLVED & extended-body action not derived
+\end{tabular}
+\end{center}
+Each verdict holds only within this list. For P2 and P4 each needs the other held fixed.
+
+\heading{Separating experiments and published bounds}
+\begin{center}\small
+\begin{tabular}{p{45mm}p{98mm}}
+alternative & experiment and bound\\ \hline
+P2 or P4 fails & MICROSCOPE, value above; joint statement only for conformal metrics\\
+two origins & clocks (Lange et al.), value above; $^{85}$Rb--$^{87}$Rb interferometer $\eta=[1.6\pm1.8\pm3.4]\times10^{-12}$ (Asenbaum et al.)\\
+extra inertia (P1$'$), second field (P5), non-factorized force & composition dependence of free fall; MICROSCOPE\\
+third law fails (M2) & lunar self-force: $3.9\times10^{-14}$ for Al--Fe (Singh et al.), $4\times10^{-12}$ (Bartlett and Van Buren); laboratory $5\times10^{-5}$ (Kreuzer)\\
+self-gravity differs & Earth--Moon fall: $|\eta_N|=(4.4\pm4.5)\times10^{-4}$ (Will, review)
+\end{tabular}
+\end{center}
+The bounds rest on the coupling assumptions of each analysis. No bound was opened for species cones or boost symmetry. A universal varying scale does not show in the comparison of two bodies.
+
+\newpage\banner{SCOPE AND SOURCES}
+\titleline{Checks, corrections and open questions}
+\heading{Checks performed}
+Exact symbolic checks cover the release equation, the passive-mass ratio, the countermodels, the signs of $\eta$, the composition arithmetic, the factorization step and the sphere integrals. An independent reviewer derived the targets from the frozen plan before reading the notes. The checks cover written identities, not the physical premises. No numerical simulation, data analysis or fit was done. Curvature, spin and radiation couplings were not examined.
+
+\heading{Corrections after review}
+The first version said that the lunar self-force tests failures of factorization; it tests only the third law. Factorization, the velocity premise and $K>0$ had been listed as needed. Proportional effective metrics had been claimed for equal paths without requiring equal cones. A sign check that could not fail was removed.
+
+\heading{Open questions}
+Derive the shared metric and the constant ratios. Show that an extended self-gravitating body follows the point action with its total energy. Fix the source normalization of STO L15. Next decisive test: comparison of composition dependence against different sources.
+
+\heading{Sources}
+{\sloppy Read as abstracts through a summarizing fetch: MICROSCOPE, arXiv:2209.15487; Asenbaum et al., arXiv:2005.11624; Lange et al., arXiv:2010.06620; Singh et al., arXiv:2212.09407; Bartlett and Van Buren, PRL 57, 21 (INSPIRE). Passages read in the PDF: Will, arXiv:1403.7377 (also source for Kreuzer). Damour and Donoghue, arXiv:1007.2792: abstract; equations through STO's restatement. STO \texttt{27f8d86}: S2, S3, E2, E10, L12, L15, N1, N2. EUREKA: R177, R220/F01, P031/F01--F02, P035/F01, P042/F03, P106/F02. Dimensional analysis and the virial theorem are standard results; no source opened. Novelty is not claimed.\par}
+
+Replay: \texttt{python experiments/R224/check.py}.
+\finalpage
+\end{document}

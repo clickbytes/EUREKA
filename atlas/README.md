@@ -1186,6 +1186,74 @@ graph TD
     P108_F01 --> P108_F05
     P108_A04 --> P108_F05
     P107_F05 --> P108_F05
+    P109_A01 --> P109_F01
+    P109_A02 --> P109_F01
+    P109_A03 --> P109_F01
+    P109_F01 --> P109_F02
+    P109_A04 --> P109_F02
+    P095_F02 --> P109_F02
+    P109_A01 --> P109_F03
+    P109_A04 --> P109_F03
+    P109_A05 --> P109_F04
+    P086_F01 --> P109_F04
+    P086_F05 --> P109_F04
+    P109_F01 --> P109_F05
+    P109_F02 --> P109_F05
+    P109_F04 --> P109_F05
+    P001_F04 --> P109_F05
+    P110_A01 --> P110_F01
+    P110_F01 --> P110_F02
+    P110_A02 --> P110_F03
+    P110_F01 --> P110_F04
+    P110_A03 --> P110_F04
+    P110_F01 --> P110_F05
+    P110_A04 --> P110_F05
+    P110_A03 --> P110_F05
+    P018_F01 --> P110_F05
+    P111_A01 --> P111_F01
+    P111_A02 --> P111_F02
+    P111_F01 --> P111_F03
+    P111_A03 --> P111_F03
+    P022_F04 --> P111_F03
+    P044_F01 --> P111_F03
+    P111_F01 --> P111_F04
+    P111_A04 --> P111_F04
+    P111_F01 --> P111_F05
+    P111_F02 --> P111_F05
+    P111_F03 --> P111_F05
+    P111_F04 --> P111_F05
+    P112_A01 --> P112_F01
+    P109_F01 --> P112_F01
+    P112_A02 --> P112_F02
+    P112_F01 --> P112_F02
+    P046_F01 --> P112_F02
+    P112_A03 --> P112_F03
+    P112_F01 --> P112_F03
+    P112_A04 --> P112_F04
+    P108_F03 --> P112_F04
+    P112_A05 --> P112_F05
+    P112_F03 --> P112_F05
+    P112_F04 --> P112_F05
+    P043_F02 --> P112_F05
+    P044_F03 --> P112_F05
+    P113_A01 --> P113_F01
+    P113_A02 --> P113_F01
+    P113_A06 --> P113_F01
+    P031_F01 --> P113_F01
+    P106_F02 --> P113_F01
+    P113_F01 --> P113_F02
+    P113_A03 --> P113_F02
+    P113_F01 --> P113_F03
+    P113_A04 --> P113_F03
+    P031_F02 --> P113_F03
+    P113_F01 --> P113_F04
+    P113_A05 --> P113_F04
+    P035_F01 --> P113_F04
+    P113_F01 --> P113_F05
+    P113_F02 --> P113_F05
+    P113_F03 --> P113_F05
+    P113_F04 --> P113_F05
+    P042_F03 --> P113_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2581,3 +2649,83 @@ graph TD
 | F03 | Conserved phase current | CONDITIONAL | Div j=0; j~=Ω^−4 j; leading Div(m A² U)=0 | real potential; transport law on leading timelike rays; signed flux, not a general probability density | R219 |
 | F04 | Common metric for several species | CONDITIONAL | m_i²=M_i²Ω²+(1−6ξ)ℏ²(Box_g Ω/Ω)/c² | positive masses; M_i are comparison-operator masses; with two-scale rows and a varying mass ratio on a connected region at most two distinct rows | R219 |
 | F05 | Stipulated field map obstruction with Maxwell mapping | COUNTEREXAMPLE | Ω=ℓ/z, m=m0 Ω, ψ~=Ω^−1 ψ: D(g~,ξ,m0)ψ~=2(6ξ−1)z³ℓ^−5 exp[ik(x1−x0)] | flat g, z>0, m0 c ℓ/ℏ=√2; nonzero for ξ≠1/6 under this field map only; at ξ=0 (z/ℓ)^n with n=(3±√17)/2 solves the constant-mass equation | R219 |
+
+## [P109](../papers/P109/paper.pdf) · revision 1
+
+- **A01** One free point body with a C2 first-order L(v), no x or t dependence, A nonzero (positive inertia needs A>0).
+- **A02** Imported: boosts in all directions with one constant K and unchanged transverse coordinates; time-matters ARC-026 supplies only the 1+1 dimensional family.
+- **A03** Quasi-invariance: the same L in both frames up to a total derivative.
+- **A04** Complete reactions of point bodies with species constants B_i; sums of E and p conserved in every inertial frame.
+- **A05** Totals H=E+B and P of a complete isolated system transform together, H>0, K H²>P².
+- **A06** Only for light: radiation totals transform in the same way with their offset counted in the B balance.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Boost quasi-invariant first-order point action | DERIVED | L=−A sqrt(1−K v²)+B+C·v | K>0, C2, K v²<1, any spatial dimension; known classification, rederived | R220 |
+| F02 | One scale and the energy zero | CONDITIONAL | m=K A; E0_i=m_i/K−B_i; sum_out B=sum_in B; Q=−Delta sum m/K | complete reactions of point bodies; E0=m/K only if B=0; radiation needs A06 | R220 |
+| F03 | Galilean arm | DERIVED | Delta sum m=0; Q=−Delta sum U | K=0 with rotations; a reaction with Q≠0 has no K→0 limit with all masses independent of K | R220 |
+| F04 | Composite inertia and open stress | CONDITIONAL | M=K H0 | complete isolated system with a rest frame; open parts have coefficient K(E0+n·Sigma·n) | R220 |
+| F05 | Premise controls | COUNTEREXAMPLE | second-order circles: P=0, H0=2 A sqrt(1−u²)/(2+u²), M=K H0 | K=1, 0<u<1, stability not examined; counterexample to one rest energy A per body without first order | R220 |
+
+## [P110](../papers/P110/paper.pdf) · revision 1
+
+- **A01** Imported symmetry premises for frame changes with a common event: homogeneity H, continuity in the point and in v, exactly one change B(v) per velocity in an open interval with B(0)=1 (unit convention), group closure as relativity, reflection; O(3) in the group for 3+1.
+- **A02** Causal route: at every event a quadratic cone with one speed c* in all frames (STO O1 supplies a causal structure; the form is imported), future cone preserved, linear changes.
+- **A03** Matter-fixed units and clocks in each frame, with the clock hypothesis at turnaround: for the Bogoslovsky closed trip, for any physical reading of the preferred-frame law and for the three-velocity test.
+- **A04** Reflection-symmetric synchronization in every frame and collinear motion.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Symmetry boost family | CONDITIONAL | x'=(x−vt)/√(1−Kv²), t'=(t−Kvx)/√(1−Kv²), w=(u+v)/(1+Kuv) | K≥0 constant; V=(−K^−1/2,K^−1/2) for K>0, R for K=0; 3+1 by rotation covariance; reciprocity derived | R221 |
+| F02 | Galilean control and sign of K | COUNTEREXAMPLE | K=0: x'=x−vt, t'=t | satisfies all F01 premises, so K>0 is an independent input; K<0 excluded by global closure with one change per velocity | R221 |
+| F03 | Cone-preserving linear maps | CONDITIONAL | L=σΛ, σ>0, ΛᵀηΛ=η | d≥2; σ=1 needs units with relativity and isotropy, or one velocity-independent metric with matter-calibrated frames; STO O1 as worded does not give σ=1 | R221 |
+| F04 | Removal controls | COUNTEREXAMPLE | τ+−τ−=b(1−b²)(L/c)(β1²−β2²)/3+O(β⁴) | Bogoslovsky closed trip; preferred-frame coordinate family for relativity; homogeneity needed up to coordinates | R221 |
+| F05 | Operational constant | CONDITIONAL | K=(u+v−w)/(uvw) | collinear frames, uvw≠0; light speed identification unresolved | R221 |
+
+## [P111](../papers/P111/paper.pdf) · revision 1
+
+- **A01** P1-P3: canonical clock with H(P,J) generating the motion, single-valued X; single-valued boost generator G with {G,H}=P, {G,P}=K(H-B0), K nonzero, B0 constant; H-B0>0 and (H-B0)^2>P^2/K.
+- **A02** S1-S4: linear boosts with constant K; one shared local symmetry of all constituents; a rest-periodic solution; preparation in the boosted solution.
+- **A03** Hypothetical controls: a state-dependent frame-bound energy share b, or two sectors with different boost constants referred to one rest frame.
+- **A04** External coupling to the centre only, independent of the internal angle and action; internal energy independent of the external field (R1).
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Rate law of a boost-covariant canonical clock | CONDITIONAL | H=B0+sqrt(A(J)^2+P^2/K); dtheta/dt=A'(J) sqrt(1-K v^2); universal factor g(v) iff L=-A0(J)g(v)-h(v) | timelike branch H-B0>0; converse needs convex H with minimum at P=0, common velocity range, connected J interval, dH/dJ(0,J) nonzero | R222 |
+| F02 | Boosted periodic solutions | CONDITIONAL | Phi(z+(T,0))=Phi(z) implies Phi_v(z+(gamma T,gamma v T))=Phi_v(z) | one shared local symmetry; a given clock must be prepared as Phi_v; K>0 slows, K=0 unchanged, K<0 shortens | R222 |
+| F03 | Unshared boost constants and additive shares | COUNTEREXAMPLE | dtheta/dt=A'[b+(1-b)sqrt(1-K v^2)]; two-clock ratio change [(b1-b2)K-(K1-K2)]v^2/2 | hypothetical models; first order in small b_i and K_i-K; a common share or constant cancels | R222 |
+| F04 | Acceleration and coupling | CONDITIONAL | R1: dtheta/dt=A'(J) sqrt(1-K Xdot^2); supported light clock: z/ln(1+z) per unit path time, z=K a l | sufficient condition only; violating clocks break R1 or rely on support forces | R222 |
+| F05 | Premise matrix within the listed premises | CONDITIONAL | covariance, single-valued G, timelike branch, shared K needed; closure, J invariance, energy zero redundant; H=H(P,J) form unresolved | minimality only within listed premises; independence from the inertia of energy only for classical periodic solutions | R222 |
+
+## [P112](../papers/P112/paper.pdf) · revision 1
+
+- **A01** Boosts with constant K>0 and rotations; scalar plane-wave phase so that k is a covector; (E,p) a covector; an equivariant map k→p on a whole orbit.
+- **A02** One dispersion branch ω=W(k), a particle law H(p), a C¹ correspondence p=P(k) with invertible derivative and equal velocities.
+- **A03** Listed events with phase matching Σn k=0, conservation Σm p=0, p_i=λ_i k_i, λ_i depending on species only, and unit counting m=n.
+- **A04** Real fields with a quadratic constant-coefficient first-order action in a periodic box; E and P are its Noether charges; finite sum of real nonzero-frequency diagonalizable modes.
+- **A05** Quantum premise, not derived: action is transferred in state-independent steps λ_i.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Covariant momentum map | CONDITIONAL | p=λk, λ a function of orbit and invariant labels | D≥2, timelike and null k; on the future null cone λ is independent of frequency at fixed labels; extra maps in 1+1 | R223 |
+| F02 | Velocity matching | CONDITIONAL | with E=λω+E0: (Dq)^T grad W=0, q=p−λk; radial: p=λk+grad s, s homogeneous of degree one | D≥2 radial branch with nonzero group velocity; relativistic particle and wave give p=(m/μ)k | R223 |
+| F03 | Shared factor at events | CONDITIONAL | all λ_i equal is forced iff rank M=N_species−1 | listed events only; connected nondegenerate events suffice; composed processes not included unless listed | R223 |
+| F04 | Classical wave action | CONDITIONAL | E=Σ ω_n J_n; P=Σ k_n J_n | periodic box, linear field equations; excludes complex, zero-frequency and secular modes; J_n may be negative | R223 |
+| F05 | Universality of the step | CONDITIONAL | state-independent steps with A, B, E and rank M=N−1 give λ_i=ħ; the value of ħ is not fixed | linked species only; discreteness is assumed | R223 |
+
+## [P113](../papers/P113/paper.pdf) · revision 1
+
+- **A01** Imported: K>0 boost constant, c=K^−1/2, rest energy A>0 with inertia KA; L(x,v) C², first order and quasi-invariant under local boosts of the species metric (R220/F01 applied pointwise).
+- **A02** New: one Lorentzian metric (−+++) for all species; no other force on probes, including any one-form coupling.
+- **A03** New: constant rest-energy ratios A_X/A_Y. A common origin of mass is the question under test, not a premise.
+- **A04** STO S2 two-origin masses with fixed rows; imported response of ln(v/Λ) to U=GM/(rc²) of one source; α and other pure numbers fixed.
+- **A05** Imported: isolated slow point pair without field momentum, momentum conserved; universal free fall in the field of every source.
+- **A06** Domain: static weak field, and A depending on position through the lapse N where a scalar passive mass is named.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Rest release of a point body | CONDITIONAL | m_i=A/c²; m_p/m_i=1+dlnA/dlnN; a_X−a_Y=−c² grad ln(A_X/A_Y) | release from rest; m_p defined against the lapse N of the chosen metric with A=A(N); difference of accelerations covariant | R224 |
+| F02 | Common origin of mass | COUNTEREXAMPLE | one mechanism is neither necessary nor sufficient; with one metric universality iff A_X/A_Y constant | point bodies; one dimensional scale with only fixed pure numbers is sufficient and already contains constant ratios | R224 |
+| F03 | Two-origin Eötvös parameter | CONDITIONAL | η_AB≈−(f_A−f_B) dln(v/Λ)/dU | leading order, accelerations toward the source; data bound only the product for that source | R224 |
+| F04 | Active mass of point bodies | CONDITIONAL | m_X g_Y=m_Y g_X implies F_XY=G(r) m_X m_Y | momentum-conserving pairs with universal free fall in every source field; self-gravitating bodies not covered | R224 |
+| F05 | Premise matrix | CONDITIONAL | needed: local boosts, one metric, constant ratios, no other force, momentum conservation; redundant: dτ form, static weak field, common origin, factorized force | minimality only within the listed premises; K>0 and self-gravity unresolved; one metric and constant ratios jointly testable for conformal species metrics | R224 |

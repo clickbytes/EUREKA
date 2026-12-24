@@ -1,0 +1,59 @@
+{
+  "paper": "P112",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Boosts with constant K>0 and rotations; scalar plane-wave phase so that k is a covector; (E,p) a covector; an equivariant map k→p on a whole orbit.",
+    "A02": "One dispersion branch ω=W(k), a particle law H(p), a C¹ correspondence p=P(k) with invertible derivative and equal velocities.",
+    "A03": "Listed events with phase matching Σn k=0, conservation Σm p=0, p_i=λ_i k_i, λ_i depending on species only, and unit counting m=n.",
+    "A04": "Real fields with a quadratic constant-coefficient first-order action in a periodic box; E and P are its Noether charges; finite sum of real nonzero-frequency diagonalizable modes.",
+    "A05": "Quantum premise, not derived: action is transferred in state-independent steps λ_i."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Covariant momentum map",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "P109/F01"],
+      "expression": "p=λk, λ a function of orbit and invariant labels",
+      "domain": "D≥2, timelike and null k; on the future null cone λ is independent of frequency at fixed labels; extra maps in 1+1",
+      "check": "R223"
+    },
+    {
+      "id": "F02",
+      "model": "Velocity matching",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01", "P046/F01"],
+      "expression": "with E=λω+E0: (Dq)^T grad W=0, q=p−λk; radial: p=λk+grad s, s homogeneous of degree one",
+      "domain": "D≥2 radial branch with nonzero group velocity; relativistic particle and wave give p=(m/μ)k",
+      "check": "R223"
+    },
+    {
+      "id": "F03",
+      "model": "Shared factor at events",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01"],
+      "expression": "all λ_i equal is forced iff rank M=N_species−1",
+      "domain": "listed events only; connected nondegenerate events suffice; composed processes not included unless listed",
+      "check": "R223"
+    },
+    {
+      "id": "F04",
+      "model": "Classical wave action",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "P108/F03"],
+      "expression": "E=Σ ω_n J_n; P=Σ k_n J_n",
+      "domain": "periodic box, linear field equations; excludes complex, zero-frequency and secular modes; J_n may be negative",
+      "check": "R223"
+    },
+    {
+      "id": "F05",
+      "model": "Universality of the step",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F03", "F04", "P043/F02", "P044/F03"],
+      "expression": "state-independent steps with A, B, E and rank M=N−1 give λ_i=ħ; the value of ħ is not fixed",
+      "domain": "linked species only; discreteness is assumed",
+      "check": "R223"
+    }
+  ]
+}
