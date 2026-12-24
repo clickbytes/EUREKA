@@ -10,7 +10,7 @@
 ## What this changes
 
 - Minimal coupling stays an independent entry for its five cases, as far as these limits can tell.
-- Three cases (FR06, FR20, FR24) use "light has no scale". They hold without charged quantum matter; the cases should say so. Their verdicts are unchanged.
+- FR06, FR20 and FR24 use "light has no scale". They hold for light without charged quantum matter. FR06 and FR24 already say that they are classical; FR20 now has a dated note. No verdict changes. The first text of this page, E-250 and [R295/F04](../experiments/R295/F04.md) said that all three lacked the statement; that was wrong and is corrected.
 - No entry leaves the list. These cases are not in the [count of 62 cases](../reconstruction/SYNTHESIS-4.md).
 
 ## What failed on the way

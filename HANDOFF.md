@@ -1504,7 +1504,7 @@ Next action: decide the five choices, or freeze a protocol for "why closed syste
 
 [Summary](FINDINGS/session-43.md). Plan 97fb252. Evidence E-249, E-250, papers P183, P184.
 
-Unresolved: the near zone in the force on a body in slow light (order argument only, FR69); the direction of the change for charged carriers (imported, FR70); domain statements for FR06, FR20 and FR24.
+Unresolved: the near zone in the force on a body in slow light (order argument only, FR69); the direction of the change for charged carriers (imported, FR70). The domain statement missing in FR20 was added on the same day; FR06 and FR24 already had one.
 
 ~~~sh
 for n in 294 295; do .venv/bin/python experiments/R$n/check.py; done
