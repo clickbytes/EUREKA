@@ -166,7 +166,7 @@ flowchart LR
 | FR62 circulation in an ideal fluid | [R286](../experiments/R286/PLAN.md) |
 | FR63 two distances of a far source | [R287](../experiments/R287/PLAN.md) |
 | FR64 scattering straight ahead and total loss | [R288](../experiments/R288/PLAN.md) |
-| fourth synthesis | [R289](../experiments/R289/PLAN.md) |
+| fourth synthesis | [R289](../experiments/R289/PLAN.md) · [result](../reconstruction/SYNTHESIS-4.md) |
 | FR65 exponential decay and a lowest energy | [R290](../experiments/R290/PLAN.md) |
 | FR66 no copying of quantum states | [R291](../experiments/R291/PLAN.md) |
 | FR67 momentum of light in a medium | [R292](../experiments/R292/PLAN.md) |

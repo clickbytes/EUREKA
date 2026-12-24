@@ -1,0 +1,92 @@
+PASS R289
+FR51 new entries 4 laws and symmetries 3 | CNX FLS ISE ISV
+FR52 new entries 4 laws and symmetries 2 | HSR ONL PKT SLS
+FR53 new entries 5 laws and symmetries 3 | EFB LTN NFI SFM SFV
+FR54 new entries 7 laws and symmetries 5 | BWT CPM FUT FWK QM TPO WGM
+FR55 new entries 1 laws and symmetries 1 | MCV
+FR56 new entries 6 laws and symmetries 4 | HE1 HE2 IRS OCC POL SMX
+FR57 new entries 8 laws and symmetries 4 | ABL GLD ISL LCP LOW NTP SUB UEX
+FR58 new entries 0 laws and symmetries 0 | 
+FR59 new entries 4 laws and symmetries 2 | EXA EXE HSL RTL
+FR60 new entries 5 laws and symmetries 1 | EQS HR1 NJS SST VMR
+FR61 new entries 4 laws and symmetries 1 | FUL NFB TRS WTR
+FR62 new entries 5 laws and symmetries 1 | BAR ISP MVL PTF SMF
+('listed', 127)
+('SCL and NOF read as regime clauses', 125)
+('material and sample clauses read as domain', 118)
+('EQW read as a preparation', 117)
+('IEO read as a statement about the state', 116)
+('entries about one system or preparation read as domain (R272)', 103)
+('new material laws read as domain', 100)
+('new entries about one system, mode or regime read as domain', 90)
+('MVL read as a definition of the velocity', 89)
+("derivations that turn a case's result around, taken", 86)
+('priced and contested derivations refused', 147)
+('UNQ read as a group property', 148)
+('CEL, KER, STR, REG read as laws', 152)
+('CBF and NIW read as laws', 154)
+law and symmetry entries used by one case only: 89 of 127
+most used: [('DIM', 12), ('FIN', 12), ('ACT', 9), ('LOC', 8), ('BND', 6), ('HOM', 6), ('ISO', 6), ('REL', 6)]
+law 109 ACT FST QNT CNT SPC RAT NOF SHW BOR DIM LOC VEC ANA BND FLX ATT MTO ORD MES LGT ALP WHL PHM MIN NRM TRV SVO CND CRT OUT EQW GIT SLF BLK ONF RSA FFX SSP IDP LBC PSN POS PIN OIN OSP NOO CLN REW EVF NDF MCP QFD MGE HEN GEN INS AGR SLL GFL ANM LMT NRN GDC SGV ONZ NBO LFE DFS FGR CAU SHR INR LFC CRE CHG INC ADV FLO ONR XPO NWT SPE EGN AEQ CPS ALU VEF FLS SLS ONL EFB LTN QM WGM FWK CPM FUT HE1 HE2 POL SMX LCP LOW NTP ABL RTL EXE NJS MVL
+symmetry 18 REL ISO HOM FIN SCL NBG TRS REV IDN IEO MIR RVS CSY SYM ISE ISV SFM MCV
+domain 141 CLS PER PRE CEN LIN LNK LNE FLT CEL SPR KER COS RAY PHN CUR COM EVO SEP DGE2 NSG STA ALLS EVN FMS MSB CTY GAL ONC ENT SHE ADE IBS SLP KNT PTC ZLA CAN IND RET BPS LAB FRF FNC KNV OVF SET RUN CWT LCA MSS SPN RBH THB CSB LRS AMB FLD TRN UNB INT DSP OPR NZR CFL PRS UGS TZE DCL SRM CLD NMG FXC NOR LFG UMN TLN QRT NLT NMM SFR SMG NXF MIS TIM DEC NIP NDC STT LES BRK GLB SIS STS FSC WAD NIM DIL UNF RCH LNM EPR SLW NIW NCC EXS FTI CBF NEX CVX NSE IRR ICP NZT ADC PNT SNG CNX HSR PKT SFV NFI BWT TPO OCC IRS SUB ISL GLD HSL EXA VMR EQS SST HR1 WTR NFB FUL ISP BAR PTF SMF
+definition 21 UNQ STR PHA CGR REG GIV AMU PLG LAG GRG HGG BIN SZR FRC RST GVN FAV CJF CHF VPT UEX
+PASS F01
+FR47 aimed QNT SPC CNT OSP | out CNT OSP | net change of the list +2
+FR48 aimed IDN GIT | out - | net change of the list +2
+FR49 aimed CAN CWT CSB | out CAN CWT | net change of the list +0
+FR51 aimed HOM ISO REL BOO | out - | net change of the list +0
+FR52 aimed ACT | out - | net change of the list +0
+FR53 aimed CON EAF | out - | net change of the list +0
+FR54 aimed BND | out - | net change of the list +1
+FR55 aimed SPC QNT FLO | out - | net change of the list +0
+FR56 aimed CHG IDN BLK GIT | out - | net change of the list +1
+FR57 aimed OSP CWT CSB CNT KER | out CWT OSP | net change of the list +2
+FR58 aimed FLX | out FLX SRM | net change of the list -2
+FR59 aimed INS | out INS | net change of the list +1
+FR62 aimed ADV INC GIL | out ADV | net change of the list -1
+PASS F02
+PASS F03
+listed       entries, law+sym, law, sym, domain, def = (289, 127, 109, 18, 141, 21)
+C1 FR34      entries, law+sym, law, sym, domain, def = (287, 126, 108, 18, 140, 21)
+C2 CWT=CSB   entries, law+sym, law, sym, domain, def = (288, 127, 109, 18, 140, 21)
+C3 ADC=ADE   entries, law+sym, law, sym, domain, def = (288, 127, 109, 18, 140, 21)
+C4 MVL def   entries, law+sym, law, sym, domain, def = (289, 126, 108, 18, 141, 22)
+C5 FR41      entries, law+sym, law, sym, domain, def = (288, 126, 108, 18, 141, 21)
+C1-C5        entries, law+sym, law, sym, domain, def = (284, 124, 106, 18, 138, 22)
+C1-C5, FLO   entries, law+sym, law, sym, domain, def = (283, 123, 105, 18, 138, 22)
+PASS F04
+replaced: ['DIV', 'SRE', 'TOR', 'EIV', 'TEQ', 'AMS', 'EBL', 'GSM', 'ALG', 'SRC']
+rest on 22 kept entries: ACT BLK CLS DIM FIN FLT FLX HOM IEO ISO LNK LOC MTO NBG ORD REL SEP STA STR UNQ WHL ZLA
+ACT 9 ['FR01', 'FR04', 'FR06', 'FR17', 'FR24', 'FR44', 'FR48', 'FR50', 'FR55']
+HOM 6 ['FR02', 'FR06', 'FR12', 'FR24', 'FR40', 'FR55']
+ISO 6 ['FR02', 'FR08', 'FR28', 'FR35', 'FR45', 'FR59']
+REL 6 ['FR02', 'FR40', 'FR48', 'FR50', 'FR56', 'FR59']
+MCP 5 ['FR22', 'FR33', 'FR32', 'FR50', 'FR60']
+CON 6 ['FR01', 'FR04', 'FR07', 'FR08', 'FR55', 'FR56']
+BND 6 ['FR06', 'FR21', 'FR24', 'FR40', 'FR48', 'FR50']
+EGN 4 ['FR47', 'FR55', 'FR57', 'FR60']
+FIN 12 ['FR01', 'FR02', 'FR03', 'FR04', 'FR06', 'FR07', 'FR21', 'FR24', 'FR40', 'FR51', 'FR56', 'FR59']
+LOC 8 ['FR06', 'FR09', 'FR12', 'FR17', 'FR24', 'FR22', 'FR48', 'FR58']
+DIM 12 ['FR06', 'FR08', 'FR09', 'FR24', 'FR20', 'FR22', 'FR34', 'FR41', 'FR44', 'FR50', 'FR57', 'FR58']
+DFS ['FR35']
+FGR ['FR35']
+INS ['FR28']
+AGR ['FR28']
+MCP ['FR22', 'FR33', 'FR32', 'FR50', 'FR60']
+GLD ['FR57']
+CSB ['FR29', 'FR31', 'FR42', 'FR61']
+CPS ['FR49']
+ALU ['FR49', 'FR54']
+EQW ['FR18']
+EAF ['FR28', 'FR53', 'FR59']
+SLL ['FR28']
+TRN ['FR28', 'FR59']
+FLD ['FR28']
+PHN ['FR10']
+RAY ['FR10']
+SCL ['FR06', 'FR24', 'FR20']
+NOF ['FR07', 'FR27', 'FR34', 'FR58']
+ONF ['FR17', 'FR56']
+PASS F05
+PASS review R289 round 2: 327 -> 289 (127), 86-154; choices 284 (124), with FLO 283 (123)

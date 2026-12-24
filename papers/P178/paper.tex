@@ -1,0 +1,178 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P178 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Why is the list of premises so hard to shorten?}
+\textit{A fourth synthesis: 62 reconstructed laws, their premises and the attempts to remove them}
+
+\heading{Abstract}
+We count the premises of 62 reconstructed laws after accepted derivations and ask why most attempts to remove one added others. Under the listed reading 127 entries classed as laws or symmetries remain; other readings give 86 to 154. A list in which every premise is needed has no shorter sublist. A new premise that replaces an old one must imply that the remaining premises give the law. The union of such lists can still have removable entries. Two exchanges would shorten the list today, and both reword an older case. The smallest number of independent laws is not known here. All results are conditional. The ingredients are known physics and elementary logic, and no novelty is claimed.
+
+\heading{Question and prior knowledge}
+Each case takes one known law apart into premises and records for each a verdict. An earlier synthesis [1] counted 103 laws and symmetries for 50 cases. Since then twelve cases were added and ten verdicts changed. The question, fixed in a protocol before execution, is how many premises the 62 cases use and why almost every attempt to remove one added at least one other. The parents and the expected outcomes were visible: this is a reconstruction, not a blind derivation.
+
+\heading{Words used}
+A \textbf{premise} is one assumption; a premise of the project's list is an \textbf{entry}. A verdict is \textbf{needed} (a model drops the premise, keeps the others and breaks the law), \textbf{redundant} (proved from the others) or \textbf{unresolved}. An entry is \textbf{used} if some case marks it needed or unresolved. It is \textbf{derived} if it follows from entries that stay, the derivation covers each case that uses it, and no loop arises. Entries are classed as law, symmetry, which system or state is meant, or definition. Joining sentences removes nothing. A clause that has no entry and is needed by a derivation is counted.
+
+Three-letter names are keys of the list, for example HOM (space and time are the same everywhere), ISO (no preferred direction), REL (equal inertial frames), ACT (the laws follow from an action), BND (energy has a lower bound).
+
+\heading{Scope}
+The list is the one with cases FR01 to FR62, commit \texttt{a276b31}. No physical law is added. No simulation and no measurement is made. Verdicts hold within the class of models that each case chose. Registry assumptions: A01 the list and its verdicts; A02 the counting rule; A03 classes and readings; A04 sentences in one fixed language with its models.
+
+\newpage\banner{F01 / THE COUNT}
+\titleline{Premises of the 62 cases}
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+class & used & after derivations & 50 cases [1]\\ \midrule
+law & 132 & 109 & 87\\
+symmetry & 26 & 18 & 16\\
+which system or state & 144 & 141 & 117\\
+definition & 25 & 21 & 20\\
+all & 327 & 289 & 240\\ \bottomrule
+\end{tabular}
+\end{center}
+\[
+ \boxed{158\ \text{used laws and symmetries}\to127;\qquad127=103+27-3.}
+\]
+The 27 are newly used by the twelve new cases. The 3 are entries that no case uses after ten changed verdicts [2].
+
+\heading{Derivations that turn a case around}
+Four new premises follow from older entries: ``one state gives limited work'' from a lower energy bound (FR54); two isotropy statements from HOM, ISO and REL (FR51); ``the light has one lowest state'' from steps of energy with one state each and a floor (FR57). Each time one of the older entries is what the case using the premise concluded from it. A derivation inside a case is an edge of the loop test, and each of the four then makes a loop. None is counted. Taking all four as a reading gives 123.
+
+\heading{Range of readings}
+\begin{center}
+\begin{tabular}{lr}\toprule
+reading, cumulative & laws and symmetries\\ \midrule
+listed & 127\\
+clauses about a regime, material, sample, preparation or single system\\ \quad read as ``which system is meant'' & 90\\
+velocity of a fluid read as a definition & 89\\
+the three of the four above still counted, taken & \textbf{86}\\ \midrule
+contested derivations refused & 147\\
+further entries read as laws or as properties of symmetries & \textbf{154}\\ \bottomrule
+\end{tabular}
+\end{center}
+The ends are chosen readings, not bounds. 89 of the 127 entries are used by one case only; the most used are three space dimensions and a finite top speed (12 cases each), the action (9) and local field equations (8).
+
+\newpage\banner{F02 / THE EXCHANGES}
+\titleline{What thirteen attempts gave}
+Thirteen of the sixteen cases FR47 to FR62 aimed at an entry. ``Net'' is the change of the list if the older cases were restated now; an entry that is already counted costs nothing, a sentence with no entry counts one.
+\begin{center}\small
+\begin{tabular}{llp{52mm}r}\toprule
+case & aimed at & what the new premises do & net\\ \midrule
+FR47 & energy steps & close to the result & $+2$\\
+FR48 & gauge symmetry & smaller claim: free fields only & $+2$\\
+FR49 & thermal states & repeat the result; fewer states & $0$\\
+FR51 & homogeneity & stronger premise & $0$\\
+FR52 & action & slow limit only & $0$\\
+FR53 & momentum & repeat the result & $0$\\
+FR54 & lowest energy & repeat the result; once weaker & $+1$\\
+FR55 & momentum of light & repeat the result & $0$\\
+FR56 & soft quanta & scattering only & $+1$\\
+FR57 & emission rates & repeat the result & $+2$\\
+FR58 & flux of gravity & smaller claim & $-2$\\
+FR59 & instant heat flow & smaller claim & $+1$\\
+FR62 & flow of velocity & splits one sentence & $-1$\\ \bottomrule
+\end{tabular}
+\end{center}
+For five cases the case page or a run note says that the new premise repeats the result. FR55 puts it so: ``In each pair the second assumption says, together with the others, the same thing as the answer.'' A rule on instances decides FR49: its no-work premise is worded for one state, so each heat bath and each pair of wave modes needs its own clause, which no entry states; the net counts one for the baths and one for the mode pairs, a lower figure.
+
+Two exchanges lower the list, FR58 and FR62. Both change what an older case claims or assumes. Other rows count an extra clause only where a page or an earlier run names it, so a net of 0 or more is a lower figure.
+
+\newpage\banner{F03 / THE PATTERN}
+\titleline{Four statements of logic}
+Sentences are read in one language with its models. $S\vdash Q$: every model of $S$ satisfies $Q$. A premise $s\in S$ is needed if a model satisfies $S\setminus\{s\}$ and not $Q$.
+
+\textbf{P1.} If $S\vdash Q$ and each $s\in S$ is needed, no proper subset $T\subset S$ gives $Q$. \textit{Proof.} Some $s$ is not in $T$; its model satisfies $T$ and not $Q$. $\square$ This says nothing about other sentences: $\{Q\}$, or the conjunction of $S$, is one sentence that gives $Q$.
+
+\textbf{P2.} A union of lists with every premise needed can have a removable premise. For $\{a\}\vdash a$ and $\{b,\ b\to a\}\vdash a\wedge b$, the sentence $a$ follows from the rest of the union. $\square$
+
+\textbf{P3.} Let $R=S\setminus\{s\}$ and let $N$ be such that $R\cup\{N\}$ is consistent. Then
+\[
+ \boxed{R\cup\{N\}\vdash Q\iff N\vdash(R\to Q).}
+\]
+(Deduction theorem.) So a replacement says at least ``if the rest holds, the law holds''. The weakest replacement is that sentence itself. As a remark, not a consequence: an economical new premise tends to come close to repeating the result. This is no proof that each exchange had to fail: a new premise can be weaker than the old one.
+
+\textbf{P4.} One sentence replaces premises in two cases if it gives both $R_1\to Q_1$ and $R_2\to Q_2$. The list shrinks when more entries leave all their cases than new sentences enter.
+
+\heading{Examples in the list}
+HOM gives two entries: motion does not depend on the date, and it commutes with shifts. A set of 22 kept entries, among them the flux law of gravity, gives ten law entries used by six cases, two of them statements of the gravity equation itself. These are older derivations, several at a price, and not one premise for ten.
+
+\heading{Why most attempts added a premise}
+Each entry aimed at was, in some case, needed or not shown removable. Where it was needed, P1 required a new sentence. By P3 it had to carry the step from the rest to the law, and it was close to the result or came as several clauses. The old entry left the list only if every case using it was covered. The last point describes these cases and is not a theorem.
+
+\newpage\banner{F04 / CHOICES}
+\titleline{What a decision would change}
+None of these is done. ``Entries'' are used entries after derivations.
+\begin{center}\small
+\begin{tabular}{p{100mm}rr}\toprule
+choice & laws, sym. & entries\\ \midrule
+as listed & 127 & 289\\
+C1 compute the heaviest cold star with Einstein's gravity and claim less & 126 & 287\\
+C2 treat ``every wave mode is thermal'' as part of ``the system is thermal'' & 127 & 288\\
+C3 write ``energies add'' once instead of twice & 127 & 288\\
+C4 call ``the fluid velocity is that of its matter'' a definition & 126 & 289\\
+C5 in turbulence, use Newton's law for a piece of fluid instead of a separate rule & 126 & 288\\ \midrule
+C1 to C5 together & 124 & 284\\ \bottomrule
+\end{tabular}
+\end{center}
+\[
+ \boxed{127\to124\ \ (289\to284).}
+\]
+C1 gives up the exact limiting mass, the occurrence of every smaller mass and the energy statements. C2 and C3 change the grain of the sentences. C4 changes a class. C5 needs ``a body'' in Newton's law to include a piece of fluid, and splits one sentence.
+
+\heading{A choice that waits for an answer}
+A smallest step of momentum is an entry of its own. It would leave if an older case's relation between momentum and wave number is imported with all its premises. An earlier run refused this and a later one left it unresolved. With it: 123 and 283.
+
+\heading{Choices that change nothing}
+Restating the cases on engines, erasure and heat radiation with a no-work premise removes two entries and adds two clauses. Writing out the moving-observer premises in the row of the gauge case does not change the list.
+
+\newpage\banner{F05 / SMALLEST NUMBER, NEXT}
+\titleline{What is known}
+The smallest number of independent laws is not known here, and a count cannot give it. It depends on the language and grain of the sentences. A needed verdict is relative to one list. The cases are a chosen sample, many verdicts are unresolved, and the premises cannot all be true of one world at once [3]. For one exact wording of 22 sentences about one small quantum system, 13 of them give all 22 and no fewer of those 22 do [4]:
+\[
+ \boxed{N_{\rm generating}=13\ \text{of the 21 sentences that can fail, for that wording.}}
+\]
+The estimates of how many premises can be true together, and of which are independent, were not redone for the 62 cases.
+
+\heading{Candidates, by judgement}
+A: the conclusion is an entry that many cases use. B: tests whether premises cohere. Difficulty 1 to 3. Experiments are recalled from memory.
+\begin{center}\small
+\begin{tabular}{rp{74mm}llp{40mm}}\toprule
+ & question & & & deciding experiment\\ \midrule
+1 & exponential decay against a lowest energy & B & 1--2 & decay at very short or long times\\
+2 & momentum of light in a medium & B & 2 & recoil of atoms in a gas\\
+3 & why closed systems reach thermal states & A & 3 & cold atoms\\
+4 & local equations from cause and relativity & A & 3 & forward scattering\\
+5 & minimal coupling of charge from soft light & A & 2--3 & low-energy scattering\\
+6 & heat spectrum in an expanding space & B & 1 & absorption lines at high redshift\\
+8 & no copying of unknown states & B & 1 & copy fidelity\\ \bottomrule
+\end{tabular}
+\end{center}
+Ranks 7, 9 and 10 are fluid laws from kinetic theory, the change of coupling strengths with energy and the first light elements. None is expected to lower the count much. Studies of reaction rates, plasma waves, nuclear binding, elasticity relations or molecular motors would add clauses about one material or device.
+
+The plans of further runs on ranks 1, 8, 2 and 6 were frozen after this ranking; their results are not part of this synthesis. Next after them: decide C1 to C5, then ranks 3, 4 and 5.
+
+\newpage\banner{CHECKS, CORRECTIONS AND REFERENCES}
+\titleline{What was checked and what failed}
+\heading{Verification}
+\texttt{python experiments/R289/check.py} reads a frozen copy of the list, repeats the earlier count, tests the graph for loops with the derivations made inside cases as edges, recomputes the range and each choice, tests P1 to P3 on small propositional examples, and runs a script that the reviewer wrote without the author's code. The checks cover counts, keys, users and logic. They do not check the physics of a derivation or the reading of a case page. A separate worker reviewed the run. This is an internal review.
+
+\heading{Corrections after review}
+The first version counted three derivations that turn a case around and gave 124; one of them made a loop with a derivation inside a case and lacked a premise. A fourth of the same kind was refused for a false reason: a homogeneous space isotropic at one point is isotropic at every point. The exchange for thermal states was counted as removing two entries without its instance clauses. A clause of one case was not counted, a merge of two rows was missed, and a reading that waits on an open question was listed among the rewordings.
+
+\heading{Failed attempts}
+Covering the momentum clause of the soft-quanta case by an entry about a different system was withdrawn. The working hint that the case on energy steps had found its premise to repeat the result is not borne out by its page.
+
+\heading{Weakest step}
+The exchange table is read by hand, and clauses are counted only where someone named them. The classes and the reading lists behind the range are choices.
+
+\heading{Open}
+Whether the list of all 62 cases has further derivations among the entries that say which system is meant. A count for one fixed language beyond 22 sentences. The independence counts for 62 cases.
+
+\heading{References}
+\small
+{\sloppy [1] Third synthesis, run R272 (P161). [2] Open verdicts, run R273 (P162). [3] R272, note F02. [4] Independence in one finite quantum system, run R282 (P171). [5] List of premises, commit \texttt{a276b31}, copy in \texttt{experiments/R289}. No external source was opened.\par}
+\finalpage
+\end{document}

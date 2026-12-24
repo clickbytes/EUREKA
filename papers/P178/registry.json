@@ -1,0 +1,58 @@
+{
+  "paper": "P178",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "The premise list with the 62 reviewed cases FR01 to FR62 at commit a276b31: entries, classes and verdicts.",
+    "A02": "An entry is used if some case marks it needed or unresolved; it is derived only if it follows from entries that stay, the derivation covers each case using it and no loop arises, derivations made inside cases included; joining sentences removes nothing.",
+    "A03": "The classes of the list and the chosen readings; experiments and ratings in the ranking are judgement and memory.",
+    "A04": "Sentences in one fixed language with its models."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Count",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "P161/F01"],
+      "expression": "327 used entries become 289; 127 laws and symmetries = 103+27-3; readings give 86 to 154",
+      "domain": "the 62 cases as worded; not a number of laws of nature; independence and common models not redone",
+      "check": "R289"
+    },
+    {
+      "id": "F02",
+      "model": "Exchanges",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "F01"],
+      "expression": "of 13 cases that aimed at an entry, two lower the list today: FR58 by 2 and FR62 by 1",
+      "domain": "entries read by hand from the case pages; clauses counted where a page or run names them",
+      "check": "R289"
+    },
+    {
+      "id": "F03",
+      "model": "Logic of minimal lists",
+      "status": "PROVEN",
+      "parents": ["A04"],
+      "expression": "R with N consistent gives Q iff N implies (R implies Q); all-needed lists have no shorter sublist; their union can",
+      "domain": "one fixed language; the application to the cases is conditional",
+      "check": "R289"
+    },
+    {
+      "id": "F04",
+      "model": "Choices",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A03", "F01"],
+      "expression": "five choices together give 124 laws and symmetries and 284 entries",
+      "domain": "none made; each gives up a claim, changes a class or a wording",
+      "check": "R289"
+    },
+    {
+      "id": "F05",
+      "model": "Smallest number",
+      "status": "UNRESOLVED",
+      "parents": ["F01", "F03", "F04", "P171/F04"],
+      "expression": "the smallest number of independent laws is not determined by these counts",
+      "domain": "ranking of candidates by judgement",
+      "check": "R289"
+    }
+  ]
+}

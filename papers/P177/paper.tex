@@ -1,0 +1,198 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P177 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\RE}{\operatorname{Re}}
+\newcommand{\IM}{\operatorname{Im}}
+\newcommand{\tot}{\sigma_{\rm tot}}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Why does scattering straight ahead know the total loss?}
+\textit{The optical theorem and the forward dispersion relation: a conditional reconstruction}
+
+\heading{Abstract}
+The rate removed from a plane beam, divided by the incoming intensity, equals $4\pi\IM f(0)/k$. The identity is proved from one beam, no other incoming wave and a spherical scattered wave; the total is defined as scattered rate plus net inflow. Conservation outside the target turns that inflow into the target's uptake. The target need not be linear or conserve the norm. Sound and light give the same relation. For massless waves and a finite target, a second relation is proved from forward causality, decay of the response, linearity, a real response in one linear polarisation, regularity at real frequencies, a constant target and a growth bound; it leaves one constant free, and the growth bound is needed only relative to this list. All results are conditional. They are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+The formula was known in the theory of optical dispersion and was stated for quantum scattering by Feenberg and by Bohr, Peierls and Placzek; Kronig and Kramers gave the dispersion relation. These are recalled from memory; no historical source was opened. Both relations are forbidden as inputs. The domain is one frequency, a localized target and three space dimensions unless stated. STO was not searched and no STO premise is used.
+
+\heading{Definitions}
+The wave is $\psi(x)e^{-i\omega t}$ with wave number $k>0$; the beam is $e^{ikz}$. $f(n)$ (m) is the scattered amplitude in direction $n$, $f(0)$ its value straight ahead. $j=\IM(\psi^*\nabla\psi)$ is the flux up to a constant factor; the incident flux is $k$. Cross sections are in m$^2$.
+
+\heading{Premises}
+\textbf{SRF} far from the target the wave is the beam plus a spherical wave with smooth amplitudes and remainder, either sign of $e^{\pm ikr}$. \textbf{PLW} one wide plane beam, or a mix with unrelated phases. \textbf{NIW} no wave comes in apart from the beam. \textbf{BAL} outside the target the flux is conserved: steady state, no sink or source. \textbf{NRM} the norm of the incoming state is preserved. \textbf{DIM} three dimensions. \textbf{FSA} nothing arrives before the direct wave forward. \textbf{DEC} the response to a short pulse dies away. \textbf{LRS} linear response. \textbf{TIM} the target does not change. \textbf{REA} real input, real response. \textbf{RAX} regularity at real frequencies. \textbf{GRB} growth below $\omega^2$.
+
+Registry models: A01 far form and beam (F01); A02 flux conservation and norm (physical readings, F01 and F05); A03 the causal premises (F04); A04 sound and light far fields (F02).
+
+A premise is called needed when a model breaks it, keeps the other premises listed for the result, and breaks the result. It is redundant only with a proof. Otherwise it is unresolved.
+
+\newpage\banner{F01 / THE THEOREM}
+\titleline{Flux through a large sphere}
+SRF and NIW give, with $n=x/r$,
+\[
+ \psi=e^{ikz}+\psi_s,\qquad\psi_s=\frac{e^{ikr}}r f(n)+\frac{e^{ikr}}{r^2}g(n)+O(r^{-3}).
+\]
+For a finite target and a free wave equation outside this is the multipole expansion (standard, source not opened). Define
+\[
+ \sigma_{\rm sc}=\int|f|^2d\Omega,\quad\sigma_{\rm abs}=-\frac1k\lim_{R\to\infty}\oint j\cdot n\,R^2d\Omega,\quad\tot=\sigma_{\rm sc}+\sigma_{\rm abs}.
+\]
+The plane wave has zero net flux. The scattered flux is $k|f|^2/R^2$ at leading order. With $u=\cos\theta$ the cross term is
+\[
+ j_{\rm int}=\frac{k(1+u)}R\RE\big[f\,e^{ikR(1-u)}\big]+(\text{terms in }R^{-2}).
+\]
+Let $\bar f(u)$ be the azimuthal mean and $h=(1+u)\bar f$. Integration by parts gives
+\[
+ \int_{-1}^1h(u)e^{ikR(1-u)}du=\frac i{kR}\big[h(1)-h(-1)e^{2ikR}\big]+o(1/R),
+\]
+with $h(1)=2f(0)$ and $h(-1)=0$. Hence $\oint j_{\rm int}R^2d\Omega\to-4\pi\IM f(0)$. The $R^{-2}$ terms are smooth oscillating terms plus $O(R^{-3})$ and vanish in the limit; an $o(1/r)$ remainder alone would not do. Adding the three parts,
+\[
+ \boxed{\sigma_{\rm sc}+\sigma_{\rm abs}=\frac{4\pi}k\IM f(0).}\qquad\square
+\]
+\heading{What BAL and the norm add}
+BAL: $\sigma_{\rm abs}$ is the same on every sphere round the target and is its real uptake. The target itself is not restricted; with gain $\sigma_{\rm abs}<0$. For a norm over listed outgoing states, $S=1+iT$ and $\|Si\|=\|i\|$,
+\[
+ \sum_f|T_{fi}|^2=\|(S-1)i\|^2=2-2\RE S_{ii}=2\IM T_{ii}.
+\]
+This is the law of cosines; linearity of $i\mapsto Si$ is not used. Without NRM,
+\[
+ 2\IM T_{ii}=\sum_f|T_{fi}|^2+\big(1-\|Si\|^2\big).
+\]
+So the total survives loss, and the sum of outgoing rates does not. A channel with wave number $k_b$ enters as $(k_b/k)\int|f_b|^2$ and has no cross term with the beam.
+
+\heading{Control}
+For $\ell\le L$ and a central target, $f=\sum(2\ell+1)(S_\ell-1)P_\ell/2ik$ and $\sigma_{\rm sc}+\sigma_{\rm abs}=(2\pi/k^2)\sum(2\ell+1)(1-\RE S_\ell)=4\pi\IM f(0)/k$. The check evaluates the flux at finite radius with exact spherical functions.
+
+\newpage\banner{F02 / SOUND AND LIGHT}
+\titleline{The same identity from energy flux}
+\heading{Sound}
+Far away, linear acoustics in a fluid at rest, $\rho_0\partial_tv=-\nabla p$, $\partial_tp=-\rho_0c^2\nabla\cdot v$. The mean energy flux is
+\[
+ I=\tfrac12\RE(p\,v^*)=\frac1{2\rho_0\omega}\IM(p^*\nabla p),
+\]
+the current of F01 times a constant. So scattered plus absorbed power over incident intensity is $4\pi\IM f(0)/k$.
+
+\heading{Light}
+Let $E=E_0(e\,e^{ikz}+F(n)e^{ikr}/r+\dots)$, $|e|=1$, $e\cdot\hat z=0$, $n\cdot F=0$, with $cB=n\times E_s$ and $\hat z\times E_i$ at leading order. The cross term of $\RE(E\times B^*)/2\mu_0$ along $n$ is
+\[
+ \frac{|E_0|^2}{2\mu_0cr}\RE\Big\{\big[(1+u)\,e^*\!\cdot F-(n\cdot e^*)(\hat z\cdot F)\big]e^{ikr(1-u)}\Big\}.
+\]
+The square bracket is $2e^*\cdot F(0)$ straight ahead and zero straight back. Therefore
+\[
+ \boxed{\tot=\frac{4\pi}k\IM\big[e^*\!\cdot F(0)\big].}
+\]
+Only the forward wave with the polarisation of the beam counts. An unpolarised beam is a mix, and its total is the average. Control: a small polarisable body with $1/\alpha=1/\alpha'-ik^3/6\pi\varepsilon_0$ has $\sigma_{\rm sc}=\tot=k\IM\alpha/\varepsilon_0$; a further damping term gives $\tot>\sigma_{\rm sc}$.
+
+\heading{Other frequencies}
+If the medium outside is linear and constant, a wave sent out at $\omega'\ne\omega$ has no mean cross term with the beam over times $T\gg1/|\omega-\omega'|$. The relation at $\omega$ counts the converted power as removed:
+\[
+ \sigma_{\rm el}+\sigma_{\rm removed}=\frac{4\pi}k\IM f_\omega(0).
+\]
+$f_\omega$ may depend on the beam's strength, so linearity of the target is not used.
+
+\heading{Is there a shared premise?}
+\begin{center}
+\begin{tabular}{lll}\toprule
+step & quantum particle & sound, light\\ \midrule
+SRF, PLW, NIW & used & used\\
+flux quadratic in the wave & probability & energy\\
+BAL (physical reading) & norm & energy\\
+$\hbar$, Hilbert space & $\hbar$ converts units only & not used\\ \bottomrule
+\end{tabular}
+\end{center}
+The shared content is a wave that adds far from the target and a conserved flux quadratic in it. Quantum theory is redundant for the relation. A wave adds far away because the equations there are linear; given SRF, the quadratic flux and BAL, the equations are not used again.
+
+\newpage\banner{F03 / BREAKING THE PREMISES}
+\titleline{Models and what remains open}
+\heading{BAL}
+An elastic body inside an absorbing shell that is not counted as part of the target, with one partial wave $S_0=0$: the body takes up nothing, $\sigma_{\rm sc}=\pi/k^2$, and $4\pi\IM f(0)/k=2\pi/k^2$. Needed for the physical reading only. The same numbers show that outgoing rates alone fall short when NRM fails.
+
+\heading{PLW}
+Two plane waves of unit amplitude, in phase at an s-wave target: the removed power is $4\sigma_1$, while the beam intensities add to 2. So it is $2\sigma_1$ per unit summed intensity, against $\sigma_1$ from either forward amplitude. (Per the local $|\psi_i|^2=4$ the ratio is $\sigma_1$; the forward amplitude of one beam still does not give the removed power.) A mix with unrelated phases averages to the relation, and so does a fluctuating target: $\langle\tot\rangle=4\pi\IM\langle f(0)\rangle/k$.
+
+\heading{NIW}
+For an elastic s-wave target, $e^{ikz}+g\,e^{-ikr}/r$ with $g=(1-S_0^*)/2ik$ solves the same problem. Its rate is $\pi|1-S_0|^2/k^2=-4\pi\IM g/k$, the negative of the forward formula. In general the elastic relation then uses the backward direction.
+
+\heading{SRF: unresolved}
+A Coulomb force leaves no finite sides: the beam is never a plane wave far away and the amplitude grows like $1/\sin^2(\theta/2)$ (standard, source not opened). It breaks PLW too and does not make the relation false. For $V=\alpha e^{-r/a}/r$ in first Born order ($\hbar=1$, mass $\mu$),
+\[
+ \sigma=\frac{16\pi\mu^2\alpha^2a^4}{1+4k^2a^2},
+\]
+which grows like $a^2$ while the relation holds at each finite $a$.
+
+\heading{Dimension}
+With $\psi_s=fe^{ikr}/r^{(d-1)/2}$ and stationary phase at $n=\hat z$ (imported for general $d$),
+\[
+ \boxed{\tot=-2\Big(\frac{2\pi}k\Big)^{(d-1)/2}\RE\big[e^{i\pi(d-1)/4}f(0)\big].}
+\]
+Thus $d=1$: $-2\RE f$; $d=2$: $\sqrt{8\pi/k}\,\IM[e^{-i\pi/4}f]$; $d=3$: $4\pi\IM f/k$. A link between total and forward wave survives; the three-dimensional form does not. For a delta barrier in one dimension, $f=-i\lambda/(k+i\lambda)$ and $\tot=2\lambda^2/(k^2+\lambda^2)$, while $4\pi\IM f/k<0$.
+
+\heading{Nonlinear surroundings}
+If the medium is nonlinear all the way out, beam plus spherical wave is no solution. Such a model breaks SRF as well as linearity. What replaces the relation was not studied. Nonlinearity in a finite region is part of the target.
+
+\newpage\banner{F04 / CAUSALITY}
+\titleline{The forward dispersion relation}
+Light and a finite target; $F(\omega)=e^*\!\cdot F(\omega,0)$ with a real unit vector $e$. FSA, DEC, LRS and TIM give $F(\omega)=\int_0^\infty K(\tau)e^{i\omega\tau}d\tau$, derivatives of $\delta$ allowed, analytic for $\IM\omega>0$. REA gives $F(-\omega)=F(\omega)^*$. RAX: continuous and smooth on the real axis, finite value, slope and curvature at 0. GRB: $|F(z)|=o(|z|^2)$ above the axis. Then $G=(F-F(0))/\omega^2$ has a vanishing arc average and at most a conductor-like pole at 0, and the theorem of P147/F02 applies. With $\IM F=\omega\tot/4\pi c$,
+\[
+ \boxed{\RE F(\omega)=F(0)+\frac{\omega^2}{2\pi^2c}P\!\!\int_0^\infty\frac{\tot(x)}{x^2-\omega^2}dx.}
+\]
+The constant $F(0)$ is not supplied.
+
+\heading{Countermodels}
+\textit{FSA and DEC.} The charge with radiation reaction of Abraham and Lorentz has $F=-r_e/(1+i\omega\tau_0)$, $\tau_0=2r_e/3c$. It obeys the optical theorem exactly and has a pole at $+i/\tau_0$. The box gives $-r_e(1+2\omega^2\tau_0^2)/(1+\omega^2\tau_0^2)$ and is false. One reading has the kernel $-(r_e/\tau_0)e^{\tau/\tau_0}$ on $\tau<0$: it dies away and responds early (breaks FSA). The other has $+(r_e/\tau_0)e^{\tau/\tau_0}$ on $\tau>0$: causal and growing (breaks DEC). An inverted damped oscillator $F=\omega^2/(-2-\omega^2-i\omega)$, in units set to 1, breaks DEC with a positive cross section.\\
+\textit{LRS.} $p=(h*E)^3$, $h=e^{-t}$, gives at the beam's frequency $F\propto(1+i\omega)/(1+\omega^2)^2$, with a pole above the axis.\\
+\textit{REA.} $K=ie^{-\tau}$ has an odd real part. A circular $e$ on a magnetised target gives $F_+(-\omega)=F_-(\omega)^*$, and the box fails for $F_+$.\\
+\textit{GRB.} $F+a\omega^2$ is causal, decaying and real with the same $\tot$ at all frequencies. It is not shown to come from a finite unitary target, so GRB is needed relative to this list.
+
+\heading{Unresolved: RAX and TIM}
+No model breaks RAX alone. For a general change in time there is no single $F(\omega)$. For a periodic change of frequency $\Omega$ and $\omega\ne m\Omega/2$ the same-frequency amplitude is the transform of the averaged kernel, and the box holds under the other premises for it. At $\omega=m\Omega/2$ it depends on the beam's phase.
+
+\newpage\banner{F05 / PREMISES AND COMPARISON}
+\titleline{What is needed, and one test}
+\begin{center}
+\begin{tabular}{lll}\toprule
+result & premise & verdict\\ \midrule
+defined total = forward & PLW, NIW & needed\\
+ & SRF & unresolved\\
+ & NRM, linear target, quantum theory, symmetry & redundant\\
+uptake + scattering = forward & BAL & needed\\
+outgoing rates = forward & NRM & needed\\
+form $4\pi\IM f/k$ & DIM & needed\\
+causal relation & FSA, DEC, LRS, REA & needed\\
+ & GRB & needed (this list)\\
+ & RAX, TIM & unresolved\\ \bottomrule
+\end{tabular}
+\end{center}
+\heading{Price}
+No premise of the register at commit \texttt{b12abec} is removed or replaced. The identity uses NIW (read ``apart from the beam'') and the new PLW and SRF; the physical reading adds BAL; the written form adds DIM. The causal relation adds LRS, TIM, DEC and the new FSA, REA, RAX, GRB.
+
+\heading{Thin media}
+A slab with $N$ small scatterers per volume and thickness $h$ multiplies the beam by $1+2\pi iNhf(0)/k$ (using $\int_0^\infty e^{ik\sqrt{\rho^2+d^2}}(\rho^2+d^2)^{-1/2}2\pi\rho\,d\rho=2\pi ie^{ikd}/k$ with a convergence factor). So $n-1=2\pi Nf(0)/k^2$ and the attenuation is $2k\IM n=N\tot$. With $\chi\approx2(n-1)$ the unsubtracted relation of the susceptibility (P147) is the box with $F(0)=0$; a free charge, $F(0)=-r_e$, gives $\chi=-\omega_p^2/\omega^2$.
+
+\heading{Experimental constraint (cited, not fitted)}
+TOTEM, proton--proton at 7 TeV [1--3, 5--7]. Elastic plus inelastic counts, without the theorem: $99.1\pm4.3$ mb. Elastic rate extrapolated to zero angle, with the theorem and $\rho=\RE f/\IM f$ from outside: $98.6\pm2.2$ mb. The difference is 0.5 mb. The two share the elastic events and the luminosity, so the errors are not independent. TOTEM's first total with this method took $\rho$ from the COMPETE prediction [6]; such fits use dispersion relations [2]; the source for the 98.6 mb value was not opened. The Coulomb part is removed by a model, and protons have spin. The method of 98.6 is stated in [5]; that of 99.1 is inferred from [2, 3, 7].
+
+At 13 TeV TOTEM reports $\rho=0.09\pm0.01$ and $0.10\pm0.01$, excluding the COMPETE models, and points to a three-gluon exchange or slower growth of $\tot$ [4]. A real part at one energy depends on assumptions about energies not reached. This does not test FSA.
+
+\newpage\banner{ROUTES, CHECKS AND OPEN QUESTIONS}
+\titleline{Constraints and failed attempts}
+\heading{Alternative routes}
+The identity follows from the flux integral (F01) and from energy flux (F02). The norm of one state gives its S-matrix form, $2\IM T_{ii}=\sum_f|T_{fi}|^2$; the step to $f(0)$ and cross sections is not made here. The S-matrix form uses NRM; the two flux routes do not. These are not independent confirmations of nature.
+
+\heading{Limits of the causal argument}
+FSA is assumed and not derived from a microscopic model. A Schr\"odinger wave has no front, so the argument does not apply to it; dispersion relations for particles use other premises, imported and not derived here. Data on $\tot$ up to a finite frequency do not fix $\RE f$ inside that range: the integral runs to infinity.
+
+\heading{Verification}
+Exact symbolic and rational checks: \texttt{python experiments/R288/check.py}, which also runs the reviewer's checks. The limit of the cross term is a proof; the checks cover its boundary terms on polynomials and the whole flux for three partial waves. No simulation and no new measurement was made. An internal review by a separate worker derived the targets before reading the notes. It is not peer review.
+
+\heading{Corrections and failed attempts}
+The first version listed BAL as a premise of the identity; wrote SRF with the outgoing sign built in; called the Coulomb force a countermodel; omitted DEC and RAX, so that the causal premises did not give the relation; allowed complex polarisation; and counted a periodic target as removing TIM without excluding $\omega=m\Omega/2$. An unsubtracted relation for $F$ was tried first and diverges for a constant cross section. An $o(1/r)$ remainder was too weak for the cross term.
+
+\heading{Open questions}
+A model that breaks SRF, RAX or TIM alone. GRB from unitarity and finite size. FSA from a microscopic model. A relation for a surrounding medium that is nonlinear all the way out. Next decisive step: GRB for a finite target with unitary partial waves.
+
+\heading{References}
+\small
+{\sloppy [1] F. Nemes, arXiv:1602.06207. [2] arXiv:1212.5096. [3] TOTEM, EPL 101, 21004 (abstract). [4] TOTEM, arXiv:1812.04732 (abstract). [5] TOTEM, EPL 101, 21002 (abstract). [6] TOTEM, arXiv:1110.1395. [7] TOTEM, arXiv:1310.3178.\par}
+Also used: P147/F02, R288 (case page FR64).
+\finalpage
+\end{document}

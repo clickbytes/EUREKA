@@ -1,0 +1,59 @@
+{
+  "paper": "P176",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Light travels along rays that are the curves of one wave phase with a null cone given by a Lorentzian metric h (all colours alike); a frequency is the rate of that phase on a local clock.",
+    "A02": "At the source and at the observer the cone of h is the cone of the metric g read by local clocks and rulers.",
+    "A03": "A quantum's energy is one constant times the phase rate; quanta travel on the rays and their number is conserved; on the way no quantum passes from one ray or frequency to another; light spreads in three space dimensions.",
+    "A04": "Source power toward the observer and source size are known in the source's local units.",
+    "A05": "A non-dispersive medium, isotropic in its rest frame, with source and observer at rest in it."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Reciprocity",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02"],
+      "expression": "D_o(lambda_s)=-D_s(lambda_o)^T; d_s=(1+z)d_o; with other end cones d_s=(1+z)(c_o/c_s)d_o",
+      "domain": "geometric optics, any curvature and dimension; central ray a metric geodesic; image by image",
+      "check": "R287"
+    },
+    {
+      "id": "F02",
+      "model": "Brightness",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "A04", "F01"],
+      "expression": "D_L=(1+z)^2 d_o; m screen dimensions: D_L=(1+z)^(1+2/m) d_o",
+      "domain": "conserved quanta; a conserved energy tensor of the light gives the same without quanta",
+      "check": "R287"
+    },
+    {
+      "id": "F03",
+      "model": "No gravity equation, media and a second metric",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A05", "F01", "P118/F02"],
+      "expression": "d_s=(1+z)(n_s/n_o)d_o; static dispersive medium d_s/d_o=k_s/k_o; no field equation or symmetry used",
+      "domain": "moving or time-dependent dispersive media and the source power under a coupled scalar unresolved",
+      "check": "R287"
+    },
+    {
+      "id": "F04",
+      "model": "Coherence and price",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "P118/F05", "P134/F02", "P157/F02"],
+      "expression": "union of premises 309 at b12abec; two new entries give 311",
+      "domain": "bookkeeping; one new entry probably follows from registered entries and is counted out of caution",
+      "check": "R287"
+    },
+    {
+      "id": "F05",
+      "model": "Answer and experiment",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "A04"],
+      "expression": "theory eta=D_L/((1+z)^2 d_o)=1; quoted fit eta=1+eta0 z with eta0=-0.052+-0.066",
+      "domain": "cited value, not fitted here; constant offsets untestable; other analyses disagree",
+      "check": "R287"
+    }
+  ]
+}

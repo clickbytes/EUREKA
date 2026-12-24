@@ -1,0 +1,199 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P176 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What ties together the two distances of a far source?}
+\textit{Area distance, brightness distance and redshift without an equation of gravity: a conditional reconstruction}
+
+\heading{Abstract}
+A far source has a distance judged from its apparent size and one judged from its brightness. We ask which premises fix their ratio. For light rays that are the rays of one wave on a metric cone, which agrees with the local clocks and rulers at source and observer, the two area distances obey $d_s=(1+z)d_o$. With quanta of energy proportional to frequency, conserved in number and staying on their rays, in three space dimensions, the brightness distance is $(1+z)^2d_o$. No equation of gravity and no symmetry of the universe is used. For the area relation the symmetry of the tidal matrix is not needed. All results are conditional. The relations are known (Etherington's reciprocity), and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+The reciprocity of distances in general relativity is due to Etherington, and Tolman proposed surface brightness as a test of expansion. Both are recalled from memory. The two relations were forbidden as unexamined inputs. The parents and the expected answer were visible, so this is a reconstruction and not a blind derivation. The domain is geometric optics. STO was not searched.
+
+\heading{Short answer}
+Light rays are the rays of one wave, and all its colours move on one cone set by a metric. At the source and at the observer that cone is the one of the local clocks and rulers. These give the relation between the two area distances. For the brightness, the energy of a light quantum must also be a fixed constant times its frequency, no quanta may be lost or made or moved to another ray or frequency, and light must spread in three dimensions of space.
+
+\heading{Premises}
+\sloppy
+\textbf{RAY} light travels along rays. \textbf{EIK} (new key, proposed): the rays are the curves of one wave phase $S$ with $h^{ab}\partial_aS\,\partial_bS=0$ for one Lorentzian metric $h$, the same for all colours. \textbf{LGT} at source and observer the cone of $h$ is that of the metric $g$ read by local clocks and rulers. This is weaker than the registered text, ``light is massless and moves on the shared cone''. \textbf{PHA} a frequency is the rate of the phase on a local clock. \textbf{EGN} a quantum's energy is one constant $\lambda$ times that rate, the same at emission and detection. \textbf{PHN} quanta travel on the rays and their number is conserved. \textbf{DIM} light spreads in three space dimensions. \textbf{FRE} (new key) on the way no light quantum passes from one ray or frequency to another.
+
+The source's power $L$ toward the observer and its physical size are inputs of an observation, not of the theorem.
+
+\heading{Definitions}
+$n=m+2$ is the space-time dimension, signature $(-+\cdots+)$, $c=1$ for $g$. $u$ is the four-velocity of a source or observer, $k_a=\partial_aS$, $\omega=-u^ak_a$, $1+z=\omega_s/\omega_o$. $\delta A$ is a cross-section area in the rest space of the observer at the event, $\delta\Omega$ a solid angle. The area distances are $d_o^m=\delta A_s/\delta\Omega_o$ (apparent size) and $d_s^m=\delta A_o/\delta\Omega_s$. The brightness distance is $F=L/(4\pi D_L^2)$, $F$ the received power per area.
+
+A premise is called needed for a result when a model breaks it, keeps the other premises listed for that result, and breaks the result. It is called redundant only with a proof.
+
+\newpage\banner{F01 / RECIPROCITY}
+\titleline{Two solutions of one equation}
+Take first $h=g$.
+
+\textbf{Rays.} $k$ is null, so $k^a\nabla_ak_b=k^a\nabla_bk_a=\tfrac12\nabla_b(k^2)=0$: rays are affinely parametrised null geodesics, $k=dx/d\lambda$.
+
+\textbf{Neighbouring rays.} A deviation vector $\xi$ of rays through one event obeys $\nabla_k\nabla_k\xi^a=R^a{}_{bcd}k^bk^c\xi^d$, and $k\cdot\xi=0$. Take $m$ orthonormal vectors $e_A$ orthogonal to $k$ and parallel along the ray, $\xi_A=e_A\cdot\xi$. Then
+\[
+ \xi_A''=T_{AB}\xi_B,\qquad T_{AB}=R_{abcd}e_A^ak^bk^ce_B^d=T_{BA},
+\]
+by the pair symmetry of Riemann (standard). Shifting $e_A\to e_A+\alpha_Ak$ changes neither $\xi_A$ nor screen lengths, so the screen area is the same for all observers at that event.
+
+\textbf{Two solutions.} Let $D_s,D_o$ be $m\times m$ matrix solutions with $D_s(\lambda_s)=0$, $D_s'(\lambda_s)=1$, $D_o(\lambda_o)=0$, $D_o'(\lambda_o)=1$, and $W=D_s^TD_o'-D_s'^TD_o$. Then $W'=D_s^T(T-T^T)D_o=0$. At $\lambda_o$, $W=D_s(\lambda_o)^T$; at $\lambda_s$, $W=-D_o(\lambda_s)$. Hence
+\[
+ \boxed{D_o(\lambda_s)=-D_s(\lambda_o)^T.}
+\]
+
+\textbf{Areas and angles.} At the observer the angle between two rays is $\xi'/\omega_o$. So $\delta A_s=|\det D_o(\lambda_s)|\,\omega_o^m\,\delta\Omega_o$. Thus $d_o^m=|\det D_o(\lambda_s)|\omega_o^m$ and likewise $d_s^m=|\det D_s(\lambda_o)|\omega_s^m$. Therefore
+\[
+ \boxed{d_s=(1+z)\,d_o.}
+\]
+The matrix identity also holds axis by axis, since $D$ and $-D^T$ have the same singular values. It holds for any curvature and through caustics, where both sides vanish together. With several images it holds image by image.
+
+\heading{The cone at the ends only}
+Let $h\ne g$ along the way, and at end $e$ let $h=A_e^2(g_{\rm space}-c_e^2u_au_b\,dx^adx^b)$. Apply the result to $h$. Lengths measured with $h$ are $A_e$ times those of $g$, solid angles are unchanged, and $\omega_e^h=\omega_e/(A_ec_e)$. So $d_s^h=A_od_s$, $d_o^h=A_sd_o$, $1+z_h=(1+z)A_oc_o/(A_sc_s)$, and
+\[
+ \boxed{d_s=(1+z)\frac{c_o}{c_s}\,d_o.}
+\]
+The metric between the ends is free. A conformal factor drops out. The formula needs source and observer at rest in the frame where $h$ is isotropic at that end.
+
+\newpage\banner{F01 / WHAT IS USED}
+\titleline{Determinants, torsion and two cones}
+\heading{The area relation needs less}
+Write $(\xi,\xi')$ as a first-order system with transfer matrix $M$ from $\lambda_s$ to $\lambda_o$. Then $D_s(\lambda_o)=M_{12}$ and $D_o(\lambda_s)=(M^{-1})_{12}$. Jacobi's theorem on complementary minors gives $\det(M^{-1})_{12}=(-1)^m\det M_{12}/\det M$. For $\xi''=T\xi$ the system is traceless and $\det M=1$. Hence $|\det D_o(\lambda_s)|=|\det D_s(\lambda_o)|$ for \emph{every} $T(\lambda)$, symmetric or not.
+
+For the area relation three conditions suffice: (i) the central ray keeps $k\cdot\xi=0$, so that one screen area exists for all observers; in general $d(k\cdot\xi)/d\lambda=a\cdot\xi$ with $a=\nabla_kk$, and $a\propto k$ suffices; (ii) the screen basis stays orthonormal; (iii) with $\lambda$ affine for the metric geodesic, no trace of a first-derivative term, since $\xi''=T\xi+B\xi'$ gives $\det M=\exp\int{\rm tr}B\,d\lambda$. Rays from a phase give all three, and also a symmetric $T$.
+
+\heading{EIK needed: torsion that bends neighbouring rays}
+Flat $g$, static observers, connection $\Gamma_{abc}=e_b(e_al_c-l_ae_c)$ with $\nabla_bV^a=\partial_bV^a+\Gamma^a{}_{bc}V^c$, $e$ the unit $x$ direction, $k=\partial_t+\partial_z$, $l=(\partial_t-\partial_z)/2$, $l\cdot k=-1$. It is antisymmetric in $a,c$, so it preserves $g$; it has torsion. Light follows its autoparallels. Null rays stay null. The axis ray is straight with constant $\omega$. Neighbours obey $x''=x'$, $y''=0$ to first order. Over a length $L$, $D_s={\rm diag}(e^L-1,L)$ and $D_o={\rm diag}(e^{-L}-1,-L)$, so
+\[
+ \boxed{d_s/d_o=e^{L/2}\quad\text{at }z=0.}
+\]
+The rays $x''=x'$ are no geodesics of $g$ under any parametrisation, so they belong to no phase on the cone of $g$. The model therefore reads the frequency from the ray's momentum. PHA and EGN are worded with ``the phase'' and cannot be stated here apart from it. Source and observer are static and space-time is stationary, so a clock-rate definition gives $z=0$ too.
+
+If the rays are still those of EIK, any further connection, with torsion or non-metricity, is irrelevant: the result is a statement about $h$, its curves and local clocks. \textbf{The absence of torsion is redundant given EIK.}
+
+\heading{LGT needed: two cones}
+Flat $g=-dt^2+dx^2$ and $h=-c(t)^2dt^2+dx^2$. With $T=\int c\,dt$ the metric $h$ is Minkowski, rays are straight and $d_s=d_o=r$. Arrival times obey $c_o\,dt_o=c_s\,dt_s$, so $1+z=c_s/c_o$. Then $d_s\ne(1+z)d_o$ when $c_s\ne c_o$, as the general formula says.
+
+\heading{Unresolved}
+Without rays the two distances are not defined as above (RAY). Wave corrections were not computed. PHA is the definition of $z$; no model breaks it alone. A central ray that is bent off a metric geodesic is not analysed.
+
+\newpage\banner{F02 / BRIGHTNESS}
+\titleline{Energy and arrival rate}
+$dN$ quanta leave into $\delta\Omega_s$ in a source time $d\tau_s$: $L\,d\tau_s\delta\Omega_s/4\pi=dN\,\lambda\omega_s$. All of them, and no others (PHN, FRE), cross $\delta A_o=d_s^2\delta\Omega_s$. The phase is constant along each ray, so the same phase interval arrives in $d\tau_o$ with $\omega_od\tau_o=\omega_sd\tau_s$. Hence
+\[
+ F=\frac{dN\,\lambda\omega_o}{\delta A_o\,d\tau_o}=\frac{L}{4\pi d_s^2}\Big(\frac{\omega_o}{\omega_s}\Big)^2,
+ \qquad\boxed{D_L=(1+z)\,d_s=(1+z)^2d_o.}
+\]
+EGN supplies the energy; EIK and PHA the arrival rate. With $m$ screen dimensions and $F\propto L/D_L^m$ one gets $D_L=(1+z)^{1+2/m}d_o$.
+
+\heading{Without quanta}
+Assume instead (TLC) that the light's energy tensor is $T^{ab}=\mathcal A^2k^ak^b$ with $\nabla_aT^{ab}=0$, band by band, as for Maxwell's equation in vacuum at leading order (standard, not reopened). Then $\nabla_aT^{ab}=k^b\nabla_a(\mathcal A^2k^a)$, so $\mathcal A^2\delta A$ is constant along a bundle. The flux seen by $u$ is proportional to $\mathcal A^2\omega^2$, and the same result follows. PHN, EGN and FRE are not used: TLC, read for each bundle, contains FRE. It would be a new entry; it is not priced.
+
+\heading{Countermodels}
+\textit{EGN.} Flat $g$, static observers, straight null rays of a phase. Connection $\Gamma_{abc}=g_{bc}V_a-g_{ab}V_c$, $V\cdot k=-H$, $H>0$. Parallel transport of the quantum's momentum gives $\dot E=-HE$. Rays and arrival times do not change, but the energy no longer follows the phase rate. Then $d_s=d_o=r$ and $D_L=r\,e^{Hr/2}$ at phase redshift zero. With $1+z$ read as the energy ratio, $D_L=(1+z)^{1/2}d_o$: tired light.
+
+\textit{EIK, arrival rate.} Keep a scalar phase with a dispersion relation that is no cone on part of the way: a region where quanta have mass 3, between a wall at rest at $z=1$ and a wall at $z=2+t/5$, massless light at both ends, $E-Up$ conserved at a wall of speed $U$. The wall is smooth on the scale of a wavelength, $m(z-Ut)$, so nothing is reflected. A quantum with $\omega_s=5$ enters with $(E,p)=(5,4)$ and leaves with $\omega_o=21/4$. So $1+z=20/21$ while $dt_o/dt_s=16/15$. Nearly axial rays keep $p_\perp$, so $d_s/d_o=1+z$ still holds, but $D_L^2=d_s^2(1+z)\,dt_o/dt_s\ne(1+z)^4d_o^2$. Only kinematics is checked (model from the internal review).
+
+\textit{PHN.} Grey absorption with optical depth $\tau$: $D_L=(1+z)^2d_o\,e^{\tau/2}$. The area distances are untouched.
+
+\textit{FRE.} Flat space, $z=0$, a half-transparent screen at rest: each quantum goes on or is reflected at the same frequency and does not return. The number of quanta, EIK and the other premises hold, $d_o=r$, but $D_L=\sqrt2\,r$.
+
+\textit{DIM.} Five space-time dimensions: $D_L=(1+z)^{5/3}d_o$. \textit{LGT.} $h=-c(t)^2dt^2+dx^2$: $D_L=(1+z)r$.
+
+\heading{Dispersion alone}
+In expanding space a source of fixed frequency sends quanta of comoving momentum $P$ with $dP/dt_s=PH_s$, $H_s=\dot a/a$ at emission. With massless ends and a mass on a stretch of comoving length $M$,
+\[
+ \frac{dt_o}{dt_s}=a_o\Big(\frac1{a_s}-H_sP\frac{\partial M}{\partial P}\Big).
+\]
+So the law fails if $H_s\ne0$. If $a$ is constant while the source emits, the rate is $a_o/a_s=1+z$ and $D_L=(1+z)^2d_o$ holds: dispersion on the way need not break the law. EIK excludes it. Massive quanta everywhere, under the same condition, give $D_L=(a_o/a_s)^2d_o$, breaking EIK and LGT together.
+
+\newpage\banner{F03 / GRAVITY, MEDIA, SECOND METRIC}
+\titleline{What is not used}
+The proofs start from a smooth metric $h$ and local clocks. No step uses a field equation, an energy condition, homogeneity, isotropy, a Killing vector, weak curvature, comoving motion, the free fall of matter or minimal coupling of light. Each is redundant by the proof. All Doppler, gravitational and cosmological shifts sit inside the one measured $z$.
+
+A particular coupling of light may break one of the premises. A coupling such as $R_{abcd}F^{ab}F^{cd}$ can give a cone per polarisation; if these are metric cones that agree with $g$ at the ends, the area relation still holds.
+
+\heading{Media}
+A non-dispersive medium that is isotropic in its rest frame has rays that are null geodesics of $h^{ab}=g^{ab}+(1-n^2)u^au^b$ (Gordon's metric, standard, not opened). With source and observer at rest in their local medium, $c=1/n$ and
+\[
+ \boxed{d_s=(1+z)\frac{n_s}{n_o}\,d_o.}
+\]
+Refraction between the ends changes nothing if $n=1$ at both ends. In a static dispersive medium with sources at rest, spatial rays of one frequency are geodesics of $n(x,\omega)^2dl^2$ (Fermat, standard). The area identity in this metric gives $n_od_s=n_sd_o$, that is $d_s/d_o=k_s/k_o$. A medium that moves relative to source or observer, or a dispersive medium that changes in time, is unresolved. Absorption breaks PHN; scattering out of the beam keeps the number and breaks FRE.
+
+\heading{A second metric}
+Light on $h$, clocks and rulers on $g$: only the two cones at the two ends matter, conformal factors drop out, and $c_s\ne c_o$ breaks the relation.
+
+\heading{A scalar coupled to light}
+For $f(\phi)F^2$, $\nabla(fF)=0$ keeps the null phase and the field's own tensor is $f\mathcal A^2k^ak^b$. Its exchange with $\phi$ is proportional to $F^2$, which vanishes for a null wave, so $\nabla_a(f\mathcal A^2k^a)=0$. For energies counted by that tensor, $D_L=(1+z)^2d_o$.
+
+Hees, Minazzoli and Larena [1] (passages read) keep reciprocity for such couplings and find that photon number is not conserved, with $D_L/((1+z)^2d_o)=\sqrt{f_0/f(z)}$. Their conservation law $\nabla(b^2k)=-b^2k\,\partial\ln f$ is the same equation $\nabla(fb^2k)=0$. The difference is whether received and emitted power are counted with the factor $f$. That depends on how the coupled matter of source and detector responds, which this paper does not model. \textbf{Unresolved}: whether such a coupling keeps PHN, EGN and the meaning of the source power. No claim is made that it leaves the measured law intact.
+
+\newpage\banner{F04 / COHERENCE}
+\titleline{Light rows, gravity rows and the price}
+\begin{center}\small
+\begin{tabular}{p{27mm}p{45mm}p{70mm}}\toprule
+row & elsewhere in the program & here\\ \midrule
+LGT & FR10, FR48, FR50 & needed, only at the ends; FR10's photon mass breaks the same thing\\
+RAY & FR10, unresolved & unresolved\\
+PHN & FR10, needed & needed; same absorption model\\
+FRE & none & new; FR10 lists no such premise, though its derivation says ``transparent medium''\\
+PHA & FR04 & unresolved; gives the arrival rate\\
+EGN & FR47, FR55, FR57 & needed for the energy; \textbf{FR10 uses it without a row}\\
+DIM & gravity and atom cases & needed for the exponent 2\\
+MET, MIN, TOR & gravity cases & redundant (TOR: given EIK)\\
+COS & FR10, needed & redundant for the two distances; FR10 needs it for $1+z=a_o/a_e$\\
+field equations & FR10 redundant; FR27 gets the law & redundant\\ \bottomrule
+\end{tabular}
+\end{center}
+No two rows contradict each other. The light rows ask for a shared cone; this case needs it shared only where clocks and rulers are read.
+
+FR10 [2] found that reciprocity and the brightness law survive an anisotropic universe; the present proof is general. Its tired-light relation is the EGN countermodel. FR27 [3] asks what forces the law of expansion. The distance relation uses none of its premises and holds for any $H^2=F(\rho)$, so comparing the two kinds of distance cannot test that law. FR47 [4] asks what forces one constant $\lambda$ across systems; here one constant for one wave at two places is used.
+
+\heading{Price}
+New: FRE and EIK. FRE follows neither from PHN nor from EIK. LGT as registered does not say that light follows the rays of a phase; the torsion model keeps massless light on the shared cone. EIK \textbf{probably follows from registered entries}: FR06 derives free Maxwell theory in flat space from registered premises, and with minimal coupling and the short-wave limit this gives null geodesics of $g$. The full list was not checked, so EIK is counted out of caution. It is not claimed as new physical input.
+
+No entry leaves. PHN has one user, FR10; replacing it there by TLC would swap one entry for one. The union of entries not marked redundant by some case is 309 at commit \texttt{b12abec}. With EIK and FRE it is
+\[
+ \boxed{309+2=311.}
+\]
+The total does not fall.
+
+\newpage\banner{F05 / ANSWER AND EXPERIMENT}
+\small
+\titleline{Premise matrix}
+R: $d_s=(1+z)d_o$. B: $D_L=(1+z)^2d_o$ with quanta. N needed, r redundant, ? unresolved. Each N model keeps the other listed premises, except that the torsion model has no phase, so PHA and EGN are read there with the ray's momentum.
+\begin{center}\small
+\begin{tabular}{p{82mm}ccp{40mm}}\toprule
+premise & R & B & model or proof\\ \midrule
+rays exist (RAY) & ? & ? & \\
+rays of one wave on a metric cone (EIK) & N & N & torsion rays; moving walls\\
+same cone at both ends (LGT) & N & N & $c(t)$\\
+frequency is the phase rate (PHA) & ? & ? & definition\\
+energy $=\lambda\,\times$ frequency (EGN) & r & N & torsion on the momentum\\
+quanta conserved (PHN) & r & N & absorption\\
+quanta keep ray and frequency (FRE) & r & N & half-transparent screen\\
+three space dimensions (DIM) & r & N & five dimensions\\
+cone on the way is that of clocks (given EIK) & r & r & proof\\
+field equations; homogeneity, isotropy; one metric for matter; no torsion (given EIK); symmetric tidal matrix (areas); motion of the ends; minimal coupling & r & r & proofs\\ \bottomrule
+\end{tabular}
+\end{center}
+
+\heading{Experimental constraint (cited, not fitted)}
+Supernovae give $D_L$; the baryon acoustic scale gives a transverse size distance. Put $\eta(z)=D_L/((1+z)^2d_o)$. The relation says $\eta=1$. Li et al.\ [5] (abstract and result passages read) fit $\eta=1+\eta_0z$ to DESI and DES-Y5 data and quote
+\[
+ \boxed{\eta_0=-0.052\pm0.066,}
+\]
+$0.8$ standard deviations from zero.
+
+Limits. A constant factor in $\eta$ cannot be tested, being degenerate with the supernova calibration and the acoustic scale. The same paper finds that with Pantheon+ one calibration prior gives $\eta_0=-0.098\pm0.052$. Afroz and Mukherjee [6] (abstract, conclusion) report a redshift-dependent violation with Pantheon+ and DESI DR2. Dinda, Maartens and Clarkson [7] (abstract) find Pantheon+ and Union3 within about one standard deviation of DESI and about three of tension for DES-Y5 near $z\approx1$. The fit assumes a form of $\eta(z)$, matched redshifts, sources that do not evolve and a ruler of known size. One transverse length gives the area distance only for an unsheared image. A failure would not say which premise failed.
+
+\heading{Checks, corrections and open questions}
+Checks: \texttt{python experiments/R287/check.py}. No simulation was run. A separate internal review, not peer review, is applied. Failed: a non-symmetric tidal matrix as a countermodel (determinants agree); calling $f(\phi)F^2$ harmless; ``no dispersion on the way'' as a premise of its own; massive models that dropped a term in expanding space; a brightness list without a premise against scattering (found in the review of R293). Open: wave corrections; moving or changing media; a central ray off a metric geodesic; the source power under $f(\phi)F^2$; whether EIK follows from registered entries.
+
+\heading{References}
+\footnotesize
+{\sloppy [1] Hees, Minazzoli, Larena, arXiv:1406.6187. [2] FR10, paper P118. [3] FR27, paper P134. [4] FR47, paper P157. [5] Li et al., arXiv:2507.13811. [6] Afroz and Mukherjee, arXiv:2504.16868. [7] Dinda, Maartens, Clarkson, arXiv:2509.19899. Also used: P115 (FR06), R287 (FR63).\par}
+\finalpage
+\end{document}
