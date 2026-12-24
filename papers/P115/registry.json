@@ -1,0 +1,59 @@
+{
+  "paper": "P115",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Homogeneity; invariance under proper orthochronous Lorentz maps with one constant K>0 shared by light and matter; 3+1 dimensions; one real vector field and no other field.",
+    "A02": "Lagrangian local and analytic at zero in A and finitely many derivatives; scale freedom with fixed constants; quadratic part has a nonzero F^2 coefficient in the basis F^2, (div A)^2; canonical energy bounded below on the constraint surface.",
+    "A03": "Alternative to scale freedom and analyticity: quadratic in A with at most two derivatives, same field, symmetries, F^2 term and bounded energy.",
+    "A04": "External or matter current coupled by A.J.",
+    "A05": "Coulomb route: Coulomb's law at mutual rest, superposition of fields and forces, charge invariance, covariance, one vector mediator, quadratic bounded field action, coupling by q∫A only."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Quadratic vector theories",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A03", "P110/F01"],
+      "expression": "L=-alpha F^2/4 - beta (div A)^2/2 - gamma A^2/2; alpha!=0 and bounded energy give beta=0, alpha>0, gamma>=0",
+      "domain": "K>0, 3+1; without the F^2 term a massive scalar with beta<0, gamma<0 is also bounded",
+      "check": "R226"
+    },
+    {
+      "id": "F02",
+      "model": "Removal of the mass term",
+      "status": "CONDITIONAL",
+      "parents": ["F01"],
+      "expression": "gauge symmetry, scale freedom and T=0 are each equivalent to gamma=0; T=-gamma A^2",
+      "domain": "flat 3+1, light the only field",
+      "check": "R226"
+    },
+    {
+      "id": "F03",
+      "model": "Scale-free analytic vector theory",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02"],
+      "expression": "L=-alpha F^2/4, alpha>0, up to total derivatives",
+      "domain": "classical; gauge symmetry, linearity and masslessness are outputs; necessity of locality and dimension unresolved",
+      "check": "R226"
+    },
+    {
+      "id": "F04",
+      "model": "Characteristic cone",
+      "status": "CONDITIONAL",
+      "parents": ["F03", "P110/F01"],
+      "expression": "omega=±|k|/sqrt(K)",
+      "domain": "massless linear field with matter's K; a second cone and Proca show the limits",
+      "check": "R226"
+    },
+    {
+      "id": "F05",
+      "model": "Charge and the Coulomb route",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "A05", "F01"],
+      "expression": "div J = gamma div A; Coulomb premises do not give Maxwell theory; with A05 they give d_mu F^{mu nu}=-J^nu/alpha and the Lorentz force",
+      "domain": "single mediator shown needed only for invariance of the constant charge",
+      "check": "R226"
+    }
+  ]
+}

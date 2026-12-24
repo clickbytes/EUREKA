@@ -1,0 +1,61 @@
+{
+  "paper": "P119",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Each entropy is a function of an integer count; independent counts multiply; entropies add; the function is nondecreasing.",
+    "A02": "A group action φ_t, an involution Θ with Θφ_tΘφ_t=id, all states admitted.",
+    "A03": "A map preserving a finite measure and a measurable state function.",
+    "A04": "Finite state space, a bijection φ and a chosen partition into cells.",
+    "A05": "Declared, not derived: at n=0 the ensemble is constant on cells.",
+    "A06": "Homogeneous forward kernel p(n+1)=p(n)P, 0≤n<N, with P_MM'=|M∩φ⁻¹M'|/|M|.",
+    "A07": "STO input: classical point masses m≥0 whose accumulated trace is the Compton phase."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Counting entropy",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "P088/F01", "P048/F02"],
+      "expression": "S=k ln Ω+s, k common to composable systems, s additive",
+      "domain": "positive integer counts; does not fix k, the measure or the partition",
+      "check": "R230"
+    },
+    {
+      "id": "F02",
+      "model": "Reversal and recurrence no-go",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A03"],
+      "expression": "SΘ=S gives Δ_t(Θφ_t x)=−Δ_t(x); finite invariant μ: S∘T≥S a.e. implies S∘T=S a.e.",
+      "domain": "change along histories; the first statement needs no measure; the second needs no reversal",
+      "check": "R230"
+    },
+    {
+      "id": "F03",
+      "model": "Coarse entropy from a cell-uniform state",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "A05"],
+      "expression": "S_cg(n)≥S_cg(0) for all n; strict iff ρ_n is not constant on cells",
+      "domain": "ensemble entropy, not one history; not monotone in general",
+      "check": "R230"
+    },
+    {
+      "id": "F04",
+      "model": "STO duration under reversal",
+      "status": "CONDITIONAL",
+      "parents": ["A07"],
+      "expression": "Φ[Θγ]=Φ[γ]≥0, additive over consecutive intervals",
+      "domain": "classical point matter; no direction; not extended to fields",
+      "check": "R230"
+    },
+    {
+      "id": "F05",
+      "model": "Forward kernel and fluctuation relation",
+      "status": "CONDITIONAL",
+      "parents": ["A06", "F03"],
+      "expression": "D(pP‖u)≤D(p‖u); u_M P_MM'=u_M' R_M'M; P_F(σ=s)/P_R(σ=−s)=e^s",
+      "domain": "finite model; ratio relation needs Θφ Θ=φ⁻¹, invariant cells and positive preparations; origin of the low-entropy end unresolved",
+      "check": "R230"
+    }
+  ]
+}

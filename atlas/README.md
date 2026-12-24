@@ -1254,6 +1254,81 @@ graph TD
     P113_F03 --> P113_F05
     P113_F04 --> P113_F05
     P042_F03 --> P113_F05
+    P114_A01 --> P114_F01
+    P114_A02 --> P114_F02
+    P114_A03 --> P114_F02
+    P114_F01 --> P114_F02
+    P112_F01 --> P114_F02
+    P114_A04 --> P114_F03
+    P114_A02 --> P114_F03
+    P114_A05 --> P114_F04
+    P114_A06 --> P114_F05
+    P114_F02 --> P114_F05
+    P115_A01 --> P115_F01
+    P115_A03 --> P115_F01
+    P110_F01 --> P115_F01
+    P115_F01 --> P115_F02
+    P115_A01 --> P115_F03
+    P115_A02 --> P115_F03
+    P115_F03 --> P115_F04
+    P110_F01 --> P115_F04
+    P115_A04 --> P115_F05
+    P115_A05 --> P115_F05
+    P115_F01 --> P115_F05
+    P116_A01 --> P116_F01
+    P116_A02 --> P116_F01
+    P116_A03 --> P116_F01
+    P116_A02 --> P116_F02
+    P116_A05 --> P116_F02
+    P113_F04 --> P116_F02
+    P116_A06 --> P116_F03
+    P116_A01 --> P116_F04
+    P116_A02 --> P116_F04
+    P116_A03 --> P116_F04
+    P116_A04 --> P116_F04
+    P116_A05 --> P116_F04
+    P116_F01 --> P116_F04
+    P116_F02 --> P116_F04
+    P039_F01 --> P116_F04
+    P116_A07 --> P116_F05
+    P116_F01 --> P116_F05
+    P116_F02 --> P116_F05
+    P116_F04 --> P116_F05
+    P117_A01 --> P117_F01
+    P117_A02 --> P117_F02
+    P117_A03 --> P117_F02
+    P117_A02 --> P117_F03
+    P117_A03 --> P117_F03
+    P117_F02 --> P117_F03
+    P117_A04 --> P117_F04
+    P117_F02 --> P117_F04
+    P117_A05 --> P117_F05
+    P117_F02 --> P117_F05
+    P113_F01 --> P117_F05
+    P118_A01 --> P118_F01
+    P118_A02 --> P118_F01
+    P108_F01 --> P118_F01
+    P118_A03 --> P118_F02
+    P118_F01 --> P118_F02
+    P118_A04 --> P118_F03
+    P118_F02 --> P118_F03
+    P118_A05 --> P118_F04
+    P113_F01 --> P118_F04
+    P118_F02 --> P118_F04
+    P118_F01 --> P118_F05
+    P118_F02 --> P118_F05
+    P118_F03 --> P118_F05
+    P118_F04 --> P118_F05
+    P119_A01 --> P119_F01
+    P088_F01 --> P119_F01
+    P048_F02 --> P119_F01
+    P119_A02 --> P119_F02
+    P119_A03 --> P119_F02
+    P119_A04 --> P119_F03
+    P119_A05 --> P119_F03
+    P119_A07 --> P119_F04
+    P119_A06 --> P119_F05
+    P119_F03 --> P119_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2729,3 +2804,104 @@ graph TD
 | F03 | Two-origin Eötvös parameter | CONDITIONAL | η_AB≈−(f_A−f_B) dln(v/Λ)/dU | leading order, accelerations toward the source; data bound only the product for that source | R224 |
 | F04 | Active mass of point bodies | CONDITIONAL | m_X g_Y=m_Y g_X implies F_XY=G(r) m_X m_Y | momentum-conserving pairs with universal free fall in every source field; self-gravitating bodies not covered | R224 |
 | F05 | Premise matrix | CONDITIONAL | needed: local boosts, one metric, constant ratios, no other force, momentum conservation; redundant: dτ form, static weak field, common origin, factorized force | minimality only within the listed premises; K>0 and self-gravity unresolved; one metric and constant ratios jointly testable for conformal species metrics | R224 |
+
+## [P114](../papers/P114/paper.pdf) · revision 1
+
+- **A01** A normalized complex function in L²(R) and its unitary Fourier transform (imported mathematics).
+- **A02** Position is one Cartesian coordinate on the whole line; momentum p=λk imported from P112 with its conditions (K>0; D≥2, or parity and p parallel to k in 1+1).
+- **A03** Quantum premises, not derived: one wave family serves position outcomes |ψ|² and momentum outcomes λk with density |ψ̂|²; |λ|≥λ0>0.
+- **A04** Complex Hilbert space, symmetric operators, translations as a unitary group; unitary time evolution for the energy relation.
+- **A05** Finite-dimensional indirect measurement model with Ozawa's error and disturbance definitions.
+- **A06** Phase-space ensembles restricted to Gaussians with γ+iλJ/2≥0 (Bartlett, Rudolph, Spekkens).
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Fourier pair | DERIVED | Δx Δk ≥ 1/2 | normalized L²(R), infinite spreads included; equality only for unchirped Gaussians with a linear phase | R225 |
+| F02 | Outcome bound | CONDITIONAL | Δx Δp ≥ λ0/2 | one Cartesian coordinate on the whole line; mixtures included; standard deviations | R225 |
+| F03 | Robertson route and circle | CONDITIONAL | Δθ ΔL ≥ &#124;1−2π&#124;ψ(π)&#124;²&#124;/2; ΔE τ_A ≥ λ/2 | periodic states on the circle; bounded self-adjoint A and λ>0 for the energy relation; τ_A is a rate-of-change time | R225 |
+| F04 | Error and disturbance | CONDITIONAL | unbiased joint: ε_A ε_B ≥ c/2; sharp qubit measurement: ε_Z η_X = 0 < 1 | finite dimensions, c=&#124;<[A,B]>&#124;; unbiasedness for all states; Ozawa definitions | R225 |
+| F05 | Non-selection | CONDITIONAL | restricted Liouville mechanics satisfies the premises of F02 and has local hidden values | one degree of freedom for the covariance argument; Gaussian preparations | R225 |
+
+## [P115](../papers/P115/paper.pdf) · revision 1
+
+- **A01** Homogeneity; invariance under proper orthochronous Lorentz maps with one constant K>0 shared by light and matter; 3+1 dimensions; one real vector field and no other field.
+- **A02** Lagrangian local and analytic at zero in A and finitely many derivatives; scale freedom with fixed constants; quadratic part has a nonzero F^2 coefficient in the basis F^2, (div A)^2; canonical energy bounded below on the constraint surface.
+- **A03** Alternative to scale freedom and analyticity: quadratic in A with at most two derivatives, same field, symmetries, F^2 term and bounded energy.
+- **A04** External or matter current coupled by A.J.
+- **A05** Coulomb route: Coulomb's law at mutual rest, superposition of fields and forces, charge invariance, covariance, one vector mediator, quadratic bounded field action, coupling by q∫A only.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Quadratic vector theories | CONDITIONAL | L=-alpha F^2/4 - beta (div A)^2/2 - gamma A^2/2; alpha!=0 and bounded energy give beta=0, alpha>0, gamma>=0 | K>0, 3+1; without the F^2 term a massive scalar with beta<0, gamma<0 is also bounded | R226 |
+| F02 | Removal of the mass term | CONDITIONAL | gauge symmetry, scale freedom and T=0 are each equivalent to gamma=0; T=-gamma A^2 | flat 3+1, light the only field | R226 |
+| F03 | Scale-free analytic vector theory | CONDITIONAL | L=-alpha F^2/4, alpha>0, up to total derivatives | classical; gauge symmetry, linearity and masslessness are outputs; necessity of locality and dimension unresolved | R226 |
+| F04 | Characteristic cone | CONDITIONAL | omega=±&#124;k&#124;/sqrt(K) | massless linear field with matter's K; a second cone and Proca show the limits | R226 |
+| F05 | Charge and the Coulomb route | CONDITIONAL | div J = gamma div A; Coulomb premises do not give Maxwell theory; with A05 they give d_mu F^{mu nu}=-J^nu/alpha and the Lorentz force | single mediator shown needed only for invariance of the constant charge | R226 |
+
+## [P116](../papers/P116/paper.pdf) · revision 1
+
+- **A01** Three spatial dimensions, flat Euclidean space, static or slow point bodies.
+- **A02** Isotropy under O(D); bodies carry no axis of their own, so pair forces lie along the joining line.
+- **A03** A local vector J is divergence free outside matter and the flux of an isolated body is qm.
+- **A04** J=j(|g|)n_g with one continuous increasing j, j(0)=0 (flux law universal and algebraic). Linearity of j is stated separately.
+- **A05** Universal free fall in the field of every body and equal and opposite pair forces.
+- **A06** A central pair potential V in C^2 per unit masses, superposed over a uniform thin shell; property required for every radius.
+- **A07** Attraction G>0; not derived.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Radial law from a conserved force flux | CONDITIONAL | g=-Phi n/(Omega_D r^(D-1)) | flat R^D, D>=2, r>0 outside a point source, J=g; sign and size of Phi free | R227 |
+| F02 | Product of masses | CONDITIONAL | F_XY=-G m_X m_Y f(r) n | static or slow point bodies; superposition not used; f, G and sign free | R227 |
+| F03 | Shell property | CONDITIONAL | exterior shell force is lambda(a) times point force iff (Delta-k)V=beta; lambda=1 iff k=0; no interior force iff V=A+B r^(2-D) | V in C^2(0,infinity), D>=2 flat, every shell radius; A+B ln r for D=2 | R227 |
+| F04 | Which flux laws give the inverse square | CONDITIONAL | universal algebraic j must be linear; J=g-l^2 grad(div g) conserved does not imply g~r^-2 | D=3, continuum of masses, Gf nonzero; countermodels alpha=-1 (negative-energy mode) and alpha>0 (positive energy) | R227 |
+| F05 | Combined form and premise matrix | CONDITIONAL | F_XY=-G m_X m_Y n/r^2 | all of A01-A05 and A07 with linear j; minimality within the listed premises only; G not derived | R227 |
+
+## [P117](../papers/P117/paper.pdf) · revision 1
+
+- **A01** Flat space, symmetric h, linear Lorentz-covariant constant-coefficient operator of order at most two with symmetric output and identically zero divergence.
+- **A02** Four dimensions; a metric as the only gravitational field; no fixed background; left side local in g and its first two derivatives; identically zero covariant divergence (imported theorem premises).
+- **A03** Source law E=kappa0 T with T the stress of matter coupled to the metric, and nonzero curvature coefficient a.
+- **A04** STO selection rule that the ratios v/M_Pl and Lambda_QCD/M_Pl be fields (a postulate of STO).
+- **A05** Weak static field, one metric and constant mass ratios for matter, negligible pressure, measured G.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Linear divergence-free operators | COUNTEREXAMPLE | E=alpha B[h]+gamma(dd-eta box)h; gauge invariance or an action gives gamma=0; gamma!=0 has no second-order completion | flat background; the second-order statement is for expansions g=eta+h with E[eta]=0 | R228 |
+| F02 | Four-dimensional uniqueness | CONDITIONAL | E=aG+bg; G+Lambda g=kappa T | imported Lovelock theorem; proof not reproduced; G and Lambda free | R228 |
+| F03 | Exits | COUNTEREXAMPLE | R+alpha R^2; Brans-Dicke gamma=(1+omega)/(2+omega); D=5 with free circle gamma=1/2; trace-free G+Lambda(x)g=kappa T | standard theories; weak-field formulas at linear order; no-background and locality premises unresolved | R228 |
+| F04 | Objectivity test | COUNTEREXAMPLE | two-scalar theory with both ratios as fields is not Einstein; frozen dust sector needs V'(phi0)=0 and sum n_i0 m_i'(phi0)=0 | constant-M_Pl frame, expanding space for the frozen condition; no STO claim promoted | R228 |
+| F05 | Newtonian normalization | CONDITIONAL | kappa=8 pi G/c^4; Phi=-GM/r-Lambda c^2 r^2/6; Psi=-GM/r+Lambda c^2 r^2/12 | linear weak static exterior | R228 |
+
+## [P118](../papers/P118/paper.pdf) · revision 1
+
+- **A01** Diffeomorphism-invariant action of metric, gauge fields, spinors, a Higgs doublet and point bodies; a prescribed smooth positive Omega that is not varied; signature (-+++).
+- **A02** All classical mass parameters grow by Omega and Lambda by Omega^2; couplings at the regulator scale are unchanged; the regulator grows by Omega (one-loop running imported).
+- **A03** FLRW g=a^2 ghat with ghat static; geometric optics; massless conserved photons; comoving source and observer; atoms slow against expansion; curvature coupling neglected in atomic constants; no source evolution.
+- **A04** Static geometry, constant matter scales and couplings, conserved photons that lose energy, emission-independent travel time.
+- **A05** Two transitions from one emission event, achromatic propagation, frequencies equal to a common reference scale times a function of dimensionless numbers.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Common change of scales | CONDITIONAL | g=Ω²ĝ, μ̂=Ωμ (masses, v, μ_P), Λ̂=Ω²Λ, with gradient terms 3(∂μ̂_P)² and (6ξ−1)Ŵ&#124;Ĥ&#124;² | smooth Ω>0; classical identity up to boundary terms; quantum equivalence conditional on a scaled regulator; necessity only under this map | R229 |
+| F02 | Observables in the two descriptions | CONDITIONAL | 1+z=a_o/a_e; D_L=(1+z)²D_A; brightness (1+z)^-4; Θ∝1+z; static field 1+z=N_r/N_e | ray optics, comoving slow atoms; the static form needs emitter and receiver at rest and static scales | R229 |
+| F03 | Static space with photon energy loss | COUNTEREXAMPLE | duration 1; D_L=(1+z)^(1/2) D_A; brightness (1+z)^-1; spectrum (1+z)^3 n_Planck(T/(1+z)) | this model only; spectrum for one path length of an initially Planckian bath | R229 |
+| F04 | Composition-dependent scales | CONDITIONAL | ln[(1+z_X)/(1+z_Y)]=Σ(K_X−K_Y)Δln q; β−s=A*(s*−s)/(A*−A) | constant sensitivities for the sum; static two-state atom with A*>A>0 and recoil neglected for β | R229 |
+| F05 | Premise matrix | CONDITIONAL | two targets, equivalence of descriptions and standard redshift formulas, each premise needed, redundant or unresolved | within the listed premises; fast expansion unresolved for the formulas | R229 |
+
+## [P119](../papers/P119/paper.pdf) · revision 1
+
+- **A01** Each entropy is a function of an integer count; independent counts multiply; entropies add; the function is nondecreasing.
+- **A02** A group action φ_t, an involution Θ with Θφ_tΘφ_t=id, all states admitted.
+- **A03** A map preserving a finite measure and a measurable state function.
+- **A04** Finite state space, a bijection φ and a chosen partition into cells.
+- **A05** Declared, not derived: at n=0 the ensemble is constant on cells.
+- **A06** Homogeneous forward kernel p(n+1)=p(n)P, 0≤n<N, with P_MM'=|M∩φ⁻¹M'|/|M|.
+- **A07** STO input: classical point masses m≥0 whose accumulated trace is the Compton phase.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Counting entropy | CONDITIONAL | S=k ln Ω+s, k common to composable systems, s additive | positive integer counts; does not fix k, the measure or the partition | R230 |
+| F02 | Reversal and recurrence no-go | CONDITIONAL | SΘ=S gives Δ_t(Θφ_t x)=−Δ_t(x); finite invariant μ: S∘T≥S a.e. implies S∘T=S a.e. | change along histories; the first statement needs no measure; the second needs no reversal | R230 |
+| F03 | Coarse entropy from a cell-uniform state | CONDITIONAL | S_cg(n)≥S_cg(0) for all n; strict iff ρ_n is not constant on cells | ensemble entropy, not one history; not monotone in general | R230 |
+| F04 | STO duration under reversal | CONDITIONAL | Φ[Θγ]=Φ[γ]≥0, additive over consecutive intervals | classical point matter; no direction; not extended to fields | R230 |
+| F05 | Forward kernel and fluctuation relation | CONDITIONAL | D(pP‖u)≤D(p‖u); u_M P_MM'=u_M' R_M'M; P_F(σ=s)/P_R(σ=−s)=e^s | finite model; ratio relation needs Θφ Θ=φ⁻¹, invariant cells and positive preparations; origin of the low-entropy end unresolved | R230 |

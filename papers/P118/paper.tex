@@ -1,0 +1,177 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P118 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Does redshift require expanding space?}
+\textit{A conditional reconstruction of the common-change-of-scales map and its limits}
+
+\heading{Abstract}
+We ask when a change of matter scales is only another description of expansion, and when it predicts something else. If every mass, the Planck mass included, grows by one factor $\Omega$, with the matching gradient terms and a regulator that grows too, the theory in a static geometry is the expanding theory written in other variables. The two agree by construction, so no experiment separates them. A static space with constant scales and photon energy loss is a different theory. Scales that grow differently predict line-dependent redshifts. All results are conditional on the premises listed, and the ingredients are known physics. No novelty, confirmation or peer review is claimed.
+
+\heading{Question, prior knowledge and scope}
+Zwicky (1929) proposed photon energy loss as a cause of redshift, and Tolman (1930) proposed surface brightness as a test; both are cited as described in [1]. Dicke (1962) used a change of units as a conformal change of metric, Etherington (1933) gave the reciprocity of distances, and Wetterich (2013) described a universe of growing masses. These three are cited from memory or through [2]; the papers were not opened. The observational tests quoted below are published results, not re-fitted. \emph{Cosmological} redshift means a time-dependent scale factor. \emph{Gravitational} redshift means a static field with emitter and receiver at rest. Sections state which one they treat.
+
+\heading{Definitions}
+Signature $(-+++)$, coordinates in metres. Masses are inverse lengths $\mu=mc/\hbar$; $\mu_P^2=c^3/(8\pi G\hbar)$. $c$ is the invariant speed. $\Omega>0$ is smooth and dimensionless. Description \textbf{E}: metric $g$, constant parameters. Description \textbf{S}: metric $\hat g=\Omega^{-2}g$, hatted parameters. $\hat W=\hat\Box\Omega/\Omega$ (m$^{-2}$). $H$ is the Higgs doublet (m$^{-1}$), $v$ its scale, $\xi$ its curvature coupling.
+
+\heading{Assumptions}
+\textbf{A01} (action): a diffeomorphism-invariant action of metric, gauge fields, spinors, $H$ and point bodies, as in F01; $\Omega$ prescribed and not varied.\\
+\textbf{A02} (scales): all classical mass parameters grow by $\Omega$, $\Lambda$ by $\Omega^2$; couplings at the regulator scale are unchanged; the regulator grows by $\Omega$.\\
+\textbf{A03} (observation): FLRW $g=a(\eta)^2\hat g$ with $\hat g$ static; geometric optics; massless conserved photons; comoving source and observer; atoms slow against expansion; $\xi R|H|^2$ neglected in atomic constants; no source evolution.\\
+\textbf{A04} (other model): static geometry, constant scales, photon energy loss, nothing else changed.\\
+\textbf{A05} (line comparison): two lines from one emission event, achromatic propagation, a common reference scale times a function of dimensionless numbers.
+
+\newpage\banner{F01 / THE MAP}
+\titleline{What must scale}
+\[
+\frac S\hbar=\int d^4x\sqrt{-g}\Big[\tfrac{\mu_P^2}{2}(R-2\Lambda)-\tfrac{F^2}{16\pi\alpha}-|DH|^2-\lambda_H\big(|H|^2-\tfrac{v^2}{2}\big)^2-\xi R|H|^2-\bar\psi(\not\! D+YH)\psi\Big]-\sum\int\mu_b\,ds .
+\]
+Put $g=\Omega^2\hat g$, $\hat A=A$, $\hat\psi=\Omega^{3/2}\psi$, $\hat H=\Omega H$, $\hat\mu=\Omega\mu$ (for $\mu_P$, $v$, $\mu_b$), $\hat\Lambda=\Omega^2\Lambda$.
+
+\textit{Gauge, bodies, spinors.} $\sqrt{-g}F^2$ is unchanged in four dimensions. $\mu\,ds=\hat\mu\,d\hat s$. The spin connection gives $\not\! D_g(\Omega^{-3/2}\hat\psi)=\Omega^{-5/2}\not\!\hat D\hat\psi$ (standard; checked for conformally flat $g$).
+
+\textit{Scalar.} $R[g]=\Omega^{-2}(\hat R-6\hat W)$. Integrating the cross term of $|\partial\hat H-\hat H\partial\ln\Omega|^2$ by parts gives, up to a divergence,
+\[
+\sqrt{-g}\,(-|DH|^2-\xi R|H|^2)=\sqrt{-\hat g}\,\big[-|\hat D\hat H|^2-\xi\hat R|\hat H|^2+(6\xi-1)\hat W|\hat H|^2\big].
+\]
+\textit{Gravity.} $\sqrt{-g}\,\mu_P^2R/2=\sqrt{-\hat g}\,(\mu_P^2/2)(\Omega^2\hat R-6\Omega\hat\Box\Omega)$. Integration by parts gives
+\[
+\boxed{\int\!\sqrt{-g}\,\tfrac{\mu_P^2}{2}(R-2\Lambda)=\int\!\sqrt{-\hat g}\Big[\tfrac{\hat\mu_P^2}{2}\hat R+3(\hat\partial\hat\mu_P)^2-\hat\mu_P^2\hat\Lambda\Big]+\text{boundary}.}
+\]
+This is Brans--Dicke form with $\omega=-3/2$. The gradient term has the sign opposite to a physical scalar, harmless because $\Omega$ is not a degree of freedom. The field map is invertible and field independent, so solutions map one to one, with boundary data mapped too.
+
+\heading{Necessity, and where it stops}
+Let the hatted parameters be prescribed functions, independent of all fields including $\hat g$. Equal actions for all configurations then force them one by one: $\hat R$ fixes $\hat\mu_P$; $(\hat\partial\hat\mu_P)^2$ and $\hat W$ depend on $\hat g$; $|H|^4$ fixes $\lambda_H$, $|H|^2$ then fixes $\hat v$, and the rest fixes $\hat\Lambda$. On a \emph{prescribed} $\hat g$ only combinations are fixed, since $\hat W|\hat H|^2$ and $\lambda_H\hat v^2|\hat H|^2$ are then the same functional; $\hat v=\Omega v$ fixes the split by definition. These statements hold under this map only.
+
+\heading{Quantum condition (conditional)}
+$\Lambda_{\rm QCD}$ comes from a regulator. With one-loop running (standard result, source not opened), $1/\alpha(\mu)=1/\alpha(\Lambda_{\rm UV})+b\ln(\Lambda_{\rm UV}/\mu)$. The logarithm is unchanged if $\Lambda_{\rm UV}$ grows by $\Omega$, and shifts by $-b\ln\Omega$ if it does not. Frame equivalence depends on the measure [3].
+
+\heading{Invariants}
+$\alpha$, $Y$, $\lambda_H$, $\xi$, mass ratios, $v/\Lambda_{\rm QCD}$, $Gm^2/\hbar c$, $\Lambda/\mu_P^2$, and intervals in particle units such as $\mu_e\,ds$.
+
+\newpage\banner{F02 / OBSERVABLES}
+\titleline{Equality of the listed observables}
+The map keeps the phase, null cones, angles, photon numbers and ratios of local quantities at one event. Under A03 (cosmological), with $\hat g=-d\eta^2+d\chi^2+S_k(\chi)^2d\Omega_2^2$ and $\Omega=a(\eta)$:
+
+\textit{Redshift.} $k_\mu=\bar k(-1,1,0,0)$ along a radial ray in both. In E the atom has frequency $\omega_0$ and the photon $c\bar k/a$. In S the atom has $a\omega_0$ and the photon $c\bar k$. So $1+z=a_o/a_e$.
+
+\textit{Duration.} Crests keep their separation $\Delta\eta$. A source event of $N_e$ cycles is seen against $N_o=N_e a_o/a_e$ cycles of an identical atom.
+
+\textit{Distances.} $D_A^2=$ emitter area in atomic rulers over solid angle; $D_L^2=L/4\pi F$ in local units. An area $n r_0^2$ is $n(r_0/a_e)^2$ in $\hat g$, so $D_A=a_eS_k$ (with $a_o=1$). Each photon is reduced by $a_e$ in energy and in rate, so $F=La_e^2/4\pi S_k^2$. Hence
+\[
+\boxed{D_A=a_eS_k,\qquad D_L=S_k/a_e,\qquad D_L=(1+z)^2D_A,\qquad F/\Delta\Omega\propto(1+z)^{-4}.}
+\]
+\textit{Temperature.} A Planck occupation $1/(e^{\hbar c\bar k/k_B\hat T}-1)$ is constant along free rays. With $\Theta=k_BT/\hbar\omega_{\rm atom}=k_B\hat T/\hbar a\omega_0$ one has $\Theta(z)/\Theta(0)=1+z$. In $\hat g$ units the early universe is not hot; its atoms were light.
+
+\textit{Clock ratios.} $\omega_A/\omega_B$ depends on $\alpha$ and mass ratios, which the map keeps.
+
+\heading{Gravitational redshift}
+For $g=-N^2c^2dt^2+h$ with static scales, a stationary wave keeps its frequency per unit $t$, and an atom of frequency $\omega_0$ runs at $N\omega_0$. Hence $1+z=N_{\rm r}/N_{\rm e}$, with no expansion. The map gives $(N/\Omega)(\Omega\omega_0)=N\omega_0$; with $\Omega=N$ the lapse is one and masses vary. The result uses $g_{00}$ only. A metric with $g_{00}=-(1-2\mu/r)$ and $g_{ij}=\delta_{ij}$ has the same redshift and does not solve the linearized vacuum Einstein equations.
+
+\heading{Limits}
+These are ray formulas. If expansion is as fast as the atoms, F01 still holds, but $\omega\propto m$ is not derived; whether it fails is not shown.
+
+\newpage\banner{F03 / A STATIC MODEL WITH ENERGY LOSS}
+\titleline{Where photon fatigue departs (cosmological)}
+Under A04 photons are conserved, each loses energy $E=E_e/(1+z(\chi))$ with $z(\chi)$ fitted, and travel time does not depend on emission time. Then arrival intervals equal emission intervals, $D_A=S_k$, and energy is reduced once: $F=L/4\pi S_k^2(1+z)$.
+\[
+\boxed{\text{duration}=1,\qquad D_L=(1+z)^{1/2}D_A,\qquad\text{brightness}\propto(1+z)^{-1}.}
+\]
+\textit{Spectrum.} For a bath with one common path length, $\omega\to\omega/s$ ($s=1+z$) at fixed photon number per volume gives
+\[
+n'(\omega)=s^3n_{\rm Planck}(s\omega;T)=s^3n_{\rm Planck}(\omega;T/s),
+\]
+a Planck shape at $T/s$ with amplitude $s^3$.\\
+\textit{Temperature at an absorber.} The model alone says nothing about the history of the bath. If the bath is stationary and the same everywhere, level populations at any distance are the same and $\Theta(z)/\Theta(0)=1$. Without that premise the row is open.\\
+\textit{Local clock ratios} are constant, as in any common-factor description. They do not separate the models.
+\begin{center}\small
+\begin{tabular}{lll}
+observable & expansion (A03) & energy loss (A04)\\ \hline
+duration & $1+z$ & 1\\
+$D_L/D_A$ & $(1+z)^2$ & $(1+z)^{1/2}$\\
+surface brightness & $(1+z)^{-4}$ & $(1+z)^{-1}$\\
+blackbody bath & stays Planckian & factor $(1+z)^3$\\
+$\Theta(z)/\Theta(0)$ & $1+z$ & 1, stationary bath\\
+local clock ratios & constant & constant
+\end{tabular}
+\end{center}
+\heading{Variants and obstruction}
+Adding arrival-time stretching gives $D_L=(1+z)D_A$: duration then agrees, reciprocity still fails. A linear wave with time-independent coefficients keeps each frequency (standard linear response), so energy loss needs a time-dependent or nonlinear coupling, or a failure of $E=\hbar\omega$ (see P112). Source evolution can mimic a single distance or brightness test.
+
+\newpage\banner{F04 / COMPOSITION DEPENDENCE}
+\titleline{Line ratios and two-state clocks}
+Let $q=(x,y,\alpha)$, $x=m_e/m_p$, $y=v/\Lambda_{\rm QCD}$, and $\nu_X=R\,F_X(q)$. With a common propagation factor $\tau$, $1+z_X=\nu_X(o)/\tau\nu_X(e)$, so
+\[
+\boxed{\mathcal S_{XY}=\ln\frac{1+z_X}{1+z_Y}=\Big[\ln\frac{F_X}{F_Y}\Big]_{q_e}^{q_o}=\sum_q(K^q_X-K^q_Y)\,\Delta\ln q\quad(\text{constant }K^q).}
+\]
+$\mathcal S_{XY}$ is a ratio of dimensionless ratios at single events, so it vanishes for every change of description and for units, motion and potential (cosmological test). STO [2] takes two origins of mass, $m=a\Lambda+bv$; then $d\ln x=(1-f_p)\,d\ln y$, $f$ the Higgs-made fraction. One pair is blind to $\Delta K\cdot\Delta q=0$. A common factor on matter with a constant Planck mass leaves every $\mathcal S$ zero.
+
+\heading{Gravitational form}
+Two internal states have rest energies $A(N)$, $A^*(N)>A$, both positive, in a static field with $\nabla N\ne0$. A static atom has energy $NA$; the photon's frequency per unit $t$ is conserved; $E=\hbar\omega$; recoil is neglected. Then $1+z=(N\Delta A)_{\rm r}/(N\Delta A)_{\rm e}$, $\Delta A=A^*-A$. With $s=d\ln A/d\ln N$ and $\beta=d\ln\Delta A/d\ln N$, $d\ln(1+z)=(1+\beta)\,d\ln N$, while each state falls with $m_{\rm passive}/m_{\rm inertial}=1+s$ (P113). Differentiation gives
+\[
+\boxed{\beta-s=\frac{A^*}{\Delta A}\,(s^*-s).}
+\]
+The gap depends on position as the rest energy does exactly when both states fall alike. If also $s=0$, $\Delta\nu/\nu=\Delta U/c^2$ in the weak field. A free-fall result bounds $\beta-s$ only when the excited state is measured or a model relates $s^*$ to $s$, and it bounds $\beta$ only if $s$ is bounded too. This known link is associated with Nordtvedt and Schiff (from memory).
+
+\newpage\banner{F05 / PREMISES AND BOUNDS}
+\titleline{Which premises are needed}
+T-eq: E and S give the same predictions. T-obs: the F02 formulas hold. N needed, R redundant, U unresolved; minimal only within this list. Origin i imported, n new.
+\begin{center}\footnotesize
+\begin{tabular}{llll}
+premise (origin) & T-eq & T-obs & countermodel or reason\\ \hline
+expanding space (the question) & R & R & F01; by construction\\
+one factor on classical masses (STO E2, i) & N & N & $\hat v\propto\Omega^{1+\kappa}$\\
+couplings unchanged (i) & N & N & $\hat\alpha\propto\Omega^\kappa$\\
+Planck mass grows (i) & N & R$^a$ & constant $\hat\mu_P$: $Gm^2/\hbar c\propto\Omega^2$\\
+$\Lambda$ grows (i) & N if $\Lambda\ne0$ & R$^a$ & constant $\hat\Lambda$: $\Lambda/\mu_P^2$ varies\\
+gravity gradient term (i) & N & R$^a$ & flat radiation then has $\rho=0$\\
+Higgs gradient term (i) & N if $\xi\ne\frac16,\hat W\ne0$ & R$^b$ & shifts $\hat v$\\
+regulator grows (i) & N$^c$ & N$^c$ & fixed cutoff: $v/\Lambda_{\rm QCD}$ varies\\
+massless photon (i) & R & N & $\omega\ne\bar kc/a$\\
+homogeneity, isotropy (i) & R & N$^d$ & vacuum Kasner\\
+Einstein's equations (i) & R & R & identity; not used in F02\\
+ray optics, slow expansion (i) & R & U & none given\\
+photon number (i) & R & N & grey opacity\\
+curvature coupling neglected (n) & R & N & $\xi\ne0$: $v_{\rm eff}$ follows $R(t)$\\
+comoving source, observer (i) & R & N & Doppler factor\\
+no source evolution (i) & R & N$^e$ & intrinsic duration changes
+\end{tabular}
+\end{center}
+{\footnotesize $^a$ on a prescribed $a(\eta)$. $^b$ given the curvature coupling is neglected. $^c$ uses one-loop running. $^d$ only $1+z=a_o/a_e$ fails: Kasner, $p=(-\frac13,\frac23,\frac23)$, between $t$ and $8t$ has $1+z=\frac12$ on one axis and 4 on the others; reciprocity survives. $^e$ for stretching against a local copy.}
+
+\heading{Experimental constraints (published, not fitted)}
+\begin{center}\footnotesize
+\begin{tabular}{lll}
+quantity & published result & assumption or depth\\ \hline
+duration $(1+z)^b$ & $b=1.003\pm0.005\pm0.010$ [4] & one intrinsic duration\\
+brightness exponent & $2.59\pm0.17$, $3.37\pm0.13$ [1] & evolution model gives 4\\
+$D_L=(1+\eta_0z)(1+z)^2D_A$ & $\eta_0=-0.052\pm0.066$ [5] & BAO ruler, DESY5\\
+$T\propto(1+z)^{1-\epsilon}$ & $\epsilon=0.022\pm0.018$ [6] & SZ modelling\\
+spectrum, rms of peak & $<50$ ppm [7] & present spectrum\\
+$|\Delta\mu/\mu|$, $z=0.886$ & $\lesssim4\times10^{-7}$, $2\sigma$ [8] & one gas cloud\\
+$(c^2/\alpha)\,d\alpha/d\Phi$ & $(14\pm11)\times10^{-9}$ [9] & annual solar potential\\
+$\dot G/G$ & $(-5.0\pm9.6)\times10^{-15}$/yr [10] & local, ephemeris model\\
+gravitational anomaly & $(0.19\pm2.48)\times10^{-5}$ [11] & hydrogen masers
+\end{tabular}
+\end{center}
+{\footnotesize Here $\mu=m_p/m_e$. [4], [6], [7], [8], [11] were read at abstract depth through a fetch tool; [1], [5], [9], [10] in the passages with these numbers. The $\dot G$ row bears on a constant Planck mass only if the cosmological $\Omega$ also acts on the solar system.}
+
+\newpage\banner{CHECKS, LIMITS AND SOURCES}
+\titleline{What was checked and what was not}
+\heading{Verification}
+Run \texttt{.venv/bin/python experiments/R229/check.py} (Python 3.12, SymPy 1.14). Exact symbolic identities only: the curvature, gravity and scalar identities; the spinor identity for conformally flat metrics; the distance relations; the departures of the energy-loss model; the line statistic and $\beta-s$; several countermodels, including Kasner. Several F02 checks compare two forms of one expression; the proof is the argument in the text. The regulator statement and the opacity spectrum are not derived by code. No simulation and no new measurement.
+
+\heading{Review and corrections}
+An internal review by a separate worker found two errors and several gaps. The FIRAS confidence level was removed. The necessity argument of F01 was restated; the finding was accepted for a prescribed background and not for a varied metric, since $\hat W$ depends on $\hat g$. Premises for curvature coupling, motion and source evolution were added. The record is in the R229 run file.
+
+\heading{Comparison and open questions}
+The first divergence from expansion is the duration of distant events (A04), or unequal line redshifts (composition-dependent scales). Open: a quantum proof of the regulator condition for the full Standard Model; the failure or survival of $\omega\propto m$ at fast expansion; why all scales should share one $\Omega$. STO E2 and E11 [2] give the mass--metric map for matter and light; they do not state the Planck-mass, gradient or regulator conditions.
+
+\heading{References}
+\small
+{\sloppy [1] Lubin, Sandage, arXiv:astro-ph/0106566. [2] STO \texttt{27f8d86}, docs/theory.md, E2, E11, S2, G1. [3] Falls, Herrero-Valea, arXiv:1812.08187 (abstract). [4] White et al., arXiv:2406.05050. [5] Li et al., arXiv:2507.13811. [6] Luzzi et al., arXiv:1502.07858. [7] Fixsen et al., arXiv:astro-ph/9605054. [8] Kanekar et al., arXiv:1412.7757. [9] Lange et al., arXiv:2010.06620. [10] Biskupek, M\"uller, Torre, arXiv:2012.12032. [11] Delva et al., arXiv:1812.03711.\par}
+
+Also used: P108/F01, P112/F01, P113/F01, R229.
+\finalpage
+\end{document}

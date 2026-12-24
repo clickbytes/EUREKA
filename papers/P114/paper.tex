@@ -1,0 +1,153 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P114 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Where the uncertainty relation comes from}
+\textit{A conditional separation of wave mathematics, momentum scale and outcome statistics}
+
+\heading{Abstract}
+Is uncertainty a property of wave descriptions or a separate physical postulate? The inequality $\Delta x\,\Delta k\ge\frac12$ holds for every normalized $L^2$ function on the line and contains no constant of nature. It becomes $\Delta x\,\Delta p\ge\lambda_0/2$ for measured values under premises on the domain, on one wave serving both statistics, and on a floor $|\lambda|\ge\lambda_0$. A classical phase-space model with restricted knowledge satisfies the same premises. So neither the relation nor these premises select quantum mechanics. All results are conditional, and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+Heisenberg (1927) argued from measurement disturbance. Kennard, Weyl, Robertson, Schr\"odinger and Gabor gave the inequalities for waves, operators and signals. These are recalled from memory; the sources were not opened. Bartlett, Rudolph and Spekkens [1] reconstructed Gaussian quantum mechanics from Liouville mechanics with restricted knowledge. Ozawa [2] showed that the naive error--disturbance product can fail; Busch, Lahti and Werner [3] proved a relation with other definitions. These three were read at abstract depth. We claim no novelty. The search was short.
+
+\heading{Definitions}
+$x$ in m, $k$ in m$^{-1}$, $p$ in kg\,m/s, $\lambda$ in J\,s. $\hat f(k)=(2\pi)^{-1/2}\int f(x)e^{-ikx}dx$. $\Delta x^2=\int(x-\bar x)^2|f|^2dx$, $\Delta k^2=\int(k-\bar k)^2|\hat f|^2dk$. A spread may be $+\infty$. $K>0$ is the boost constant in s$^2$/m$^2$. $D$ is the number of space dimensions.
+
+\heading{Premises}
+\textbf{L} (domain): $x$ is one Cartesian coordinate on the whole line.\\
+\textbf{M0} (quantum): one wave, or one weighted family $(w_i,\psi_i)$, serves both statistics below.\\
+\textbf{M1} (quantum): $p=\lambda k$ with $|\lambda|\ge\lambda_0>0$ for every preparation.\\
+\textbf{M2} (quantum): position outcomes follow $\sum w_i|\psi_i|^2$.\\
+\textbf{M3} (quantum): momentum outcomes follow $\lambda k$ with density $\sum w_i|\hat\psi_i|^2$.
+
+M2 and M3 refer to separate copies of one preparation. STO [4] supplies none of M0--M3; this rests on a keyword search.
+
+\heading{What is imported with $p=\lambda k$}
+P112 [5] derives $p=\lambda k$ from $K>0$, boosts and rotations, a scalar phase, a covector $(E,\mathbf p)$ and an equivariant map, for $D\ge2$. So $x$ is here one coordinate of a space with $D\ge2$. In 1+1 parity is needed for timelike $k$ and $p\parallel k$ for null $k$. Otherwise $p=\lambda k+\kappa\omega$ is allowed; with $\omega=|k|$, $\kappa=\lambda$ and $\hat\psi$ on $k<0$ every momentum is zero while $\Delta x$ is finite. Covariance does not give the floor: $\lambda$ may depend on invariant labels. The floor comes from the quantum premise of state-independent action steps, which P112 does not derive.
+
+\newpage\banner{F01--F02 / WAVES}
+\titleline{The mathematics and its physical reading}
+\heading{Theorem (known)}
+For $f\in L^2(\mathbb R)$, $\|f\|=1$,
+\[
+ \boxed{\Delta x\,\Delta k\ge\tfrac12,}
+\]
+with equality iff $f=C\exp[-(x-\bar x)^2/4\sigma^2+i\bar kx]$. \textit{Proof.} If a spread is infinite there is nothing to show, since the other is positive. Else put $g(x)=e^{-i\bar kx}f(x+\bar x)$. Then $(x|g|^2)'=|g|^2+2x\,{\rm Re}(g^*g')$ is integrable, so $x|g|^2$ has limits at both ends, and they vanish. Hence $1=-2\,{\rm Re}\int xg^*g'\le2\|xg\|\,\|g'\|$. Equality needs $g'=-axg$, $a>0$. $\square$
+
+A chirp $e^{-(1+ib)x^2/4\sigma^2}$ gives $\frac12\sqrt{1+b^2}$. An ideal slit has $\Delta k=\infty$.
+
+\heading{The bound for outcomes}
+For a mixture the variance is at least the weighted variance of the components. Cauchy--Schwarz gives $(\sum w_i\Delta x_i^2)(\sum w_i\Delta k_i^2)\ge(\sum w_i\Delta x_i\Delta k_i)^2\ge\frac14$. Hence
+\[
+ \boxed{\Delta x\,\Delta p\ge\lambda_0/2\qquad(\text{L, M0--M3}).}
+\]
+No wave equation or dynamics enters.
+
+\heading{Classical waves}
+A right mover on a string has energy density $\propto y'^2$. With $f=y'/\|y'\|$, $|f|^2$ is the energy density and $|\hat f|^2$ the energy spectrum: a short pulse needs a wide band. This is a statement about one wave, not about outcomes. In $P=Jk$ the total action $J$ takes any positive value, so there is no floor.
+
+\heading{Cold dust}
+Particles with density $\rho$ and momenta $p=S'(x)$, described by $\psi=\sqrt\rho\,e^{iS/\lambda}$, obey
+\[
+ \boxed{\lambda^2\Delta k^2={\rm Var}_\rho(S')+\lambda^2\int[(\sqrt\rho)']^2dx.}
+\]
+Only the first term is the particles' momentum spread. For $S=$ const it is zero.
+
+\heading{Each premise of the list is needed}
+\begin{center}\small
+\begin{tabular}{p{0.1\linewidth}p{0.82\linewidth}}
+dropped & model keeping the others\\ \hline
+M0 & positions $|\psi_1|^2$, momenta $\lambda|\hat\psi_2|^2$, Gaussian widths $\epsilon$ and $1/\epsilon$: product $\lambda\epsilon^2/2$\\
+M1 & $\lambda$ depends on the preparation and tends to 0\\
+M2 & every position outcome is $x=0$; momenta from $\hat\psi$\\
+M3 & cold dust with $S=$ const: $\Delta p=0$\\
+L & a circle with M0--M3 (next page): product 0
+\end{tabular}
+\end{center}
+In the M2 and M3 models M0 holds because its condition fails: one statistic has no wave form. The M0 and M2 models are pairs of statistics without a joint mechanism; they show logical independence only.
+
+\newpage\banner{F03 / HILBERT ROUTE}
+\titleline{Operators, domains and time}
+\heading{Robertson (known)}
+For symmetric $A,B$ and $\psi\in D(A)\cap D(B)$, with $u=(A-a)\psi$, $v=(B-b)\psi$, symmetry gives $\langle u,v\rangle-\langle v,u\rangle=\langle A\psi,B\psi\rangle-\langle B\psi,A\psi\rangle$. So
+\[
+ \boxed{\Delta_A\Delta_B\ge\tfrac12|\langle A\psi,B\psi\rangle-\langle B\psi,A\psi\rangle|.}
+\]
+Translations $U(a)\psi(x)=\psi(x-a)$ have the self-adjoint generator $K=-i\,d/dx$ (Stone). For $\psi\in H^1$, $x\psi\in L^2$ the form equals $i$. With $P=\lambda K$: $\Delta x\,\Delta p\ge|\lambda|/2$. The constant enters only in $P=\lambda K$. For the pair $(x,K)$ this is the same Cauchy--Schwarz step as before, not independent evidence.
+
+\heading{Circle}
+$L=-i\,d/d\theta$ on periodic states, $\theta\in[-\pi,\pi]$. The form equals $i(1-2\pi|\psi(\pi)|^2)$, so
+\[
+ \boxed{\Delta\theta\,\Delta L\ge\tfrac12\,|1-2\pi|\psi(\pi)|^2|.}
+\]
+For $\psi=e^{im\theta}/\sqrt{2\pi}$: $\Delta L=0$, $\Delta\theta=\pi/\sqrt3$. The product is zero. Position follows $|\psi|^2$ and momentum $\lambda m$ follows the Fourier coefficients.
+
+\heading{Box and half line}
+On $[0,l]$ with $\psi(l)=e^{i\alpha}\psi(0)$ the eigenstates give product 0. A state with $\psi(0)=\psi(l)=0$ lies in every such domain: each extension has spectral variance $\|(K-\bar K)\psi\|^2$, although the distributions differ. The ground state has $\Delta x\Delta K=\sqrt{\pi^2/12-1/2}$. On the half line with $\psi(0)=0$, $K$ has no self-adjoint extension; the bound $\frac12$ holds, is not attained and is the infimum. If $\psi(0)\ne0$, $K$ is not symmetric: for $\psi\propto e^{-x^2/2}$ and $\bar k=0$ one finds $(\Delta x\|\psi'\|)^2=(1-2/\pi)/4<\frac14$.
+
+\heading{Energy and time}
+A Hamiltonian bounded below has no self-adjoint conjugate time operator (Pauli; not opened). Given $\psi(t)=e^{-i\Omega t}\psi(0)$, $E=\lambda\Omega$, $\lambda>0$, and bounded self-adjoint $A$, Robertson gives the Mandelstam--Tamm form
+\[
+ \boxed{\Delta E\,\tau_A\ge\lambda/2,\qquad\tau_A=\Delta_A/|d\langle A\rangle/dt|.}
+\]
+$\tau_A$ is a time scale of change, not the spread of a measured time. It is undefined if $\Delta_A$ and the rate both vanish. The signal bound $\Delta t\,\Delta\omega\ge\frac12$ is a third statement.
+
+\newpage\banner{F04 / MEASUREMENT}
+\titleline{Preparation, joint error and disturbance}
+\heading{Definitions (Ozawa's)}
+Finite dimensions. $C=[A,B]$, $c=|\langle\psi,C\psi\rangle|$. A meter in state $\xi$, a unitary $U$, $M_A$ the evolved meter observable, $N_A=M_A-A\otimes I$. Error $\epsilon_A=\|N_A\psi\otimes\xi\|$. Disturbance $\eta_B=\|(U^\dagger BU-B)\psi\otimes\xi\|$. The preparation bound $\Delta_A\Delta_B\ge c/2$ concerns separate copies.
+
+\heading{The naive product vanishes}
+Qubit, $A=Z$, $B=X$, $\psi=(1,i)/\sqrt2$, so $c/2=1$. A sharp $Z$ measurement by controlled NOT gives
+\[
+ \boxed{\epsilon_Z=0,\quad\eta_X=\sqrt2,\quad\epsilon_Z\eta_X=0<1.}
+\]
+No interaction with a meter that always reads 1 gives $\eta_X=0$, $\epsilon_Z^2=2$. The preparation bound holds in both, so it needs no disturbance. Ozawa's relation $\epsilon_A\eta_B+\epsilon_A\Delta_B+\Delta_A\eta_B\ge c/2$ holds here [2].
+
+\heading{Joint measurement unbiased for all states (known)}
+Let $[M_A,M_B]=0$ and $P_\xi N_XP_\xi=0$ for $X=A,B$. Expanding $[A+N_A,B+N_B]=0$ in $\psi\otimes\xi$, the cross terms vanish, so $\langle[N_A,N_B]\rangle=-\langle C\rangle$ and
+\[
+ \boxed{\epsilon_A\epsilon_B\ge c/2,\qquad\Delta M_A\,\Delta M_B\ge c.}
+\]
+The second uses ${\rm Var}\,M_A=\Delta_A^2+\epsilon_A^2$ and Cauchy--Schwarz. Four outcomes $(\pm\sqrt2,\pm\sqrt2)$ with effects $\frac14[I+(\pm Z\pm X)/\sqrt2]$ saturate both.
+
+\heading{Unbiasedness is needed}
+Take the sharp $Z$ measurement and set the $X$ output to 0 always. The outputs commute, $\epsilon_Z=0$, $\epsilon_X=1$, and the product is $0<1$.
+
+\heading{Scope}
+Other definitions of error and disturbance give other verdicts. Busch, Lahti and Werner prove a position--momentum error--disturbance relation with state-independent figures of merit [3].
+
+\newpage\banner{F05 / SELECTION}
+\titleline{The relation does not select quantum mechanics}
+\heading{Restricted knowledge [1]}
+Particles have definite $(x,p)$. Allowed ensembles are Gaussians of covariance $\gamma$ with $\gamma+\frac{i\lambda}{2}J\ge0$, $J$ the symplectic form, $\lambda>0$. For one degree of freedom $\det\gamma\ge\lambda^2/4$, hence $\Delta x^2\Delta p^2\ge\lambda^2/4+\gamma_{xp}^2$. Here the bound is a postulate. Linear canonical maps keep $\det\gamma$.
+
+\heading{The model satisfies M0--M3}
+$\gamma_0=\gamma\lambda/(2\sqrt{\det\gamma})$ is the covariance of a pure Gaussian wave and $\gamma-\gamma_0\ge0$. So each allowed ensemble has the position and momentum statistics of a mixture of Gaussian waves. It is a local hidden-variable model of M0--M3 and is not quantum mechanics.
+\[
+ \boxed{\text{L, M0--M3}\ \Rightarrow\ \text{the bound}\ \not\Rightarrow\ \text{quantum mechanics}.}
+\]
+
+\heading{The premises are not necessary}
+Independent uniform $x$ and $p$ with $\Delta x\Delta p\ge\lambda/2$ obey the bound. No mixture of waves gives both statistics, since a function cannot have compact support together with its transform.
+
+\heading{Values and outcomes}
+Take free motion $\omega=\lambda k^2/2m$ and $p=\lambda k$ as premises, a centred Gaussian and the de Broglie--Bohm path $x(t)=x_0\sigma(t)/\sigma_0$. Every momentum is zero at $t=0$. Yet $mx(t)/t\to\lambda x_0/2\sigma_0^2$, with spread $\lambda/2\sigma_0=\lambda\Delta k$ for $x_0\sim N(0,\sigma_0^2)$. The relation limits outcomes, not the existence of values.
+
+\heading{Experimental constraints (cited, not fitted)}
+A Bell test separates quantum mechanics ($S\le2\sqrt2$) from local completions ($S\le2$, given independent settings). It does not test the knowledge restriction: the Gaussian model makes no spin prediction and agrees with quantum mechanics inside its domain. Hensen et al. [6], spins 1.3 km apart: $S=2.42\pm0.20$, 245 trials, $p=0.039$. Nonlocal hidden variables are not excluded, and a violation does not single out quantum mechanics among nonlocal theories. The C70 slit experiment [7] compares slit width times momentum transfer to the first minimum with $h$. These are not standard deviations; it does not test the inequality above.
+
+\heading{Verification, corrections and open questions}
+Exact symbolic and rational checks only; no simulation or new measurement. The checks test chosen states and identities, not the general proofs. An internal review by a separate worker found a false statement about the box, showed that the restricted model satisfies M0--M3, and showed that two premise countermodels were not admissible. All were corrected (R225 run record). Open: why outcomes follow $|\psi|^2$; why one wave serves both; localization of a relativistic particle (for Klein--Gordon $|\phi|^2$ is not a conserved position density).
+
+\heading{References}
+\small
+{\sloppy [1] Phys. Rev. A 86, 012103 (2012), arXiv:1111.5057. [2] M. Ozawa, arXiv:quant-ph/0207121. [3] Phys. Rev. Lett. 111, 160405 (2013), arXiv:1306.1565. [4] STO \texttt{27f8d86}, docs/theory.md. [5] EUREKA P112. [6] Nature 526, 682 (2015), arXiv:1508.05949. [7] Phys. Rev. A 65, 032109 (2002), arXiv:quant-ph/0105061.\par}
+
+Also used: P044/F03 (context).
+
+Replay: \texttt{python experiments/R225/check.py}.
+\finalpage
+\end{document}

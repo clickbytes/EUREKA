@@ -1,0 +1,39 @@
+\titleline{Entropy and the arrow of time}
+\small
+All results are conditional on the premises named. $S_{cg}$ is the entropy of an ensemble on chosen cells; one history's $k\ln|M|$ can fall. The ingredients are known physics.
+\heading{F01 \quad Counting (count-only, product rule, additive, monotone)}
+\[
+ \boxed{S=k\ln\Omega+s,\quad k\ge0\ \text{common},\ s\ \text{additive}.}
+\]
+\heading{F02 \quad No-go}
+\[
+ \boxed{\text{reversal, }S\Theta=S:\ \ \Delta_t(\Theta\varphi_tx)=-\Delta_t(x);\qquad\Delta_t\ge0\ \forall x\Rightarrow\Delta_t=0.}
+\]
+\[
+ \boxed{\text{finite invariant }\mu,\ S\ \text{measurable}:\ \ S\circ T\ge S\ \text{a.e.}\Rightarrow S\circ T=S\ \text{a.e.}}
+\]
+\heading{F03 \quad Cell-uniform state at $n=0$, bijective motion}
+\[
+ \boxed{S_{cg}(n)\ge S_{cg}(0)\ (n\in\mathbb Z);\qquad\text{strict}\iff\rho_n\ne\bar\rho_n.}
+\]
+\heading{F04 \quad Point matter: duration without direction}
+\[
+ \boxed{\Phi[\Theta\gamma]=\Phi[\gamma]\ge0,\qquad\Phi_{13}=\Phi_{12}+\Phi_{23}.}
+\]
+\heading{F05 \quad Homogeneous forward kernel; fluctuation relation}
+\[
+ \boxed{D(pP\|u)\le D(p\|u),\quad u_MP_{MM'}=u_{M'}R_{M'M},\quad\frac{P_F(\sigma=s)}{P_R(\sigma=-s)}=e^s.}
+\]
+\heading{Comparison by condition}
+\begin{center}
+\begin{tabular}{lll}
+declared or assumed & gives & does not give\\ \hline
+reversible motion only & constant $S_G$ & any arrow from an even state function\\
+coarse cells only & a choice of variables & a direction\\
+cell-uniform end state & $S_{cg}$ no lower at $\pm n$ & a monotone rise\\
+the same, and $\rho_N\ne\bar\rho_N$ & $S_{cg}(N)>S_{cg}(0)$ & the path in between\\
+forward kernel, $D$ drops & monotone rise on $[0,N]$ & its origin\\
+accumulated trace & duration & direction
+\end{tabular}
+\end{center}
+Not derived: the low-entropy end, the partition, the forward kernel for a realistic Hamiltonian.

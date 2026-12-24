@@ -1,6 +1,6 @@
 # Current checkpoint · 2026-12-24
 
-[Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Results](reconstruction/README.md) · [Session 25](FINDINGS/session-25.md) · [Session 24](FINDINGS/session-24.md)
+[Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Results](reconstruction/README.md) · [Session 26](FINDINGS/session-26.md) · [Session 25](FINDINGS/session-25.md) · [Session 24](FINDINGS/session-24.md)
 
 [Next 30 minutes · R216](docs/STO-R216-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
 
@@ -1271,3 +1271,18 @@ Unresolved: continuity in FR02, unit counting in FR04, self-gravitating bodies i
 ~~~
 
 Next action: finish R225 to R230, then R231 on the joint number of premises.
+
+## 2026-12-24 · Session 26 · R225–R230
+
+[Summary](FINDINGS/session-26.md). Plans 176964b. Cases FR05, FR06, FR08, FR09, FR10 and FR11, evidence E-180–185, papers P114–P119. R231 is frozen in 96689c0, and R232–R235 in 3e6f570. The program page has a dated correction about C1.
+
+Unresolved: locality and three dimensions in FR06, locality and fixed backgrounds in FR09, fast expansion in FR10, the low-entropy end in FR11.
+
+~~~sh
+.venv/bin/python tools/premises.py --write
+.venv/bin/python tools/atlas_coverage.py --write
+.venv/bin/python tools/check.py --analytical --write
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: finish and review R231, then FR12 to FR15.

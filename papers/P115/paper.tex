@@ -1,0 +1,165 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P115 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Why does light move at the limiting speed?}
+\textit{A conditional reconstruction of free electrodynamics, with countermodels}
+
+\heading{Abstract}
+We ask how much of free electrodynamics follows from causal structure, locality and symmetry, without assuming Maxwell's equations, $c^2=1/(\varepsilon_0\mu_0)$ or a massless photon. From homogeneity, one local vector field, one Lorentz invariance (one cone) with constant $K>0$ in $3+1$ dimensions, scale freedom, analyticity at zero field, bounded energy and an $F^2$ term, the Lagrangian is $-\frac\alpha4F^2$. Gauge symmetry, linearity and masslessness then follow, and waves move at $1/\sqrt K$. Each of these premises except locality and the dimension is shown to be needed within the list. All results are conditional, and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+The free Maxwell action is usually obtained from gauge invariance and Lorentz invariance (recalled from memory, as is the history of Maxwell's equations). That a vector theory without gauge invariance is scale invariant but not conformal, with a Hamiltonian that is not positive, is known for quadratic actions [1, 2]. We add no novelty claim. The combined statement of Section F03, with the cubic and quartic terms and the classical energy, was not found in a short search; that is not evidence that it is new. The theory is classical throughout.
+
+\heading{Definitions}
+$K$ (s$^2$/m$^2$) is the constant of the boosts, $x'=(x-vt)/\sqrt{1-Kv^2}$. $1/\sqrt K$ is not identified with the speed of light in advance. Where $K$ is not written, $x^0=t/\sqrt K$, $\eta={\rm diag}(-1,1,1,1)$, $A^\mu=(\phi,\mathbf a)$, $F=dA$ \emph{as a definition of notation}, $\mathbf E=-\nabla\phi-\partial_t\mathbf a$, $\mathbf B=\nabla\times\mathbf a$. ``Energy bounded below'' means the canonical energy on the constraint surface.
+
+\heading{Premises of the main result}
+\begin{center}\small
+\begin{tabular}{llp{0.62\linewidth}}
+ & origin & premise\\ \hline
+P1 & imported & homogeneity: the Lagrangian does not depend on $x$\\
+P2 & imported, new & invariance under proper orthochronous Lorentz maps of one constant $K$, shared with matter; $K>0$ (not derived, see [3])\\
+P3 & imported & one real vector field $A_\mu$, and no other field\\
+P4 & imported & three space and one time dimension\\
+P5 & imported, new & locality: $\mathcal L$ is a function of $A$ and finitely many derivatives at one point, analytic at zero\\
+P6 & new & scale freedom: the action with fixed constants is invariant under $x\to sx$ with a fixed weight of $A$\\
+P7 & new & the quadratic part has $\alpha\ne0$ in the basis $\{F^2,(\partial\cdot A)^2\}$ (transverse waves)\\
+P8 & new & energy bounded below
+\end{tabular}
+\end{center}
+STO [4] postulates one invariant causal structure (O1). It supplies none of P1, P3--P8, and not $K>0$ [3].
+
+\newpage\banner{F01, F02 / QUADRATIC THEORIES}
+\titleline{What two derivatives allow}
+Here replace P5--P6 by: quadratic in $A$ with at most two derivatives. Invariant tensors of rank 4 are the three pairings of $\eta$ and $\epsilon$; rank 3 has none. Up to divergences
+\[
+ \boxed{\mathcal L=-\frac\alpha4F^2-\frac\beta2(\partial\cdot A)^2-\frac\gamma2A^2 .}
+\]
+$\epsilon\,\partial A\partial A$ is a divergence. With $\alpha\ne0$: for $\beta\ne0$ the energy is unbounded in every sign case (large conjugate of $\phi$ if $\beta>0$; large $\phi$, or a large gradient $\mathbf a$, or the term linear in $\phi$, if $\beta<0$ and $\gamma>0$, $\gamma<0$, $\gamma=0$). So $\beta=0$, and then boundedness gives $\alpha>0$, $\gamma\ge0$: Maxwell ($\gamma=0$, two waves) or Proca ($\gamma>0$, three). With $\alpha=0$ the member $\beta<0$, $\gamma<0$ is also bounded: a massive scalar written as a vector.
+
+Gauge symmetry of the derivative terms thus follows from P7 and P8. Gauge symmetry of the whole action does not: Proca passes.
+
+\heading{Three ways to remove the mass}
+\textbf{Gauge symmetry} of $A$ alone forces $\gamma=0$. \textbf{Scale freedom} does too: $F^2$ fixes the weight to one and the mass term then scales as $s^2$. \textbf{Vanishing trace}: a Weyl variation gives $T^\mu{}_\mu=-\gamma A^2$, and a travelling Proca wave has $\langle A^2\rangle>0$. Within this family the three are equivalent to $\gamma=0$. So none is a weaker input than masslessness. In STO $T=0$ for light is a consequence: its proposition T3 takes Maxwell's field as given. It is special to $3+1$ dimensions [1].
+
+\heading{Why light must be the only field}
+The theory $-\frac14F^2-|(\partial-igA)\Phi|^2-\frac16R|\Phi|^2$ (the last term zero in flat space) is gauge invariant, scale free, traceless on solutions and has nonnegative energy. $\Phi=v$, $A=0$ solves it, and small waves obey Proca's equation with $\mu^2=2g^2|v|^2$. On $v=0$ light is massless. No premise here selects the vacuum, so P3 carries the difference.
+
+\newpage\banner{F03 / THE MAIN RESULT}
+\titleline{Maxwell's free action without assuming gauge symmetry}
+\textbf{Claim (P1--P8).} $\mathcal L=-\frac\alpha4F^2$ with $\alpha>0$, up to total derivatives.
+
+\heading{1. The terms}
+Split $\mathcal L$ into parts of definite dilation weight. Invariance under P6 requires the action of every part with another weight to vanish, so those parts are divergences. By P7 the weight of $A$ is one, so the terms have mass dimension four. The complete list:
+\begin{center}\small
+\begin{tabular}{ll}
+term & status\\ \hline
+$\partial A\,\partial A$ (three contractions), $A\,\partial\partial A$ & $F^2$ and $(\partial\cdot A)^2$ up to divergences\\
+$\epsilon\,\partial A\,\partial A$, $\partial\partial\partial A$ & divergences\\
+$A^2\,\partial\cdot A$ & kept ($\kappa$)\\
+$A^\mu A^\nu\partial_\mu A_\nu$ & $=-\frac12A^2\,\partial\cdot A$ up to a divergence\\
+$\epsilon AA\,\partial A$, $\epsilon AAAA$ & vanish\\
+$(A^2)^2$ & kept ($\lambda$)
+\end{tabular}
+\end{center}
+\[
+ \mathcal L=-\frac\alpha4F^2-\frac\beta2(\partial\cdot A)^2+\kappa A^2\,\partial\cdot A-\frac\lambda4(A^2)^2,\qquad A^2=\mathbf a^2-\phi^2 .
+\]
+
+\heading{2. $(\partial\cdot A)^2$ is excluded}
+For $\beta\ne0$, with momenta $\boldsymbol\pi=-\alpha\mathbf E$ and $p=-\beta(\dot\phi+\nabla\cdot\mathbf a)+\kappa A^2$,
+\[
+ H=\int\Big[\frac{\boldsymbol\pi^2}{2\alpha}-\boldsymbol\pi\cdot\nabla\phi-\frac{(p-\kappa A^2)^2}{2\beta}-p\,\nabla\cdot\mathbf a+\frac\alpha2\mathbf B^2+\frac\lambda4(A^2)^2\Big].
+\]
+There is no constraint. $\beta>0$: large $p$ gives $H\to-\infty$. $\beta<0$: take $\phi=0$, $\boldsymbol\pi=0$, $\mathbf a=\nabla f$, $p=\kappa\mathbf a^2+|\beta|\nabla\cdot\mathbf a$. At fixed amplitude of $\mathbf a$ the term $-\frac{|\beta|}2(\nabla\cdot\mathbf a)^2$ dominates at short wavelength. So $\beta=0$, for any $\alpha,\kappa,\lambda$.
+
+\newpage\banner{F03 / THE MAIN RESULT, CONTINUED}
+\titleline{The cubic and quartic terms}
+For $\beta=0$, after removing divergences, $\boldsymbol\pi=-\alpha\mathbf E-2\kappa\phi\mathbf a$ and
+\[
+ H=\int\Big[\frac{(\boldsymbol\pi+2\kappa\phi\mathbf a)^2}{2\alpha}+\frac\alpha2\mathbf B^2-\nabla\phi\cdot(\boldsymbol\pi+2\kappa\phi\mathbf a)-\kappa A^2\,\nabla\cdot\mathbf a+\frac\lambda4(A^2)^2\Big],
+\]
+stationary in $\phi$ (the constraint).
+\begin{enumerate}
+\item $\alpha<0$: $\boldsymbol\pi=0$, $\phi=0$ solves the constraint; a transverse $\mathbf a$ of fixed amplitude and short wavelength gives $-\infty$. So $\alpha>0$.
+\item $\lambda>0$: at $\mathbf a=0$ the constraint is $\nabla\cdot\boldsymbol\pi=-\lambda\phi^3$ and $H=\int[\boldsymbol\pi^2/2\alpha-\frac34\lambda\phi^4]$. Take $\boldsymbol\pi$ of size $\ell^{-3/2}$ and wavelength $\ell$ in a unit cell: $\pi^2\sim\ell^{-3}$, $\phi^4\sim\ell^{-10/3}$. So $H\to-\infty$.
+\item $\lambda<0$: $\boldsymbol\pi=0$, $\phi=0$ solves the constraint; a large, nearly uniform $\mathbf a$ gives $\lambda\mathbf a^4/4\to-\infty$.
+\item $\lambda=0$, $\kappa\ne0$: the same state gives $H=-\kappa\int\mathbf a^2\,\nabla\cdot\mathbf a$ for $\mathbf a=\nabla f$. It is cubic in $f$, and for $f=s\,e^{-r^2}$ it equals $-\kappa s^3\,\frac{16\pi}3\int_0^\infty r f_1'^3dr\ne0$, $f_1=e^{-r^2}$. Both signs of $s$ are allowed.
+\end{enumerate}
+Hence $\beta=\kappa=\lambda=0$, $\alpha>0$. $\square$
+
+Gauge symmetry, linearity, masslessness and the two-derivative limit are outputs. Conformal invariance and $T=0$ are not used.
+
+\heading{Gauge-invariant alternative}
+If gauge symmetry is assumed and $\mathcal L=L(S,P)$, $S=-\frac14F^2$, $P=\mathbf E\cdot\mathbf B$, then $T=4(L-SL_S-PL_P)$. $T=0$ does not force linearity: ModMax [5], $L=\cosh g\,S+\sinh g\sqrt{S^2+P^2}$, is traceless, has nonnegative energy for $g\ge0$ and is nonlinear. But if $L(F)=L(0)+Q(F)+o(|F|^2)$, then $T=0$ gives $L(sF)=s^2L(F)$ and $L=\lim_{s\to0}L(sF)/s^2=Q$, so $L=aS+bP$.
+
+\newpage\banner{F03 / WHICH PREMISES MATTER}
+\titleline{One countermodel for each needed premise}
+\begin{center}\small
+\begin{tabular}{p{0.17\linewidth}p{0.75\linewidth}}
+dropped & model keeping the other premises\\ \hline
+P1 & $-\frac14F^2+c\,(x\cdot x)^2(\mathbf E\cdot\mathbf B)^2$, $c>0$ dimensionless: gauge and Lorentz invariant about one event, scale free, analytic, energy density $\frac12(E^2+B^2)+c(x\cdot x)^2(\mathbf E\cdot\mathbf B)^2\ge0$, not conserved\\
+P2, one cone & light with constant $K'\ne K$ (F04)\\
+P2, $K>0$ & $K=0$: $-\mathbf B^2/2$, Galilei invariant, scale free, bounded, no waves\\
+P3 & the scalar QED of F02\\
+P4 & unresolved: other dimensions not classified\\
+P5, locality & unresolved\\
+P5, analyticity & ModMax (P7 is read on its $\cosh g\,S$ term)\\
+P6 & Proca; Born--Infeld, $b^2\big(1-\sqrt{1-2S/b^2-P^2/b^4}\big)$\\
+P7 & $\beta<0$ alone: no propagating mode\\
+P8 & $-\frac12\partial_\mu A_\nu\partial^\mu A^\nu$
+\end{tabular}
+\end{center}
+Without scale freedom and gauge symmetry, a quadratic Lagrangian is a needed premise: $-\frac14F^2-V(A^2)$, $V(X)=M^4(2X/M^2-\ln\cosh(X/M^2))$, has $V'>0$, $V''<0$, a uniquely solvable constraint and nonnegative energy, since $V+2\phi^2V'=(V-XV')+V'(\mathbf a^2+\phi^2)$. Whether the two-derivative bound is needed without scale freedom is unresolved.
+
+\newpage\banner{F04 / SPEED}
+\titleline{Which statement needs which premise}
+With $\eta^{-1}={\rm diag}(-K,1,1,1)$ and $k=(-\omega,\mathbf k)$, $-\frac\alpha4F^2$ gives $k^2a-(k\cdot a)k=0$. For $k^2\ne0$ only $a\propto k$ (gauge). So waves have
+\[
+ \boxed{\omega=\pm|\mathbf k|/\sqrt K .}
+\]
+Proca with the same $K$ has $K\omega^2=\mathbf k^2+\mu^2$: its front moves at $1/\sqrt K$ but every group velocity is slower and $v_{\rm ph}v_{\rm gr}=1/K$. Symmetry fixes the cone. It does not put light's signals on it.
+
+\heading{Two cones}
+Let light use $\tilde\eta^{-1}={\rm diag}(-K',1,1,1)$ and matter $K$. Homogeneity, locality, gauge symmetry, linearity, scale freedom, positive energy and masslessness remain. The broken premise is one relativity for light and matter together. The ratio $K'/K$, a root of $\det(\tilde\eta^{-1}-\lambda\eta^{-1})=0$, survives every linear change of coordinates. This is one case of the $k_F$ family, 19 numbers, ten of them birefringent at first order [6].
+
+\heading{The role of $\varepsilon_0$ and $\mu_0$}
+In $\int(\varepsilon_0E^2/2-B^2/2\mu_0)$ one combination fixes the unit of charge and $\varepsilon_0\mu_0=K'$ is the constant of light's cone. Writing it does not say $K'=K$.
+
+\heading{Nonlinear theories on a background}
+With $u^\nu=F^{\mu\nu}k_\mu$, $w^\nu={}^*F^{\mu\nu}k_\mu$, waves exist iff $\det[L_Sk^2I-G\,{\rm Hess}L]=0$, $G$ the Gram matrix of $u,w$. ModMax gives $k^2=0$ or $k^2=\tanh g\,T_{\rm Max}(k,k)/\sqrt{S^2+P^2}$; across a magnetic field $v=e^{-g}/\sqrt K$. Born--Infeld has one double cone, $v^2=b^2/(K(b^2+B^2))$ across $B$.
+
+\newpage\banner{F05 / CHARGE, COULOMB, EXPERIMENT}
+\titleline{Coupling to matter}
+With $\mathcal L\supset A\cdot J$, the divergence of the field equation is $\partial\cdot J=\gamma\,\partial\cdot A$. For $\gamma=0$ conservation is forced; for Proca it is a premise. $dF=0$ is the premise of one potential: with magnetic charge both currents are conserved and the other properties remain.
+
+\heading{Coulomb's law does not give Maxwell}
+Premises: Coulomb's law for charges at mutual rest, superposition of fields and forces, charge invariance, Lorentz covariance. Charge invariance can mean (i) an invariant constant $q$ or (ii) a Gauss flux of the force on resting probes that does not depend on the source motion. For (i), a vector field plus a massless scalar with charge $\sigma q$ gives Coulomb's law and a different force for moving charges; its flux charge is $Q[1-\sigma^2\sqrt{1-u^2}\,{\rm artanh}(u)/u]$, so it fails (ii). For (ii), keep Maxwell's fields and give the probe, in its rest frame, $\mathbf f=q(\mathbf E+g\mathbf B)$ (breaks parity) or $\mathbf f=q(\mathbf E+\ell^2\nabla\times\mathbf B)$ (keeps it; $\nabla\times\mathbf B=\mathbf J+\partial_t\mathbf E$). Neither extra term has flux, and both vanish at mutual rest. Neither is derived from an action.
+
+Adding one vector mediator, a quadratic two-derivative bounded action and coupling by $q\int A$ alone gives Maxwell and Lorentz. The coupling premise is needed for the premises as listed; the witnesses have no action and no momentum balance, so this reopens if either is required. The single mediator is shown needed only for reading (i).
+
+\heading{Experiments (cited, not fitted)}
+\begin{itemize}
+\item Mass: $m_\gamma<10^{-18}$ eV from solar-wind magnetohydrodynamics [7].
+\item Birefringence: $\Delta n=(12\pm17)\times10^{-23}$ at 2.5 T; QED predicts $2.5\times10^{-23}$ [8]. ModMax predicts $e^g-1$ at any field. $g\le3\times10^{-22}$ is quoted in [9]; our own estimate at two standard errors, magnet field only, is $4.6\times10^{-22}$.
+\item Second cone, one-coefficient model with a preferred frame: $c-1<1.5\times10^{-15}$, $1-c<5\times10^{-23}$ in units of the matter limiting speed [10].
+\end{itemize}
+
+\newpage\banner{CHECKS, OPEN QUESTIONS, REFERENCES}
+\heading{Verification and corrections}
+Exact symbolic and rational checks; no simulation and no new measurement. The unboundedness arguments of F03 are written proofs; the code checks the Hamiltonians and selected directions. An internal review by a separate worker, not peer review, found one error: the Coulomb witness met only reading (i). It also found a polarizable-probe witness that broke superposition, missing premises in the summary and a rough homogeneity witness. These were corrected (R226 run record). The two witnesses for reading (ii) and the $V(A^2)$ witness were added after the first round; a second round confirmed them for the premises listed and led to further corrections of wording and of the abstract.
+
+\heading{Open questions}
+The two-derivative premise without scale freedom; other dimensions; nonlocal actions; a single mediator under flux invariance; why one cone for all sectors and why one light field. Quantum running breaks classical scale freedom and is not treated.
+
+\heading{References}
+\small
+{\sloppy [1] S. El-Showk, Y. Nakayama, S. Rychkov, arXiv:1101.5385. [2] V. Riva, J. Cardy, arXiv:hep-th/0504197. [3] EUREKA P110 (R221). [4] STO \texttt{27f8d86}, O1, T3. [5] I. Bandos, K. Lechner, D. Sorokin, P. Townsend, arXiv:2007.09092 (abstract). [6] A. Kostelecky, M. Mewes, arXiv:hep-ph/0205211 (summary). [7] PDG, pdglive.lbl.gov/view/S000M; D. Ryutov 2007 (summary page). [8] A. Ejlli et al., arXiv:2005.12913. [9] C. L. Martin, BSc honours thesis, arXiv:2406.19086, \S 1.7. [10] S. Coleman, S. Glashow, arXiv:hep-ph/9703240.\par}
+
+[1, 2, 8, 9, 10] were read in the relevant passages. Born--Infeld, Proca, Noether and Chern--Simons facts are standard; their sources were not opened.
+
+Replay: \texttt{python experiments/R226/check.py}.
+\finalpage
+\end{document}

@@ -1,0 +1,59 @@
+{
+  "paper": "P117",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Flat space, symmetric h, linear Lorentz-covariant constant-coefficient operator of order at most two with symmetric output and identically zero divergence.",
+    "A02": "Four dimensions; a metric as the only gravitational field; no fixed background; left side local in g and its first two derivatives; identically zero covariant divergence (imported theorem premises).",
+    "A03": "Source law E=kappa0 T with T the stress of matter coupled to the metric, and nonzero curvature coefficient a.",
+    "A04": "STO selection rule that the ratios v/M_Pl and Lambda_QCD/M_Pl be fields (a postulate of STO).",
+    "A05": "Weak static field, one metric and constant mass ratios for matter, negligible pressure, measured G."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Linear divergence-free operators",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A01"],
+      "expression": "E=alpha B[h]+gamma(dd-eta box)h; gauge invariance or an action gives gamma=0; gamma!=0 has no second-order completion",
+      "domain": "flat background; the second-order statement is for expansions g=eta+h with E[eta]=0",
+      "check": "R228"
+    },
+    {
+      "id": "F02",
+      "model": "Four-dimensional uniqueness",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A03"],
+      "expression": "E=aG+bg; G+Lambda g=kappa T",
+      "domain": "imported Lovelock theorem; proof not reproduced; G and Lambda free",
+      "check": "R228"
+    },
+    {
+      "id": "F03",
+      "model": "Exits",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A02", "A03", "F02"],
+      "expression": "R+alpha R^2; Brans-Dicke gamma=(1+omega)/(2+omega); D=5 with free circle gamma=1/2; trace-free G+Lambda(x)g=kappa T",
+      "domain": "standard theories; weak-field formulas at linear order; no-background and locality premises unresolved",
+      "check": "R228"
+    },
+    {
+      "id": "F04",
+      "model": "Objectivity test",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A04", "F02"],
+      "expression": "two-scalar theory with both ratios as fields is not Einstein; frozen dust sector needs V'(phi0)=0 and sum n_i0 m_i'(phi0)=0",
+      "domain": "constant-M_Pl frame, expanding space for the frozen condition; no STO claim promoted",
+      "check": "R228"
+    },
+    {
+      "id": "F05",
+      "model": "Newtonian normalization",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F02", "P113/F01"],
+      "expression": "kappa=8 pi G/c^4; Phi=-GM/r-Lambda c^2 r^2/6; Psi=-GM/r+Lambda c^2 r^2/12",
+      "domain": "linear weak static exterior",
+      "check": "R228"
+    }
+  ]
+}
