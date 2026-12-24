@@ -1,0 +1,58 @@
+{
+  "paper": "P160",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "All inertial observers have the same laws; light is a massless vector field of finite speed with linear local equations, positive wave energy and an action with at most two derivatives that contains no other field; all states are admitted; space is homogeneous, flat, open and three-dimensional; the source couples through its charge; no waves come in.",
+    "A02": "The charge in question is point-like; other sources may exist, and none of them sends an interfering wave.",
+    "A03": "The source is small and slow.",
+    "A04": "Energy and momentum are conserved, every store of energy ends as it began, and no other field is radiated."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Rate",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "P115/F01", "P138/F01"],
+      "expression": "point-like: P=q^2 a_mu a^mu/(6 pi eps0 c^3); small slow source: P=|ddot d|^2/(6 pi eps0 c^3)",
+      "domain": "far flux per unit emission time; linearity unresolved for the point form",
+      "check": "R271"
+    },
+    {
+      "id": "F02",
+      "model": "Incoming waves and size",
+      "status": "CONDITIONAL",
+      "parents": ["F01"],
+      "expression": "standing wave: P_out=w^4 d0^2/(12 pi eps0 c^3)-w d0 E0/2; shell with R=mcT/2 on a path of period T: P=0",
+      "domain": "shell rigid in the laboratory frame; speeds below c",
+      "check": "R271"
+    },
+    {
+      "id": "F03",
+      "model": "Lowest moment",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "P154/F04"],
+      "expression": "nothing below l=s; equal q/m isolated: P_E2=<dddot Q dddot Q>/(80 pi eps0 c^5); scalar charge: P_s=g^2 a^2/(12 pi eps0 c^3)",
+      "domain": "leading order in v/c",
+      "check": "R271"
+    },
+    {
+      "id": "F04",
+      "model": "Reaction",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "A04"],
+      "expression": "int F.v dt=-int m tau0 a^2 dt; a covariant total derivative stays free; a further premise fixes the local force",
+      "domain": "between unaccelerated states or periodic motion",
+      "check": "R271"
+    },
+    {
+      "id": "F05",
+      "model": "Matrix and loss per turn",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03", "F04"],
+      "expression": "U0=q^2 beta^3 gamma^4/(3 eps0 rho)",
+      "domain": "circular motion, point charge; tests the size of the relativistic formula only",
+      "check": "R271"
+    }
+  ]
+}

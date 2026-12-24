@@ -1,0 +1,12 @@
+command: .venv/bin/python experiments/R268/check.py
+base commit: 4beab06; date: 2026-12-24; python: 3.12.16 sympy 1.14.0
+note: includes review_independent.py, which holds a hand copy of the register users (commit 4beab06)
+F01 ok
+F02 ok
+F03 ok
+F04 ok
+F05 ok
+PASS R268
+exit: 0
+command: .venv/bin/python experiments/R268/review_independent.py
+PASS R268 review

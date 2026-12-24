@@ -1,0 +1,59 @@
+{
+  "paper": "P159",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "States are density operators, the energy has a complete set of eigenvectors, the motion is unitary and every unitary on finitely many eigenvectors can be applied; work is a mean.",
+    "A02": "No work from any number of independent copies, whose energies add; for the Boltzmann form the state is not confined to the lowest energy. Classical version: atomless phase space and all measure-preserving maps.",
+    "A03": "The same demand on two systems together, without interaction, for every number of copies.",
+    "A04": "For replacements: the other premises of each earlier case.",
+    "A05": "A second conserved number, additive and commuting with the energy, and only operations that keep its total."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "One copy",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "passive iff [rho,H]=0 and E_a<E_b implies p_a>=p_b",
+      "domain": "discrete spectrum, finite mean energy",
+      "check": "R270"
+    },
+    {
+      "id": "F02",
+      "model": "Many copies",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01"],
+      "expression": "completely passive iff ground state or rho=exp(-beta H)/Z with beta in [0,inf)",
+      "domain": "discrete quantum spectra and classical densities with all measure-preserving maps",
+      "check": "R270"
+    },
+    {
+      "id": "F03",
+      "model": "Two systems",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F02"],
+      "expression": "joint complete passivity iff one beta and a product state, or a state in the joint ground space",
+      "domain": "no interaction; any joint state",
+      "check": "R270"
+    },
+    {
+      "id": "F04",
+      "model": "Price",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F02", "F03"],
+      "expression": "CAN and CWT replaceable; CSB not (FR38); premise list longer",
+      "domain": "beta>=0 and the domains of FR19, FR20, FR29, FR30, FR31, FR38, FR42",
+      "check": "R270"
+    },
+    {
+      "id": "F05",
+      "model": "Conserved number",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F01"],
+      "expression": "exp(-beta(H-mu N))/Z is completely passive under N-keeping operations",
+      "domain": "beta>0; sufficiency only",
+      "check": "R270"
+    }
+  ]
+}

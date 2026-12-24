@@ -1,0 +1,158 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P157 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\ad}{a^\dagger}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces energy to come in steps?}
+\textit{One field mode, one constant and the price of the premises: a conditional reconstruction}
+
+\heading{Abstract}
+We ask which premises make the energy of light of one frequency come in equal steps, and why the step constant is the same for all. Let $\lambda$ be a fixed constant (J\,s) such that the energy of a state is $\lambda$ times the rate at which the state turns. If a mode's amplitude still swings at its frequency $\omega$ and the mode has no other variable, its levels step by $\lambda\omega$. With the classical energy form, up to the zero of energy, the levels are $\lambda\omega(n+h)$, one state each, with $h>0$ free. Free systems that exchange energy have equal constants when their independent exchanges are numerous enough. The premise list does not become shorter. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Planck assumed energy steps for oscillators; matrix mechanics and Dirac obtained them for field modes from a commutator (recalled from memory, no source opened). Wigner asked whether the equations of motion fix the commutator; they do not (read at second hand [1]). The search for prior work was short and targeted. The domain is one normal mode of a free field with real $\omega>0$, and scattering between free systems. Photons, the ladder of levels and one $\hbar$ for all fields are not used as inputs.
+
+\heading{Definitions}
+$x,p$ are the amplitude and momentum of the mode, unit inertia ($x$ in J$^{1/2}$s, $p$ in J$^{1/2}$); $a=(\omega x+ip)/\sqrt{2\omega}$, so $\ad a$ has the unit of action. States evolve by $e^{-iGt}$, $G$ in s$^{-1}$. $E$ is the energy, $c_E$ a number that fixes its zero, and $H=E+c_E$.
+
+\heading{Premises}
+\textbf{PSN} positive norm. \textbf{CLN} complex state space (the register states it for a wave equation). \textbf{SPV} a quantity takes the values in the spectrum of its operator. \textbf{LIN, NRM, TRV, CTY, GRP} evolution is linear, norm preserving, reversible, continuous and date independent. \textbf{EGN} $E=\lambda G$ with one $\lambda>0$ for all states of the system. \textbf{AEQ} $e^{iGt}ae^{-iGt}=e^{-i\omega t}a$ as closed operators, $a\ne0$. \textbf{IRR} a bounded operator commuting strongly with $a$ is a number. \textbf{OEN} $E+c_E=(p^2+\omega^2x^2)/2$ with self-adjoint $x,p$. Regularity: eigenvectors of $G$ lie in the domains of the products used.
+
+A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Verdicts hold within the listed set.
+
+\newpage\banner{ONE MODE}
+\titleline{Equal steps from a period}
+\textbf{Theorem 1} (EGN, AEQ, IRR; no energy form, no commutator).
+\[
+ \boxed{\operatorname{spec}E=\{E_0+\lambda\omega n:\ n\in I\},\qquad I\ \text{a set of at least two consecutive integers.}}
+\]
+\textit{Proof.} At $t=2\pi/\omega$, AEQ gives $U^\dagger aU=a$ with $U=e^{-2\pi iG/\omega}$, and the same for $\ad$. By IRR, $U$ is a phase. So the spectrum of $G$ lies in one lattice of spacing $\omega$. AEQ says that $a$ lowers $G$ by $\omega$. Let $V_n$ be the eigenspace on rung $n$. If a rung were empty with nonempty rungs on both sides, the sum of the rungs below it would be invariant under $a$ and $\ad$, against IRR. $\square$
+
+No lowest state is used for discreteness; the period replaces it. Without IRR the levels may be continuous, but $a^k$ still lowers $E$ by exactly $k\lambda\omega$.
+
+\heading{The ladder, its states and its offset}
+\textbf{Theorem 2} (add OEN and PSN). Here $H=\frac\omega2(a\ad+\ad a)\ge0$, so a lower bound is not an extra premise. Take a unit $v$ on the lowest rung. Then $av=0$, $H_0=\frac\omega2\|\ad v\|^2=\lambda\omega h$, and $h=0$ would give $a=0$. Suppose $a\,a^{\dagger n}v=c_n\,a^{\dagger(n-1)}v$. For $w=a^{\dagger n}v$ one has $Hw=\lambda\omega(n+h)w$ and $\ad aw=c_nw$, so $a\ad w=c_{n+1}w$ with
+\[
+ c_n+c_{n+1}=2\lambda(n+h),\quad c_0=0,\qquad c_{2m}=2\lambda m,\quad c_{2m+1}=2\lambda(m+h).
+\]
+All $c_n$, $n\ge1$, are positive, so the chain never ends. Its span is invariant, hence everything; two orthogonal lowest vectors would give two orthogonal invariant chains. Therefore
+\[
+ \boxed{E_n+c_E=\lambda\omega\,(n+h),\quad n=0,1,2,\dots,\quad\text{one state each},\quad h>0 .}
+\]
+These are the Wigner oscillators [1].
+
+\heading{The wave rules of a particle}
+$a\ad-\ad a=-i[x,p]$ equals $2\lambda h$ on even rungs and $2\lambda(1-h)$ on odd rungs. So $[x,p]$ is a number $i\lambda'$ exactly when $h=\frac12$, and then $\lambda'=\lambda$. A particle's wave rules give that commutator from four rows: position on the line (LNE), outcomes as squared waves (BOR), one wave for both (SHW) and momentum following wave number (WAV). They are not needed for the steps; they fix $h=\frac12$.
+
+\newpage\banner{WHAT EACH PREMISE DOES}
+\titleline{Countermodels}
+Each row keeps the other premises.
+\begin{center}
+\small
+\begin{tabular}{p{27mm}p{62mm}p{57mm}}\toprule
+dropped & model & what fails\\ \midrule
+EGN & $G=\omega N$, $a\,e_n=n\,e_{n-1}$ & $H_n=\omega(n^2+(n+1)^2)/2$: unequal steps\\
+AEQ & $x=J_x$, $p=J_y$ of spin 2, $\omega=1$, $G=E/\lambda$, $c_E=0$ & $H\propto\{1,\frac52,3\}$; $\dot x\ne p$\\
+IRR & Wigner oscillators $h=\frac12$ and $h=\frac14$ side by side & unequal steps $\frac14,\frac34$ (in $\lambda\omega$)\\
+OEN & $G=\omega N$, rungs of dimension 1, 2, 1 & two states on a rung; three rungs\\
+wave rules & Wigner oscillator $h=\frac14$ & offset $\lambda\omega/4$, no number commutator\\
+PSN & $h=-\frac14$ with an indefinite form & $c_1<0$, offset negative; steps survive\\ \bottomrule
+\end{tabular}
+\end{center}
+The weighted shift has a Jacobi matrix with off-diagonals growing like $n$, so $x$ is essentially self-adjoint (Carleman criterion, standard, source not opened). For CLN, SPV and the evolution premises no countermodel keeping the others is stated: they are unresolved.
+
+\heading{Where a classical field fails}
+If $a$ and $\ad$ commute, IRR leaves a one-dimensional space, where $e^{iGt}ae^{-iGt}=a$, so AEQ forces $a=0$. Irreducibility with the amplitude equation thus excludes commuting amplitudes: part of the quantum premise sits in ``no other variable''. The Koopman--von Neumann form of classical mechanics shows it. With $a$ a multiplication operator on $L^2(dx\,dp)$ and
+\[
+ G=-i\,(p\,\partial_x-\omega^2x\,\partial_p),\qquad[G,a]=-\omega a,\qquad\operatorname{spec}G=\omega\mathbb Z,
+\]
+evolution is linear and unitary and the amplitude equation is exact. The energy $(p^2+\omega^2x^2)/2$ is continuous and commutes with $G$. The model has other variables, and its energy is not $\lambda G$.
+
+\heading{The zero of energy}
+The earlier heat-radiation case [2] needs a lowest action of zero (premise NOO), while $h>0$. The constant in OEN resolves this: $c_E=\lambda\omega h$ puts the lowest energy at zero and keeps every premise, since $G$ may carry any additive constant and AEQ does not see it. Nothing here fixes $c_E$; NOO is that choice. The heat-radiation case uses it only for the absolute spectrum: an offset leaves the thermal part unchanged and adds a temperature-independent term with divergent total. With equal steps and one state each, the thermal mean of $H$ is $\lambda\omega\,[h+1/(e^{\lambda\omega/kT}-1)]$.
+
+\heading{Without steps}
+A free particle has $\omega=0$ and no period. A damped amplitude $e^{-\gamma t-i\omega t}a$ with bounded $a\ne0$ contradicts unitary evolution, which keeps $\|a\|$; a damped mode is not a closed system here.
+
+\newpage\banner{ONE CONSTANT}
+\titleline{Exchange forces equal constants, if there is enough of it}
+Premises: each system alone has $E_i=\lambda_iG_i$ (EGN); one joint linear space in which separated systems evolve independently (JSS), with linear unitary evolution; free bodies before and after (SEP); free energies add (ADE); total energy is conserved (CON).
+
+The S operator commutes with $G_0=\sum G_i$ (intertwining of wave operators, standard, source not opened) and, by CON, with $\sum\lambda_iG_i$. An element of $S$ that changes $G_i$ by $\delta_i$ obeys $\sum\delta_i=0$ and $\sum\lambda_i\delta_i=0$. Let $T$ be the span of these transfer vectors over all events.
+
+\textbf{Theorem 3.}
+\[
+ \boxed{\lambda_1=\dots=\lambda_N\ \text{is forced}\iff\operatorname{rank}T=N-1 .}
+\]
+\textit{Proof.} $T$ is orthogonal to $(1,\dots,1)$, so its rank is at most $N-1$, and $\lambda\perp T$. At rank $N-1$ the orthogonal space of $T$ is the line of $(1,\dots,1)$. At smaller rank there is $\mu\perp T$ not proportional to it, and $\lambda_i=\lambda(1+\epsilon\mu_i)>0$ conserves energy in every event. $\square$
+
+For two systems one exchange suffices. For three it does not: modes with $\omega=(1,1,2)$, $\lambda=(1,3,2)$ and vertex $abc^\dagger+{\rm h.c.}$ keep both $n_a+n_b+2n_c$ and $n_a+3n_b+4n_c$, all three exchange energy, and the constants differ (found by the internal review).
+
+The rank condition is the registered premise LNK, ``enough non-collinear events''. There momentum is included: with $P_i=\lambda_iK_i$, each component adds a transfer vector, and one noncollinear three-wave vertex has rank 2. Momentum with the same $\lambda_i$ is not derived here.
+
+\heading{Countermodels}
+\textit{SEP:} two two-level systems, $\lambda_1\omega_1=\lambda_2\omega_2$, $\omega_1\ne\omega_2$, permanently coupled in $G$; $E_1+E_2$ commutes with $G$ exactly and the excitation moves with probability $\frac{4g^2}{\Delta^2+4g^2}\sin^2\frac{t\sqrt{\Delta^2+4g^2}}2$, $\Delta=\omega_1-\omega_2$. \textit{CON:} a swap of equal frequencies. \textit{ADE:} a product term $(\lambda_1-\lambda_2)ab/\omega$ in the energy opens $(2,0)\leftrightarrow(1,1)$. \textit{LNK:} the three modes above.
+
+\heading{State independence and scope}
+EGN already says that a system's constant does not depend on its state; this is assumed, not derived. For one partner of a probe it follows: if a two-system event links rungs $n,n+1$ of a mode of energy $f(G)$ to a probe with $E=\lambda G$, then $f((n+1)\omega)-f(n\omega)=\lambda\omega$. Bound, stationary and permanently coupled systems are not covered. A cavity mode has no scattering states, so treating wall exchanges as events between free bodies is an idealisation.
+
+\heading{A classical partner}
+Let the observables be $C_0(X,B(\mathcal H))$ and reversible evolution a $*$-automorphism $\alpha_t$. The centre $C_0(X)$ is mapped onto itself, so the classical variables flow by $\phi_t$ whatever the quantum state: no back action. If the total is $H_q+f(x)$ with $H_q$ bounded below and conserved in every state, then $\alpha_t(H_q)=H_q+g_t(x)$ with $g_t=f-f\circ\phi_t$; the lowest spectral point is unchanged by a unitary, so $g_t=0$. No energy passes. Larger algebras are not covered.
+
+\newpage\banner{TRANSITIONS AND PRICE}
+\titleline{How many steps an event takes}
+AEQ for the free mode gives $[G_m,a^k]=-k\omega a^k$. With $G=G_m+G_p+V$ and $V=g(a^kB^\dagger+a^{\dagger k}B)$, the first-order amplitude changes the rung by $\mp k$, and order $j$ by
+\[
+ \boxed{\Delta n\in k\,\{-j,-j+2,\dots,j\}.}
+\]
+With a two-level partner and $V=g(a^k\sigma_++{\rm h.c.})$, $N+k|e\rangle\langle e|$ is conserved, so $\Delta n\in\{0,\pm k\}$ exactly. A power of $x$ is different: $x^2$ changes $n$ by $0,\pm2$. Two vertices $a$ and $a^2$ give 1 and 3 at second order. So ``exactly $k$'' needs the complex amplitude and first order. A multi-mode vertex changes $(n_1,\dots)$ by multiples of its exponents at every order.
+
+\heading{The price}
+\begin{center}
+\small
+\begin{tabular}{p{20mm}p{38mm}p{88mm}}\toprule
+entry & used by & can it leave?\\ \midrule
+QNT & FR04, FR05, FR20, FR43 & no: FR05 files a particle's floor $|\lambda|\ge\lambda_0>0$ under it\\
+SPC & FR04, FR05, FR20, FR43 & not established: momentum events not derived; wall events idealised\\
+CNT & FR04, FR05, FR43 & yes: derived from AEQ and the vertex\\
+OSP & FR20 & yes: Theorem 2, with NOO kept as the zero of energy\\ \bottomrule
+\end{tabular}
+\end{center}
+FR05 and FR43 inherit FR04's premises through $p=\lambda k$. FR43 marks QNT redundant and names its own floor FLO. New entries: EGN, AEQ, OEN, IRR, SPV, JSS and ``the coupling is a power of the complex amplitude'' (7). No existing row contains them.
+\[
+ \boxed{\text{7 entries in, 2 out (3 if SPC left): the premise list does not become shorter.}}
+\]
+Premises already listed and newly used by FR04 or FR20 (PSN, CLN, the evolution premises, SEP, ADE, CON, LNK) cost no entry but enlarge what those cases rest on. EGN is close to $E=\hbar\omega$ read for states.
+
+\heading{Other consistent results}
+Wigner oscillators with any $h>0$; a hidden label with unequal or continuous spacing; anharmonic levels under a sinusoidal amplitude; the Koopman--von Neumann field; different constants where the exchange rank is too low or coupling is permanent; a reversible classical partner, which gets no back action; mean-field coupling, which is nonlinear and conserves only the mean; stochastic classical--quantum dynamics [3] (abstract).
+
+\newpage\banner{TESTS, CHECKS AND OPEN QUESTIONS}
+\titleline{Experiments and limits}
+\setlength{\parskip}{3pt}
+\heading{Cavity nutation (cited, not fitted)}
+A two-level atom coupled by $a\sigma_++{\rm h.c.}$ oscillates at frequencies proportional to $\sqrt{c_{n+1}}$, in the ratios $1:h^{-1/2}:\sqrt{(1+h)/h}:\sqrt{2/h}$, that is $1:\sqrt2:\sqrt3:2$ at $h=\frac12$. A classical field of given amplitude gives one frequency. Brune et al.\ [4] (read) observed peaks at $\nu$, $\nu\sqrt2$, $\nu\sqrt3$, $2\nu$ with $\nu=47$ kHz (expected 50 kHz) and fitted $\nu\sqrt{n+1}$. No uncertainties on the peaks are stated, so no bound on $h$ is derived. The coupling form is assumed.
+
+\heading{Beam splitter}
+Grangier, Roger and Aspect [5] (read) report an anticorrelation parameter $\alpha=0.18\pm0.06$, where classical waves with quantum detectors require $\alpha\ge1$. This tests the quantum character of the field, not the step size or its universality. Discrete photodetection alone does not separate [4].
+
+\heading{Classical partners in the literature}
+Caro and Salcedo [6], Peres and Terno [7] and Sahoo [8] give obstructions for canonical or algebraic hybrids (abstracts read; their premises differ from those here). A stochastic partner with conservation in every run is unresolved.
+
+\heading{Verification}
+\texttt{python experiments/R268/check.py}: exact finite or symbolic identities for the ladder, the countermodels, the rank condition, the transitions and the count, and the reviewer's own checks. They do not prove the infinite-dimensional statements or the wave-operator step. No simulation and no new measurement was made. An internal review by a separate worker, not peer review, derived the targets independently. F01--F05 on the last page and in the registry follow the run notes.
+
+\heading{Corrections after review}
+The first version claimed one constant for all linked systems, which holds for two participants only; left no common model with the zero-action premise of FR20; counted the users of three entries too low and offered an unsupported smaller count of new entries; and omitted the Koopman--von Neumann case. A second round found that FR43's floor is a separate entry and that the conditions for a classical partner were not always stated.
+
+\heading{Open questions}
+Why energy is $\lambda$ times the rate of the state's evolution, and why $\lambda\ne0$. Why $h=\frac12$ without the wave rules. Momentum transfer with the same constant. Fermion modes, where equal transfers follow and the count of states was not derived. Bound and permanently coupled systems. Next decisive step: derive $P=\lambda K$ with the same $\lambda$ from quantum boost covariance. That would remove one of the two reasons why SPC is not established; the idealisation of wall events would remain.
+
+\heading{References}
+\footnotesize
+{\sloppy [1] Palev and Stoilova, arXiv:hep-th/9307102 (introduction read). [2] R243/F03, case FR20. [3] Oppenheim, arXiv:1811.03116. [4] Brune et al., Phys. Rev. Lett. 76, 1800 (1996). [5] Grangier, Roger, Aspect, Europhys. Lett. 1, 173 (1986). [6] Caro and Salcedo, arXiv:quant-ph/9812046. [7] Peres and Terno, arXiv:quant-ph/0008068. [8] Sahoo, arXiv:quant-ph/0301044.\par}
+Also used: cases FR04, FR05, FR14, FR43; run R268 (case page FR47).
+\finalpage
+\end{document}

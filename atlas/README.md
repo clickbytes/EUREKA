@@ -1840,6 +1840,48 @@ graph TD
     P156_F02 --> P156_F05
     P156_F03 --> P156_F05
     P156_F04 --> P156_F05
+    P157_A01 --> P157_F01
+    P157_A02 --> P157_F01
+    P157_A03 --> P157_F01
+    P157_A01 --> P157_F02
+    P157_A04 --> P157_F02
+    P157_A02 --> P157_F03
+    P157_A05 --> P157_F03
+    P157_F01 --> P157_F04
+    P157_F02 --> P157_F04
+    P157_F03 --> P157_F04
+    P157_F01 --> P157_F05
+    P157_A05 --> P157_F05
+    P158_A01 --> P158_F01
+    P158_A02 --> P158_F02
+    P158_A03 --> P158_F03
+    P158_A04 --> P158_F04
+    P158_A05 --> P158_F05
+    P158_F01 --> P158_F05
+    P159_A01 --> P159_F01
+    P159_A02 --> P159_F02
+    P159_F01 --> P159_F02
+    P159_A03 --> P159_F03
+    P159_F02 --> P159_F03
+    P159_A04 --> P159_F04
+    P159_F02 --> P159_F04
+    P159_F03 --> P159_F04
+    P159_A05 --> P159_F05
+    P159_F01 --> P159_F05
+    P160_A01 --> P160_F01
+    P160_A02 --> P160_F01
+    P160_A03 --> P160_F01
+    P115_F01 --> P160_F01
+    P138_F01 --> P160_F01
+    P160_F01 --> P160_F02
+    P160_F01 --> P160_F03
+    P154_F04 --> P160_F03
+    P160_F01 --> P160_F04
+    P160_A04 --> P160_F04
+    P160_F01 --> P160_F05
+    P160_F02 --> P160_F05
+    P160_F03 --> P160_F05
+    P160_F04 --> P160_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4028,3 +4070,66 @@ graph TD
 | F03 | Circulation | CONDITIONAL | oint v.dl = n h/m*, n constant while the field has no node on the loop | lifetimes not derived | R267 |
 | F04 | Two densities | CONDITIONAL | rho_s->rho as T->0; with a static potential rho_s/rho<=L^2/(N int dx/n) | the first result rests mostly on the premise that the ground state is not dragged; the bound is one dimensional | R267 |
 | F05 | Comparison | CONDITIONAL | v*>0 does not supply a current; a current can persist with v*=0 (nodal fermion pairs) | listed model cases; some entries recalled | R267 |
+
+## [P157](../papers/P157/paper.pdf) · revision 1
+
+- **A01** Complex state space with positive norm; values of a quantity are the spectrum of its operator; linear, unitary, continuous, date-independent evolution exp(-iGt); E = lambda G with one lambda > 0 for all states of the system.
+- **A02** Mode amplitude a obeys exp(iGt) a exp(-iGt) = exp(-i omega t) a with a nonzero; no other variable (strong commutant of a is trivial).
+- **A03** E + c_E = (p^2 + omega^2 x^2)/2 with self-adjoint x, p in this symmetric form.
+- **A04** Several systems with one joint linear space, free before and after, additive free energies and conserved total energy.
+- **A05** Coupling g (a^k B^dag + a^dag^k B) in the generator; two-level partner where stated.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | One mode: equal steps, ladder and offset | CONDITIONAL | spec E subset E0 + lambda omega Z, consecutive rungs, at least two; with A03: E_n + c_E = lambda omega (n + h), n = 0,1,2,..., one state each, h > 0 free | omega > 0; equal steps need no commutator or energy form; the ladder needs the boson-type energy form A03, c_E free; h = 1/2 needs the particle wave rules | R268 |
+| F02 | One constant | CONDITIONAL | equal lambda_i are forced iff the event transfers of G_i have rank N-1 | scattering between free systems; bound and permanently coupled systems not covered | R268 |
+| F03 | Transitions | CONDITIONAL | order j changes n by k times {-j,-j+2,...,j}; first order by -k or k | power of the complex amplitude; false for a power of x | R268 |
+| F04 | Price | CONDITIONAL | seven new list entries, two leave (CNT, OSP): the premise list does not become shorter | register at commit 4beab06; SPC not established; QNT stays for FR05 | R268 |
+| F05 | Cavity nutation | CONDITIONAL | frequency ratios 1 : h^-1/2 : sqrt((1+h)/h) : sqrt(2/h) | one two-level atom, k = 1; no bound on h derived from the cited data | R268 |
+
+## [P158](../papers/P158/paper.pdf) · revision 1
+
+- **A01** Lorentz-invariant local quadratic action with constant coefficients and two derivatives for one four-vector and no other field; all solutions admitted; energy bounded below; a massless mode.
+- **A02** Lorentz-invariant local action of any finite order for one four-vector and no other field; massless helicity one; all states admitted; no negative norm and positive energy; positive spectral representation.
+- **A03** Lorentz-invariant two-derivative quadratic action for one symmetric tensor and no other field; all solutions admitted; energy of solutions that fall off bounded below; massless helicity two.
+- **A04** As A03 with a massive helicity two in place of the massless one.
+- **A05** A linear massless vector field from A01 with bounded energy and two derivatives, and a prescribed source coupled as J.A that leaves its own terms unchanged.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Free vector, two derivatives | CONDITIONAL | L=-alpha F^2/4, alpha>0 | flat 3+1; Proca, the Feynman-gauge action and a two-speed vector lie outside one premise each | R269 |
+| F02 | Free vector, any finite order | CONDITIONAL | P0=0: the action is invariant under delta A=d lambda | uses the spectral representation as a standard result; complex and multiple massive roots not analysed | R269 |
+| F03 | Massless tensor | CONDITIONAL | b=-2a; kappa=d+a/2-c/2+3c^2/(8a)<=0; 2 kappa box h+mu2 h=0 | transverse identity only; full symmetry needs no scalar and a choice among at least four kinds of action | R269 |
+| F04 | Massive tensor | CONDITIONAL | Fierz-Pauli up to h->h+l eta h | linear theory; massless limit keeps a scalar | R269 |
+| F05 | Source conservation and self-interaction | CONDITIONAL | d_mu J^mu=0; survival of the identity under self-interaction unresolved | linear field, prescribed source; every massless analytic potential model is superluminal near the vacuum | R269 |
+
+## [P159](../papers/P159/paper.pdf) · revision 1
+
+- **A01** States are density operators, the energy has a complete set of eigenvectors, the motion is unitary and every unitary on finitely many eigenvectors can be applied; work is a mean.
+- **A02** No work from any number of independent copies, whose energies add; for the Boltzmann form the state is not confined to the lowest energy. Classical version: atomless phase space and all measure-preserving maps.
+- **A03** The same demand on two systems together, without interaction, for every number of copies.
+- **A04** For replacements: the other premises of each earlier case.
+- **A05** A second conserved number, additive and commuting with the energy, and only operations that keep its total.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | One copy | CONDITIONAL | passive iff [rho,H]=0 and E_a<E_b implies p_a>=p_b | discrete spectrum, finite mean energy | R270 |
+| F02 | Many copies | CONDITIONAL | completely passive iff ground state or rho=exp(-beta H)/Z with beta in [0,inf) | discrete quantum spectra and classical densities with all measure-preserving maps | R270 |
+| F03 | Two systems | CONDITIONAL | joint complete passivity iff one beta and a product state, or a state in the joint ground space | no interaction; any joint state | R270 |
+| F04 | Price | CONDITIONAL | CAN and CWT replaceable; CSB not (FR38); premise list longer | beta>=0 and the domains of FR19, FR20, FR29, FR30, FR31, FR38, FR42 | R270 |
+| F05 | Conserved number | CONDITIONAL | exp(-beta(H-mu N))/Z is completely passive under N-keeping operations | beta>0; sufficiency only | R270 |
+
+## [P160](../papers/P160/paper.pdf) · revision 1
+
+- **A01** All inertial observers have the same laws; light is a massless vector field of finite speed with linear local equations, positive wave energy and an action with at most two derivatives that contains no other field; all states are admitted; space is homogeneous, flat, open and three-dimensional; the source couples through its charge; no waves come in.
+- **A02** The charge in question is point-like; other sources may exist, and none of them sends an interfering wave.
+- **A03** The source is small and slow.
+- **A04** Energy and momentum are conserved, every store of energy ends as it began, and no other field is radiated.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Rate | CONDITIONAL | point-like: P=q^2 a_mu a^mu/(6 pi eps0 c^3); small slow source: P=&#124;ddot d&#124;^2/(6 pi eps0 c^3) | far flux per unit emission time; linearity unresolved for the point form | R271 |
+| F02 | Incoming waves and size | CONDITIONAL | standing wave: P_out=w^4 d0^2/(12 pi eps0 c^3)-w d0 E0/2; shell with R=mcT/2 on a path of period T: P=0 | shell rigid in the laboratory frame; speeds below c | R271 |
+| F03 | Lowest moment | CONDITIONAL | nothing below l=s; equal q/m isolated: P_E2=<dddot Q dddot Q>/(80 pi eps0 c^5); scalar charge: P_s=g^2 a^2/(12 pi eps0 c^3) | leading order in v/c | R271 |
+| F04 | Reaction | CONDITIONAL | int F.v dt=-int m tau0 a^2 dt; a covariant total derivative stays free; a further premise fixes the local force | between unaccelerated states or periodic motion | R271 |
+| F05 | Matrix and loss per turn | CONDITIONAL | U0=q^2 beta^3 gamma^4/(3 eps0 rho) | circular motion, point charge; tests the size of the relativistic formula only | R271 |

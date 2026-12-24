@@ -1,0 +1,76 @@
+{
+  "paper": "P157",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Complex state space with positive norm; values of a quantity are the spectrum of its operator; linear, unitary, continuous, date-independent evolution exp(-iGt); E = lambda G with one lambda > 0 for all states of the system.",
+    "A02": "Mode amplitude a obeys exp(iGt) a exp(-iGt) = exp(-i omega t) a with a nonzero; no other variable (strong commutant of a is trivial).",
+    "A03": "E + c_E = (p^2 + omega^2 x^2)/2 with self-adjoint x, p in this symmetric form.",
+    "A04": "Several systems with one joint linear space, free before and after, additive free energies and conserved total energy.",
+    "A05": "Coupling g (a^k B^dag + a^dag^k B) in the generator; two-level partner where stated."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "One mode: equal steps, ladder and offset",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A03"
+      ],
+      "expression": "spec E subset E0 + lambda omega Z, consecutive rungs, at least two; with A03: E_n + c_E = lambda omega (n + h), n = 0,1,2,..., one state each, h > 0 free",
+      "domain": "omega > 0; equal steps need no commutator or energy form; the ladder needs the boson-type energy form A03, c_E free; h = 1/2 needs the particle wave rules",
+      "check": "R268"
+    },
+    {
+      "id": "F02",
+      "model": "One constant",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A04"
+      ],
+      "expression": "equal lambda_i are forced iff the event transfers of G_i have rank N-1",
+      "domain": "scattering between free systems; bound and permanently coupled systems not covered",
+      "check": "R268"
+    },
+    {
+      "id": "F03",
+      "model": "Transitions",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02",
+        "A05"
+      ],
+      "expression": "order j changes n by k times {-j,-j+2,...,j}; first order by -k or k",
+      "domain": "power of the complex amplitude; false for a power of x",
+      "check": "R268"
+    },
+    {
+      "id": "F04",
+      "model": "Price",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "F02",
+        "F03"
+      ],
+      "expression": "seven new list entries, two leave (CNT, OSP): the premise list does not become shorter",
+      "domain": "register at commit 4beab06; SPC not established; QNT stays for FR05",
+      "check": "R268"
+    },
+    {
+      "id": "F05",
+      "model": "Cavity nutation",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A05"
+      ],
+      "expression": "frequency ratios 1 : h^-1/2 : sqrt((1+h)/h) : sqrt(2/h)",
+      "domain": "one two-level atom, k = 1; no bound on h derived from the cited data",
+      "check": "R268"
+    }
+  ]
+}
