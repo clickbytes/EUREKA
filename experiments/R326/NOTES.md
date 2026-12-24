@@ -73,3 +73,7 @@ Premise H, and premise W. That H >= h with h of order sqrt(g) until half the tur
 4. F05: premise failure and small g added to the ways out.
 5. Kaloper and Padilla: range attached; no refutation claimed. F01 wording was not checked against the paper by the review.
 6. check.py and RUN-001.md updated to the new constant.
+
+## Added 2026-12-24 · Earlier work found later
+
+Ferreira and Avelino (arXiv:1508.00631) studied a linear potential with matter and curvature under global sequestering, and report no solution compatible with observations. The priority for that conclusion is theirs. This run adds an inequality under premises W and H. Found in [R333](../R333/literature.md).
