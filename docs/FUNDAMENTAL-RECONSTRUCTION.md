@@ -159,6 +159,7 @@ flowchart LR
 | FR56 low-energy massless quanta | [R279](../experiments/R279/PLAN.md) |
 | FR57 emission and absorption | [R280](../experiments/R280/PLAN.md) |
 | FR58 heaviest cold star from the gravity equation | [R281](../experiments/R281/PLAN.md) |
+| machine-checked independence in a small group | [R282](../experiments/R282/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 
