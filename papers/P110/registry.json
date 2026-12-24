@@ -1,0 +1,72 @@
+{
+  "paper": "P110",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Imported symmetry premises for frame changes with a common event: homogeneity H, continuity in the point and in v, exactly one change B(v) per velocity in an open interval with B(0)=1 (unit convention), group closure as relativity, reflection; O(3) in the group for 3+1.",
+    "A02": "Causal route: at every event a quadratic cone with one speed c* in all frames (STO O1 supplies a causal structure; the form is imported), future cone preserved, linear changes.",
+    "A03": "Matter-fixed units and clocks in each frame, with the clock hypothesis at turnaround: for the Bogoslovsky closed trip, for any physical reading of the preferred-frame law and for the three-velocity test.",
+    "A04": "Reflection-symmetric synchronization in every frame and collinear motion."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Symmetry boost family",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "x'=(x−vt)/√(1−Kv²), t'=(t−Kvx)/√(1−Kv²), w=(u+v)/(1+Kuv)",
+      "domain": "K≥0 constant; V=(−K^−1/2,K^−1/2) for K>0, R for K=0; 3+1 by rotation covariance; reciprocity derived",
+      "check": "R221"
+    },
+    {
+      "id": "F02",
+      "model": "Galilean control and sign of K",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F01"
+      ],
+      "expression": "K=0: x'=x−vt, t'=t",
+      "domain": "satisfies all F01 premises, so K>0 is an independent input; K<0 excluded by global closure with one change per velocity",
+      "check": "R221"
+    },
+    {
+      "id": "F03",
+      "model": "Cone-preserving linear maps",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02"
+      ],
+      "expression": "L=σΛ, σ>0, ΛᵀηΛ=η",
+      "domain": "d≥2; σ=1 needs units with relativity and isotropy, or one velocity-independent metric with matter-calibrated frames; STO O1 as worded does not give σ=1",
+      "check": "R221"
+    },
+    {
+      "id": "F04",
+      "model": "Removal controls",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F01",
+        "A03"
+      ],
+      "expression": "τ+−τ−=b(1−b²)(L/c)(β1²−β2²)/3+O(β⁴)",
+      "domain": "Bogoslovsky closed trip; preferred-frame coordinate family for relativity; homogeneity needed up to coordinates",
+      "check": "R221"
+    },
+    {
+      "id": "F05",
+      "model": "Operational constant",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A04",
+        "A03",
+        "P018/F01"
+      ],
+      "expression": "K=(u+v−w)/(uvw)",
+      "domain": "collinear frames, uvw≠0; light speed identification unresolved",
+      "check": "R221"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "paper": "P111",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "P1-P3: canonical clock with H(P,J) generating the motion, single-valued X; single-valued boost generator G with {G,H}=P, {G,P}=K(H-B0), K nonzero, B0 constant; H-B0>0 and (H-B0)^2>P^2/K.",
+    "A02": "S1-S4: linear boosts with constant K; one shared local symmetry of all constituents; a rest-periodic solution; preparation in the boosted solution.",
+    "A03": "Hypothetical controls: a state-dependent frame-bound energy share b, or two sectors with different boost constants referred to one rest frame.",
+    "A04": "External coupling to the centre only, independent of the internal angle and action; internal energy independent of the external field (R1)."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Rate law of a boost-covariant canonical clock",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "H=B0+sqrt(A(J)^2+P^2/K); dtheta/dt=A'(J) sqrt(1-K v^2); universal factor g(v) iff L=-A0(J)g(v)-h(v)",
+      "domain": "timelike branch H-B0>0; converse needs convex H with minimum at P=0, common velocity range, connected J interval, dH/dJ(0,J) nonzero",
+      "check": "R222"
+    },
+    {
+      "id": "F02",
+      "model": "Boosted periodic solutions",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02"
+      ],
+      "expression": "Phi(z+(T,0))=Phi(z) implies Phi_v(z+(gamma T,gamma v T))=Phi_v(z)",
+      "domain": "one shared local symmetry; a given clock must be prepared as Phi_v; K>0 slows, K=0 unchanged, K<0 shortens",
+      "check": "R222"
+    },
+    {
+      "id": "F03",
+      "model": "Unshared boost constants and additive shares",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F01",
+        "A03",
+        "P022/F04",
+        "P044/F01"
+      ],
+      "expression": "dtheta/dt=A'[b+(1-b)sqrt(1-K v^2)]; two-clock ratio change [(b1-b2)K-(K1-K2)]v^2/2",
+      "domain": "hypothetical models; first order in small b_i and K_i-K; a common share or constant cancels",
+      "check": "R222"
+    },
+    {
+      "id": "F04",
+      "model": "Acceleration and coupling",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A04"
+      ],
+      "expression": "R1: dtheta/dt=A'(J) sqrt(1-K Xdot^2); supported light clock: z/ln(1+z) per unit path time, z=K a l",
+      "domain": "sufficient condition only; violating clocks break R1 or rely on support forces",
+      "check": "R222"
+    },
+    {
+      "id": "F05",
+      "model": "Premise matrix within the listed premises",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "expression": "covariance, single-valued G, timelike branch, shared K needed; closure, J invariance, energy zero redundant; H=H(P,J) form unresolved",
+      "domain": "minimality only within listed premises; independence from the inertia of energy only for classical periodic solutions",
+      "check": "R222"
+    }
+  ]
+}

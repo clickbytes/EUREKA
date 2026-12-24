@@ -1,0 +1,314 @@
+{
+ "summary": "Eleven laws are taken apart into premises. Each premise is then removed to see whether the law survives. The results reconstruct known physics and are conditional on the listed premises.",
+ "premises": {
+  "REL": {
+   "text": "All inertial frames are equivalent and their changes form one group",
+   "origin": "imported"
+  },
+  "ISO": {
+   "text": "No preferred direction (reflection symmetry)",
+   "origin": "imported"
+  },
+  "HOM": {
+   "text": "Space and time are homogeneous, up to a choice of coordinates",
+   "origin": "imported"
+  },
+  "UNQ": {
+   "text": "Exactly one change of frame per velocity, with fixed units",
+   "origin": "imported"
+  },
+  "GLO": {
+   "text": "Velocity changes can be composed without limit",
+   "origin": "imported"
+  },
+  "FIN": {
+   "text": "A finite invariant speed exists (K > 0)",
+   "origin": "new"
+  },
+  "BOO": {
+   "text": "Boosts with one constant K in all directions",
+   "origin": "imported",
+   "from": "FR02"
+  },
+  "ONE": {
+   "text": "All processes share the same K and the same local symmetry",
+   "origin": "imported"
+  },
+  "ACT": {
+   "text": "The laws follow from an action, with energy and momentum as its conserved charges",
+   "origin": "imported"
+  },
+  "FST": {
+   "text": "The free action has first derivatives only",
+   "origin": "new"
+  },
+  "CLS": {
+   "text": "The system is complete, with every participant listed",
+   "origin": "new"
+  },
+  "CON": {
+   "text": "Energy and momentum are conserved in every frame",
+   "origin": "new"
+  },
+  "STR": {
+   "text": "The free action is strictly invariant, which removes a conserved offset B",
+   "origin": "new"
+  },
+  "PER": {
+   "text": "The clock has a periodic solution at rest",
+   "origin": "new"
+  },
+  "PRE": {
+   "text": "The moving clock is prepared in the boosted solution",
+   "origin": "new"
+  },
+  "CEN": {
+   "text": "An accelerating force acts on the centre only",
+   "origin": "new"
+  },
+  "PHA": {
+   "text": "The phase of a wave is a scalar",
+   "origin": "new"
+  },
+  "LIN": {
+   "text": "The wave equation is linear",
+   "origin": "imported"
+  },
+  "QNT": {
+   "text": "Action is transferred in fixed steps",
+   "origin": "new"
+  },
+  "CNT": {
+   "text": "The number of steps in an event equals the exponent in the coupling",
+   "origin": "new"
+  },
+  "SPC": {
+   "text": "The step depends on the species only",
+   "origin": "new"
+  },
+  "LNK": {
+   "text": "Species are linked by enough non-collinear events",
+   "origin": "new"
+  },
+  "MET": {
+   "text": "All matter follows one metric",
+   "origin": "new"
+  },
+  "RAT": {
+   "text": "Ratios of rest energies are constant",
+   "origin": "new"
+  },
+  "NOF": {
+   "text": "No other force acts, including one-form couplings",
+   "origin": "new"
+  },
+  "LOR": {
+   "text": "The speed of light is constant",
+   "origin": "imported"
+  },
+  "CLK": {
+   "text": "Moving clocks obey a clock postulate",
+   "origin": "imported"
+  },
+  "ORI": {
+   "text": "All masses have a common origin",
+   "origin": "new"
+  }
+ },
+ "laws": {
+  "FR01": {
+   "title": "Mass and energy",
+   "answer": "E₀ = m/K − B. Conservation forces the released energy to be −Δ(Σm)/K. The absolute zero B is not fixed.",
+   "status": "reviewed",
+   "page": "reconstruction/FR01.md",
+   "run": "experiments/R220/RUN-001.md",
+   "review": "experiments/R220/review.md",
+   "verdicts": {
+    "BOO": [
+     "NEEDED",
+     "experiments/R220/F05.md"
+    ],
+    "FIN": [
+     "NEEDED",
+     "experiments/R220/F03.md"
+    ],
+    "FST": [
+     "NEEDED",
+     "experiments/R220/F05.md"
+    ],
+    "CLS": [
+     "NEEDED",
+     "experiments/R220/F05.md"
+    ],
+    "CON": [
+     "NEEDED",
+     "experiments/R220/F05.md"
+    ],
+    "STR": [
+     "NEEDED",
+     "experiments/R220/F02.md"
+    ]
+   }
+  },
+  "FR02": {
+   "title": "Lorentz transformations",
+   "answer": "Symmetry gives one constant K ≥ 0. That K is not zero is a separate input.",
+   "status": "reviewed",
+   "page": "reconstruction/FR02.md",
+   "run": "experiments/R221/RUN-001.md",
+   "review": "experiments/R221/review.md",
+   "verdicts": {
+    "REL": [
+     "NEEDED",
+     "experiments/R221/F04.md"
+    ],
+    "ISO": [
+     "NEEDED",
+     "experiments/R221/F04.md"
+    ],
+    "HOM": [
+     "NEEDED",
+     "experiments/R221/F04.md"
+    ],
+    "UNQ": [
+     "NEEDED",
+     "experiments/R221/F02.md"
+    ],
+    "GLO": [
+     "NEEDED",
+     "experiments/R221/F02.md"
+    ],
+    "FIN": [
+     "NEEDED",
+     "experiments/R221/F02.md"
+    ],
+    "LOR": [
+     "REDUNDANT",
+     "experiments/R221/F01.md"
+    ]
+   }
+  },
+  "FR03": {
+   "title": "Moving clocks",
+   "answer": "The factor √(1−Kv²) follows for a periodic system whose laws share the boosts. Acceleration needs more.",
+   "status": "reviewed",
+   "page": "reconstruction/FR03.md",
+   "run": "experiments/R222/RUN-001.md",
+   "review": "experiments/R222/review.md",
+   "verdicts": {
+    "BOO": [
+     "NEEDED",
+     "experiments/R222/F02.md"
+    ],
+    "FIN": [
+     "NEEDED",
+     "experiments/R222/F01.md"
+    ],
+    "ONE": [
+     "NEEDED",
+     "experiments/R222/F03.md"
+    ],
+    "PER": [
+     "NEEDED",
+     "experiments/R222/F02.md"
+    ],
+    "PRE": [
+     "NEEDED",
+     "experiments/R222/F02.md"
+    ],
+    "CEN": [
+     "NEEDED",
+     "experiments/R222/F04.md"
+    ],
+    "LOR": [
+     "REDUNDANT",
+     "experiments/R222/F02.md"
+    ],
+    "CLK": [
+     "REDUNDANT",
+     "experiments/R222/F02.md"
+    ]
+   }
+  },
+  "FR04": {
+   "title": "Energy, momentum and phase",
+   "answer": "E = Jω and P = Jk already hold for classical linear waves. The quantum input is that J moves in fixed steps.",
+   "status": "reviewed",
+   "page": "reconstruction/FR04.md",
+   "run": "experiments/R223/RUN-001.md",
+   "review": "experiments/R223/review.md",
+   "verdicts": {
+    "PHA": [
+     "NEEDED",
+     "experiments/R223/F01.md"
+    ],
+    "ACT": [
+     "NEEDED",
+     "experiments/R223/F04.md"
+    ],
+    "LIN": [
+     "NEEDED",
+     "experiments/R223/F04.md"
+    ],
+    "QNT": [
+     "NEEDED",
+     "experiments/R223/F04.md"
+    ],
+    "CON": [
+     "NEEDED",
+     "experiments/R223/F03.md"
+    ],
+    "CNT": [
+     "NEEDED",
+     "experiments/R223/F03.md"
+    ],
+    "SPC": [
+     "NEEDED",
+     "experiments/R223/F03.md"
+    ],
+    "LNK": [
+     "NEEDED",
+     "experiments/R223/F03.md"
+    ],
+    "REL": [
+     "REDUNDANT",
+     "experiments/R223/F04.md"
+    ]
+   }
+  },
+  "FR07": {
+   "title": "Inertial and gravitational mass",
+   "answer": "Equal fall needs one metric and constant rest-energy ratios. A common origin of mass is neither necessary nor sufficient.",
+   "status": "reviewed",
+   "page": "reconstruction/FR07.md",
+   "run": "experiments/R224/RUN-001.md",
+   "review": "experiments/R224/review.md",
+   "verdicts": {
+    "BOO": [
+     "NEEDED",
+     "experiments/R224/F05.md"
+    ],
+    "MET": [
+     "NEEDED",
+     "experiments/R224/F02.md"
+    ],
+    "RAT": [
+     "NEEDED",
+     "experiments/R224/F02.md"
+    ],
+    "NOF": [
+     "NEEDED",
+     "experiments/R224/F05.md"
+    ],
+    "CON": [
+     "NEEDED",
+     "experiments/R224/F04.md"
+    ],
+    "ORI": [
+     "REDUNDANT",
+     "experiments/R224/F02.md"
+    ]
+   }
+  }
+ }
+}

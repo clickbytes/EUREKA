@@ -1,0 +1,60 @@
+{
+  "paper": "P109",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One free point body with a C2 first-order L(v), no x or t dependence, A nonzero (positive inertia needs A>0).",
+    "A02": "Imported: boosts in all directions with one constant K and unchanged transverse coordinates; time-matters ARC-026 supplies only the 1+1 dimensional family.",
+    "A03": "Quasi-invariance: the same L in both frames up to a total derivative.",
+    "A04": "Complete reactions of point bodies with species constants B_i; sums of E and p conserved in every inertial frame.",
+    "A05": "Totals H=E+B and P of a complete isolated system transform together, H>0, K H²>P².",
+    "A06": "Only for light: radiation totals transform in the same way with their offset counted in the B balance."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Boost quasi-invariant first-order point action",
+      "status": "DERIVED",
+      "parents": ["A01", "A02", "A03"],
+      "expression": "L=−A sqrt(1−K v²)+B+C·v",
+      "domain": "K>0, C2, K v²<1, any spatial dimension; known classification, rederived",
+      "check": "R220"
+    },
+    {
+      "id": "F02",
+      "model": "One scale and the energy zero",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "A04", "P095/F02"],
+      "expression": "m=K A; E0_i=m_i/K−B_i; sum_out B=sum_in B; Q=−Delta sum m/K",
+      "domain": "complete reactions of point bodies; E0=m/K only if B=0; radiation needs A06",
+      "check": "R220"
+    },
+    {
+      "id": "F03",
+      "model": "Galilean arm",
+      "status": "DERIVED",
+      "parents": ["A01", "A04"],
+      "expression": "Delta sum m=0; Q=−Delta sum U",
+      "domain": "K=0 with rotations; a reaction with Q≠0 has no K→0 limit with all masses independent of K",
+      "check": "R220"
+    },
+    {
+      "id": "F04",
+      "model": "Composite inertia and open stress",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "P086/F01", "P086/F05"],
+      "expression": "M=K H0",
+      "domain": "complete isolated system with a rest frame; open parts have coefficient K(E0+n·Sigma·n)",
+      "check": "R220"
+    },
+    {
+      "id": "F05",
+      "model": "Premise controls",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["F01", "F02", "F04", "P001/F04"],
+      "expression": "second-order circles: P=0, H0=2 A sqrt(1−u²)/(2+u²), M=K H0",
+      "domain": "K=1, 0<u<1, stability not examined; counterexample to one rest energy A per body without first order",
+      "check": "R220"
+    }
+  ]
+}

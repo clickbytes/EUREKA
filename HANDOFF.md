@@ -1,6 +1,6 @@
 # Current checkpoint · 2026-12-24
 
-[Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Session 24](FINDINGS/session-24.md)
+[Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Results](reconstruction/README.md) · [Session 25](FINDINGS/session-25.md) · [Session 24](FINDINGS/session-24.md)
 
 [Next 30 minutes · R216](docs/STO-R216-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
 
@@ -1256,3 +1256,18 @@ sh tools/render.sh P107 P108
 ~~~
 
 Next action: the owner adopted the [reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md). Execute R220 to R230 under the protocols frozen in 176964b, then the joint premise matrix.
+
+## 2026-12-24 · Session 25 · R220–R224
+
+[Summary](FINDINGS/session-25.md). Plans 176964b. Cases FR01, FR02, FR03, FR04 and FR07, evidence E-175–179, papers P109–P113. The premise ledger is `reconstruction/premises.json`. `tools/premises.py --write` renders the matrix, and the analytical check now verifies it. One worker wrote each case and another reviewed it. R221 had two review rounds.
+
+Unresolved: continuity in FR02, unit counting in FR04, self-gravitating bodies in FR07, and a premise that sets B=0 in FR01.
+
+~~~sh
+.venv/bin/python tools/premises.py --write
+.venv/bin/python tools/atlas_coverage.py --write
+.venv/bin/python tools/check.py --analytical --write
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: finish R225 to R230, then R231 on the joint number of premises.
