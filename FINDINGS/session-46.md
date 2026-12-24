@@ -16,6 +16,7 @@ The work graph asked whether STO can supply a law for v/Λ, the Higgs value comp
 | With v and Λ linked, free fall and the expansion rate cap today's drift of v/Λ at 3 × 10⁻¹⁶ per year for one light, unscreened field. | known relation, applied | E-275 · [R320](../experiments/R320/NOTES.md) |
 | The global closure of STO forces the average curvature of space, taken over all of space and time, to be positive. This holds for uneven and sheared universes too, if total volume does not shrink at the start or grow at the end. A lasting measurement of open space would speak against it only with an extra premise that links the average to today. | proof under stated premises; the homogeneous case is close to Kaloper and Padilla | E-276, E-279 · [R321](../experiments/R321/NOTES.md), [R324](../experiments/R324/NOTES.md) |
 | Under the same closure, a small closed curvature means a long future. With 0.001 today, a homogeneous universe has at least about 2900 billion years left. The data do not show that space is closed. | conditional, not testable by a finite record | E-280 · [R325](../experiments/R325/NOTES.md) |
+| The simplest fading field, with a linear potential, does not fit the closure if closed curvature is at most 0.001. The argument uses two unproved assumptions about the expansion. | conditional inequality | E-281 · [R326](../experiments/R326/NOTES.md) |
 | Five more cards have a reviewed measurement, so 28 of 45 do. All five support laws that STO takes over, not STO. Two proposed rows were rejected. | imported laws only | E-278 · [R323](../experiments/R323/NOTES.md) |
 | Why a closed system settles, and when it is thermal: case [FR71](../reconstruction/FR71.md). Why field equations are local: case [FR72](../reconstruction/FR72.md). No premise leaves the ledger in either case. | conditional | E-251, E-252 |
 
@@ -28,12 +29,13 @@ The work graph asked whether STO can supply a law for v/Λ, the Higgs value comp
 - In R297 one premise looked like a gain for case FR22. The review showed that it only renames locality.
 - R317 first drew a yearly rate on an axis for shifts, and two onset values were computed with inconsistent formulas.
 - R318 first claimed that any continuous probe fixes the thermal weight of a system with discrete levels. That is false.
+- The first proof in R326 used a wrong constant in one step. The corrected one still holds, with a small margin.
 - In R320 the estimate from two source bodies used a wrong share for hydrogen.
 
 Reviews were done by separate workers inside this project. They are not peer review.
 
 ~~~sh
-for n in $(seq 315 325) 297; do .venv/bin/python -B experiments/R$n/check.py; done
+for n in $(seq 315 326) 297; do .venv/bin/python -B experiments/R$n/check.py; done
 .venv/bin/python -B experiments/R296/check_f45.py
 .venv/bin/python -B tools/premises.py
 .venv/bin/python tools/check.py --analytical --pins

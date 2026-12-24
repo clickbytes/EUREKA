@@ -309,3 +309,4 @@ The following statements are narrower than their evidence entries. These specifi
 | E-278 | CONDITIONAL | [R323](../experiments/R323/RUN-001.md) · [plan](../experiments/R323/PLAN.md) · [check](../experiments/R323/check.py) | [Independent review](../experiments/R323/review.md) |
 | E-279 | CONDITIONAL | [R324](../experiments/R324/RUN-001.md) · [plan](../experiments/R324/PLAN.md) · [check](../experiments/R324/check.py) | [Independent review](../experiments/R324/review.md) |
 | E-280 | CONDITIONAL | [R325](../experiments/R325/RUN-001.md) · [plan](../experiments/R325/PLAN.md) · [check](../experiments/R325/check.py) | [Independent review](../experiments/R325/review.md) |
+| E-281 | CONDITIONAL | [R326](../experiments/R326/RUN-001.md) · [plan](../experiments/R326/PLAN.md) · [check](../experiments/R326/check.py) | [Independent review](../experiments/R326/review.md) |

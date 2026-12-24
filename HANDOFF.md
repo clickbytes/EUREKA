@@ -1542,17 +1542,17 @@ Next action: the author picks one field for pass 4. Recommended: heat, with the 
 
 **Next work, 24 December 2026.** The order is now in the [work graph](docs/WORK-GRAPH.md). It puts the second helium review, the recomputed numbers of STO and the rest of R296 first, in parallel. This replaces the single next action above.
 
-## 2026-12-24 · Session 46 · R315 to R325, R296 and R297 completed
+## 2026-12-24 · Session 46 · R315 to R326, R296 and R297 completed
 
-[Summary](FINDINGS/session-46.md). [Work graph](docs/WORK-GRAPH.md). Evidence E-251, E-252 and E-270 to E-280. Plans: 578694d, ef82ffb, eb30940, 2778e4d, 9dfd12c, 0cdddae.
+[Summary](FINDINGS/session-46.md). [Work graph](docs/WORK-GRAPH.md). Evidence E-251, E-252 and E-270 to E-281. Plans: 578694d, ef82ffb, eb30940, 2778e4d, 9dfd12c, 0cdddae, de652e7.
 
 ~~~sh
-for n in $(seq 315 325) 297; do .venv/bin/python -B experiments/R$n/check.py; done
+for n in $(seq 315 326) 297; do .venv/bin/python -B experiments/R$n/check.py; done
 .venv/bin/python -B experiments/R296/check_f45.py
 .venv/bin/python -B tools/premises.py
 .venv/bin/python tools/check.py --analytical --pins
 ~~~
 
-Unresolved: the deuteron response, which decides the helium limit; how a 4-volume average of curvature relates to the curvature measured today; whether the linear potential of Kaloper and Padilla, which ends soon, can meet the long future of R325; papers for FR71 and FR72.
+Unresolved: the deuteron response, which decides the helium limit; how a 4-volume average of curvature relates to the curvature measured today; the two assumptions of R326 on the expansion, and whether any potential fits the closure at small curvature; papers for FR71 and FR72.
 
 Next action: the author of STO answers the four questions in the work graph. Without an answer, do the papers for FR71 and FR72.
