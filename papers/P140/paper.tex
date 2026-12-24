@@ -1,0 +1,192 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P140 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Is the third law independent of the others?}
+\textit{Which premises give the heat statement and unattainability}
+
+\heading{Abstract}
+Entropy differences between states are said to vanish as $T\to0$ (heat statement, HS), and absolute zero is said to be unreachable in finitely many steps (UN). We ask which premises give each, without assuming the third law. The canonical (Boltzmann) state does not give HS: an ideal gas and small level systems violate it. For a fixed system HS holds exactly when the number of lowest states is the same for all compared settings; for a large system, when the exponential growth rate per particle of the number of low levels is the same. This is the law restated in terms of levels. HS and UN are independent without further premises. A finite bath with an uncorrelated thermal start has its own floor. The results are conditional, the ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Nernst's heat theorem, Planck's form and unattainability are textbook physics (from memory; no historical source was opened). Aizenman and Lieb tied the third law of lattice models to ground states under all boundary conditions [1] (search result only). Masanes and Oppenheim derived unattainability with bounds on bath size and time, using positive bath heat capacity [2] (summarized abstract). The finite-bath eigenvalue bound is in Reeb and Wolf [3] (form recalled from memory). The search for prior work was short. An answer is distinguished by a model: a premise is called needed when a model breaks it and keeps the other listed premises.
+
+\heading{Definitions}
+$T$ in K, $k$ Boltzmann's constant, $\beta=1/kT$ in J$^{-1}$, $S$ in J/K, $X$ a parameter (volume, gap, field). $E_0=0$ is the lowest energy, $g_0$ its degeneracy, $\Delta$ the next level. $N$ is the number of particles or sites. $W_N(\delta)$ is the number of levels with $E\le N\delta$, with multiplicity.\\
+\textbf{HS:} $S(T,X_1)-S(T,X_2)\to0$ as $T\to0$. Since $S(0,X)\in[-\infty,\infty)$ exists for $C_X\ge0$, HS implies that all $S(0,X)$ are equal. Equality at $-\infty$ does not imply HS.\\
+\textbf{HS0} (Planck): $S\to0$, or $S/N\to0$. \textbf{UN:} no finite chain of isothermal and adiabatic steps leads from $T>0$ to $T=0$.
+
+\heading{Assumptions}
+\textbf{A01} (imported): canonical state $\rho=e^{-\beta H}/Z$ at the bath temperature (P127/F01).\\
+\textbf{A02} (imported): Gibbs--von Neumann entropy $S=-k\,{\rm Tr}\,\rho\ln\rho$.\\
+\textbf{A03} (imported): discrete spectrum, $Z(\beta_0)<\infty$; for large systems $\varphi(\beta)=\lim_N\ln Z_N/N$ exists for $\beta\ge\beta_0$.\\
+\textbf{A04} (imported): states $(T,X)$, $C_X\ge0$, second law $S_{\rm f}\ge S_{\rm i}$ for adiabatic steps.\\
+\textbf{A05} (imported, P131/F02): unitary motion, bath starting canonical at finite $\beta$, product start.\\
+\textbf{New premises tested:} equal $g_0(X)$; equal $\sigma_0(X)$; which adiabatic steps exist; rank of the system's start.
+
+\newpage\banner{F01 / INDEPENDENCE}
+\titleline{Consistent systems that violate the heat statement}
+The bath premises of P127/F01 place no condition on the spectrum of the part. With A01 and A02, $C=k\beta^2{\rm Var}\,E\ge0$ and $S=-\partial_TF$.
+
+\heading{Classical ideal gas}
+\[
+ S(T,V_2)-S(T,V_1)=Nk\ln(V_2/V_1)\quad\text{at every }T,\qquad S\to-\infty .
+\]
+
+\heading{One or two lowest states}
+A unit with $g_0$ lowest states and one level at $\Delta$, $x=\beta\Delta$:
+\[
+ \frac Sk=\ln(g_0+e^{-x})+\frac{xe^{-x}}{g_0+e^{-x}}\to\ln g_0,\qquad\frac Ck=\frac{g_0x^2e^{-x}}{(g_0+e^{-x})^2}>0 .
+\]
+Between $g_0=1$ and $g_0=2$ the difference tends to $k\ln2$. With $g_0=1$ the unit satisfies HS0. So A01--A02 imply neither HS nor its negation.
+
+\heading{Familiar magnetic examples}
+Two-state spins give $S/Nk\to\ln2$ at zero field and $0$ otherwise. At zero field $C=0$ and the energy does not fix $T$. Classical dipoles give $S(T,B)-S(T,0)\simeq Nk(1-\ln2\mu B\beta)\to-\infty$.
+
+\heading{Scope}
+This is logical independence inside the premise list. It does not say that a real gas violates the law: at low temperature a real gas is quantum, and the classical model stops applying.
+
+\newpage\banner{F02 / SPECTRUM}
+\titleline{What the entropy does as $T\to0$}
+\heading{One fixed system}
+Since $p_s\le1/Z$, $S\ge k\ln Z\ge k\ln g_0$. With $r=\sum'g_ne^{-\beta E_n}/g_0$, $S/k-\ln g_0=\ln(1+r)+\beta\langle E\rangle$. In finite dimension $D$ and for $\beta\Delta\ge1$,
+\[
+ 0\le S/k-\ln g_0\le\frac{D-g_0}{g_0}(1+\beta\Delta)e^{-\beta\Delta}.
+\]
+In infinite dimension and for $(\beta-\beta_0)\Delta\ge1$ the excess is at most $(Z(\beta_0)/g_0)(1+\beta\Delta)e^{-(\beta-\beta_0)\Delta}$. Hence $S\to k\ln g_0$, and HS holds exactly when $g_0(X)$ is constant. Discreteness is needed: classical oscillators have one ground point and $S=k[\ln(kT/\hbar\omega)+1]$, so two frequencies differ by $k\ln(\omega_2/\omega_1)$ at every $T$.
+
+\heading{Size first}
+Let $\sigma_0=\lim_{\delta\to0}\limsup_N\ln W_N(\delta)/N$ and $s_N=S_N/Nk$.\\
+(a) $Z\ge W(\delta)e^{-\beta N\delta}$, so $\varphi(\beta)\ge\sigma_0$.\\
+(b) $Z_N(\beta)\le W_N(\delta)+e^{-(\beta-\beta_0)N\delta}Z_N(\beta_0)$, so $\varphi(\beta)\le\max(\liminf\ln W_N/N,\ \varphi(\beta_0)-(\beta-\beta_0)\delta)$. With (a), $\varphi(\infty)=\sigma_0$.\\
+(c) $s_N=\ln Z_N/N+\beta u_N$, $u_N=\langle E\rangle/N$. Convexity gives, for $0<\lambda<1$, $(1-\lambda)\beta u_N\le[\ln Z_N(\lambda\beta)-\ln Z_N(\beta)]/N$, which tends to zero after $N\to\infty$ and then $\beta\to\infty$. Hence
+\[
+ \boxed{\lim_{\beta\to\infty}\liminf_Ns_N=\lim_{\beta\to\infty}\limsup_Ns_N=\sigma_0.}
+\]
+\textbf{Assumed:} the limit of $\ln Z_N/N$. \textbf{Proved:} the two limits above. A limit of $s_N$ at fixed $\beta$ is neither assumed nor proved. No bound on the local dimension is used.
+
+\textbf{The limit of $\ln Z_N/N$ is needed.} Two states per site; $H_N=0$ for even $N$; for odd $N$ one ground state and all others at $N\Delta$. Then $\sigma_0=\ln2$, but for odd $N$ and $\beta\Delta>\ln2$, $s_N\to0$. The system with $H=0$ for all $N$ has the same $\sigma_0$, so HS fails between them although $\sigma_0$ agrees.
+
+\newpage\banner{F02 / ORDER OF LIMITS}
+\titleline{One ground state is not enough}
+Temperature first gives $\lim_N\ln g_0(N)/N\le\sigma_0$. The inequality can be strict.
+
+\heading{Square ice with a pinned boundary}
+Take $L\times L$ vertices, $N=L^2$, a two-state arrow on each edge, $q_v=$ (arrows into $v)-2$ and $H=\varepsilon\sum q_v^2$. Fix all boundary arrows to point east or north.
+
+\textit{One ground state.} At the south-west vertex two arrows point in, so $q=0$ forces the other two out. By induction every arrow points east or north. So $s_N\to0$ as $T\to0$ at each $N$.
+
+\textit{Many low states.} In the interior take $h_{ij}=(-1)^{i+j}$ (horizontal) and $v_{ij}=-(-1)^{i+j}$ (vertical). Then $q=0$ except near the boundary, where the cost is at most $16\varepsilon L$. Reversing any set of the directed plaquette cycles with $i+j$ even and interior corners changes no $q$. These cycles share no edge, and there are at least $\lfloor(L-3)^2/2\rfloor$ of them. So
+\[
+ W_N(\delta)\ge2^{\lfloor(L-3)^2/2\rfloor}\ \text{once}\ 16\varepsilon L\le\delta L^2,\qquad\lim_{\beta\to\infty}\liminf_Ns_N\ge\tfrac12\ln2 .
+\]
+The last step uses only (a), so no limit of $\ln Z_N/N$ is needed. Lieb's value for square ice is $\tfrac32\ln\tfrac43$ [4] (search result only). Equality for the pinned model would follow from independence of the free energy from the boundary; that is not proved or used here.
+
+\heading{Equivalence and its status}
+Define HS per particle as $\lim_{\beta\to\infty}\limsup_N|s_N(\beta,X_1)-s_N(\beta,X_2)|=0$. Under A01--A03,
+\[
+ \text{HS}\iff\sigma_0(X)\ \text{constant},\qquad\text{HS0}\iff\sigma_0=0 .
+\]
+The level premise is the law restated in terms of levels. It says where the law lives and does not derive it. It is needed: $N$ units with one or two lowest states have $\sigma_0=0$ and $\ln2$. STO [5] was searched by keyword and no premise on low levels was found.
+
+\newpage\banner{F03 / UNATTAINABILITY}
+\titleline{Neither statement implies the other}
+A step reaching $T=0$ must be adiabatic. REV: only $S_{\rm f}=S_{\rm i}$ steps are used. ALL: every step with $S_{\rm f}\ge S_{\rm i}$ exists.
+
+\heading{HS to UN}
+With $C_X>0$ and equal $S(0,X)$, a step $(T_1,X_1)\to(0,X_2)$ would need
+\[
+ S(0,X_2)\ge S(T_1,X_1)>S(0,X_1)=S(0,X_2).
+\]
+So UN holds. $C_X>0$ is needed: $S=kXT^3/T_*^3$, $X\in[0,1]$ volume-like, satisfies HS, and $(T_1,0)\to(0,1)$ is reversible. At $X=0$ the state does not fix $T$; a countermodel to $C>0$ must have such states.
+
+\heading{UN to HS}
+Let all $S(0,X)$ be finite. Under ALL, $S(0,X_2)>S(0,X_1)$ gives some $T_1>0$ with $S(T_1,X_1)<S(0,X_2)$, so UN fails. With REV steps between all settings the same follows if the entropy ranges overlap: some $S(T_1,X_1)\ge S(0,X_2)$, and the intermediate value theorem applies. Overlap is not needed if $X$ is connected, $S(0,\cdot)$ continuous and $C>0$, with reversible steps between all settings: then some pair is joined by a step to $T=0$. Overlap itself does not follow: $S=k[2X+T/(T+T_*)]$, $X\in[0,1]$, fails it for $X=0,1$.
+
+\heading{Countermodels}
+\begin{center}\small
+\begin{tabular}{p{0.24\linewidth}p{0.68\linewidth}}
+dropped & model with UN and without HS\\ \hline
+finite $S(0,X)$ & ideal gas: no state at $T>0$ has entropy $-\infty$\\
+a step joining $X$ & $S_a=kT/T_*$, $S_b=k(1+T/T_*)$, separate substances\\
+overlap, REV & $S_a=kT/(T+T_*)$, $S_b=k(2+T/(T+T_*))$
+\end{tabular}
+\end{center}
+In the last model ALL would permit $(T,a)\to(0,b)$.
+
+\heading{Closed quantum systems}
+Under A05 a full-rank state cannot be turned into a ground-space state, so ALL is not available. For the units with one or two lowest states, UN then holds while HS fails.
+
+\newpage\banner{F04 / RESOURCES}
+\titleline{The floor set by a finite bath}
+Dimensions $d_S,d_B$; bath energy span $\Delta_B$; final state $\rho'={\rm Tr}_B[U(\rho_S\otimes\gamma_B)U^\dagger]$; $g_0<d_S$ refers to the final $H_S$; $w$ is the weight of $\rho'$ outside the ground space. Let $r={\rm rank}\,\rho_S$ and $\lambda^+$ its smallest nonzero eigenvalue. Every nonzero eigenvalue of $\rho_S\otimes\gamma_B$ is at least $\lambda^+e^{-\beta\Delta_B}/d_B$, and Ky Fan's principle gives, for $r>g_0$,
+\[
+ \boxed{w\ge(r-g_0)\,\lambda^+e^{-\beta\Delta_B}>0.}
+\]
+If $r\le g_0$ a unitary gives $w=0$. The bound is not tight: a maximally mixed qubit with a two-level bath has minimum $x/(1+x)$, $x=e^{-\beta\Delta_B}$, against $x/2$. For full rank, $\lambda_{\min}(\rho')\ge\lambda_{\min}(\rho_S)e^{-\beta\Delta_B}$. A final canonical state of spectral width $W$ then has
+\[
+ kT'\ge\frac W{\beta\Delta_B+\ln[1/(g_0\lambda_{\min}(\rho_S))]} .
+\]
+Finitely many finite baths add their $\beta_j\Delta_j$.
+
+\heading{Any bath dimension}
+If $\rho_S$ and $\gamma_B$ are both full rank, $U(\rho_S\otimes\gamma_B)U^\dagger$ is injective, so $\rho'$ has full rank for any bath. With an infinite bath and $g_0<r<d_S$, a unitary can reach $w=0$. With an unbounded energy span the floor vanishes: a swap with a bath qubit of gap $E$ leaves $1/(1+e^{\beta E})$.
+
+\heading{Countermodels}
+\begin{center}\small
+\begin{tabular}{p{0.26\linewidth}p{0.66\linewidth}}
+dropped & model reaching the ground state\\ \hline
+unitary motion & reset channel\\
+finite $\beta$ & swap with a bath in its ground state\\
+product start & thermofield double of two qubits, both marginals canonical\\
+$r>g_0$ & pure start, rotated by a unitary
+\end{tabular}
+\end{center}
+HS, additive energies and a returning engine are not used.
+
+\newpage\banner{F05 / MATTER AND EXPERIMENT}
+\titleline{Residual entropy, glasses and one measurement}
+\heading{Frozen states}
+Two-level units with gap $\Delta_X$, $X=1,2$, whose populations are assumed to freeze at $T_{\rm f}$, keep $s_X=h(p_X)$, $p_X=1/(1+e^{\Delta_X/kT_{\rm f}})$, $h(p)=-p\ln p-(1-p)\ln(1-p)$, as the bath goes to $T=0$. With $\Delta_1\ne\Delta_2$ the difference remains, although both have one ground state. So A01 at the bath temperature is needed. This is not a violation by equilibrium states.
+
+\heading{Premise matrix}
+\begin{center}\small
+\begin{tabular}{p{0.5\linewidth}p{0.4\linewidth}}
+premise (heat statement) & verdict\\ \hline
+canonical state at bath temperature & needed\\
+Gibbs--von Neumann entropy & needed within this list\\
+discrete spectrum & needed\\
+$g_0(X)$ constant, fixed system & needed; equivalent\\
+$\sigma_0(X)$ constant, size first & needed; equivalent\\
+limit of $\ln Z_N/N$ & needed for the equivalence\\
+finite local dimension & redundant given that limit\\
+one ground state for $\sigma_0=0$ & not sufficient
+\end{tabular}
+\end{center}
+The Clausius relation, not in the list, would fix entropy differences between settings joined by reversible changes.
+
+\heading{Experiment: ice}
+Giauque and Stout compared the calorimetric entropy of water with the spectroscopic value and found $0.82\pm0.05$ cal K$^{-1}$mol$^{-1}$ missing [6] (quoted from the review [7]; original not opened). The integral starts near 10 K and is extrapolated below. Pauling's estimate is $R\ln\frac32=0.806$. The number excludes a zero calorimetric entropy for ice as cooled. It does not decide between equilibrium disorder and freezing. In KOH-doped ice a transition removes most of the residual entropy [8] (abstract). In spin ice, slow equilibration was reported to remove it [9] (summary), and a later study found no reduction [10] (read in part).
+
+\newpage\banner{CHECKS AND OPEN QUESTIONS}
+\titleline{Verification, corrections and limits}
+\heading{Verification}
+\texttt{.venv/bin/python experiments/R251/check.py} runs exact, symbolic and high-precision checks of the countermodels and of finite instances of the bounds, and the reviewer's checks. They do not check the limit proofs. No simulation and no new measurement was made. The review was internal, by a separate worker; it is not peer review.
+
+\heading{Corrections}
+The review found two errors: overlap of entropy ranges was claimed to follow from connectedness, continuity and $C>0$; and HS was stated as equality of $S(0,X)$ that allowed $-\infty$. It also found countermodels that dropped more than one premise, and a too strong rank premise. All are corrected (R251 run record).
+
+\heading{Counterexamples and alternative routes}
+The fixed-system and size-first routes share A01--A02 and are not independent confirmations. The bath route to a floor uses A05 and no statement on HS.
+
+\heading{Open questions}
+A premise on Hamiltonians, weaker than the conclusion, that makes $\sigma_0(X)$ constant. Whether ice and spin ice keep entropy in equilibrium. Finite-time forms of unattainability. Gravitating systems and negative temperatures.
+
+\heading{References}
+\small
+{\sloppy [1] Aizenman, Lieb, J. Stat. Phys. 24, 279 (1981). [2] arXiv:1412.3828. [3] arXiv:1306.4352. [4] Lieb, Residual entropy of square ice (1967). [5] STO \texttt{27f8d86}. [6] J. Am. Chem. Soc. 58, 1144 (1936). [7] Gingras, arXiv:0903.2772. [8] Tajima, Matsuo, Suga, Nature 299, 810 (1982). [9] Pomaranski et al., Nature Phys. 9, 353 (2013). [10] Giblin et al., arXiv:1804.08970.\par}
+
+Also used: P127/F01, P131/F02, R251.
+\finalpage
+\end{document}

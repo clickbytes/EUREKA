@@ -130,6 +130,10 @@ flowchart LR
 | FR31 third law | [R251](../experiments/R251/PLAN.md) |
 | FR33 flux quantum | [R252](../experiments/R252/PLAN.md) |
 | FR32 Hall conductance | [R253](../experiments/R253/PLAN.md) |
+| FR34 white dwarf mass | [R254](../experiments/R254/PLAN.md) |
+| FR36 critical exponents | [R255](../experiments/R255/PLAN.md) |
+| FR35 Hooke's law | [R256](../experiments/R256/PLAN.md) |
+| second synthesis | [R257](../experiments/R257/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 

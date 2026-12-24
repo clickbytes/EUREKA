@@ -1,0 +1,59 @@
+{
+  "paper": "P137",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Local balance of mass, momentum and energy; energy conserved in every frame without sources; Galilean transformation of densities and fluxes; P=Π−ρuu and g−J given by local laws in fields and spatial derivatives, the same in every frame and isotropic; every smooth state occurs.",
+    "A02": "Angular momentum x×g with flux x×Π, Π−g uᵀ being the force on a surface moving with the fluid; only ρ, u, ε are slow; instantaneous local fluxes, analytic in gradients, first order; Galilean invariance; rotations; reflections where stated.",
+    "A03": "Entropy density with T ds=dε−p dρ/ρ² and non-negative local production with current ρsu+q/T+first-order terms; alternative route: linear stability of rest and c_v>0.",
+    "A04": "Finite signal speed c=1; linear shear perturbation of a uniform state with w τ ∂t²v+w ∂t v=η ∂x²v at rest, η>0, w>0.",
+    "A05": "Relaxation-time (BGK) kinetic equation for a monatomic gas, first order."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Balance laws",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "P121/F02"],
+      "expression": "g=J; Dρ/Dt=−ρ∇·u; ρDu_i/Dt=−∂_jP_ij; ρDε/Dt=−P_ij∂_ju_i−∇·q",
+      "domain": "smooth fields, ρ>0, d≥2, Π−ρuu frame independent; momentum and mass conservation follow from energy conservation in every frame",
+      "check": "R248"
+    },
+    {
+      "id": "F02",
+      "model": "First-order constitutive law",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01"],
+      "expression": "P=p δ−2ησ−ζθ δ; q=−κ∇T−χ∇ρ",
+      "domain": "d≥2 with reflections; chiral plane has 4 symmetric-stress coefficients",
+      "check": "R248"
+    },
+    {
+      "id": "F03",
+      "model": "Signs",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F02", "P127/F01", "P119/F03"],
+      "expression": "second law: η,ζ,κ≥0, χ=0; stable rest and c_v>0: η≥0, 2(1−1/d)η+ζ≥0, κ≥0",
+      "domain": "d≥2, reflections, linear stability up to neutral boundaries; Gibbs relation and second law not derived",
+      "check": "R248"
+    },
+    {
+      "id": "F04",
+      "model": "Relativistic shear channel",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F02"],
+      "expression": "all modes with k≠0 decay in every frame iff τ≥η/w",
+      "domain": "linear shear channel only, |V|<1",
+      "check": "R248"
+    },
+    {
+      "id": "F05",
+      "model": "Kinetic coefficients",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F02"],
+      "expression": "η=pτ; κ=5k_B pτ/(2m); Pr=1",
+      "domain": "BGK model, small Knudsen number",
+      "check": "R248"
+    }
+  ]
+}

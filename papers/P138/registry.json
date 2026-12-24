@@ -1,0 +1,59 @@
+{
+  "paper": "P138",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Light's own terms are α∂H with H antisymmetric, so their divergence vanishes identically.",
+    "A02": "Real local first-order matter action with a phase symmetry; A enters only through ∂−igqA.",
+    "A03": "The internal symmetry of the whole Lagrangian has rank one; or compact G with U(1) the whole unbroken part.",
+    "A04": "Quantum wave with coupling ħ∇−iqA; pole field g off at most one line; no observable string; access to a sphere; no other phase; particle without magnetic charge or neutral pole.",
+    "A05": "SU(3)×SU(2)×U(1), one generation and no other charged fields; one Higgs doublet whose vacuum value leaves the photon and gives the stated fermion masses; anomaly cancellation including grav²Y; mass terms as stated; no ν^c or a Majorana mass."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Conservation",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "P115/F03", "P115/F05"],
+      "expression": "∂·J=0 for α∂H+J=0 with H antisymmetric; phase current conserved by A02, equal to the source under minimal coupling; sufficient, not necessary",
+      "domain": "classical fields; countermodels without A01 and without the phase symmetry",
+      "check": "R249"
+    },
+    {
+      "id": "F02",
+      "model": "Equal units without a pole",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "P128/F01"],
+      "expression": "rank N=n−1 ⇒ q_a=q0 n_a",
+      "domain": "finitely many species; compact acting phase group is equivalent to rational ratios",
+      "check": "R249"
+    },
+    {
+      "id": "F03",
+      "model": "Magnetic pole",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "P115/F05"],
+      "expression": "qg=2πħn; q1g2−q2g1=2πħn",
+      "domain": "static external pole; the dyon form uses angular momentum in steps ħ/2",
+      "check": "R249"
+    },
+    {
+      "id": "F04",
+      "model": "Anomalies, one generation",
+      "status": "CONDITIONAL",
+      "parents": ["A05"],
+      "expression": "with the charged-lepton mass term the electric charges are the observed ones; free B−L with a Dirac neutrino",
+      "domain": "listed field content only; quark mass terms alone also allow a half-charge set",
+      "check": "R249"
+    },
+    {
+      "id": "F05",
+      "model": "Routes and tests",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03", "F04"],
+      "expression": "two roads to conservation and four to equal units; experiments bound particular charges and one decay channel",
+      "domain": "cited measurements, none fitted",
+      "check": "R249"
+    }
+  ]
+}

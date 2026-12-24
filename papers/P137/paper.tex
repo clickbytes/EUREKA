@@ -1,0 +1,182 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P137 / REVISION 1}
+\input{../style.tex}
+\usepackage{array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the equations of fluids?}
+\textit{A conditional reconstruction of the Navier--Stokes form}
+
+\heading{Abstract}
+We ask which step from conservation laws to the equations of a viscous, heat-conducting fluid carries the content. We do not assume the Navier--Stokes equations or a Newtonian stress. Balance laws give only the shape. With Galilean kinematics, energy conservation in every frame gives momentum and mass conservation, and derivative-only $\Pi-\rho uu$ and momentum give momentum density equal to mass flux ($d\ge2$). In two or more dimensions, a symmetric, local, instantaneous, first-order, Galilean and isotropic law in density, velocity and energy, mirror symmetric in the plane, then has two viscosities. With reflections it leaves two heat-flux coefficients; the second law removes one. Stability of rest gives some signs without the second law, not all. All results are conditional, and the ingredients are known physics. No novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Euler wrote the balance with pressure; Navier, Cauchy and Stokes added viscous stress; Fourier posited the heat law. These remarks are from memory. The question is which premises can be removed. ``NEEDED'' means that a model breaks the premise and keeps the other listed ones; ``REDUNDANT'' means proved removable given named premises; otherwise ``UNRESOLVED''. A verdict holds only for the result named. The case was reviewed internally, in two rounds, by a separate worker who derived the targets from the frozen plan first [1]. Domain: smooth non-relativistic fields, inertial frames; signs and exits are studied with linear modes about rest.
+
+\heading{Definitions}
+$\rho>0$ mass density, $J$ mass flux, $u=J/\rho$; $g$ momentum density, $\Pi_{ij}$ flux of $i$-momentum along $j$ (Pa), $P=\Pi-\rho uu$; stress in the engineering sign is $-P$. $E$ total energy density, $\varepsilon=E/\rho-u^2/2$, $q$ the rest of the energy flux. $T$ temperature, $p$ pressure, $\theta=\nabla\cdot u$, $\sigma_{ij}=\frac12(\partial_iu_j+\partial_ju_i)-\theta\delta_{ij}/d$, $\omega=\partial_xu_y-\partial_yu_x$, $\epsilon_{xy}=-\epsilon_{yx}=1$. $d$ space dimension. $k$ wavenumber, $\lambda$ growth rate.
+
+\heading{Assumptions}
+\textbf{A01} (balance): $\rho,J$ and $g,\Pi$, $E,Q$ with local balance; energy conserved in every frame, no sources; densities and fluxes transform as for particles, $J'=J-\rho V$, $g'=g-\rho V$, $E'=E-V\cdot g+\rho V^2/2$; $P$ and $g-J$ are given by local laws in the fields and spatial derivatives, the same in every frame, isotropic; every smooth state occurs.\\
+\textbf{A02} (constitutive): angular momentum is $x\times g$ with flux $x\times\Pi$, $\Pi-gu^{\mathsf T}$ being the force on a surface moving with the fluid; the only slow fields are $\rho,u,\varepsilon$; fluxes at a point depend on the fields and derivatives there and then, analytically, to first order; Galilean invariance; rotations; reflections where stated.\\
+\textbf{A03} (signs): an entropy $\rho s$ with $T\,ds=d\varepsilon-p\,d\rho/\rho^2$ (Gibbs relation) and, separately, non-negative production in every local state with a current $\rho su+q/T+{}$first-order terms (second law); or, as an alternative route, linear stability of rest and $c_v>0$.
+
+No premise of STO [2] is used; a word search of its theory file found no transport law.
+
+\newpage\banner{F01 / BALANCE}
+\titleline{The shape of the equations}
+With $\partial_t\rho+\nabla\cdot J=0$, $\partial_tg+\nabla\cdot\Pi=0$, $\partial_tE+\nabla\cdot Q=0$ and $g=J$, the definitions of $u,P,\varepsilon,q$ give identically
+\[
+ \boxed{\frac{D\rho}{Dt}=-\rho\theta,\quad\rho\frac{Du_i}{Dt}=-\partial_jP_{ij},\quad\rho\frac{D\varepsilon}{Dt}=-P_{ij}\partial_ju_i-\nabla\cdot q .}
+\]
+No law of matter is in these equations.
+
+\heading{One balance law gives three}
+In a frame of velocity $V$,
+\[
+ \partial_{t'}E'+\nabla\cdot Q'=(\partial_tE+\nabla\cdot Q)-V\cdot(\partial_tg+\nabla\cdot\Pi)+\tfrac{V^2}{2}(\partial_t\rho+\nabla\cdot J).
+\]
+If energy is conserved for every $V$, each bracket vanishes. A mass source $R$ gives a boosted momentum source $-VR$. So momentum and mass conservation are redundant given energy conservation in every frame. A cooling sink is frame independent: energy conservation is needed.
+
+\heading{Momentum density is mass flux}
+Let $h=g-J$. Kinematics gives $h'=h$, and a law in derivatives, the same in all frames, cannot depend on the value of $u$; so also $P'=P$. Momentum balance in the boosted frame, minus the unboosted one and mass balance, reads
+\[
+ \partial_{t'}g'+\nabla\cdot(\rho u'u'+P)=(V\cdot\nabla)h=0 .
+\]
+This holds for every $V$ and state, so $h$ is a constant, and isotropy with $d\ge2$ makes it zero:
+\[
+ \boxed{g=J .}
+\]
+If instead $\Pi-gu^{\mathsf T}$, the force on a surface moving with the fluid, is taken as the frame-independent tensor, balance allows any $h$; symmetry of $\Pi$ (A02) with $d\ge2$ removes it.
+
+\heading{Symmetry of the stress}
+With spin $s$ and couple stress $m$, $P_{ij}-P_{ji}=\partial_ts_{ij}+\partial_km_{ijk}$. Symmetry holds if and only if the right side vanishes. \textbf{Countermodel:} add $\eta_r\omega\epsilon$ to $P$, $\eta_r>0$. It keeps the three balances, Galilean and rotation invariance, first order and positive production $\eta_r\omega^2$. It breaks A02 under two conditions: there is no couple stress, and $\Pi-gu^{\mathsf T}$ is fixed as the force on a surface moving with the fluid. Its momentum equation equals that of the symmetric stress with viscosities $\eta_r,-\eta_r$ ($d=2$), since the two differ by a divergence-free tensor; they differ in the force on a surface. And a couple stress $2\eta_r(u_y,-u_x)$, which depends on $u$, would balance it.
+
+\heading{A flux that looked like a counterexample}
+$J=\rho u-D\nabla\rho$ with $g=\rho u$ admits conserved momentum, energy and angular momentum and, for $2\eta\ge D\rho$, a non-negative production. Its $\Pi-\rho u_Ju_J$ depends on the velocity itself, so it breaks A01. In the variables $\tilde g=J$, $\tilde E=E-D\nabla\cdot(\rho u)$ it is, to first order, ordinary hydrodynamics with a shifted bulk viscosity and internal energy.
+
+\newpage\banner{F02 / CONSTITUTIVE LAW}
+\titleline{Two viscosities, and two heat coefficients}
+\heading{Derivation}
+Galilean invariance removes the value of $u$: fluxes depend on $\rho,\varepsilon,\nabla\rho,\nabla\varepsilon,\nabla u$. Zeroth order is $p\,\delta$, and no heat flux. At first order $\nabla u$ splits into $\theta$, the antisymmetric part and $\sigma$. A linear rotation- and reflection-covariant map into symmetric tensors sends trace to trace and $\sigma$ to $\sigma$ (Schur), and vectors give no such tensor. Hence, for $d\ge2$,
+\[
+ \boxed{P=p\,\delta-2\eta\,\sigma-\zeta\,\theta\,\delta,\qquad q=-\kappa\nabla T-\chi\nabla\rho .}
+\]
+Symmetry does not give Fourier's law: $\nabla\rho$ is as good a vector as $\nabla T$.
+
+\heading{Counts (exact linear algebra)}
+\begin{center}\small
+\begin{tabular}{lcc}
+case & viscous coefficients & heat coefficients\\ \hline
+$d=3$, $O(3)$ & 2 & 2\\
+$d=3$, $SO(3)$ & 2 & 3 (adds $\nabla\times u$)\\
+$d=2$, $O(2)$ & 2 & 2\\
+$d=2$, $SO(2)$, symmetric & 4 & 4\\
+$d=2$, $SO(2)$, not symmetric & 6 & 4\\
+one axis $C_{\infty h}$: symmetric / only $P_{xy}=P_{yx}$ & 12 / 16 & 6\\
+one axis $D_{\infty h}$: symmetric / only $P_{xy}=P_{yx}$ & 7 / 9 & --
+\end{tabular}
+\end{center}
+In the chiral plane $P=p\delta-2\eta\sigma-\zeta\theta\delta-\eta_H(\epsilon\sigma+(\epsilon\sigma)^{\mathsf T})-\xi\omega\delta$. With one axis, rotations give only $P_{xy}=P_{yx}$; full symmetry is then an extra premise.
+
+\heading{Each premise, broken alone}
+The result tested is a stress with two viscosities that are functions of $\rho$ and $T$. Galilean invariance: viscosity depending on $|u|$. Rotations: a fixed anisotropic medium. Reflections, $d=2$: odd viscosity $\eta_H$. No further slow field: a mixture of equal-mass species, composition $c$ carried and diffusing, with $\eta=\eta(\rho,T,c)$. Instantaneity: $\eta$ depending on the temperature history of the fluid element. First order: $-2(\eta+m\,\sigma{:}\sigma)\sigma$. Analyticity: a power-law fluid $-2m(\sigma{:}\sigma)^{(n-1)/2}\sigma$, $n<1$. Reflections are redundant for the stress in $d=3$, where $SO(3)$ already gives two.
+
+\newpage\banner{F03 / SIGNS}
+\titleline{What the second law does, and what stability does}
+\heading{Second law}
+$\rho T\,Ds/Dt=-(P-p\delta):\nabla u-\nabla\cdot q$. Extra first-order terms in the entropy current have divergences containing free second derivatives, so they vanish with reflections. Then
+\[
+ \Sigma=\frac{2\eta\,\sigma{:}\sigma+\zeta\theta^2}{T}+\frac{\kappa|\nabla T|^2+\chi\nabla\rho\cdot\nabla T}{T^2}\ge0\iff\boxed{\eta,\zeta,\kappa\ge0,\ \chi=0}
+\]
+for $d\ge2$. Odd viscosity produces nothing. $\xi\omega\theta/T$ has either sign, so $\xi=0$. In $d=3$ without reflections $q\supset c(T)\nabla\times u$ survives, compensated by an entropy current $h\nabla\times u$, $h'=c/T^2$; it has a bulk effect if $c'\ne0$.
+
+\heading{Stability of rest}
+Transverse modes: $\lambda=-\eta k^2/\rho_0$. Longitudinal modes, $C=\rho_0c_v$, $\nu=(2\eta(1-1/d)+\zeta)/\rho_0$, with $\chi$ kept:
+\[
+ C\lambda^3+(C\nu+\kappa)k^2\lambda^2+(\kappa\nu k^4+a k^2)\lambda+(\kappa A-\rho_0 b\chi)k^4=0,
+\]
+$A=(\partial p/\partial\rho)_T$, $b=(\partial p/\partial T)_\rho/\rho_0$, $a$ a thermodynamic constant. If $\kappa<0$ or $\nu<0$, either the second coefficient or the linear one at large $k$ is negative. Hence, with $c_v>0$, up to neutral boundaries,
+\[
+ \boxed{\text{stable rest}\Rightarrow\eta\ge0,\quad\tfrac{2(d-1)}{d}\eta+\zeta\ge0,\quad\kappa\ge0 .}
+\]
+Neither the Gibbs relation nor $\chi=0$ is used. With $c_v<0$ and $\kappa<0$ there are stable examples.
+
+\heading{What stability does not give}
+$\zeta=-\eta/2$, $d=3$: all modes decay, and uniform expansion has $\Sigma<0$. An ideal gas $p=\rho T$ with $\chi=\kappa T/2\rho$: every rest state is stable, and $\Sigma$ has either sign. (A constant $\chi=\kappa/2$ is unstable for $\rho_0>2T_0$.) In a chiral compressible plane even forward well-posedness does not give $\eta\ge0$: with $a=\nu$, $b=\eta/\rho_0$, $h=\eta_H/\rho_0$,
+\[
+ \lambda^3+(a+b)k^2\lambda^2+((ab+h^2)k^4+c^2k^2)\lambda+c^2bk^4=0,
+\]
+and $a=h=1$, $b=-0.1$ has bounded growth. Stability of rest still gives $b\ge0$.
+
+\heading{Arrow and earlier cases}
+Under $t\to-t$, $u\to-u$ viscous forces change sign. The second law and stability each choose a direction. The end-to-end entropy rise of [3] does not give local production. The formulas writing $\eta,\zeta,\kappa$ as time integrals of equilibrium correlations (Green--Kubo, assumed, not opened) would give the signs, since $\tau^{-1}\langle(\int_0^\tau A)^2\rangle\ge0$. The response relation derived in [4] is for forces entering the energy and does not supply them; the canonical state itself is [5].
+
+\newpage\banner{F04 / EXITS}
+\titleline{Consistent alternatives}
+\heading{Higher gradients and memory}
+A capillary fluid has $\lambda^2+\nu k^2\lambda+c^2k^2+Kk^4=0$ (stable); its energy balance is not written here. Second-order truncation of kinetic theory (Burnett) is unstable at short waves (Bobylev; [6], abstract). The relaxation law $\tau_m D\pi/Dt+\pi=-2\eta\sigma$ is stable with front speed $\sqrt{\nu/\tau_m}$; it adds a field and, with the entropy of A03, its production has either sign.
+
+\heading{Finite signal speed}
+With $c=1$ and $w$ the energy density plus pressure, a shear perturbation at rest obeys $w\tau\,\partial_t^2v+w\,\partial_tv=\eta\,\partial_x^2v$. The time $\tau$ is 0 if $u$ is the energy velocity, $-\kappa T/w$ if $u$ is the particle velocity, $\theta_f/w$ in a general first-order frame with coefficient $\theta_f$ [7], and $\tau_\pi$ in a relaxation theory. In a frame of speed $V$, $\gamma^2=1/(1-V^2)$,
+\[
+ w\tau\gamma^2(\lambda+ikV)^2+w\gamma(\lambda+ikV)=\eta\gamma^2(ik+V\lambda)^2 .
+\]
+For $\tau<0$ rest is unstable. For $\tau=0$, $k=0$ there is a root $\lambda=w/(\gamma\eta V^2)>0$. In general, with $A=\tau w-\eta V^2$, the Hurwitz expression for $k\ne0$ is $w^2\eta k^2(1-V^2)^3/A^3$, so every mode decays exactly when $A>0$:
+\[
+ \boxed{\text{stable in all frames}\iff\tau\ge\eta/w\iff\sqrt{\eta/(w\tau)}\le1 .}
+\]
+The repair drops ``spatial gradients only, with $u$ the energy or particle velocity''. The added time derivative is of higher order on solutions but changes the highest derivatives. Only the shear channel is checked. The wider instability of first-order theories is reported in [8] (search summary only). The relaxation law does not keep the local second law in the form of A03; for the general-frame theory this was not checked.
+
+\heading{Comparison of the alternatives}
+Each departs first from A02: higher gradients at the truncation, memory at instantaneity, power laws at analyticity, chiral fluids at reflections, spinning fluids at symmetry, relativity at the Galilean premise. For higher gradients and memory the first-order law is recovered for slow and long-wave fields. It is not for a power law with $n<1$, whose viscosity grows without bound at small gradients, nor for odd viscosity, which is of first order. Fluctuations can also spoil the expansion (next page).
+
+\newpage\banner{F05 / LIMITS AND EXPERIMENT}
+\titleline{Coefficients, breakdown and data}
+\heading{Values need microscopic input}
+The relaxation-time kinetic model $\partial_tf+c\cdot\nabla f=-(f-f_{\rm eq})/\tau$, monatomic gas, gives by Gaussian moments $\eta=p\tau$, $\kappa=5k_Bp\tau/2m$, Prandtl number 1. Hard spheres give near $2/3$ (from memory). Symmetry fixes neither.
+
+\heading{Where the expansion fails}
+The parameter is mean free path over gradient length; at walls slip conditions enter. Current correlations decay as $t^{-d/2}$: in $d=2$ the first-order coefficients diverge logarithmically, and in $d=3$ the second-order ones do, with shear relaxation $-\nu k^2+\nu'k^{5/2}$ [9]. So analyticity is an assumption about the mean-field expansion, not about a fluctuating fluid.
+
+\heading{Existence and smoothness}
+The Clay problem on three-dimensional incompressible solutions [10] is open. It asks about the equations once given, not what gives them.
+
+\heading{One experiment (published fits, not refitted)}
+Soni et al. [11] studied a two-dimensional fluid of spinning colloidal magnets. On glass, edge flow and sedimentation give $\eta=(4.9\pm0.2)\times10^{-8}$ Pa\,m\,s and a rotational viscosity $(9.1\pm0.1)\times10^{-10}$ Pa\,m\,s. Wave damping on an air--water interface gives odd viscosity $\eta_o=(1.4\pm0.1)\times10^{-8}$ Pa\,m\,s. The ratio $\eta_o/\eta=0.29\pm0.02$ (computed here, independent errors assumed) combines two set-ups. The flow is incompressible, so odd viscosity acts only at the boundary. High-friction damping is fitted equally well with $\eta_o=0$; the low-friction damping is not. This separates a mirror-symmetric law from a chiral one through one boundary stress. The fluid has external torque and substrate friction, so it does not satisfy A01--A02. It does not test the second law. No test of the linear law in a simple fluid was opened.
+
+\heading{Verification and failed attempts}
+Exact symbolic identities and exact null-space counts; no simulation, no measurement of our own. The proofs of the general statements are not machine checks. The first version claimed that $g=J$ and all three balances were independent premises; its countermodels broke frame independence. It also claimed a constant-$\chi$ gas stable at all states, and gave a sign proof assuming $\chi=0$. All were corrected after review [1].
+
+Replay: \texttt{python experiments/R248/check.py} (includes the reviewer's checks).
+
+\newpage\banner{PREMISES AND OPEN QUESTIONS}
+\titleline{Verdicts}
+\begin{center}\small
+\begin{tabular}{p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}}
+result & premise & verdict\\ \hline
+balance form & energy conserved in every frame & NEEDED\\
+ & momentum conserved; mass conserved & REDUNDANT (see below)\\
+ & momentum density $=$ mass flux & REDUNDANT (A01, $d\ge2$; also A02 symmetry if $\Pi-gu^{\mathsf T}$ is frame independent)\\
+symmetric stress & angular momentum $x\times g$, flux $x\times\Pi$ & NEEDED\\
+two viscosities of $\rho,T$ & no further field; instantaneous; analytic; first order & NEEDED\\
+ & Galilean; rotations; reflections ($d=2$) & NEEDED\\
+ & reflections ($d=3$) & REDUNDANT\\
+Fourier's law & reflections ($d=3$) & NEEDED\\
+ & second law & NEEDED\\
+$\xi=0$, $\zeta\ge0$ & second law & NEEDED\\
+$\eta,\nu,\kappa\ge0$ & second law & REDUNDANT given stable rest, $c_v>0$\\
+$\kappa\ge0$ by stability & $c_v>0$ & NEEDED\\
+signs by second law & Gibbs relation & UNRESOLVED (not tested)
+\end{tabular}
+\end{center}
+``Redundant'' for momentum and mass means: momentum follows from energy conservation in every frame, mass from momentum conservation in every frame.
+
+\heading{Open questions}
+The second law from reversible motion. The Green--Kubo formulas from a canonical start. The sound channel with finite signal speed. A law for fluctuating fluids in two dimensions. The next decisive step is to derive local entropy production, or $\zeta\ge0$, from a declared initial state.
+
+\heading{References}
+\small
+{\sloppy [1] EUREKA experiments/R248: review.md, RUN-001.md. [2] STO \texttt{27f8d86}, docs/theory.md. [3] EUREKA P119. [4] EUREKA P136. [5] EUREKA P127. [6] S\"oderholm, arXiv:cond-mat/0506417. [7] Kovtun, arXiv:1907.08191; Bemfica, Disconzi, Noronha, arXiv:1907.12695 (abstract). [8] Hiscock and Lindblom, Phys. Rev. D 31, 725 (1985). [9] Ernst, arXiv:cond-mat/9707146, sections 7--8. [10] Fefferman, Clay problem statement. [11] Soni et al., arXiv:1812.09990v1.\par}
+\finalpage
+\end{document}

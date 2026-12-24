@@ -1,0 +1,59 @@
+{
+  "paper": "P140",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Canonical state e^{-βH}/Z at the bath temperature.",
+    "A02": "Gibbs–von Neumann entropy S=-k Tr ρ ln ρ (phase-space integral for classical parts).",
+    "A03": "Discrete spectrum with Z(β0)<∞; for large systems the limit of ln Z_N/N exists for β≥β0.",
+    "A04": "Equilibrium states (T,X) with C_X≥0; adiabatic steps obey the second law; which steps exist is stated separately.",
+    "A05": "Unitary motion, bath starting canonical at finite β, product start of system and bath."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Independence from the canonical state",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A01", "A02", "P127/F01"],
+      "expression": "ideal gas: S(T,V2)-S(T,V1)=Nk ln(V2/V1); gapped unit: S→k ln g0 with C>0",
+      "domain": "classical and finite models; logical independence, not a claim about real gases",
+      "check": "R251"
+    },
+    {
+      "id": "F02",
+      "model": "Low-temperature entropy",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03"],
+      "expression": "fixed system: S→k ln g0; size first: the liminf and limsup of S_N/Nk tend to σ0=lim_δ limsup ln W_N(δ)/N as β→∞",
+      "domain": "discrete spectrum; a limit of S_N/N at fixed β is not claimed; the level premise is the heat statement restated",
+      "check": "R251"
+    },
+    {
+      "id": "F03",
+      "model": "Heat statement and unattainability",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F02"],
+      "expression": "C>0 and equal S(0,X) give UN; UN with finite S(0,X) and all entropy-raising steps, or reversible steps between all settings with overlap, gives HS",
+      "domain": "finite chains of isothermal and adiabatic steps",
+      "check": "R251"
+    },
+    {
+      "id": "F04",
+      "model": "Finite-bath floor",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "P131/F02"],
+      "expression": "w≥(r-g0) λ+ e^{-βΔ_B}; full rank and canonical end: kT'≥W/(βΔ_B+ln[1/(g0 λmin)])",
+      "domain": "finite dimensions, r=rank ρ_S>g0; exact ground space unreachable for any bath dimension when both starts are full rank",
+      "check": "R251"
+    },
+    {
+      "id": "F05",
+      "model": "Residual entropy and premise matrix",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "A01"],
+      "expression": "frozen units keep h(p_X); ice calorimetry 0.82±0.05 cal K^-1 mol^-1 against R ln(3/2)=0.806",
+      "domain": "freezing is assumed; the measured value is quoted from a review and does not decide equilibrium",
+      "check": "R251"
+    }
+  ]
+}

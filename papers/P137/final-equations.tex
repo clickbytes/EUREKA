@@ -1,0 +1,39 @@
+\titleline{The fluid equations and their premises}
+\small
+All results are conditional on the premises named. $d$ space dimensions, $u$ velocity, $\theta=\nabla\cdot u$, $\sigma$ traceless strain rate, $P$ momentum flux minus $\rho uu$. No relation here is new physics.
+\heading{F01 \quad Balance (energy conserved in every frame, derivative-only $P$ and $g-J$, isotropy, $d\ge2$)}
+\[
+ \boxed{g=J=\rho u,\quad\frac{D\rho}{Dt}=-\rho\theta,\quad\rho\frac{Du_i}{Dt}=-\partial_jP_{ij},\quad\rho\frac{D\varepsilon}{Dt}=-P_{ij}\partial_ju_i-\nabla\cdot q.}
+\]
+\heading{F02 \quad First order, $d\ge2$ (symmetric stress, local, instantaneous, Galilean, $O(d)$)}
+\[
+ \boxed{P=p\,\delta-2\eta\,\sigma-\zeta\,\theta\,\delta,\qquad q=-\kappa\nabla T-\chi\nabla\rho.}
+\]
+\heading{F03 \quad Second law (Gibbs relation, non-negative local production)}
+\[
+ \boxed{\eta\ge0,\qquad\zeta\ge0,\qquad\kappa\ge0,\qquad\chi=0.}
+\]
+\heading{F03 \quad Without it (stable rest, $c_v>0$)}
+\[
+ \boxed{\eta\ge0,\qquad\tfrac{2(d-1)}{d}\,\eta+\zeta\ge0,\qquad\kappa\ge0.}
+\]
+\heading{F04 \quad Finite signal speed $c=1$, shear channel only, $\eta>0$, $w>0$}
+\[
+ \boxed{w\tau\,\partial_t^2v+w\,\partial_tv=\eta\,\partial_x^2v\ \ \text{stable in all frames}\iff\tau\ge\eta/w.}
+\]
+\heading{F05 \quad Example of microscopic input (relaxation-time kinetic model)}
+\[
+ \boxed{\eta=p\,\tau,\qquad\kappa=\tfrac{5k_B}{2m}\,p\,\tau,\qquad\mathrm{Pr}=1.}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & stress beyond $p\,\delta$ & heat flux\\ \hline
+$d\ge2$, mirror symmetric & $-2\eta\sigma-\zeta\theta\delta$ & $-\kappa\nabla T$\\
+chiral plane & adds $-\eta_H(\epsilon\sigma+(\epsilon\sigma)^{\mathsf T})$ & adds rotated gradients\\
+chiral 3D & unchanged & adds $c(T)\nabla\times u$\\
+spinning constituents & adds $\eta_r(\omega-2\Omega)\epsilon$ & unchanged\\
+memory, finite speed & relaxes over time $\tau$ & (not checked)
+\end{tabular}
+\end{center}
+$\Omega$ is the spin rate of the constituents. Rows other than memory are of first order in gradients. Heat laws in rows 1--3 assume the second law.
