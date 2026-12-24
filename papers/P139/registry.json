@@ -1,0 +1,62 @@
+{
+  "paper": "P139",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "MES: the joint motion of system and bath preserves the Liouville measure or is unitary.",
+    "A02": "CAN: the bath starts with the Boltzmann marginal of a fixed bath Hamiltonian.",
+    "A03": "IND: system and bath start as a product (assumed, not derived).",
+    "A04": "BPS: the bath temperature is positive.",
+    "A05": "UNB: S(M|Y)=ln 2 at the start, Y the rest of the system without the bath.",
+    "A06": "RST: the logical value ends in one fixed value, exactly or with error as small as wished.",
+    "A07": "INT: S_S-S(M|Y) does not rise (internal, hidden and register entropy).",
+    "A08": "ADE: energies add at the ends; used for work only."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "One system, one bath",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "P131/F02", "P127/F01", "P119/F03"],
+      "expression": "βQ=−ΔS_S+I(S:B)+D(ρ_B'‖g); β>0 gives Q≥−kTΔS_S",
+      "domain": "classical and finite-dimensional quantum; Q is the mean energy gained by the bath; A04 for the inequality, A08 for W≥ΔF",
+      "check": "R250"
+    },
+    {
+      "id": "F02",
+      "model": "Logical and physical reset",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "A04", "A05", "A06", "A07"],
+      "expression": "Q≥kT ln 2; one device with common output: Σ exp(−(βQ_m−s_m+s'))≤1",
+      "domain": "means; the single-run average 1/2 needs a bare two-state memory",
+      "check": "R250"
+    },
+    {
+      "id": "F03",
+      "model": "Countermodels and correlated start",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "P131/F03"],
+      "expression": "βQ=S(S|B)_0−S_S'+I+D with a canonical bath marginal",
+      "domain": "negative heat at pure final S and discrete states needs entanglement; one countermodel for each of A01–A07",
+      "check": "R250"
+    },
+    {
+      "id": "F04",
+      "model": "Finite bath",
+      "status": "CONDITIONAL",
+      "parents": ["F01"],
+      "expression": "N two-level bath systems: βQ−Δ≥Δ²/(2vN), v<0.4393; 2^N free levels: βQ−Δ≤90/(N−1)²+O(ln N/N³)",
+      "domain": "uniform bare bit, β>0; the matching 1/N² lower bound is imported from Reeb and Wolf; constants open",
+      "check": "R250"
+    },
+    {
+      "id": "F05",
+      "model": "Demon and experiment",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02"],
+      "expression": "measurement plus erasure ≥kT ln 2; closed cycle Q_total≥0",
+      "domain": "fresh canonical bath at each step for the step bounds; experimental values cited, not refitted",
+      "check": "R250"
+    }
+  ]
+}

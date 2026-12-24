@@ -1,0 +1,38 @@
+\titleline{The cost of erasing a bit}
+\small
+All results are conditional. $Q$: energy gained by the bath. $S$: the memory and all else the eraser changes. $\beta=1/kT$. Entropies in units of $k$. No relation here is new physics.
+\heading{F01 \quad Balance (motion preserves state count; bath canonical; product start)}
+\[
+ \boxed{\beta Q=-\Delta S_S+I(S\!:\!B)+D(\rho_B'\|g)};\qquad\beta>0\Rightarrow Q\ge-kT\Delta S_S .
+\]
+\heading{F02 \quad One bit (F01 premises, $\beta>0$, $S(M|Y)=\ln2$, reset succeeds, $S_S-S(M|Y)$ does not rise)}
+\[
+ \boxed{Q\ge kT\ln2};\qquad\text{one device, common output: }\ \boxed{\sum_{f^{-1}(y)}e^{-(\beta Q_m-s_m+s'_y)}\le1}.
+\]
+\heading{F03 \quad Correlated start (bath marginal canonical, $S$ ends pure)}
+\[
+ \boxed{\beta Q=S(S|B)_0+D};\qquad\text{negative only with entanglement (discrete states).}
+\]
+\heading{F04 \quad Excess $\beta Q-\Delta$, uniform bare bit, finite bath, small final error}
+\[
+ \boxed{N\text{ two-level systems: }\ge\frac{\Delta^2}{2vN}};\qquad\boxed{2^N\text{ free levels: order }1/N^2}.
+\]
+Order $1/N$ is reached at fixed final error; the $1/N^2$ construction has error of order $1/N^3$.
+\heading{F05 \quad Demon (A01--A04, A08, fresh bath at each step, equilibrated cells)}
+\[
+ \boxed{Q_{\rm meas}+Q_{\rm erase}\ge kT\ln2,\qquad Q_{\rm cycle}\ge0.}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{ll}
+model & heat bound $\beta Q\ge$\\ \hline
+uniform bare bit & $\ln2$\\
+biased bit & $H(p)$\\
+equilibrated cells with $g_0,g_1$ states, reset to 0 & $H(p)+p\ln(g_1/g_0)$\\
+classical copy available & 0\\
+entangled side register & $S(M|Y)<0$ permitted\\
+spin bath, zero energies & energy 0; $\gamma\,\Delta J_z\ge-\Delta S_S$\\
+inverted bath, $\beta<0$ & not this bound: $Q<0$
+\end{tabular}
+\end{center}
+\textbf{Missing for a stronger statement:} a reason for the uncorrelated start.

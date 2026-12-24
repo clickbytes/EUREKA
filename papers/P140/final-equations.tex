@@ -1,0 +1,41 @@
+\titleline{Heat statement and unattainability}
+\small
+All results are conditional on the premises named and use known physics. $E_0=0$ lowest energy, $g_0$ its degeneracy, $N$ particles, $W_N(\delta)$ levels with $E\le N\delta$, $\beta=1/kT$, $s_N=S_N/Nk$. HS: $S(T,X_1)-S(T,X_2)\to0$ as $T\to0$.
+\heading{F01 \quad Canonical state: HS does not follow}
+\[
+ \boxed{S(T,V_2)-S(T,V_1)=Nk\ln(V_2/V_1)\ \text{(ideal gas)};\qquad \lim S=k\ln g_0,\ g_0=1\ \text{or}\ 2.}
+\]
+\heading{F02 \quad Canonical state, Gibbs--von Neumann entropy, discrete spectrum}
+\[
+ \boxed{\text{fixed system, }Z(\beta_0)<\infty:\qquad\lim_{T\to0}S=k\ln g_0 .}
+\]
+\[
+ \boxed{\lim_{\beta\to\infty}\liminf_Ns_N=\lim_{\beta\to\infty}\limsup_Ns_N=\sigma_0=\lim_{\delta\to0}\limsup_N\frac{\ln W_N(\delta)}N.}
+\]
+Second line: assumes that $\lim_N\ln Z_N/N$ exists for $\beta\ge\beta_0$. HS holds iff $g_0(X)$, respectively $\sigma_0(X)$, is constant: the law restated in terms of levels. Pinned square ice: $g_0=1$, $\lim_{\beta\to\infty}\liminf_Ns_N\ge\frac12\ln2$.
+\heading{F03 \quad States $(T,X)$, second law}
+\[
+ \boxed{C_X>0\ \text{and}\ S(0,X)\ \text{equal}\ \Rightarrow\ \text{UN}.}
+\]
+\[
+ \boxed{\begin{gathered}\text{UN, finite }S(0,X),\ \text{and either all entropy-raising steps}\\
+ \text{or reversible steps between all settings, with overlap}\ \Rightarrow\ \text{HS}.\end{gathered}}
+\]
+\heading{F04 \quad Unitary motion, canonical bath, product start, $r={\rm rank}\,\rho_S>g_0$}
+\[
+ \boxed{w\ge(r-g_0)\,\lambda^+e^{-\beta\Delta_B},\qquad
+ kT'\ge\frac W{\beta\Delta_B+\ln[1/(g_0\lambda_{\min})]}\ (\text{full rank, canonical end}).}
+\]
+$w$ weight outside the ground space, $\lambda^+$ smallest nonzero eigenvalue of $\rho_S$, $\Delta_B$ bath energy span, $W$ system spectral width. $w\ge\ldots$ is a bound, not the minimum.
+\heading{F05 \quad Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & as $T\to0$ & HS / UN\\ \hline
+classical ideal gas & $S\to-\infty$, depends on $V$ & no / yes\\
+one or two lowest states & $k\ln g_0$ & no / yes (unitary steps)\\
+$S=kXT^3/T_*^3$ & $0$ & yes / no\\
+pinned ice, size first & $s\ge\frac12\ln2$ & HS0 no / not treated\\
+frozen units & $h(p_X)$ & no (not equilibrium) / not treated\\
+ice, calorimetry & $0.82\pm0.05$ cal K$^{-1}$mol$^{-1}$ & cause undecided
+\end{tabular}
+\end{center}

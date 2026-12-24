@@ -1,0 +1,169 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P138 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces charge to be conserved and to come in equal units?}
+\textit{A conditional reconstruction from known ingredients}
+
+\heading{Abstract}
+Charge is conserved if the equations of light keep the Maxwell identity, so that matter and sources only add to them. A phase symmetry of matter with an action also suffices, provided light couples to exactly the current that the symmetry keeps. Equal units need more. One static magnetic pole forces $qg=2\pi\hbar n$ on electric charges. For one generation of the known fermions, quantum consistency and a Higgs mass term of the charged lepton give the observed charges, if no neutrino can carry charge. All results are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Research question and scope}
+Which premises give conservation, and which give equal units? Charge conservation, charge quantization and a compact phase group are not used as unexamined premises. The work is classical field theory, one-particle quantum mechanics (pole) and the standard anomaly conditions (one generation). Outcome: conditional.
+
+\heading{Established knowledge}
+Charge conservation was an experimental law before Maxwell's theory. Dirac (1931) tied equal units to a magnetic pole. Anomaly conditions came with quantum gauge theory. These are recalled from memory; those sources were not opened. Foot, Lew and Volkas [1] review charge quantization from anomaly conditions and show the free directions; sections 3--7 were read. Our search for prior work was short.
+
+\heading{Definitions}
+Signature $(-,+,+,+)$, $c=1$, Heaviside--Lorentz units. $F=dA$. $J^\nu$ is everything in light's equation other than light's own terms. $q$ is an electric charge, $g$ a magnetic flux through a closed surface. $q,u,d,l,e$ are the hypercharges of the left-handed fields $Q$, $u^c$, $d^c$, $L$, $e^c$; $h$ that of the Higgs doublet; $Q_{\rm em}=T_3+Y/2h$.
+
+\heading{Assumptions}
+\textbf{A01} (IDN): the part of light's equation written for light alone, $\alpha\partial_\mu H^{\mu\nu}$ with $H$ antisymmetric and $\alpha\ne0$, has zero divergence identically.\\
+\textbf{A02} (symmetry route): a real local first-order action for matter (ACT), invariant under $\phi_a\to e^{iq_a\theta}\phi_a$ (PHS), with $A$ entering only through $\partial-igq_aA$ (MCP).\\
+\textbf{A03} (interaction and group routes): the internal symmetry group of the whole Lagrangian has rank one; or fields carry representations of a compact group and $U(1)$ is the whole unbroken part.\\
+\textbf{A04} (pole): a quantum wave with coupling $\hbar\nabla-iq\mathbf A$; a pole field $\mathbf B=g\hat{\mathbf r}/4\pi r^2$ everywhere the particle goes, except possibly one line; no observable string; access to a sphere; no other phase. The particle has no magnetic charge, or the pole has no electric charge.\\
+\textbf{A05} (anomaly route): $SU(3)\times SU(2)\times U(1)$, the known one-generation fields and no other charged fields; one Higgs doublet whose vacuum value leaves the photon and gives the stated fermion masses; anomaly cancellation, including the gravitational one where stated; mass terms as stated; no $\nu^c$ or a Majorana mass for it.
+
+STO, searched at commit \texttt{27f8d86}, has no statement on electric charge, poles or anomalies.
+
+\newpage\banner{F01 / CONSERVATION}
+\titleline{Two roads to conservation}
+\heading{Route A: the identity}
+Let $\alpha\,\partial_\mu H^{\mu\nu}+J^\nu=0$ with $H^{\mu\nu}=-H^{\nu\mu}$. Since $\partial_\nu\partial_\mu H^{\mu\nu}=0$, every solution obeys
+\[
+ \boxed{\partial_\nu J^\nu=0.}
+\]
+No matter symmetry, action or energy condition is used. Neither route is necessary: a source $\partial_\mu M^{\mu\nu}$ with $M$ antisymmetric is conserved identically, also for massive light. For equations from an action the identity is gauge symmetry of light in another form.
+
+\heading{Route B: a symmetry, and then the coupling}
+Invariance of the matter action gives $\partial_\mu j^\mu=\sum(E_a\delta\phi_a+{\rm c.c.})$, so $\partial\cdot j=0$ on shell. This conserves a phase current. With MCP, $J=-gj$, and the source of light is conserved. Without MCP it need not be. Take
+\[
+ \mathcal L=-\tfrac14F^2-\tfrac12\big(M^2+2c|\Phi|^2\big)A^2-|\partial\Phi|^2-V(|\Phi|),\quad c>0,\ V\ge0.
+\]
+The phase current is conserved, the energy is non-negative, and the source $J=-2c|\Phi|^2A$ obeys $\partial\cdot J=M^2\partial\cdot A$, which is not zero in general.
+
+\heading{Electrodynamics without conservation}
+Take, with $D=\partial-igA$, $\lambda>0$ and $|\kappa|<m^2$,
+\[
+ \mathcal L=-\tfrac14F^2-\tfrac{M^2}2A^2-|D\Phi|^2-m^2|\Phi|^2-\lambda|\Phi|^4-\tfrac\kappa2(\Phi^2+\Phi^{*2}),
+\]
+where $M$ is the vector mass and $m$ the scalar mass. With $J$ the source from the scalar, $\partial\cdot J=ig\kappa(\Phi^2-\Phi^{*2})$. The energy is non-negative, and the model is local, homogeneous and Lorentz invariant. It breaks A01 and PHS.
+
+\heading{Masslessness is not the identity}
+$\mathcal L=-\frac\alpha4F^2-\frac\alpha2(\partial\cdot A)^2+A\cdot J$ gives $\alpha\Box A=-J$ for any $J$. All waves move on the light cone, yet charge need not be conserved. The energy is unbounded below.
+
+\heading{Which premises of the light theory do it}
+P115 gives $-\frac\alpha4F^2$ for light alone. Add the premise SADD: matter or a source leaves light's own terms unchanged. Then A01 holds, also with dynamical matter. For the statement ``a given external source must be conserved'':
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.72\linewidth}}
+dropped premise & countermodel keeping the others\\ \hline
+scale freedom & massive vector with non-conserved source\\
+bounded energy & the $\partial\cdot A$ action above\\
+$F^2$ term & $-\frac\beta2(\partial\cdot A)^2+A\cdot J$, $\beta<0$, $J=\partial s$, $\Box s\ne0$\\
+$K>0$ & $K=0$: $-\frac12\mathbf B^2-\frac12(\nabla\cdot\mathbf a)^2+A\cdot J$; $\rho=0$, $\nabla\cdot\mathbf J\ne0$ (static, no waves)\\
+light alone & real scalar with $-\frac{g^2}2\phi^2A^2$: charge passes into it; the total source is conserved
+\end{tabular}
+\end{center}
+The first two witnesses have a third wave; they count because the premise asks for an $F^2$ term, not for transverse waves only. Analyticity, homogeneity and $3+1$ dimensions are unresolved here.
+
+\newpage\banner{F02 / EQUAL UNITS WITHOUT A POLE}
+\titleline{What a compact phase group says}
+For finitely many charges let $u(\theta)=(e^{iq_1\theta},\dots,e^{iq_n\theta})$. The image $u(\mathbb R)$ is compact iff all ratios $q_a/q_b$ are rational. If they are, the image is that of a circle. If one is irrational, $u$ is injective; a compact image would make it a homeomorphism of $\mathbb R$ onto a compact group. So compactness of the acting group restates equal units. It bounds no integer and fixes no unit.
+
+A consistent counterexample: Maxwell's field and two charged scalars with charges $1$ and $\sqrt2$. It has positive energy, gauge symmetry with $\theta\in\mathbb R$, conserved currents and no gauge anomaly.
+
+\heading{Route: the interactions}
+In a basis diagonalizing a maximal torus, each vertex gives an integer equation $\sum n_{va}q_a=0$. If the symmetry of the whole Lagrangian has rank one, the solutions form a line with a rational direction:
+\[
+ \boxed{Nq=0,\ \mathrm{rank}\,N=n-1\ \Rightarrow\ q_a=q_0n_a,\quad n_a\in\mathbb Z.}
+\]
+Rank one is needed: the two-scalar model has rank two.
+
+\heading{Route: a larger compact group}
+The unbroken group is a stabilizer, hence closed, hence compact. A compact connected one-dimensional Lie group is a circle, with integer weights. Simplicity of the group is not what matters: $su(3)$ contains ${\rm diag}(1,\sqrt2,-1-\sqrt2)$. That generator is a legitimate photon if a two-dimensional torus stays unbroken. A $u(1)$ factor alone may integrate to $\mathbb R$, so P128, which gives a compact-type algebra, does not decide it. Both premises, compact $G$ and a single unbroken $U(1)$, are needed.
+
+\heading{F03 \quad One magnetic pole}
+Potentials on two patches differ by $\nabla(g\phi/2\pi)$, so $\psi_N=e^{iqg\phi/2\pi\hbar}\psi_S$. Both are single valued:
+\[
+ \boxed{qg=2\pi\hbar n,\qquad n\in\mathbb Z.}
+\]
+The same follows from the phase of a latitude circle shrunk at the south pole, for any smooth field of total flux $g$ around a point. Field momentum gives $\mathbf L=(qg/4\pi)\hat{\mathbf d}$; steps of $\hbar/2$ give the same condition, and for dyons
+\[
+ q_1g_2-q_2g_1=2\pi\hbar n .
+\]
+A neutral pole ($q_2=0$) therefore quantizes the electric charge of every dyon. A pole that is itself a dyon need not: with dyons only, charges $e(\alpha+k)$ with irrational $\alpha$ are allowed.
+
+\newpage\banner{F04 / ANOMALIES}
+\titleline{One generation}
+\heading{Conditions}
+\[
+ 2q+u+d=0,\quad 3q+l=0,\quad 6q^3+3u^3+3d^3+2l^3+e^3=0,\quad 6q+3u+3d+2l+e=0 .
+\]
+The last is the gravitational one. Without mass terms the solutions are A $=q(1,-4,2,-3,6)$, B $=q(1,2,-4,-3,6)$ (A with $u^c,d^c$ renamed) and C $=(0,a,-a,0,0)$ for $(q,u,d,l,e)$. Hypercharge ratios are rational. Electric charge is not yet, because $h$ is free.
+
+\heading{Which mass terms}
+U, D, E are $QHu^c$, $QH^\dagger d^c$, $LH^\dagger e^c$: $h=-q-u$, $h=q+d$, $h=l+e$.
+\begin{center}\small
+\begin{tabular}{lllll}
+mass terms & A & B & C & electric charges\\ \hline
+none & free & free & free & not fixed\\
+E & $h=3q$ & $h=3q$ & excluded & observed\\
+U; D; U,D & $h=3q$ & $h=-3q$ & $h=-a$ & observed or half-charge set\\
+U,E; D,E; U,D,E & $h=3q$ & none & excluded & observed
+\end{tabular}
+\end{center}
+Branch B with $h=-3q$ gives minus the observed charges with two names exchanged: the photon sign convention, not a new set. Branch C with quark terms is a second solution: charges $\pm1/2$ and $0$, and no Higgs mass for the electron. With the E term,
+\[
+ \boxed{Q_{\rm em}(u,d,\nu,e)=(2/3,\,-1/3,\,0,\,-1),\qquad Q_p+Q_e=0,\quad Q_n=0.}
+\]
+
+\heading{Which conditions}
+Without mass terms each of the four conditions is needed for rational hypercharges; each dropped one has an irrational solution (run record R249, F04). With all three mass terms $[SU(3)]^2Y$ is automatic, and any two of $[SU(2)]^2Y$, $Y^3$, ${\rm grav}^2Y$ imply the third.
+
+\heading{A right-handed neutrino}
+With $\nu^c$ and all four mass terms all conditions hold for every $q/h$:
+\[
+ \boxed{Q_{\rm em}=Q_{\rm SM}+\epsilon(B-L):\quad Q_n=\epsilon,\ Q_\nu=-\epsilon,\ Q_p+Q_e=0.}
+\]
+A Majorana mass forces $\epsilon=0$. So does the absence of $\nu^c$. A vector-like fermion with hypercharge $\sqrt2h$ passes every condition, so the field list is a needed premise. A second photon mixture, after $SU(2)$ is broken by a triplet instead, can also be irrational, but then the fermions are massless.
+
+\newpage\banner{F05 / ROUTES AND TESTS}
+\titleline{Comparison}
+\begin{center}\small
+\begin{tabular}{p{0.19\linewidth}p{0.42\linewidth}p{0.3\linewidth}}
+route & assumes & gives\\ \hline
+light identity & A01 & conserved source\\
+phase symmetry & action, symmetry, minimal coupling & conserved source\\
+interactions & symmetry of rank one & rational ratios\\
+compact group & compact $G$, single unbroken $U(1)$ & rational ratios\\
+pole & a pole, a quantum wave, no string & $q\in(2\pi\hbar/g)\mathbb Z$\\
+anomalies & group, fields, lepton mass term, no free $B-L$ & observed values
+\end{tabular}
+\end{center}
+The routes share some ingredients: mass terms are vertices of the interaction route. None of the four unit routes is established by observation alone. That every free particle has integer charge also needs colour confinement, so that no quark is free. That is not derived.
+
+\heading{Experimental constraints (cited, not fitted)}
+\begin{center}\small
+\begin{tabular}{lll}
+quantity & published value & source\\ \hline
+$\tau(e\to\nu\gamma)$ & $\ge6.6\times10^{28}$ yr, 90\% C.L. & [2]\\
+$Q_n$, cold-neutron deflection & $(-0.4\pm1.1)\times10^{-21}e$ & [3], Baumann\\
+SF$_6$ neutrality & $(-0.1\pm1.1)\times10^{-21}e$ & [3], [4]\\
+average & $(-0.2\pm0.8)\times10^{-21}e$ & [3]
+\end{tabular}
+\end{center}
+The electron-decay limit tests one channel. The deflection value tests $\epsilon$ directly. The SF$_6$ value assumes $q_n=q_p+q_e$, which fails when the antineutrino is charged; our rescaling by $146/76$, the inverse of the neutron fraction, gives $\epsilon=(-0.2\pm2.1)\times10^{-21}$. No pole has been reported; [5] is a collider pair-production search. No finite precision can show that a ratio is rational.
+
+\heading{Verification, corrections and open questions}
+Exact symbolic and rational checks of hand-coded identities and witnesses. The topological and group arguments are proofs, not code. No simulation and no new measurement. An internal review by a separate worker found errors in the first version: minimal coupling was missing from the symmetry route; ``a mass term fixes the charges'' was false; the headline omitted the mass-term premise; and pole premises and several verdicts were incomplete. They are corrected (R249 run record). Open: do light's own terms stay Maxwell's with matter present, without assuming it; is the neutrino Dirac or Majorana; why this group and these fields; does a pole exist.
+
+\heading{References}
+\small
+{\sloppy [1] Foot, Lew, Volkas, arXiv:hep-ph/9209259. [2] Borexino, arXiv:1509.01223 (abstract, introduction). [3] Particle Data Group, 2020 neutron listing, pdg.lbl.gov/2020/listings/rpp2020-list-n.pdf; the original of Baumann et al.\ 1988 was not opened. [4] Bressi et al., arXiv:1102.2766 (abstract, conclusions). [5] MoEDAL, arXiv:2311.06509 (abstract).\par}
+
+Also used: P115/F03, P115/F05, P121/F05, P128/F01. Standard results, sources not opened: the open mapping theorem, anomaly coefficients, the dyon condition.
+
+Replay: \texttt{python experiments/R249/check.py}.
+\finalpage
+\end{document}

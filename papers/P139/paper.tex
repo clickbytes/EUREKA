@@ -1,0 +1,170 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P139 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces a cost for erasing information?}
+\textit{Which premises carry $Q\ge kT\ln2$}
+
+\heading{Abstract}
+We ask which premises give a heat of at least $kT\ln2$ for erasing one bit, without assuming Landauer's bound or the second law. If the joint motion preserves the count of states, a bath starts in a Boltzmann state and uncorrelated with the device, then exactly $\beta Q=-\Delta S_S+I+D\,$. At positive temperature this gives $Q\ge-kT\Delta S_S$. The value $kT\ln2$ needs three further statements about the memory. Each of the seven premises has a countermodel. We also give the order of the least excess heat for two kinds of finite bath. All results are conditional, the ingredients are known physics, and no novelty is claimed.
+
+\heading{Research question}
+Does the cost belong to the logical operation (two values mapped to one) or to the entropy of the physical states? Which premises of the Carnot reconstruction (P131) does it use?
+
+\heading{Established knowledge and scope}
+Landauer (1961) argued that logically irreversible operations release heat; Bennett applied this to the demon. Neither original was opened. The balance above is Theorem~3 of Reeb and Wolf [1] (read in part). Sagawa and Ueda [2] gave work bounds for measurement and erasure. Vaccaro and Barnett [3] paid with angular momentum, del Rio et al.\ [4] used side information, Klaers [5] a squeezed bath (the last three read in part). Parents are visible: this is a reconstruction, not a blind derivation. Domain: classical and finite-dimensional quantum models; heats and works are means unless said otherwise.
+
+\heading{Definitions}
+$S$ is everything the eraser acts on and changes, apart from the bath $B$. $H_B$ is the fixed bath Hamiltonian, $\beta$ (1/J) its inverse temperature, $kT=1/\beta$, $g=e^{-\beta H_B}/Z$. \textbf{Heat} $Q=\langle H_B\rangle_1-\langle H_B\rangle_0$ (J) is the energy \emph{gained} by the bath. $S(\rho)=-{\rm Tr}\,\rho\ln\rho$; $S_S$ is the entropy of $S$, $\Delta S_S=S_S'-S_S$. $I$ is the mutual information of $S$ and $B$ at the end, $D=D(\rho_B'\|g)$ the relative entropy. The work put in is $W=\Delta\langle H\rangle$.
+
+For the bit, split $S$ into the logical value $M$ and the rest: registers $Y$ (copies, blank registers) and hidden or internal states. The bath is not part of this split.
+
+\heading{Assumptions}
+\textbf{A01} MES (imported): the joint motion of $SB$ preserves the Liouville measure or is unitary.\\
+\textbf{A02} CAN (imported): the bath starts with marginal $g$.\\
+\textbf{A03} IND (imported form, assumed): $\rho_0=\rho_S\otimes g$.\\
+\textbf{A04} BPS (new): $\beta>0$.\\
+\textbf{A05} UNB (new): $S(M|Y)=\ln2$ at the start.\\
+\textbf{A06} RST (definition): $M$ ends in one fixed value, exactly or with error as small as wished.\\
+\textbf{A07} INT (new): $R=S_S-S(M|Y)$ does not rise.\\
+\textbf{A08} ADE (imported): $H=H_S(t)+H_B+V(t)$ with $V=0$ at both ends. Used for work only.\\
+No STO premise is used.
+
+\newpage\banner{F01 / BALANCE}
+\titleline{One exact equation}
+\textbf{1.} MES keeps the joint entropy. \textbf{2.} IND and CAN give $S(\rho_0)=S_S+\beta\langle H_B\rangle_0+\ln Z$. \textbf{3.} At the end $S(\rho_1)=S_S'+S(\rho_B')-I$ and $S(\rho_B')=\beta\langle H_B\rangle_1+\ln Z-D$. Subtracting,
+\[
+ \boxed{\beta Q=-\Delta S_S+I+D}.
+\]
+Both $I$ and $D$ are nonnegative (Klein inequality). With A04, $Q\ge-kT\Delta S_S$. With $\beta<0$ the identity holds and the inequality reads $Q\le-kT\Delta S_S$. With A08, $W=\Delta U_S+Q$, so
+\[
+ W-\Delta F=kT\,(I+D),\qquad F=U_S-kT\,S_S .
+\]
+\textbf{Strictness.} Equality needs $\rho_1=\rho_S'\otimes g$. In finite dimensions ${\rm Tr}\,\rho_1^n={\rm Tr}\,\rho_S^n\,{\rm Tr}\,g^n$ then forces equal spectra of $\rho_S$ and $\rho_S'$. So a finite bath never meets the bound when $\Delta S_S\ne0$.
+
+\heading{Alternative route and shared inputs}
+This is the identity of P131/F02 with one bath and the opposite sign of the heat; its $D$ there is $I+D$ here. That identity also used only MES, CAN and IND. The Carnot bound needs ADE and a condition on the engine in addition; the heat bound here needs neither. It is therefore not an independent route. Large baths, weak coupling, slowness, reversibility and time-reversal symmetry are not used.
+
+\heading{F02 \quad Logical and physical steps}
+Since $S_S=S(M|Y)+R$, a reset has $-\Delta S_S=S(M|Y)-S(M'|Y')+R-R'$. With A05--A07 this is at least $\ln2$, hence $Q\ge kT\ln2$. These three are one sufficient way to obtain that entropy fall; they add nothing about heat beyond $\Delta S_S$.
+
+A many-to-one logical map need not cost heat: the permutation $(m,h)\to(h,m)$, with a hidden bit $h=0$, resets $m$ with $Q=0$. Its $R$ rises by $\ln2$.
+
+\heading{A bound on one device}
+Let one device act on input cells $m$ (internal entropy $s_m$) without being told which. Let $f$ be the logical map, and let inputs with $f(m)=y$ end in the same memory state, of internal entropy $s'_y$. Heat is linear in the input. F01 for $\sum p_m\rho_m$ on one fibre gives $\sum p_m(\beta Q_m-s_m+s'_y)\ge H(p)$, where $H(p)=-\sum p_m\ln p_m$. Choosing $p_m\propto e^{-(\beta Q_m-s_m+s'_y)}$ gives
+\[
+ \boxed{\sum_{m\in f^{-1}(y)}e^{-(\beta Q_m-s_m+s'_y)}\le1}.
+\]
+For $s_m=s'_y$ and a fibre of size $n$, the mean of $\beta Q_m$ over the fibre is at least $\ln n$. A device chosen for a known bit can reset it for nothing; a device that resets both values cannot spend less than $kT\ln2$ on both.
+
+\heading{Single runs}
+Premises: CAN, IND, permutation motion, two-point measurement of the bath energy, a \emph{bare} two-state memory, uniform input. Each final pair (memory 0, bath state $b'$) then has exactly one origin, of input weight $\tfrac12g_b$, so $\langle e^{-\beta Q}1_{\rm success}\rangle=\tfrac12$. Hence ${\rm Prob}({\rm success},\,\beta Q\le\ln2-t)\le e^{-t}$. The hidden-bit map (average 1) shows that the bare memory is needed.
+
+\newpage\banner{F03 / EXITS}
+\titleline{A countermodel for each premise}
+Each row drops one premise and keeps the others.
+\begin{center}\small
+\begin{tabular}{p{0.09\linewidth}p{0.66\linewidth}p{0.13\linewidth}}
+dropped & model & $\beta Q$\\ \hline
+MES & a map on the memory alone sends both values to 0; bath untouched & 0\\
+CAN & bath levels $0,1,\tfrac32$, sharp in the middle one; $(0,1)\to(0,0)$, $(1,1)\to(0,2)$; exact reset, $Q=-\tfrac14$ & $<0$\\
+IND & memory is a copy of a zero-energy bath bit; CNOT & 0\\
+BPS & swap with a bath bit of fixed $\beta<0$ and gap $E\to\infty$; error $\to0$, $Q\to-\infty$ & see text\\
+UNB & bit already 0, identity map & 0\\
+RST & swap with a bath bit, excitation $q=\tfrac13$ & $\ln2/6$\\
+INT & hidden-bit map, or a swap of the bit into a blank register & 0
+\end{tabular}
+\end{center}
+The nonthermal bath has no $\beta$; its $Q<0$ is below $kT\ln2$ at every $T>0$. In the BPS model the temperature is fixed and $Q\to-\infty$, far below $kT\ln2$. With finite $\beta$ no finite bath resets exactly, so that model uses the limit allowed by A06.
+
+\heading{Correlation}
+\emph{Quantum, exact.} Memory $m$, bath bits $B_1$ (zero energy) and $B_2$ (excitation $q$). Start in $\Phi^+_{mB_1}\otimes{\rm diag}(1-q,q)$. A unitary takes $\Phi^+|x\rangle\to|0\rangle_m|x\rangle_{B_1}|0\rangle_{B_2}$. The bath marginal is canonical, the memory ends pure and $\beta Q=-q\ln\frac{1-q}{q}<0$.
+
+With only the bath marginal canonical, the steps of F01 give $\beta Q=S(S|B)_0-S_S'+I+D$. If all of $S$ ends pure, $\beta Q=S(S|B)_0+D$. For discrete classical or separable states $S(S|B)\ge0$: correlation can lower the heat to zero, not below. Negative heat then needs entanglement, which is not sufficient (the Werner state $\tfrac12\Phi^++\tfrac18\mathbf 1$ is entangled and has $S(M|B)>0$).
+
+\heading{Side information and other quantities}
+A register $Y$ that must stay unchanged belongs to $S$: then $\beta Q\ge S(M|Y)$ for a pure final $M$. No premise of F01 fails; UNB does. A classical copy gives zero. Entanglement makes $S(M|Y)<0$ and the inequality then permits negative heat; del Rio et al.\ [4] give a process, not modelled here.
+
+If the bath starts in $e^{-\sum\lambda_kA_k}/Z$, the same steps give $\sum\lambda_k\Delta\langle A_k\rangle_B=-\Delta S_S+I+D$. For spins of zero energy [3] the energy heat vanishes and angular momentum pays. CAN, read as a Boltzmann state of the energy, is the premise that fails. An exchanged quantity on which the bath state does not depend changes nothing.
+
+For a bath starting in any $\rho_B$: $\beta Q=-\Delta S_S+I+D(\rho_B'\|g)-D(\rho_B\|g)$. The deficit is at most the free energy that the bath brought along.
+
+\heading{Unequal memory states}
+Cells with $g_0,g_1$ internal states, in internal equilibrium at the start and the end, reset to cell 0: $\beta Q\ge H(p)+p\ln(g_1/g_0)$. Energies enter the work: $W\ge kT\,H(p)-p\,(F_1-F_0)$ with $F_m=E_m-kTs_m$, as in [2].
+
+\newpage\banner{F04 / FINITE BATH}
+\titleline{How close a finite bath can come}
+A finite bath at finite $\beta$ has full rank, so ${\rm rank}\,\rho_1={\rm rank}\,\rho_S\cdot{\rm dim}\,B$: \textbf{a mixed memory cannot be made exactly pure}. Below, the memory is a uniform bare bit, $\Delta=S_S-S_S'>0$, and the excess is $\beta Q-\Delta=I+D$.
+
+\heading{N independent two-level systems}
+Any gaps, any joint unitary:
+\[
+ \boxed{\beta Q-\Delta\ge\frac{\Delta^2}{2vN}},\qquad v=\max_x\frac{x^2e^x}{(1+e^x)^2}<0.4393 .
+\]
+\textbf{1.} $S(\rho_B')-S(g)=\Delta+I\ge\Delta$. \textbf{2.} Let $g'$ be the Gibbs state of $H_B$ at $T'\ge T$ with the entropy of $\rho_B'$. From $D(\rho_B'\|g')\ge0$, $\rho_B'$ has at least the energy of $g'$, so $D\ge D(g'\|g)$. \textbf{3.} Along the Gibbs family $dU=T''dS$, hence $D(g'\|g)=\int(T''/T-1)\,dS$. \textbf{4.} $dS=C\,d\ln T''$ with $C=\sum x_i^2q_i(1-q_i)\le Nv$, so $T''/T-1\ge\ln(T''/T)\ge(S-S(g))/Nv$. \textbf{5.} Integrate. $\square$
+
+Successive swaps with fresh bits, $\beta E_k=x_k$ rising in equal steps to $L$, have excess $\le L(\tfrac12-p_N)/N$ with $p_N$ the final error. So the order at fixed error is $1/N$.
+
+\heading{2$^N$ freely chosen levels}
+Let $d=2^N$, $M=N-1$. Take bands $k=0\ldots M$ of $2^k$ levels and one spare level. Band $k$ has canonical weight $(1-\eta)w_k$, spread evenly, the spare level $\eta=w_M/d$, with
+\[
+ w_k=\frac{(k+1)^2(M+1-k)^2}{A},\qquad A=\frac{(M+2)\big((M+2)^4-1\big)}{30}.
+\]
+Permutation: $(m,k,j)\to(0,k{+}1,2j{+}m)$ for $k<M$; the top band ($d$ states) goes to memory 1, one state per level; the two spare states go to (0, band 0) and (0, spare). The error is $\epsilon=(1-\eta)w_M=O(M^{-3})$. In $\beta Q$, the final energy of the memory-0 branch minus the whole initial bath energy (which includes the top band) is $(1-\eta)[\ln2(1-w_M)-Mw_M\ln2+K+w_M\ln w_M]$ up to terms of order $\eta M$, with $K=\sum_{k=1}^Mw_{k-1}\ln(w_{k-1}/w_k)$; the memory-1 branch gives $\epsilon[M\ln2+O(\ln M)]$. The terms of size $M$ cancel, and $\beta Q-\Delta=K+O(M^{-3}\ln M)$. Since $\ln t\le t-1$ and $w_0=w_M$, $K\le\sum(w_{k-1}-w_k)^2/w_k$. With $f_k=(k+1)(M+1-k)$ one has $f_k-f_{k-1}=M+1-2k$ and $f_{k-1}\le2f_k$, so the sum is at most $3M(M^2-1)/A\le90/M^2$. Hence
+\[
+ \boxed{\beta Q-\Delta\le\frac{90}{M^2}+O(M^{-3}\ln M)}.\qquad\square
+\]
+Reeb and Wolf [1] (Theorem~6) prove $\beta Q-\Delta\ge2\Delta^2/(\ln^2(d-1)+4)$. So the order is $1/N^2$. The constants are open. This bath needs interactions among its $N$ bits.
+
+\heading{Finite time}
+The premises fix no time scale: any unitary $U$ of a finite system is generated in a time $\tau$ by $H=(i\hbar/\tau)\ln U$. A cost proportional to $1/\tau$ needs a model of the dynamics. For an overdamped Langevin particle with full control of the potential it is given by optimal transport [6, 7] (imported; read in part, not derived).
+
+\newpage\banner{F05 / DEMON AND TESTS}
+\titleline{The demon, and what experiments see}
+Memory $M$ with cells of internal entropy $s_0,s_1$ (units $k$) and free energy $F_m$, starting in cell 0; $X$ one unbiased bit of zero energy. A01--A04 and A08 hold at each step with a fresh bath, and the cells are in internal equilibrium before and after each step.
+\begin{center}\small
+\begin{tabular}{llll}
+step & $\Delta S_{XM}$ & heat at least ($kT$) & work at least\\ \hline
+measure: $M$ copies $X$ & $(s_1-s_0)/2$ & $-(s_1-s_0)/2$ & $(F_1-F_0)/2$\\
+extract work using $M$ & $+\ln2$ & $-\ln2$ & $-kT\ln2$\\
+erase $M$ & $-\ln2-(s_1-s_0)/2$ & $\ln2+(s_1-s_0)/2$ & $kT\ln2-(F_1-F_0)/2$\\
+total & 0 & 0 & 0
+\end{tabular}
+\end{center}
+Which of measurement and erasure pays depends on the memory. Together they cost at least $kT\ln2$, as in [2]. For the closed cycle no fresh bath is needed: F01 once, from a product start, gives $Q_{\rm total}\ge0$.
+
+\heading{Experimental constraints (cited, not refitted)}
+These experiments use colloidal beads in double-well potentials. Values are extrapolations to slow cycles.
+\begin{center}\small
+\begin{tabular}{lll}
+experiment & quantity & result ($kT$)\\ \hline
+equal wells [8] & work & $0.72\pm0.08$\\
+larger well twice as large, reset to it [8] & work & $0.25\pm0.07$\\
+full erasure; control without erasure [9] & work & $0.71\pm0.03$; $0.05\pm0.03$\\
+erasure, successful runs [10] & heat from paths & free fit $0.72$; points $\pm0.15$
+\end{tabular}
+\end{center}
+$\ln2=0.693$. In [10] the fitted heat is the mean over runs that end in the chosen well, with success below 100\,\%; $\pm0.15$ is the quoted error bar of the points, not of the fit. In [8] the same logical reset lies below $\ln2$ when it goes to the larger well and above it when it goes to the smaller one. The simple prediction for the larger well is $\ln2-\tfrac12\ln2=0.35$; the authors add corrections for their finite time step. This separates a cost of the logical operation from a cost of physical entropy and free energy. It does not test heat directly: the work is computed from measured paths in a feedback-generated potential. No data were refitted here.
+
+\heading{Comparison and first divergence}
+The statement ``each erased bit costs $kT\ln2$'' and the balance of F01 agree for an isolated unbiased bit with a fresh thermal bath, equal cells and a slow process. They first part when the bit has a copy, unequal cells or a partner correlation. Single runs differ from means.
+
+\newpage\banner{VERIFICATION AND OPEN QUESTIONS}
+\titleline{Checks, corrections, limits}
+\heading{Verification}
+Python 3.12 with SymPy, from the repository root:\\
+\texttt{.venv/bin/python experiments/R250/check.py}\\
+Rational models and exact symbolic identities; logarithmic inequalities are evaluated at 50 to 80 digits. Permutation models are enumerated exhaustively where stated in the scripts. The script also runs the reviewer's independent checks. The general identity, the fibre bound, the rank argument and the two finite-bath bounds are proofs; the scripts test instances. No simulation and no new measurement was made.
+
+\heading{Corrections and failed attempts}
+An internal review by a separate worker found errors in the first version; it is not peer review. UNB had included the bath and was broken by both correlation countermodels. The single-run average was claimed for any device. INT missed blank registers. A negative-temperature limit sent $kT$ to zero. The least finite-bath excess had been left open between $1/N^2$ and $1/N$; the review supplied both missing arguments.
+
+\heading{Open questions}
+Why device and bath start uncorrelated (the same question as in P119 and P131). The constants of the least excess heat. A finite-time cost from stated physical limits rather than a chosen dynamics. Whether the rank argument amounts to a third law (next case). Quantum fields, gravity and relativistic baths were not treated.
+
+\heading{References}
+\small
+{\sloppy [1] Reeb, Wolf, arXiv:1306.4352. [2] Sagawa, Ueda, arXiv:0809.4098. [3] Vaccaro, Barnett, arXiv:1004.5330. [4] del Rio et al., arXiv:1009.1630. [5] Klaers, arXiv:1809.02429. [6] Aurell et al., arXiv:1201.3207. [7] Proesmans, Ehrich, Bechhoefer, arXiv:2006.03242. [8] Gavrilov, Bechhoefer, arXiv:1607.02458. [9] Jun, Gavrilov, Bechhoefer, arXiv:1408.5089. [10] B\'erut, Petrosyan, Ciliberto, arXiv:1503.06537. Internal: P119, P127, P131.\par}
+\finalpage
+\end{document}

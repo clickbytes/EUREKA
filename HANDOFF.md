@@ -1335,3 +1335,16 @@ for n in 243 244 245 246; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: finish R247–R250, then R251–R253.
+
+## 2026-12-24 · Session 31 · R247–R251
+
+[Summary](FINDINGS/session-31.md). Plans 684615b and 9048a3f. Evidence E-202–206, papers P136–P140. Plans R254–R257 are frozen in e7d0116.
+
+Unresolved: why baths start thermal and uncorrelated (FR29, FR30, FR31), a local second law from reversible motion (FR28), the origin of the field list (FR23), a premise on Hamiltonians that gives the third law (FR31).
+
+~~~sh
+for n in 247 248 249 250 251; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: finish R252–R254, then R255 and R256, then the synthesis R257.
