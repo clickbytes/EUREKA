@@ -90,3 +90,17 @@ Why each direction was chosen. New entries are added at the end. Old ones are no
 **Options:** settle the bound (decision 8 of [the list](../../experiments/R344/decisions.md)); study triples of postulates; translate more fields of physics.
 **Chosen: the bound.** It is small. Published sources can probably answer it, the answer is not known here, and it removes one decision that the author cannot make without training. Triples have low odds after four empty pairs. More translation makes nothing testable.
 **Risk:** the published papers may not say what was subtracted. Then the cautious number stays, marked as unresolved.
+
+**Outcome of 6:** 1.04 × 10⁻¹⁶ per year, and the reason for the difference is known. [Session 51](../../FINDINGS/session-51.md)
+**Lesson:** a published limit carries the premises of its authors. Start from the raw ratio.
+
+## 7 · What now · 2026-12-24
+
+| Option | Judgement |
+|---|---|
+| Fit several clock pairs together under STO's single number | A naive mean suggests a limit near 0.9 × 10⁻¹⁶, but the clocks share caesium standards. It needs the correlations, which only the clock groups have. |
+| Triples of postulates | Low odds after four empty pairs. |
+| More translation of known physics | Makes nothing testable. |
+| Decisions 1 and 2, then a physicist from outside | The only option that brings information this project does not have. |
+
+**Chosen: the last one.** It needs the author. Work inside the project has reached the point where more of it mostly checks itself.

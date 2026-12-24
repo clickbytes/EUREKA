@@ -40,8 +40,8 @@ If you say no: a reader is likely to raise it as an inconsistency.
 Recommendation: write "not decided". If you must choose, "no" agrees best with how STO counts time along the paths of particles (our reading of your text).
 Price of choosing "no": the history rule then depends on what happens inside black holes, which nobody can observe. Our size and lifetime limits still hold in a simple model of black holes, but are not proved for real, merging holes or near the final collapse.
 
-**8. Which of two limits on the drift should STO print?**
-STO prints 8.4 x 10^-17 per year. We get 1.04 x 10^-16 per year, a limit about one quarter weaker. We think one correction was applied twice, but we are not certain.
-Recommendation: check the source of that number and, until then, print 1.04 x 10^-16, the more cautious one, with a note that the difference is unresolved.
-Price: your headline limit looks weaker, possibly without need, and other numbers in STO built on it move too.
-If you say no: keep 8.4 x 10^-17 and state that EUREKA disputes it.
+**8. Which limit on the drift should STO print?**
+STO prints 8.4 x 10^-17 per year. The published limit it starts from had two corrections taken out, one for the fine-structure constant and one for quarks in the caesium atom of the clock. Your model's own assumptions allow neither. Using the measured ratio of clock frequencies instead gives 1.04 x 10^-16. This is now settled inside the project: two reviewers agree.
+Recommendation: print 1.04 x 10^-16 per year, and say that it is computed from the frequency ratio at a fixed fine-structure constant.
+Price: your headline limit looks about one quarter weaker. Other numbers in STO move with it: the planned thorium clock would reach the limit after about 2.4 years instead of 3; the largest allowed early shift of a simple field goes from about 1.9 to 2.3 millionths; the allowed mass range in your quadratic case gets wider. No conclusion reverses, though one comparison with a recent thorium measurement becomes nearly a tie.
+If you say no: keep 8.4 x 10^-17 and state that EUREKA disputes it. Keeping it needs a different model, in which the quark masses can drift on their own.

@@ -1,8 +1,8 @@
-Thu Dec 24 04:18:29 PM CET 2026
-c2710967ca828f2343507b95f5433a13ceeab077f2ed9b516e51b15adaab2f8b
+Thu Dec 24 05:09:08 PM CET 2026
+4972575bc139acb015e588e67e715532fe7ca97c093e9ece01549125462a7ed6
 Tectonic 0.17.0
 pdftocairo version 25.03.0
 Command from the repository root: sh tools/render.sh P186
-paper.pdf bytes: 98464
+paper.pdf bytes: 98544
 Pages:           6
-All pages inspected as PNG after the two reviews were applied.
+All pages inspected as PNG after footnote [a] was corrected (R346).

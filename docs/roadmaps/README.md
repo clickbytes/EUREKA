@@ -9,7 +9,7 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | [3](ROADMAP-03.md) | Do atoms, orbits and black holes keep one time? | finished early: the answers were known |
 | [4](ROADMAP-04.md) | What does STO say, in a few pages that an outsider can check? | finished: a text of five pages and eight decisions |
 | [5](ROADMAP-05.md) | Does STO itself fix any number? | finished: no relation found |
-| 6 | Which clock bound is right, 8.4 × 10⁻¹⁷ or 1.04 × 10⁻¹⁶ per year? One run, [R346](../../experiments/R346/PLAN.md) | running |
+| 6 | Which clock bound is right, 8.4 × 10⁻¹⁷ or 1.04 × 10⁻¹⁶ per year? One run, [R346](../../experiments/R346/NOTES.md) | finished: 1.04 × 10⁻¹⁶ |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 

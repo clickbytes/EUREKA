@@ -1627,3 +1627,16 @@ Next action: the author of STO answers decisions 1 and 2. Then roadmap 5 can be 
 Unresolved: triples of postulates; the reading of O4 that the author wants.
 
 Next action: [R346](experiments/R346/PLAN.md), the disputed clock bound.
+
+## 2026-12-24 · Session 51, second part · R346, roadmap 6 finished
+
+[Summary](FINDINGS/session-51.md). Evidence E-301. Plan: 6da4444. P186 footnote [a] and decision 8 corrected.
+
+~~~sh
+.venv/bin/python -B experiments/R346/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: JHEP11(2025)086 on the strong scale from clocks was not opened; correlations between clock pairs.
+
+Next action: the author of STO answers decisions 1 and 2 in [the list](experiments/R344/decisions.md).
