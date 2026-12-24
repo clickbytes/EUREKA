@@ -1,0 +1,154 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P170 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{The heaviest cold star without the flux law}
+\textit{White dwarfs with Einstein's equation: what survives of the limiting mass}
+
+\heading{Abstract}
+The limiting mass of a cold white dwarf is usually derived with Newtonian gravity, that is, with a gravitational flux that is conserved in empty space. We ask whether Einstein's equation can take the place of that premise. It can for a different statement. Every static spherical star of the ideal cold electron matter has a gravitational mass below $0.99431$ of the Newtonian limit (carbon), and the least upper bound tends to that limit when the electron mass is small beside the nuclear mass per electron. Three Newtonian statements do not follow: that the limit is the least upper bound, that every smaller mass occurs, and that above it the energy has no lower bound. All results are conditional. The ingredients are known physics, and no novelty is claimed. This paper does not change the earlier case that uses the flux law.
+
+\heading{Question, prior knowledge and scope}
+Chandrasekhar found the limit with Newtonian gravity. The equation of support in general relativity is due to Tolman, Oppenheimer and Volkoff, and the instability of very massive white dwarfs that it causes is credited to Chandrasekhar and Feynman. These are recalled from memory; no historical source was opened. Modern stellar models with general relativity [1] were consulted through summaries only. The starting point is paper P143 (run R254), which proved the Newtonian theorem and noted that general relativity lowers the limit. The domain is static spheres of fixed composition held up by free electrons. STO was not consulted in this run.
+
+\heading{Definitions}
+$n$ is the electron number density, $x=p_F/m_ec$ with $p_F$ the Fermi momentum, $m_b=\mu_em_u$ the mass per electron, $\rho_0=m_bn$ the rest-mass density, $u$ the kinetic energy density of the electrons, $\rho=\rho_0+u/c^2$ the total density, $p$ the pressure (Pa). $m(r)=\int_0^r4\pi r^2\rho\,dr$; $M=m(R)$ is the \textit{gravitational} mass, the one an orbit measures. $M_0=Nm_b$, $N$ the number of electrons, is the \textit{rest} mass. $\epsilon=m_e/m_b$, $\mathsf C=GM/Rc^2$. SI units, signature $(-+++)$, $G>0$.
+\[
+ M_*=4\pi\omega\Big(\frac{K}{\pi G}\Big)^{3/2},\qquad K=\frac{(3\pi^2)^{1/3}\hbar c}{4m_b^{4/3}},\qquad\omega=2.01824,\quad\xi_1=6.89685,
+\]
+the Newtonian value from the Lane--Emden equation of index 3 (function $\theta$, first zero $\xi_1$).
+
+\heading{Premises}
+\textbf{Gravity:} the set of case FR09 (metric only, no fixed background, at most second derivatives, locality, $D=3$, identically divergence-free left side, source law, one metric, no torsion, minimal coupling), which gives $G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi GT_{\mu\nu}/c^4$; attraction $G>0$; $\Lambda$ negligible. \textbf{Matter:} relativistic kinetic energy; $\hbar>0$; at most two electrons per state; a local Fermi gas with isotropic pressure; ions give rest mass and no pressure; no other force; no frozen magnetic field; zero temperature; fixed composition. \textbf{Domain:} a static, spherical, non-rotating star of finite radius and bounded density.
+
+A premise is called needed when a model breaks it, keeps every other listed premise and breaks the claim. It is called redundant only with a proof.
+
+\newpage\banner{F01 / WEAK FIELDS}
+\titleline{Where the flux law comes from}
+Take $\Lambda=0$, a static source and weak fields, $|\Phi|/c^2\ll1$ and $p\ll\rho c^2$, with $ds^2=-(1+2\Phi/c^2)c^2dt^2+(1-2\Psi/c^2)d{\bf x}^2$ a small perturbation of flat space. To first order $R_{00}=\nabla^2\Phi$. The $00$ part of $R_{\mu\nu}=(8\pi G/c^4)(T_{\mu\nu}-\frac12g_{\mu\nu}T)$ for a fluid at rest is
+\[
+ \boxed{\nabla^2\Phi=4\pi G\Big(\rho+\frac{3p}{c^2}\Big).}
+\]
+On any static metric $\nabla_\mu T^\mu{}_i=0$ gives exactly $\partial_ip=-(\rho c^2+p)\,\partial_i\ln\sqrt{-g_{00}}$, which for weak fields is $-(\rho+p/c^2)\partial_i\Phi$.
+
+Outside matter $\nabla^2\Phi=0$, so the flux of $\nabla\Phi$ through every surface that encloses the star is the same. This is the flux law, here a consequence. With spherical symmetry, Gauss' theorem gives at leading order
+\[
+ -p'=\frac{G(\rho+p/c^2)}{r^2}\int_0^r\Big(\rho+\frac{3p}{c^2}\Big)4\pi r'^2dr'\;\longrightarrow\;\frac{G\rho_0m_0}{r^2},\quad m_0=\int_0^r4\pi r'^2\rho_0\,dr' .
+\]
+The last form is the Newtonian equation of support. The premise ``only rest mass is a source'' is not used: it is the leading term. The combined equation is not a post-Newtonian one; at the next order spatial curvature enters as well.
+
+\heading{How large is what was dropped}
+A static Newtonian star obeys $3\int p\,dV=|\Omega|$, $\Omega$ its gravitational energy. For the $n=3$ star $|\Omega|=\frac32GM^2/R$. Hence
+\[
+ \frac{3\int p\,dV}{Mc^2}=\frac32\,\mathsf C,\qquad\frac{p_c}{\rho_{0c}c^2}=\frac{\epsilon x_c}{4}=0.854\,\mathsf C,\qquad\mathsf C=\frac{\omega}{\xi_1}\,\epsilon x_c .
+\]
+The subscript $c$ means the centre. Fast electrons do not make the field strong, because the mass is carried by the nuclei.
+
+\heading{Why this is not enough}
+The Newtonian statements concern all radii down to zero, where $\mathsf C$ is not small. Weak fields cover only stars below a chosen compactness. The exact equation is used next.
+
+\newpage\banner{F02 / THE LIMIT}
+\titleline{The bound and its limit}
+With $ds^2=-e^{2\phi}c^2dt^2+dr^2/f+r^2d\Omega^2$ and $f=1-2Gm/rc^2$ the field equations and conservation give ($\Lambda=0$)
+\[
+ -p'=\frac{G(\rho+p/c^2)(m+4\pi r^3p/c^2)}{r^2f}\;\ge\;\frac{G\rho m}{r^2}.
+\]
+\heading{A. A bound below the Newtonian value}
+P143 proves: if $-p'\ge G\rho m/r^2$, $p(R)=0$ and $p\le K'\rho^{4/3}$, strictly somewhere, for a regular sphere, then $m(R)<M_*(K')$. The cold gas has $p=Af(x)$, $u=Ag(x)$ with $A=m_e^4c^5/24\pi^2\hbar^3$, $f=x(2x^2-3)\sqrt{x^2+1}+3\,{\rm asinh}\,x$ and $g=8x^3(\sqrt{x^2+1}-1)-f$. Put $h=f/2x^4=p/K\rho_0^{4/3}$ and $q=g/8x^3=u/\epsilon\rho_0c^2$. Then $p/K\rho^{4/3}=h/(1+\epsilon q)^{4/3}$, and both $h$ and $q$ increase with $x$. So the ratio is at most $h(16)$ below $x=16$ and at most $(1+\epsilon q(16))^{-4/3}$ above. For $\mu_e=2$ both are below $0.99620$, so
+\[
+ \boxed{M<0.99431\,M_*\quad\text{for every static spherical star.}}
+\]
+The number is not sharp. The bound is for $M$; it is not proved for the rest mass $M_0$. Near the estimated maximum $M_0$ is slightly larger than $M$; for much denser stars it is smaller.
+
+\heading{B. The least upper bound tends to $M_*$}
+With $y=\sqrt{1+x^2}$ one has $dp/(\rho c^2+p)=\epsilon\,dy/(1+\epsilon(y-1))$. In Lane--Emden units the equations depend smoothly on $\epsilon\ge0$, and at $\epsilon=0$ they are Newtonian with a simple zero at the surface. By continuous dependence, at fixed central value $x_c$ the mass tends to the Newtonian $M_N(x_c)$, and $M_N(x_c)\to M_*$ as $x_c\to\infty$ (P143). With A,
+\[
+ \boxed{\sup M<M_*,\qquad\sup M/M_*\to1\quad(\epsilon\to0).}
+\]
+\heading{C. The radius stays away from zero}
+A static star whose density does not increase outward has $R>9GM/4c^2$ (Buchdahl). So stars with mass near $\sup M$ do not have radii near zero.
+
+\heading{D. An estimate of the maximum}
+For fast electrons $u-3p\to-nm_ec^2$, so the total density is $(1-\epsilon)\rho_0+3p/c^2$. The leading pull on rest mass is then $(1-\epsilon)^2G$, which raises the threshold by $2\epsilon$ in $M$. Adding the next term of the electron energy and the post-Newtonian energy ($\kappa=0.91829$), at leading order in each,
+\[
+ \frac{M}{M_*}=1+2\epsilon-\frac{a}{x_c^2}-\beta\epsilon x_c+\dots,\qquad a=5.495,\quad\beta=2.96,
+\]
+and $M_0/M_*$ has $3\epsilon$ in place of $2\epsilon$. The next terms, of order $x_c^{-4}\ln x_c$ and $(\epsilon x_c)^2$, are not bounded here; the term $2\epsilon\approx0.0005$ is smaller than the neglected finite-speed remainder, about $0.0009$ at $x_c=23$. For carbon the maximum is about $1.42\,M_\odot$ (the formula gives $1.415$, error about $0.003$), at a central density about $2.5\times10^{10}$ g/cm$^3$ and a radius about 1000 km. The radius is from a separate floating-point quadrature (the leading $n=3$ radius is 1100 km; the first correction is of relative order $1/x_c$). That quadrature also gives $0.9727\,M_*$. That the first maximum is the global one, and that denser stars are unstable, is taken from the literature.
+
+\newpage\banner{F03 / RANGE AND F04 / PRICE}
+\titleline{Where the Newtonian reading holds}
+The bound of F02 A needs no weak field. For a star near the limit, $x_c\gg1$ and $\epsilon x_c\ll1$, at fixed central density, the Newtonian mass is too high:
+\[
+ \boxed{\frac{M_N-M}{M_*}=\beta\epsilon x_c-2\epsilon+\dots=10.1\,\mathsf C-2\epsilon+\dots}
+\]
+By a first-order estimate, not a proved rate, the least upper bound lies below $M_*$ by a quantity of order $\epsilon^{2/3}$: about $1.9\%$ from gravity and $1.0\%$ from the finite electron speed. No two-sided bound in $\mathsf C$ alone is proved. Real stars near the maximum differ from the ideal model: the Coulomb lattice lowers the threshold by $2.3\%$ for carbon (P143), and electron capture and nuclear reactions set in at these densities.
+
+\heading{F04 What the flux law costs}
+The flux law (FLX) is used by three cases. FR08, the inverse-square law, gets it from F01 for weak static fields. FR27, the expanding universe, gets its law directly from the field equation. FR34, the limiting mass, does not: with Einstein's equation the following are false or lost.
+\begin{center}
+\begin{tabular}{p{0.40\textwidth}p{0.52\textwidth}}\toprule
+statement of FR34 & with the gravity equation\\ \midrule
+$M_*$ is the least upper bound & false for $\epsilon>0$\\
+each smaller mass occurs & false between $\sup M$ and $M_*$\\
+the energy is bounded below exactly when $M\le M_*$ & false: bounded below for every $N$, for regular asymptotically flat data with an energy condition (positive energy theorem). This is a bound, not an attained lowest energy\\
+other energy statements (boson star, Yukawa, rotation, temperature, four dimensions) & lost\\
+every static star has $M<M_*$ & holds for $M$; not proved for the rest mass\\
+three dimensions needed & unresolved\\ \bottomrule
+\end{tabular}
+\end{center}
+FLX was marked needed in FR34 for the energy and value senses, and unresolved for the static sense. The new claim is weaker and different. It is a revision of a case, not a derivation of the old one, and a substitution rule may not weaken a case.
+
+\textbf{The conditional count.} If the owner accepts the new claim for FR34 with the weak-field reading of FR08 (a range already used there) and the field-equation derivation for FR27 (no weak field), then one law (FLX) and one domain entry (only rest mass is a source) leave, and the count of laws and symmetries falls from 103 to 102. No premise is new. The entries FR34 gains rest on kept entries, and the derivation graph with FLX added has no loop (checked on a frozen ledger). Until then FR34 keeps its claim and FLX stays.
+
+\newpage\banner{F05 / PREMISES AND COUNTERMODELS}
+\titleline{Which premises are needed}
+Claim C: static stars exist, each has $M<M_*$, and $\sup M/M_*\to1$ as $\epsilon\to0$. Each model keeps the other premises. Constants are free in a model; a strict Newtonian witness lifts to small $\epsilon>0$.
+
+\textbf{Relativistic energy.} With $p^2/2m_e$, $M_N=2M_*$ at $x_c=2.61$. Whether a larger bound exists for these electrons is not decided.\\
+\textbf{$\hbar>0$; attraction.} At $\hbar=0$ there is no pressure, and for $G<0$ the pressure cannot fall: no star exists. These break existence only.\\
+\textbf{Two per state.} With four, $\sup M\to M_*/\sqrt2$.\\
+\textbf{No other force, of any range.} A vector repulsion coupled to mass gives $G\to G-k$, so $M_*(1-k/G)^{-3/2}$. A contact repulsion $p_c=K_1\rho^2$, with a large $K_1$, added to the electron pressure also gives stars above $M_*$: the mass of $p_c$ alone, $4\pi^2\rho_c(K_1/2\pi G)^{3/2}$, is unbounded in $K_1$ (continuity imported).\\
+\textbf{$\Lambda$ negligible.} Hold $\lambda=\Lambda c^2/4\pi G\rho_c>0$ fixed. The massless Newtonian limit is $\theta''+2\theta'/\xi+\theta^3=\lambda$. Green's identity with $w=\theta+\xi\theta'$ gives
+\[
+ \frac{d}{d\lambda}\int\theta^3\xi^2d\xi=\frac{\xi_1}{3\omega}\int_0^{\xi_1}\theta^3\xi^4d\xi>0 .
+\]
+So $M>M_*$ for small $\lambda$; then take $x_c^2\gg a/6.1\lambda$ and $\epsilon x_c\ll\lambda$.\\
+\textbf{No frozen field.} The idealised tangled field gives $\sup M\to M_*(1+b/C_0)^{3/2}$, with $b\,n^{4/3}$ the field energy and $C_0=\frac34(3\pi^2)^{1/3}\hbar c$. Read literally it also breaks ``no other force''.\\
+\textbf{Zero temperature.} At fixed entropy per electron $s>0$ the pressure depends on $n$ alone, as $n^{5/3}$ at low density and $K(s)n^{4/3}$, $K(s)>K$, at high density. Static masses approach $M_*[K(s)/K]^{3/2}$ (continuity argument, not proved here).\\
+\textbf{Fixed composition.} One nucleon per electron gives $4M_*(\mu_e=2)$. Some bound remains for any composition.
+
+\heading{Verdicts}
+\begin{center}
+\begin{tabular}{ll}\toprule
+redundant & flux law; only rest mass is a source\\
+needed & relativistic energy, $\hbar>0$, two per state, attraction, no other force,\\
+ & $\Lambda$ negligible, no frozen field, zero temperature, fixed composition\\
+unresolved & $D=3$; the gravity premises of FR09; local gas; static; no rotation\\ \bottomrule
+\end{tabular}
+\end{center}
+
+\newpage\banner{ROUTES, CHECKS AND TESTS}
+\titleline{Constraints, corrections, open questions}
+\heading{Routes}
+F01 and F02 use the same field equation at two levels and are not independent confirmations. The bound of F02 A is the argument of P143 with a number added.
+
+\heading{Separating experiment}
+A very massive white dwarf with its mass from an orbit and its radius measured independently. Models with general relativity are reported to be up to about 25\% smaller in radius than Newtonian ones near $1.37\,M_\odot$, where they become unstable [1] (summary read; their matter has more physics than here). We know of no such measurement. Composition, temperature, rotation and magnetic fields have effects at least as large, so no measurement used here separates the readings.
+
+\heading{Verification}
+\texttt{python experiments/R281/check.py} derives the static equations with $\Lambda$ from the metric, verifies the bound with interval arithmetic, evaluates the $n=3$ integrals by ordinary quadrature (not interval-validated), recounts the premise ledger at a fixed commit and runs the reviewer's script. It cannot check the continuity arguments or the imported theorems. No new measurement was used. A separate worker reviewed the run; this is not peer review.
+
+\heading{Corrections and failed attempts}
+The first version of F02 D lacked the term $2\epsilon$, stated a wrong remainder and printed $1.414\,M_\odot$. It did not separate rest and gravitational mass, called the energy bound a lowest energy, read ``no other force'' as long range only, listed too few lost statements, and had a loop check that could not fail. These were corrected after review. An attempt to prove the whole result with weak fields alone cannot reach all static stars. A two-dimensional model for the need of three dimensions was withdrawn: it also removes the attraction.
+
+\heading{Open questions}
+The exact least upper bound and where it is reached. A bound for the rest mass. A bound of the shift in compactness alone. Static stars in other dimensions and in other theories of gravity. Whether slow electrons still give a largest mass with Einstein's equation.
+
+\heading{References}
+\small
+{\sloppy [1] Althaus et al., \textit{Structure and evolution of ultra-massive white dwarfs in general relativity}, arXiv:2208.14144 (machine summaries of abstract and passages).\par}
+Standard results, sources not opened: the Tolman--Oppenheimer--Volkoff equation (rederived in the check), Buchdahl's bound, the positive energy theorem, continuous dependence for ordinary differential equations, the turning-point theorem, the post-Newtonian energy of the $n=3$ star. Project inputs: P143 and run R254; cases FR08, FR09, FR27, FR34; runs R257 and R272. Case page FR58.
+\finalpage
+\end{document}

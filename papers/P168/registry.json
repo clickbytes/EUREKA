@@ -1,0 +1,75 @@
+{
+  "paper": "P168",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "A unitary S-matrix between free particle states; terms of order 1/q come only from external legs; Lorentz invariance with one finite speed; a Lorentz-invariant infrared separation; a massless quantum of helicity one or two, or of spin three or more, can be emitted.",
+    "A02": "Either processes with generic momenta connect all matter species, with conserved wave vectors and one action constant; or every matter species couples to one helicity-two quantum and the amplitude factorizes on its exchange.",
+    "A03": "A quantum of small mass with all its polarizations, in the energy window mass much smaller than energy of the quantum much smaller than the process energy.",
+    "A04": "Ledger entries and their users as at commit 1394edc; an entry is removed only if every replacement is listed, the using case is covered and no loop arises.",
+    "A05": "Slow bodies, the static potential of one-quantum exchange, no other long-range field."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Spin one charge balance",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "q.J=0, so the sum of g over outgoing legs equals the sum over incoming legs",
+      "domain": "processes with non-zero amplitude; additive law of free states; lowest order in q; D>=4",
+      "check": "R279"
+    },
+    {
+      "id": "F02",
+      "model": "One gravity strength",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "sum eta g p=0 and g_n=g",
+      "domain": "two alternative premise lists; linear order; momenta are wave vectors",
+      "check": "R279"
+    },
+    {
+      "id": "F03",
+      "model": "Higher spin and small mass",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A03",
+        "F02"
+      ],
+      "expression": "g_n=0 for spin s>=3 at order 1/q; eps_L.J=(mu/w)J3+(k/(mu w)) q.J",
+      "domain": "inverse-square forces only excluded; assumes a process on an open set cut out by a linear law or nothing, or exchange factorization with conserved wave vectors and two preparable particles of one species",
+      "check": "R279"
+    },
+    {
+      "id": "F04",
+      "model": "Price",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F01",
+        "F02"
+      ],
+      "expression": "no entry removed; at least five entries would be added",
+      "domain": "bookkeeping judgement; CHG, IDN, BLK, GIT",
+      "check": "R279"
+    },
+    {
+      "id": "F05",
+      "model": "Equal fall",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A05",
+        "F02"
+      ],
+      "expression": "eta=0; with an added scalar eta=2(aX-aY)aS/(2+(aX+aY)aS)",
+      "domain": "weak static fields; static potential imported",
+      "check": "R279"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P169 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\dg}{^\dagger}
+\newcommand{\up}{W_\uparrow}
+\newcommand{\dn}{W_\downarrow}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces emission and absorption to be linked?}
+\textit{The three rates of an atom in light: a conditional reconstruction by two routes}
+
+\heading{Abstract}
+An atom in light can absorb, emit because of the light, or emit by itself. We ask which premises fix the ratios of these rates. Thermal route: for two levels with a fixed gap and one sharp line in isotropic light, nonzero absorption, rates affine in the light's energy density with fixed constants, thermal atom weights, balance of the two radiative jumps and Planck's law give Einstein's ratios and force the gap to equal $h\nu$. Wien's scaling with the classical high-temperature value can replace Planck's law. The sharp-line premise is unresolved. Dynamical route, without temperature: a unitary coupling through one lowering operator, equal steps, one lowest state, no highest step and absorption affine in the energy for every state give the commutator. With golden-rule rates (unresolved), the mode count, random orientation or isotropic light, equally filled sublevels and light counted above its lowest step, they give the same ratios. Given the ladder premises, the linearity demand is the commutator in other words. All results are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Einstein (1917) obtained the three rates from balance with radiation, and Dirac (1927) from a quantised field. Both are recalled from memory; no historical source was opened. Planck's spectrum, the three ratios and the ladder of steps are not used as unexamined premises. The domain is first-order jump rates between two atomic levels, broad-band light and a sharp atomic line. Coherences, strong coupling and single sharp modes are outside it. STO was not searched and supplies no premise.
+
+\heading{Symbols}
+Levels 1 (lower), 2 (upper) with $g_1,g_2$ states, gap $\Delta E>0$, line frequency $\nu$. $u$ is light energy per volume and unit frequency (J\,s\,m$^{-3}$). $B_{12}u$ is the absorption rate, $B_{21}u$ stimulated and $A_{21}$ spontaneous emission (s$^{-1}$). $k$ Boltzmann's constant, $T>0$ temperature, $x=h\nu/kT$, $n=1/(e^x-1)$. $\lambda=h/2\pi$ is the constant linking energy and rate of evolution. $a$ lowers the light by one step, $N$ counts steps.
+
+\heading{Method}
+A premise is called needed when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Otherwise it is unresolved. Verdicts hold within the listed set. An affine function is a straight line, possibly with an offset.
+
+\heading{Registry}
+A01 thermal premises (F01); A02 dynamical premises (F02); A03 thermal mode added (F03). F04 is the price in premises and F05 compares with earlier cases. F01--F05 are the same numbers as in run R280.
+
+\newpage\banner{F01 / THERMAL ROUTE}
+\titleline{Balance with hot light}
+\textbf{Premises.} \textbf{RLU} radiative jump probabilities per unit time are $c+bu$ up and $A+Bu$ down; $c,b,A,B\ge0$ depend neither on $T$ nor on the light; $b>0$. \textbf{CSB} $P_2/P_1=(g_2/g_1)e^{-\Delta E/kT}$. \textbf{RDB} $P_1(c+bu)=P_2(A+Bu)$. \textbf{PLK} $u=\kappa n$, $\kappa=8\pi h\nu^3/c^3$. Setting: $\Delta E>0$ independent of $T$, $u\ge0$ finite, isotropic unpolarised equilibrium light (part of PLK), one sharp line (width $\ll kT/h$). $g_1B_{12}=g_1b$, $g_2B_{21}=g_2B$.
+
+\textbf{Result 1.} Put $\Delta E=rh\nu$. With $y=1/n$ the premises give $g_1(cy+b\kappa)(1+y)^r=g_2(Ay+B\kappa)$ for all $y>0$. The right side is affine, so the second derivative of the left vanishes: $r(1+y)^{r-2}[c(r+1)y+2c+(r-1)b\kappa]=0$. Hence $c=0$ and $r=1$, and comparing coefficients
+\[
+\boxed{c=0,\quad\Delta E=h\nu,\quad g_1B_{12}=g_2B_{21},\quad A_{21}/B_{21}=8\pi h\nu^3/c^3.}
+\]
+The frequency condition and the absence of upward jumps in the dark are results.
+
+\textbf{Result 2 (no Planck law).} Add \textbf{UBU}: $u$ is unbounded as $T\to\infty$. With $q=e^{-\Delta E/kT}$, balance reads $u(g_1b-g_2qB)=g_2qA-g_1c$. As $u\to\infty$, $q\to1$, so $g_1b=g_2B$. As $q\to0$ the left side $u\,g_1b$ is nonnegative, so $c=0$. Hence $u=(A/B)/(e^{\Delta E/kT}-1)$.
+
+\textbf{Result 3.} Add \textbf{WSC}, $u=\nu^3f(\nu/T)$ for every atom, and \textbf{RJL}, $u/(8\pi\nu^2kT/c^3)\to1$ at high $T$. RJL implies UBU, so UBU is redundant here. With $\alpha=A/B$, $d=\Delta E/k\nu$, $s=\nu/T$, $\nu^3(e^{ds}-1)/\alpha$ is independent of $\nu$; its first two derivatives at $s=0$ make $d$ and $\alpha/\nu^3$ constant. RJL fixes the constant: Planck's law.
+
+\heading{Countermodels (needed premises)}
+\small
+\textit{Result 1, $g_1=g_2=1$.} RLU: up $\beta u^2$, down $\beta u(u+\kappa)$; Planck balance, and no jump in the dark. CSB: $B=0$, $P_2/P_1=b\kappa n/A$. RDB: a one-way drain $2\to1$ of rate $\delta$ without light, $A=b\kappa-\delta$. PLK: Wien's $u=\kappa e^{-x}$, $B=0$, $A=b\kappa$. Fixed gap: $b=1$, $B=2$, $A=2\kappa$, $\Delta E=h\nu+kT\ln2$.\\
+\textit{Results 2, 3,} $u=\nu^2T$ (units $8\pi k/c^3=1$), which meets UBU, WSC, RJL. RLU: up $u$, down $ue^x$. CSB: up $2u$, down $\nu^3+u$, weights in that ratio. RDB: the same rates, thermal weights, drain $2ue^x-\nu^3-u>0$. UBU (Result 2): the Wien model. WSC: $u=\nu^4/(e^{\nu^2/T}-1)$, gap $\propto\nu^2$, $A/B=\nu^4$; keeps RJL. RJL: twice Planck.
+\normalsize
+
+Equal filling of sublevels follows from CSB. The sharp line is \textbf{unresolved}: with two frequencies, Einstein's ratios do not balance Planck light exactly, and no model with other ratios was built.
+
+\newpage\banner{F02 / DYNAMICAL ROUTE}
+\titleline{No temperature: one atom, one operator of light}
+\textbf{JQM} one unitary quantum evolution. \textbf{LCP} absorption and emission use one lowering operator $a$, the same for all sublevels, up to the adjoint supplied by JQM: absorption couples through $\sigma_+\otimes a$. \textbf{GLD} golden-rule rates. \textbf{STP} energies in steps $N=0,1,\dots$, $[N,a]=-a$. \textbf{LOW} one state on step 0. \textbf{NTP} no highest step. \textbf{ABL} $\langle a\dg a\rangle=\beta+\alpha\langle N\rangle$, $\alpha>0$, for every state.
+
+Summing over final states, $\up\propto\langle a\dg a\rangle$ and $\dn\propto\langle aa\dg\rangle$, with the same atomic factor $|M|^2$. With sublevels equally filled (\textbf{SUB}) this gives $g_1B_{12}=g_2B_{21}$.
+
+\textbf{Theorem.} $a$ kills step 0, so $\beta=0$ and $a\dg a=\alpha N$. On step $n+1$ this is $\alpha(n+1)\ne0$, so $a/\sqrt{\alpha(n+1)}$ maps step $n+1$ isometrically into step $n$: $g_{n+1}\le g_n$. With $g_0=1$ and no highest step every $g_n=1$, the map is onto, and
+\[
+\boxed{a\dg a=\alpha N,\qquad aa\dg=\alpha(N+1),\qquad[a,a\dg]=\alpha,\qquad\mbox{one state per step.}}
+\]
+This exchanges premises. Given STP, ABL with LOW and NTP is equivalent to $[a,a\dg]=\alpha$ with one state per step. \textbf{Demanded for every state, ABL is the commutator, and so the result, in other words.}
+
+\textbf{Ratio.} Atoms point at random or light is isotropic (\textbf{ISL}); $u$ counts energy above step 0 (\textbf{UEX}), $u=\rho\lambda\omega\bar n$; the mode density is $\rho=8\pi\nu^2/c^3$ (three dimensions, large space, two polarisations; standard counting, source not opened). Let $K$ be the atomic factor $|M|^2$ with its rate constant, summed over the modes near $\nu$ per unit $u$-interval. With $Bu=K\alpha\bar n$ and $A=K\alpha$,
+\[
+\boxed{A_{21}/B_{21}=\rho\lambda\omega=8\pi h\nu^3/c^3.}
+\]
+\textbf{Gap.} GLD requires the atom's frequency to equal $\omega$. If atom and light share one $\lambda$ (\textbf{LAM}), $\Delta E=h\nu$. \textbf{Half.} If also $a=(\omega x+ip)/\sqrt{2\omega}$ and $E+c_E=\frac12(p^2+\omega^2x^2)$ (\textbf{CQF}), then $\alpha=\lambda$ and the offset is $h_0=1/2$. Without CQF, $h_0$ is free.
+
+\heading{Countermodels}
+\small
+ABL: $r_n=n^2$; or the Wigner oscillator with $h_0=1/4$, $a\dg a=0,\frac12,2,\frac52,4,\dots$. STP: $a=U\sqrt N$, $U$ a permutation fixing the vacuum; the vacuum emits nothing. LOW: a second lowest state not reached by $a\dg$. NTP: a cut ladder. LCP: two upper sublevels, $V=|e_1\rangle\langle g|a_1+|e_2\rangle\langle g|a_2+{\rm h.c.}$; absorption is $N$ and $A/B$ doubles. JQM: emission through $\sqrt2a\dg$ (not Hermitian). SUB: matrix elements $1,3$, one sublevel filled. UEX: include $\frac12$ step in $u$, then $A/B=\rho\lambda\omega/2$. ISL: a beam on a fixed dipole, factor 3. Large space: a cavity with density $F\rho$. Dimension, polarisations: other $\rho$. LAM: the atom has $\lambda'\ne\lambda$. CQF: any $h_0$ with $a\dg a=N$. GLD: \textbf{unresolved}.
+\normalsize
+
+\textbf{Failed hint.} Equal steps with a lowest state do not give the $+1$: the Wigner oscillator has both, and $aa\dg-a\dg a$ alternates between $2\lambda h_0$ and $2\lambda(1-h_0)$.
+
+\newpage\banner{F03 / WHAT IS INDEPENDENT}
+\titleline{Which route contains which}
+\textbf{Balance does not test the commutator.} Take any field with $[N,a]=-a$, any number of states per step, a thermal mode $\rho=e^{-xN}/Z$ and finite traces. Moving the trace from step $n$ to step $n+1$ gives
+\[
+\boxed{\langle aa\dg\rangle=e^{x}\langle a\dg a\rangle,}
+\]
+so a thermal atom is in balance with it. This needs neither one state per step nor a commutator. The Wigner oscillator balances too; its rates are not affine in $u$.
+
+\textbf{Dynamical premises and a thermal mode} give $\bar n=1/(e^x-1)$, hence Planck's law and affine rates; with no other channel and a sharp line they give the atom's weights and balance. The thermal premises say nothing about the field's states. If affine absorption is demanded for every state of a mode, it equals ABL.
+
+\heading{Can spontaneous emission be absent?}
+\textbf{Dynamical route.} Emission from the lowest state is $\|a\dg|0\rangle\|^2$, and unitarity makes $\langle v|a\dg|0\rangle$ the conjugate of the absorption amplitude $\langle0|a|v\rangle$. So it is present whenever light can be absorbed from the first step into the lowest state. A highest step does not remove it: the top state emits nothing into the mode, the empty mode still does. It can be absent if $a$ does not change the step by one, for a second lowest state, or for classical light.
+
+\textbf{Thermal route} (RLU, CSB, RDB, light at every $T$). If $A=0$, then $c+u[b-(g_2/g_1)qB]=0$; at small $q$ the bracket is positive, so $u=0$. Hence $A>0$.
+
+\textbf{Outside these premises} it can be absent: an external classical field gives equal rates up and down and $A=0$, and a thermal atom then balances only at infinite temperature or with no light; rates quadratic in $u$ balance Planck light and do nothing in the dark.
+
+\heading{Rayleigh--Jeans light}
+With $u=\alpha/x$ and a thermal atom, $g_1b\alpha=g_2e^{-x}(Ax+B\alpha)$. No constants with $b>0$ satisfy this at all $T$. Order by order at small $x$: $g_1b=g_2B$, then $A=B\alpha$. So $A$ is not needed at leading order and is needed at the next one.
+
+\heading{One state per step and the balance}
+Balance does not need it. The mean energy of a thermal mode does. A measured statement that emission is absorption plus a constant, read for every state, is the commutator; it is not an independent check of the state count.
+
+\newpage\banner{F04 / PRICE}
+\titleline{What leaves the premise list}
+The register read at commit 1394edc holds 275 entries in use. OSP (one state per step) and CWT (every mode has Boltzmann weight) occur in FR20 only; CSB in FR29, FR31 and FR42.
+
+\textbf{OSP.} Redundant given STP, LOW, NTP and ABL, by exchange: three new premises for one entry. FR47 already derives it from other premises.
+
+\textbf{The atom route for FR20.} Let thermal atoms, one with a line at every frequency, exchange light by the rates of F02; then $u=(A/B)/(e^x-1)$.
+\begin{center}
+\begin{tabular}{ll}\toprule
+leaves & CWT, OSP, EJO ($E=$ action $\times$ frequency)\\
+enters, already registered & CSB, EGN, AEQ, VEC\\
+enters, new & LCP, GLD, LOW, NTP, ABL, RDB\\
+also used, new & JQM, ISL, sharp line, LAM\\
+stays & QNT, SPC, NOO, DIM, LCA, SCL\\ \bottomrule
+\end{tabular}
+\end{center}
+The count goes to at least 278. Unitary evolution, isotropy, the sharp line and one constant for atom and light (LAM, needed for $\Delta E=h\nu$) take it to 282. An atom at every frequency is also used and not counted; no upper bound is claimed. \textbf{The list gets longer.} Result 1 of F01 uses Planck's law and therefore must not replace any premise of FR20. Taking Einstein's ratios themselves as a premise would shorten the list, but they are a forbidden input.
+
+\textbf{CSB} in FR29, FR31, FR42 concerns friction, stored energy and molecules. No replacement was found: unresolved.
+
+\textbf{Bookkeeping.} CWT reads as CSB applied to each mode. Merging the two rows would give 274. That is a choice about the register, not a result about rates, and it is not done here.
+
+\heading{Steps and exponent; transition probabilities}
+The linear coupling moves one step per jump, as in FR47, where the separate premise for this is redundant. Fixed jump probabilities (KER) are used inside RLU; removing them is unresolved.
+
+\newpage\banner{F05 / COMPARISON AND TEST}
+\titleline{Earlier cases, alternatives, one experiment}
+\begin{center}
+\begin{tabular}{lp{112mm}}\toprule
+case & link\\ \midrule
+FR18 & supplies the atom's thermal weights\\
+FR20 & supplies Planck's law and Wien's scaling; Result 2 runs the other way\\
+FR47 & supplies equal steps; its ladder alone does not give the $+1$\\
+FR49 & a no-work demand can supply the thermal weight; a drained atom lies outside it\\ \bottomrule
+\end{tabular}
+\end{center}
+\heading{Consistent alternatives}
+Classical light with a quantum atom. Wigner oscillator modes: thermal balance holds, rates are not affine in the energy. Nonlinear rates: Planck balance without spontaneous emission. Modes holding at most one quantum: rates $bu$ up, $A-bu$ down, $u=\alpha/(e^x+1)$. A cavity or waveguide, where $A$ follows the mode density. A drain or pump, with thermal atoms and other ratios.
+
+\heading{One experiment (cited, not fitted)}
+A Rydberg atom between conducting planes that remove the modes at its transition frequency: the natural lifetime grows at least twentyfold and emission turns off at the cutoff [1]. This separates a fixed $A$ from an $A$ set by the available modes, which is the premise of a large space. It does not measure $B$, Planck's law, balance or the commutator. It does not separate quantum from classical light: a classical antenna between planes also radiates less (from memory). Only the abstract was read, through a summarising tool.
+
+\newpage\banner{ROUTES, CHECKS AND OPEN QUESTIONS}
+\titleline{Failed attempts, corrections, next step}
+\heading{Number states}
+ABL covers number states. FR47 cites Brune et al.\ [2]: oscillation frequencies of an atom with 0 to 3 photons in a cavity stand as $1:\sqrt2:\sqrt3:2$, linearity at low photon number. No uncertainties are stated there, it is a single sharp mode, and it was not opened in this run.
+
+\heading{Alternative routes}
+The thermal and dynamical routes use different premises. They agree by construction on the ratios and are not independent confirmations of one another, since linear absorption enters both.
+
+\heading{Verification}
+Exact symbolic and rational checks: \texttt{python experiments/R280/check.py}. They cover the identities and the hand-coded countermodels; ladder checks use finite truncations of the general proofs. No simulation and no new measurement was made. An internal review by a separate worker re-derived the main results and checked the price. It is not peer review.
+
+\heading{Corrections and failed attempts}
+The first version listed unboundedness as needed on the route where the classical value already implies it; used a Wien-scaling countermodel that also broke that value; said a finite ladder can lack spontaneous emission; presented the commutator as removed without saying that linear absorption equals it; used a coupling that was not unitary; did not derive the gap on the dynamical route; left the sharp line, the sublevel filling, the definition of $u$ and the quadratic energy form unnamed; and gave a lower bound of the price as if it were exact. A second round found that a countermodel for one lowering operator broke linear absorption, that isotropy was called redundant from unlisted premises, and that the shared constant was not counted. A drain with constant two-way rates was tried as a countermodel to balance and fails. No model with $\Delta E\ne h\nu$ exists under the thermal premises.
+
+\heading{Open questions}
+Why absorption is linear in the light's energy for every state. A model that drops only the golden rule, or only the sharp line. Single modes, strong coupling and coherences. A derivation of one $\lambda$ for atom and light within this route. Next decisive step: a test of linearity on number states with stated uncertainties and higher photon numbers.
+
+\heading{References}
+\small
+{\sloppy [1] R. G. Hulet, E. S. Hilfer, D. Kleppner, Phys. Rev. Lett. 55, 2137 (1985); journals.aps.org/prl/abstract/10.1103/PhysRevLett.55.2137. [2] M. Brune et al., Phys. Rev. Lett. 76, 1800 (1996), doi:10.1103/PhysRevLett.76.1800 (as cited in FR47; not opened).\par}
+Repository: run R280, case page FR57, cases FR18, FR20, FR47, FR49.
+\finalpage
+\end{document}

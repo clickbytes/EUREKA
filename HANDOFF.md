@@ -1439,3 +1439,18 @@ Unresolved: 34 entries of the premise list among those tried, each with its obst
 ~~~
 
 Next action: the fifth wave R278–R281.
+
+## 2026-12-24 · Session 39 · R278–R281
+
+[Summary](FINDINGS/session-39.md). Plan 061a054. Evidence E-233–236, papers P167–P170.
+
+Decision for the owner: whether FR34 may be restated with the gravity equation ([R281 F04](experiments/R281/F04.md)). Until then the flux law stays.
+
+Unresolved: why absorption is proportional to energy in every state (FR57), one constant for both polarisations (FR55), the premises of the scattering matrix (FR56), the exact largest mass (FR58).
+
+~~~sh
+for n in 278 279 280 281; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: R282, then the sixth wave R283–R286.

@@ -1,0 +1,59 @@
+{
+  "paper": "P170",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "The gravity equation G+Lambda g = 8 pi G T/c^4 with the premises of case FR09, G>0, weak static fields for F01.",
+    "A02": "Static spherical star of finite radius and bounded density, Lambda=0; ideal cold electron gas (relativistic, hbar>0, two per state, local, isotropic pressure); ions give rest mass only; no other force, no magnetic field, zero temperature, fixed composition.",
+    "A03": "A02 near the limit: x_c much larger than 1, eps x_c much smaller than 1, comparison at fixed central density.",
+    "A04": "Owner revision of case FR34, with the weak-field reading of FR08 and the field-equation derivation for FR27; ledger at commit 1394edc with the substitution graph of R272.",
+    "A05": "Countermodels: one premise of A01 and A02 broken at a time, limit eps to 0."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Weak fields",
+      "status": "PROVEN",
+      "parents": ["A01"],
+      "expression": "Lap Phi = 4 pi G (rho + 3p/c^2); flux of grad Phi conserved outside matter",
+      "domain": "leading order in weak static fields",
+      "check": "R281"
+    },
+    {
+      "id": "F02",
+      "model": "Bound and limit",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "P143/F01"],
+      "expression": "M<0.99431 M_*; sup M/M_* -> 1; estimate M/M_*=1+2eps-a/x^2-beta eps x",
+      "domain": "gravitational mass, mu_e=2; bound and limit proven, maximum estimated; rest mass not bounded",
+      "check": "R281"
+    },
+    {
+      "id": "F03",
+      "model": "Newtonian error",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F02"],
+      "expression": "(M_N-M)/M_* = 10.1 GM/(R c^2) - 2 eps",
+      "domain": "first order, near the limit",
+      "check": "R281"
+    },
+    {
+      "id": "F04",
+      "model": "Price",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F01", "F02"],
+      "expression": "FLX stays; if FR34 is revised: 103 -> 102, FLX and SRM leave",
+      "domain": "a revision of a case, not a derivation of its old claim",
+      "check": "R281"
+    },
+    {
+      "id": "F05",
+      "model": "Premise matrix",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F02"],
+      "expression": "NEEDED: KRE QKE XCL ATT NOF ZLA NMG CLD FXC; REDUNDANT: FLX SRM; rest UNRESOLVED",
+      "domain": "the revised claim; continuity arguments imported",
+      "check": "R281"
+    }
+  ]
+}
