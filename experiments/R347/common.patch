@@ -1,0 +1,578 @@
+diff --git a/docs/bridges.md b/docs/bridges.md
+index 6989955..9b331c2 100644
+--- a/docs/bridges.md
++++ b/docs/bridges.md
+@@ -34,17 +34,17 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](../proofs/core_numbers.py). Gr
+ - **N2 (computed).** MICROSCOPE's η(Ti, Pt) = [−1.5 ± 2.3 ± 1.5] × 10⁻¹⁵ (Touboul et al. 2022, arXiv:2209.15487 **[abstract]**), at |central| + 2σ, gives |d ln(v/Λ)/dU| < 2.5 × 10⁻¹² (by DD eq. 112 this is the rate at which the ratio of the two scales may follow the Newtonian potential).
+ - **N3 (computed).** Between the Earth's surface and infinity v/Λ differs by less than 1.7 × 10⁻²¹; in the Sun's field at 1 au by less than 2.4 × 10⁻²⁰.
+ - **N4 (computed, conditional).** If ln(v/Λ) moved by 0.02 since recombination (the size C-0011 of mass-confusion quotes) while the field moved by Δφ = 1 (reduced Planck units), the universal coupling must satisfy |d_g*| < 1.2 × 10⁻¹⁰: d_g must cancel −0.093 (d_h − d_g) to 7 × 10⁻⁸. For Δφ = 0.1, to 7 × 10⁻¹⁰.
+-- **N5 (computed).** One table of what each kind of measurement allows for ln(v/Λ), using d ln(m_e/m_p) = 0.952 d ln(v/Λ) (the proton's quark-mass fraction 0.048, DD eq. 64):
++- **N5 (computed).** One table of what each kind of measurement allows for ln(v/Λ), using d ln(m_e/m_p) = 0.952 d ln(v/Λ) (the proton's quark-mass fraction 0.048, DD eq. 64; this counts only the u and d quarks, and with the strange quark, FLAG 2024 fractions 0.093 to 0.109, the factor is about 0.91 to 0.89 and the bounds from clocks and quasars weaken by 5 to 7 %, not included below):
+ 
+ | Measurement | Bound on the shift of ln(v/Λ) | Source **[abstract]** |
+ |---|---|---|
+ | free fall, Ti−Pt | < 2.5 × 10⁻¹² per unit potential | Touboul et al. 2022 |
+ | Yb⁺ against Cs clocks, coupling to potential | < 1.0 × 10⁻⁶ per unit potential | Lange et al. 2021, arXiv:2010.06620, PRL 126, 011102 |
+-| Yb⁺ against Cs clocks, drift today | < 8.4 × 10⁻¹⁷ per year | same |
++| Yb⁺ against Cs clocks, drift today | < 1.04 × 10⁻¹⁶ per year | same; computed from the measured frequency ratio −3.1(3.4) × 10⁻¹⁷ per year at fixed α and Yukawa couplings |
+ | H₂ absorption in quasars, z = 2.0 to 4.2 | < 5.3 × 10⁻⁶ in total (3σ) | Ubachs et al. 2016, arXiv:1511.04476, Rev. Mod. Phys. 88, 021003 |
+ | CMB with BAO, z ≈ 1100 | < 1.9 × 10⁻² in total (m_e alone varied, central +0.0039 ± 0.0074) | Hart and Chluba 2018, arXiv:1705.03925, MNRAS |
+ 
+-**What bridge 2 decides.** The free-fall bound is five to six orders stronger than the clocks on the same coupling, as DD foresaw for α. A shift of v/Λ of a few percent at recombination is not excluded by the CMB with BAO at 2σ, but it must fall by a factor of more than 3,000 by z ≈ 4 (quasars), and the field that carries it must have a universal coupling tuned to zero to about one part in 10⁷ or better (N4). The core of the theory (O6) thus has its refutable form: **any non-universal breaking of scale today is below 2.5 × 10⁻¹² per unit potential; a cosmological one needs a switch-off and a tuning, both stated as numbers.** Novelty: *known* mechanism (DD; Uzan); the table and the tuning number for the recombination electron are this repository's arithmetic, not searched for as prior art.
++**What bridge 2 decides.** The free-fall bound is five to six orders stronger than the clocks on the same coupling, as DD foresaw for α. A shift of v/Λ of a few percent at recombination is not excluded by the CMB with BAO at 2σ, but it must fall by a factor of more than 3,000 by z ≈ 4 (quasars), and the field that carries it must have a universal coupling tuned to zero to about one part in 10⁷ or better (N4). The core of the theory (O6) is thus bounded: **any non-universal breaking of scale today is below 2.5 × 10⁻¹² per unit potential; a cosmological one needs a switch-off and a tuning, both stated as numbers.** Novelty: *known* mechanism (DD; Uzan); the table and the tuning number for the recombination electron are this repository's arithmetic, not searched for as prior art.
+ 
+ **Caveats.** (i) In DD's framework a change of v with a fixed high-scale QCD coupling also changes Λ through the heavy-quark thresholds; the model here treats v and Λ as independent and so bounds the combination that moves relative to Λ. (ii) The CMB row varies m_e alone; in the two-origin model the proton moves by 4.8 % of the shift as well, which is neglected there. (iii) All bounds except DD are from abstracts.
+ 
+diff --git a/docs/correspondence.md b/docs/correspondence.md
+index 4549e19..ee27a27 100644
+--- a/docs/correspondence.md
++++ b/docs/correspondence.md
+@@ -27,7 +27,7 @@ The two theories are not two languages for the same content: objectivity contain
+ | Λ, a constant of nature. | Λ = κ⟨T⟩/4 + ΔΛ. GR with any Λ is local sequestering with ΔΛ = Λ − κ⟨T⟩/4 (E4). The global form (ΔΛ = 0) is GR with one extra global equation. | **proved** (E4, C1, C5); the choice of form is **open** |
+ | Spatial curvature k, a free initial condition. | In the global form k > 0 is required (H5, H6). Its size bounds the residual Λ (H8). | **proved** under the global form |
+ | G (or M_Pl), a constant. | The unit. Every mass is read as m/M_Pl. Under sequestering this ratio is set by the history (G1 to G3). | **proved** (F3, G1 to G3) |
+-| v, Λ_QCD, the masses of the Standard Model: constants. | Ratios v/M_Pl and Λ_QCD/M_Pl, which the selection rule asks to be fields. GR is the sector where they are frozen: then every clock ratio is constant (E7). | the rule is a **postulate** (F4); the frozen sector is **proved** (E7); the observable part is O6 |
++| v, Λ_QCD, the masses of the Standard Model: constants. | Ratios v/M_Pl and Λ_QCD/M_Pl, which the selection rule asks to be fields. GR is the sector where they are frozen: then every ratio of matter clocks is constant (E7). | the rule is a **postulate** (F4); the frozen sector is **proved** (E7); the observable part is O6 |
+ | Coordinate time t in cosmology. | A label (change 4). Only the order of records and ratios of rates are objective. | **imported** (time-matters D1, D5) |
+ | The renormalisation scale μ: not part of GR. | Change 5. A quantity that moves with the regulator (everything physical fixed) is not objective (B7). | **proved** (B6, B7) |
+ 
+@@ -35,7 +35,7 @@ The two theories are not two languages for the same content: objectivity contain
+ 
+ The two theories make the same predictions wherever both of these hold:
+ 
+-1. the ratios v/M_Pl and Λ_QCD/M_Pl are constant in space and time (no O6 signal; E7: then every clock ratio is constant, and the condition is about objective ratios, not units);
++1. the ratios v/M_Pl and Λ_QCD/M_Pl are constant in space and time (no O6 signal; E7: then every ratio of matter clocks is constant, and the condition is about objective ratios, not units);
+ 2. Λ is treated as a measured constant (O5 in its local form, or GR).
+ 
+ Under (1), E2 shows that any remaining universal variation of scale is absorbed into the metric as far as matter can tell; gravity then carries one extra scalar, which must be as weak as the tests of GR require. Under (2), E4 shows that the field equations coincide. Every test of GR so far is therefore also a test that the theory of objectivity passes, provided the bounds of N2 and N5 hold.
+@@ -44,8 +44,8 @@ Under (1), E2 shows that any remaining universal variation of scale is absorbed
+ 
+ | Difference | What objectivity says | What GR says | How to tell them apart |
+ |---|---|---|---|
+-| Composition-dependent variation of scale | possible; it is the theory's only observable new content (O6). A free field cannot carry it across cosmic time above about 2 × 10⁻⁶ (N7); a decaying one can, within a window of lifetimes (N9) | excluded (Einstein equivalence principle: universality of free fall and local position invariance) | free fall (η < 2.5 × 10⁻¹² per unit potential, N2), clock ratios (N5); next, the ²²⁹Th nuclear clock, whose frequency moves with v/Λ_QCD about 10⁴ times faster than an atomic clock's (K_q = −1.19 × 10⁴, Fadeev, Berengut and Flambaum 2021) |
+-| The value of Λ | fixed by the history in the global form | free | a measured Ω_K ≥ 0 or a dark energy still constant at the turnaround ends the global form (H5, H8) |
++| Composition-dependent variation of scale | possible; it is the theory's only observable new content (O6). A free field cannot carry it across cosmic time above about 2 to 3 × 10⁻⁶ (N7); a decaying one can, within a window of lifetimes (N9) | excluded (Einstein equivalence principle: universality of free fall and local position invariance) | free fall (η < 2.5 × 10⁻¹² per unit potential, N2), clock ratios (N5); next, the ²²⁹Th nuclear clock, whose frequency moves with v/Λ_QCD about 10⁴ times faster than an atomic clock's (K_q = −1.19 × 10⁴, Fadeev, Berengut and Flambaum 2021) |
++| The value of Λ | fixed by the history in the global form | free | a measured Ω_K > 0 (open space) or a dark energy still constant at the turnaround ends the global form (H5, H8) |
+ | The fate of the universe | finite: a crunch, in the global form | any | the same tests |
+ | The meaning of time at T = 0 | no classical duration; the quantum clock is the running (A3) | proper time is defined for massive observers only; same conclusion for null curves | none: the readings agree |
+ 
+diff --git a/docs/decision-o5.md b/docs/decision-o5.md
+index 6325f8d..27a380f 100644
+--- a/docs/decision-o5.md
++++ b/docs/decision-o5.md
+@@ -12,15 +12,15 @@ O5 says that the vacuum curvature is fixed by the history of matter. Vacuum-ener
+ | Relation to GR | GR plus one global equation (E4) | exactly GR with a free Λ, plus the cancellation of the vacuum energy of matter loops (E4) |
+ | The universe | must be closed (H5, H6) and must recollapse | any curvature; may expand for ever |
+ | Today's acceleration | almost all of it must be a transient that decays before the turnaround (H8: the constant part is below 0.42 % of the observed Λ) | may be ΔΛ itself |
+-| The sign of the constant part | fixed by the history: negative for fluids (C3, Avelino 2014); positive with a light scalar and a high cutoff (H10) | free |
++| The sign of the constant part | fixed by the history: negative for fluids with p ≤ ρ/3 (C3, Avelino 2014); positive with a light scalar and a high cutoff (H10) | free |
+ | What the principle can say at the singular ends | a cutoff-independent bound (H11), with a physical cutoff in one model (H12) | nothing is needed: ΔΛ absorbs it |
+-| Refuted by | a measured Ω_K > 0 beyond errors (open space, k < 0; Ω_K = −k/(aH)², so closed space has Ω_K < 0); a dark energy that stays constant (w = −1) for good; a universe that does not recollapse | nothing cosmological; only O6 (N2, N5 to N11) can refute the theory |
++| Refuted by | a measured Ω_K > 0 beyond errors (open space, k < 0; Ω_K = −k/(aH)², so closed space has Ω_K < 0); a dark energy that stays constant (w = −1) for good; a universe that does not recollapse (the last two cannot be shown by any finite record) | nothing cosmological; only O6 (N2, N5 to N11) can refute the theory |
+ | Status of O5 | a prediction | a cancellation without a prediction |
+ | Results that count as predictions | H1 to H12, C3, C4, C6, and everything in the other column | E1 to E7, O6 with N2 to N11, the cancellation C1 |
+ 
+ ## What each choice commits the theory to
+ 
+-- **Global.** The theory makes two cosmological bets beyond GR: space is closed, and the present acceleration ends. Both are open to measurement now (Ω_K, w(z)). A robust detection of Ω_K > 0 (open space) would end the theory in this form; a flat universe can only be approached, never confirmed, so the test is one-sided. Planck 2018 with BAO allowed it (Ω_K = 0.0007 ± 0.0019). DESI DR2 with the CMB and w = −1 leans the other way, 2.1σ toward open space; with the dark energy left free that pull is gone (see *The data since*, below).
++- **Global.** The theory makes two cosmological bets beyond GR: space is closed, and the present acceleration ends. Only the first is open to measurement now (Ω_K); today's w(z) does not test the second, since the closure allows the change to come later. A robust detection of Ω_K > 0 (open space) would end the theory in this form; a flat universe can only be approached, never confirmed, so the test is one-sided. Planck 2018 with BAO allowed it (Ω_K = 0.0007 ± 0.0019). DESI DR2 with the CMB and w = −1 leans the other way, 2.1σ toward open space; with the dark energy left free that pull is gone (see *The data since*, below).
+ - **Local.** The theory keeps every result that does not need ΔΛ = 0: the whole correspondence with Einstein (E1 to E7), duration as accumulated scale breaking (P1 to P3), the trace anomaly (A1 to A3), and its one observable, O6 (N2 to N11). It gives up the claim to explain the value of Λ.
+ 
+ ## The data since (checked 2026-12-08)
+@@ -37,12 +37,12 @@ Caveats, not yet resolved here:
+ - CMB alone (Planck PR4 likelihoods) pulls the other way, 10³ Ω_K = −8.7 (+6.2/−5.6) [search summary, not read].
+ - DESI DR2 Results IV (arXiv:2607.27410, abstract only) gives 2.7σ (DESI + CMB) and 3.2σ (with SNe) for w₀w_a; its Ω_K was not read.
+ 
+-So, corrected: **the curvature pull against the global form exists only if the dark energy is a constant.** With the dark energy free, as the global form requires, closed space is not disfavoured and the w(z) data lean toward the transient. DESI DR2 does not refute the global form. The fork remains the author's. These numbers change neither column's proofs. The question of whether the transient can be a vacuum that steps down is worked in [discharge-plan.md](discharge-plan.md): a discharge changes the flux that ΔΛ is made of, so it belongs to the local form, and a late step fits the data half as well as CPL.
++So, corrected: **the curvature pull against the global form exists only if the dark energy is a constant.** With the dark energy free, as the global form requires, closed space is not disfavoured and the w(z) data are compatible with the transient but do not test it. DESI DR2 does not refute the global form. The fork remains the author's. These numbers change neither column's proofs. The question of whether the transient can be a vacuum that steps down is worked in [discharge-plan.md](discharge-plan.md): a discharge changes the flux that ΔΛ is made of, so it belongs to the local form, and a late step fits the data half as well as CPL.
+ 
+ ## What the electron literature and the crossing add (2026-12-16, SIRA K173, R178; for the author's decision, not a decision)
+ 
+ - **The crossing.** DESI's extended dark-energy paper (arXiv:2503.14743, text) says models without a crossing cannot yet be ruled out; flat thawing models trail w₀w_a by 7.8 to 14.9 in χ² (our subtraction of its Table 3), and reconstructions that assume no parametrisation also cross near z ≈ 0.5. The minimal global form (a negative constant plus fields with w ≥ −1, H13) cannot cross. So in flat space it costs 4 to 15 in χ² against CPL (3.6 to 8.5 for the late step-down fitted here).
+-- **What closes the gap in the literature.** (i) Curvature: Dinda and Maartens fit thawing quintessence in a curved background as well as w₀w_a; they call the models "open", and their Figure 5 (the realistic model oTQR) gives an initial curvature 10⁶Ω_Ki = 7.3 (+3.9/−3.4), positive, which converts (our arithmetic: initial redshift ≈ 1100 from their Ω_ri = 0.244, not stated in the text) to Ω_K0 ≈ +3.4·10⁻³ (+1.8/−1.6), open, about 2σ from flat. The global form allows only closed space (Ω_K < 0): this route is not available to it. DESI's own Ω_K for ΛCDM + Ω_K is on the open side (2.3 ± 1.1 · 10⁻³), and the H₀ world cup II gives Ω_K = 0.0015 ± 0.0016 for the electron-mass model. (ii) A varying electron mass: with Smith et al., thawing dark energy plus Δm_e/m_e ≈ 1 % trails CPL + m_e by about 1.5 to 3 in χ². N12 shows a quadratic coupling can carry such a shift without a hidden sector (window 9·10⁻³⁰ to 5·10⁻²⁹ eV for the free field, which has onset factor 3/2; the equivalence-principle bound is not yet shown to hold, SIRA V185 and M187).
++- **What closes the gap in the literature.** (i) Curvature: Dinda and Maartens fit thawing quintessence in a curved background as well as w₀w_a; they call the models "open", and their Figure 5 (the realistic model oTQR) gives an initial curvature 10⁶Ω_Ki = 7.3 (+3.9/−3.4), positive, which converts (our arithmetic: initial redshift ≈ 1100 from their Ω_ri = 0.244, not stated in the text) to Ω_K0 ≈ +3.4·10⁻³ (+1.8/−1.6), open, about 2σ from flat. The global form allows only closed space (Ω_K < 0): this route is not available to it. DESI's own Ω_K for ΛCDM + Ω_K is on the open side (2.3 ± 1.1 · 10⁻³), and the H₀ world cup II gives Ω_K = 0.0015 ± 0.0016 for the electron-mass model. (ii) A varying electron mass: with Smith et al., thawing dark energy plus Δm_e/m_e ≈ 1 % trails CPL + m_e by about 1.5 to 3 in χ². N12 shows a quadratic coupling can carry such a shift without a hidden sector (window 7·10⁻³⁰ to 5·10⁻²⁹ eV for the free field, which has onset factor 3/2; the equivalence-principle bound is not yet shown to hold, SIRA V185 and M187).
+ - **What this does to the choice.** Nothing is decided. If the global form is chosen, its test now has three parts that can be fitted together (thawing dark energy with a negative constant, closed space, Δm_e at recombination; SIRA M181, not yet run). If any of the fits needs open space or a crossing, the global form loses and the local form (C5) remains.
+ 
+ ## Recommendation (Claude's, not the author's)
+diff --git a/docs/summary.md b/docs/summary.md
+index 6a0ec49..8dcdef9 100644
+--- a/docs/summary.md
++++ b/docs/summary.md
+@@ -10,7 +10,7 @@ A statement about the world is **objective** exactly when it stays the same unde
+ 
+ - **Time is broken scale.** The trace of the energy-momentum tensor, T, measures how far matter is from having no scale. Integrated along a history, −T counts Compton ticks: ∫(−T) d⁴x = Σ m τ = ħ × (Compton phase) (P1). Light has T = 0 and carries no duration (P3). A bound clock reads its whole mass, binding included, when its own gravity is negligible (E6; E6b for hydrogen, E6d for the Dirac electron). A self-gravitating one reads Mc² − 6∫PN dV (E10).
+ - **Einstein is recovered.** General relativity is this theory with the mass ratios v/M_Pl and Λ_QCD/M_Pl frozen and Λ taken as measured (E1 to E7). Every test of general relativity is passed wherever the bounds N2 and N5 hold.
+-- **One new observable (O6).** If v/Λ_QCD varies, kinds of matter keep different time and fall differently. Today the drift is below 8.4 × 10⁻¹⁷ per year (N5). The ²²⁹Th nuclear clock is about 10⁴ times more sensitive (N6). A free field cannot have shifted v/Λ_QCD by more than about 2 × 10⁻⁶ since recombination (N7). The Damour–Nordtvedt attractor allows about 2 × 10⁻⁴, as an estimate for one coupling (N8). A shift at the percent level needs a field that loses its energy: a decaying field with a lifetime between about 0.37 Myr and 0.8 Gyr would do, and its products are allowed if its coupling is d > 0.026, at the price of a universal coupling tuned to about 4 × 10⁻⁸ (N9, N10). Decay through gravity is about 100 orders of magnitude too slow (N11), so such a field would need a hidden sector.
++- **One new observable (O6).** If v/Λ_QCD varies, kinds of matter keep different time and fall differently. Today the drift is below 1.04 × 10⁻¹⁶ per year (N5). The ²²⁹Th nuclear clock is about 10⁴ times more sensitive (N6). A free field cannot have shifted v/Λ_QCD by more than about 2 to 3 × 10⁻⁶ since recombination (N7). The Damour–Nordtvedt attractor allows about 3 × 10⁻⁴, as an estimate for one coupling (N8). A shift at the percent level needs a field that loses its energy: a decaying field with a lifetime between about 0.37 Myr and 0.8 Gyr would do, and its products are allowed if its coupling is d > 0.026, at the price of a universal coupling tuned to about 4 × 10⁻⁸ (N9, N10). Decay through gravity is about 100 orders of magnitude too slow (N11), so such a field would need a hidden sector.
+ - **One open choice (O5).** Under vacuum-energy sequestering, Λ = κ⟨T⟩/4 + ΔΛ (C5). With ΔΛ = 0, the global form, Λ is fixed by the history of matter. Space must then be closed (H5, H6), and the present acceleration must be transient. If that transient has decayed by the turnaround (H8's assumption), the constant part of Λ is below 0.42 % of the observed value. With ΔΛ free, the theory is exactly general relativity for cosmology. The choice is laid out in [decision-o5.md](decision-o5.md) and belongs to the author.
+ 
+ ![The principle, its five changes of description, how general relativity sits inside it, what objectivity adds, and where the correspondence stops.](figures/correspondence-map.svg)
+@@ -49,6 +49,6 @@ At singularities, results depend on a cutoff. By the principle (change 5) only w
+ 
+ ## How it can fail
+ 
+-- A composition-dependent drift of v/Λ_QCD above the bounds of N2 and N5 (or, once the nuclear clock has measured it, of N6) would rule out O6 as stated. So would a shift since recombination larger than N7 and N8 allow, unless the field that carries it decays.
++- A drift or a free-fall difference above the bounds of N2 and N5 would not end O6: it would be the effect O6 describes. N7 and N8 limit particular fields; a larger shift since recombination would count against those fields, not against O6.
+ - In the global form only: a measured Ω_K > 0 beyond errors, or a dark energy that stays constant for good.
+ - Anywhere: a contradiction between two rows of the dictionary (correspondence.md, section 5), or a proof that fails. The suite runs on every change.
+diff --git a/docs/theory.md b/docs/theory.md
+index f0a1d91..ab0619e 100644
+--- a/docs/theory.md
++++ b/docs/theory.md
+@@ -39,7 +39,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**,
+ - For radiation and for anything without rest mass, T = 0 (proved, T1, T3).
+ - For a field, T is exactly its mass term: −m²φ² at conformal coupling (proved, T2).
+ - In quantum theory T also contains the β-functions (the trace anomaly; derived at one loop in A1 to A3).
+-- If the space-time average of curvature vanishes, the cosmological constant is Λ = κ⟨T⟩/4 (proved as a conditional, T4). The premise follows in global vacuum-energy sequestering (C1); the local version adds a free constant (C5). Which of the two the theory takes is the open choice of O5. With the global one, space must be closed (H5, H6), the residual Λ is negative for fluids (C3, H7), positive with a light scalar rolling into the singularities and a Planck cutoff (H10), and in either case below 0.42 % of the observed Λ (H8).
++- If the space-time average of curvature vanishes, the cosmological constant is Λ = κ⟨T⟩/4 (proved as a conditional, T4). The premise follows in global vacuum-energy sequestering (C1); the local version adds a free constant (C5). Which of the two the theory takes is the open choice of O5. With the global one, space must be closed (H5, H6), the residual Λ is negative for fluids with p ≤ ρ/3 (C3, H7), positive with a light scalar rolling into the singularities and a Planck cutoff (H10), and in either case below 0.42 % of the observed Λ (H8).
+ 
+ ## The principle as a selection rule
+ 
+@@ -50,11 +50,13 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
+ | | Postulate | Standing |
+ |---|---|---|
+ | O1 | There are two invariant structures: the causal one (light cones), which matter does not carry, and the breaking of scale T, which matter does carry. | T1 to T3 proved here; that clock rates can be assigned to matter and causal structure cannot is imported from time-matters (D3-001, D3-003) |
+-| O2 | Time is broken scale: objective duration is the scale breaking accumulated along a history; where T = 0 there is order but no duration carried by matter. | **a theorem for classical point matter** (P1 to P3: ∫(−T) d⁴x = Σ mᵢτᵢ, for any motion). Corrected by A3: above the electroweak transition rest masses vanish but T does not, so the early universe has the quantum clock, not the classical one. Open for fields in a quantum state |
++| O2 | Time is broken scale: objective duration is the scale breaking accumulated along a history; where T = 0 there is order but no duration carried by matter. | **a theorem for classical point matter** (P1 to P3: ∫(−T) d⁴x = Σ mᵢτᵢ, for any motion). Corrected by A3: above the electroweak transition rest masses vanish but T does not, so the early universe has the quantum clock, not the classical one. Open for fields in a quantum state. If "objective duration" is meant for all duration, gravity's included, it is a definition, or else doubtful, and not a result |
+ | O3 | Scale is broken from two sources: classically by masses (from the Higgs value v and the strong scale Λ_QCD), and by quantum running (β-functions). | **proved in a one-scale model** (A1, A2): the strong-scale mass is entirely the anomaly term; the Higgs-made mass is the classical term |
+ | O4 | Foundation: the Higgs self-coupling and its β-function vanish at the Planck scale (F1, F2). | **postulate.** Known from Shaposhnikov and Wetterich 2009. D3 and D4 below say what it gives |
+ | O5 | Closure: the vacuum curvature is fixed by the history of matter, Λ = κ⟨T⟩/4. | **derived under global sequestering** (C1: ⟨R⟩ = 0 follows); in the local version (C5) it holds only if a free flux constant ΔΛ vanishes, which that version leaves to observation; with O2 it becomes C3: Λ counts the Compton phase of all matter per unit 4-volume, with a minus sign. Sequestering itself (a finite history, a future collapse) is imported, not derived |
+-| O6 | Observability: time carried by matter can be seen only where scale is broken differently for different kinds of matter. | **proved** in the two-origin model (S1 to S4) |
++| O6 | Observability: in a model where only mass scales vary, comparing at one place clocks that do not run on gravity, and the fall of test bodies, reveals a change of scale only if it differs between kinds of matter. | **proved** in the two-origin model (S1 to S4) |
++
++O6 speaks of differences between kinds of matter. A change common to all masses, measured against the Planck mass, is not a change of units: comparisons between matter clocks cannot see it, but an orbit timed by atomic clocks can.
+ 
+ ## What is proved in this repository
+ 
+@@ -65,7 +67,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
+ | Id | Statement | Kind |
+ |---|---|---|
+ | S1 | A common change of the two mass scales multiplies every mass by one factor; every ratio is unchanged. | symbolic |
+-| S2 | For masses m = aΛ + bv, d ln(m_A/m_B) = (f_A − f_B) d ln(v/Λ), f the Higgs-made fraction of the mass. One number, v/Λ, carries everything two kinds of clock can compare. | symbolic |
++| S2 | For masses m = aΛ + bv, d ln(m_A/m_B) = (f_A − f_B) d ln(v/Λ), f the Higgs-made fraction of the mass (in general the log-slope d ln m/d ln v, which can lie outside 0 to 1). One number, v/Λ, carries everything two kinds of clock can compare. | symbolic |
+ | S3 | A body whose mass depends on position falls at rest with a = −c² ∂ ln m; two kinds differ by −c² (f_A − f_B) ∂ ln(v/Λ). Clocks and free fall test the same number. | symbolic |
+ | S4 | The matrix of rates of kinds i under conditions j has minors (a₁b₂ − a₂b₁)(Λ₁v₂ − Λ₂v₁): the kinds share one time exactly when they have one composition or v/Λ is constant. | symbolic |
+ | T1 | Perfect fluid: trace = −ρ + 3p; −ρ for dust, 0 for radiation. | symbolic |
+@@ -75,7 +77,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
+ | T5 | The Friedmann equations satisfy T4's identity. | symbolic |
+ | D1 | Radiation era: t = √(90/(32π³g)) M_Pl/T² = 2.34 × 10⁻⁷ s (GeV/T)² for g = 106.75. | symbolic + arithmetic |
+ | D2 | With v = 0 Higgs-made masses vanish, and the classical rate left is d ln T/dt = −1/(2t). (A3: the running still breaks scale.) | symbolic |
+-| D3 | Standard Model alone: λ(M_Pl) = 0 at a top pole mass of 170.97 GeV, where β_λ(M_Pl) = +1.3 × 10⁻⁴; at the measured 172.57 GeV, λ(M_Pl) = −0.0103. | numerical, three loops |
++| D3 | Standard Model alone: λ(M_Pl) = 0 at a top pole mass of 170.97 GeV, where β_λ(M_Pl) = +1.3 × 10⁻⁴; at 172.57 GeV (the average of direct measurements, which is not the same quantity as the pole mass; the pole mass from cross sections is 172.4 ± 0.7 GeV), λ(M_Pl) = −0.0103. | numerical, three loops |
+ | C1 | Under vacuum-energy sequestering (Kaloper and Padilla 2014, read in full) the premise of T4 is a consequence: the trace of their field equation averages to ⟨R⟩ = 0, and Λ = κ⟨T⟩/4. | symbolic |
+ | C2 | A constant vacuum energy drops out of the sequestered source exactly. | symbolic |
+ | C3 | **Ours (the reading).** With P1: Λ_res = −(κħ/4) Φ/V₄, Φ the total Compton phase of all matter in the history and V₄ its 4-volume. For a homogeneous average of fluids, ordinary matter and radiation can only make Λ_res ≤ 0 (known: Avelino 2014); a light scalar rolling into the singularities can make it positive (H10); averaging over collapsing cells instead can give a positive value (Lombriser 2019). | symbolic |
+@@ -86,7 +88,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
+ | H1 | **Ours.** In flat space a dust history with the residual Λ it produces is never self-consistent: \|Λ\| comes out as twice κ⟨ρ⟩/4 for every Λ. | symbolic |
+ | H2 | Closed space, dust, Λ → 0 (the cycloid): the ratio is 0, also inconsistent. | numerical |
+ | H3 | **Known (Avelino 2014, arXiv:1410.4555, read in full), reproduced as a gate for constant w.** With closed space a self-consistent dust history exists: at maximum expansion \|Λ\|/3 = 0.938 k/a²_max (matter term 1.938, curvature −1). Within this theory space must be closed. | numerical |
+-| H4 | **Ours.** Radiation (T = 0) does not enter ⟨T⟩ but lengthens the history; with a_eq/a_max ≤ 1/3400 it moves u* by 0.09 % (less than 10⁻³ of itself). The closed self-consistent history is insensitive to radiation. | numerical |
++| H4 | **Ours.** Radiation (T = 0) does not enter ⟨T⟩ but lengthens the history; with a_eq/a_max ≤ 1/3400 it moves u* by 0.09 % (less than 10⁻³ of itself). The closed self-consistent history is insensitive to radiation. Radiation is taken as traceless here and in C3; by A3 an interacting plasma has a trace, and its effect is not computed. | numerical |
+ | H5 | **Ours; corrects a statement of Kaloper and Padilla 2014.** Flat space, one fluid with −1 < w < 1/3: \|Λ\| / (κ⟨−T⟩/4) = 2(1−w)/(1−3w) > 1 for every Λ (exact, Wallis integrals). No flat history closes on itself; KP 2014 (arXiv:1406.0711, after their eq. 46) assert that one exists for k ≤ 0. | symbolic |
+ | H6 | **Ours.** Open space (k < 0) with dust: the same ratio is above 2 for every Λ. | numerical |
+ | C5 | In the local formulation of sequestering (Kaloper, Padilla, Stefanyszyn, Zahariade 2016, read in full) Λ = ⟨T⟩/4 + ΔΛ with ΔΛ = κ²⟨R⟩/4 free. C1 is its case ΔΛ = 0. C3 and H1 to H6 hold in the global version, or in the local one with ΔΛ = 0. | symbolic |
+@@ -101,20 +103,20 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
+ | E2 | **Known (Dicke 1962, via Faraoni and Nadeau 2007).** A mass varying in space in the same way for every body is, for matter, a metric Ω²g: the matter actions are identical. Only a composition-dependent variation is invisible to every choice of metric (O6). | symbolic |
+ | E3 | Proper time = Compton phase × ħ/(mc²): an identity, recorded for the dictionary (content in P1). | identity |
+ | E4 | Every GR solution with constant Λ is a local-sequestering solution with ΔΛ = Λ − κ⟨T⟩/4; the global form is GR plus Λ = κ⟨T⟩/4. | symbolic |
+-| E5 | A black hole's Hawking lifetime counted in its own Compton ticks is 3840π (M₀/m_Pl)⁴ (photon-only evaporation law, imported): a pure number, the objective form of the lifetime; about 8 × 10¹⁵⁵ for a solar mass. | symbolic |
++| E5 | A black hole's Hawking lifetime counted in its own Compton ticks is 3840π (M₀/m_Pl)⁴ (photon-only evaporation law, imported): a pure number, the objective form of the lifetime; about 8 × 10¹⁵⁵ for a solar mass. The hole's tick is a chosen reference frequency: O2 does not supply it, since a vacuum hole has zero trace outside the singularity. | symbolic |
+ | E5b | E5 for any emission law dM/dt = −g ħc⁴/(G²M²), g a pure number (species, greybody factors): the lifetime in ticks is (M₀/m_Pl)⁴/(4g). The fourth power and the absence of dimensionful constants do not depend on the emission physics; only the coefficient does. | symbolic |
+ | E5c | With the Bekenstein–Hawking entropy (imported), S/k_B = 4π(M/m_Pl)², the lifetime in the hole's own ticks is S²/(64π²g); for E5's law, 240 S²/π. A horizon's lifetime and its entropy are one pure number up to a constant. In Planck times the lifetime goes as S^(3/2), which is standard; in the hole's own ticks it goes as S². That is elementary, and one search did not find it stated; it is not called new. | symbolic |
+ | E6 | **Known (von Laue 1911).** For a stationary closed system the stresses integrate to zero (T^ij is a total divergence when ∂ₖT^ik = 0), so ∫(−T)d³x = Mc² with M the total mass, binding included: a bound clock reads its whole mass. The step ∂ₖT^ik = 0 holds in flat space without self-gravity; for a self-gravitating body see E10. | symbolic |
+ | E6b | **E6 for a quantum bound state** (non-relativistic hydrogen, energy eigenstates). The stresses integrate to 2⟨K⟩ + ⟨V⟩ = 0, which is the quantum virial theorem (known); checked on four explicit wave functions. So a hydrogen atom's clock reads its whole mass, binding included. Relativistic corrections: E6d. Not covered: radiative corrections and the proton. | symbolic |
+ | E6c | **E6's condition is isolation.** Radiation in a periodic box is stationary, but its stresses integrate to ρV, not zero, because von Laue's argument needs a vanishing flux through a boundary. Its −T integrates to zero: the box of light reads no mass, in agreement with P3. | symbolic |
+ | E6d | **The relativistic bound clock.** For the Dirac electron in a Coulomb field (ground state; nucleus external, QED trace anomaly left out), the ticks m⟨β⟩ equal the energy E = m√(1 − (Zα)²) exactly, to all orders in Zα. E6b is its non-relativistic limit. Known as the relativistic virial theorem of the Dirac–Coulomb problem. | symbolic |
+-| E7 | GR is the frozen sector. By S2 every clock ratio drifts as (f_A − f_B) d ln(v/Λ_QCD), so all clock ratios are constant exactly when v/Λ_QCD is frozen. The two ratios of F3 are invariant under change 2, so freezing them is objective, not a choice of units. | symbolic |
++| E7 | GR is the frozen sector. By S2, with f read as the log-slope of a clock's frequency in v (fixed α and Yukawa couplings, clocks that do not run on gravity), every ratio of matter clocks drifts as (f_A − f_B) d ln(v/Λ_QCD), so all ratios of matter clocks are constant exactly when v/Λ_QCD is frozen. The two ratios of F3 are invariant under change 2, so freezing them is objective, not a choice of units. | symbolic |
+ | E8 | **What light sees (2026-12-16; known physics: the conformal invariance of null rays and the optical metric; PPN γ for a conformally coupled scale is the Brans–Dicke relation).** Write a static metric as ds² = N²(−c²dt² + h): a rate field N times an optical geometry h. A null ray's travel time does not depend on N, so light (T = 0) reads h and matter at rest reads N. In the weak field light is bent by 2(1 + γ)GM/(bc²). If a share f of the Newtonian potential is a universal scale variation (E2) and the rest is metric of general-relativistic form, γ = 1 − 2f: matter falls with the whole potential, light sees 2(1 − f) of it. Pure scale gravity (f = 1) gives γ = −1, no bending at all. | symbolic |
+ | E8b | **Light bounds the universal scale share.** Cassini (Bertotti, Iess and Tortora 2003; value confirmed by search, not read in full): γ − 1 = (2.1 ± 2.3) × 10⁻⁵ at 1σ, so f ≤ 1.25 × 10⁻⁵ at 2σ for the Sun's potential (Brans–Dicke reading: ω ≥ 4.0 × 10⁴). This bounds the universal variation; N2 bounds the composition-dependent one (O6). | symbolic |
+ | E8c | **What space keeps when time is given to matter** (known physics in its parts: the optical metric's curvature fixes the light deflection, Gibbons and Werner 2008, arXiv:0807.0854, by search; our reading is the split of roles). In ds² = N²(−c²dt² + h) the causal order of events, which can signal which, depends on h only, because N² > 0; no clock is needed for it. In the weak field h = (1 + 4(1 − f)U)δ, and to first order its Ricci scalar is 32π(1 − f)Gρ/c². That is twice the curvature of the spatial metric of general relativity, 16πGρ/c², which the same computation reproduces. Light bending measures this curvature, and Cassini puts 1 − f within 1.25 × 10⁻⁵ of 1 (E8b). Time can be carried by matter (E9); space cannot be flat: it keeps a curved optical geometry and the causal order. | symbolic |
+ | E8d | **What light sees in strong gravity** (known physics: the optical geometry). Outside a static star of any compactness, the optical geometry is h = dr²/(1 − 2M/r)² + r²dΩ²/(1 − 2M/r). Its circles are smallest at r = 3M, where the circle is a geodesic of h: the photon sphere belongs to h alone. The optical distance to the horizon diverges logarithmically. A massive body feels (1 − 2M/r)(1 + L²/r²), whose rest-mass term is N² itself; its innermost stable orbit, 6M, needs N. Light reads h; matter reads N and h. | symbolic |
+-| E9 | **What matter reads and what only geometry reads** (answers N-03 and N-04 of the [Middle Ground intake](pressure-radiation-stress.md)). For a static perfect fluid d ln N = −dP/(ε + P), so the clock ratio between two places inside matter follows from the ordered readings of P and ε, with no G, radius or clock. For constant density N(ε + P) is constant exactly. The two stars of N-03 (2GM/(Rc²) = 9/25 and 16/25) both have P/ε = 1/10 somewhere inside, and their clock ratios to infinity are 8/11 and 6/11; the part read from matter is 10/11 in both, and the difference is the vacuum part √(1 − u) = 4/5 and 3/5, where P = 0 (N-04). | symbolic |
+-| E9b | **The clock rate is the inverse energy per particle** (Klein 1949, μ√g₀₀ constant; abstract read by search). For a cold star of one species, μ = dε/dn = (ε + P)/n, and d ln μ = dP/(ε + P). With the balance of E9, μN is constant: the clock rate at a place is the inverse of the energy per particle there, N(b)/N(a) = μ(a)/μ(b). This is time read from matter in the most literal form. Checked on a polytrope; constant density (E9) is its incompressible limit. Numerically, in a 1.4 M☉ SLy neutron star μN is constant to 1.5 × 10⁻⁶; the energy per baryon is 1.27 times higher at the centre (SIRA T98). | symbolic |
++| E9 | **What matter reads and what only geometry reads** (answers N-03 and N-04 of the [Middle Ground intake](pressure-radiation-stress.md)). For a static perfect fluid at constant v/Λ_QCD, d ln N = −dP/(ε + P), so the clock ratio between two places inside matter follows from the ordered readings of P and ε, with no G, radius or clock. For constant density N(ε + P) is constant exactly. The two stars of N-03 (2GM/(Rc²) = 9/25 and 16/25) both have P/ε = 1/10 somewhere inside, and their clock ratios to infinity are 8/11 and 6/11; the part read from matter is 10/11 in both, and the difference is the vacuum part √(1 − u) = 4/5 and 3/5, where P = 0 (N-04). | symbolic |
++| E9b | **The clock rate is the inverse energy per particle** (Klein 1949, μ√g₀₀ constant; abstract read by search). For a cold star of one species at constant v/Λ_QCD, μ = dε/dn = (ε + P)/n, and d ln μ = dP/(ε + P). With the balance of E9, μN is constant: the clock rate at a place is the inverse of the energy per particle there, N(b)/N(a) = μ(a)/μ(b). This is time read from matter in the most literal form. Checked on a polytrope; constant density (E9) is its incompressible limit. Numerically, in a 1.4 M☉ SLy neutron star μN is constant to 1.5 × 10⁻⁶; the energy per baryon is 1.27 times higher at the centre (SIRA T98). | symbolic |
+ | E10 | **E6 with gravity.** E6 sets ∂ₖT^ik = 0; with gravity the force density is not zero. For a static spherical star the field equation makes the Tolman integral ∫(ε + 3P)N dV equal to the surface flux, Mc²: what gravitates is ε + 3P. The trace integral, what keeps time by O2, is then Mc² − 6∫PN dV. In the weak field 6∫P dV = 2\|W\| (uniform sphere: a deficit of (6/5)GM/(Rc²)), about 10⁻⁹ for the Earth and tens of percent for a neutron star. Numerically, for SLy stars (SIRA T98) the Tolman integral is Mc² to 3 × 10⁻⁶, and the trace deficit is 0.22, 0.34 and 0.65 of Mc² at 1.0, 1.4 and 2.0 M☉. E6 holds when gravitational binding is negligible; E6b to E6d (atoms) are unaffected. | symbolic |
+ | E11 | **What light sees in an expanding universe.** Flat FRW is a conformal factor times Minkowski, ds² = a(η)²(−dη² + dx²). Maxwell's equations in it are exactly the flat ones, and null rays are straight lines. A comoving observer measures E = ω/a, so 1 + z = a_obs/a_em. In the other description, flat space with every mass proportional to a (E2; Wetterich 2013, arXiv:1303.6878, abstract), the photon keeps ω and an atomic line scales with the mass, giving the same 1 + z. Light alone does not see the expansion: the redshift is the ratio of the scale of matter at observation and at emission, which is O2 read on the largest scale. | symbolic |
+ | L1 | **The space of theories, ours as placed.** Special relativity goes to Newton as 1/c → 0: dτ/dt = √(1 − v²/c²) → 1, absolute time returns. | symbolic |
+@@ -140,60 +142,60 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
+ | F2 | A ratio of two scales is a scalar: invariant under common changes of units, pulled back by coordinates; a non-constant ratio cannot be made constant. | symbolic |
+ | F3 | With ħ, c, G, v, Λ_QCD the dimension matrix has rank 3: exactly two dimensionless ratios, v/M_Pl and Λ_QCD/M_Pl, are fixed constants of the Standard Model with gravity. | symbolic |
+ | P1 | For a point particle in any motion the space integral of −T is m dτ/dt; over time, ∫(−T) d⁴x = m τ: accumulated scale breaking is mass times proper time, ħ times the Compton phase. | symbolic |
+-| P2 | For a gas it is Σ mᵢτᵢ: the total number of Compton ticks times h, independent of coordinates. | symbolic |
++| P2 | For a gas it is Σ mᵢτᵢ: the total number of Compton ticks times h, independent of coordinates. For a gas held in a box (flat space, no self-gravity) this counts the particles only: their space integral of −T is E_gas − 3pV, and the walls carry the remaining 3pV beyond their own energy, so the closed box reads its whole energy (E6). | symbolic |
+ | P3 | A massless particle contributes zero for every trajectory. | symbolic |
+ | A1 | If a mass comes from dimensional transmutation, M = −β(g) ∂M/∂g: all of it is the β-function term of the trace. | symbolic |
+ | A2 | For m = aΛ + bv the anomaly term returns aΛ and the classical mass term bv: the two origins of S2 are the quantum and classical parts of the trace (O3). | symbolic |
+ | A3 | A plasma with p = T⁴F(g(T)) has trace ε − 3p = T⁴ β(g) F′(g): without rest masses scale is still broken, at the rate of the running. | symbolic |
+-| N1 | Our two-origin model is the dilaton framework of Damour and Donoghue 2010 with α fixed and every fermion mass following v: f_A − f_B equals their charge difference (their Table 1 reproduced to 0.2 %). | symbolic + gate |
++| N1 | Our two-origin model is the dilaton framework of Damour and Donoghue 2010 with α fixed and every fermion mass following v: f_A − f_B equals their charge difference (their Table 1 reproduced to 0.2 %). At fixed high-energy couplings α would itself move by about 1.9 × 10⁻³ of the relative change of v (one loop, good to some tens of per cent), so fixed α is a good but not an exact premise. | symbolic + gate |
+ | N2 | MICROSCOPE: the ratio v/Λ_QCD follows the Newtonian potential at a rate below 2.5 × 10⁻¹² per unit potential. | numerical |
+ | N3 | The same bound as a shift: ln(v/Λ) differs from its value far away by less than 1.7 × 10⁻²¹ at the Earth's surface and 2.4 × 10⁻²⁰ in the Sun's potential at 1 au. | numerical |
+ | N4 | A 2 % shift of v/Λ since recombination with a field excursion of one reduced Planck mass needs its universal coupling below 1.2 × 10⁻¹⁰, a cancellation to 7 × 10⁻⁸. | numerical, conditional |
+-| N5 | Bounds on ln(v/Λ) epoch by epoch: clocks today < 8.4 × 10⁻¹⁷ per year, quasars (z 2 to 4) < 5.3 × 10⁻⁶, CMB + BAO (z 1100) < 1.9 × 10⁻². | arithmetic on published bounds |
+-| N6 | **Ours, as a calculation.** The ²²⁹Th/⁸⁷Sr frequency ratio, measured to 1.06 × 10⁻¹² (Zhang et al. 2024), responds to v/Λ_QCD with K_q = −1.19 × 10⁴. A repeat of that measurement about 3 years later reaches N5's drift bound, provided its systematic uncertainty, which the authors have not yet given, stays at that level. This is a scenario of a single-point repeat at the 2024 precision; a trend fitted to a series, such as the 2025 data of Ooi et al. (SIRA D106), needs about 8 to 15 months of span at that cadence. The two are different scenarios, not a contradiction (SIRA note research/notes/E131-forecast.md, 2026-12-16). At 10⁻¹⁵ the limit is the present bound on the drift of α (K_α = −0.82 × 10⁴): 2.2 × 10⁻¹⁸ per year, 38 times below N5. To go further, α must be measured in the same comparison. **Follow-up 2026-12-16 (SIRA B108, corrected the same day):** a first repeat in the same lab already exists. Ooi et al. (arXiv:2507.01180, read) give a standard error of 280 Hz (1.4 × 10⁻¹³) on the mean frequency at 195 K over four months, with no systematic drift against ⁸⁷Sr; the Nature version (2026, by search) gives 220 Hz over seven months. A standard error of a mean is not a drift bound. A trend over the same span is about 3.5 times less well determined, which gives a 2σ bound on ln(v/Λ_QCD) of about 2.4 × 10⁻¹⁶ per year (1.1 × 10⁻¹⁶ for the Nature figure), 2.9 and 1.3 times weaker than N5. N6's expectation of a longer baseline stands. A fit by eye to the eight plotted points of their Figure 4a (SIRA B109) gives 3.3 × 10⁻¹⁶ per year, 3.9 times weaker than N5, and confirms the factor of 3.5 between the trend and the mean. A fit to the published ν(t) would replace these estimates. **Search level:** a 2026 review (arXiv:2606.26600) quotes the Yb⁺ E3/E2 limit on the drift of α as 1.8(2.5) × 10⁻¹⁹ per year, about 10 times below the 2.2 × 10⁻¹⁸ per year used above; this does not change any bound, since it stays far below N5 (8.4 × 10⁻¹⁷ per year). | numerical |
+-| N7 | **A calculation of a known kind, for a coupling linear in the field (for a quadratic coupling see N12).** A free massive field carrying ln(v/Λ_QCD) cannot shift it by more than about 2 × 10⁻⁶ between recombination and today without exceeding N5's drift bound, whatever its mass. If it oscillates since recombination, the bound is exact: ≤ 1.9 × 10⁻⁶ at m = H_rec, falling as 1/m. If it starts later, or still rolls, the estimates are 2.2 × 10⁻⁶ and 1.2 × 10⁻⁶. A shift of order 10⁻², the level the CMB tests, needs a field whose motion stops faster than Hubble friction can stop it (N4 prices one). | numerical |
+-| N8 | **Ours, as a general bound for linear damped motion.** If after recombination the field's amplitude falls as a^(−p) and it moves today at angular frequency ω₀, then Δ < drift × (1+z)^p / ω₀. This bounds the amplitude of the drift; for an oscillating field, a measurement taken near a turning point sees less. A shift of 10⁻² with ω₀ = H₀ needs p ≥ 1.29. The free field has p = 3/2 but ω₀ ≥ H_rec, so it fails. The attractor of Damour and Nordtvedt (imported) has p = 3/4, and with β = 1 it allows Δ < 2.4 × 10⁻⁴, so it fails too. A shift of order 10⁻² therefore needs energy to leave the field, by decay into radiation or particles; no such model is here. **Corrected 2026-12-16 (SIRA R178, M179): this holds only for a linear coupling.** A coupling quadratic in the field (δv ∝ φ², the axi-Higgs model of Fung et al. 2021, arXiv:2102.11257) makes the observable fall as a⁻³ and oscillate at 2m, and a shift of 10⁻² then needs no decay: see N12. N9 to N11 hold for a linear coupling only. | symbolic, numerical |
+-| N9 | **Ours, an estimate.** A field that also decays can carry a shift of 10⁻² since recombination past today's drift bound if its lifetime lies between about 3.7 × 10⁵ and 8 × 10⁸ years (m = H_rec). The quasar epoch then sees at most 1.3 × 10⁻⁶, below its bound. The decay products are not checked: their energy depends on the field's coupling, which N2 bounds only in combination (N4). | numerical |
++| N5 | Bounds on ln(v/Λ) epoch by epoch: clocks today < 1.04 × 10⁻¹⁶ per year (from the Yb⁺/Cs frequency ratio at fixed α and Yukawa couplings), quasars (z 2 to 4) < 5.3 × 10⁻⁶, CMB + BAO (z 1100) < 1.9 × 10⁻². | arithmetic on published bounds |
++| N6 | **Ours, as a calculation.** The ²²⁹Th/⁸⁷Sr frequency ratio, measured to 1.06 × 10⁻¹² (Zhang et al. 2024), responds to v/Λ_QCD with K_q = −1.19 × 10⁴. A repeat of that measurement about 2.4 years later reaches N5's drift bound, provided its systematic uncertainty, which the authors have not yet given, stays at that level. This is a scenario of a single-point repeat at the 2024 precision; a trend fitted to a series, such as the 2025 data of Ooi et al. (SIRA D106), needs about 7 to 13 months of span (scaled to the new bound, not refitted) at that cadence. The two are different scenarios, not a contradiction (SIRA note research/notes/E131-forecast.md, 2026-12-16). At 10⁻¹⁵ the limit is the present bound on the drift of α (K_α = −0.82 × 10⁴): 2.2 × 10⁻¹⁸ per year, 47 times below N5. To go further, α must be measured in the same comparison. **Follow-up 2026-12-16 (SIRA B108, corrected the same day):** a first repeat in the same lab already exists. Ooi et al. (arXiv:2507.01180, read) give a standard error of 280 Hz (1.4 × 10⁻¹³) on the mean frequency at 195 K over four months, with no systematic drift against ⁸⁷Sr; the Nature version (2026, by search) gives 220 Hz over seven months. A standard error of a mean is not a drift bound. A trend over the same span is about 3.5 times less well determined, which gives a 2σ bound on ln(v/Λ_QCD) of about 2.4 × 10⁻¹⁶ per year (1.1 × 10⁻¹⁶ for the Nature figure), 2.3 and about 1.1 times weaker than N5. N6's expectation of a longer baseline stands. A fit by eye to the eight plotted points of their Figure 4a (SIRA B109) gives 3.3 × 10⁻¹⁶ per year, 3.2 times weaker than N5, and confirms the factor of 3.5 between the trend and the mean. A fit to the published ν(t) would replace these estimates. **Search level:** a 2026 review (arXiv:2606.26600) quotes the Yb⁺ E3/E2 limit on the drift of α as 1.8(2.5) × 10⁻¹⁹ per year, about 10 times below the 2.2 × 10⁻¹⁸ per year used above; this does not change any bound, since it stays far below N5 (1.04 × 10⁻¹⁶ per year). | numerical |
++| N7 | **A calculation of a known kind, for a coupling linear in the field (for a quadratic coupling see N12).** A free massive field carrying ln(v/Λ_QCD) cannot shift it by more than about 2 to 3 × 10⁻⁶ between recombination and today without exceeding N5's drift bound, whatever its mass. If it oscillates since recombination, the bound is exact: ≤ 2.3 × 10⁻⁶ at m = H_rec, falling as 1/m. If it starts later, or still rolls, the estimates are 2.7 × 10⁻⁶ and 1.4 × 10⁻⁶. A shift of order 10⁻², the level the CMB tests, needs a field whose motion stops faster than Hubble friction can stop it (N4 prices one). | numerical |
++| N8 | **Ours, as a general bound for linear damped motion.** If after recombination the field's amplitude falls as a^(−p) and it moves today at angular frequency ω₀, then Δ < drift × (1+z)^p / ω₀. This bounds the amplitude of the drift; for an oscillating field, a measurement taken near a turning point sees less. A shift of 10⁻² with ω₀ = H₀ needs p ≥ 1.26. The free field has p = 3/2 but ω₀ ≥ H_rec, so it fails. The attractor of Damour and Nordtvedt (imported) has p = 3/4, and with β = 1 it allows Δ < 3.0 × 10⁻⁴, so it fails too. A shift of order 10⁻² therefore needs energy to leave the field, by decay into radiation or particles; no such model is here. **Corrected 2026-12-16 (SIRA R178, M179): this holds only for a linear coupling.** A coupling quadratic in the field (δv ∝ φ², the axi-Higgs model of Fung et al. 2021, arXiv:2102.11257) makes the observable fall as a⁻³ and oscillate at 2m, and a shift of 10⁻² then needs no decay: see N12. N9 to N11 hold for a linear coupling only. | symbolic, numerical |
++| N9 | **Ours, an estimate.** A field that also decays can carry a shift of 10⁻² since recombination past today's drift bound if its lifetime lies between about 3.7 × 10⁵ and 8.2 × 10⁸ years (m = H_rec). The quasar epoch then sees at most 1.4 × 10⁻⁶, below its bound. The decay products are not checked: their energy depends on the field's coupling, which N2 bounds only in combination (N4). | numerical |
+ | N10 | **Ours, an estimate.** N9's field decays like a fraction of dark matter. Planck allows at most 3.8 % of the dark matter to decay between recombination and today (Poulin, Serpico and Lesgourgues 2016, read). For a shift of 10⁻² this needs the field's coupling d > 0.026 (m/H_rec). With N4, its universal coupling must then cancel to about 4 × 10⁻⁸. That is the full price of a percent-level shift since recombination. | numerical |
+ | N11 | **Ours, an order-of-magnitude estimate.** A field that decays through gravity (Γ ≈ m³/64πM_Pl², the standard estimate for a modulus) decays 97 to 111 orders of magnitude too slowly for N9, across N9's range of masses. So the field of N9 and N10 cannot be a dilaton or a modulus. It needs an invisible decay into a hidden sector with a coupling not suppressed by M_Pl. | numerical |
+-| N12 | **Ours as a restatement, with the exponent made explicit (SIRA M179, `proofs/quadratic_field.py`, 16 tests; prior art: Fung et al. 2021, Luu 2022, arXiv:2102.11257, 2111.01347, read as text; corrected after the independent review SIRA V185).** If the field's coupling to v is quadratic, δv = Cφ²/(2M_Pl²), the shift falls as a⁻³ after the onset H = m/ξ (ξ = 1 to 3) and oscillates at 2m, so N5's drift bound allows δv_rec ≤ drift·(1+z_osc)³/m, where N7's linear coupling gives (1+z_osc)^(3/2). ξ is not free for a free field: φ̈ + 3Hφ̇ + m²φ = 0 gives ξ = 3/2 exactly in the matter era (envelope φ_ini·sin(mt)/(mt); proposition QF6) and 1.51 to 1.55 in flat ΛCDM by numerical integration. For δv_rec = 1 % the allowed masses are then **9.3·10⁻³⁰ to 5.1·10⁻²⁹ eV** (a factor 5.5; the upper edge is soft, the field is already rolling at recombination). A sudden switch with ξ = 1 (4.0·10⁻³⁰ to 3.4·10⁻²⁹) or ξ = 3 (3.9·10⁻²⁹ to 1.0·10⁻²⁸), the range used by Fung et al. and Luu, only brackets it; none for ξ ≥ 7. The lower edge saturates the clock drift bound; inside the window the drift today is 0.22 of the bound at the upper edge; the quasar bound holds by a factor 197. The field's share of the matter, x = ξ²δv/(3C), must stay below 3 % (from Fung et al.'s refs on ultralight axions, 95 %, stated for 10⁻³⁰ to 10⁻²⁹ eV; they say it can be relaxed in this model), so C ≥ 0.25: φ_ini = 0.28 M_Pl. **Not computed, and not shown to pass:** the equivalence-principle bound (an order-of-magnitude estimate by the reviewer puts it 3 to 6 times above N2's bound, uncertain by a factor of a few; SIRA M187), oscillation during recombination, big bang nucleosynthesis (SIRA M180: the same shift at BBN is 1.2σ from the BBN window alone and 3.3σ from the BBN+CMB value of Feng et al., which uses other CMB data). A trend bound b on the drift excludes only the phases with |sin 2θ| > b/A, so closing the window by a trend measurement needs b of about 0.08 of the envelope. | numerical |
++| N12 | **Ours as a restatement, with the exponent made explicit (SIRA M179, `proofs/quadratic_field.py`, 16 tests; prior art: Fung et al. 2021, Luu 2022, arXiv:2102.11257, 2111.01347, read as text; corrected after the independent review SIRA V185).** If the field's coupling to v is quadratic, δv = Cφ²/(2M_Pl²), the shift falls as a⁻³ after the onset H = m/ξ (ξ = 1 to 3) and oscillates at 2m, so N5's drift bound allows δv_rec ≤ drift·(1+z_osc)³/m, where N7's linear coupling gives (1+z_osc)^(3/2). ξ is not free for a free field: φ̈ + 3Hφ̇ + m²φ = 0 gives ξ = 3/2 exactly in the matter era (envelope φ_ini·sin(mt)/(mt); proposition QF6) and 1.51 to 1.55 in flat ΛCDM by numerical integration. For δv_rec = 1 % the allowed masses are then **7.4·10⁻³⁰ to 5.1·10⁻²⁹ eV** (a factor 6.9; the upper edge is soft, the field is already rolling at recombination). A sudden switch with ξ = 1 (3.2·10⁻³⁰ to 3.4·10⁻²⁹) or ξ = 3 (3.1·10⁻²⁹ to 1.0·10⁻²⁸), the range used by Fung et al. and Luu, only brackets it; none for ξ ≥ 8.6. The lower edge saturates the clock drift bound; inside the window the drift today is 0.18 of the bound at the upper edge; the quasar bound holds by a factor 128. The field's share of the matter, x = ξ²δv/(3C), must stay below 3 % (from Fung et al.'s refs on ultralight axions, 95 %, stated for 10⁻³⁰ to 10⁻²⁹ eV; they say it can be relaxed in this model), so C ≥ 0.25: φ_ini = 0.28 M_Pl. **Not computed, and not shown to pass:** the equivalence-principle bound (an order-of-magnitude estimate by the reviewer puts it 3 to 6 times above N2's bound, uncertain by a factor of a few; SIRA M187), oscillation during recombination, big bang nucleosynthesis (SIRA M180: the same shift at BBN is 1.2σ from the BBN window alone and 3.3σ from the BBN+CMB value of Feng et al., which uses other CMB data). A trend bound b on the drift excludes only the phases with |sin 2θ| > b/A, so closing the window by a trend measurement needs b of about 0.08 of the envelope. | numerical |
+ | D4 | With a scalar and a heavy neutrino, F1 and F2 are two equations in two free couplings with a non-singular Jacobian (det −8.5 × 10⁻⁴, condition number 101): they fix couplings and predict no observable. | numerical |
+ 
+ ### What the proofs change
+ 
+ - **Einstein is recovered, and the edges are named (E1 to E6, H11).** General relativity is this theory with the scale ratios frozen and Λ measured. Every test of GR is passed wherever N2 and N5 hold. The theory departs from GR in one observable (O6) and, in its global form, one equation for Λ. At singularities the principle allows only a bound, not a value (H11).
+-- **O6 has a refutable form (N2, N5).** Non-universal scale breaking today is below 2.5 × 10⁻¹² per unit potential (free fall), 8.4 × 10⁻¹⁷ per year (clocks). The sharpest coming test is the ²²⁹Th nuclear clock: its frequency responds to v/Λ_QCD with K_q = −1.19 × 10⁴ (Fadeev, Berengut and Flambaum 2021, read), so at equal precision it is about 10⁴ times more sensitive than an atomic clock, mixed with α through K_α = −0.82 × 10⁴. A larger shift in the early universe is allowed only if it switches off by z ≈ 4 and its field has a universal coupling tuned to about 10⁻⁷ (N4). A measurement above these numbers, or a recombination shift without the switch-off, ends O6 as stated.
++- **O6 has measured bounds (N2, N5).** Non-universal scale breaking today is below 2.5 × 10⁻¹² per unit potential (free fall), 1.04 × 10⁻¹⁶ per year (clocks). The sharpest coming test is the ²²⁹Th nuclear clock: its frequency responds to v/Λ_QCD with K_q = −1.19 × 10⁴ (Fadeev, Berengut and Flambaum 2021, read), so at equal precision it is about 10⁴ times more sensitive than an atomic clock, mixed with α through K_α = −0.82 × 10⁴. A larger shift in the early universe is allowed only if it switches off by z ≈ 4 and its field has a universal coupling tuned to about 10⁻⁷ (N4). A measurement above these numbers would not by itself end O6: it would be the effect O6 describes, and would replace the bound.
+ 
+-  **O6, the falsifier in one table** (2σ unless stated; each number is computed in `proofs/core_numbers.py`):
++  **O6, the bounds in one table** (2σ unless stated; each number is computed in `proofs/core_numbers.py`):
+ 
+   | Where | What is bounded | Bound | Id |
+   |---|---|---|---|
+   | free fall, Ti–Pt (MICROSCOPE) | d ln(v/Λ_QCD) per unit potential | 2.5 × 10⁻¹² | N2 |
+-  | clocks, Yb⁺ against Cs | drift of ln(v/Λ_QCD) today | 8.4 × 10⁻¹⁷ per year | N5 |
+-  | ²²⁹Th against ⁸⁷Sr (coming) | the same drift | reaches N5 with a single-point repeat ~3 years after the 2024 measurement (a trend fit to a series needs about 8 to 15 months of span, see N6); at 10⁻¹⁵, limited by α to 2.2 × 10⁻¹⁸ per year | N6 |
++  | clocks, Yb⁺ against Cs | drift of ln(v/Λ_QCD) today | 1.04 × 10⁻¹⁶ per year | N5 |
++  | ²²⁹Th against ⁸⁷Sr (coming) | the same drift | reaches N5 with a single-point repeat ~2.4 years after the 2024 measurement (a trend fit to a series needs about 7 to 13 months of span (scaled to the new bound, not refitted), see N6); at 10⁻¹⁵, limited by α to 2.2 × 10⁻¹⁸ per year | N6 |
+   | quasar H₂, z = 2 to 4.2 (3σ) | total shift | 5.3 × 10⁻⁶ | N5 |
+   | CMB with BAO, z ≈ 1100 | total shift (m_e alone varied) | 1.9 × 10⁻² | N5 |
+-  | any free field | shift since recombination | about 2 × 10⁻⁶ | N7 |
++  | any free field | shift since recombination | about 2 to 3 × 10⁻⁶ | N7 |
+   | a decaying field | shift of 10⁻² since recombination | allowed for lifetimes 0.37 Myr to 0.8 Gyr, coupling d > 0.026, universal coupling cancelled to about 4 × 10⁻⁸; decay through gravity is ~100 orders of magnitude too slow, so a hidden sector is needed | N9, N10, N4, N11 |
+ 
+   ![O6 against observation: each bound is computed in proofs/core_numbers.py. A free field cannot shift v/Λ_QCD since recombination by more than N7 allows; a percent-level shift needs a field that decays invisibly.](figures/o6-bounds.svg)
+ 
+ - **O6 is a theorem, in a stated model.** If mass has two origins, everything observable about "time carried by matter" is one field, ln(v/Λ_QCD), multiplied by one difference, f_A − f_B. This is the refutable core: a bound on free fall (MICROSCOPE) and a bound on clock ratios are bounds on the same quantity (S2, S3).
+ - **O4 predicts less than it seemed.** In the Standard Model alone F1 gives a top mass (SEED's row E1) and F2 then fails by a small, non-zero amount (D3). With new fields, F1 and F2 can always be met by choosing two couplings (D4). The foundation becomes a prediction only with a third, independent condition. *Added 2026-12-08, from DESSERT:* D4's solution uses a Z2-odd portal scalar without a vacuum value at 1 TeV together with a heavy neutrino. DESSERT excludes the scalar of that class as a thermal relic by direct detection (a factor 19 to 25; P4, P9), and finds that heavy neutrinos push λ the wrong way (P3). The residents it allows, a singlet with a vacuum value (λ_hS ≈ 0.06, any mass from 1 TeV to M_Pl) and SMASH's threshold (10⁸ GeV to Λ_I), meet F1 and miss F2 by 7 σ_β (L7). So, among the residents studied, **F1 can be met and F2 cannot; F2 fixes no mass.** Whether F2 must be required at all is open (DESSERT P9 says so).
+-- **The closure, read through the clock (C3).** Under sequestering the cosmological constant is minus the Compton phase of all matter per unit 4-volume, times κħ/4, plus whatever the stiff ends of the history contribute. Its size over the history so far, 0.41 of the observed Λ, reproduces Lombriser's homogeneous estimate (C4), so the coincidence "matter ticks ≈ 1/(Λ l_P²)" (mass-confusion C-0002) is a known consequence of averaging the trace. The sign depends on three things. Fluids give a negative residual (Avelino; H7). A light scalar rolling into the singularities gives a positive one at a Planck cutoff (H10). Lombriser's positive value belongs to the branch where Λ is free (C5). What is ours is the reading of ⟨T⟩ as Compton phase, and H10.
+-- **The measured flatness leaves almost nothing for the residual Λ (H8, H10).** Under the global choice, if the transient has decayed before the turnaround, the residual is smaller than 0.42 % of the observed Λ. It is negative for fluids. With a light scalar rolling into the singularities it is positive (H10), and then its sign depends on the Planck cutoff. A dark energy that is still exactly constant when the expansion stops would refute the global form.
+-- **Space must be closed, now for every ordinary fluid (H1 to H6).** Flat and open self-consistent histories do not exist for any −1 < w < 1/3 (H5 exact for flat, H6 numerical for open dust). This corrects a sentence of Kaloper and Padilla 2014, who assert existence for k ≤ 0; their own conclusion that the universe must be spatially closed is thereby made necessary rather than optional. The closed solutions are Avelino's (2014). A history must produce the Λ that shapes it. With dust this fails for flat space for every Λ, and has exactly one solution for closed space. Refutable: a measurement establishing flat or open spatial geometry, would end O5 in its global form. Radiation (H4) and a light scalar (H10, still in a closed universe) do not change this.
++- **The closure, read through the clock (C3).** Under sequestering the cosmological constant is minus the Compton phase of all matter per unit 4-volume, times κħ/4, plus whatever the stiff ends of the history contribute. Its size over the history so far, 0.41 of the observed Λ, reproduces Lombriser's homogeneous estimate (C4), so the coincidence "matter ticks ≈ 1/(Λ l_P²)" (mass-confusion C-0002) is a known consequence of averaging the trace. The sign depends on three things. Fluids with p ≤ ρ/3 give a negative residual (Avelino; H7). A light scalar rolling into the singularities gives a positive one at a Planck cutoff (H10). Lombriser's positive value belongs to the branch where Λ is free (C5). What is ours is the reading of ⟨T⟩ as Compton phase, and H10.
++- **The measured flatness leaves almost nothing for the residual Λ (H8, H10).** Under the global choice, if the transient has decayed before the turnaround, the residual is smaller than 0.42 % of the observed Λ. It is negative for fluids with p ≤ ρ/3. With a light scalar rolling into the singularities it is positive (H10), and then its sign depends on the Planck cutoff. A dark energy that is still exactly constant when the expansion stops would refute the global form, although no present observation can show this.
++- **Space must be closed (H1 to H6).** In a uniform universe no finite history that starts expanding, ends contracting and satisfies the closure can be flat or open, for any matter. This follows from an identity that is not among the programs in `proofs/`: from R = 6(ä/a + ȧ²/a² + k/a²), ∫a³R dt = 6[a²ȧ](end minus start) + 6∫a(k − ȧ²) dt, which is negative when k ≤ 0 (at a singularity or a cut the end values are taken as limits), so ⟨R⟩ = 0 is impossible. H5 gives the exact ratio for flat constant-w fluids, H6 the numerical value for open dust. This corrects a sentence of Kaloper and Padilla 2014, who assert existence for k ≤ 0; their own conclusion that the universe must be spatially closed is thereby made necessary rather than optional. The closed solutions are Avelino's (2014). A history must produce the Λ that shapes it. With dust this fails for flat space for every Λ, and has exactly one solution for closed space. Refutable: a secure measurement that the whole space is open (Ω_K > 0) would end O5 in its global form; a flat value can only be approached. Radiation (H4) and a light scalar (H10, still in a closed universe) do not change this.
+ - **The "desert without ticking" is corrected (A3).** With v = 0 the classical clock stops, but an interacting plasma still breaks scale through running: ε − 3p ∝ β. Only a free gas or a theory at a fixed point is traceless.
+ - **Light and matter read different parts of the metric (E8 to E10).** Matter reads the rate field N, light reads the optical geometry. A universal scale variation acts on matter and not on light, so the measured light deflection bounds it: at most 1.25 × 10⁻⁵ of the Sun's potential (E8b). The clock ratio between two places inside matter follows from pressure and energy density alone; the part of a clock ratio that crosses vacuum does not (E9). A self-gravitating clock reads Mc² − 6∫PN dV, not Mc² (E10). Time can be given to matter, but space cannot be emptied: it keeps the optical geometry, which fixes the causal order without any clock and which matter curves (E8c). In an expanding universe light sees flat space; the cosmological redshift is the ratio of the scale of matter between observation and emission (E11).
+ - **One number from the conversation is corrected.** The epoch at which the Standard Model's λ crosses zero (T = 4.5 × 10¹⁰ GeV) is 1.2 × 10⁻²⁸ s, not 10⁻²⁷ s (D1).
+ 
+ ## What is not proved, and may be wrong
+ 
+-- **That the principle has content (partly settled by F1 to F3).** In the language of absolute structures (Anderson, Friedman; Giulini 2007, read in full), a single scale is locally absolute (F1) and only ratios of scales can be dynamical (F2). Stated as a selection rule, "no absolute structure except the causal class", the principle requires v/M_Pl and Λ_QCD/M_Pl to be values of fields: a definite demand on the theory's content. But the demand cannot be refuted by a null result, since a field may couple arbitrarily weakly (Kretschmann's objection in a new place). What is refutable is O6 with its numbers (N2, N5).
++- **That the principle has content (partly settled by F1 to F3).** In the language of absolute structures (Anderson, Friedman; Giulini 2007, read in full), a single scale is locally absolute (F1) and only ratios of scales can be dynamical (F2). Stated as a selection rule, "no absolute structure except the causal class", the principle requires v/M_Pl and Λ_QCD/M_Pl to be values of fields: a definite demand on the theory's content. But the demand cannot be refuted by a null result, since a field may couple arbitrarily weakly (Kretschmann's objection in a new place). What can be tested is O6: one number, ln(v/Λ_QCD), behind matter clocks and free fall (S2, S3); N2 and N5 bound it.
+ - **The anomaly beyond one loop and one scale** (A1 to A3 use the one-loop flow and a single coupling), and the extension of the unit convention to quantum fields** (time-matters D3-015 leaves fields outside its claim).
+ - **O2 for quantum fields and quantum bound states**: P1 to P3 prove it for classical point matter in any motion, E6 for stationary classical bound systems (the clock reads the total mass), E6b for non-relativistic hydrogen in an energy eigenstate, and E6d for the Dirac electron in a Coulomb field. It is not proved for a field in a general quantum state.
+-- **Sequestering itself, and which version**: C1 to C4 and H1 to H8 hold in the global reformulation (or the local one with ΔΛ = 0), which needs a history finite in space-time: a closed space and a future collapse. Whether the world is like that is not shown. The global choice is proposed to the author, not adopted (C5). Its consequences are refutable: a measured Ω_K ≥ 0, or a dark energy still constant when the expansion stops, ends it.
+-- **H8's assumption**: the transient dark energy must have decayed before the turnaround. No model of today's acceleration that satisfies the global version has been found. H10's scalar is not one: it is subdominant at the turnaround (1.5 % of the density there). H10 shows only that such a field is allowed and what it does to the sign. With a Planck-scale cutoff the self-consistent residual Λ is then positive, about 0.88 k/a²_max, and H8's bound tightens to below 0.13 % of the observed Λ. The sign of the residual depends logarithmically on the cutoff, i.e. on Planck physics. Other transients (a component that decays into dust or radiation) are not yet computed. An ekpyrotic potential (w > 1) is excluded by the dominant energy condition, which Kaloper and Padilla assume.
++- **Sequestering itself, and which version**: C1 to C4 and H1 to H8 hold in the global reformulation (or the local one with ΔΛ = 0), which needs a history finite in space-time: a closed space and a future collapse. Whether the world is like that is not shown. The global choice is proposed to the author, not adopted (C5). Its consequences are refutable: a measured Ω_K > 0 (open space), or a dark energy still constant when the expansion stops, ends it.
++- **H8's assumption**: the transient dark energy must have decayed before the turnaround. No natural model of today's acceleration that satisfies the global version has been found. A history with one ordinary scalar field that satisfies it and matches today can be written down, but its potential is read off from that history (EUREKA R336, not in this repository); a straight-line potential cannot do it in a uniform closed universe with radiation, dust and that one non-interacting field, today's measured matter share and curvature of at most 0.0031 (EUREKA R335; Ferreira and Avelino reported this first). H10's scalar is not such a model: it is subdominant at the turnaround (1.5 % of the density there). H10 shows only that such a field is allowed and what it does to the sign. With a Planck-scale cutoff the self-consistent residual Λ is then positive, about 0.88 k/a²_max, and H8's bound tightens to below 0.13 % of the observed Λ. The sign of the residual depends logarithmically on the cutoff, i.e. on Planck physics. Other transients (a component that decays into dust or radiation) are not yet computed. An ekpyrotic potential (w > 1) is excluded by the dominant energy condition, which Kaloper and Padilla assume.
+ - **H5 against Kaloper and Padilla 2014**: our exact result contradicts one sentence of theirs (existence for k ≤ 0). No prior statement of H5 was found. Their group later requires compact spatial sections (D'Amico et al. 2017). H5 and H6 do not depend on the topology, so they say more: a compact space with k ≤ 0, a flat torus for instance, is not enough for ordinary fluids (review.md, R11).
+ - **The singular ends**: the residual Λ is objective only as a bound (H11). In one model the cutoff is physics: an effective bounce acts as a cutoff at 4ρ_c (H12). Whether the world bounces, and how a repeating bounce fits a finite 4-volume, is not shown.
+ - **Which form of O5**: global or local. Laid out for the author in [decision-o5.md](decision-o5.md); not decided.
+diff --git a/proofs/absolute.py b/proofs/absolute.py
+index 96ba422..04e1941 100644
+--- a/proofs/absolute.py
++++ b/proofs/absolute.py
+@@ -26,7 +26,7 @@ F4  The principle stated as a selection rule: "an objective theory contains no a
+     except the causal (conformal) class" requires v/M_Pl and Lambda/M_Pl to be values of fields.
+     Then N2 to N5 bound those fields' couplings. The rule is not refutable by a null result (a field
+     may couple arbitrarily weakly), only confirmable; this is Kretschmann's objection in a new place,
+-    and it is recorded as such. What is refutable is O6 with its numbers.
++    and it is recorded as such. What can be tested is O6, and its numbers bound it.
+ """
+ import sympy as sp
+ 
+diff --git a/proofs/core_numbers.py b/proofs/core_numbers.py
+index 2ee9098..8cf5402 100644
+--- a/proofs/core_numbers.py
++++ b/proofs/core_numbers.py
+@@ -141,7 +141,11 @@ def n4_tuning(delta=0.02, delta_phi=1.0):
+ # Higgs-made fraction of the proton mass from quark masses, DD eq. 64 per nucleon (0.048); the electron is
+ # all Higgs-made. So d ln(m_e/m_p) = (1 - 0.048) d ln(v/Lambda) in the two-origin model.
+ P_HIGGS_FRACTION = 0.048
+-CLOCK_MU_DRIFT = (-8e-18, 36e-18)        # d ln(m_p/m_e)/dt per year, Lange et al. 2021, arXiv:2010.06620
++# The drift row starts from the measured frequency ratio. The same paper's mass-ratio limit, -8(36)e-18 per
++# year, has an alpha drift and a freely fitted quark-mass term of the caesium nucleus taken out; this model
++# holds alpha and the Yukawa couplings fixed, so both are undone by using the ratio itself.
++CLOCK_E3_CS_DRIFT = (-3.1e-17, 3.4e-17)  # d ln(f Yb+ E3 / f Cs)/dt per year, Lange et al. 2021, arXiv:2010.06620
++KAPPA_Q_CS = 0.002                       # d ln f_Cs / d ln X_q beyond m_e/m_p (Dinh et al. 2009, arXiv:0903.2090)
+ CLOCK_MU_POTENTIAL = (7e-8, 45e-8)       # (c^2/mu) d mu / d Phi, same source
+ QUASAR_MU = 5e-6                         # |Delta mu/mu| < 5e-6 (3 sigma), z = 2.0-4.2, Ubachs et al. 2016, arXiv:1511.04476
+ CMB_ME = (0.0039, 0.0074)                # m_e/m_e0 - 1 with BAO, Planck 2015, Hart and Chluba 2018, arXiv:1705.03925
+@@ -151,6 +155,12 @@ def to_delta(dln_mu):
+     return dln_mu / (1 - P_HIGGS_FRACTION)
+ 
+ 
++def drift_bound(n_sigma=2.0):
++    """Bound on |d ln(v/Lambda)/dt| per year: the ratio moves as -(1 - 0.048 + KAPPA_Q_CS) d ln(v/Lambda)."""
++    value, sigma = CLOCK_E3_CS_DRIFT
++    return (abs(value) + n_sigma * sigma) / (1 - P_HIGGS_FRACTION + KAPPA_Q_CS)
++
++
+ def n5_epochs(n_sigma=2.0):
+     """Bounds on |ln(v/Lambda)| shifts, each from one kind of measurement, in the two-origin model."""
+     D, _ = n2_bound_on_Dq()
+@@ -158,8 +168,7 @@ def n5_epochs(n_sigma=2.0):
+         ("free fall, Ti-Pt (MICROSCOPE)", "per unit potential U", D),
+         ("clocks, Yb+ vs Cs: coupling to potential", "per unit potential U",
+          to_delta(abs(CLOCK_MU_POTENTIAL[0]) + n_sigma * CLOCK_MU_POTENTIAL[1])),
+-        ("clocks, Yb+ vs Cs: drift today", "per year",
+-         to_delta(abs(CLOCK_MU_DRIFT[0]) + n_sigma * CLOCK_MU_DRIFT[1])),
++        ("clocks, Yb+ vs Cs: drift today", "per year", drift_bound(n_sigma)),
+         ("quasar H2 absorption, z = 2.0-4.2 (3 sigma)", "total shift", to_delta(QUASAR_MU)),
+         ("CMB + BAO, recombination z ~ 1100 (m_e alone varied)", "total shift",
+          abs(CMB_ME[0]) + n_sigma * CMB_ME[1]),
+@@ -176,7 +185,7 @@ TH_KALPHA = -0.82e4             # d ln f / d ln alpha, same table
+ TH_SR_RATIO = (4.707072615078, 5e-12)   # f(229mTh)/f(87Sr), Zhang et al. 2024, Nature 633, arXiv:2406.18719
+ # Read in the paper (2026-12-07): "4.707 072 615 078(5) nu_Sr for 229Th nuclei embedded in a CaF2 host crystal at
+ # 150(1) K. Systematic uncertainty of this frequency ratio will be explored in future studies." So 1.06e-12 is not
+-# a full uncertainty; N6's "about 3 years" assumes the systematics of a repeat stay at or below it.
++# a full uncertainty; N6's "about 2.4 years" assumes the systematics of a repeat stay at or below it.
+ CLOCK_ALPHA_DRIFT = (1.0e-18, 1.1e-18)  # d ln alpha / dt per year, Lange et al. 2021, arXiv:2010.06620
+ # With fixed Yukawa couplings, d ln X_q = d ln(v/Lambda_QCD). The Sr optical clock's own sensitivity to X_q is
+ # neglected (an electronic transition; of order 1e-2 or less against 1e4).
+@@ -207,14 +216,14 @@ def n6_alpha_floor(n_sigma=2.0):
+ # the clocks see; the window should close. Model: ln(v/Lambda_QCD) = d * phi, phi free with mass m, oscillating
+ # since before recombination (m > H_rec), amplitude proportional to a^(-3/2) (WKB). The type of model is known
+ # (ultralight scalar searches); this is only the calculation for our ratio, and no search was made for it.
+-# Three regimes, with the drift bound of N5 (8.4e-17 per year):
+-#   (a) m > H_rec, oscillating since before recombination: Delta < drift/m * ((1+z)^1.5 + 1), at most 1.9e-6
++# Three regimes, with the drift bound of N5 (1.04e-16 per year):
++#   (a) m > H_rec, oscillating since before recombination: Delta < drift/m * ((1+z)^1.5 + 1), at most 2.3e-6
+ #       (at m = H_rec); computed exactly below. Valid while the period exceeds the span of the clock data
+ #       (m below about 0.1 per year); faster fields need oscillation searches, not drift bounds.
+ #   (b) H0 < m < H_rec, frozen at recombination, oscillating later from z_osc with H(z_osc) = m: in the matter
+-#       era drift today ~ m Delta (1+z_osc)^-1.5 = H0 sqrt(Omega_m) Delta, so Delta < 2.2e-6 (an estimate).
+-#   (c) m < H0, still rolling: drift ~ Delta / age, so Delta < ~1.2e-6 (an estimate).
+-# So a free field cannot carry a shift since recombination above about 2e-6. A shift of order 1e-2, the
++#       era drift today ~ m Delta (1+z_osc)^-1.5 = H0 sqrt(Omega_m) Delta, so Delta < 2.7e-6 (an estimate).
++#   (c) m < H0, still rolling: drift ~ Delta / age, so Delta < ~1.4e-6 (an estimate).
++# So a free field cannot carry a shift since recombination above about 3e-6. A shift of order 1e-2, the
+ # level CMB data test, needs a field whose motion stops, faster than Hubble friction stops it; N4 prices
+ # such a field. The expectation holds.
+ H0_PER_YEAR = 67.4 / 977.8e9          # 67.4 km/s/Mpc in 1/yr (1 km/s/Mpc = 1/(977.8 Gyr)); Planck 2018
+@@ -240,12 +249,12 @@ def n7_max_shift(drift_bound, m_per_year):
+ #     Delta < drift_bound * (1+z_rec)^p / omega_0.
+ # (A bound on the amplitude of the drift: an oscillating field measured near a turning point shows less, so
+ # the bound holds up to the phase today, as N7's does.)
+-# A shift of 1e-2 with motion today on the Hubble time (omega_0 = H0) needs p >= 1.29: the amplitude must fall
+-# faster than a^(-1.29) while the motion slows to the Hubble rate.
++# A shift of 1e-2 with motion today on the Hubble time (omega_0 = H0) needs p >= 1.26: the amplitude must fall
++# faster than a^(-1.26) while the motion slows to the Hubble rate.
+ # - The free field (N7) has p = 3/2 but omega_0 = m >= H_rec: fails.
+ # - The attractor of Damour and Nordtvedt 1993 (imported: in the matter era, (2/3) phi'' + phi' = -beta phi in
+ #   e-folds, the phi'^2 term neglected) has roots r = -3/4 +- i (3/4) sqrt(8 beta/3 - 1) for beta > 3/8:
+-#   p = 3/4 and omega_0 = (3/4) sqrt(8 beta/3 - 1) H0. With beta = 1, Delta < 2.4e-4: fails for 1e-2 too.
++#   p = 3/4 and omega_0 = (3/4) sqrt(8 beta/3 - 1) H0. With beta = 1, Delta < 3.0e-4: fails for 1e-2 too.
+ # This bound is general for linear damped motion. A shift of order 1e-2 needs damping faster than Hubble
+ # friction and faster than the attractor, which means energy leaving the field (decay into radiation or
+ # particles). No such model is in the repository. Expected outcome, written before computing (in the PLAN entry
+@@ -279,8 +288,8 @@ def n8_attractor_roots():
+ # compatible with today's drift bound if
+ #     Gamma > 2/(t0 - t_rec) * ln(m Delta / (drift (1+z_rec)^1.5)),
+ # and the field must still be there at recombination, Gamma < ~1/t_rec. For Delta = 1e-2 at m = H_rec the
+-# lifetime must lie between about 3.7e5 years and 8.0e8 years; the quasar epoch (z = 2 to 4.2) then sees at most
+-# 1.3e-6, below its bound of 5.3e-6. An estimate: flat Lambda-CDM ages, no back-reaction of the field on the
++# lifetime must lie between about 3.7e5 years and 8.2e8 years; the quasar epoch (z = 2 to 4.2) then sees at most
++# 1.4e-6, below its bound of 5.3e-6. An estimate: flat Lambda-CDM ages, no back-reaction of the field on the
+ # expansion, and the decay products not checked (their energy depends on the coupling d of the field to
+ # ln(v/Lambda_QCD), which N2 bounds only in combination with the universal coupling, N4). No expected outcome
+ # was written beforehand; PLAN.md only named the question. The window exists; the products are the open part.
+diff --git a/proofs/quadratic_field.py b/proofs/quadratic_field.py
+index 95e19c5..bceef14 100644
+--- a/proofs/quadratic_field.py
++++ b/proofs/quadratic_field.py
+@@ -5,7 +5,10 @@ in docs/theory.md on 2026-12-16 after SIRA R178).
+ Prediction written before computing (SIRA graph, M179, 2026-12-16 14:12): a window exists, narrower than one
+ decade in m, its lower edge set by the clock bound and its upper edge by onset after recombination; the energy
+ condition forces C >= 0.1; at the clock edge the drift is within a factor 3 of the N5 bound. Kill: no window
+-for any xi in [1, 3], or C needed below 0.1. The result is in QF5 and in the tests.
++for any xi in [1, 3], or C needed below 0.1. The result is in QF5 and in the tests. The prediction was registered with the clock bound 8.4e-17 per year as input, and its score on that input
++stays. Rescored on 2026-12-24 with the corrected 1.04e-16: the free field (xi = 1.5) window is 0.84 decades; the
++sudden switch xi = 1 gives 1.02, so "narrower than one decade" no longer holds there (by 0.02, at dv = 1 percent
++exactly); the union over xi is 1.5 decades, as before above one. Neither kill condition is met.
+ 
+ Model (imported, not new: the axi-Higgs model of Fung, Li, Liu, Luu, Qiu and Tye, arXiv:2102.11257, and Luu,
+ arXiv:2111.01347; their equations were read through a fetch agent, text level, SIRA R178). A light real field
+@@ -27,7 +30,7 @@ QF1 What oscillates. dv = (C A^2 / 4 M^2)(1 + cos 2 m t): the time-varying part
+ QF2 The clock bound (N5, drift today, 2 sigma, Yb+ against Cs) allows, for a field frozen at recombination
+     (z_osc <= z_rec),   dv_rec <= drift * (1 + z_osc)^3 / m.   Linear coupling (N7): drift * (1 + z_osc)^(3/2) / m.
+     The power of (1 + z_osc) doubles; that is the whole difference.
+-QF3 The quasar bound (5.3e-6, z 2 to 4.2) is satisfied wherever QF2 is, by a margin of about 80 or more.
++QF3 The quasar bound (5.3e-6, z 2 to 4.2) is satisfied wherever QF2 is, by a margin of about 50 or more.
+ QF4 The energy of the field at onset, as a fraction of the matter density (constant afterwards, the field then
+     dilutes as matter): x = xi^2 dv_rec / (3 C) in the matter era. With the bound x <= 3 percent (imported:
+     Fung et al. Sec. 6, "x <~ (2.2 - 3.0) percent at 95 percent C.L. for m_a ~ 1e-30 - 1e-29 eV", from their refs
+@@ -67,8 +70,8 @@ X_MAX = 0.03                                    # Planck bound on the field's sh
+ 
+ 
+ def drift_bound():
+-    """N5, drift today of ln(v/Lambda), 2 sigma, per year (8.4e-17)."""
+-    return cn.to_delta(abs(cn.CLOCK_MU_DRIFT[0]) + 2.0 * cn.CLOCK_MU_DRIFT[1])
++    """N5, drift today of ln(v/Lambda), 2 sigma, per year (1.04e-16)."""
++    return cn.drift_bound()
+ 
+ 
+ def quasar_bound():
+@@ -206,8 +209,8 @@ def qf6_free_field_has_xi_three_halves():
+ 
+ 
+ def qf5_window_exists_for_small_xi():
+-    """A window exists for xi up to about 7 (top shift 0.070/xi), none for xi = 8."""
+-    return window(1.0) is not None and window(3.0) is not None and window(8.0) is None
++    """A window exists for xi up to about 8.5 (top shift 0.085/xi), none for xi = 9."""
++    return window(1.0) is not None and window(3.0) is not None and window(9.0) is None
+ 
+ 
+ ALL = [qf2_exponent_is_the_difference, qf3_quasars_pass, qf4_energy_needs_coupling_of_order_one,
+@@ -218,7 +221,7 @@ if __name__ == "__main__":
+     print("drift bound N5 = %.2e per year, quasar bound = %.2e" % (drift_bound(), quasar_bound()))
+     print("H_rec = %.2e eV" % m_ev(hubble_per_year(cn.Z_REC)))
+     print("xi | m_lo (eV) | m_hi (eV) | hi/lo | top shift at m_hi | z_osc(lo) | drift at lo / N5 bound | C_min | phi/M_Pl(C_min)")
+-    for xi in (1.0, XI_FREE, 2.0, 3.0, 5.0, 7.0):
++    for xi in (1.0, XI_FREE, 2.0, 3.0, 5.0, 8.0):
+         w = window(xi)
+         if w is None:
+             print("%.0f | none" % xi)
+diff --git a/tests/test_proofs.py b/tests/test_proofs.py
+index 617dd36..c07e20c 100644
+--- a/tests/test_proofs.py
++++ b/tests/test_proofs.py
+@@ -203,9 +203,9 @@ def test_nuclear_clock_passes_n5():
+     eps = cn.n6_ratio_precision()
+     n5 = [r for r in cn.n5_epochs() if "drift" in r[0]][0][2]
+     assert 1.0e-12 < eps < 1.1e-12                                       # Zhang et al. 2024
+-    assert 2.9 < cn.n6_drift_bound(eps, 1.0) / n5 < 3.1        # a repeat ~3 years later reaches N5
++    assert 2.3 < cn.n6_drift_bound(eps, 1.0) / n5 < 2.5        # a repeat ~2.4 years later reaches N5
+     floor = cn.n6_alpha_floor()
+-    assert 35 < n5 / floor < 41                                          # alpha-limited: ~38 times below N5
++    assert 45 < n5 / floor < 49                                          # alpha-limited: ~47 times below N5
+     assert cn.n6_drift_bound(1e-15, 1.0) < floor / 9           # at 1e-15 the clock is no longer the limit
+ 
+ 
+@@ -213,7 +213,7 @@ def test_free_field_cannot_carry_a_recombination_shift():
+     n5 = [r for r in cn.n5_epochs() if "drift" in r[0]][0][2]
+     h_rec = cn.n7_h_rec()
+     assert 1.5e-6 < h_rec < 1.7e-6                                       # per year
+-    assert 1.8e-6 < cn.n7_max_shift(n5, h_rec) < 2.0e-6                  # the worst case of regime (a)
++    assert 2.2e-6 < cn.n7_max_shift(n5, h_rec) < 2.4e-6                  # the worst case of regime (a)
+     assert cn.n7_max_shift(n5, 0.1) < 1e-10
+ 
+ 
+@@ -223,7 +223,7 @@ def test_a_stopping_field_needs_more_than_hubble_friction():
+     assert cn.n8_attractor_roots()
+     assert 1.25 < cn.n8_required_decay_index(1e-2, n5) < 1.32           # p needed for a 1e-2 shift
+     attractor = cn.n8_max_shift(n5, 0.75, math.sqrt(15) / 4 * cn.H0_PER_YEAR)
+-    assert 2.3e-4 < attractor < 2.5e-4                                   # Damour-Nordtvedt, beta = 1
++    assert 2.9e-4 < attractor < 3.1e-4                                   # Damour-Nordtvedt, beta = 1
+ 
+ 
+ def test_a_decaying_field_has_a_lifetime_window():
+@@ -259,7 +259,7 @@ def test_h10_pattern_holds_for_a_second_initial_state():
+ 
+ 
+ def _sci(x, digits=1):
+-    """Format x as the prose does: '8.4 × 10⁻¹⁷' (digits after the point), or '2 × 10⁻⁶' with digits=0."""
++    """Format x as the prose does: '1.0 × 10⁻¹⁶' (digits after the point), or '2 × 10⁻⁶' with digits=0."""
+     sup = str.maketrans("-0123456789", "⁻⁰¹²³⁴⁵⁶⁷⁸⁹")
+     e = int(math.floor(math.log10(abs(x))))
+     m = x / 10 ** e
+@@ -279,8 +279,8 @@ def test_prose_numbers_match_the_proofs():
+     shortest, longest = cn.n9_lifetime_window()
+     floor = cn.n6_alpha_floor()
+     expected = {
+-        _sci(drift) + " per year": (summary, readme),                                 # N5
+-        "about %s since recombination" % _sci(cn.n7_max_shift(drift, cn.n7_h_rec()), 0): (summary,),   # N7
++        _sci(drift, 2) + " per year": (summary, readme),                                 # N5
++        "about 2 to %s since recombination" % _sci(drift / (cn.H0_PER_YEAR * math.sqrt(cn.OMEGA_M)), 0): (summary,),   # N7
+         "between about %.2f Myr and %.1f Gyr" % (shortest / 1e6, longest / 1e9): (summary,),          # N9
+         "d > %.3f" % cn.n10_min_coupling(): (summary,),                                 # N10
+         "about %s (N9, N10)" % _sci(cn.n4_tuning(1e-2, 1e-2 / cn.n10_min_coupling())[1], 0): (summary,),
+@@ -290,7 +290,7 @@ def test_prose_numbers_match_the_proofs():
+     corresp = open(os.path.join(root, "docs", "correspondence.md"), encoding="utf-8").read()
+     m_sun, m_pl = 1.989e30, math.sqrt(1.054571817e-34 * 2.99792458e8 / 6.6743e-11)   # kg
+     expected["about %s for a solar mass" % _sci(3840 * math.pi * (m_sun / m_pl) ** 4, 0)] = (corresp,)  # E5
+-    expected["above about %s (N7)" % _sci(cn.n7_max_shift(drift, cn.n7_h_rec()), 0)] = (corresp,)
++    expected["above about 2 to %s (N7)" % _sci(drift / (cn.H0_PER_YEAR * math.sqrt(cn.OMEGA_M)), 0)] = (corresp,)
+     for text, docs in expected.items():
+         for doc in docs:
+             assert text in doc, text
+diff --git a/tests/test_quadratic_field.py b/tests/test_quadratic_field.py
+index 91bda97..d9293f2 100644
+--- a/tests/test_quadratic_field.py
++++ b/tests/test_quadratic_field.py
+@@ -15,34 +15,36 @@ def test_symbolic(prop):
+ 
+ 
+ def test_bounds_are_the_n5_numbers():
+-    assert qf.drift_bound() == pytest.approx(8.4e-17, rel=0.01)
++    assert qf.drift_bound() == pytest.approx(1.04e-16, rel=0.01)
+     assert qf.quasar_bound() == pytest.approx(5.3e-6, rel=0.01)
+ 
+ 
+-@pytest.mark.parametrize("xi,lo,hi", [(1.0, 4.0e-30, 3.38e-29), (2.0, 1.68e-29, 6.77e-29), (3.0, 3.93e-29, 1.02e-28)])
++@pytest.mark.parametrize("xi,lo,hi", [(1.0, 3.22e-30, 3.38e-29), (2.0, 1.34e-29, 6.77e-29), (3.0, 3.12e-29, 1.02e-28)])
+ def test_window_edges(xi, lo, hi):
+     w = qf.window(xi)
+     assert w[0] == pytest.approx(lo, rel=0.03)
+     assert w[1] == pytest.approx(hi, rel=0.01)
+ 
+ 
+-def test_window_is_under_a_decade_for_each_xi_but_not_for_their_union():
+-    # the registered prediction said "narrower than one decade": true for each onset factor, not for the union
+-    widths = [math.log10(qf.window(x)[1] / qf.window(x)[0]) for x in (1.0, 2.0, 3.0)]
++def test_window_width_by_xi_and_for_their_union():
++    # the registered prediction said "narrower than one decade". It was registered with 8.4e-17; rescored with 1.04e-16 it holds for the free
++    # field (xi = 1.5) and for xi = 2 and 3, but not for the sudden switch at xi = 1 (1.02 decades), nor the union
++    widths = [math.log10(qf.window(x)[1] / qf.window(x)[0]) for x in (qf.XI_FREE, 2.0, 3.0)]
+     assert all(w < 1.0 for w in widths)
++    assert 1.0 < math.log10(qf.window(1.0)[1] / qf.window(1.0)[0]) < 1.05
+     union = math.log10(qf.window(3.0)[1] / qf.window(1.0)[0])
+-    assert 1.3 < union < 1.5
++    assert 1.4 < union < 1.6
+ 
+ 
+-def test_drift_inside_the_window_is_between_a_seventh_and_half_of_the_bound():
++def test_drift_at_the_upper_edge_is_between_a_ninth_and_half_of_the_bound():
+     # drift today = m dv / (1 + z_osc)^3 saturates the bound at m_lo and falls towards m_hi; exact values
+     # (radiation at z = 1100 makes the matter-era estimate lo/hi 15 to 20 percent too low)
+-    for xi, expected in ((1.0, 0.145), (2.0, 0.289), (3.0, 0.434)):
++    for xi, expected in ((1.0, 0.117), (2.0, 0.234), (3.0, 0.351)):
+         lo, hi = qf.window(xi)
+         z = qf.onset_redshift(hi * (1 - 1e-9), xi)
+         d_hi = qf.m_per_year(hi) * 1e-2 / (1 + z) ** 3 / qf.drift_bound()
+         assert d_hi == pytest.approx(expected, rel=0.01)
+-        assert 1 / 7 < d_hi < 0.5
++        assert 1 / 9 < d_hi < 0.5
+ 
+ 
+ def test_failure_a_linear_coupling_closes_the_window():
+@@ -65,16 +67,17 @@ def test_free_field_has_onset_factor_three_halves():
+ 
+ 
+ def test_window_of_the_free_field_xi_one_and_a_half():
+-    # V185 F1: independent root-finder gives 9.265e-30 and 5.077e-29 eV; top shift 0.046; C_min 0.25
++    # V185 F1: an independent root-finder gave 9.265e-30 eV at the old clock bound; at 1.04e-16 the lower edge is
++    # 7.40e-30 (not re-checked by V185); upper edge 5.077e-29 eV; top shift 0.057; C_min 0.25
+     lo, hi = qf.window(qf.XI_FREE)
+-    assert lo == pytest.approx(9.27e-30, rel=0.02)
++    assert lo == pytest.approx(7.40e-30, rel=0.02)
+     assert hi == pytest.approx(5.08e-29, rel=0.02)
+-    assert qf.max_shift_at_upper_edge(qf.XI_FREE) == pytest.approx(0.0461, rel=0.02)
++    assert qf.max_shift_at_upper_edge(qf.XI_FREE) == pytest.approx(0.0569, rel=0.02)
+     assert qf.min_coupling(1e-2, qf.XI_FREE) == pytest.approx(0.25, rel=0.01)
+ 
+ 
+ def test_failure_xi_is_not_free_a_sudden_switch_with_xi_one_overstates_the_window():
+-    # at xi = 1 the low edge 4.0e-30 eV is below the free field's 9.3e-30: it would need 2.25 times the drift
++    # at xi = 1 the low edge 3.2e-30 eV is below the free field's 7.4e-30: it would need 2.25 times the drift
+     lo1 = qf.window(1.0)[0]
+     lo15 = qf.window(qf.XI_FREE)[0]
+     assert lo15 / lo1 > 2.0

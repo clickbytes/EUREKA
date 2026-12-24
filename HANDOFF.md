@@ -1640,3 +1640,16 @@ Next action: [R346](experiments/R346/PLAN.md), the disputed clock bound.
 Unresolved: JHEP11(2025)086 on the strong scale from clocks was not opened; correlations between clock pairs.
 
 Next action: the author of STO answers decisions 1 and 2 in [the list](experiments/R344/decisions.md).
+
+## 2026-12-24 · Session 52 · R347, roadmap 7 finished
+
+[Summary](FINDINGS/session-52.md). [List for the author](experiments/R347/LIST.md). Evidence E-302. Plan: 66828cd.
+
+~~~sh
+.venv/bin/python -B experiments/R347/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Warning: a full extract of STO takes about 15 GB. Leave out docs/material-time.
+
+Next action: the author of STO answers the list. Then apply the accepted items in the STO repository.
