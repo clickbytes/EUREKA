@@ -160,6 +160,10 @@ flowchart LR
 | FR57 emission and absorption | [R280](../experiments/R280/PLAN.md) |
 | FR58 heaviest cold star from the gravity equation | [R281](../experiments/R281/PLAN.md) |
 | machine-checked independence in a small group | [R282](../experiments/R282/PLAN.md) |
+| FR59 heat with a finite speed | [R283](../experiments/R283/PLAN.md) |
+| FR60 frequency of a superconducting junction | [R284](../experiments/R284/PLAN.md) |
+| FR61 work and free energy | [R285](../experiments/R285/PLAN.md) |
+| FR62 circulation in an ideal fluid | [R286](../experiments/R286/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 
