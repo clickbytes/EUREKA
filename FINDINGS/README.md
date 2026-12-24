@@ -6,6 +6,8 @@
 
 [**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
 
+[Session 48 · The closure is possible, but not testable today](session-48.md) · [P185](../papers/P185/README.md) · [Note T02 to the author of STO](../docs/STO-T02-CLOSURE.md)
+
 [Session 47 · Roadmap 1 ends at its first gate](session-47.md) · [Note T01 to the author of STO](../docs/STO-T01-DURATION.md)
 
 [Session 46 · Three gates for STO](session-46.md) · [Work graph](../docs/WORK-GRAPH.md)
