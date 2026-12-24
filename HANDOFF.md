@@ -1556,3 +1556,5 @@ for n in $(seq 315 326) 297; do .venv/bin/python -B experiments/R$n/check.py; do
 Unresolved: the deuteron response, which decides the helium limit; how a 4-volume average of curvature relates to the curvature measured today; the two assumptions of R326 on the expansion, and whether any potential fits the closure at small curvature; papers for FR71 and FR72.
 
 Next action: the author of STO answers the four questions in the work graph. Without an answer, do the papers for FR71 and FR72.
+
+**Current plan, 24 December 2026.** [Roadmap 1 · Order and duration](docs/roadmaps/ROADMAP-01.md) replaces the next action above. First boxes: A1, A2, then A3.

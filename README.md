@@ -28,6 +28,8 @@ A pass counts after review by a separate worker. The bar measures coverage, not 
 
 [**Fundamental reconstruction**](reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](reconstruction/CANDIDATES.md)
 
+**[Roadmap 1 · Order and duration](docs/roadmaps/ROADMAP-01.md)** · current plan · [All roadmaps](docs/roadmaps/README.md)
+
 [Session 46 · Three gates for STO](FINDINGS/session-46.md) · [Work graph](docs/WORK-GRAPH.md)
 
 [Session 45 · Known physics translated into STO](FINDINGS/session-45.md) · [Roadmap](docs/STO-TRANSLATION-ROADMAP.md) · [Note to the author of STO](docs/STO-T00-TRANSFER.md)
