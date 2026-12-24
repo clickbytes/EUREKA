@@ -1570,4 +1570,4 @@ for n in $(seq 327 332); do .venv/bin/python -B experiments/R$n/check.py; done
 
 Unresolved: whether an exact vacuum solution approximates the binary of two black holes; how far atoms, holes and orbits may drift apart by published limits.
 
-Next action: the author chooses roadmap 2 from the [options](docs/roadmaps/README.md). This replaces "Current plan" above.
+Next action: [roadmap 2](docs/roadmaps/ROADMAP-02.md), boxes A1 and A2, then A3. Chosen in the [decision log](docs/roadmaps/DECISIONS.md). This replaces "Current plan" above.

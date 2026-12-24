@@ -38,4 +38,4 @@ for n in $(seq 327 332); do .venv/bin/python -B experiments/R$n/check.py; done
 .venv/bin/python tools/check.py --analytical --pins
 ~~~
 
-**Next.** The author chooses roadmap 2. [Options](../docs/roadmaps/README.md).
+**Next.** [Roadmap 2](../docs/roadmaps/ROADMAP-02.md), on the global closure. [Why](../docs/roadmaps/DECISIONS.md).

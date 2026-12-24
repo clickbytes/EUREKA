@@ -5,11 +5,16 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | No. | Question | State |
 |---|---|---|
 | [1](ROADMAP-01.md) | Is duration carried by matter, and order by space and light? | finished at gate K1: stopped |
-| 2 | see the options below | waits for the author |
+| [2](ROADMAP-02.md) | Does any universe satisfy the global closure and look like ours? | planned |
+| 3 | chosen by the last gate of roadmap 2 | open |
+
+Why each one was chosen: [decision log](DECISIONS.md).
 
 Before these: the [translation roadmap](../STO-TRANSLATION-ROADMAP.md) and the [work graph](../WORK-GRAPH.md) for v/Λ and the global closure.
 
 ## Options for roadmap 2
+
+**Decided on 2026-12-24: 2D-b, the closure.** The recommendation below was changed after a direct comparison. [Reasons](DECISIONS.md)
 
 Roadmap 1 ended with "claim broken", which leads to 2D: a new claim, or back to v/Λ and the closure.
 
