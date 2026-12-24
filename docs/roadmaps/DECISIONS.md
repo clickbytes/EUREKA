@@ -109,3 +109,9 @@ Why each direction was chosen. New entries are added at the end. Old ones are no
 
 **Outcome of 7:** one [list](../../experiments/R347/LIST.md), three patches and a letter. The corrected clock bound makes one registered prediction fail in one variant, by a small margin. [Session 52](../../FINDINGS/session-52.md)
 **Lesson:** a corrected number must be followed through every place that uses it.
+
+## 8 · A field theory behind the model · 2026-12-24
+
+**Options:** wait for the author; triples of postulates; a known field theory for STO's model.
+**Chosen: the field theory.** The letter asks an outside physicist whether one exists. If a short search answers that, the letter must ask something better. A concrete theory also links the drift of alpha to the drift of v/Lambda_QCD, which STO leaves open.
+**Risk:** the link will belong to the known theory and not to STO. The text must say so.
