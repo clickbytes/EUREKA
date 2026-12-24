@@ -12,7 +12,7 @@
 | Kaloper, Padilla [1406.0711](https://arxiv.org/abs/1406.0711) (secs. 3, 4.1-4.3, end) | FRW with k and one fluid: existence of Bang/Crunch solutions by a potential argument. Order-of-magnitude estimate of the average. | No. Says the residual Lambda cannot be the dark energy. Says a large old near-FRW universe needs k = 1. A realistic fit is left to later work. | At Planck density (or curvature). Stiff fluid gives a logarithm, bounded after the cut. Black holes: interiors negligible in the volume, and their mass term below about 0.1 of today's density (Schwarzschild, rough). |
 | Kaloper, Padilla [1409.7073](https://arxiv.org/abs/1409.7073) (most of the text) | Closed FRW, linear potential m^3 phi; analytic slow-roll estimates. Argues the closure picks initial values that give acceleration now. | Order of magnitude only (m^3 about M_Pl H0^2). No densities, no fit. Expects Omega_k < 0 (closed). Says a detailed analysis is warranted. | Planck density; the log from the kinetic crunch is then small. |
 | Avelino [1410.4555](https://arxiv.org/abs/1410.4555) (second half and conclusions) | Closed one-fluid universes, numerical iteration. Linear potential quintessence. | No fit to data. | No cut. For w going to 1 fast enough the integral diverges, so he calls the linear model not viable. |
-| Ferreira, Avelino [1508.00631](https://arxiv.org/abs/1508.00631) (main text) | Global closure, linear potential, matter, curvature; analytic and numerical. | **Tried.** Imposes abs(w+1) < 0.1, abs(Omega_k) < 5e-3, Omega_DE about 0.69. No solution: the average and <R> do not vanish. Solutions appear only with so much curvature that it dominates before the field. | Cutoff energy rho_cut far below M_Pl^4, at both ends. |
+| Ferreira, Avelino [1508.00631](https://arxiv.org/abs/1508.00631) (main text) | Global closure, linear potential, matter, curvature; analytic and numerical. | **Tried.** Imposes abs(w+1) < 0.1, abs(Omega_k) < 5e-3, Omega_DE about 0.69. No solution: the average and <R> do not vanish. Solutions appear only with so much curvature that it dominates before the field. | A physical cutoff rho_cut at or below M_Pl^4, at both ends. |
 | Kaloper, Padilla, Stefanyszyn, Zahariade [1505.01492](https://arxiv.org/abs/1505.01492) (key passages) | Local version. | Not needed: there <R> is not forced to zero. A residual is fixed by measurement and infinite universes are allowed. | Not needed. |
 | Kaloper, Padilla [1606.04958](https://arxiv.org/abs/1606.04958) (keyword scan, eqs. 3-4) | Local version with graviton loops; residual from <R> is again not zero. | No cosmological fit seen. | - |
 | Avelino [1411.0104](https://arxiv.org/abs/1411.0104) (abstract, conclusions, parts) | Black-hole interiors with mass inflation in the average. | No history. Interiors may matter; depends on unknown high-energy physics. This weakens the 1406.0711 black-hole estimate. | Classical; a w = 1 case diverges logarithmically at r = 0. |
@@ -54,7 +54,7 @@ Sign: Omega_K > 0 is open, Omega_K < 0 is closed. Errors are 68%.
 |---|---|---|---|---|---|
 | DESI+CMB, LambdaCDM | 0.3027 ± 0.0036 | 68.17 ± 0.28 | 0 | -1 | 0 |
 | DESI+CMB, LambdaCDM+Omega_K | 0.3034 ± 0.0037 | 68.50 ± 0.33 | 2.3 ± 1.1 | -1 | 0 |
-| DESI+CMB+Pantheon+, w0wa | 0.3114 ± 0.0057 | 67.51 ± 0.59 | 0 | -0.838 ± 0.055 | -0.62 +0.22 (lower error not read) |
+| DESI+CMB+Pantheon+, w0wa | 0.3114 ± 0.0057 | 67.51 ± 0.59 | 0 | -0.838 ± 0.055 | -0.62 +0.22 -0.19 |
 | DESI+CMB+Union3, w0wa | 0.3275 ± 0.0086 | 65.91 ± 0.84 | 0 | -0.667 ± 0.088 | -1.09 +0.31 |
 | DESI+CMB+DESY5, w0wa | 0.3191 ± 0.0056 | 66.74 ± 0.56 | 0 | -0.752 ± 0.057 | -0.86 +0.23 |
 | DESI+CMB+Pantheon+, w0wa+Omega_K | 0.3117 ± 0.0056 | 67.62 ± 0.60 | 1.1 ± 1.3 | -0.853 ± 0.057 | -0.54 ± 0.22 |
@@ -71,3 +71,9 @@ Sign: Omega_K > 0 is open, Omega_K < 0 is closed. Errors are 68%.
 **Caution.** The central point is open. In DESI+CMB LambdaCDM+Omega_K, the two-sigma interval is [+0.0001, +0.0045], so it does not include a closed universe. A closed history relies on Planck+BAO or on the free-dark-energy rows. F04 should say this before the boxes are run.
 
 **Not found, not done.** No joint Planck+DESI ellipse or chains were used; windows come from one-dimensional errors. No SH0ES or other direct H0 value was opened. Radiation density was not looked up.
+
+## Corrections after review
+
+- Ferreira and Avelino: the claim is for a field that drives both the present acceleration and the collapse. It does not cover a collapse caused by something else, such as a negative constant in the potential. Radiation is not included. The argument is an estimate with numerics, not a proof.
+- The lower error of w_a in the Pantheon+ row is 0.19.
+- "Radiation as measured" has no opened source here. The value used in R325 is kept.

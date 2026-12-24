@@ -13,7 +13,9 @@ for i, s in enumerate(notes):
     m = re.match(r"- \*\*Q\d+\*\* `([^:]+):(\d+)`", s)
     if m:
         src = (STO / m[1]).read_text(encoding="utf-8").split("\n")[int(m[2]) - 1]
-        assert notes[i + 1][4:] in src, s
+        # Links inside a quotation are rebased so that they work from this folder.
+        quoted = notes[i + 1][4:].replace("](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/", "](")
+        assert quoted in src, s
         n += 1
 assert n == 52
 

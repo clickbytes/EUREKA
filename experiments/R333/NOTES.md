@@ -56,7 +56,7 @@ Files are in `related/SPECIAL-THEORY-OF-OBJECTIVITY/` at commit `27f8d868ed16cc1
 - **Q18** `README.md:58` · C5, E4
   > | Λ, a constant | Λ = κ⟨T⟩/4 + ΔΛ: GR is the local form; the global form adds ΔΛ = 0 | ⚖ open choice (O5) | C5, E4 |
 - **Q19** `docs/summary.md:14` · C5
-  > - **One open choice (O5).** Under vacuum-energy sequestering, Λ = κ⟨T⟩/4 + ΔΛ (C5). With ΔΛ = 0, the global form, Λ is fixed by the history of matter. Space must then be closed (H5, H6), and the present acceleration must be transient. If that transient has decayed by the turnaround (H8's assumption), the constant part of Λ is below 0.42 % of the observed value. With ΔΛ free, the theory is exactly general relativity for cosmology. The choice is laid out in [decision-o5.md](decision-o5.md) and belongs to the author.
+  > - **One open choice (O5).** Under vacuum-energy sequestering, Λ = κ⟨T⟩/4 + ΔΛ (C5). With ΔΛ = 0, the global form, Λ is fixed by the history of matter. Space must then be closed (H5, H6), and the present acceleration must be transient. If that transient has decayed by the turnaround (H8's assumption), the constant part of Λ is below 0.42 % of the observed value. With ΔΛ free, the theory is exactly general relativity for cosmology. The choice is laid out in [decision-o5.md](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/decision-o5.md) and belongs to the author.
 
 **Commitments: space, fate, dark energy, sign, falsification**
 
@@ -103,7 +103,7 @@ Files are in `related/SPECIAL-THEORY-OF-OBJECTIVITY/` at commit `27f8d868ed16cc1
 - **Q40** `docs/theory.md:196` · H8 assumption
   > - **H8's assumption**: the transient dark energy must have decayed before the turnaround. No model of today's acceleration that satisfies the global version has been found. H10's scalar is not one: it is subdominant at the turnaround (1.5 % of the density there). H10 shows only that such a field is allowed and what it does to the sign. With a Planck-scale cutoff the self-consistent residual Λ is then positive, about 0.88 k/a²_max, and H8's bound tightens to below 0.13 % of the observed Λ. The sign of the residual depends logarithmically on the cutoff, i.e. on Planck physics. Other transients (a component that decays into dust or radiation) are not yet computed. An ekpyrotic potential (w > 1) is excluded by the dominant energy condition, which Kaloper and Padilla assume.
 - **Q41** `docs/theory.md:199` · status
-  > - **Which form of O5**: global or local. Laid out for the author in [decision-o5.md](decision-o5.md); not decided.
+  > - **Which form of O5**: global or local. Laid out for the author in [decision-o5.md](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/decision-o5.md); not decided.
 
 **The ends, the cut, the bounce**
 
@@ -241,3 +241,17 @@ Written by the coordinator from F01 to F03, and committed before B1 to B4 are ex
 **Price, for C1.** Each dimensionless number of the potential and of the start is varied alone, with the constant in V free to restore the closure. The price is the largest relative change that still matches today. A price below one part in a million is called fine tuning.
 
 **What would not be a success.** A history that fits only because the field was shaped for it shows that the closure is possible. It does not support STO.
+
+### Note of 2026-12-24, after the review
+
+F04 above is unchanged. These readings are used from here on. Two are corrections of errors in F04.
+
+1. **Correction.** "w of the field" means w of the field together with Lambda, since only their sum has a meaning.
+2. **Correction.** The constant in V cannot restore the closure, because it cancels. The closure fixes the total constant (V and Lambda together). In C1 one number of the potential after today must be named that restores it, and it is counted in the price.
+3. The cut is on the total density 3 (H^2 + k/a^2)/kappa.
+4. **Gate K0 is answered before B1: within limits.** A field at rest with dust and radiation converges, and R324 gives closed space for every cut. A moving free field diverges like a logarithm. So K0 was not a real test. B1 still has to say how large the divergent part is.
+5. The linear potential already has a negative result (Ferreira and Avelino, numerical; R326, conditional).
+6. A result that needs w > 1 is marked as breaking the dominant energy condition, and is not used for a conclusion about STO.
+7. "Negligible" means that the field with Lambda is below 1 per cent of the total density for a < 0.15, and between a = 0.15 and 0.5 it is at most twice its density today. "Near the bang" means above 10^10 times today's density. The reviewer proposed 1 per cent for a < 0.5. That would exclude the standard model, where the share at a = 0.5 is about 23 per cent.
+8. The window -1 <= w <= -0.9 is a choice of this project. It leaves out the central values of DESI DR2 with free dark energy. "None" at K1 means none in this window and class.
+9. The limit -0.0031 on the curvature comes from Planck with BAO and a cosmological constant. It is the most generous choice. With free dark energy the limit is about -0.0015 to -0.0020.
