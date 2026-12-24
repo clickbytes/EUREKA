@@ -508,6 +508,111 @@
    "text": "Free wave evolution is covariant under Galilean boosts",
    "origin": "imported",
    "class": "symmetry"
+  },
+  "SVO": {
+   "text": "Probabilities depend on the state vector and the measurement only",
+   "origin": "new",
+   "class": "law"
+  },
+  "ENT": {
+   "text": "Every entangled state of a finite composite can be prepared",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "NOS": {
+   "text": "Nothing done to other systems changes the outcome probabilities of one system",
+   "origin": "new",
+   "class": "law"
+  },
+  "CND": {
+   "text": "A joint probability is the first probability times the rule on the conditional state",
+   "origin": "new",
+   "class": "law"
+  },
+  "CRT": {
+   "text": "A system already in the tested state gives that outcome with certainty",
+   "origin": "new",
+   "class": "law"
+  },
+  "PNM": {
+   "text": "Outcome probabilities sum to one",
+   "origin": "new",
+   "class": "law"
+  },
+  "LCV": {
+   "text": "The rule is unchanged by the same local transformation of state and measurement",
+   "origin": "new",
+   "class": "symmetry"
+  },
+  "OUT": {
+   "text": "A measurement has a single outcome with a probability",
+   "origin": "new",
+   "class": "law"
+  },
+  "EQW": {
+   "text": "States of equal total energy have equal weight",
+   "origin": "imported",
+   "class": "law"
+  },
+  "SHE": {
+   "text": "The total energy has one sharp value",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "ADE": {
+   "text": "The energies of part and bath add",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "IBS": {
+   "text": "The bath states do not depend on the state of the part",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "SLP": {
+   "text": "The logarithm of the number of bath states is linear in energy over the levels of the part",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "NXC": {
+   "text": "Energy is the only quantity exchanged with the bath",
+   "origin": "new",
+   "class": "domain"
+  },
+  "GIT": {
+   "text": "Gravity is one massless symmetric tensor field with full gauge symmetry",
+   "origin": "new",
+   "class": "law"
+  },
+  "LKS": {
+   "text": "Species exchange energy and momentum in enough independent ways",
+   "origin": "new",
+   "class": "domain"
+  },
+  "CNH": {
+   "text": "Gravity and matter share one light cone",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "SLF": {
+   "text": "The coupled theory of gravity and matter is consistent at all orders",
+   "origin": "new",
+   "class": "law"
+  },
+  "BLK": {
+   "text": "Species that interact share one metric",
+   "origin": "new",
+   "class": "law"
+  },
+  "ONF": {
+   "text": "No other long-range field acts on matter",
+   "origin": "new",
+   "class": "law"
+  },
+  "KNT": {
+   "text": "Each matter species has a standard gradient term",
+   "origin": "new",
+   "class": "domain"
   }
  },
  "laws": {
@@ -1208,6 +1313,136 @@
     "ONC": [
      "REDUNDANT",
      "experiments/R234/F02.md"
+    ]
+   }
+  },
+  "FR15": {
+   "title": "Outcome rule (no-signalling route)",
+   "answer": "For entangled systems, no signalling, certainty and a rule for conditional states give P = |ψ|² in every finite dimension. No route explains why there is a single outcome.",
+   "status": "reviewed",
+   "page": "reconstruction/FR15.md",
+   "run": "experiments/R235/RUN-001.md",
+   "review": "experiments/R235/review.md",
+   "verdicts": {
+    "SVO": [
+     "UNRESOLVED",
+     "experiments/R235/F04.md"
+    ],
+    "ENT": [
+     "NEEDED",
+     "experiments/R235/F04.md"
+    ],
+    "NOS": [
+     "NEEDED",
+     "experiments/R235/F04.md"
+    ],
+    "CND": [
+     "NEEDED",
+     "experiments/R235/F04.md"
+    ],
+    "CRT": [
+     "NEEDED",
+     "experiments/R235/F04.md"
+    ],
+    "PNM": [
+     "REDUNDANT",
+     "experiments/R235/F04.md"
+    ],
+    "LCV": [
+     "REDUNDANT",
+     "experiments/R235/F04.md"
+    ],
+    "OUT": [
+     "UNRESOLVED",
+     "experiments/R235/F05.md"
+    ]
+   }
+  },
+  "FR18": {
+   "title": "Boltzmann distribution (bath route)",
+   "answer": "Counting gives a weight proportional to the number of bath states. It is exponential exactly when the logarithm of that number is linear in energy, which a large ordinary bath provides.",
+   "status": "reviewed",
+   "page": "reconstruction/FR18.md",
+   "run": "experiments/R238/RUN-001.md",
+   "review": "experiments/R238/review.md",
+   "verdicts": {
+    "EQW": [
+     "NEEDED",
+     "experiments/R238/F01.md"
+    ],
+    "SHE": [
+     "NEEDED",
+     "experiments/R238/F01.md"
+    ],
+    "ADE": [
+     "NEEDED",
+     "experiments/R238/F01.md"
+    ],
+    "IBS": [
+     "NEEDED",
+     "experiments/R238/F01.md"
+    ],
+    "SLP": [
+     "NEEDED",
+     "experiments/R238/F01.md"
+    ],
+    "CLS": [
+     "UNRESOLVED",
+     "experiments/R238/F01.md"
+    ],
+    "NXC": [
+     "REDUNDANT",
+     "experiments/R238/F05.md"
+    ]
+   }
+  },
+  "FR17": {
+   "title": "One metric for all matter",
+   "answer": "A massless tensor field with full gauge symmetry couples to all linked species with one strength. Consistency at all orders then gives one metric for scalar matter with interactions free of derivatives. Other interactions are open.",
+   "status": "reviewed",
+   "page": "reconstruction/FR17.md",
+   "run": "experiments/R237/RUN-001.md",
+   "review": "experiments/R237/review.md",
+   "verdicts": {
+    "GIT": [
+     "NEEDED",
+     "experiments/R237/F01.md"
+    ],
+    "LKS": [
+     "NEEDED",
+     "experiments/R237/F01.md"
+    ],
+    "CNH": [
+     "NEEDED",
+     "experiments/R237/F01.md"
+    ],
+    "SLF": [
+     "NEEDED",
+     "experiments/R237/F04.md"
+    ],
+    "BLK": [
+     "UNRESOLVED",
+     "experiments/R237/F04.md"
+    ],
+    "MIN": [
+     "NEEDED",
+     "experiments/R237/F04.md"
+    ],
+    "ONF": [
+     "NEEDED",
+     "experiments/R237/F04.md"
+    ],
+    "KNT": [
+     "UNRESOLVED",
+     "experiments/R237/F01.md"
+    ],
+    "LOC": [
+     "UNRESOLVED",
+     "experiments/R237/F04.md"
+    ],
+    "ACT": [
+     "UNRESOLVED",
+     "experiments/R237/F01.md"
     ]
    }
   }

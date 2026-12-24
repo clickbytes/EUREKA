@@ -1,6 +1,6 @@
 # Current checkpoint · 2026-12-24
 
-[Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Results](reconstruction/README.md) · [Session 27](FINDINGS/session-27.md) · [Session 26](FINDINGS/session-26.md) · [Session 25](FINDINGS/session-25.md) · [Session 24](FINDINGS/session-24.md)
+[Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Results](reconstruction/README.md) · [Session 28](FINDINGS/session-28.md) · [Session 27](FINDINGS/session-27.md) · [Session 26](FINDINGS/session-26.md) · [Session 25](FINDINGS/session-25.md) · [Session 24](FINDINGS/session-24.md)
 
 [Next 30 minutes · R216](docs/STO-R216-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
 
@@ -1301,3 +1301,11 @@ Unresolved: one model of all premises, independence of the shared symmetries, st
 ~~~
 
 Next action: finish and review FR15 to FR18 (R235–R238).
+
+## 2026-12-24 · Session 28 · R235, R237, R238
+
+[Summary](FINDINGS/session-28.md). Plans 3e6f570 and edccd8d. Evidence E-190, E-192, E-193, papers P124, P126, P127. E-191 and P125 are reserved for R236. R239–R243 are frozen.
+
+Unresolved: single outcomes and infinite dimension in FR15, gauge and derivative interactions in FR17, equal weight of states in FR18.
+
+Commands as in session 27. Next action: finish R236, then R239–R243.

@@ -1386,6 +1386,52 @@ graph TD
     P123_A05 --> P123_F05
     P123_F01 --> P123_F05
     P123_F02 --> P123_F05
+    P124_A01 --> P124_F01
+    P124_A02 --> P124_F01
+    P124_A01 --> P124_F02
+    P124_A03 --> P124_F02
+    P124_A01 --> P124_F03
+    P124_A02 --> P124_F03
+    P124_A04 --> P124_F03
+    P124_F01 --> P124_F03
+    P124_A01 --> P124_F04
+    P124_A03 --> P124_F04
+    P124_A05 --> P124_F04
+    P124_A06 --> P124_F04
+    P124_F01 --> P124_F05
+    P124_F02 --> P124_F05
+    P124_F03 --> P124_F05
+    P124_F04 --> P124_F05
+    P114_F02 --> P124_F05
+    P123_F01 --> P124_F05
+    P126_A01 --> P126_F01
+    P126_A02 --> P126_F01
+    P112_F03 --> P126_F01
+    P117_F01 --> P126_F01
+    P126_A03 --> P126_F02
+    P126_F01 --> P126_F02
+    P126_F01 --> P126_F03
+    P117_F03 --> P126_F03
+    P113_F01 --> P126_F03
+    P126_A04 --> P126_F04
+    P126_A05 --> P126_F04
+    P126_A06 --> P126_F04
+    P126_A07 --> P126_F04
+    P126_F01 --> P126_F04
+    P113_F05 --> P126_F04
+    P126_F02 --> P126_F05
+    P126_F03 --> P126_F05
+    P126_F04 --> P126_F05
+    P127_A01 --> P127_F01
+    P119_F01 --> P127_F01
+    P127_A02 --> P127_F02
+    P127_A03 --> P127_F03
+    P127_A04 --> P127_F03
+    P127_F01 --> P127_F03
+    P127_A05 --> P127_F04
+    P119_F05 --> P127_F04
+    P127_A06 --> P127_F05
+    P127_F01 --> P127_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -3027,3 +3073,55 @@ graph TD
 | F03 | Positive-frequency generator at K>0 | CONDITIONAL | G=c sqrt(-laplacian+kappa^2); K g grad g=k forces K>0 | state vector phi with the invariant norm; not a differential operator; no positive covariant local density shown | R234 |
 | F04 | Velocity-dependent covariant coupling | COUNTEREXAMPLE | G=(-i grad-a)^2/(2 mu)+a0+beta sum F_j† F_j, F=E+(V cross B - B cross V)/2 | beta>0, mu>0, smooth fields bounded with all derivatives, essentially self-adjoint at each time; refutes that gauge and Galilean covariance, second order and locality give minimal coupling | R234 |
 | F05 | Logarithmic nonlinearity | COUNTEREXAMPLE | -beta ln(&#124;psi&#124;^2 ell^3N) psi keeps norm and Galilean symmetry; joint two-site flow gives <sigma_y>=(24/25) sin(beta t ln(16/9)) | refutes linearity from norm preservation and symmetry; signalling witness has no kinetic term | R234 |
+
+## [P124](../papers/P124/paper.pdf) · revision 1
+
+- **A01** One unit vector per system; probabilities depend on it and the measurement only; tensor product composites; outcomes nonnegative; one result per measurement.
+- **A02** Local density: P_i=f(psi_i) with one f>=0 for the sites considered, summing to 1 (normalization is assumed in F01-F03 and derived in F04); f(0)=0 where stated.
+- **A03** A probability depends on its projector only; merged outcomes of one measurement add; a state in the range of a projector gives it with certainty.
+- **A04** Local rule P_i=g(|psi_i|^2) with g(rs)=g(r)g(s).
+- **A05** No signalling to any single part (local marginal independent of measurements, unitaries and uncorrelated parts elsewhere); a local probability ignores any joint unitary on all other parts; every unit vector of a finite composite can be prepared.
+- **A06** Conditional state: P(a,b)=Q(a) P(b|chi_a) with chi_a proportional to the partial inner product.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Normalized local density | CONDITIONAL | f(z)=(1-N f0)&#124;z&#124;^2+f0, 0<=f0<=1/(N-1); f(0)=0 gives &#124;z&#124;^2 | N>=3 finite sites, all unit states, unitaries of one pair of sites; no regularity assumed | R235 |
+| F02 | Frame functions | CONDITIONAL | P(phi&#124;psi)=&#124;<phi&#124;psi>&#124;^2 | separable space, dim>=3, Gleason imported; dim 2 counterexample 3c^2-2c^3; dim 2 with effects or embedding | R235 |
+| F03 | Independent systems | CONDITIONAL | g(r)+g(1-r)=1 and g(rs)=g(r)g(s) give g(r)=r | local rules only; normalized p rules factorize for every p; product rule redundant if the same g is normalized on three or more outcomes | R235 |
+| F04 | No signalling | CONDITIONAL | P(b&#124;chi)=&#124;<b&#124;chi>&#124;^2; joint p rule gives P_B(0)=2/3 or 2^p/(2^p+2) | finite dimensions; normalization derived; at most four parts, at most two measured; of A03 only certainty is used | R235 |
+| F05 | Comparison and three-path test | CONDITIONAL | I3=0 for fixed additive path amplitudes and quadratic count | ideal paths; non-classical paths give a correction; why a measurement has one result is unresolved | R235 |
+
+## [P126](../papers/P126/paper.pdf) · revision 1
+
+- **A01** Flat-space symmetric tensor h with a local two-derivative action, invariant under δh=∂ξ+∂ξ for every ξ; linear coupling to a source J linear in the part stress tensors and diagonal in the species.
+- **A02** Linked parts: the divergences of the N part stress tensors have rank N−1; derivative-free potential couplings give this.
+- **A03** S-matrix in 3+1 dimensions with unitarity and pole factorization, Lorentz invariance, a massless helicity-2 particle, momentum conservation and nonzero couplings (soft theorem imported).
+- **A04** Self-consistency: the gravity side of the h equation is generally covariant in g_h=η_h+κ_h h and the total field equations have solutions (non-abelian completion imported).
+- **A05** Each non-interacting matter block is a covariant action in an algebraic symmetric tensor g_a(h) with g_a(0)=diag(−c_a²,1,1,1): no curvature, no derivative of h, no other long-range field. A block is a whole linked set.
+- **A06** Generic matter data: T_a arbitrary at a point and its derivative restricted only by conservation.
+- **A07** Scalar case: each species is a set of canonical scalar fields with its own algebraic g_p(h), no kinetic term mixes species, and all potentials and interactions form one derivative-free W(ψ,h).
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Linear gauge coupling | CONDITIONAL | Σ κ_a ∂·T_a=0 gives κ_a=κ and c_a=c on linked matter parts; the cone of h is not fixed | linear order; derivative-free potential couplings; identically conserved source terms remain free | R237 |
+| F02 | Soft emission | CONDITIONAL | Σ η_n g_n p_n=0 gives g_a=g_b for coupled species | long-wavelength limit, 3+1 dimensions, imported soft theorem | R237 |
+| F03 | Exits | CONDITIONAL | massive tensor: V=−(4/3)G0 κ_a κ_s M_a M_s exp(−mr)/r; scalar, vector and bimetric models | linear theory or point bodies; nonlinear consistency not examined | R237 |
+| F04 | Self-consistent coupling | CONDITIONAL | κ_a=0 or g_a=g_h; curvature mass term gives a_X−a_Y=288(α_X−α_Y)ℓ⁴M²/r⁷ | point spinless bodies and elementary fields; one tensor per linked block with generic matter data (A05, A06), or per species for canonical scalars with derivative-free interactions (A07; confirmed in a third internal review round) | R237 |
+| F05 | Trade of premises | CONDITIONAL | one metric needs A04 and A06 besides A05; the joint premise count does not change | the premise lists of R231 and R237 | R237 |
+
+## [P127](../papers/P127/paper.pdf) · revision 1
+
+- **A01** Complete closed system of part and bath; one sharp total energy; equal weight of its states; additive energy; every part state goes with every bath state and the bath count does not depend on the part state.
+- **A02** Joint weight of two systems depends on total energy only; independence; each system's energies fill one connected interval with measure equivalent to Lebesgue; distributions have densities with respect to the state measure; for discrete levels every weight is nonzero.
+- **A03** Entropy depends on probabilities only, is continuous, largest at uniform and not identically zero, unchanged by a zero outcome and strongly additive.
+- **A04** Declared, not derived: the state maximizes the entropy with normalization and mean energy as the only constraints.
+- **A05** Markov coarse motion with detailed balance; rate ratio a single measurable function of the energy difference for every coupled system; three-state probes exist for all real gaps.
+- **A06** Further additive conserved quantities are exchanged, so the bath count depends on the part state through them; limit linear in all of them.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Counting with a bath | CONDITIONAL | P(s)∝Ω_B(E−ε_s); P→e^(−βε_s)/Z iff ln Ω_B(E−ε_s) → const−βε_s | finitely many part states; the limit condition is equivalent to the result | R238 |
+| F02 | Composition | CONDITIONAL | W(E1+E2)=w1(E1)w2(E2) gives w_i=c_i e^(−βE); discrete levels, many copies: forced iff all differences commensurate | connected continuum a.e.; discrete theorem for finitely many levels with nonzero weights | R238 |
+| F03 | Maximum Shannon entropy | CONDITIONAL | p_i=e^(−βE_i)/Z | finite spectrum, min E<U<max E; uniqueness theorem imported; continuity needed with the axiom of choice | R238 |
+| F04 | Universal detailed balance | CONDITIONAL | r(x+y)=r(x)r(y), r=e^(−βx), π_a∝e^(−βE_a) | coupled systems with connected transitions; empty on one system with distinct gaps | R238 |
+| F05 | Exchanged conserved charges | CONDITIONAL | P∝exp(−βε_s−Σλ_α q_αs), λ_α=∂lnΩ_B/∂Q_α | replaces the independence of bath states in A01 | R238 |

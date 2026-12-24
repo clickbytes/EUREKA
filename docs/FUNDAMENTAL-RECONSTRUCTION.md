@@ -115,6 +115,11 @@ flowchart LR
 | FR16 three dimensions | [R236](../experiments/R236/PLAN.md) |
 | FR17 one shared metric | [R237](../experiments/R237/PLAN.md) |
 | FR18 Boltzmann distribution | [R238](../experiments/R238/PLAN.md) |
+| FR24 gauge interactions | [R239](../experiments/R239/PLAN.md) |
+| FR25 Bell bounds | [R240](../experiments/R240/PLAN.md) |
+| FR21 exclusion and spin | [R241](../experiments/R241/PLAN.md) |
+| FR19 Carnot bound | [R242](../experiments/R242/PLAN.md) |
+| FR20 heat radiation | [R243](../experiments/R243/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 

@@ -2,6 +2,8 @@
 
 [**Fundamental reconstruction**](reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](reconstruction/CANDIDATES.md)
 
+[Session 28 · Probability, one metric, and heat](FINDINGS/session-28.md) · [P124](papers/P124/paper.pdf) · [P126](papers/P126/paper.pdf) · [P127](papers/P127/paper.pdf)
+
 [Session 27 · How many premises, and what the shared ones rest on](FINDINGS/session-27.md) · [Synthesis](reconstruction/SYNTHESIS.md) · [P120](papers/P120/paper.pdf)–[P123](papers/P123/paper.pdf)
 
 [Session 26 · Six more laws taken apart](FINDINGS/session-26.md) · [P114](papers/P114/paper.pdf)–[P119](papers/P119/paper.pdf)

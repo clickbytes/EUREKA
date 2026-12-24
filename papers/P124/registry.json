@@ -1,0 +1,60 @@
+{
+  "paper": "P124",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One unit vector per system; probabilities depend on it and the measurement only; tensor product composites; outcomes nonnegative; one result per measurement.",
+    "A02": "Local density: P_i=f(psi_i) with one f>=0 for the sites considered, summing to 1 (normalization is assumed in F01-F03 and derived in F04); f(0)=0 where stated.",
+    "A03": "A probability depends on its projector only; merged outcomes of one measurement add; a state in the range of a projector gives it with certainty.",
+    "A04": "Local rule P_i=g(|psi_i|^2) with g(rs)=g(r)g(s).",
+    "A05": "No signalling to any single part (local marginal independent of measurements, unitaries and uncorrelated parts elsewhere); a local probability ignores any joint unitary on all other parts; every unit vector of a finite composite can be prepared.",
+    "A06": "Conditional state: P(a,b)=Q(a) P(b|chi_a) with chi_a proportional to the partial inner product."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Normalized local density",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02"],
+      "expression": "f(z)=(1-N f0)|z|^2+f0, 0<=f0<=1/(N-1); f(0)=0 gives |z|^2",
+      "domain": "N>=3 finite sites, all unit states, unitaries of one pair of sites; no regularity assumed",
+      "check": "R235"
+    },
+    {
+      "id": "F02",
+      "model": "Frame functions",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A03"],
+      "expression": "P(phi|psi)=|<phi|psi>|^2",
+      "domain": "separable space, dim>=3, Gleason imported; dim 2 counterexample 3c^2-2c^3; dim 2 with effects or embedding",
+      "check": "R235"
+    },
+    {
+      "id": "F03",
+      "model": "Independent systems",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A04", "F01"],
+      "expression": "g(r)+g(1-r)=1 and g(rs)=g(r)g(s) give g(r)=r",
+      "domain": "local rules only; normalized p rules factorize for every p; product rule redundant if the same g is normalized on three or more outcomes",
+      "check": "R235"
+    },
+    {
+      "id": "F04",
+      "model": "No signalling",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A03", "A05", "A06"],
+      "expression": "P(b|chi)=|<b|chi>|^2; joint p rule gives P_B(0)=2/3 or 2^p/(2^p+2)",
+      "domain": "finite dimensions; normalization derived; at most four parts, at most two measured; of A03 only certainty is used",
+      "check": "R235"
+    },
+    {
+      "id": "F05",
+      "model": "Comparison and three-path test",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03", "F04", "P114/F02", "P123/F01"],
+      "expression": "I3=0 for fixed additive path amplitudes and quadratic count",
+      "domain": "ideal paths; non-classical paths give a correction; why a measurement has one result is unresolved",
+      "check": "R235"
+    }
+  ]
+}

@@ -22,114 +22,138 @@ Known laws, and the premises that they share, are taken apart into premises. Eac
 | [FR12 · Symmetry and conservation](FR12.md) | Symmetry alone does not force energy and momentum balance. It follows if one action covers the whole process and the bodies are free before and after. | [R232](../experiments/R232/RUN-001.md) | [reviewed](../experiments/R232/review.md) |
 | [FR13 · When laws have an action](FR13.md) | Not every law of motion has an action in its own variables. Added variables or a wider multiplier can restore one, so the premise needs both fixed. | [R233](../experiments/R233/RUN-001.md) | [reviewed](../experiments/R233/review.md) |
 | [FR14 · Schrödinger equation](FR14.md) | Linear, reversible, norm-keeping evolution and Galilean symmetry give the free equation. They do not give ħ, linearity or the usual coupling to fields. | [R234](../experiments/R234/RUN-001.md) | [reviewed](../experiments/R234/review.md) |
+| [FR15 · Outcome rule (no-signalling route)](FR15.md) | For entangled systems, no signalling, certainty and a rule for conditional states give P = |ψ|² in every finite dimension. No route explains why there is a single outcome. | [R235](../experiments/R235/RUN-001.md) | [reviewed](../experiments/R235/review.md) |
+| [FR18 · Boltzmann distribution (bath route)](FR18.md) | Counting gives a weight proportional to the number of bath states. It is exponential exactly when the logarithm of that number is linear in energy, which a large ordinary bath provides. | [R238](../experiments/R238/RUN-001.md) | [reviewed](../experiments/R238/review.md) |
+| [FR17 · One metric for all matter](FR17.md) | A massless tensor field with full gauge symmetry couples to all linked species with one strength. Consistency at all orders then gives one metric for scalar matter with interactions free of derivatives. Other interactions are open. | [R237](../experiments/R237/RUN-001.md) | [reviewed](../experiments/R237/review.md) |
 
 ## Premise matrix
 
 **N** needed, shown by a countermodel. **r** redundant, shown by a proof. **?** unresolved. An empty cell means that the case did not test the premise. A verdict holds only relative to the premises listed for that case.
 
-| Premise | Class | Origin | FR01 | FR02 | FR03 | FR04 | FR05 | FR06 | FR07 | FR08 | FR09 | FR10 | FR11 | FR12 | FR13 | FR14 |
-|---|---|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **REL** · All inertial frames are equivalent for all processes, and their changes form one group | symmetry | imported |  | [N](../experiments/R221/F04.md) |  | [r](../experiments/R223/F04.md) |  |  |  |  |  |  |  |  |  |  |
-| **ISO** · No preferred direction (rotations; reflection in one space dimension) | symmetry | imported |  | [N](../experiments/R221/F04.md) |  |  |  |  |  | [N](../experiments/R227/F05.md) |  |  |  | [r](../experiments/R232/F02.md) |  |  |
-| **HOM** · Space and time are homogeneous, up to a choice of coordinates | symmetry | imported |  | [N](../experiments/R221/F04.md) |  |  |  | [N](../experiments/R226/F03.md) |  |  |  |  |  | [N](../experiments/R232/F05.md) |  |  |
-| **UNQ** · Exactly one change of frame per velocity, with fixed units | definition | imported |  | [N](../experiments/R221/F02.md) |  |  |  |  |  |  |  |  |  |  |  |  |
-| **GLO** · Velocity changes can be composed without limit | symmetry | imported |  | [r](../experiments/R231/F01.md) |  |  |  |  |  |  |  |  |  |  |  |  |
-| **FIN** · A finite invariant speed exists (K > 0) | symmetry | new | [N](../experiments/R220/F03.md) | [N](../experiments/R221/F02.md) | [N](../experiments/R222/F01.md) | [N](../experiments/R223/F01.md) |  | [N](../experiments/R226/F03.md) | [?](../experiments/R224/F05.md) |  |  |  |  |  |  |  |
-| **BOO** · Boosts with one constant K in all directions | symmetry | imported, result of FR02 | [N](../experiments/R220/F05.md) |  | [N](../experiments/R222/F02.md) | [N](../experiments/R223/F01.md) |  | [N](../experiments/R226/F03.md) | [N](../experiments/R224/F05.md) |  |  |  |  | [r](../experiments/R232/F02.md) |  |  |
-| **ONE** · All processes share the same K and the same local symmetry | symmetry | imported |  |  | [r](../experiments/R231/F01.md) |  |  | [r](../experiments/R231/F01.md) |  |  |  |  |  |  |  |  |
-| **ACT** · The laws follow from an action, with energy and momentum as its conserved charges | law | imported | [?](../experiments/R220/F05.md) |  |  | [N](../experiments/R223/F04.md) |  | [?](../experiments/R226/F03.md) |  |  | [r](../experiments/R228/F02.md) |  |  |  |  |  |
-| **FST** · The free action has first derivatives only | law | new | [N](../experiments/R220/F05.md) |  |  |  |  |  |  |  |  |  |  | [r](../experiments/R232/F02.md) | [r](../experiments/R233/F02.md) |  |
-| **CLS** · The system is complete, with every participant listed | domain | new | [N](../experiments/R220/F05.md) |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R232/F05.md) |  |  |
-| **CON** · Energy and momentum are conserved in every frame | law | new | [N](../experiments/R220/F05.md) |  |  | [N](../experiments/R223/F03.md) |  |  | [N](../experiments/R224/F04.md) | [N](../experiments/R227/F02.md) | [r](../experiments/R228/F02.md) |  |  |  |  |  |
-| **STR** · The free action is strictly invariant, which removes a conserved offset B | definition | new | [N](../experiments/R220/F02.md) |  |  |  |  |  |  |  |  |  |  | [?](../experiments/R232/F05.md) |  |  |
-| **PER** · The clock has a periodic solution at rest | domain | new |  |  | [N](../experiments/R222/F02.md) |  |  |  |  |  |  |  |  |  |  |  |
-| **PRE** · The moving clock is prepared in the boosted solution | domain | new |  |  | [N](../experiments/R222/F02.md) |  |  |  |  |  |  |  |  |  |  |  |
-| **CEN** · An accelerating force acts on the centre only | domain | new |  |  | [N](../experiments/R222/F04.md) |  |  |  |  |  |  |  |  |  |  |  |
-| **PHA** · The phase of a wave is a scalar | definition | new |  |  |  | [N](../experiments/R223/F01.md) |  |  |  |  |  |  |  |  |  |  |
-| **LIN** · The wave equation is linear | domain | imported |  |  |  | [N](../experiments/R223/F04.md) | [r](../experiments/R225/F02.md) | [r](../experiments/R226/F03.md) |  |  |  |  |  |  |  | [N](../experiments/R234/F05.md) |
-| **QNT** · Action is transferred in fixed steps | law | new |  |  |  | [N](../experiments/R223/F04.md) | [N](../experiments/R225/F02.md) |  |  |  |  |  |  |  |  |  |
-| **CNT** · The number of steps in an event equals the exponent in the coupling | law | new |  |  |  | [N](../experiments/R223/F03.md) |  |  |  |  |  |  |  |  |  |  |
-| **SPC** · The step depends on the species only | law | new |  |  |  | [N](../experiments/R223/F03.md) |  |  |  |  |  |  |  |  |  |  |
-| **LNK** · Species are linked by enough non-collinear events | domain | new |  |  |  | [N](../experiments/R223/F03.md) |  |  |  |  |  |  |  |  |  |  |
-| **MET** · All matter follows one metric | law | new |  |  |  |  |  |  | [N](../experiments/R224/F02.md) |  | [?](../experiments/R228/F05.md) |  |  |  |  |  |
-| **RAT** · Ratios of rest energies are constant | law | new |  |  |  |  |  |  | [N](../experiments/R224/F02.md) |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **NOF** · No other force acts, including one-form couplings | law | new |  |  |  |  |  |  | [N](../experiments/R224/F05.md) |  |  |  |  |  |  |  |
-| **LOR** · The speed of light is constant | symmetry | imported |  | [r](../experiments/R221/F01.md) | [r](../experiments/R222/F02.md) |  |  | [r](../experiments/R226/F04.md) |  |  |  |  |  |  |  |  |
-| **CLK** · Moving clocks obey a clock postulate | law | imported |  |  | [r](../experiments/R222/F02.md) |  |  |  |  |  |  |  |  |  |  |  |
-| **ORI** · All masses have a common origin | law | new |  |  |  |  |  |  | [r](../experiments/R224/F02.md) |  |  |  |  |  |  |  |
-| **WAV** · Momentum follows the wave vector, p = λk | law | imported, result of FR04 |  |  |  |  | [N](../experiments/R225/F02.md) |  |  |  |  |  |  |  |  |  |
-| **SHW** · One wave describes both the position and the momentum statistics | law | new |  |  |  |  | [N](../experiments/R225/F02.md) |  |  |  |  |  |  |  |  |  |
-| **BOR** · Position outcomes follow |ψ|² of a wave ψ, and momentum outcomes follow |χ̂|², the transform of a wave χ | law | new |  |  |  |  | [N](../experiments/R225/F02.md) |  |  |  |  |  |  |  |  |  |
-| **LNE** · Position lies on the whole line | domain | new |  |  |  |  | [N](../experiments/R225/F03.md) |  |  |  |  |  |  |  |  |  |
-| **DIM** · Space has three dimensions at all scales | law | imported |  |  |  |  |  | [?](../experiments/R226/F03.md) |  | [N](../experiments/R227/F04.md) | [N](../experiments/R228/F03.md) |  |  |  |  |  |
-| **LOC** · The field equations are local | law | imported |  |  |  |  |  | [?](../experiments/R226/F03.md) |  |  | [?](../experiments/R228/F03.md) |  |  | [?](../experiments/R232/F02.md) |  |  |
-| **VEC** · Light is one vector field with transverse waves and no other field present | law | imported |  |  |  |  |  | [N](../experiments/R226/F02.md) |  |  |  |  |  |  |  |  |
-| **SCL** · The theory of light contains no fixed scale | symmetry | new |  |  |  |  |  | [N](../experiments/R226/F03.md) |  |  |  |  |  |  |  |  |
-| **ANA** · The Lagrangian is analytic at zero field | law | new |  |  |  |  |  | [N](../experiments/R226/F03.md) |  |  |  |  |  |  |  |  |
-| **BND** · The energy is bounded below | law | new |  |  |  |  |  | [N](../experiments/R226/F03.md) |  |  |  |  |  |  |  |  |
-| **GAU** · Gauge symmetry of light | symmetry | imported |  |  |  |  |  | [r](../experiments/R226/F03.md) |  |  |  |  |  |  |  |  |
-| **FLT** · Space is flat | domain | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F04.md) |  |  |  |  |  |  |
-| **FLX** · A flux is conserved in empty space | law | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F04.md) |  |  |  |  |  |  |
-| **ALG** · That flux is a universal algebraic function of the force field | law | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F04.md) |  |  |  |  |  |  |
-| **SRC** · The flux of a body is proportional to its additive mass | law | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F04.md) |  |  |  |  |  |  |
-| **PFF** · Bodies of every kind fall equally in the field of every other body | law | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F02.md) |  |  |  |  |  |  |
-| **ATT** · Gravity attracts | law | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F04.md) |  |  |  |  |  |  |
-| **MTO** · The metric is the only gravitational field | law | imported |  |  |  |  |  |  |  |  | [N](../experiments/R228/F03.md) |  |  |  |  |  |
-| **NBG** · No fixed background structure exists | symmetry | imported |  |  |  |  |  |  |  |  | [?](../experiments/R228/F01.md) |  |  |  |  |  |
-| **ORD** · The gravitational equation has at most second derivatives | law | imported |  |  |  |  |  |  |  |  | [N](../experiments/R228/F03.md) |  |  |  |  |  |
-| **DIV** · The left side of the gravitational equation has zero divergence identically | law | imported |  |  |  |  |  |  |  |  | [N](../experiments/R228/F02.md) |  |  |  |  |  |
-| **SRE** · The metric responds to the stress tensor alone, E = κT, with a curvature term present | law | imported |  |  |  |  |  |  |  |  | [?](../experiments/R228/F05.md) |  |  |  |  |  |
-| **TOR** · The connection has no torsion | law | imported |  |  |  |  |  |  |  |  | [?](../experiments/R228/F05.md) |  |  |  |  |  |
-| **OMG** · Entropy depends only on the number of states | definition | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F01.md) |  |  |  |
-| **MUL** · Numbers of states of independent systems multiply | definition | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F01.md) |  |  |  |
-| **ADD** · Entropies of independent systems add | definition | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F01.md) |  |  |  |
-| **MON** · Entropy does not fall when the number of states grows | definition | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F01.md) |  |  |  |
-| **CGR** · A division of states into coarse cells is chosen | definition | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |
-| **MES** · The motion preserves the count of states | law | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F03.md) |  |  |  |
-| **CEL** · The state is uniform inside each cell at one end of the history | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F03.md) |  |  |  |
-| **SPR** · The evolved state is not uniform inside the cells | domain | new |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F03.md) |  |  |  |
-| **KER** · Coarse states evolve forward with fixed transition probabilities | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F05.md) |  |  |  |
-| **TRS** · The law is symmetric under time reversal | symmetry | imported |  |  |  |  |  |  |  |  |  |  | [r](../experiments/R230/F03.md) |  |  |  |
-| **LGT** · Light is massless and moves on the shared cone | law | imported, result of FR06 |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **ALP** · Dimensionless couplings do not vary | law | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **REG** · Quantum cut-off scales follow the same factor as the masses | definition | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **COS** · The universe is homogeneous and isotropic on large scales | domain | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **RAY** · Light follows rays while the universe expands slowly | domain | imported |  |  |  |  |  |  |  |  |  | [?](../experiments/R229/F05.md) |  |  |  |  |
-| **PHN** · The number of photons is conserved | domain | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **CUR** · Coupling of the Higgs field to curvature is negligible | domain | new |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **COM** · Source and observer move with the expansion | domain | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **EVO** · The sources do not evolve | domain | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **WHL** · One action covers the whole process, interactions included | law | new |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R232/F03.md) |  |  |
-| **SEP** · Bodies are free and unmixed before and after the event | domain | new |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R232/F05.md) |  |  |
-| **GIV** · The given variables are kept: none added, no velocity-dependent change | definition | new |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R233/F02.md) |  |
-| **AMU** · The multiplier of the equations is algebraic and invertible | definition | new |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R233/F02.md) |  |
-| **CTX** · The frame change is continuous in the event | symmetry | imported |  | [?](../experiments/R221/F01.md) |  |  |  |  |  |  |  |  |  |  |  |  |
-| **CTV** · The frame change is continuous in the velocity | symmetry | imported |  | [?](../experiments/R221/F01.md) |  |  |  |  |  |  |  |  |  |  |  |  |
-| **PHM** · Phases match at an event | law | imported |  |  |  | [N](../experiments/R223/F03.md) |  |  |  |  |  |  |  |  |  |  |
-| **DGE2** · Space has at least two dimensions; in one dimension, parity holds and p is parallel to k | domain | new |  |  |  | [N](../experiments/R223/F01.md) |  |  |  |  |  |  |  |  |  |  |
-| **NSG** · The body has negligible self-gravity | domain | imported |  |  |  |  |  |  | [?](../experiments/R224/F04.md) |  |  |  |  |  |  |  |
-| **STA** · The sources are static or slow | domain | imported |  |  |  |  |  |  |  | [?](../experiments/R227/F02.md) |  |  |  |  |  |  |
-| **MIN** · Matter couples minimally to the metric | law | imported |  |  |  |  |  |  |  |  | [?](../experiments/R228/F05.md) |  |  |  |  |  |
-| **PLG** · The Planck mass grows by the same factor as the other masses | definition | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **LAG** · Lambda grows by the square of the factor | definition | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **GRG** · The gravity action keeps its gradient term | definition | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **HGG** · The Higgs field keeps its gradient term | definition | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |
-| **REV** · A map reverses the motion | symmetry | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |
-| **ALLS** · All states are admitted as initial states | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |
-| **EVN** · The state function is even under the reversal | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |
-| **FMS** · The total measure is finite | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |
-| **MSB** · The state function is measurable | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |
-| **GRP** · Evolution does not depend on the date | symmetry | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F01.md) |
-| **TRA** · Free wave evolution commutes with translations | symmetry | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F02.md) |
-| **ROT** · Free wave evolution commutes with rotations | symmetry | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F02.md) |
-| **NRM** · The norm is preserved for every state | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F01.md) |
-| **TRV** · Evolution is defined for negative times | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F01.md) |
-| **CTY** · Evolution is continuous in time | domain | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F01.md) |
-| **DEN** · Boosts carry the density |ψ|² along | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F02.md) |
-| **PRJ** · Translations, rotations and boosts compose up to a constant phase | symmetry | new |  |  |  |  |  |  |  |  |  |  |  |  |  | [?](../experiments/R234/F02.md) |
-| **GAL** · No finite invariant speed for the free particle (K = 0) | domain | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [?](../experiments/R234/F02.md) |
-| **ONC** · The wave has one component | domain | new |  |  |  |  |  |  |  |  |  |  |  |  |  | [r](../experiments/R234/F02.md) |
-| **GBO** · Free wave evolution is covariant under Galilean boosts | symmetry | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F02.md) |
+| Premise | Class | Origin | FR01 | FR02 | FR03 | FR04 | FR05 | FR06 | FR07 | FR08 | FR09 | FR10 | FR11 | FR12 | FR13 | FR14 | FR15 | FR18 | FR17 |
+|---|---|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| **REL** · All inertial frames are equivalent for all processes, and their changes form one group | symmetry | imported |  | [N](../experiments/R221/F04.md) |  | [r](../experiments/R223/F04.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **ISO** · No preferred direction (rotations; reflection in one space dimension) | symmetry | imported |  | [N](../experiments/R221/F04.md) |  |  |  |  |  | [N](../experiments/R227/F05.md) |  |  |  | [r](../experiments/R232/F02.md) |  |  |  |  |  |
+| **HOM** · Space and time are homogeneous, up to a choice of coordinates | symmetry | imported |  | [N](../experiments/R221/F04.md) |  |  |  | [N](../experiments/R226/F03.md) |  |  |  |  |  | [N](../experiments/R232/F05.md) |  |  |  |  |  |
+| **UNQ** · Exactly one change of frame per velocity, with fixed units | definition | imported |  | [N](../experiments/R221/F02.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **GLO** · Velocity changes can be composed without limit | symmetry | imported |  | [r](../experiments/R231/F01.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **FIN** · A finite invariant speed exists (K > 0) | symmetry | new | [N](../experiments/R220/F03.md) | [N](../experiments/R221/F02.md) | [N](../experiments/R222/F01.md) | [N](../experiments/R223/F01.md) |  | [N](../experiments/R226/F03.md) | [?](../experiments/R224/F05.md) |  |  |  |  |  |  |  |  |  |  |
+| **BOO** · Boosts with one constant K in all directions | symmetry | imported, result of FR02 | [N](../experiments/R220/F05.md) |  | [N](../experiments/R222/F02.md) | [N](../experiments/R223/F01.md) |  | [N](../experiments/R226/F03.md) | [N](../experiments/R224/F05.md) |  |  |  |  | [r](../experiments/R232/F02.md) |  |  |  |  |  |
+| **ONE** · All processes share the same K and the same local symmetry | symmetry | imported |  |  | [r](../experiments/R231/F01.md) |  |  | [r](../experiments/R231/F01.md) |  |  |  |  |  |  |  |  |  |  |  |
+| **ACT** · The laws follow from an action, with energy and momentum as its conserved charges | law | imported | [?](../experiments/R220/F05.md) |  |  | [N](../experiments/R223/F04.md) |  | [?](../experiments/R226/F03.md) |  |  | [r](../experiments/R228/F02.md) |  |  |  |  |  |  |  | [?](../experiments/R237/F01.md) |
+| **FST** · The free action has first derivatives only | law | new | [N](../experiments/R220/F05.md) |  |  |  |  |  |  |  |  |  |  | [r](../experiments/R232/F02.md) | [r](../experiments/R233/F02.md) |  |  |  |  |
+| **CLS** · The system is complete, with every participant listed | domain | new | [N](../experiments/R220/F05.md) |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R232/F05.md) |  |  |  | [?](../experiments/R238/F01.md) |  |
+| **CON** · Energy and momentum are conserved in every frame | law | new | [N](../experiments/R220/F05.md) |  |  | [N](../experiments/R223/F03.md) |  |  | [N](../experiments/R224/F04.md) | [N](../experiments/R227/F02.md) | [r](../experiments/R228/F02.md) |  |  |  |  |  |  |  |  |
+| **STR** · The free action is strictly invariant, which removes a conserved offset B | definition | new | [N](../experiments/R220/F02.md) |  |  |  |  |  |  |  |  |  |  | [?](../experiments/R232/F05.md) |  |  |  |  |  |
+| **PER** · The clock has a periodic solution at rest | domain | new |  |  | [N](../experiments/R222/F02.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **PRE** · The moving clock is prepared in the boosted solution | domain | new |  |  | [N](../experiments/R222/F02.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **CEN** · An accelerating force acts on the centre only | domain | new |  |  | [N](../experiments/R222/F04.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **PHA** · The phase of a wave is a scalar | definition | new |  |  |  | [N](../experiments/R223/F01.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **LIN** · The wave equation is linear | domain | imported |  |  |  | [N](../experiments/R223/F04.md) | [r](../experiments/R225/F02.md) | [r](../experiments/R226/F03.md) |  |  |  |  |  |  |  | [N](../experiments/R234/F05.md) |  |  |  |
+| **QNT** · Action is transferred in fixed steps | law | new |  |  |  | [N](../experiments/R223/F04.md) | [N](../experiments/R225/F02.md) |  |  |  |  |  |  |  |  |  |  |  |  |
+| **CNT** · The number of steps in an event equals the exponent in the coupling | law | new |  |  |  | [N](../experiments/R223/F03.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **SPC** · The step depends on the species only | law | new |  |  |  | [N](../experiments/R223/F03.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **LNK** · Species are linked by enough non-collinear events | domain | new |  |  |  | [N](../experiments/R223/F03.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **MET** · All matter follows one metric | law | new |  |  |  |  |  |  | [N](../experiments/R224/F02.md) |  | [?](../experiments/R228/F05.md) |  |  |  |  |  |  |  |  |
+| **RAT** · Ratios of rest energies are constant | law | new |  |  |  |  |  |  | [N](../experiments/R224/F02.md) |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **NOF** · No other force acts, including one-form couplings | law | new |  |  |  |  |  |  | [N](../experiments/R224/F05.md) |  |  |  |  |  |  |  |  |  |  |
+| **LOR** · The speed of light is constant | symmetry | imported |  | [r](../experiments/R221/F01.md) | [r](../experiments/R222/F02.md) |  |  | [r](../experiments/R226/F04.md) |  |  |  |  |  |  |  |  |  |  |  |
+| **CLK** · Moving clocks obey a clock postulate | law | imported |  |  | [r](../experiments/R222/F02.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **ORI** · All masses have a common origin | law | new |  |  |  |  |  |  | [r](../experiments/R224/F02.md) |  |  |  |  |  |  |  |  |  |  |
+| **WAV** · Momentum follows the wave vector, p = λk | law | imported, result of FR04 |  |  |  |  | [N](../experiments/R225/F02.md) |  |  |  |  |  |  |  |  |  |  |  |  |
+| **SHW** · One wave describes both the position and the momentum statistics | law | new |  |  |  |  | [N](../experiments/R225/F02.md) |  |  |  |  |  |  |  |  |  |  |  |  |
+| **BOR** · Position outcomes follow |ψ|² of a wave ψ, and momentum outcomes follow |χ̂|², the transform of a wave χ | law | new |  |  |  |  | [N](../experiments/R225/F02.md) |  |  |  |  |  |  |  |  |  |  |  |  |
+| **LNE** · Position lies on the whole line | domain | new |  |  |  |  | [N](../experiments/R225/F03.md) |  |  |  |  |  |  |  |  |  |  |  |  |
+| **DIM** · Space has three dimensions at all scales | law | imported |  |  |  |  |  | [?](../experiments/R226/F03.md) |  | [N](../experiments/R227/F04.md) | [N](../experiments/R228/F03.md) |  |  |  |  |  |  |  |  |
+| **LOC** · The field equations are local | law | imported |  |  |  |  |  | [?](../experiments/R226/F03.md) |  |  | [?](../experiments/R228/F03.md) |  |  | [?](../experiments/R232/F02.md) |  |  |  |  | [?](../experiments/R237/F04.md) |
+| **VEC** · Light is one vector field with transverse waves and no other field present | law | imported |  |  |  |  |  | [N](../experiments/R226/F02.md) |  |  |  |  |  |  |  |  |  |  |  |
+| **SCL** · The theory of light contains no fixed scale | symmetry | new |  |  |  |  |  | [N](../experiments/R226/F03.md) |  |  |  |  |  |  |  |  |  |  |  |
+| **ANA** · The Lagrangian is analytic at zero field | law | new |  |  |  |  |  | [N](../experiments/R226/F03.md) |  |  |  |  |  |  |  |  |  |  |  |
+| **BND** · The energy is bounded below | law | new |  |  |  |  |  | [N](../experiments/R226/F03.md) |  |  |  |  |  |  |  |  |  |  |  |
+| **GAU** · Gauge symmetry of light | symmetry | imported |  |  |  |  |  | [r](../experiments/R226/F03.md) |  |  |  |  |  |  |  |  |  |  |  |
+| **FLT** · Space is flat | domain | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F04.md) |  |  |  |  |  |  |  |  |  |
+| **FLX** · A flux is conserved in empty space | law | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F04.md) |  |  |  |  |  |  |  |  |  |
+| **ALG** · That flux is a universal algebraic function of the force field | law | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F04.md) |  |  |  |  |  |  |  |  |  |
+| **SRC** · The flux of a body is proportional to its additive mass | law | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F04.md) |  |  |  |  |  |  |  |  |  |
+| **PFF** · Bodies of every kind fall equally in the field of every other body | law | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F02.md) |  |  |  |  |  |  |  |  |  |
+| **ATT** · Gravity attracts | law | imported |  |  |  |  |  |  |  | [N](../experiments/R227/F04.md) |  |  |  |  |  |  |  |  |  |
+| **MTO** · The metric is the only gravitational field | law | imported |  |  |  |  |  |  |  |  | [N](../experiments/R228/F03.md) |  |  |  |  |  |  |  |  |
+| **NBG** · No fixed background structure exists | symmetry | imported |  |  |  |  |  |  |  |  | [?](../experiments/R228/F01.md) |  |  |  |  |  |  |  |  |
+| **ORD** · The gravitational equation has at most second derivatives | law | imported |  |  |  |  |  |  |  |  | [N](../experiments/R228/F03.md) |  |  |  |  |  |  |  |  |
+| **DIV** · The left side of the gravitational equation has zero divergence identically | law | imported |  |  |  |  |  |  |  |  | [N](../experiments/R228/F02.md) |  |  |  |  |  |  |  |  |
+| **SRE** · The metric responds to the stress tensor alone, E = κT, with a curvature term present | law | imported |  |  |  |  |  |  |  |  | [?](../experiments/R228/F05.md) |  |  |  |  |  |  |  |  |
+| **TOR** · The connection has no torsion | law | imported |  |  |  |  |  |  |  |  | [?](../experiments/R228/F05.md) |  |  |  |  |  |  |  |  |
+| **OMG** · Entropy depends only on the number of states | definition | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F01.md) |  |  |  |  |  |  |
+| **MUL** · Numbers of states of independent systems multiply | definition | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F01.md) |  |  |  |  |  |  |
+| **ADD** · Entropies of independent systems add | definition | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F01.md) |  |  |  |  |  |  |
+| **MON** · Entropy does not fall when the number of states grows | definition | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F01.md) |  |  |  |  |  |  |
+| **CGR** · A division of states into coarse cells is chosen | definition | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |  |  |  |
+| **MES** · The motion preserves the count of states | law | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F03.md) |  |  |  |  |  |  |
+| **CEL** · The state is uniform inside each cell at one end of the history | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F03.md) |  |  |  |  |  |  |
+| **SPR** · The evolved state is not uniform inside the cells | domain | new |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F03.md) |  |  |  |  |  |  |
+| **KER** · Coarse states evolve forward with fixed transition probabilities | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F05.md) |  |  |  |  |  |  |
+| **TRS** · The law is symmetric under time reversal | symmetry | imported |  |  |  |  |  |  |  |  |  |  | [r](../experiments/R230/F03.md) |  |  |  |  |  |  |
+| **LGT** · Light is massless and moves on the shared cone | law | imported, result of FR06 |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **ALP** · Dimensionless couplings do not vary | law | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **REG** · Quantum cut-off scales follow the same factor as the masses | definition | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **COS** · The universe is homogeneous and isotropic on large scales | domain | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **RAY** · Light follows rays while the universe expands slowly | domain | imported |  |  |  |  |  |  |  |  |  | [?](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **PHN** · The number of photons is conserved | domain | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **CUR** · Coupling of the Higgs field to curvature is negligible | domain | new |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **COM** · Source and observer move with the expansion | domain | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **EVO** · The sources do not evolve | domain | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **WHL** · One action covers the whole process, interactions included | law | new |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R232/F03.md) |  |  |  |  |  |
+| **SEP** · Bodies are free and unmixed before and after the event | domain | new |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R232/F05.md) |  |  |  |  |  |
+| **GIV** · The given variables are kept: none added, no velocity-dependent change | definition | new |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R233/F02.md) |  |  |  |  |
+| **AMU** · The multiplier of the equations is algebraic and invertible | definition | new |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R233/F02.md) |  |  |  |  |
+| **CTX** · The frame change is continuous in the event | symmetry | imported |  | [?](../experiments/R221/F01.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **CTV** · The frame change is continuous in the velocity | symmetry | imported |  | [?](../experiments/R221/F01.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **PHM** · Phases match at an event | law | imported |  |  |  | [N](../experiments/R223/F03.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **DGE2** · Space has at least two dimensions; in one dimension, parity holds and p is parallel to k | domain | new |  |  |  | [N](../experiments/R223/F01.md) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **NSG** · The body has negligible self-gravity | domain | imported |  |  |  |  |  |  | [?](../experiments/R224/F04.md) |  |  |  |  |  |  |  |  |  |  |
+| **STA** · The sources are static or slow | domain | imported |  |  |  |  |  |  |  | [?](../experiments/R227/F02.md) |  |  |  |  |  |  |  |  |  |
+| **MIN** · Matter couples minimally to the metric | law | imported |  |  |  |  |  |  |  |  | [?](../experiments/R228/F05.md) |  |  |  |  |  |  |  | [N](../experiments/R237/F04.md) |
+| **PLG** · The Planck mass grows by the same factor as the other masses | definition | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **LAG** · Lambda grows by the square of the factor | definition | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **GRG** · The gravity action keeps its gradient term | definition | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **HGG** · The Higgs field keeps its gradient term | definition | imported |  |  |  |  |  |  |  |  |  | [N](../experiments/R229/F05.md) |  |  |  |  |  |  |  |
+| **REV** · A map reverses the motion | symmetry | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |  |  |  |
+| **ALLS** · All states are admitted as initial states | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |  |  |  |
+| **EVN** · The state function is even under the reversal | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |  |  |  |
+| **FMS** · The total measure is finite | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |  |  |  |
+| **MSB** · The state function is measurable | domain | imported |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R230/F02.md) |  |  |  |  |  |  |
+| **GRP** · Evolution does not depend on the date | symmetry | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F01.md) |  |  |  |
+| **TRA** · Free wave evolution commutes with translations | symmetry | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F02.md) |  |  |  |
+| **ROT** · Free wave evolution commutes with rotations | symmetry | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F02.md) |  |  |  |
+| **NRM** · The norm is preserved for every state | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F01.md) |  |  |  |
+| **TRV** · Evolution is defined for negative times | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F01.md) |  |  |  |
+| **CTY** · Evolution is continuous in time | domain | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F01.md) |  |  |  |
+| **DEN** · Boosts carry the density |ψ|² along | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F02.md) |  |  |  |
+| **PRJ** · Translations, rotations and boosts compose up to a constant phase | symmetry | new |  |  |  |  |  |  |  |  |  |  |  |  |  | [?](../experiments/R234/F02.md) |  |  |  |
+| **GAL** · No finite invariant speed for the free particle (K = 0) | domain | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [?](../experiments/R234/F02.md) |  |  |  |
+| **ONC** · The wave has one component | domain | new |  |  |  |  |  |  |  |  |  |  |  |  |  | [r](../experiments/R234/F02.md) |  |  |  |
+| **GBO** · Free wave evolution is covariant under Galilean boosts | symmetry | imported |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R234/F02.md) |  |  |  |
+| **SVO** · Probabilities depend on the state vector and the measurement only | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [?](../experiments/R235/F04.md) |  |  |
+| **ENT** · Every entangled state of a finite composite can be prepared | domain | imported |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R235/F04.md) |  |  |
+| **NOS** · Nothing done to other systems changes the outcome probabilities of one system | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R235/F04.md) |  |  |
+| **CND** · A joint probability is the first probability times the rule on the conditional state | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R235/F04.md) |  |  |
+| **CRT** · A system already in the tested state gives that outcome with certainty | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R235/F04.md) |  |  |
+| **PNM** · Outcome probabilities sum to one | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [r](../experiments/R235/F04.md) |  |  |
+| **LCV** · The rule is unchanged by the same local transformation of state and measurement | symmetry | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [r](../experiments/R235/F04.md) |  |  |
+| **OUT** · A measurement has a single outcome with a probability | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [?](../experiments/R235/F05.md) |  |  |
+| **EQW** · States of equal total energy have equal weight | law | imported |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R238/F01.md) |  |
+| **SHE** · The total energy has one sharp value | domain | imported |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R238/F01.md) |  |
+| **ADE** · The energies of part and bath add | domain | imported |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R238/F01.md) |  |
+| **IBS** · The bath states do not depend on the state of the part | domain | imported |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R238/F01.md) |  |
+| **SLP** · The logarithm of the number of bath states is linear in energy over the levels of the part | domain | imported |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R238/F01.md) |  |
+| **NXC** · Energy is the only quantity exchanged with the bath | domain | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [r](../experiments/R238/F05.md) |  |
+| **GIT** · Gravity is one massless symmetric tensor field with full gauge symmetry | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R237/F01.md) |
+| **LKS** · Species exchange energy and momentum in enough independent ways | domain | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R237/F01.md) |
+| **CNH** · Gravity and matter share one light cone | symmetry | imported |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R237/F01.md) |
+| **SLF** · The coupled theory of gravity and matter is consistent at all orders | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R237/F04.md) |
+| **BLK** · Species that interact share one metric | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [?](../experiments/R237/F04.md) |
+| **ONF** · No other long-range field acts on matter | law | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [N](../experiments/R237/F04.md) |
+| **KNT** · Each matter species has a standard gradient term | domain | new |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [?](../experiments/R237/F01.md) |
 
 ## What remains after substitution
 
@@ -151,7 +175,10 @@ Premises that another case derives are replaced by the premises of that case.
 | FR12 | 6: HOM, CLS, STR, LOC, WHL, SEP |
 | FR13 | 2: GIV, AMU |
 | FR14 | 11: LIN, GRP, TRA, ROT, NRM, TRV, CTY, DEN, PRJ, GAL, GBO |
+| FR15 | 6: SVO, ENT, NOS, CND, CRT, OUT |
+| FR18 | 6: CLS, EQW, SHE, ADE, IBS, SLP |
+| FR17 | 10: ACT, LOC, MIN, GIT, LKS, CNH, SLF, BLK, ONF, KNT |
 
-**All 14 cases together use 90 premises.** REL, ISO, HOM, UNQ, FIN, ACT, FST, CLS, CON, STR, PER, PRE, CEN, PHA, LIN, QNT, CNT, SPC, LNK, MET, RAT, NOF, SHW, BOR, LNE, DIM, LOC, VEC, SCL, ANA, BND, FLT, FLX, ALG, SRC, PFF, ATT, MTO, NBG, ORD, DIV, SRE, TOR, OMG, MUL, ADD, MON, CGR, MES, CEL, SPR, KER, ALP, REG, COS, RAY, PHN, CUR, COM, EVO, WHL, SEP, GIV, AMU, CTX, CTV, PHM, DGE2, NSG, STA, MIN, PLG, LAG, GRG, HGG, REV, ALLS, EVN, FMS, MSB, GRP, TRA, ROT, NRM, TRV, CTY, DEN, PRJ, GAL, GBO.
+**All 17 cases together use 108 premises.** REL, ISO, HOM, UNQ, FIN, ACT, FST, CLS, CON, STR, PER, PRE, CEN, PHA, LIN, QNT, CNT, SPC, LNK, MET, RAT, NOF, SHW, BOR, LNE, DIM, LOC, VEC, SCL, ANA, BND, FLT, FLX, ALG, SRC, PFF, ATT, MTO, NBG, ORD, DIV, SRE, TOR, OMG, MUL, ADD, MON, CGR, MES, CEL, SPR, KER, ALP, REG, COS, RAY, PHN, CUR, COM, EVO, WHL, SEP, GIV, AMU, CTX, CTV, PHM, DGE2, NSG, STA, MIN, PLG, LAG, GRG, HGG, REV, ALLS, EVN, FMS, MSB, GRP, TRA, ROT, NRM, TRV, CTY, DEN, PRJ, GAL, GBO, SVO, ENT, NOS, CND, CRT, OUT, EQW, SHE, ADE, IBS, SLP, GIT, LKS, CNH, SLF, BLK, ONF, KNT.
 
-By class: 34 law, 14 symmetry, 27 domain, 15 definition. This count grows with every case and with every split of a premise. [Synthesis](SYNTHESIS.md) explains why it is not a number of laws of physics, and gives the reduced count for the first eleven cases.
+By class: 44 law, 15 symmetry, 34 domain, 15 definition. This count grows with every case and with every split of a premise. [Synthesis](SYNTHESIS.md) explains why it is not a number of laws of physics, and gives the reduced count for the first eleven cases.

@@ -1,0 +1,38 @@
+\titleline{What forces $\exp(-E/kT)$?}
+\small
+All results are conditional on the premises named. $\varepsilon_s$: energy of the part alone; $E$: total; $\Omega_B$: bath count; $\beta=1/kT$ in J$^{-1}$, either sign. Nothing here is new physics.
+\heading{F01 \quad Bath (closed system, sharp $E$, equal weight, additive energy, independent bath states)}
+\[
+ \boxed{P(s)\propto\Omega_B(E-\varepsilon_s);\qquad P\propto e^{-\beta\varepsilon_s}\iff\ln\Omega_B(E-\varepsilon_s)\to{\rm const}-\beta\varepsilon_s}
+\]
+for finitely many $s$. The condition is equivalent to the result.
+\heading{F02 \quad Composition (weight in $E_1+E_2$, independence, densities)}
+\[
+ \boxed{\begin{aligned}&\text{connected continuum: }w_i=c_ie^{-\beta E};\\&\text{finitely many levels, all weights nonzero, many copies: forced}\iff\text{all differences commensurate}.\end{aligned}}
+\]
+\heading{F03 \quad Entropy (Shannon--Khinchin, declared maximization at fixed mean energy)}
+\[
+ \boxed{p_i=e^{-\beta E_i}/Z.}
+\]
+\heading{F04 \quad Rates (balance, one $r(\Delta E)$ for all systems, probes of all gaps, measurable)}
+\[
+ \boxed{k_{ab}/k_{ba}=e^{-\beta(E_b-E_a)},\qquad\pi_a\propto e^{-\beta E_a}.}
+\]
+\heading{F05 \quad Other exchanged charges (bath states depend on the part)}
+\[
+ \boxed{P\propto\exp\Big(-\beta\varepsilon_s-\sum_\alpha\lambda_\alpha q_{\alpha s}\Big),\qquad\lambda_\alpha=\partial\ln\Omega_B/\partial Q_\alpha.}
+\]
+No listed premise explains equal weight.
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{ll}
+model & weight\\ \hline
+large bath, straight $\ln\Omega_B$ & $e^{-\beta\varepsilon}$\\
+classical bath, $n$ quadratic terms & $(1-H_S/E)^{n/2-1}$ per phase volume\\
+$N$ two-level units, $M$ excitations & $\binom{N}{M-n}$; $\beta<0$ for large $N$, $M/N>\frac12$\\
+non-additive $E_1+E_2+\lambda E_1E_2$ & $(1+\lambda E)^{-a}$\\
+R\'enyi or Tsallis maximizer & $[\alpha+\gamma E]^{1/(q-1)}$ on its support\\
+driven three-state ring, $x=\frac12$, $F=4$ & $(56,22,5)/83$, not exponential\\
+levels $0,1,\sqrt2$, composition only & any three positive weights
+\end{tabular}
+\end{center}

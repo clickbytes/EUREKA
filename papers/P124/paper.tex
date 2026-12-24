@@ -1,0 +1,190 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P124 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces $P=|\psi|^2$?}
+\textit{A conditional reconstruction of the outcome rule by four routes}
+
+\heading{Abstract}
+Quantum theory gives the probability of a result as the squared size of its amplitude. We ask which weaker premises force this, without assuming it or the trace rule. (i) A probability that depends only on its own amplitude and is normalized on every state is $c|z|^2+f_0$ on three or more outcomes; $f_0=0$ if a zero amplitude is never found. (ii) Gleason's theorem with certainty gives the rule in dimension three or more; in two dimensions there is a smooth counterexample. (iii) A product rule helps only when composites are not otherwise constrained. (iv) No signalling to one part, a conditional-state rule, certainty and entanglement, with nonnegative probabilities, give the rule in every finite dimension, without covariance or continuity. All results are conditional. Every route assumes single results with probabilities and amplitudes in a Hilbert space. Related derivations are known in the literature and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+P114 [1] uses the outcome rule as a premise. Born proposed it in 1926. Gleason (1957) derived the trace form from additivity [2]; Busch and Caves et al.\ used generalized measurements [3]; Gisin, Zurek and Barnum used signalling or invariance under entanglement [4]; Aaronson showed that other $p$-norms admit only trivial norm-preserving linear maps [5]; Galley and Masanes classified alternatives [6]. Sorkin proposed the three-path test [7]. The depth at which each source was opened is given with the references. Expected outcomes were visible before the work, so this is a reconstruction and not a blind derivation. No simulation and no new measurement.
+
+\heading{Definitions}
+$\psi$ is a unit vector (dimensionless) in a complex Hilbert space; $\psi_i=\langle i|\psi\rangle$. $\Pi$ is a projector, $\{\Pi_k\}$ with $\sum\Pi_k=1$ a measurement. $P$ is a probability. $\rho$ is the reduced state of a part, linear algebra only: $\rho=\mathrm{Tr}_{\rm rest}|\Psi\rangle\langle\Psi|$. A \textit{part} is one tensor factor held by one laboratory.
+
+\heading{Assumptions}
+\textbf{A01} (state): one unit vector per system; probabilities depend on it and on the measurement only. Composites use the tensor product. A measurement has one result, with a nonnegative probability.\\
+\textbf{A02} (local density): $P_i=f(\psi_i)$ with one $f\ge0$ (DEN), summing to 1 (NRM, assumed in F01--F03, derived in F04); $f(0)=0$ (NUL) where stated.\\
+\textbf{A03} (frames): a probability depends on its projector only (NCX); in one measurement merged outcomes add; a state in the range of $\Pi$ gives $\Pi$ with certainty (CRT).\\
+\textbf{A04} (independence): for $P_i=g(|\psi_i|^2)$, $g(rs)=g(r)g(s)$ (PRD).\\
+\textbf{A05} (no signalling, NSG): in a joint local measurement each single part's marginal is its local probability, which does not depend on the measurement chosen elsewhere, on any joint unitary on all the other parts, or on uncorrelated parts added or removed. Every unit vector of a finite composite can be prepared (ENT).\\
+\textbf{A06} (conditional state, CND): $P(a,b)=Q(a)P(b|\chi_a)$, $Q(a)$ the first side's probability, $\chi_a\propto\langle a|\Psi\rangle$ the state of everything else.
+
+STO [8] supplies none of these: a word search of its theory document found no probability rule.
+
+\newpage\banner{F01 / LOCAL DENSITY}
+\titleline{Normalization on every state}
+\heading{Parents A01, A02}
+``$\sum_if(\psi_i)$ is conserved by every unitary'' says that the sum is constant on the unit sphere, because unitaries carry any unit vector to any other. So no dynamics is needed beyond that. Let $N\ge3$ and let the sum be unchanged by all unitaries of one pair of sites, on all unit states.
+
+1. A phase on one site shows $f(z)=g(|z|^2)$.\\
+2. With $a,b\ge0$, $a+b\le1$, and the rest $1-a-b$ on a third site, a rotation of the pair takes $(\sqrt a,\sqrt b)$ to $(\sqrt{a+b},0)$. So $g(a)+g(b)=g(a+b)+g(0)$.\\
+3. $G=g-g(0)$ is additive and $|G|\le1$. Then $G(ns)=nG(s)$ gives $|G(s)|\le1/n$ for $s\le1/n$. So $G$ is continuous and $G(s)=cs$. No regularity premise is used.
+\[
+ \boxed{f(z)=(1-Nf_0)\,|z|^2+f_0,\qquad0\le f_0\le\tfrac1{N-1};\qquad f(0)=0\Rightarrow P_i=|\psi_i|^2.}
+\]
+
+\heading{Needed premises}
+\textit{NUL.} $f_0=1/N$ gives the uniform rule $P_i=1/N$, conserved by every unitary. If the same $f$ is normalized on $N$ and on $M>N$ sites, padding with zeros gives $(M-N)f_0=0$, and NUL is a result.\\
+\textit{Three outcomes.} On two sites only $g(s)+g(1-s)=1$ follows. $g=3s^2-2s^3$ is smooth, increasing, with $g(0)=0$, and is not $s$.\\
+\textit{DEN.} $P_i=|\psi_i|^4/\sum_j|\psi_j|^4$ is normalized on every state but looks at the other amplitudes.\\
+\textit{Normalization on all states.} $|z|^4$ fails it. If all states had $\{|\psi_i|^2\}=\{\frac12,\frac13,\frac16\}$, values $0.6,0.3,0.1$ would do.
+
+\heading{Which evolutions}
+Phases with nearest-neighbour real rotations reach every unit vector, so locality of the evolution opens no loophole. Permutations with phases conserve $\sum h(|\psi_i|)$ for every $h$. On $L^2$, rotating two equal cells into one gives $f=c|z|^2$, and $c=1$ for unit states.
+
+\newpage\banner{F02 / FRAMES}
+\titleline{Additivity over projectors}
+\heading{Parents A01, A03}
+Gleason [2] (imported, not re-proved): if probabilities depend on the projector only and add, on a separable space of dimension at least three, then $P(\Pi)=\mathrm{Tr}(\rho\Pi)$. Certainty gives $\langle\psi|\rho|\psi\rangle=1$, and $\rho\ge0$ with unit trace then equals $|\psi\rangle\langle\psi|$:
+\[
+ \boxed{P(\phi|\psi)=|\langle\phi|\psi\rangle|^2\qquad(\text{NCX, NRM, CRT},\ \dim\ge3).}
+\]
+The state-only premise is a result here: any preparation that passes $\Pi_\psi$ with certainty and whose frequencies obey NCX and NRM has these frequencies, whatever hidden variables it carries.
+
+\heading{Dimension two}
+With Bloch vectors $\hat n$ for the test and $\hat s$ for the state, $x=\hat n\cdot\hat s$, $c=(1+x)/2$, take
+\[
+ \mu(\hat n)=3c^2-2c^3=\tfrac12+\tfrac34x-\tfrac14x^3 .
+\]
+It is in $[0,1]$, adds to 1 over $\pm\hat n$, gives certainty, and is not affine in $\hat n$, so not $\mathrm{Tr}(\rho\Pi)$.
+
+\heading{Two extra premises that exclude it}
+\textit{Effects.} Let probabilities be defined on every $0\le E\le1$, depend on $E$ only and add when $E+F\le1$. In finite dimension additivity and positivity give linearity, hence $\mathrm{Tr}(\rho E)$, and certainty fixes $\rho$. The cubic rule has no such extension: for three effects $\frac23|n_k\rangle\langle n_k|$ at $120^\circ$, $\sum_k\frac23\mu(\hat n_k)=1-\frac18\cos3\theta$, which is $7/8$ at $\theta=0$.\\
+\textit{Embedding.} If the qubit is part of a system of dimension three or more obeying the premises, $P(\Pi)=\mathrm{Tr}(\rho_{AB}\,\Pi\otimes1)=\mathrm{Tr}(\rho_A\Pi)$ is affine in $\hat n$.
+
+\heading{Needed premises (dimension at least three)}
+\begin{center}\small
+\begin{tabular}{ll}
+dropped & model keeping the others\\ \hline
+certainty & $\mathrm{Tr}\,\Pi/\dim$ (finite dimension)\\
+context independence & $\|\Pi_k\psi\|^4/\sum_j\|\Pi_j\psi\|^4$\\
+additivity & $\|\Pi\psi\|^4$
+\end{tabular}
+\end{center}
+
+\newpage\banner{F03 / INDEPENDENCE}
+\titleline{Tensor products alone do not select the square}
+\heading{Parents A01, A02, A04}
+The rules $P_i=|\psi_i|^p/\sum_j|\psi_j|^p$ are normalized and factorize on product states for every $p>0$. So independence alone selects nothing.
+
+For a local rule $P_i=g(|\psi_i|^2)$ assume only $g(r)+g(1-r)=1$ and PRD. Then $g(1/2)=1/2$, $g(1)=1$ and $g(0)=0$. For $r\le s$, $g(r)=g(s)g(r/s)\le g(s)$, so $g$ is monotone and positive for $r>0$. $h(x)=-\ln g(e^{-x})$ is additive and increasing on $[0,\infty)$, so $h(x)=ax$, and $h(\ln2)=\ln2$ gives $a=1$:
+\[
+ \boxed{g(r)+g(1-r)=1,\quad g(rs)=g(r)g(s)\ \Rightarrow\ g(r)=r.}
+\]
+\heading{When the product rule is not needed}
+If the same $g$ is normalized on two outcomes and on $M\ge3$ outcomes, F01 gives $g(s)=(1-Mg_0)s+g_0$, and the qubit condition forces $g_0=0$. No product rule is used. So under DEN a composite system adds mainly a larger number of outcomes. The cubic $g$ is a counterexample to dropping PRD only if normalization holds on two outcomes alone: on two qubits with equal amplitudes its sum is $5/8$.
+
+\heading{Marginal form}
+If the marginals of one system ignore an independent second one, $\sum_jg(rs_j)=g(r)$, then $g(a)+g(b)=g(a+b)$ and $g$ is linear. With certainty $g(1)=1$, $g(r)=r$.
+
+\newpage\banner{F04 / SIGNALLING}
+\titleline{One rule that signals}
+Apply $P\propto|\text{amplitude}|^p$, normalized over joint outcomes, to $(|00\rangle+|01\rangle+|10\rangle)/\sqrt3$. Bob measures in $\{0,1\}$. If Alice does too, $P_B(0)=2/3$. If Alice measures in $\{+,-\}$ the amplitudes are $(2,1,0,1)/\sqrt6$ and $P_B(0)=2^p/(2^p+2)$:
+\[
+ \boxed{p=4:\ P_B(0)=\tfrac23\ \text{or}\ \tfrac89;\qquad\text{equal for all Alice choices here only if }p=2\ (p>0).}
+\]
+\heading{F04 \quad No signalling gives the rule (parents A01, A05, A06, CRT)}
+The argument uses at most four parts $A,B,R,C$ and measures at most $A$ and $B$. Fix Bob's basis. For a state $\rho$ of $B$ let $F_b(\rho)$ be the probability of $b$ in any pure state with that reduced state; NSG makes it well defined, since purifications differ by remote unitaries and added parts. Let $\chi_j\in BR$ have reduced states $\rho_j$, and
+\[
+ \Phi=N^{-1/2}\textstyle\sum_{j=1}^N|j\rangle_A|\chi_j\rangle_{BR}|j\rangle_C .
+\]
+0. Normalization is a result. For the product state $|a_0\rangle|\chi\rangle$, certainty gives $Q(a_0)=1$, CND gives $P(a_0,b)=P(b|\chi)$, and NSG gives $\sum_bP(a_0,b)=Q(a_0)$. So $\sum_bP(b|\chi)=1$.\\
+1. CND and NSG: $F_b(\frac1N\sum\rho_j)=\sum_jq_jF_b(\rho_j)$, $q_j$ the probability of Alice's $j$.\\
+2. The vectors $\chi_j\otimes|j\rangle$ are orthonormal for any $\chi_j$, so all such $\Phi$ differ by unitaries on $BRC$. Hence $q_j$ does not depend on the $\chi_j$.\\
+3. Take $\chi_k=b$ and every other $\chi_j=b'\perp b$. Certainty and step 0 give $F_b=q_k$, and $\sum_kq_k=1$. The reduced state does not depend on $k$. Hence $q_k=1/N$.\\
+4. So $F_b$ is affine for rational weights, and $0\le F_b\le1$.\\
+5. At a full-rank $\rho_0$ set $G(x)=F_b(\rho_0+x)-F_b(\rho_0)$. Rational affinity gives $G(x/n)=G(x)/n$, so $G$ is continuous at 0. Hence $F_b$ is affine on full-rank states, $\mathrm{Tr}(E_b\rho)$. For a boundary state $\sigma$, apply rational affinity to $(\sigma+1/d)/2$. So $F_b(\sigma)=\mathrm{Tr}(E_b\sigma)$, with $0\le E_b\le1$ and $\sum_bE_b=1$.\\
+6. Certainty: $\langle b_k|E_k|b_k\rangle=1$. With $\sum E_j=1$ this gives $E_jb_k=0$ for $j\ne k$, so $E_j=|b_j\rangle\langle b_j|$.
+\[
+ \boxed{\text{A01, A05, A06, CRT}\ \Rightarrow\ P(b|\chi)=|\langle b|\chi\rangle|^2\quad\text{in every finite dimension}.}
+\]
+Neither covariance, continuity nor context independence is assumed. The rule need not be the same on both sides.
+
+\newpage\banner{F04 / COUNTERMODELS}
+\titleline{Which premises of the theorem matter}
+\begin{center}\small
+\begin{tabular}{p{0.17\linewidth}p{0.75\linewidth}}
+dropped & model keeping the others\\ \hline
+no signalling & $p=4$ on joint amplitudes; it satisfies CND and certainty\\
+conditional state & the transfer model below\\
+certainty & uniform probabilities, two parties independent\\
+entanglement & product states only, $p=4$ on each factor
+\end{tabular}
+\end{center}
+\heading{The transfer model}
+One part, $p_a=\rho_{aa}$, $0<\epsilon\le1/2$:
+\[
+ g(a|\rho)=p_a+\epsilon\sum_{a'}|\rho_{aa'}|^2(p_a-p_{a'}).
+\]
+It sums to 1, is nonnegative and vanishes with $p_a$, and in general is not $p_a$. Two measured parts: start from $P^0_{ab}=\langle ab|\rho_{AB}|ab\rangle$. For each part and each pair $a,a'$ of its outcomes move $\epsilon|\rho_{aa'}|^2(p_a-p_{a'})$ from $a'$ to $a$, spread over the other record $b$ in proportion to $m_b=\min(P^0_{ab},P^0_{a'b})$. Then zero cells stay zero, so merged records are certain too; each marginal is $g$; and $|\rho_{aa'}|\le\sum_b\sqrt{P^0_{ab}P^0_{a'b}}$ bounds the amount removed from a cell by $2\epsilon P^0_{ab}$. The joint table is not $g(a)\,g(b|\chi_a)$.
+
+The table depends on $\rho_{AB}$ only, so passive parts cannot signal through it. The theorem measures at most two parts. An extension to three measured parts keeps single-part marginals, but the third part's basis then changes the joint table of the other two. So if no signalling towards groups of measured parts is also demanded, the status of CND with three or more measured parts is unresolved.
+
+So no signalling alone does not give the rule. Something must tie joint results to the state of the other part.
+
+\heading{Alternative routes and shared dependencies}
+F01 is F02 with the extra premise that a probability depends only on the overlap, proved by elementary means. F02 and F03 constrain one system; F04 needs composites. F04 is related to the arguments of [4]; it imposes no signalling, which relativity would require of a controllable signal, but relativity is not used. The toy alternative of [6] does not signal but has only noisy effects, so certainty fails there.
+
+\newpage\banner{F05 / COMPARISON AND TEST}
+\titleline{What no route removes, and an experiment}
+Each route starts from single results with probabilities and from a Hilbert space whose orthonormal sets are measurements. None explains why there is one result (unresolved). The state-only premise is a result in F02, part of DEN in F01 and F03, and part of the premises in F04. A pilot-wave ensemble with $\rho_0=|\psi_0|^2h$ shows only that conservation, normalization and the node condition under Schr\"odinger evolution do not fix the density; such ensembles signal [9].
+
+\heading{Three paths}
+Let $P_S$ be the count with the set $S$ of paths open. Sorkin's term
+\[
+ I_3=P_{ABC}-P_{AB}-P_{AC}-P_{BC}+P_A+P_B+P_C-P_\emptyset
+\]
+vanishes if fixed path amplitudes add and the count is quadratic. The test sees only the quadratic dependence: a constant offset cancels in $I_3$, the qubit rule has no three-path form, and the numbers below rule out none of the alternative rules of this paper as they stand. A toy count $|\text{sum}|^p$ with equal amplitudes gives $3^p-3\cdot2^p+3$: 0 at $p=2$, 36 at $p=4$. This is not a normalized rule and nothing is fitted.
+\begin{center}\small
+\begin{tabular}{p{0.36\linewidth}p{0.58\linewidth}}
+experiment & reported value\\ \hline
+three slits, photons [10] & $\kappa<10^{-2}$; heralded single photons $0.0064\pm0.0119$\\
+five paths, single photons [11] & corrected $\tilde\kappa_3=(0.0\pm1.6)\times10^{-3}$\\
+same, attenuated laser & $(1.3\pm1.8)\times10^{-4}$\\
+same, bright light & $(0.0\pm3.1)\times10^{-5}$
+\end{tabular}
+\end{center}
+Here $\kappa$ is $I_3$ over the sum of the absolute pair terms. The values of [11] are corrected for detector nonlinearity; the raw values differ. Path amplitudes are not exactly additive: non-classical paths give $\kappa$ of order $10^{-6}$ for the geometry of [10], normalized to the central intensity [12]. The test bounds terms above second order. Any $\mathrm{Tr}(\rho\Pi)$ passes it.
+
+\heading{Numerical verification}
+None: no simulation. Exact symbolic and rational checks only, replayed by\\
+\texttt{python experiments/R235/check.py}.\\
+They cover chosen states and identities, not Gleason's theorem, the functional-equation steps or the purification argument.
+
+\heading{Corrections and failed attempts}
+The first version said that conservation forces $c|\psi|^2$; the constant $f_0$ survives. It called the state-only premise needed, assumed covariance and continuity in F04, and used a countermodel to CND that broke certainty on merged records. It quoted raw values of [11] as final. A second review round showed that normalization is a result in F04 and that its trivial countermodel broke no signalling. An internal review by a separate worker found these; its covariance, continuity and countermodel arguments were then checked by the author, who restricted the countermodel to two measured parts.
+
+\newpage\banner{OPEN QUESTIONS AND REFERENCES}
+\heading{Open questions}
+Why does a measurement have one result? Can the state-only premise be removed from F01 and F03? Is CND needed when no signalling is demanded towards groups of three or more measured parts? What holds for continuous spectra in F01 and F04? Next test: derive or refute CND from no signalling towards groups.
+
+\heading{References}
+\small
+{\raggedright [1] EUREKA P114 (run R225). Linear evolution: P123/F01.\\
+{}[2] A. M. Gleason, J. Math. Mech. 6, 885 (1957); statement read in en.wikipedia.org/wiki/Gleason\%27s\_theorem.\\
+{}[3] P. Busch, arXiv:quant-ph/9909073, abstract. C. M. Caves et al.\ (2004), not opened.\\
+{}[4] N. Gisin (1989), not opened. W. H. Zurek, arXiv:quant-ph/0211037, abstract. H. Barnum, arXiv:quant-ph/0312150, abstract.\\
+{}[5] S. Aaronson, arXiv:quant-ph/0401062, abstract and introduction.\\
+{}[6] T. Galley, L. Masanes, arXiv:1610.04859, abstract; arXiv:1801.06414, abstract and sections 5.1--5.3.\\
+{}[7] R. Sorkin (1994), not opened.\\
+{}[8] STO \texttt{27f8d86}, docs/theory.md, word search.\\
+{}[9] A. Valentini, arXiv:quant-ph/0106098, abstract.\\
+{}[10] U. Sinha et al., arXiv:1007.4193, text in part.\\
+{}[11] T. Kauten et al., arXiv:1508.03253v3, text in part, Tables I and II.\\
+{}[12] R. Sawant et al., arXiv:1308.2022v2, text in part.\par}
+\finalpage
+\end{document}

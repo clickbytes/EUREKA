@@ -1,0 +1,60 @@
+{
+  "paper": "P127",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Complete closed system of part and bath; one sharp total energy; equal weight of its states; additive energy; every part state goes with every bath state and the bath count does not depend on the part state.",
+    "A02": "Joint weight of two systems depends on total energy only; independence; each system's energies fill one connected interval with measure equivalent to Lebesgue; distributions have densities with respect to the state measure; for discrete levels every weight is nonzero.",
+    "A03": "Entropy depends on probabilities only, is continuous, largest at uniform and not identically zero, unchanged by a zero outcome and strongly additive.",
+    "A04": "Declared, not derived: the state maximizes the entropy with normalization and mean energy as the only constraints.",
+    "A05": "Markov coarse motion with detailed balance; rate ratio a single measurable function of the energy difference for every coupled system; three-state probes exist for all real gaps.",
+    "A06": "Further additive conserved quantities are exchanged, so the bath count depends on the part state through them; limit linear in all of them."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Counting with a bath",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "P119/F01"],
+      "expression": "P(s)∝Ω_B(E−ε_s); P→e^(−βε_s)/Z iff ln Ω_B(E−ε_s) → const−βε_s",
+      "domain": "finitely many part states; the limit condition is equivalent to the result",
+      "check": "R238"
+    },
+    {
+      "id": "F02",
+      "model": "Composition",
+      "status": "CONDITIONAL",
+      "parents": ["A02"],
+      "expression": "W(E1+E2)=w1(E1)w2(E2) gives w_i=c_i e^(−βE); discrete levels, many copies: forced iff all differences commensurate",
+      "domain": "connected continuum a.e.; discrete theorem for finitely many levels with nonzero weights",
+      "check": "R238"
+    },
+    {
+      "id": "F03",
+      "model": "Maximum Shannon entropy",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "A04", "F01"],
+      "expression": "p_i=e^(−βE_i)/Z",
+      "domain": "finite spectrum, min E<U<max E; uniqueness theorem imported; continuity needed with the axiom of choice",
+      "check": "R238"
+    },
+    {
+      "id": "F04",
+      "model": "Universal detailed balance",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "P119/F05"],
+      "expression": "r(x+y)=r(x)r(y), r=e^(−βx), π_a∝e^(−βE_a)",
+      "domain": "coupled systems with connected transitions; empty on one system with distinct gaps",
+      "check": "R238"
+    },
+    {
+      "id": "F05",
+      "model": "Exchanged conserved charges",
+      "status": "CONDITIONAL",
+      "parents": ["A06", "F01"],
+      "expression": "P∝exp(−βε_s−Σλ_α q_αs), λ_α=∂lnΩ_B/∂Q_α",
+      "domain": "replaces the independence of bath states in A01",
+      "check": "R238"
+    }
+  ]
+}
