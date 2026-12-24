@@ -2,6 +2,10 @@
 
 2026-12-24 · State: running · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
 
+## Changed on 2026-12-24, before any derivation
+
+The literature and a review of the failure conditions showed that gates K1 and K2 can be answered in a few lines from known results. Boxes B1 to B3, C1 and C2 are therefore one checking run, [R342](../../experiments/R342/PLAN.md). The chart below is the original plan. [Reason](../../experiments/R341/NOTES.md)
+
 ## Question
 
 **Do atoms, orbits and black holes keep the same time, and what does STO say if they do not?**
