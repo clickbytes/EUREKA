@@ -30,6 +30,8 @@ A pass counts after review by a separate worker. The bar measures coverage, not 
 
 **[Roadmaps](docs/roadmaps/README.md)** · [Roadmap 1 · Order and duration](docs/roadmaps/ROADMAP-01.md), finished · [Roadmap 2 · The closure](docs/roadmaps/ROADMAP-02.md), finished · [Roadmap 3 · Three clocks](docs/roadmaps/ROADMAP-03.md), finished · [Roadmap 4 · One short text](docs/roadmaps/ROADMAP-04.md), finished · [Roadmap 5 · Does STO fix a number?](docs/roadmaps/ROADMAP-05.md), finished · **[Decisions for the author](experiments/R344/decisions.md)**, next · [Decision log](docs/roadmaps/DECISIONS.md)
 
+[Session 52 · All corrections for STO in one list](FINDINGS/session-52.md) · [List](experiments/R347/LIST.md)
+
 [Session 51 · STO fixes no number of its own, as far as we found](FINDINGS/session-51.md) · [Note T04 to the author of STO](docs/STO-T04-NUMBERS.md)
 
 [Session 50 · STO in a few pages](FINDINGS/session-50.md) · [P186](papers/P186/README.md) · [Decisions for the author of STO](experiments/R344/decisions.md)

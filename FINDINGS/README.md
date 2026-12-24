@@ -6,6 +6,8 @@
 
 [**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
 
+[Session 52 · All corrections for STO in one list](session-52.md) · [List](../experiments/R347/LIST.md)
+
 [Session 51 · STO fixes no number of its own, as far as we found](session-51.md) · [Note T04 to the author of STO](../docs/STO-T04-NUMBERS.md)
 
 [Session 50 · STO in a few pages](session-50.md) · [P186](../papers/P186/README.md) · [Decisions for the author of STO](../experiments/R344/decisions.md)
