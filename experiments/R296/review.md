@@ -1,0 +1,25 @@
+# R296 · Review of F03
+
+2026-12-24. Written by a separate worker. This is an internal review, not peer review. Reviewed: [F03](F03.md), [F03.py](F03.py) (replayed, PASS).
+
+## Derived before reading
+
+From the plan alone: a two-level part coupled to many two-level systems through $Z\otimes\sum_k g_kX_k$ (pure dephasing). $Z$ of the part is conserved, so its populations keep their starting values while the coherence decays. The end state remembers the start and is not fixed by the energy. The excluding premise: no conserved quantity other than a constant acts on the part alone. I did not expect this premise to be sufficient.
+
+## Findings
+
+1. **OK.** Conservation of $Z$, the coherence factor $\cos2g_kt-ix_k\sin2g_kt$ and the phase $e^{-i\omega t}$ are correct.
+2. **OK.** The average of $|\rho_{01}|^2$ is correct. Rational independence of the $g_k$ is what equidistribution on the torus needs, and it is needed: with all $g_k$ equal and $x_k=0$ the average falls only as $n^{-1/2}$.
+3. **WORDING.** "So $A$ settles" holds for large $n$, not for every finite $n$. Fix: "So for large $n$ (independent $g_k$, $|x_k|\le x<1$) $A$ is, for most times, close to $\mathrm{diag}(p,1-p)$ with the $p$ of the start."
+4. **GAP.** The equal-energy starts give no $\rho_{01}(0)$. With $\omega=2$, $g_1=1$ one frequency $\omega-2g_1$ is zero, so for small $n$ a coherence can survive the time average. The energies are correct. Fix: add "take $\rho_{01}(0)=0$".
+5. **GAP.** "Thermal" is not defined. Fix: add to the premises "Here a thermal end state means one that depends on the start only through its mean energy; a state that fails this is not thermal."
+6. **OK.** The step to $Q=aH+b$ is correct for Hermitian $Q_A$: $\mathrm{tr}(\rho Q)$ is conserved, so the time-averaged state of $A$ (the right object for "settles") determines it, and $1/d\pm\epsilon\delta$ are states for small $\epsilon$. Fix for completeness: write "$Q=Q_A\otimes1$ with $Q_A$ Hermitian". Zero interaction with $H=H_A\otimes1+1\otimes H_B$, $H_B$ not a number, is covered correctly.
+7. **ERROR.** The boxed statement omits the condition $H\neq H_A\otimes1$ and is false without it. Witness: $H=Z\otimes1$. $Z$ of the part is conserved, and the time-averaged state of $A$ is $\mathrm{diag}((1+E)/2,(1-E)/2)$, fixed by the mean energy $E$ for every start. Also, the identity is always conserved, so "no conserved quantity" must say "other than a number". Fix the box to: "$H\neq H_A\otimes1$ and end state fixed by the energy for every start $\Rightarrow$ every conserved quantity on the part alone is a number". Fix the next sentence to: "So, when $H$ is not of the form $H_A\otimes1$, the premise 'no conserved quantity other than a number lives on the part alone' is necessary under this strong reading."
+8. **GAP.** Sufficiency need not stay open for the strong reading: it is false. Take two two-level systems, eigenvectors $|00\rangle$, $|11\rangle$, $(|01\rangle\pm|10\rangle)/\sqrt2$ with energies $0,1,2,3$. A $Q_A\otimes1$ commuting with this nondegenerate $H$ has $(|01\rangle+|10\rangle)/\sqrt2$ as an eigenvector, so $Q_A$ is a number. The eigenstate of energy 2 leaves $A$ in $1/2$. The equal mixture of the eigenstates of energies 1 and 3 has the same mean energy and leaves $A$ in $\mathrm{diag}(1/4,3/4)$. Fix: in section 3 replace "We have no proof that it is enough" by this witness, and change "Whether the premise is enough: UNRESOLVED" to "The premise is not enough under the every-start reading (COUNTEREXAMPLE); inside a narrow energy window: UNRESOLVED". Update the F03 row and the text of [RUN-001](RUN-001.md) to match.
+9. **GAP.** The strong hypothesis is very demanding (every eigenstate must give a reduced state affine in its energy), so "necessary" says little about ordinary many-body systems. It can be met: a nondegenerate $H$ diagonal in the Bell basis leaves $A$ in $1/2$ from every start. Fix, add to Limits: "The every-start hypothesis requires the reduced state of each energy eigenstate to be an affine function of its energy. Necessity is shown only for this hypothesis, not for thermal behaviour in a narrow window."
+10. **WORDING.** The plan asks to tag each premise as STO, imported or new. Fix: add the tags, and count "no conserved quantity on the part alone" as new unless a key in `reconstruction/premises.json` covers it (not checked).
+11. **OK.** The other limits (no energy exchange, no time scale, recurrences, conserved sums not covered) are honest. The script states what it does not check.
+
+## Verdict
+
+**Accept after corrections.** Section 1 is correct (items 3 and 4 are small). Section 2's derivation is correct but its boxed conclusion and the "necessary" sentence need the condition in item 7. "Necessary" is justified only with that condition and only for the every-start reading. Item 8 strengthens the result.
