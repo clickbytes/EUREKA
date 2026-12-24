@@ -150,6 +150,11 @@ flowchart LR
 | FR49 thermal states | [R270](../experiments/R270/PLAN.md) |
 | FR50 radiation of a charge | [R271](../experiments/R271/PLAN.md) |
 | third synthesis | [R272](../experiments/R272/PLAN.md) |
+| open verdicts | [R273](../experiments/R273/PLAN.md) |
+| FR51 homogeneity of space | [R274](../experiments/R274/PLAN.md) |
+| FR52 stationary action from quantum evolution | [R275](../experiments/R275/PLAN.md) |
+| FR53 momentum conservation | [R276](../experiments/R276/PLAN.md) |
+| FR54 lowest energy | [R277](../experiments/R277/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 
