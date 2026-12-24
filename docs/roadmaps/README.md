@@ -4,7 +4,18 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 
 | No. | Question | State |
 |---|---|---|
-| [1](ROADMAP-01.md) | Is duration carried by matter, and order by space and light? | planned |
-| 2 | chosen by the last gate of roadmap 1 | open |
+| [1](ROADMAP-01.md) | Is duration carried by matter, and order by space and light? | finished at gate K1: stopped |
+| 2 | see the options below | waits for the author |
 
 Before these: the [translation roadmap](../STO-TRANSLATION-ROADMAP.md) and the [work graph](../WORK-GRAPH.md) for v/Λ and the global closure.
+
+## Options for roadmap 2
+
+Roadmap 1 ended with "claim broken", which leads to 2D: a new claim, or back to v/Λ and the closure.
+
+| Option | Question | For | Against |
+|---|---|---|---|
+| **2D-a** Three clocks (recommended) | Do atoms, orbits and black holes keep one time? | gives numbers that measurements already limit; includes gravity, which roadmap 1 showed also carries duration | the question is old; a new prediction is unlikely |
+| **2D-b** The closure | Does any history of the universe satisfy the global closure of STO with the measured curvature? | STO's own claim, and it can fail | needs a concrete dark energy model |
+
+One reviewer judged the closure branch better than a new claim. In both, failure conditions come first, and any claim about STO is quoted word for word.

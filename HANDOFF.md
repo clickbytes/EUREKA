@@ -1558,3 +1558,16 @@ Unresolved: the deuteron response, which decides the helium limit; how a 4-volum
 Next action: the author of STO answers the four questions in the work graph. Without an answer, do the papers for FR71 and FR72.
 
 **Current plan, 24 December 2026.** [Roadmap 1 · Order and duration](docs/roadmaps/ROADMAP-01.md) replaces the next action above. First boxes: A1, A2, then A3.
+
+## 2026-12-24 · Session 47 · R327 to R332, roadmap 1 finished
+
+[Summary](FINDINGS/session-47.md). [Roadmap 1](docs/roadmaps/ROADMAP-01.md). [T01](docs/STO-T01-DURATION.md). Evidence E-282 to E-287. Plans: 3f0d423, 3bb2538, 4853b4d.
+
+~~~sh
+for n in $(seq 327 332); do .venv/bin/python -B experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: whether an exact vacuum solution approximates the binary of two black holes; how far atoms, holes and orbits may drift apart by published limits.
+
+Next action: the author chooses roadmap 2 from the [options](docs/roadmaps/README.md). This replaces "Current plan" above.
