@@ -1,5 +1,29 @@
 # EUREKA
 
+## Progress
+
+<!-- translation:start -->
+**Known physics translated into STO: 0 of 180 card passes (0%)** `▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱`
+
+| Field | 1 · form and status | 2 · response to scales | 3 · measurement | 4 · extension |
+|---|---|---|---|---|
+| D1 · Mechanics and special relativity | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| D2 · Gravitation | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| D3 · Electromagnetism and optics | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| D4 · Heat and statistics | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| D5 · Quantum and atomic physics | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| D6 · Nuclei and particles | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| D7 · Astrophysics | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| D8 · Cosmology | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| D9 · Condensed matter and metrology | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+
+Reviewed cards by status: IDENTICAL 0 · REWRITTEN 0 · RESPONDS 0 · SILENT 0.
+
+A pass counts after review by a separate worker. The bar measures coverage, not whether STO is true. [Roadmap and meaning of the statuses](docs/STO-TRANSLATION-ROADMAP.md).
+<!-- translation:end -->
+
+## Research
+
 [**Fundamental reconstruction**](reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](reconstruction/CANDIDATES.md)
 
 [Session 43 · Charge, slow light and scale](FINDINGS/session-43.md) · [FR69](reconstruction/FR69.md) · [FR70](reconstruction/FR70.md) · [P183](papers/P183/paper.pdf) · [P184](papers/P184/paper.pdf)

@@ -243,6 +243,7 @@ analytical_checks = {"R127", "R128", "R129", "R130", "R131", "R132", "R133", "R1
 if analytical:
     subprocess.run([sys.executable, ROOT/"tools/atlas_coverage.py"], check=True, cwd=ROOT)
     subprocess.run([sys.executable, ROOT/"tools/premises.py"], check=True, cwd=ROOT)
+    subprocess.run([sys.executable, ROOT/"tools/translation.py"], check=True, cwd=ROOT)
     subprocess.run([sys.executable, ROOT/"experiments/B05/check.py"], check=True, cwd=ROOT)
     print("PASS analytical workflow (legacy scripts skipped)")
 for name, folder in scripts.items():
