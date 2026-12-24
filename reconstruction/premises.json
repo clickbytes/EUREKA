@@ -1768,6 +1768,101 @@
    "text": "At real frequencies the forward amplitude is continuous and smooth, with a finite value, slope and curvature at zero",
    "origin": "new",
    "class": "domain"
+  },
+  "NRT": {
+   "text": "A decayed system does not return to the undecayed state",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SDC": {
+   "text": "Some but not all of it has decayed by some time",
+   "origin": "new",
+   "class": "domain"
+  },
+  "AMF": {
+   "text": "The amplitude to stay factorises over successive times",
+   "origin": "new",
+   "class": "law"
+  },
+  "FME": {
+   "text": "The prepared state has a finite mean absolute energy",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SLV": {
+   "text": "The decaying state is a single level",
+   "origin": "new",
+   "class": "domain"
+  },
+  "EMB": {
+   "text": "The band is empty at the start",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SMC": {
+   "text": "The band correlation and its first time moment are integrable",
+   "origin": "new",
+   "class": "domain"
+  },
+  "OQU": {
+   "text": "The coupling moves only one quantum between the level and the band",
+   "origin": "new",
+   "class": "domain"
+  },
+  "HSP": {
+   "text": "Pure states are unit vectors of a real or complex Hilbert space, and every orthonormal basis is a test",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "TNS": {
+   "text": "Systems prepared separately have the product of their states, in a tensor product",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "LDV": {
+   "text": "A device acts linearly on state vectors",
+   "origin": "new",
+   "class": "law"
+  },
+  "DST": {
+   "text": "No device makes two pure states easier to tell apart",
+   "origin": "new",
+   "class": "law"
+  },
+  "CDV": {
+   "text": "A joint probability is the first probability times the rule on the conditional state, also after a device has acted on that state",
+   "origin": "new",
+   "class": "law"
+  },
+  "UNI": {
+   "text": "The medium is the same everywhere: shifting the wave, with the undisturbed material left in place, changes nothing",
+   "origin": "new",
+   "class": "symmetry"
+  },
+  "NPM": {
+   "text": "The action of an embedded body does not depend on where the material is",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NAB": {
+   "text": "The medium takes no energy out of the light",
+   "origin": "new",
+   "class": "domain"
+  },
+  "KMR": {
+   "text": "In every state of a wave mode in a medium, the mean pseudomomentum is k/ω times the mean energy",
+   "origin": "new",
+   "class": "law"
+  },
+  "SPA": {
+   "text": "The set of values that the action of a mode can take, with the number of states at each, is the same at every frequency",
+   "origin": "new",
+   "class": "law"
+  },
+  "TSL": {
+   "text": "Along one ray, every place where the light last exchanged frequency with matter has the same temperature divided by 1+z",
+   "origin": "new",
+   "class": "domain"
   }
  },
  "laws": {
@@ -2272,6 +2367,10 @@
     "HGG": [
      "NEEDED",
      "experiments/R229/F05.md"
+    ],
+    "FRE": [
+     "NEEDED",
+     "experiments/R293/F03.md"
     ]
    }
   },
@@ -4836,6 +4935,282 @@
     "TIM": [
      "UNRESOLVED",
      "experiments/R288/F04.md"
+    ]
+   }
+  },
+  "FR65": {
+   "title": "Exponential decay",
+   "answer": "Exact exponential decay follows from chance without memory, if nothing returns. An isolated quantum system with a lowest energy cannot follow it at very late times, and one with a finite mean energy cannot follow it at the very start. In between, a single level coupled weakly to an empty band that has short memory and states at the energy of the level decays at a nearly constant rate, for a limited time and with a stated error.",
+   "status": "reviewed",
+   "page": "reconstruction/FR65.md",
+   "run": "experiments/R290/RUN-001.md",
+   "review": "experiments/R290/review.md",
+   "verdicts": {
+    "KER": [
+     "NEEDED",
+     "experiments/R290/F01.md"
+    ],
+    "NRT": [
+     "NEEDED",
+     "experiments/R290/F01.md"
+    ],
+    "SDC": [
+     "NEEDED",
+     "experiments/R290/F01.md"
+    ],
+    "AMF": [
+     "NEEDED",
+     "experiments/R290/F01.md"
+    ],
+    "CLS": [
+     "NEEDED",
+     "experiments/R290/F02.md"
+    ],
+    "QM": [
+     "NEEDED",
+     "experiments/R290/F02.md"
+    ],
+    "GRP": [
+     "NEEDED",
+     "experiments/R290/F02.md"
+    ],
+    "NRM": [
+     "NEEDED",
+     "experiments/R290/F02.md"
+    ],
+    "BND": [
+     "NEEDED",
+     "experiments/R290/F02.md"
+    ],
+    "FME": [
+     "NEEDED",
+     "experiments/R290/F02.md"
+    ],
+    "CTY": [
+     "UNRESOLVED",
+     "experiments/R290/F02.md"
+    ],
+    "SLV": [
+     "NEEDED",
+     "experiments/R290/F03.md"
+    ],
+    "EMB": [
+     "NEEDED",
+     "experiments/R290/F03.md"
+    ],
+    "SMC": [
+     "NEEDED",
+     "experiments/R290/F03.md"
+    ],
+    "OQU": [
+     "UNRESOLVED",
+     "experiments/R290/F03.md"
+    ]
+   }
+  },
+  "FR66": {
+   "title": "No copying of quantum states",
+   "answer": "An unknown quantum state cannot be copied if devices act linearly on states and separate systems have product states. The ban on signals, with the rule for the state after a distant measurement, gives the same ban by another list. A third premise, that no device makes two states easier to tell apart, nearly restates the result.",
+   "status": "reviewed",
+   "page": "reconstruction/FR66.md",
+   "run": "experiments/R291/RUN-001.md",
+   "review": "experiments/R291/review.md",
+   "verdicts": {
+    "HSP": [
+     "UNRESOLVED",
+     "experiments/R291/F04.md"
+    ],
+    "TNS": [
+     "NEEDED",
+     "experiments/R291/F04.md"
+    ],
+    "LDV": [
+     "NEEDED",
+     "experiments/R291/F01.md"
+    ],
+    "DST": [
+     "NEEDED",
+     "experiments/R291/F01.md"
+    ],
+    "CDV": [
+     "NEEDED",
+     "experiments/R291/F02.md"
+    ],
+    "NOS": [
+     "NEEDED",
+     "experiments/R291/F01.md"
+    ],
+    "CRT": [
+     "NEEDED",
+     "experiments/R291/F04.md"
+    ],
+    "NRM": [
+     "REDUNDANT",
+     "experiments/R291/F01.md"
+    ],
+    "ENT": [
+     "REDUNDANT",
+     "experiments/R291/F04.md"
+    ],
+    "ALU": [
+     "UNRESOLVED",
+     "experiments/R291/F04.md"
+    ],
+    "SVO": [
+     "UNRESOLVED",
+     "experiments/R291/F04.md"
+    ],
+    "OUT": [
+     "UNRESOLVED",
+     "experiments/R291/F04.md"
+    ]
+   }
+  },
+  "FR67": {
+   "title": "Momentum of light in a medium",
+   "answer": "Two quantities are conserved in a uniform medium: the total momentum, and the momentum of the wave pattern. A body inside takes up the second. The part of the momentum that travels with the light is energy over c times the group index. The value per step for the wave pattern rests on a rule that amounts to the answer.",
+   "status": "reviewed",
+   "page": "reconstruction/FR67.md",
+   "run": "experiments/R292/RUN-001.md",
+   "review": "experiments/R292/review.md",
+   "verdicts": {
+    "ACT": [
+     "NEEDED",
+     "experiments/R292/F01.md"
+    ],
+    "HOM": [
+     "NEEDED",
+     "experiments/R292/F01.md"
+    ],
+    "CLS": [
+     "NEEDED",
+     "experiments/R292/F01.md"
+    ],
+    "LIN": [
+     "NEEDED",
+     "experiments/R292/F01.md"
+    ],
+    "UNI": [
+     "NEEDED",
+     "experiments/R292/F01.md"
+    ],
+    "NPM": [
+     "NEEDED",
+     "experiments/R292/F02.md"
+    ],
+    "NAB": [
+     "NEEDED",
+     "experiments/R292/F02.md"
+    ],
+    "BOO": [
+     "NEEDED",
+     "experiments/R292/F02.md"
+    ],
+    "FIN": [
+     "UNRESOLVED",
+     "experiments/R292/F02.md"
+    ],
+    "EGN": [
+     "NEEDED",
+     "experiments/R292/F03.md"
+    ],
+    "AEQ": [
+     "NEEDED",
+     "experiments/R292/F03.md"
+    ],
+    "IRR": [
+     "NEEDED",
+     "experiments/R292/F03.md"
+    ],
+    "MCV": [
+     "NEEDED",
+     "experiments/R292/F03.md"
+    ],
+    "KMR": [
+     "NEEDED",
+     "experiments/R292/F03.md"
+    ]
+   }
+  },
+  "FR68": {
+   "title": "Spectrum of old heat radiation",
+   "answer": "Heat radiation keeps its spectrum along a ray, with a temperature divided by 1+z, if light follows rays of one cone, no quantum is made, lost or moved to another ray or frequency, and the start was thermal. The equation of gravity, balance on the way and a uniform universe are not used for one direction of the sky.",
+   "status": "reviewed",
+   "page": "reconstruction/FR68.md",
+   "run": "experiments/R293/RUN-001.md",
+   "review": "experiments/R293/review.md",
+   "verdicts": {
+    "CWT": [
+     "NEEDED",
+     "experiments/R293/F03.md"
+    ],
+    "EIK": [
+     "NEEDED",
+     "experiments/R293/F03.md"
+    ],
+    "PHN": [
+     "NEEDED",
+     "experiments/R293/F03.md"
+    ],
+    "FRE": [
+     "NEEDED",
+     "experiments/R293/F03.md"
+    ],
+    "EGN": [
+     "NEEDED",
+     "experiments/R293/F03.md"
+    ],
+    "SPA": [
+     "NEEDED",
+     "experiments/R293/F03.md"
+    ],
+    "TSL": [
+     "NEEDED",
+     "experiments/R293/F03.md"
+    ],
+    "RAY": [
+     "UNRESOLVED",
+     "experiments/R293/F02.md"
+    ],
+    "EJO": [
+     "REDUNDANT",
+     "experiments/R293/F02.md"
+    ],
+    "COS": [
+     "REDUNDANT",
+     "experiments/R293/F02.md"
+    ],
+    "COM": [
+     "REDUNDANT",
+     "experiments/R293/F02.md"
+    ],
+    "LGT": [
+     "REDUNDANT",
+     "experiments/R293/F02.md"
+    ],
+    "SCL": [
+     "REDUNDANT",
+     "experiments/R293/F02.md"
+    ],
+    "DIM": [
+     "REDUNDANT",
+     "experiments/R293/F02.md"
+    ],
+    "QNT": [
+     "REDUNDANT",
+     "experiments/R293/F02.md"
+    ],
+    "SPC": [
+     "REDUNDANT",
+     "experiments/R293/F02.md"
+    ],
+    "OSP": [
+     "REDUNDANT",
+     "experiments/R293/F02.md"
+    ],
+    "NOO": [
+     "REDUNDANT",
+     "experiments/R293/F02.md"
     ]
    }
   }

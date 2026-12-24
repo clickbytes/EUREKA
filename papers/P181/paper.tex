@@ -1,0 +1,169 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P181 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\renewcommand{\E}{\mathcal E}
+\newcommand{\Lg}{\mathcal L}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What momentum does light carry in a medium?}
+\textit{Two translation symmetries, the centre of energy and one light step: a conditional reconstruction}
+
+\heading{Abstract}
+Two values are in use for the momentum of light in a medium. We ask which premises give each. A uniform medium has two independent translation symmetries, so it has two conserved quantities: the total momentum $P$ and the pseudomomentum $K$ of the wave. A body inside whose own law does not depend on where the material is, with the same medium up to it, receives $-\Delta K$, which involves the phase index $n$. The centre of energy follows $P$, and the part that travels with a pulse, without the motion of the atoms, involves the group index $n_g$. There is no contradiction. The value $\lambda k$ for one light step in a medium is not forced: it needs a premise that, given the energy steps, says the same thing. All results are conditional; the ingredients are known physics and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Minkowski and Abraham gave two momentum densities; Balazs used the centre of energy; Jones and Richards measured the force on a mirror in liquids; Gordon separated momentum from pseudomomentum. These are recalled from memory or known through later preprints. Neither momentum formula is used as a premise. The domain is linear waves in a medium at rest, a scalar model wave, and classical theory except for the last step. STO was not searched in this run.
+
+\heading{Symbols}
+$\omega$ angular frequency, $k$ wave number in the medium, $n=ck/\omega$, $n_g=c/(d\omega/dk)$, $c$ the vacuum speed. $P$ total momentum, $K$ pseudomomentum, $\E$ energy of a pulse (J), $h$ total energy density, $Mc^2$ rest energy of a slab of length $L$, $\lambda$ (J s) energy step divided by $\omega$. Signs are positive along the incoming light.
+
+\heading{Premises}
+\textbf{ACT} one local action; charges are its Noether charges. \textbf{HOM} shifting light and matter together changes nothing. \textbf{CLS} every participant is listed. \textbf{UNI} shifting the wave, with the undisturbed material left in place, changes nothing. \textbf{LIN} linear wave equations. \textbf{NPM} the action of an embedded body does not depend on where the material is. \textbf{BOO} boost symmetry; \textbf{FIN} a finite invariant speed. \textbf{NAB} the medium takes no energy out of the light. \textbf{EGN} energy is $\lambda$ times the generator of the evolution, one $\lambda$ for the whole system. \textbf{AEQ} a mode amplitude follows the oscillator equation. \textbf{IRR} the mode has no other variable. \textbf{MCV} energy and momentum of the whole system change with the observer like the shifts in time and space. \textbf{KMR} in every state of a wave mode in the medium, the mean pseudomomentum is $k/\omega$ times the mean energy.
+
+UNI, NPM, NAB and KMR are new in this run.
+
+\heading{Registry models}
+A01 the symmetries and the action (F01). A02 linear waves (F01). A03 the embedded body (F02). A04 boosts and a lossless slab (F02). A05 the premises of one step (F03). F04 lists the premises; F05 is the test.
+
+A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is redundant only with a proof. Otherwise it is unresolved.
+
+\newpage\banner{F01 / TWO CONSERVED QUANTITIES}
+\titleline{Shifting everything, shifting the wave}
+Let $f=(u,q)$ be the light field and the internal variables of the material, $X(x,t)$ the label of the material point at $x$, and $\xi=x-X$. Shifting everything is $f(x)\to f(x-a)$, $X(x)\to X(x-a)$. Relabelling is $X\to X+a$. Since $X(x-a)+a=x-\xi(x-a)$, the two together shift the wave $(f,\xi)$ alone. So there are two independent symmetries. With $\pi_f=\partial\Lg/\partial\dot f$ and $\pi_\xi=-\pi_X$,
+\[
+ P=-\!\int(\pi_f\partial_xf+\pi_X\partial_xX)\,dx,\qquad K=-\!\int(\pi_f\partial_xf+\pi_\xi\partial_x\xi)\,dx .
+\]
+Using $\partial_xX=1-\partial_x\xi$,
+\[
+ \boxed{P=K+M,\qquad M=\int\pi_\xi\,dx.}
+\]
+ACT, HOM and CLS give $\dot P=0$. ACT and UNI give $\dot K=0$. Both hold together.
+
+\heading{Values on a mode}
+The averaged action of a plane wave is $\bar\Lg=D(\omega,k)|a|^2$, $D=0$ on solutions. With $W=\omega\partial_\omega\bar\Lg$, flux $S=-\omega\partial_k\bar\Lg$ and pseudomomentum density ${\sf k}=k\,\partial_\omega\bar\Lg$ (standard averaged-action identities, checked here in one model),
+\[
+ \boxed{\frac{\sf k}{W}=\frac k\omega=\frac nc,\qquad\frac SW=\frac{d\omega}{dk}=\frac c{n_g}.}
+\]
+Weak dispersion is not used. The model $\Lg=\tfrac12u_t^2-\tfrac12c^2u_x^2+\tfrac12(q_t^2-\Omega^2q^2)+g\,qu_t$ has $n^2=1+g^2/(\Omega^2-\omega^2)$; $W$, $S$ and $\sf k$ were checked exactly.
+
+\heading{Which premises are needed}
+\textit{UNI, for $K$:} $\Lg=\tfrac12n(X)^2u_t^2/c^2-\tfrac12u_x^2+\tfrac12\rho X_t^2-\tfrac12\kappa(X_x-1)^2$ keeps ACT, HOM, CLS, LIN. $P$ is conserved; at rest $\dot K=\int nn'u_t^2\,dx/c^2\ne0$.\\
+\textit{HOM, for $P$:} a given position-dependent potential in the law. \textit{CLS, for $P$:} an unlisted particle hits a listed one; space stays homogeneous.\\
+\textit{ACT, for $P$:} the contact laws of P121 keep every translation and conserve no additive momentum.\\
+\textit{ACT, for the ratio:} keep the wave equation and define $E'=\sum\tau^2\omega^3J$, $K=\sum kJ$ ($\tau$ a fixed time). \textit{LIN:} a $|\phi|^4$ plane wave has $K=Jk$ and $E\ne J\omega$ (R278).
+
+HOM and CLS are redundant for $K$: a medium held by a support keeps $K$ and loses $P$. UNI is redundant for $P$. ACT for $K$ is unresolved, since $K$ is defined through the action.
+
+\newpage\banner{F02 / BODY AND CENTRE}
+\titleline{What a body feels and what moves the centre}
+\textbf{Body.} With NPM and UNI, shifting body and wave together is a symmetry with charge $p_b+K$. So
+\[
+ \boxed{\Delta p_b=-\Delta K.}
+\]
+An absorbed packet gives $\E n/c$, a reflected one $2\E n/c$. For a mirror at a node $u=0$ the flux of $K$ is $\tfrac12c^2u_x^2$, and the mean force is $F=c^2A^2k^2=(2n/c)S_{\rm inc}$ for incident amplitude $A$ and power per area $S_{\rm inc}$. Uniformity up to the surface is enough; another index far away, joined without reflection, does not change $S_{\rm inc}$.
+
+\textbf{Centre.} BOO gives, for a closed localised system, $\frac d{dt}\int xh\,dx=c^2P$. A pulse that \textit{came in from vacuum without reflection} has $P=\E/c$. Inside a free slab the energy of the light moves at $c/n_g$; the other energy flow is the rest energy of the atoms, with momentum $p_{\rm mech}$. So $c^2P=\E c/n_g+c^2p_{\rm mech}$:
+\[
+ \boxed{p_{\rm light}=\frac{\E}{cn_g},\qquad p_{\rm mech}=\frac{\E}{c}\Big(1-\frac1{n_g}\Big),\qquad\Delta X=(n_g-1)\frac{\E L}{Mc^2}.}
+\]
+\textbf{Emitted inside.} An atom at rest inside emits a packet and recoils with $-\E n/c$. Light and medium hold $+\E n/c$. The part with the light is still $\E/(cn_g)$, and the atoms of the medium get $(\E/c)(n-1/n_g)$.
+
+\textbf{A choice.} Any split ``field part $T$, matter part $P-T$'' leaves $P$, $K$, $p_b$ and the centre unchanged.
+
+\heading{Countermodels}
+\textit{UNI at the body:} a mirror behind a vacuum gap $d$ has $F=c^2A^2k_0^2/(\sin^2k_0d+n^{-2}\cos^2k_0d)$, $k_0=\omega/c$: per power $2n/c$ at $d=0$ and $2/(nc)$ at $k_0d=\pi/2$.\\
+\textit{NPM:} a body tied to a material point, $V=\tfrac12\kappa(R-y)^2$: with no wave, $\dot p_b\ne0$.\\
+\textit{BOO:} a free slab, $\Lg=\tfrac12n(x-X)^2u_t^2/c^2-\tfrac12u_x^2+\tfrac12M\dot X^2$. Inside, $K=n\E/c$ and $M\dot X=(1-n)\E/c$: the slab recoils backward and the centre does not move uniformly.\\
+\textit{NAB:} a resonant absorber, $n\simeq1+\tfrac f2(1-w^2-i\gamma w)^{-1}$, $w=\omega/\Omega$, first order in $f$. At $w=1$, $n_g=1-f/\gamma^2$, negative for $f=2\gamma^2$; the momentum with the light is $\int S/c^2\ge0$.\\
+\textit{HOM, CLS, for the slab:} a support, or an unlisted particle.
+
+For $\E/(cn_g)$ the proof also uses ACT, HOM, CLS, LIN, UNI and FIN; it is not shown that they are needed. For the recoil, ACT is unresolved, and HOM and uniformity far away are redundant.
+
+\newpage\banner{F03 / ONE LIGHT STEP}
+\titleline{Three values for one step}
+EGN, AEQ and IRR give the energy of a coupled mode in steps $\lambda\omega$ (P157), for a lossless linear medium. EGN is read for the whole system, so a step has the same $\lambda$ outside and inside.
+
+\textbf{Total, step from vacuum.} ACT, HOM, CLS conserve $P$, and MCV with EGN gives the vacuum step $P=\lambda G$ (P167). A step that came in from vacuum without reflection brings
+\[
+ \boxed{P=\lambda\omega/c}
+\]
+to light and medium together. A step made inside by an atom at rest leaves light and medium with $n\lambda\omega/c$.
+
+\textbf{With the light.} From F02,
+\[
+ \boxed{p_{\rm light}=\frac{\lambda\omega}{cn_g}.}
+\]
+\textbf{What a body gets.} The classical ratio $K/\E=k/\omega$ concerns functions, not operators. KMR states it for every quantum state; by polarisation $K=(k/\omega)H$, so
+\[
+ \boxed{K_{\rm step}=\lambda k=\frac{n\lambda\omega}{c}.}
+\]
+An absorber inside gets $\lambda k$ and a mirror $2\lambda k$, with UNI and NPM.
+
+\heading{Status of the input}
+Given the energy steps, KMR says the same as $K=\lambda k$ per step. It is the rule $p=\lambda k$ read for the pseudomomentum. \textbf{The value is assumed, not forced.}
+
+\heading{Countermodels}
+\textit{KMR:} $K=\lambda k(N+1-\delta_{N0})$ keeps the ratio at large $N$ and gives $2\lambda k$ to the first step; $K=2\lambda G$ generates the shift up to a constant and gives $2\lambda k$ to every step. Both keep EGN, AEQ, IRR.\\
+\textit{EGN, AEQ, IRR, for $\lambda k$:} the models of R268 have unequal or absent steps; with $K=(k/\omega)E$ they keep KMR.\\
+\textit{MCV, for the total:} $P=2\lambda G$ keeps EGN, AEQ, IRR and conservation.
+
+For the total and for the part with the light, EGN, AEQ and IRR are used only to supply a step of size $\lambda\omega$. No model with boosts and unequal steps was built, so they are unresolved there.
+
+\newpage\banner{F04 / THE PREMISE LIST}
+\titleline{One verdict per premise}
+\begin{center}
+\begin{tabular}{llll}\toprule
+premise & origin & verdict & where needed\\ \midrule
+ACT & imported & needed & $P$ conserved; ratio $K/W$\\
+HOM & imported & needed & $P$ conserved\\
+CLS & new & needed & $P$ conserved\\
+LIN & imported & needed & ratio $K/W$\\
+BOO & imported & needed & part with the light; centre\\
+FIN & imported & unresolved & used with BOO\\
+UNI & new & needed & $K$ conserved; recoil\\
+NPM & new & needed & recoil\\
+NAB & new & needed & part with the light\\
+EGN, AEQ, IRR & new & needed & $\lambda k$ per step\\
+MCV & imported & needed & total per step\\
+KMR & new & needed & $\lambda k$ (equivalent to it)\\
+weak dispersion & imported & redundant & \\ \bottomrule
+\end{tabular}
+\end{center}
+A verdict ``needed'' holds for the results named in the last column. The same premise can be redundant for another result: HOM for $K$, UNI for $P$.
+
+\heading{Against earlier results}
+P121 asks for one action and translation invariance; a medium has two such symmetries, so two balance laws. P157 supplies the steps of the coupled mode. P167 left the value in a medium open; here $\lambda\omega/c$ is the total for a step from vacuum, and $\lambda k$ rests on KMR. No loop arises.
+
+\heading{Price}
+Four premises are added: UNI, NPM, NAB, KMR. None is removed. Near entries of the list:\\
+The rule $p=\lambda k$ (WAV) is the answer for $K$ and was not allowed as input; KMR amounts to it.\\
+``Free wave evolution commutes with translations'' (TRA), read for a wave in the medium, is what UNI gives for free waves; it does not cover a body inside the wave.\\
+Homogeneity of space (HOM) says nothing about a material. Free bodies before and after (SEP) does not give NPM, since a body inside a medium is never out of it.
+
+Entry from vacuum without reflection is a condition on the initial state, not counted as a premise.
+
+\newpage\banner{F05 / ANSWER AND TEST}
+\titleline{Which quantity a mirror takes}
+\[
+ \boxed{\frac{F_{\rm liquid}}{F_{\rm air}}=n\quad\text{(same beam, mirror in the liquid).}}
+\]
+This is the pseudomomentum rule. Jones and Leslie measured the ratio; the numbers are read in Table I of [1] (original not opened). For benzene the ratio is $1.4970\pm0.0021$, the phase index $1.4974$, and $1/n_g=0.6475$, about 405 standard deviations away. All seven liquids listed agree with $n$ within 1.6 standard deviations. This does not refute $\E/(cn_g)$, which is not the force on a body inside; it is a classical force and does not measure $\lambda$.
+
+Atoms in a dilute gas [2] recoil with $n\hbar k_{\rm vac}$ per photon, as the authors conclude from a dispersive curve with a 2 kHz variation and fit errors below 100 Hz. The gas is uniform only on average, the atom is one of the medium's atoms and $\hbar$ is taken as known. No measurement of the slab displacement is quoted.
+
+\heading{Other consistent results}
+A graded medium (no conserved $K$), an absorbing one, one held in place (no conserved $P$), a body tied to the material, a world without boost symmetry, and a pseudomomentum with a constant other than $\lambda$.
+
+\heading{Checks and corrections}
+\texttt{python experiments/R292/check.py}: exact checks of the hand-coded identities and models, including those of the reviewer; no simulation and no new measurement. An internal review by a separate worker, not peer review, found three errors: the total per step was stated without the vacuum condition; a countermodel to UNI also broke HOM; the liquid table has seven entries, not six. It also led to one premise instead of two for $\lambda k$ and to weaker verdicts. All are corrected.
+
+\heading{Open}
+A premise weaker than KMR. A solid in a real fluid: it displaces the fluid, so NPM does not hold literally, and zero net pressure force is not derived. Absorbing, moving, anisotropic and periodic media; polarisation; three dimensions.
+
+\heading{References}
+\small
+{\sloppy [1] Garrison and Chiao, arXiv:quant-ph/0406222v2 (section and table read). [2] Campbell et al., arXiv:cond-mat/0502014 (preprint read). [3] Brevik, arXiv:1310.3684 (section 4.1 read).\par}
+Also used: P121/F02, P157/F01, P167/F02; runs R268, R278, R292 (case page FR67).
+\finalpage
+\end{document}

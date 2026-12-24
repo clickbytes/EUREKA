@@ -1,0 +1,207 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P179 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle#1|}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Can an unstable state decay exactly exponentially?}
+\textit{Which premises force a constant decay rate, over which times, and what fixed transition probabilities cost: a conditional reconstruction}
+
+\heading{Abstract}
+A constant rate follows classically from three premises: no return, no dependence on age or history, and some but not total decay. For one quantum state it follows if the survival amplitude factorises, which is the law in other words. An isolated quantum system with a lowest energy has no exponential upper bound on the survival probability in any cell. A state of finite mean energy cannot start linearly. For one level that emits one quantum into an empty band with short memory and states at the level's energy, a constant rate holds with an explicit error bound; the error is small in a finite window when the coupling is weak enough. Exact fixed transition probabilities in continuous quantum time are impossible under stated conditions. No premise leaves the program's list. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Decay is described by one rate. That a lowest energy forbids this at all times is old (Khalfin 1958, recalled from memory; not opened). The classical law, Stone's theorem, the Paley--Wiener condition and weak-coupling limits are standard. The parents and the expected outcomes were visible, so this is a reconstruction and not a blind derivation. No search for prior work beyond the experimental papers cited below was made. Exponential decay and the golden rule are not used as premises.
+
+\heading{Definitions}
+Energy is divided by the action constant and written as a frequency $E$ (s$^{-1}$); $H$ is the Hamiltonian in the same unit; times are in s. $U(t)=e^{-iHt}$. For a unit state $\psi$, $\mu$ is its energy distribution and $a(t)=\bra\psi U(t)\ket\psi=\int e^{-iEt}d\mu$. For an orthogonal projector $P$ (the undecayed cell), $p(t)=\|PU(t)\psi\|^2$; for one state $p=|a|^2$. $\Gamma>0$ (s$^{-1}$) is a decay rate.
+
+\heading{Premises}
+\textbf{KER} coarse states evolve forward with fixed transition probabilities. \textbf{NRT} a decayed system does not return. \textbf{SDC} some but not all has decayed by some time. \textbf{AMF} the amplitude to stay factorises over successive times. \textbf{CLS} the system is complete, so it is isolated and $H$ is its total energy. \textbf{QM} states and measured quantities follow quantum theory. \textbf{GRP} evolution does not depend on the date. \textbf{NRM} the norm is kept. \textbf{CTY} evolution is continuous in time. \textbf{BND} $H\ge E_{\min}$. \textbf{FME} the prepared state has $\int|E|\,d\mu<\infty$; for a mixture $\sum_iw_i\int|E|\,d\mu_i<\infty$. \textbf{SLV} the decaying state is a single level. \textbf{OQU} the coupling moves one quantum between the level and the band. \textbf{EMB} the band is empty at the start. \textbf{SMC} the band correlation and its first time moment are integrable.
+
+A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Verdicts hold within the listed set.
+
+Registry models: A01 the two exact routes (F01); A02 isolated quantum evolution of a cell (F02); A03 one level and a band (F03); A04 transition kernels and repeated observation (F04). F05 compares them.
+
+\newpage\small\setlength{\parskip}{3pt}\banner{F01 / THE LAW}
+\titleline{Two routes to an exact exponential}
+\textbf{Theorem 1 (classical).} Let $S(t)=P(T>t)$ for a random decay time $T$, $S(0)=1$. NRT makes $S$ non-increasing, KER says $S(t+s)=S(t)S(s)$, and SDC says $0<S(t_1)<1$ for some $t_1>0$. Then
+\[
+ \boxed{S(t)=e^{-\Gamma t},\qquad\Gamma=-\ln S(t_1)/t_1>0 .}
+\]
+\textit{Proof.} The product rule gives $S(rt_1)=S(t_1)^r$ for rational $r\ge0$. $S$ is monotone and the right side is continuous in $r$, so the squeeze gives all real $t$. $\square$ Continuity is therefore redundant.
+
+\textit{Countermodels.} KER: $S=e^{-t^2/t_0^2}$, or one of two rates chosen at the start. NRT: two-way jumps at rate $\Gamma$ give $p=\frac12(1+e^{-2\Gamma t})$ with a fixed kernel. SDC: $S(0)=1$, $S(t>0)=0$; or $S\equiv1$.
+
+\textbf{Theorem 2 (one quantum state).} With QM, GRP, NRM, CTY, AMF ($a(t+s)=a(t)a(s)$ for $t,s\ge0$) and SDC ($0<|a(t_1)|<1$; needed, since a stationary state $a=e^{-i\omega t}$ keeps all the others and has no positive rate),
+\[
+ \boxed{a(t)=e^{-i\omega_0t-\Gamma|t|/2},\qquad d\mu=\frac{\Gamma}{2\pi}\,\frac{dE}{(E-\omega_0)^2+\Gamma^2/4},\quad E\in\mathbb R.}
+\]
+\textit{Proof.} A continuous solution of the product equation with $a(0)=1$ is $e^{-zt}$; $|a(t_1)|<1$ gives ${\rm Re}\,z>0$; $a(-t)=\overline{a(t)}$. A probability distribution is fixed by its characteristic function. $\square$
+
+So such a state has no lowest energy and no mean energy. A model: $H=-i\partial_x$ (a wave moving right) and $\psi=\sqrt\Gamma e^{-\Gamma x/2}\theta(x)$ give $a=\int_t^\infty\Gamma e^{-\Gamma x/2}e^{-\Gamma(x-t)/2}dx=e^{-\Gamma t/2}$ for $t\ge0$.
+
+\heading{What the second route assumes}
+Given continuity and $|a|\le1$, AMF is the statement $a=e^{-zt}$: the law for the amplitude in other words. QM, GRP, NRM serve only for the Lorentzian; their necessity was not tested. AMF is not necessary for an exponential probability. For a two-state cell spanned by two copies of the shift model with centres $0$ and $\omega$, and $\psi=(\psi_1+\psi_2)/\sqrt2$, the cell probability is exactly $e^{-\Gamma t}$, while $a=e^{-\Gamma t/2}(1+e^{-i\omega t})/2$ does not factorise. A two-state system with $p=\cos^2gt$ keeps QM, GRP, NRM, CTY and breaks AMF.
+
+\newpage\banner{F02 / WHAT IS EXCLUDED}
+\titleline{A lowest energy and a finite mean energy}
+Premises here: CLS, QM, GRP, NRM, CTY.
+
+\textbf{Theorem A.} If BND holds and $p$ is not identically zero, no $C,\gamma>0$ give $p(t)\le Ce^{-\gamma t}$ for all $t\ge0$.
+
+\textit{Proof.} Take a unit vector $e$ in the range of $P$ with $f(t)=\bra eU(t)\ket\psi$ not identically zero. $f$ is the Fourier transform of a finite complex measure on $[E_{\min},\infty)$, so $e^{iE_{\min}z}f(z)$ is bounded and analytic for ${\rm Im}\,z<0$. Such a function, not zero, has
+\[
+ \int_{-\infty}^{\infty}\frac{|\ln|f(t)||}{1+t^2}\,dt<\infty
+\]
+(standard result, source not opened; the Paley--Wiener condition). But $|f|^2\le p\le Ce^{-\gamma t}$ makes the integral over $t>0$ diverge like $\int^\infty\gamma t\,dt/2(1+t^2)$. $\square$
+
+The cell may have any rank. No energy moment and no negative time is used. $e^{-ct^\beta}$ with $\beta<1$ is not excluded by this test. If $d\mu=\rho\,dE$ with $\rho(E_{\min})>0$ and $\rho'$ integrable, then $p\simeq\rho(E_{\min})^2/t^2$.
+
+\textbf{Theorem B.} If FME holds and $P\psi=\psi$, then
+\[
+ \boxed{1-p(t)=o(t)\quad(t\to0^+);\qquad 1-p\le\Delta E^2t^2\ \text{ for a finite spread }\Delta E.}
+\]
+\textit{Proof.} For real $c$, $1-p=\|(1-P)U\psi\|^2\le\|(U-e^{-ict})\psi\|^2=\int4\sin^2\frac{(E-c)t}2d\mu$. With $c=\bra\psi H\ket\psi$ this is at most $\Delta E^2t^2$. With $c=0$, the integrand divided by $t$ is at most $2|E|$ and tends to zero. $\square$
+
+\heading{The cut Lorentzian}
+Density $\rho=NL\,\theta(E)$, $L$ the Lorentzian of centre $\omega_0$ and width $\Gamma$, $N=1/(1-w)$, $w=\arctan(\Gamma/2\omega_0)/\pi$; realised by $H=E$ on $L^2(\rho\,dE)$, $\psi=1$. It has a floor and a diverging mean. Since $\rho\simeq N\Gamma/(2\pi E^2)$ on one side only,
+\[
+ 1-p(t)\simeq\frac{N\Gamma}{2}\,t .
+\]
+For $\Gamma\ll\omega_0$ this is about half the rate $\Gamma$; as $\omega_0\to0$ it tends to $\Gamma$. A floor with infinite mean does not by itself give a linear start: $\rho=\frac12(1+E)^{-3/2}$ gives $1-p\simeq\sqrt{2\pi t}$.
+
+\heading{Premises one by one}
+\begin{center}\small
+\begin{tabular}{p{27mm}p{112mm}}\toprule
+needed & model keeping the other premises\\ \midrule
+BND (A) & the shift model of F01\\
+CLS (A, B) & amplitude damping of a two-level system: bounded system energy, constant equations, probability kept, $p=e^{-\Gamma t}$\\
+QM (A, B) & classical memoryless decay; ``energy'' is then only a label on states\\
+NRM (A, B) & $H=\omega_0-i\Gamma/2$ on one state; the bound is on the real part\\
+GRP (A) & $H=\dot\theta\sigma_y$, $\theta=\arccos e^{-\Gamma t/2}$ for $t\ge t_0$, smooth before: bounded, exact tail\\
+FME (B) & the cut Lorentzian\\
+GRP (B) & the model below\\ \bottomrule
+\end{tabular}
+\end{center}
+\textit{GRP for the start.} Let $\theta=\sqrt{\Gamma t}$, $\psi=(\cos\theta,\sin\theta)$, $\psi_\perp=(-\sin\theta,\cos\theta)$, $c>0$ and
+\[
+ H(t)=\dot\theta\,\sigma_y+\frac ct\,\ket{\psi_\perp}\bra{\psi_\perp}.
+\]
+The added term annihilates $\psi$, so $\psi$ solves the equation and $p=1-\Gamma t+O(t^2)$. $H\ge-\Gamma/4c$, and the prepared state has $\langle H(t)\rangle=(c/t)\sin^2\theta\le c\Gamma$. So the floor and the finite mean stay. With $\|H(t)\|\le M$ uniformly one would have $1-p\le M^2t^2$.
+
+CLS says that every participant is listed. The date-dependent models are read as laws that change with the date, with no outside participant, so they keep CLS. ``The cell is one state'' is redundant for A. BND is redundant for B given FME. CTY is unresolved: without it there is no $H$.
+
+\newpage\banner{F03 / THE MIDDLE TIMES}
+\titleline{A constant rate with an error bound}
+\textbf{Line shape.} For two distributions $|a_\mu-a_\sigma|\le\int|d\mu-d\sigma|$ at all $t$. For the cut Lorentzian this gives $|a-e^{-i\omega_0t-\Gamma|t|/2}|\le 2w/(1-w)$. This is absolute, and nothing relative at late times.
+
+\textbf{One level and a band.} $H=\omega_0\ket e\bra e+\int E\ket E\bra E\,dE+g\int\sqrt{J(E)}(\ket E\bra e+{\rm h.c.})dE$. Premises QM, GRP, NRM, SLV, OQU, EMB. With $a=e^{i\omega_0t}c_e$,
+\[
+ \dot a=-g^2\int_0^tK(t-s)a(s)\,ds,\qquad K(\tau)=\int J(E)e^{-i(E-\omega_0)\tau}dE .
+\]
+SMC: $m_0=\int_0^\infty|K|$ and $m_1=\int_0^\infty\tau|K|$ are finite. Let $Z=\int_0^\infty K$, so ${\rm Re}\,Z=\pi J(\omega_0)$.
+
+\textbf{Theorem C.} For all $t\ge0$, with $\delta=g^2m_1(1+g^2m_0t)$ and $\Gamma=2\pi g^2J(\omega_0)$,
+\[
+ \boxed{\bigl|a-e^{-g^2Zt}\bigr|\le\delta,\qquad\bigl|\,|a|^2-e^{-\Gamma t}\bigr|\le\delta\,(2e^{-\Gamma t/2}+\delta).}
+\]
+\textit{Proof.} $|a|\le1$ gives $|\dot a|\le g^2m_0$. Write $\dot a=-g^2Za+R$, $R=g^2a(t)\int_t^\infty K+g^2\int_0^tK(u)[a(t)-a(t-u)]du$, so $|R|\le g^2\int_t^\infty|K|+g^4m_0m_1$. Then $b=a-e^{-g^2Zt}$ obeys $\dot b=-g^2Zb+R$, $b(0)=0$, ${\rm Re}\,Z\ge0$, so $|b|\le\int_0^t|R|$, and $\int_0^\infty\int_t^\infty|K|=m_1$. The second bound follows from $\bigl||a|^2-|x|^2\bigr|\le|a-x|(2|x|+|a-x|)$. $\square$
+
+\heading{Window, limit and scope}
+The bound grows with $t$ while the target falls. With $x=\Gamma t$ it says something only while $g^2m_1\bigl(1+x\,m_0/(2{\rm Re}\,Z)\bigr)\ll e^{-x/2}$; this ends no later than $x=2\ln(1/g^2m_1)$, and much earlier if $J(\omega_0)$ is small. \textit{Weak coupling} is this condition; it is not a premise of the theorem, which holds for every $g$. For fixed $x=\Gamma t$ and $J(\omega_0)>0$, $p(x/\Gamma)\to e^{-x}$ as $g\to0$. $J(\omega_0)>0$ is a condition of this limit: the band $E^2e^{-E}$ with $\omega_0<0$ keeps the premises and gives $\Gamma=0$, $|p-1|\le\delta(2+\delta)$. With several continua $K=\sum K_i$ and the proof is unchanged, so ``one band'' is redundant. With a band edge $J\propto E^\alpha$, $m_1$ is finite only for $\alpha>1$; a linear edge is not covered.
+
+\heading{Two solvable bands}
+\heading{Lorentzian band, no floor}
+$J=\frac{\kappa/\pi}{(E-\omega_0)^2+\kappa^2}$ on all $E$ gives $K=e^{-\kappa|\tau|}$ and $\ddot a+\kappa\dot a+g^2a=0$, $\dot a(0)=0$. With $\varepsilon=g^2/\kappa^2<1/4$, $s=\sqrt{1-4\varepsilon}$,
+\[
+ a=\frac{1+s}{2s}e^{-\kappa(1-s)t/2}-\frac{1-s}{2s}e^{-\kappa(1+s)t/2},\qquad
+ \Gamma=\frac{2g^2}\kappa,\qquad\bigl|a-e^{-\Gamma t/2}\bigr|\le\frac{10}3\varepsilon\quad(\varepsilon\le3/16,\ t\ge0).
+\]
+\textit{Proof.} Put $A=(1+s)/2s$, $\lambda_\pm=\kappa(1\mp s)/2$. Then $a-e^{-\lambda_+t}=(A-1)(e^{-\lambda_+t}-e^{-\lambda_-t})$, at most $(1-s)/2s$. Next $\lambda_+=\frac\Gamma2(1+d)$, $d=(1-s)/(1+s)$, and $|e^{-y(1+d)}-e^{-y}|\le d/{\rm e}$. The sum of the two terms over $\varepsilon$ decreases in $s$ and equals $8/3+16/(9{\rm e})<10/3$ at $s=1/2$. $\square$ The start is quadratic.
+
+\newpage\banner{F03 / THE MIDDLE TIMES, CONTINUED}
+\titleline{A band with a floor, and countermodels}
+\heading{A band with a floor}
+$J=E^2e^{-E}$ on $E\ge0$ (units of the band scale) gives $K=2e^{i\omega_0\tau}/(1+i\tau)^3$, $m_0=2$, $m_1=2$:
+\[
+ \bigl|a-e^{-g^2Zt}\bigr|\le2g^2(1+2g^2t),\qquad\Gamma=2\pi g^2\omega_0^2e^{-\omega_0}.
+\]
+$H\ge0$ for $g^2<\omega_0$, and $\ket e$ has mean $\omega_0$ and variance $2g^2$. So the start is quadratic (B), the middle exponential within the bound, and no exponential tail exists (A). For $g^2>\omega_0$ a bound state appears and part of the level never decays, at small $g$ if $\omega_0$ is small. For $g=1/100$, $\omega_0=1$: $|p-e^{-\Gamma t}|<5\times10^{-4}$ at $\Gamma t=1$.
+
+\heading{Countermodels}
+The target is the limit $p(x/\Gamma)\to e^{-x}$ with $\Gamma>0$, under the condition $J(\omega_0)>0$.
+\begin{center}\small
+\begin{tabular}{p{30mm}p{109mm}}\toprule
+premise & verdict and model\\ \midrule
+SMC & needed: one sharp mode, $a=\cos gt$, has no exponential limit on any time scale\\
+SLV & needed: two equal levels on one band have a dark combination; from level 1, $p\to\frac14|1+e^{-x(1+i\kappa)}|^2$, $\kappa={\rm Im}\,Z/{\rm Re}\,Z$\\
+EMB & needed: start at $U(-x_0/\Gamma)\ket e$; the level probability relative to its start rises until $x=x_0$\\
+OQU & unresolved: other numbers of quanta were not analysed\\
+QM, GRP, NRM & unresolved: not tested\\ \bottomrule
+\end{tabular}
+\end{center}
+
+\newpage\banner{F04 / FIXED PROBABILITIES}
+\titleline{Kernels, a lowest energy and the ledger}
+Quantum reading of KER in continuous time: orthogonal cells $P_M$ summing to one, a prepared state $\psi_M$ in each, $\|P_NU(t)\psi_M\|^2=T_{MN}(t)$, $T=e^{tQ}$. The system is isolated (CLS) and obeys QM, GRP, NRM.
+
+\textbf{Theorem 3.} If every $\psi_M$ has finite mean energy, then $Q=0$: nothing moves. \textit{Proof.} For $N\ne M$, $T_{MN}\le1-T_{MM}=o(t)$ by Theorem B; the rows of $Q$ sum to zero. $\square$
+
+\textbf{Theorem 4.} With BND no cell that is occupied at some time empties as $T_{MN}\le Ce^{-\gamma t}$ (Theorem A). Hence no kernel on finitely many cells with a transient state is exact. With infinitely many cells a transient state may empty by a power, which is not excluded.
+
+Unresolved: a two-way kernel with all limits positive, BND, and prepared states of infinite mean energy.
+
+\heading{Each condition is needed}
+\textit{QM:} a classical Markov chain or reversible register. \textit{Continuous time:} the bilateral shift $U$ with $\psi=\sum_{m\ge0}\sqrt{1-q}\,q^{m/2}\ket m$ has $\bra\psi U^n\psi\rangle=q^{n/2}$ for every $n$, with $H=i\ln U$ bounded; one invariant state completes the two-cell kernel. \textit{Both BND and finite mean:} the shift state of F01 and one invariant state for the decayed cell give $T=\bigl(\begin{smallmatrix}e^{-\Gamma t}&1-e^{-\Gamma t}\\0&1\end{smallmatrix}\bigr)$. \textit{CLS:} amplitude damping. \textit{Motion:} $H$ commuting with all $P_M$.
+
+\heading{The program's ledger (commit a276b31)}
+Expanding derived entries, no case uses both KER and BND. KER carries a ledger verdict only in the entropy case (FR11), where it is classical and in time steps. Other rate assumptions are classical or coarse jumps. The step route of the emission case (FR57) uses golden-rule rates (GLD) beside a lowest step of the light; by Theorem 3, for prepared states of finite mean energy, such a rate can only be a lowest-order one, and F03 does not treat absorption. None of the pages says ``approximately''. No verdict changes.
+
+\heading{Repeated observation}
+Read the cell ideally and instantly every $\tau$ and keep the undecayed runs. For one state $P(n\tau)=p(\tau)^n$, with rate $\Gamma_\tau=-\ln p(\tau)/\tau$. An exact exponential gives $\Gamma_\tau=\Gamma$. Finite mean energy gives $\Gamma_\tau\to0$. The cut Lorentzian gives $\Gamma_\tau\to N\Gamma/2$: the rate changes but decay does not stop.
+
+\heading{Price}
+The case uses 15 entries: seven registered (KER, CLS, QM, GRP, NRM, BND, CTY) and eight new (NRT, SDC, AMF, FME, SLV, OQU, EMB, SMC). No premise leaves and no case is rewritten. Using the rate route of F03 in place of one rate premise would be longer and only approximate.
+
+\newpage\banner{F05 / ANSWER, EXPERIMENTS AND CHECKS}
+\titleline{What holds when}
+\begin{center}\small
+\begin{tabular}{lllll}\toprule
+line or model & floor & finite mean & start & tail\\ \midrule
+Lorentzian on all energies & no & no & exponential & exponential\\
+Lorentzian band model & no & yes & quadratic & exponential\\
+cut Lorentzian & yes & no & linear & power\\
+level with band $E^2e^{-E}$, $g^2<\omega_0$ & yes & yes & quadratic & not exponential\\ \bottomrule
+\end{tabular}
+\end{center}
+\begin{center}\small
+\begin{tabular}{llll}\toprule
+result & needed & redundant & unresolved\\ \midrule
+classical law & KER, NRT, SDC & continuity & \\
+amplitude law & AMF, SDC & & QM, GRP, NRM, CTY\\
+no exponential tail & CLS, QM, GRP, NRM, BND & one state & CTY\\
+no linear start & CLS, QM, GRP, NRM, FME & BND given FME & CTY\\
+rate in a window & SLV, EMB, SMC; $J(\omega_0){>}0$ & one band & OQU, QM, GRP, NRM\\ \bottomrule
+\end{tabular}
+\end{center}
+
+\heading{Experiments (cited, not fitted)}
+Giacosa et al.\ [1] (preprint, read in part) report for erythrosine B one lifetime in two colour bands, $\tau=0.44778\pm0.00062$ ns and $0.44717\pm0.00046$ ns, and a power term $t^{-\beta}$ in the intensity with $\beta=1.559\pm0.014$ and $2.019\pm0.017$. The fit of the first band is rejected at the 1\% level ($p=0.0035$); the second has $p=0.067$. The errors come from the fit covariance; no systematic error is quoted in the parts read. A finite non-zero density at the edge would give $\beta=3$ and a vanishing one a larger power, so these values need a density that diverges at the edge. A second paper of the group [2] says that delayed fluorescence can give a similar crossover and cannot be excluded from one band alone. Rothe et al.\ [3] report a non-exponential tail in decays followed over more than 20 lifetimes. At short times cold sodium atoms leaving a moving light lattice showed a flat start [4]. $^{60}$Co and $^{56}$Mn showed no deviation, the latter up to 45 half-lives [5]. References [3--5] are abstracts read through a summary.
+
+\textbf{Limits.} A flat start counts against an exact exponential from $t=0$ for that system. A tail cannot establish a floor, since other mechanisms give tails. A missing tail cannot refute one, since it may come too late. The fluorescence data can only count against an exact exponential for that signal, if the signal is survival. No experiment shows a system without a floor.
+
+\textbf{Sizes in the cut-Lorentzian model} (estimate; $\hbar$ and line heights from memory). For $^{56}$Mn, $T_{1/2}=2.5785$ h gives $\Gamma=4.9\times10^{-20}$ eV. With a line at least 1 eV above the floor the amplitude error is below $2\times10^{-20}$, far under the amplitude $2^{-45/2}\approx1.7\times10^{-7}$ left after 45 half-lives. For the dye, with $\omega_0=2$ eV, the edge term passes $e^{-\Gamma t/2}$ only after roughly 70 lifetimes. An onset near 10 lifetimes needs much more weight near the floor than this model has.
+
+\textbf{Routes, checks and corrections.} The exponential law arises classically (Theorem 1), from a factorising amplitude (Theorem 2), approximately from a line close to a Lorentzian, and as a weak-coupling limit (Theorem C). None confirms another. \texttt{python experiments/R290/check.py} checks closed-form identities, constants, countermodels and the reviewer's own cases; the half-plane theorem, Stone's theorem and the limit proofs are not machine checked. No simulation or new measurement was made. An internal review, not peer review, rederived Theorems 1, 2, A, B and C. After it, the model for date independence in the start theorem was replaced, two general sentences were restricted (the linear start; transient states), the onset in [3] was corrected, the isolation premise, ``some decay'' and the window were added, and weak coupling was removed from the premises. A second round corrected the window and the two-level limit. Failed first attempts: continuity of $S$ as a premise; a Theorem A for square-integrable amplitudes only; a Theorem C without an error bound.
+
+\textbf{Open.} A two-way exact kernel with a floor and infinite mean energy. A rate with an error bound for many levels, many quanta, a thermal band or a linear band edge. A relative error at late times. Next decisive step: a band with a linear edge, with a bound that replaces $m_1$.
+
+\textbf{References.}
+\footnotesize
+{\sloppy [1] Giacosa et al., arXiv:2509.17163v2. [2] Giacosa et al., arXiv:2610.00603v1. [3] Rothe, Hintschich, Monkman, Phys.\ Rev.\ Lett.\ 96, 163601 (2006). [4] Wilkinson et al., Nature 387, 575 (1997). [5] Norman et al., Phys.\ Rev.\ Lett.\ 60, 2246 (1988).\par}
+Also used: the program's premise list at commit a276b31 and run R290 (case page FR65).
+\finalpage
+\end{document}

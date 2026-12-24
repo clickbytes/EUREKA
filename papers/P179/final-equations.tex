@@ -1,0 +1,31 @@
+\titleline{Can an unstable state decay exactly exponentially?}
+\small
+All results are conditional on the premises named; the ingredients are known physics. $E$, $H$, $\Gamma$, $\omega_0$ in s$^{-1}$ (energy over the action constant), $t$ in s, $p$ survival probability, $a$ survival amplitude.
+\heading{F01 \quad The law (no return, no memory, some decay; or a factorising amplitude)}
+\[
+ \boxed{S(t)=e^{-\Gamma t};\qquad a=e^{-i\omega_0t-\Gamma|t|/2},\ \ d\mu=\frac{\Gamma\,dE/2\pi}{(E-\omega_0)^2+\Gamma^2/4},\ E\in\mathbb R.}
+\]
+\heading{F02 \quad Exclusions (isolated quantum system, constant laws, norm kept)}
+\[
+ \boxed{H\ge E_{\min}\Rightarrow p(t)\not\le Ce^{-\gamma t}\ (t\ge0);\qquad\int|E|\,d\mu<\infty\Rightarrow 1-p(t)=o(t).}
+\]
+\heading{F03 \quad Middle times (single level, one quantum, empty band, short memory, $J(\omega_0)>0$)}
+\[
+ \boxed{\bigl|a-e^{-g^2Zt}\bigr|\le\delta=g^2m_1(1+g^2m_0t),\quad\bigl|p-e^{-\Gamma t}\bigr|\le\delta(2e^{-\Gamma t/2}+\delta),\quad\Gamma=2\pi g^2J(\omega_0).}
+\]
+$K(\tau)=\int J(E)e^{-i(E-\omega_0)\tau}dE$, $m_0=\int_0^\infty|K|$, $m_1=\int_0^\infty\tau|K|$, $Z=\int_0^\infty K$. With $x=\Gamma t$, useful only while $g^2m_1\bigl(1+x\,m_0/(2\,{\rm Re}\,Z)\bigr)\ll e^{-x/2}$.
+\heading{F04 \quad Exact kernels $T=e^{tQ}$ in continuous quantum time}
+\[
+ \boxed{\text{prepared states of finite mean energy}\Rightarrow Q=0;\qquad\text{floor}\Rightarrow\text{no exponentially emptying cell.}}
+\]
+\heading{F05 \quad Comparison}
+\begin{center}
+\begin{tabular}{llll}
+model & floor, finite mean & start & tail\\ \hline
+Lorentzian, all energies & no, no & exponential & exponential\\
+Lorentzian band & no, yes & quadratic & exponential\\
+cut Lorentzian & yes, no & linear & power\\
+level with band $E^2e^{-E}$ & yes, yes & quadratic & not exponential\\
+\end{tabular}
+\end{center}
+Unresolved: a two-way exact kernel with a floor and infinite mean energy; many quanta; a linear band edge.

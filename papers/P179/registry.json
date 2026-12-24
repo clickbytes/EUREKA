@@ -1,0 +1,58 @@
+{
+  "paper": "P179",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Classical: a decayed system does not return, coarse transition probabilities are fixed, some but not all has decayed by some time. Quantum: continuous unitary evolution independent of date, one prepared state whose survival amplitude factorises and decays.",
+    "A02": "An isolated quantum system with continuous unitary evolution independent of date; a cell given by an orthogonal projector; a lowest energy or a finite mean energy where stated.",
+    "A03": "A single level coupled to a band by moving one quantum, the band empty at the start, band correlation and its first time moment integrable; a non-zero band density at the level frequency for a positive rate.",
+    "A04": "Orthogonal cells with prepared states whose cell probabilities form a forward semigroup in continuous time, in an isolated quantum system; ideal instantaneous repeated reading where stated."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Exact exponential law",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "S=exp(-Gamma t); a=exp(-i w0 t-Gamma|t|/2) with a Lorentzian energy distribution on all energies",
+      "domain": "the amplitude route assumes the law in other words",
+      "check": "R290"
+    },
+    {
+      "id": "F02",
+      "model": "Late-time and early-time exclusions",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01"],
+      "expression": "lowest energy: no bound p<=C exp(-gamma t); finite mean energy: 1-p=o(t)",
+      "domain": "any projector cell; the start result takes the state inside the cell",
+      "check": "R290"
+    },
+    {
+      "id": "F03",
+      "model": "Rate with error bound",
+      "status": "CONDITIONAL",
+      "parents": ["A03"],
+      "expression": "|a-exp(-g^2 Z t)|<=g^2 m1(1+g^2 m0 t); Gamma=2 pi g^2 J(w0)",
+      "domain": "positive rate needs J(w0)>0; with x=Gamma t informative only while g^2 m1(1+x m0/(2 Re Z)) is far below exp(-x/2); a linear band edge is not covered",
+      "check": "R290"
+    },
+    {
+      "id": "F04",
+      "model": "Exact transition kernels",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F02"],
+      "expression": "finite mean energy: Q=0; lowest energy: no exponentially emptying cell",
+      "domain": "two-way kernels with infinite mean energy unresolved",
+      "check": "R290"
+    },
+    {
+      "id": "F05",
+      "model": "Comparison",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03", "F04"],
+      "expression": "Lorentzian, Lorentzian band, cut Lorentzian and floor band realise the four combinations of floor and finite mean",
+      "domain": "cited experiments are not fitted; size estimates are model estimates with inputs from memory",
+      "check": "R290"
+    }
+  ]
+}

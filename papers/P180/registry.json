@@ -1,0 +1,81 @@
+{
+  "paper": "P180",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Pure states are vectors (HSP), separate systems combine as a tensor product (TNS), a device is linear on state vectors (LDV).",
+    "A02": "HSP, TNS and no device makes two pure states easier to tell apart (DST); deterministic devices with pure outputs.",
+    "A03": "HSP, TNS, ENT, ALU, NOS, CDV, CRT, SVO, OUT in finite dimension; a mixture means not knowing which state vector.",
+    "A04": "Devices affine on density operators with states as outputs; the stated linear maps are allowed; fidelity averaged over all inputs.",
+    "A05": "The premise lists of A01 to A03, each dropped in turn in a stated model.",
+    "A06": "The cited fidelities; a universal process (rotation symmetry) and acceptance independent of the input."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Two routes",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A03",
+        "P124/F04"
+      ],
+      "expression": "linear: no copier of a, b, a+b; DST: c<=c^2; NOS with CDV: F(sum q tau)=sum q F(tau)",
+      "domain": "norm keeping alone allows a copier; NOS route in finite dimension",
+      "check": "R291"
+    },
+    {
+      "id": "F02",
+      "model": "Independence",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "P124/F04"
+      ],
+      "expression": "LDV+NRM => DST <= route 2; neither premise list contains the other",
+      "domain": "route 2 implication for deterministic devices with pure outputs",
+      "check": "R291"
+    },
+    {
+      "id": "F03",
+      "model": "Copyable sets and best copy",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "F01"
+      ],
+      "expression": "orthogonal sets surely; linearly independent sets sometimes; complex qubit 1->2 average fidelity <=5/6",
+      "domain": "complex space for both bounds; (d+3)/(2d+2) for a linear isometry; non-commuting broadcasting ban imported",
+      "check": "R291"
+    },
+    {
+      "id": "F04",
+      "model": "Countermodels and price",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A05",
+        "F01",
+        "F02",
+        "P123/F01",
+        "P124/F04",
+        "P129/F03"
+      ],
+      "expression": "needed within routes: TNS, LDV; TNS, DST; NOS, CDV, CRT. HSP, TNS, ALU and one preparable product state => ENT",
+      "domain": "HSP, ALU, SVO, OUT unresolved; TNS unresolved in route 2",
+      "check": "R291"
+    },
+    {
+      "id": "F05",
+      "model": "Experiment and its limit",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A06",
+        "F03"
+      ],
+      "expression": "measured 0.81, 0.80, 0.81 (0.01) against 5/6; a linear isometry reaches 0.963 on those three inputs",
+      "domain": "the comparison needs rotation symmetry of the source",
+      "check": "R291"
+    }
+  ]
+}

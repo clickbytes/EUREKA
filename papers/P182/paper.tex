@@ -1,0 +1,187 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P182 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Why does old heat radiation keep its spectrum?}
+\textit{Transport of a thermal spectrum through a changing universe: a conditional reconstruction}
+
+\heading{Abstract}
+We ask which premises keep the spectrum of heat in radiation that has long lost contact with matter. It is kept, direction by direction, when the radiation starts thermal with the same ratio of temperature to redshift factor at all last-contact places of a ray, with the same actions available at every frequency, has energy equal to a constant times frequency everywhere, travels on rays of one metric cone, and has its quanta neither made, lost nor moved. Then $T_o=T_s/(1+z)$. No equation of gravity, no balance with matter on the way, no symmetry of the expansion and no Planck law is used. Each needed premise has a countermodel. The result is known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Tolman showed that black-body radiation in an expanding model cools and stays black; Liouville's theorem for light gives the same ray by ray. Both are recalled from memory; no historical source was opened. The preserved spectrum and the fall of temperature with expansion are not used as premises. The parents and the expected outcome were visible, so this is a reconstruction and not a blind derivation. The domain is classical light on a smooth Lorentzian metric with quanta counted per wave state. STO was not searched and supplies no premise here.
+
+\heading{Definitions}
+$n$ is the mean number of light quanta per wave state and polarisation; a state is a cell $d^3x\,d^3k/(2\pi)^3$. A local observer with velocity $u^a$ reads the frequency $\omega=-u^ak_a$ (s$^{-1}$), $k_a=\partial_aS$, signature $(-+++)$. $T$ is in kelvin, $\theta=k_BT$. For a ray from a source place $s$ to an observer $o$, $1+z=\omega_s/\omega_o$. $J$ is the action of a mode (J\,s) and $\lambda_0$ a fixed unit of action. $n_0(x)=1/(e^x-1)$.
+
+\heading{How verdicts are given}
+A premise is called needed when a model breaks it and keeps every other listed premise, and breaks the result. It is called redundant only with a proof. Otherwise it is unresolved. Verdicts hold within the listed set. Keys in capitals are those of the premise register.
+
+\newpage\banner{PREMISES}
+\titleline{What is assumed}
+\textbf{About the start.}\\
+\textbf{CWT} every wave mode has Boltzmann weight at one temperature (imported).\\
+\textbf{EGN} the energy of light is a fixed constant times its frequency: a quantum has $\lambda_0\omega$, a mode of action $J$ has $J\omega$; at source, on the way and at the observer (new).\\
+\textbf{SPA} the set of values that the action of a mode can take, with the number of states at each, is the same at every frequency (new).\\
+\textbf{TSL} along one ray, every place where the light last exchanged frequency with matter has the same $T_s/(1+z_s)$ (new).
+
+\textbf{About the way.}\\
+\textbf{EIK} light rays are the curves of one wave phase that obeys the cone equation $h^{ab}k_ak_b=0$ of one metric $h$ (imported).\\
+\textbf{PHN} on the way no quantum is made or lost (imported).\\
+\textbf{FRE} on the way no quantum passes to another ray or frequency, except by the ray motion (imported).
+
+The register has a second key for the energy, EJO (mode energy is action times frequency). With $J=n\lambda_0$ it says the same as EGN, so it is redundant given EGN.
+
+Background, not tested: rays exist (RAY, which also contains slow expansion) and a frequency is the rate of the phase on a local clock. The metric $h$ obeys no field equation and needs no symmetry.
+
+\heading{Registry models}
+A01 the start (CWT, SPA, TSL). A02 the way (EIK, PHN, FRE, with rays). EGN belongs to both. A03 one changed premise at a time. A04 Maxwell's theory in a uniform flat universe.
+
+\heading{Without steps}
+If the actions form a continuum there are no quanta. Then $n$ is defined as the mean action divided by $\lambda_0$. PHN reads ``no mean action of a bundle of rays and its frequency band is made or lost'', and FRE ``no action passes to another ray or frequency''. EGN then reads $E=J\omega$. The proof holds in both readings. The verdicts use the registered wording of PHN, a count of quanta.
+
+\heading{Short statement of the result}
+Under A01 and A02, in each direction,
+\[
+ \boxed{n_o(\omega)=n_{\rm th}(\omega/T_o),\qquad T_o=\frac{T_s}{1+z}.}
+\]
+
+\newpage\banner{F01 / PRESERVATION}
+\titleline{A thermal spectrum stays thermal}
+\textbf{Step 1, the start.} Let $\mu$ be the counting measure of the actions (SPA). By CWT and EGN the weight of action $J$ is $e^{-J\omega/\theta}$, so
+\[
+ Z(x)=\int e^{-Jx}\,d\mu(J),\qquad \bar J=-\frac{d\ln Z}{dx},\qquad x=\frac{\omega}{\theta}.
+\]
+Hence $n=\bar J/\lambda_0=n_{\rm th}(\omega/T_s)$ depends on $\omega/T_s$ only. Planck's law $n_0(\lambda_0x)$ is the case of equal steps with one state each.
+
+\textbf{Step 2, the way.} By EIK the rays solve Hamilton's equations for $H=\frac12h^{ab}k_ak_b$. Such a flow has no divergence,
+\[
+ \partial_{x^i}\frac{\partial H}{\partial k_i}-\partial_{k_i}\frac{\partial H}{\partial x^i}=0 ,
+\]
+and on $H=0$ keeps the volume $d^3x\,d^3k_i$ of a bundle of rays (Liouville). This volume counts the wave states of the bundle for every local observer (both statements imported). By PHN and FRE the number of quanta in the bundle is fixed. So
+\[
+ \boxed{dn/d\lambda=0\quad\text{along every ray,}}
+\]
+$\lambda$ the ray parameter.
+
+\textbf{Step 3, one factor for all colours.} $H$ is quadratic in $k$. If $(x(\lambda),k(\lambda))$ is a ray, so is $(x(\alpha\lambda),\alpha k(\alpha\lambda))$, on the same path. So $z$ does not depend on the colour, and
+\[
+ n_o(\omega,\hat e)=n_{\rm th}\Big(\frac{\omega(1+z(\hat e))}{T_s(\hat e)}\Big)=n_{\rm th}(\omega/T_o(\hat e)).
+\]
+By TSL this holds also for a thick layer of last contact. By EGN a detector finds this spectrum whether it takes the frequency from the quantum's energy or from the wave. $\square$
+
+Last contact is the last exchange of frequency. FRE also forbids redirection after it; real last scattering redirects. In a uniform isotropic sky that is harmless, and there (using COS) FRE can be weakened to ``no change of frequency''.
+
+The brightness per frequency is $I_\omega=\lambda_0\omega^3n/8\pi^3c^2$ per polarisation in three dimensions, so $I_\omega/\omega^3$ is kept and the total brightness of a black body falls as $(1+z)^{-4}$.
+
+\heading{Which spectra, which particles}
+Every spectrum $f(\omega/T)$, also with $\mu/T$ fixed, keeps its form. Massive particles in a uniform universe have $p\propto1/a$, so $f(p/T_0)$ keeps its form in momentum. It is thermal in energy later only if
+\[
+ \frac{\sqrt{a^2p^2c^2+m^2c^4}-\mu_0}{k_BT_0}=\frac{\sqrt{p^2c^2+m^2c^4}-\mu'}{k_BT'}\quad\text{for all }p,
+\]
+which forces $m=0$ or $a=1$. In the far relativistic limit $T\propto1/a$, in the slow limit $T\propto1/a^2$. A thermal form needs no homogeneous energy when $\mu'$ is free: $E=E_0+p^\beta$ keeps it with $T\propto a^{-\beta}$.
+
+\newpage\banner{F02 / WHAT IS NOT NEEDED}
+\titleline{Premises that the proof does not use}
+\begin{center}
+\begin{tabular}{p{0.45\linewidth}p{0.47\linewidth}}\toprule
+premise & why redundant\\ \midrule
+equation of gravity & $h$ is any smooth metric\\
+mode energy $=$ action $\times$ frequency (EJO) & given EGN\\
+balance with matter on the way & no collision is used (given PHN, FRE)\\
+exact symmetry of the expansion & $h$ may depend on time and place\\
+equal steps, one step per species, one state per step, no offset (QNT, SPC, OSP, NOO) & any measure $\mu$ works (given SPA); the continuum, read without steps, gives $n\propto\theta/\omega$\\
+three dimensions (DIM) & steps 1--3 hold in every dimension\\
+cone shared with clocks (LGT) & see below (given EIK)\\
+no scale in light (SCL) & EIK has no mass term\\
+uniformity (COS), comoving ends (COM) & the proof is direction by direction\\ \bottomrule
+\end{tabular}
+\end{center}
+\textbf{Cone and clocks.} Let $h=-c(t)^2dt^2+d{\bf x}^2$ while clocks follow $-dt^2+d{\bf x}^2$. Then ${\bf k}$ is constant and $\omega=c(t)|{\bf k}|$: all colours shift by $c_o/c_s$, and with $1+z=c_s/c_o$ the result of F01 holds.
+
+\textbf{One sky temperature} is a second result. It needs a universe and a start that are the same everywhere and in every direction (COS) and an observer who moves with the expansion (COM). A moving observer sees $T(\vartheta)=T\sqrt{1-\beta^2}/(1-\beta\cos\vartheta)$, $\beta=v/c$.
+
+\heading{Slow expansion and rays: a replacement}
+In $N$ space-time dimensions $\sqrt{-g}\,g^{ac}g^{bd}F_{ab}F_{cd}$ scales as $\Omega^{N-4}$ under $g\to\Omega^2g$. For $N=4$, Maxwell's theory in $a(\eta)^2(-c^2d\eta^2+d{\bf x}^2)$ is the flat one and each mode obeys
+\[
+ \boxed{A''+c^2k^2A=0}
+\]
+for every $a(\eta)$. Its number of quanta is exactly constant, however fast the expansion. So rays and slowness can be replaced by COS and free Maxwell theory. This is a replacement, not a removal; RAY stays unresolved in general. Curved slices were not treated.
+
+For $N=5$ the equation is $(aA')'+ac^2k^2A=0$. A sudden step $a_1\to a_2$, $r=a_2/a_1$, gives the Bogoliubov coefficient
+\[
+ |\beta_k|=\frac{|r-1|}{2\sqrt r},
+\]
+so quanta are made. There the wave form needs slow change.
+
+\newpage\banner{F03 / WHAT WOULD DISTORT IT}
+\titleline{One countermodel for each needed premise}
+Each model keeps the other premises of the list. The last one is for the sky result. Here $x=\lambda_0\omega/\theta$.
+
+\textbf{PHN.} Grey absorption, $n=e^{-\tau}n_0(\lambda_0\omega/\theta_o)$: the right colour and no thermal spectrum. Added quanta, $n=n_0+\delta n$.
+
+\textbf{FRE.} Everywhere and in all directions a fraction $p$ of the quanta moves from $\omega$ to $2\omega$ (a rule; no mechanism is claimed):
+\[
+ n=(1-p)\,n_0(x)+\tfrac p8\,n_0(x/2).
+\]
+At low frequency it reads $(1-\frac34p)/x$, but its tail is $\frac p8e^{-x/2}$: no temperature fits. An illustration is heating by hot electrons, to first order $\delta n=y\,x^{-2}\partial_x(x^4\partial_xn_0)$: number kept, energy up by $4y$, no temperature fits.
+
+\textbf{EIK.} Torsion rays on a flat cone [1] have $z=0$, but a bundle fills more states, $n=e^{-L}n_0$ (here $\omega$ is read from the ray's momentum; frequency as phase rate cannot be kept). Massive waves, $\omega^2=c^2k^2/a^2+\mu^2$, give no function of $x$. Two cones give $z$ that depends on colour.
+
+\textbf{EGN.} Tired light: rays of the static phase $z-ct$, quanta kept, quantum energy $\lambda_0\omega/s$ after a length $\ell$, $s=e^{\gamma\ell}$. A detector that takes the frequency from the quantum's energy, $\nu=\omega/s$, finds the same number per volume; one that takes it from the wave (an interferometer) finds less power per quantum:
+\[
+ \boxed{n_{\rm read}(\nu)=s^3\,n_0(s\lambda_0\nu/\theta_s)\quad\text{or}\quad n_{\rm read}(\omega)=n_0(\lambda_0\omega/\theta_s)/s.}
+\]
+The first has colour temperature $T_s/s$ and is $s^3$ times too bright; the second is grey with no redshift. A version that stretches the wavelength also breaks FRE. A second model of the same premise: $E=J\omega^{1+\sigma}/\omega_*^\sigma$ everywhere keeps a thermal family but gives $T\propto(1+z)^{-(1+\sigma)}$.
+
+\textbf{CWT.} A non-thermal start stays non-thermal.\\
+\textbf{SPA.} Steps $\lambda_0(1+\omega/\omega_*)$, or equal steps with one state pattern below $\omega_*$ and two above, give starts that no temperature fits after transport.\\
+\textbf{TSL.} Two layers with $T_s/(1+z_s)$ as $1:2$, each half seen: $\frac32\theta/\lambda_0\omega$ at low frequency and the tail $\frac12e^{-\lambda_0\omega/2\theta}$. A sharp last surface is not needed.\\
+\textbf{COS (one sky temperature).} Vacuum Kasner space is uniform, not isotropic, $\omega\propto\sqrt{\sum_ik_i^2t^{-2p_i}}$: each direction is thermal with its own temperature, the sum is not. For COM, the dipole of F02.
+
+\newpage\banner{F04 / COHERENCE AND PRICE}
+\titleline{Heat rows and expansion rows}
+FR10 (redshift) states $\Theta\propto1+z$ and lists number conservation for the spectrum and brightness; its derivation assumes a transparent medium [2]. Its premise list shortens this to number conservation and so allows a half-transparent screen, which raises $D_L$ by $\sqrt2$. FRE closes the omission; FR63 [1] already lists it. FR20 (Planck) needs equal steps for the shape; carrying a shape does not. FR27 finds no law for $a(t)$ from symmetry; none is used here, so the spectrum does not test the Friedmann equation. The distance relation of FR63 gives the same $(1+z)^{-4}$ brightness. No two rows contradict each other.
+
+\heading{Price}
+The ledger at commit \texttt{a276b31} holds 324 base premises over 62 cases. EIK, FRE, SPA and TSL are new to it:
+\[
+ \boxed{324\;\to\;328,\qquad\text{no entry leaves.}}
+\]
+EIK and FRE are shared with FR63 and counted once, so SPA and TSL are new beyond it. SPA follows from QNT, SPC, OSP and NOO together, which are registered; they are not needed one by one, so SPA is listed. FRE probably follows from registered entries about free fields; that route was not checked.
+
+\heading{F05 / The separating experiment}
+In a uniform isotropic universe, with cloud and observer moving with the expansion (COM), a cloud at redshift $z$ sits in radiation of temperature $T(z)=T_0(1+z)$. Molecules excited by radiation alone read it.
+\begin{center}
+\begin{tabular}{ll}\toprule
+quantity & value\\ \midrule
+$T_0$ [3] & $2.728\pm0.004$ K (95\%)\\
+$T$ at $z=0.89$, HCN absorption [4] & $5.13\pm0.06$ K\\
+$T_0(1+z)$, computed & $5.156$ K\\
+$T_0(1+z)^{1-\beta_T}$, CO with earlier data [5] & $\beta_T=-0.007\pm0.027$\\ \bottomrule
+\end{tabular}
+\end{center}
+An unchanged temperature of 2.728 K would be 40 errors away. Today's spectrum differs from a black body by less than 50 parts per million of its peak (rms), with $|y|<15\times10^{-6}$ and $|\mu|<9\times10^{-5}$ (95\%) [3]. To first order the $y$ limit allows $\delta u/u=4y\le6\times10^{-5}$ of energy from hot electrons; it does not limit every kind of added energy. The work [4] assumes local thermodynamic equilibrium and neglects collisions. A failure of either test would not say which premise failed. Neither test sees whether Planck's steps or gravity's equation were used.
+
+\newpage\banner{ROUTES, CHECKS AND REFERENCES}
+\titleline{Constraints, failed attempts, open questions}
+\heading{Alternative routes}
+The form $\bar J(\omega/T)$ also follows from the second law and adiabatic invariance [6]; that route was not priced. Constant occupation follows from rays or, in a uniform flat universe, from Maxwell's theory. These use different premises and are not independent confirmations.
+
+\heading{Verification}
+Exact symbolic and rational checks: \texttt{python experiments/R293/check.py}, which also runs the reviewer's checks. They cover the hand-coded identities and countermodels, not Liouville's theorem on curved space-time or the Kompaneets equation, which are imported. No simulation and no new measurement was made. An internal review by a separate worker, not peer review, derived the targets and checked the accounting.
+
+\heading{Corrections and failed attempts}
+The first version gave PHN alone for ``nothing happens on the way''; Compton scattering keeps the number. After review: the energy premises EJO and EGN were merged; the reading of tired light was split by detector; the COS model was added; the countermodel for FRE was replaced by an exact one; the step-free premise and the layer condition were made premises of their own, raising the count from 326 to 328; tired light was moved from EIK to EGN; a claim that a thermal form needs a homogeneous energy was false and is withdrawn; the sky statement was separated, with COM; the gap in FR10 was restated as an omission in its list.
+
+\heading{Open questions}
+Whether FRE follows from entries about free fields. Rays in the wave regime, curved spatial slices and long waves in lumpy space. Why the radiation started thermal and why its last-contact layers agree. Next decisive step: derive FRE and TSL from a model of matter and light before last contact.
+
+\heading{References}
+\small
+{\sloppy [1] P176 and run R287 (case FR63). [2] P118 and run R229/F02 (case FR10). [3] Fixsen et al., arXiv:astro-ph/9605054 (abstract read). [4] Kotani et al., arXiv:2509.20760 (abstract read). [5] Noterdaeme et al., arXiv:1012.3164 (abstract read). [6] P132 and run R243/F02 (case FR20).\par}
+Standard results used without an opened source: Liouville's theorem for light, the invariance of $d^3x\,d^3k$, the Kompaneets equation, conformal invariance of Maxwell's theory, adiabatic invariance. Also used: R293 (case page FR68).
+\finalpage
+\end{document}

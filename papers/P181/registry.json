@@ -1,0 +1,59 @@
+{
+ "paper": "P181",
+ "revision": 1,
+ "state": "working-paper",
+ "assumptions": {
+  "A01": "Light and a material at rest follow one local action; shifting everything changes nothing and every participant is listed; shifting the wave with the undisturbed material left in place changes nothing.",
+  "A02": "The wave equations are linear.",
+  "A03": "The action of an embedded body does not depend on where the material is, and the medium is uniform up to the body.",
+  "A04": "Boost symmetry with a finite invariant speed; a free slab; the medium takes no energy out of the light; the pulse comes in from vacuum without reflection.",
+  "A05": "Energy is one constant times the generator for the whole system; a mode amplitude follows the oscillator equation and has no other variable; total energy and momentum change with the observer like the shifts; in every state of a mode the mean pseudomomentum is k/omega times the mean energy."
+ },
+ "equations": [
+  {
+   "id": "F01",
+   "model": "Two conserved quantities",
+   "status": "CONDITIONAL",
+   "parents": ["A01", "A02", "P121/F02"],
+   "expression": "P=K+int pi_xi dx; K/E=k/omega; S/W=d omega/dk",
+   "domain": "linear lossless waves, scalar model, medium at rest",
+   "check": "R292"
+  },
+  {
+   "id": "F02",
+   "model": "Body inside and centre of energy",
+   "status": "CONDITIONAL",
+   "parents": ["A03", "A04", "F01"],
+   "expression": "Delta p_body=-Delta K; d/dt int x h dx=c^2 P; p_light=E/(c n_g)",
+   "domain": "closed localised system; slab formulas for a pulse from vacuum without reflection",
+   "check": "R292"
+  },
+  {
+   "id": "F03",
+   "model": "One light step",
+   "status": "CONDITIONAL",
+   "parents": ["A05", "F02", "P157/F01", "P167/F02"],
+   "expression": "P=lambda omega/c; p_light=lambda omega/(c n_g); K=lambda k",
+   "domain": "total for a step from vacuum without reflection; K rests on a rule equivalent to it",
+   "check": "R292"
+  },
+  {
+   "id": "F04",
+   "model": "Premise list",
+   "status": "CONDITIONAL",
+   "parents": ["F01", "F02", "F03", "P167/F04"],
+   "expression": "added UNI, NPM, NAB, KMR; removed none",
+   "domain": "register read at commit a276b31",
+   "check": "R292"
+  },
+  {
+   "id": "F05",
+   "model": "Mirror in a liquid",
+   "status": "CONDITIONAL",
+   "parents": ["F02"],
+   "expression": "F_liquid/F_air=n",
+   "domain": "mirror with no net mechanical force from the liquid, weak absorption",
+   "check": "R292"
+  }
+ ]
+}

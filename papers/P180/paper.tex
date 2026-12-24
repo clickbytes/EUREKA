@@ -1,0 +1,175 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P180 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle#1|}
+\newcommand{\Tr}{\operatorname{Tr}}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Why can an unknown quantum state not be copied?}
+\textit{Two lists of premises for one ban: a conditional reconstruction}
+
+\heading{Abstract}
+No device copies every quantum state. We derive this twice. The first derivation uses linear action of the device on state vectors and the tensor product; in place of linearity one may use that no device makes two states easier to tell apart, which restates the result in a stronger form. The second uses entanglement, no signalling, a conditional-state rule and the outcome rule; it shows that a device is linear on density operators. Neither premise list contains the other. We state which sets of states can be copied, bound the best universal copy of a complex qubit by $5/6$, and compare with one photon experiment. All results are conditional. The ingredients are known, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+The ban is due to Wootters and Zurek and to Dieks (1982). Herbert proposed a signalling device that needs a copier. Gisin [2] obtained the best copy from no signalling, and Simon, Bu\v{z}ek and Gisin [3] obtained linear dynamics from it (abstracts read). The 1982 attributions come from the reference list of [1]. The ban itself is a forbidden input here. The expected outcomes were visible, so this is a reconstruction. Upstream theory modules were not consulted. Finite dimensions only.
+
+\heading{Definitions}
+A system $A$ has an unknown unit vector $\psi\in\mathbb C^d$, $d\ge2$. A blank system $B$ is in $e_0$ and the device in $m_0$. A device \emph{copies} $\psi$ if it turns $\psi\otimes e_0\otimes m_0$ into $\psi\otimes\psi\otimes\mu_\psi$ with $\mu_\psi\ne0$; a nonzero factor allows success only sometimes. $\tau(\chi)=\chi\chi^\dagger$, $\rho$ a density operator. All these are dimensionless.
+
+\heading{Premises}
+\textbf{HSP} (imported) pure states are unit vectors of a real or complex Hilbert space, and every orthonormal basis is a test. \textbf{TNS} (imported) separate systems combine as a tensor product. \textbf{LDV} (new) a device acts linearly on state vectors. This is not the premise that the wave equation is linear: a device with a measurement inside need not obey it. \textbf{DST} (new) no device makes two pure states easier to tell apart, $|\langle T\psi|T\phi\rangle|\ge|\langle\psi|\phi\rangle|$. \textbf{NRM} (new) norms are kept. \textbf{ENT} (imported) every entangled state of a finite composite can be prepared. \textbf{ALU} (new) every reversible operation is allowed. \textbf{NOS} (new) nothing done to other systems changes the chances for one system. \textbf{CDV} (new) a joint chance is the first chance times the rule on the conditional state $\chi_a$, also after a device $T$ has acted: $P(a,y)=Q(a)P(y|T\chi_a)$. \textbf{CRT} (new) a system in the tested state passes surely. \textbf{SVO} (new) chances depend on state vector and measurement only; a mixture means not knowing which vector. \textbf{OUT} (new) each measurement has one result, with a nonnegative chance.
+
+Registry models: A01 linear (F01), A02 distinguishability (F01, F02), A03 no signalling (F01, F02), A04 sets and bounds (F03), A05 countermodels and price (F04), A06 experiment (F05). A premise is called needed within a route when a model breaks it, keeps every other premise of that route and copies.
+
+\newpage\banner{F01 / TWO ROUTES}
+\titleline{Linearity, or no signalling}
+\textbf{Route 1a (HSP, TNS, LDV).} Let $a,b$ be linearly independent and let a linear device copy $a$, $b$ and $(a+b)/\|a+b\|$. Then, with nonzero $\mu_a,\mu_b,\mu$,
+\[
+ a\otimes a\otimes\mu_a+b\otimes b\otimes\mu_b=(a+b)\otimes(a+b)\otimes\mu .
+\]
+Take functionals with $a^*(a)=b^*(b)=1$, $a^*(b)=b^*(a)=0$ and apply $a^*\otimes b^*$: the left side is $0$, the right side $\mu$. Hence
+\[
+ \boxed{\text{no linear device copies }a,\ b\text{ and }a+b.}
+\]
+No norm, scalar product, reversal or complex number is used.
+
+\textbf{Route 1b (HSP, TNS, DST).} A deterministic copier of $a,b$ with $c=|\langle a|b\rangle|$ has output overlap $c^2|\langle\mu_a|\mu_b\rangle|\le c^2$. DST asks for at least $c$. So $c\le c^2$ and $c\in\{0,1\}$.
+
+\textbf{Norm keeping alone is not enough.} Define $T(\psi\otimes e_0)=\psi\otimes\psi$ for every unit $\psi$ and the identity elsewhere. It keeps every norm and copies every state. A continuous, reversible version for two states: let $a=\ket0$, $b=(\ket0+\ket1)/\sqrt2$, $v=b\otimes\ket0$, $w=(\ket{01}+\ket{11})/\sqrt2\perp v$, $K=i(\ket w\bra v-\ket v\bra w)$, and
+\[
+ i\dot\Psi=\omega\,\big(2\langle\Psi|K^2|\Psi\rangle-1\big)K\Psi .
+\]
+$\langle K^2\rangle$ is conserved, so this is a norm-keeping group. $\ket{00}$ has $\langle K^2\rangle=1/2$ and rests; $v$ has $\langle K^2\rangle=1$ and at $\omega t=\pi/4$ becomes $b\otimes b$. Here $\omega$ is a rate (s$^{-1}$).
+
+\textbf{Route 2 (HSP, TNS, ENT, ALU, NOS, CDV, CRT, SVO, OUT).} The Born rule follows from SVO, ENT, ALU, NOS, CND (inside CDV), CRT and nonnegative chances [4]; there the operations listed here as ALU are named inside the no-signalling premise. Alice and Bob share $(\ket{00}+\ket{11})/\sqrt2$. Alice measures in $\{0,1\}$ or $\{\pm\}$; Bob copies and compares his two systems. They differ with chance $0$ or $1/2$, so NOS fails. The two copies count as one system, or a gate writes ``differ'' on one of them.
+
+\textbf{General form.} For two ensembles with the same $\rho$, one entangled vector and two bases on Alice's side prepare both (standard). CDV and NOS give equal sums $\sum q_a\tau(T\chi_a)$, so
+\[
+ \boxed{F(\rho)=\sum_aq_a\,\tau(T\chi_a)\quad\text{depends on }\rho\text{ only: the device is affine.}}
+\]
+A copier that succeeds with chance $p_\chi$ obeys the same rule for joint chances: $p_0\tau_{00}+p_1\tau_{11}=p_+\tau_{++}+p_-\tau_{--}$. The $(00,11)$ entry gives $p_++p_-=0$.
+
+\newpage\banner{F02 / INDEPENDENCE}
+\titleline{Neither list contains the other}
+Route 2 makes a deterministic device affine on $\rho$. Such a map extends to a positive, trace-preserving linear map $\mathcal F$ (standard), and $\|\mathcal F\Delta\|_1\le\|\Delta\|_1$ by splitting $\Delta$ into its positive and negative parts. For pure states $\|\tau(a)-\tau(b)\|_1=2\sqrt{1-|\langle a|b\rangle|^2}$. So with pure outputs DST follows. A linear isometry keeps all overlaps, so
+\[
+ \boxed{\text{LDV}+\text{NRM}\Rightarrow\text{DST}\Leftarrow\text{route 2},\qquad\text{and neither reverses.}}
+\]
+LDV alone does not give DST: a linear map copies $\ket0$ and $\ket+$ and lowers their overlap from $1/\sqrt2$ to $1/2$. A linear isometry on Bob's part gives $\sum q_aV\tau_aV^\dagger=V\rho V^\dagger$, so it signals nothing. Hence, given ENT, CDV and the Born rule, a device signals nothing exactly when it is affine on $\rho$.
+
+\heading{Models}
+\begin{center}
+\small
+\begin{tabular}{lccccc}\toprule
+model & LDV & DST & NOS & CDV & copier\\ \midrule
+A: linear evolution, chances $\propto|{\rm amp}|^4$ & yes & yes & no & yes & no\\
+B: $\rho_B\mapsto\rho_B\otimes\rho_B$ & no & no & yes & no & yes\\
+C: nonlinear $T$ on conditional states & no & no & no & yes & yes\\
+D: fold of the Bloch sphere & no & yes & no & yes & no\\
+E: measurement with random result state & no & -- & yes & yes & no\\ \bottomrule
+\end{tabular}
+\end{center}
+\textbf{A} keeps the premises of routes 1a and 1b and breaks route 2: on $(\ket{00}+\ket{01}+\ket{10})/\sqrt3$ Bob's chance of 0 is $2/3$ or $8/9$ as Alice chooses [4].\\
+\textbf{B}: once the device has acted, the other systems keep $\rho_{\rm rest}$, the two outputs are in $\rho_B\otimes\rho_B$, and chances are independent. Neither side can signal. A remote result then defines no state for Bob, so CDV fails. It copies every pure state that is alone.\\
+\textbf{D}: $(x,y,z)\mapsto(x,y,|z|)$. No angle grows, since $n_xm_x+n_ym_y+|n_z||m_z|\ge n\cdot m$. Alice's $\{0,1\}$ leaves Bob with average $\tau(0)$, her $\{\pm\}$ with $1/2$. So DST implies neither LDV nor NOS.\\
+\textbf{E}: a collapse is affine on $\rho$ and is not one linear map on vectors. So route 2 does not contain LDV.
+
+\heading{LDV and DST}
+Neither implies the other. The filter $\psi\mapsto M\psi/\|M\psi\|$, $M={\rm diag}(1,2)$, comes from a linear map and takes $(2,\pm1)/\sqrt5$ (overlap $3/5$) to orthogonal states. It succeeds only sometimes. Model D keeps DST and is not linear. For the ban, DST forbids two non-orthogonal states in a deterministic device; LDV forbids three dependent ones, also with success only sometimes.
+
+\newpage\banner{F03 / WHAT CAN BE COPIED}
+\titleline{Sets, mixtures and imperfect copies}
+\textbf{Deterministic copy.} A set of pure states can be copied if and only if its states are pairwise orthogonal or equal. Necessity uses TNS with DST, or with LDV and NRM. Sufficiency extends $a_i\otimes e_0\mapsto a_i\otimes a_i$ to an isometry and needs that this device is allowed (ALU).
+
+\textbf{Success only sometimes.} A linear map copies the rays $\psi_i$, each up to a factor, if and only if they are linearly independent. If they are, define it on them and rescale to a contraction. If not, let $\psi=\sum_{i\in I}\alpha_i\psi_i$ with independent $\psi_i$ and $|I|\ge2$. Then $\psi\otimes\psi\otimes\mu=\sum\alpha_i\psi_i\otimes\psi_i\otimes\mu_i$. With $c_j=\psi_j^*(\psi)$, applying $\psi_j^*\otimes\psi_k^*$, $j\ne k$, gives $c_jc_k\mu=0$; applying $\psi_j^*\otimes\psi_j^*$ gives $c_j^2\mu=\alpha_j\mu_j\ne0$. Contradiction. This is the theorem of Duan and Guo [5] (abstract read).
+
+\textbf{Mixtures.} Commuting states can be broadcast: $Ve_k=e_k\otimes e_k$ gives both marginals $\rho$. It does not give $\rho\otimes\rho$. That non-commuting states cannot be broadcast is imported [6]. A classical device that is linear in probabilities gives $p\mapsto\sum p_k\delta_k\delta_k$: an unknown distribution is broadcast, not copied. Sharp classical states are distinguishable and can be copied.
+
+\textbf{Best universal copy of a complex qubit.} Assume a complex space, a device affine on $\rho$ and outputs that are two-qubit states. The fidelity $\bar F$, averaged over inputs and both copies, obeys
+\[
+ \boxed{\bar F\le\frac56 .}
+\]
+Average the device over rotations and the swap of the copies; $\bar F$ is unchanged. Symmetry leaves
+\[
+ M\big(\tfrac12(1+n\cdot\sigma)\big)=\tfrac14\big[1+\eta\,n\cdot(\sigma_1+\sigma_2)+t\,\sigma_1\cdot\sigma_2\big],\qquad\bar F=\tfrac{1+\eta}2 .
+\]
+The eigenvalues are $(1\pm2\eta+t)/4$, $(1+t)/4$, $(1-3t)/4$. So $t\le1/3$ and $\eta\le(1+t)/2\le2/3$. The bound is attained by the map of Bu\v{z}ek and Hillery:
+\[
+ \ket0\mapsto\sqrt{\tfrac23}\ket{00}\ket0+\sqrt{\tfrac16}(\ket{01}+\ket{10})\ket1,\quad \ket1\mapsto\sqrt{\tfrac23}\ket{11}\ket1+\sqrt{\tfrac16}(\ket{01}+\ket{10})\ket0 .
+\]
+\textbf{Any $d$, complex space, linear isometry.} Write $\bar F=\Tr(CR)$ with the Choi matrix $C\ge0$, $\Tr C=d$. The Haar average (standard) gives $R=(2+\Phi_{01}+\Phi_{02})/(2d(d+1))$, $\Phi_{0j}$ the unnormalized projector on $\sum\ket{kk}$ between input and copy $j$. $\Phi_{01}+\Phi_{02}=BB^\dagger$ with columns $\sum_i\ket{iik}$, $\sum_i\ket{iki}$; $B^\dagger B=\big(\begin{smallmatrix}d&1\\1&d\end{smallmatrix}\big)\otimes1_d$ has largest eigenvalue $d+1$. Hence $\bar F\le(d+3)/(2d+2)$. Both bounds hold for a probabilistic device whose success chance does not depend on the input. They need complex numbers: on a real qubit a linear isometry copies every state with fidelity $\tfrac12+\tfrac{\sqrt2}4\approx0.854$. The ban itself holds over real numbers too.
+
+\newpage\banner{F04 / COHERENCE AND PRICE}
+\titleline{What is needed, and what it costs}
+\textbf{ENT follows from ALU.} For any unit $\Psi$ there is a unitary with $U(\psi\otimes e_0)=\Psi$. ALU allows it, given that one product state can be prepared. So ENT is redundant in route 2 as listed. If a mixed state were a state of its own, affinity would follow even without ALU, with the outcome rule given: a classical record of the prepared member serves as Alice's system. With only product states, one-part operations and mixtures read as ignorance, a nonlinear $T$ signals nothing; so ENT and ALU are not both removable.
+
+\heading{Countermodels: each copies every state}
+\begin{center}
+\small
+\begin{tabular}{lll}\toprule
+dropped & model & kept\\ \midrule
+TNS (route 1) & direct sum: $(\psi,0)\mapsto(\psi,\psi)/\sqrt2$ & HSP, LDV, NRM, DST\\
+LDV (1a) & norm-keeping $T$ of F01 & HSP, TNS\\
+DST (1b) & the same $T$ & HSP, TNS\\
+NOS (2) & $T$ on conditional states & all others of route 2\\
+CDV (2) & model B & all others; CND without device\\
+CRT (2) & every result of $m$ has chance $1/m$ & all others of route 2\\ \bottomrule
+\end{tabular}
+\end{center}
+In the direct sum a ``copy'' is one system in two places, as a beam splitter does to a classical wave. The ban is stated with the tensor product, so TNS belongs to the statement. In the CRT model no test can see the copied vectors.
+\[
+ \boxed{\text{needed in a route: }\{\text{TNS},\text{LDV}\},\ \{\text{TNS},\text{DST}\},\ \{\text{NOS},\text{CDV},\text{CRT}\}.}
+\]
+Unresolved: HSP; ALU, SVO, OUT and TNS in route 2. SVO was counted as redundant inside the joint rule in an earlier study of this project; it was not tested here. NRM, reversal, continuity and complex numbers are redundant for route 1a. No premise that belongs to only one list is needed for the ban.
+
+\heading{Price}
+Route 1 takes three premises (HSP, TNS, and LDV or DST). Route 2 takes eight (HSP, TNS, ALU, NOS, CDV, CRT, SVO, OUT) and gives linearity only on density operators. If the premises of the outcome rule [4] are already paid, route 2 adds only the extension of the joint rule to devices.
+
+\heading{Earlier results of this project}
+The study of the Schr\"odinger equation [7] uses a nonlinear evolution that keeps norms; whether that one gives a copier is not shown here. Under route 2 and reversibility, a finite system would evolve unitarily (Kadison; standard). The particle of [7] has infinitely many states, so its premise of a linear wave equation is not removed. The no-signalling premise of the study of the outcome rule [4] speaks of every joint unitary on the other parts. If these are operations that can be done, ENT follows there too, and its product-state countermodel does not allow them. This is open; that study is not changed here. No signalling alone allows the Bell score 4 [8]; general theories with that property, which already treat mixtures linearly, also forbid copying [9]. So the ban does not select quantum theory.
+
+\newpage\banner{F05 / ANSWER AND EXPERIMENT}
+\titleline{One measurement, and what it can test}
+\textbf{Short answer.} A copier would let one tell apart states that no single test can tell apart. Both lists describe states as vectors and combine separate systems by multiplying them. In the first list a device treats a sum of states by adding what it does to each one; or, in place of this, no device makes two states easier to tell apart, which almost repeats the answer. In the second list every reversible operation is allowed, so systems can be entangled; nothing done to one changes the chances at the other; after a result on one, the other is in the matching state, even when a device then works on it; a system tested for its own state passes for certain; each test has one result with a chance fixed by state and test. A mixture means that one does not know the state.
+
+\heading{Classical information}
+A classical bit is a choice between states that can be told apart, and can be copied. An unknown classical probability can only be broadcast (with linearity in probabilities). A quantum state from no known orthogonal set is a complete description and still cannot be copied.
+
+\heading{Experimental constraint (cited, not fitted)}
+Lamas-Linares et al.\ [1] (text read) copy the polarization of one photon by stimulated emission, keeping events with a trigger photon. The fidelities, inferred from count ratios $R$ as $F=(2R+1)/(2R+2)$, are
+\begin{center}
+\begin{tabular}{lcc}\toprule
+input & fidelity & $5/6-F$\\ \midrule
+linear vertical & $0.81\pm0.01$ & $0.023$\\
+linear, 45 degrees & $0.80\pm0.01$ & $0.033$\\
+left circular & $0.81\pm0.01$ & $0.023$\\ \bottomrule
+\end{tabular}
+\end{center}
+The bound is on the average over all inputs, or over the six states $\pm x,\pm y,\pm z$. A few high values prove nothing. One input can be copied with fidelity 1. With $u_0$ on the Bloch axis $(1,1,1)/\sqrt3$, the isometry $\ket{u_0}\mapsto\ket{u_0u_0}$, $\ket{u_1}\mapsto(\ket{u_0u_1}+\ket{u_1u_0})/\sqrt2$ gives on all three measured inputs, without selection,
+\[
+ \boxed{F=\frac7{12}+\frac{\sqrt3}{12}+\frac{\sqrt2}6\approx0.963>\frac56 .}
+\]
+So the comparison with $5/6$ rests on a further assumption: the source's argument that the process treats every polarization alike (rotation symmetry, reported there as verified). With it, a value above $5/6$, with acceptance independent of the input, would break affinity or the outcome rule. A value below $5/6$ is what an imperfect apparatus gives. The source names imperfect photon overlap as the limit and estimates that extra input photons raise the value by about $0.003$. The test does not show that exact copies are impossible and does not separate the two routes.
+
+\newpage\banner{CHECKS AND OPEN QUESTIONS}
+\titleline{What was verified}
+\heading{Alternative routes}
+The two routes use different premises. They are not independent experimental confirmations. The bound $5/6$ from no signalling is Gisin's [2]; the covariant proof above uses only affinity and positive outputs.
+
+\heading{Verification}
+Exact symbolic and rational checks: \texttt{python experiments/R291/check.py}. They cover the witnesses and identities, including the reviewer's own, not the standard theorems used (preparation of ensembles, extension of affine maps, Haar average, Kadison). No simulation and no new measurement was made. A separate worker reviewed the run internally; this is not peer review.
+
+\heading{Corrections and failed attempts}
+The first version said that both routes imply DST; linearity without norm keeping does not. It said that a value above $5/6$ on the measured inputs would break linearity; it would not. It said that no premise of either route is needed; TNS is shared. It used the premise of a linear wave equation for devices; the key LDV replaces it. Route 2 lacked HSP, ALU and nonnegative chances. With ALU listed, ENT became redundant. A second review round added the complex space to the bounds and corrected the account of the earlier outcome-rule premises. A first flow driven by $\langle K\rangle$ did nothing on real vectors. A continuous flow copying all states with no device state is impossible, because $\{\psi\otimes\psi\}$ has degree two; with a device state no obstruction of this kind remains, and no such flow is claimed here.
+
+\heading{Open questions}
+Whether ALU, SVO or OUT can be removed from route 2. A ban without single results. Route 2 in infinite dimension. The best universal copy under DST alone. Next decisive step: decide ALU in route 2, which also settles whether ENT is needed in the outcome rule.
+
+\heading{References}
+\small
+{\sloppy [1] Lamas-Linares, Simon, Howell, Bouwmeester, \textit{Science} 296, 712; arXiv:quant-ph/0205149. [2] Gisin, arXiv:quant-ph/9801005. [3] Simon, Bu\v{z}ek, Gisin, arXiv:quant-ph/0102125. [4] P124/F04 and run R235. [5] Duan, Guo, arXiv:quant-ph/9804064. [6] Barnum, Caves, Fuchs, Jozsa, Schumacher, arXiv:quant-ph/9511010. [7] P123/F01, F05 and run R234. [8] P129/F03. [9] Barnum, Barrett, Leifer, Wilce, arXiv:quant-ph/0611295.\par}
+\finalpage
+\end{document}

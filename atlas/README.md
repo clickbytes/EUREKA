@@ -2094,6 +2094,60 @@ graph TD
     P178_F03 --> P178_F05
     P178_F04 --> P178_F05
     P171_F04 --> P178_F05
+    P179_A01 --> P179_F01
+    P179_A02 --> P179_F02
+    P179_F01 --> P179_F02
+    P179_A03 --> P179_F03
+    P179_A04 --> P179_F04
+    P179_F02 --> P179_F04
+    P179_F01 --> P179_F05
+    P179_F02 --> P179_F05
+    P179_F03 --> P179_F05
+    P179_F04 --> P179_F05
+    P180_A01 --> P180_F01
+    P180_A02 --> P180_F01
+    P180_A03 --> P180_F01
+    P124_F04 --> P180_F01
+    P180_F01 --> P180_F02
+    P124_F04 --> P180_F02
+    P180_A04 --> P180_F03
+    P180_F01 --> P180_F03
+    P180_A05 --> P180_F04
+    P180_F01 --> P180_F04
+    P180_F02 --> P180_F04
+    P123_F01 --> P180_F04
+    P124_F04 --> P180_F04
+    P129_F03 --> P180_F04
+    P180_A06 --> P180_F05
+    P180_F03 --> P180_F05
+    P181_A01 --> P181_F01
+    P181_A02 --> P181_F01
+    P121_F02 --> P181_F01
+    P181_A03 --> P181_F02
+    P181_A04 --> P181_F02
+    P181_F01 --> P181_F02
+    P181_A05 --> P181_F03
+    P181_F02 --> P181_F03
+    P157_F01 --> P181_F03
+    P167_F02 --> P181_F03
+    P181_F01 --> P181_F04
+    P181_F02 --> P181_F04
+    P181_F03 --> P181_F04
+    P167_F04 --> P181_F04
+    P181_F02 --> P181_F05
+    P182_A01 --> P182_F01
+    P182_A02 --> P182_F01
+    P182_F01 --> P182_F02
+    P182_A04 --> P182_F02
+    P182_A03 --> P182_F03
+    P182_F01 --> P182_F03
+    P176_F01 --> P182_F03
+    P182_F01 --> P182_F04
+    P182_F03 --> P182_F04
+    P176_F02 --> P182_F04
+    P132_F02 --> P182_F04
+    P118_F02 --> P182_F04
+    P182_F01 --> P182_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4623,3 +4677,66 @@ graph TD
 | F03 | Logic of minimal lists | PROVEN | R with N consistent gives Q iff N implies (R implies Q); all-needed lists have no shorter sublist; their union can | one fixed language; the application to the cases is conditional | R289 |
 | F04 | Choices | CONDITIONAL | five choices together give 124 laws and symmetries and 284 entries | none made; each gives up a claim, changes a class or a wording | R289 |
 | F05 | Smallest number | UNRESOLVED | the smallest number of independent laws is not determined by these counts | ranking of candidates by judgement | R289 |
+
+## [P179](../papers/P179/paper.pdf) · revision 1
+
+- **A01** Classical: a decayed system does not return, coarse transition probabilities are fixed, some but not all has decayed by some time. Quantum: continuous unitary evolution independent of date, one prepared state whose survival amplitude factorises and decays.
+- **A02** An isolated quantum system with continuous unitary evolution independent of date; a cell given by an orthogonal projector; a lowest energy or a finite mean energy where stated.
+- **A03** A single level coupled to a band by moving one quantum, the band empty at the start, band correlation and its first time moment integrable; a non-zero band density at the level frequency for a positive rate.
+- **A04** Orthogonal cells with prepared states whose cell probabilities form a forward semigroup in continuous time, in an isolated quantum system; ideal instantaneous repeated reading where stated.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Exact exponential law | CONDITIONAL | S=exp(-Gamma t); a=exp(-i w0 t-Gamma&#124;t&#124;/2) with a Lorentzian energy distribution on all energies | the amplitude route assumes the law in other words | R290 |
+| F02 | Late-time and early-time exclusions | CONDITIONAL | lowest energy: no bound p<=C exp(-gamma t); finite mean energy: 1-p=o(t) | any projector cell; the start result takes the state inside the cell | R290 |
+| F03 | Rate with error bound | CONDITIONAL | &#124;a-exp(-g^2 Z t)&#124;<=g^2 m1(1+g^2 m0 t); Gamma=2 pi g^2 J(w0) | positive rate needs J(w0)>0; with x=Gamma t informative only while g^2 m1(1+x m0/(2 Re Z)) is far below exp(-x/2); a linear band edge is not covered | R290 |
+| F04 | Exact transition kernels | CONDITIONAL | finite mean energy: Q=0; lowest energy: no exponentially emptying cell | two-way kernels with infinite mean energy unresolved | R290 |
+| F05 | Comparison | CONDITIONAL | Lorentzian, Lorentzian band, cut Lorentzian and floor band realise the four combinations of floor and finite mean | cited experiments are not fitted; size estimates are model estimates with inputs from memory | R290 |
+
+## [P180](../papers/P180/paper.pdf) · revision 1
+
+- **A01** Pure states are vectors (HSP), separate systems combine as a tensor product (TNS), a device is linear on state vectors (LDV).
+- **A02** HSP, TNS and no device makes two pure states easier to tell apart (DST); deterministic devices with pure outputs.
+- **A03** HSP, TNS, ENT, ALU, NOS, CDV, CRT, SVO, OUT in finite dimension; a mixture means not knowing which state vector.
+- **A04** Devices affine on density operators with states as outputs; the stated linear maps are allowed; fidelity averaged over all inputs.
+- **A05** The premise lists of A01 to A03, each dropped in turn in a stated model.
+- **A06** The cited fidelities; a universal process (rotation symmetry) and acceptance independent of the input.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Two routes | CONDITIONAL | linear: no copier of a, b, a+b; DST: c<=c^2; NOS with CDV: F(sum q tau)=sum q F(tau) | norm keeping alone allows a copier; NOS route in finite dimension | R291 |
+| F02 | Independence | CONDITIONAL | LDV+NRM => DST <= route 2; neither premise list contains the other | route 2 implication for deterministic devices with pure outputs | R291 |
+| F03 | Copyable sets and best copy | CONDITIONAL | orthogonal sets surely; linearly independent sets sometimes; complex qubit 1->2 average fidelity <=5/6 | complex space for both bounds; (d+3)/(2d+2) for a linear isometry; non-commuting broadcasting ban imported | R291 |
+| F04 | Countermodels and price | CONDITIONAL | needed within routes: TNS, LDV; TNS, DST; NOS, CDV, CRT. HSP, TNS, ALU and one preparable product state => ENT | HSP, ALU, SVO, OUT unresolved; TNS unresolved in route 2 | R291 |
+| F05 | Experiment and its limit | CONDITIONAL | measured 0.81, 0.80, 0.81 (0.01) against 5/6; a linear isometry reaches 0.963 on those three inputs | the comparison needs rotation symmetry of the source | R291 |
+
+## [P181](../papers/P181/paper.pdf) · revision 1
+
+- **A01** Light and a material at rest follow one local action; shifting everything changes nothing and every participant is listed; shifting the wave with the undisturbed material left in place changes nothing.
+- **A02** The wave equations are linear.
+- **A03** The action of an embedded body does not depend on where the material is, and the medium is uniform up to the body.
+- **A04** Boost symmetry with a finite invariant speed; a free slab; the medium takes no energy out of the light; the pulse comes in from vacuum without reflection.
+- **A05** Energy is one constant times the generator for the whole system; a mode amplitude follows the oscillator equation and has no other variable; total energy and momentum change with the observer like the shifts; in every state of a mode the mean pseudomomentum is k/omega times the mean energy.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Two conserved quantities | CONDITIONAL | P=K+int pi_xi dx; K/E=k/omega; S/W=d omega/dk | linear lossless waves, scalar model, medium at rest | R292 |
+| F02 | Body inside and centre of energy | CONDITIONAL | Delta p_body=-Delta K; d/dt int x h dx=c^2 P; p_light=E/(c n_g) | closed localised system; slab formulas for a pulse from vacuum without reflection | R292 |
+| F03 | One light step | CONDITIONAL | P=lambda omega/c; p_light=lambda omega/(c n_g); K=lambda k | total for a step from vacuum without reflection; K rests on a rule equivalent to it | R292 |
+| F04 | Premise list | CONDITIONAL | added UNI, NPM, NAB, KMR; removed none | register read at commit a276b31 | R292 |
+| F05 | Mirror in a liquid | CONDITIONAL | F_liquid/F_air=n | mirror with no net mechanical force from the liquid, weak absorption | R292 |
+
+## [P182](../papers/P182/paper.pdf) · revision 1
+
+- **A01** Start: Boltzmann weight at one temperature, the energy of light equals a constant times its frequency, the same action values and state counts at every frequency, and the same temperature over redshift factor at all last-contact places of a ray.
+- **A02** Way: light rays exist and are the rays of one wave phase on the cone of one smooth metric; no quantum is made, lost or passed to another ray or frequency; the energy of light stays a fixed constant times its frequency.
+- **A03** Countermodels that change one premise of A01 or A02 and keep the others.
+- **A04** Free Maxwell theory in a uniform flat universe.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Preservation | CONDITIONAL | dn/dlambda=0 along rays; n_o(w)=n_th(w/T_o) with T_o=T_s/(1+z) | one direction; short waves; Liouville's theorem imported | R293 |
+| F02 | What is not needed | CONDITIONAL | no field equation, balance, symmetry or Planck law; Maxwell modes in conformal time obey A''+c^2 k^2 A=0 | the conformal statement holds for four space-time dimensions and uniform flat space; rays stay unresolved in general | R293 |
+| F03 | Distortions | CONDITIONAL | n=(1-p)n0(x)+(p/8)n0(x/2) with x=lambda0 w/(kB T); tired light reads s^3 n0(s lambda0 nu/(kB T_s)) by quantum energy or n0(lambda0 w/(kB T_s))/s by wave frequency | countermodels; no mechanism is claimed for the quantum-moving rule | R293 |
+| F04 | Coherence and price | CONDITIONAL | 324 to 328 base premises: EIK, FRE, SPA, TSL new to the ledger at a276b31 | bookkeeping of premises; not a physical law | R293 |
+| F05 | Temperature at redshift | CONDITIONAL | T(z)=T0(1+z); 5.13+-0.06 K measured at z=0.89 against 5.156 K | uniform isotropic universe; comoving cloud and observer; molecules excited by radiation alone; abstracts read | R293 |
