@@ -1400,3 +1400,16 @@ for n in 265 266 267; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: R268–R271, then the third synthesis R272.
+
+## 2026-12-24 · Session 36 · R268–R271
+
+[Summary](FINDINGS/session-36.md). Plan 04960a0. Evidence E-223–226, papers P157–P160.
+
+Unresolved: whether interaction forces the gauge identity in a causal theory (FR48), the origin of energy as generator with one constant (FR47), the classical theorem for a connected phase space (FR49), which premise fixes the local back-force on a charge (FR50).
+
+~~~sh
+for n in 268 269 270 271; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: R273, then the third synthesis R272.

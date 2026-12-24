@@ -2,6 +2,8 @@
 
 [**Fundamental reconstruction**](reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](reconstruction/CANDIDATES.md)
 
+[Session 36 · Can shared premises be derived?](FINDINGS/session-36.md) · [P157](papers/P157/paper.pdf)–[P160](papers/P160/paper.pdf)
+
 [Session 35 · Gravitational waves, closed orbits and superfluid flow](FINDINGS/session-35.md) · [P154](papers/P154/paper.pdf)–[P156](papers/P156/paper.pdf)
 
 [Session 34 · Second synthesis, turbulence, mass action and uncertainty](FINDINGS/session-34.md) · [Synthesis of 36 cases](reconstruction/SYNTHESIS-2.md) · [P146](papers/P146/paper.pdf), [P151](papers/P151/paper.pdf)–[P153](papers/P153/paper.pdf)

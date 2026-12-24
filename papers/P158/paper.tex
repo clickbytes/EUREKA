@@ -1,0 +1,195 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P158 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces gauge symmetry?}
+\textit{Vector and tensor fields, their sources and their self-interaction: a conditional reconstruction}
+
+\heading{Abstract}
+We ask whether gauge symmetry follows from relativity, a local action, bounded energy and no negative probabilities. For one free vector field with a massless particle it does, when all states are admitted and no other field is present. For a free massless symmetric tensor on its own, with two derivatives and all states admitted, only the transverse part follows: a healthy trace scalar is allowed. Removing the scalar needs the premise that only helicity $\pm2$ travels, and then at least four kinds of action remain. Under self-interaction we have no result: the massless analytic potential models that lack the symmetry are faster than light. All statements are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Words}
+A \textit{gauge symmetry}: the action does not change when the field is shifted by derivatives of free functions. The \textit{identity} that follows: one combination of the field equations vanishes for every field, so the equations fix the field only up to that shift.
+
+\heading{Question, prior knowledge and scope}
+Earlier cases of this program assume that each field keeps its identity (FR24) or that gravity has its full gauge symmetry (FR17). Forbidden inputs here are gauge symmetry and general covariance. Fierz and Pauli's massive equations and the later principle of gauge invariance are recalled from memory, not from opened sources. The massless tensor analysis agrees with Alvarez, Blas, Garriga and Verdaguer [1] (abstract, introduction and section 2 read). A record abstract of van Nieuwenhuizen [2] states uniqueness of the Einstein and Fierz--Pauli actions for spin two; the paper was not opened. The search for prior work was short and targeted. STO was not searched. The domain is flat space, $3+1$ dimensions, signature $(-,+,+,+)$, $c=1$.
+
+\heading{Premises}
+\textbf{REL} Lorentz invariance with one finite invariant speed. \textbf{HOM} constant coefficients. \textbf{LOC} local action. \textbf{ACT} the field equations come from an action. \textbf{VPT} the field is one four-vector $A_\mu$, or one symmetric tensor $h_{\mu\nu}$, used as potential. \textbf{OFL} the field is the only field. \textbf{FST} two derivatives. \textbf{BND} the classical energy of solutions that fall off is bounded below. \textbf{PSN} quantum states have non-negative norm and positive energy. \textbf{ALLS} all states, or all solutions, are admitted: no side condition selects some of them. \textbf{LGT} light is massless and on the shared cone. \textbf{MSL} the tensor has a massless particle of helicity $\pm2$. \textbf{HL2} only helicity $\pm2$ propagates. \textbf{IDN} the identity survives interaction. \textbf{LIN} the field equation is linear. \textbf{SADD} adding a source leaves the field's own terms unchanged.
+
+A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Otherwise it is unresolved. Verdicts hold within the listed set.
+
+Registry models: A01 free vector, two derivatives (F01); A02 free vector, any finite order (F02); A03 massless tensor (F03); A04 massive tensor (F04); A05 sources and self-interaction (F05).
+
+\newpage\banner{F01 / THE FREE VECTOR}
+\titleline{Bounded energy and a massless mode}
+For one vector there is no Lorentz scalar with one derivative, and $\epsilon\,\partial A\,\partial A$ is a total derivative. Up to total derivatives the general quadratic action with two derivatives is
+\[
+ \mathcal L=-\tfrac\alpha4F^2-\tfrac\beta2(\partial\cdot A)^2-\tfrac\gamma2A^2,\qquad F=dA .
+\]
+\heading{Theorem 1 (REL, HOM, LOC, ACT, VPT, OFL, FST, BND, ALLS)}
+\textit{If $\beta\ne0$ and $\alpha\ne0$, the energy is unbounded.} With $\pi=-\alpha E$ and $\pi_\phi=-\beta(\partial_t\phi+\nabla\cdot{\bf a})$, $A^\mu=(\phi,{\bf a})$,
+\[
+ H=\int\Big[\frac{\pi^2}{2\alpha}-\frac{\pi_\phi^2}{2\beta}-\pi\cdot\nabla\phi-\pi_\phi\nabla\cdot{\bf a}+\frac\alpha2{\bf B}^2-\frac\gamma2\phi^2+\frac\gamma2{\bf a}^2\Big].
+\]
+For $\beta>0$ take $\pi_\phi$ large. For $\beta<0$ take $\phi$ large if $\gamma>0$, a gradient ${\bf a}$ large if $\gamma<0$; for $\gamma=0$, $H$ is linear in $\phi$. $\square$
+
+\begin{center}
+\begin{tabular}{lll}\toprule
+case & energy & content\\ \midrule
+$\beta=0$, $\alpha>0$, $\gamma=0$ & $\ge0$ & Maxwell, 2 modes\\
+$\beta=0$, $\alpha>0$, $\gamma>0$ & $\ge0$ & Proca, 3 modes\\
+$\beta=0$, other signs & unbounded &\\
+$\alpha=0$, $\beta<0$, $\gamma<0$ & $\ge0$ & one scalar, $m^2=\gamma/\beta$\\
+$\alpha=0$, $\beta\gamma\ne0$ otherwise & unbounded &\\
+$\alpha=0$, $\beta\gamma=0$ & & no propagating mode\\ \bottomrule
+\end{tabular}
+\end{center}
+So a massless mode with bounded energy exists only for
+\[
+ \boxed{\mathcal L=-\tfrac\alpha4F_{\mu\nu}F^{\mu\nu},\qquad\alpha>0,}
+\]
+which is invariant under $\delta A=\partial\lambda$. With a mass the symmetry is absent.
+
+\heading{Countermodels}
+\textit{LGT:} Proca. \textit{BND:} $-\frac12\partial A\,\partial A$; its $A_0$ has negative energy. It keeps every other premise of the classical route.\\
+\textit{ALLS:} the same action with the side condition $\partial\cdot A=0$, quantum form $\partial\cdot A^{(+)}|\psi\rangle=0$ (Gupta--Bleuler, standard, source not opened). The selected states have no negative norm and no negative energy and reproduce Maxwell theory. The action is not gauge invariant. ``No negative probabilities'' alone is therefore not enough.\\
+\textit{REL:}
+\[
+ \mathcal L=\tfrac12\dot{\bf A}^2-\tfrac{c_T^2}2(\nabla\times{\bf A})^2-\tfrac{c_L^2}2(\nabla\cdot{\bf A})^2+\tfrac12\dot A_0^2-\tfrac{c_0^2}2(\nabla A_0)^2,
+\]
+with $c_L\ne0$, $c_L\ne c_T$, $c_0\ne0$. It has positive energy, massless transverse waves, one longitudinal wave and no gauge symmetry. $A_0$ needs its own term: without it $A_0$ would be arbitrary.
+
+\heading{A converse, and its limit}
+With one potential, an $F^2$ term and no other field, the symmetry forbids a mass. With a second field it does not: $A\to A-\partial\theta$ in the Proca mass term is invariant under $A\to A+\partial\lambda$, $\theta\to\theta+\lambda$ (Stueckelberg).
+
+\newpage\banner{F02 / ANY NUMBER OF DERIVATIVES}
+\titleline{The quantum route}
+In momentum space, with $z=k^2$, $\omega_{\mu\nu}=k_\mu k_\nu/z$, $\theta=\eta-\omega$,
+\[
+ \mathcal L=-\tfrac12A^*\big[P_1(z)\theta+P_0(z)\omega\big]A ,
+\]
+with real polynomials $P_0,P_1$. Locality gives $P_1(0)=P_0(0)$. A massless helicity $\pm1$ particle means $P_1=zR(z)$, $R(0)\ne0$.
+
+\heading{Theorem 2 (REL, HOM, LOC, ACT, VPT, OFL, LGT, PSN, ALLS)}
+\[
+ \boxed{P_0\equiv0,\qquad\text{that is, the action is invariant under }\delta A=\partial\lambda .}
+\]
+\textit{Proof.} $P_0(0)=0$. Suppose $P_0=zQ\not\equiv0$. The action is invertible, every source is admitted, and
+\[
+ \Delta_{\mu\nu}=\frac{\eta_{\mu\nu}}{zR}+\frac{k_\mu k_\nu}{z^2}\Big(\frac1Q-\frac1R\Big).
+\]
+If $Q(0)\ne R(0)$ there is a pole of order two or more, which a positive spectral representation does not have (K\"all\'en--Lehmann, standard, source not opened). If $Q(0)=R(0)$, as for $-\frac12\partial A\,\partial A$, the residue on the light cone is $\eta/R(0)+g\,kk$ with a constant $g$, and $\det(\eta+g'kk)=-1$ for every $g'$ since $k^2=0$: the residue is indefinite. Either way some state created by $A_\mu$ has negative norm, and ALLS admits it. $\square$
+
+Two derivatives are not used. The theorem does not say that $P_1$ is linear: complex and multiple massive roots are not analysed.
+
+\heading{With a mass}
+A polynomial of degree two or more with simple real roots has residues of $1/P$ that add to zero, so one is negative. Each sector then carries at most one particle. A healthy spin 1 needs $P_1(0)>0$; a healthy spin 0 from a linear $P_0$ needs $P_0(0)<0$. Since they are equal, $P_0$ is a positive constant: the Proca form.
+
+\heading{Countermodel for PSN}
+$-\frac12\partial A\,\partial A$ quantized with an indefinite metric and no side condition has a positive energy spectrum, admits all states, and has norms of both signs.
+
+\heading{Why a potential needs a redundancy}
+For $k=(1,0,0,1)$ and helicity vector $\epsilon=(0,1,i,0)$ a null rotation keeps $k$ and sends $\epsilon\to\epsilon+s\,k$. A field $A_\mu$ that creates only helicity $\pm1$ is therefore a four-vector only up to a gradient. Weinberg [3] (abstract) states that the massless vector potential cannot be constructed as a covariant field. This concerns states; the statement about the action rests on Theorem 2. The field strength $F_{\mu\nu}$ needs no redundancy. A local coupling $F_{\mu\nu}M^{\mu\nu}$ equals the current $\partial_\mu M^{\mu\nu}$, whose total charge vanishes for localized $M$. So coupling to a net charge uses the potential. Maxwell theory written in $F$ alone has no local two-derivative action, so ACT is not kept and VPT is unresolved.
+
+\newpage\banner{F03 / THE MASSLESS TENSOR}
+\titleline{Three of four gauge functions}
+\[
+ \mathcal L=a\,(\partial h)^2+b\,(\partial_\mu h^{\mu\nu})^2+c\,\partial_\mu h^{\mu\nu}\partial_\nu h+d\,(\partial h_{\rm tr})^2-\tfrac{\mu_1}2h_{\mu\nu}h^{\mu\nu}-\tfrac{\mu_2}2h^2 ,
+\]
+where $h=h^\lambda{}_\lambda$ and $(\partial h_{\rm tr})^2=\partial_\lambda h\,\partial^\lambda h$. Helicity $\pm2$ with bounded energy needs $a<0$; massless, $\mu_1=0$.
+\heading{Theorem 3 (REL, HOM, LOC, ACT, VPT, FST, BND, ALLS, MSL, OFL)}
+\textit{Transverse identity.} For helicity 1 at wave number $k$, $h_{0x}=v$, $h_{zx}=-iw$,
+\[
+ H=(2a+b)\dot v^2-2a\,\dot w^2+2ak^2v^2-(2a+b)k^2w^2 .
+\]
+Large $v$ (if $2a+b>0$) or large $\dot v$ (if $2a+b<0$) sends $H\to-\infty$. So $b=-2a$, and the action is invariant under $\delta h=\partial\xi+\xi\partial$ with $\partial\cdot\xi=0$. $\square$
+
+\textit{The trace.} Put $\nu=\mu_2$ and
+\[
+ \boxed{\kappa=d+\frac a2-\frac c2+\frac{3c^2}{8a}.}
+\]
+For $c\ne a$, $h\to h+l\,\eta h$ sets $c=2a$: the action is Fierz--Pauli plus $\kappa(\partial h_{\rm tr})^2-\frac\nu2h^2$. For $c=a$ it is the Weyl-invariant transverse action (WTDiff, $d=-3a/8$) plus the same. Every solution with fall-off is a solution of the enhanced theory up to gauge, with a trace $\sigma$ obeying $2\kappa\Box\sigma+\nu\sigma=0$. The energy is a symplectic form in which pure gauge fields of the enhanced theory drop out, so $E=E(h^{TT})+E_\sigma$, with $E_\sigma$ the energy of $\kappa(\partial\sigma)^2-\frac\nu2\sigma^2$.
+\begin{center}
+\begin{tabular}{llll}\toprule
+$\kappa,\ \nu$ & energy & content & identity\\ \midrule
+$\kappa>0$ & unbounded & scalar ghost & transverse\\
+$\kappa<0$, $\nu\ge0$ & bounded & $\pm2$ and a scalar, $m^2=\nu/2|\kappa|$ & transverse\\
+$\kappa<0$, $\nu<0$ & unbounded & tachyon & transverse\\
+$\kappa=0$, $\nu=0$ & bounded & $\pm2$ & full or WTDiff\\
+$\kappa=0$, $\nu\ne0$ & bounded & $\pm2$ ($h=0$ on shell) & transverse\\ \bottomrule
+\end{tabular}
+\end{center}
+The theory with $\kappa<0$ satisfies every premise, PSN included, and lacks the full symmetry. So HL2 is needed for it. HL2 is not sufficient: Einstein's linear action, WTDiff, and each of these two classes with an $h^2$ term all carry helicity $\pm2$ only.
+
+\heading{Countermodels for the transverse identity}
+\textit{MSL:} massive Fierz--Pauli. \textit{BND:} $b=0$. \textit{ALLS:} the harmonic-gauge action $a[(\partial h)^2-\frac12(\partial h_{\rm tr})^2]$ with its side condition (Gupta, standard, source not opened). \textit{REL:} $\frac12\dot h_{ij}^2-\frac{c^2}2(\partial_kh_{ij})^2-\frac{c'^2}2(\partial_ih_{ij})^2$ with $c'\ne0$, plus for each $X=h_{00},h_{0i}$ a term $\frac12\dot X^2-\frac{c_0^2}2(\nabla X)^2$.
+
+Not covered: tensor actions with higher derivatives ($R+\alpha R^2$ keeps the linear symmetry and adds a scalar), and the homogeneous mode of the transverse theory.
+
+\newpage\banner{F04 / MASS}
+\titleline{Fierz--Pauli and the massless limit}
+\heading{Theorem 4 (as Theorem 3, with a massive helicity $\pm2$ in place of MSL)}
+Take $\mu_1>0$ and homogeneous fields. Spin 1, $v_i=h_{0i}$: $H=(2a+b)\dot v^2-\mu_1v^2$, so $b=-2a$ and $v=0$. Spin 0, $n=h_{00}$, $t=h_{ii}$: the velocity matrix $K$ has $\det K=-\frac{2a}3\kappa$. If $\kappa<0$ it is indefinite. If $\kappa>0$, $K_{nn}=a-c-d=-\kappa+3(2a-c)^2/8a\le-\kappa<0$ with $\det K>0$: negative definite. So $\kappa=0$. Then one combination is dynamical with negative kinetic energy. For $c\ne a$ it disappears exactly when $\mu_2=-\mu_1$. For $c=a$ the other variable either is solved for, or drops out; the ghost stays. Hence
+\[
+ \boxed{\text{Fierz--Pauli, up to }h\to h+l\,\eta h .}
+\]
+
+\heading{What a mass leaves open}
+Any $m^2>0$ is allowed, with no identity and with non-conserved sources: for Proca, $m^2\partial\cdot A=\partial\cdot J$.
+
+\heading{Which limit loses modes}
+For a massive vector with momentum $K$ and a conserved current, the longitudinal coupling is exactly $\epsilon_L\cdot J=mJ^0/K\to0$. For the tensor the five polarizations add to $\frac12(PP+PP)-\frac13PP$, $P=\eta+kk/m^2$, so between conserved sources
+\[
+ \text{massless: }T\cdot T'-\tfrac12TT',\qquad\text{massive: }T\cdot T'-\tfrac13TT' .
+\]
+With $G$ fitted to static bodies, light is deflected by $3/4$ of the massless value, for every small $m$ in linear theory. Nonlinear screening is not examined. The limit keeps a scalar; setting $m=0$ in the action removes it.
+
+\heading{High energy}
+$\epsilon_L$ grows like energy over $m$. Cornwall, Levin and Tiktopoulos [4] (abstract) show that renormalizable tree-unitary theories of massive vectors are spontaneously broken gauge theories, possibly with invariant Abelian mass terms. That uses further premises and is not reproved here.
+
+\newpage\banner{F05 / SOURCES AND SELF-INTERACTION}
+\titleline{Where the result stops}
+\heading{A prescribed source of a linear field}
+Theorem 1 with LIN, SADD and a coupling $J\cdot A$ gives $\alpha\,\partial_\nu F^{\nu\mu}=-J^\mu$. The left side has zero divergence identically:
+\[
+ \boxed{\partial_\mu J^\mu=0,\ \text{or there is no solution.}}
+\]
+The statement uses LGT, BND, FST, LIN, SADD and the coupling $J\cdot A$. LGT is needed (Proca), and BND ($-\frac12\partial A\,\partial A+J\cdot A$ has solutions for any $J$). LIN and SADD are unresolved. For a massless tensor with the transverse identity only, $\partial_\mu J^{\mu\nu}=\partial^\nu f$.
+
+\heading{Self-interaction}
+\[
+ \mathcal L=-\tfrac14F^2-\lambda(A^2)^3,\qquad\lambda>0 .
+\]
+With $X={\bf a}^2-\phi^2$: $\nabla\cdot\pi=6\lambda\phi X^2$ and $H=\int[\frac12(\pi^2+{\bf B}^2)+\lambda X^2({\bf a}^2+5\phi^2)]\ge0$. The energy is bounded and there is no identity. But the model is classical; at $\nabla\cdot\pi=0$ the constraint has $\phi=0,\pm|{\bf a}|$; and short waves near ${\bf a}=\hat x$ obey $\omega^2=5k_x^2+k_\perp^2$, faster than light.
+
+\heading{No potential repairs it}
+Let $V(A^2)$ be analytic with $V'(0)=0$ and leading $V'=cX^n$, $n\ge1$. The longitudinal characteristic cone is $V'k^2+2V''(A\cdot k)^2=0$. For small spacelike $A$ this gives $\omega^2\simeq(1+2n)k_x^2+k_\perp^2$ for either sign of $c$. So every massless analytic potential model of one vector is faster than light near the vacuum.
+
+Hence, under bounded energy, positive norm, locality and relativity, whether the identity must survive is \textbf{unresolved}. Non-analytic potentials and derivative interactions were not examined. If the number of modes must be the same at every field value, then $2V'-4\phi^2V''\equiv0$ and $V'=0$; that premise is close to the identity itself. Within all of FR06's premises (no scale, analyticity, an $F^2$ term, light alone, bounded energy) the symmetry is already derived for one field. For several vector fields FR24's countermodels are singular at the vacuum and one is ill-posed; its verdict holds within its classical list.
+
+\newpage\banner{PRICE, CHECKS AND TESTS}
+\titleline{What is exchanged and what remains}
+\heading{The price}
+``Massless'' replaces one thing: the symmetry of the free action of a single vector potential. IDN, the survival of the identity under interaction, stays. FR17's premise of one massless tensor with full gauge symmetry stays: only its transverse part follows. VPT, the four-vector or tensor potential, is a new premise. For light, ``massless'' is LGT, already in the list. Nothing is removed from the list of premises.
+
+\heading{Experimental constraint (cited, not fitted)}
+The premise that separates these theories from the massive ones is masslessness (LGT, MSL). The Particle Data Group lists $m_\gamma<10^{-18}$ eV [5], from solar-wind magnetohydrodynamics. LIGO--Virgo--KAGRA give $m_g\le2.42\times10^{-23}$ eV at 90\% from wave dispersion [6]. A bound never shows zero mass; both use models. Light's massive theory is continuous as $m\to0$. The wave bound does not test a gravity scalar or the choice between actions.
+
+\heading{Verification}
+Exact symbolic checks: \texttt{python experiments/R269/check.py}. They cover the hand-coded identities and countermodels. The spectral representation and the symplectic energy split are arguments. No simulation and no new measurement was made. An internal review by a separate worker derived the targets before reading the notes; this is not peer review.
+
+\heading{Corrections and failed attempts}
+The expectation that positivity leaves only Fierz--Pauli failed for the transverse theory. A first pole argument used only the double pole and missed the case $Q(0)=R(0)$. A homogeneous-mode argument for the massless trace gave wrong signs. After review: the relativity countermodel had been Lorentz invariant; the trace equation had a wrong sign; the premise that all states are admitted was missing; the self-interaction verdict had been stronger than its witness; and three actions were four. A second round found the converse reversed in the case page, incomplete premise lists, and components without their own terms in the relativity countermodels.
+
+\heading{Open questions}
+A causal, well-posed interacting theory without the identity, or a proof that there is none; derivative interactions come next. Tensor actions with higher derivatives. The nonlinear symmetry of gravity. A route without potentials.
+
+\heading{References}
+\small
+{\sloppy [1] Alvarez et al., arXiv:hep-th/0606019. [2] van Nieuwenhuizen, Nucl.\ Phys.\ B60, 478 (1973), osti.gov/biblio/4428490. [3] Weinberg, Phys.\ Rev.\ 134, B882 (1964), inspirehep.net/literature/26324. [4] inspirehep.net/literature/89348. [5] pdglive.lbl.gov/view/S000M. [6] arXiv:2112.06861.\par}
+Also used: R226/F01, R239/F03, case pages FR06, FR17, FR23, FR24, FR44; this run is R269 (case page FR48).
+\finalpage
+\end{document}

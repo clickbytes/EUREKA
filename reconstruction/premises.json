@@ -1393,6 +1393,76 @@
    "text": "The body releases no stored energy",
    "origin": "new",
    "class": "domain"
+  },
+  "EGN": {
+   "text": "The energy is a constant times the generator of the evolution",
+   "origin": "new",
+   "class": "law"
+  },
+  "AEQ": {
+   "text": "The amplitude of a mode follows the equation of a free oscillator",
+   "origin": "new",
+   "class": "law"
+  },
+  "IRR": {
+   "text": "The mode has no other variable than its amplitude",
+   "origin": "new",
+   "class": "domain"
+  },
+  "VPT": {
+   "text": "Light is described by a four-vector potential",
+   "origin": "new",
+   "class": "definition"
+  },
+  "OFL": {
+   "text": "No other field is present",
+   "origin": "new",
+   "class": "domain"
+  },
+  "CPS": {
+   "text": "No cyclic process draws work from any number of copies of the state",
+   "origin": "new",
+   "class": "law"
+  },
+  "ALU": {
+   "text": "Every reversible operation is allowed",
+   "origin": "new",
+   "class": "law"
+  },
+  "ICP": {
+   "text": "The copies are independent",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NZT": {
+   "text": "The state is not confined to the lowest energy",
+   "origin": "new",
+   "class": "domain"
+  },
+  "ADC": {
+   "text": "The energies of the copies add",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "VEF": {
+   "text": "Light is a vector field",
+   "origin": "imported",
+   "class": "law"
+  },
+  "PNT": {
+   "text": "The charge in question is point-like",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SNG": {
+   "text": "No other source interferes",
+   "origin": "new",
+   "class": "domain"
+  },
+  "FSL": {
+   "text": "Light has a finite speed",
+   "origin": "new",
+   "class": "law"
   }
  },
  "laws": {
@@ -3473,6 +3543,182 @@
     "OPR": [
      "REDUNDANT",
      "experiments/R267/F01.md"
+    ]
+   }
+  },
+  "FR47": {
+   "title": "Equal energy steps of one field mode",
+   "answer": "If energy is a constant times the generator of reversible linear evolution and nothing but the oscillating amplitude exists, the levels are equally spaced. One constant for all systems needs enough independent exchanges. The premise list does not get shorter.",
+   "status": "reviewed",
+   "page": "reconstruction/FR47.md",
+   "run": "experiments/R268/RUN-001.md",
+   "review": "experiments/R268/review.md",
+   "verdicts": {
+    "EGN": [
+     "NEEDED",
+     "experiments/R268/F01.md"
+    ],
+    "AEQ": [
+     "NEEDED",
+     "experiments/R268/F01.md"
+    ],
+    "IRR": [
+     "NEEDED",
+     "experiments/R268/F01.md"
+    ],
+    "QNT": [
+     "REDUNDANT",
+     "experiments/R268/F01.md"
+    ],
+    "WAV": [
+     "REDUNDANT",
+     "experiments/R268/F01.md"
+    ],
+    "CNT": [
+     "REDUNDANT",
+     "experiments/R268/F03.md"
+    ]
+   }
+  },
+  "FR48": {
+   "title": "Gauge symmetry of free light (vector potential)",
+   "answer": "A massless vector field with bounded energy, or without negative probabilities, has gauge symmetry if all states are admitted. For interacting fields this is open. The premise list does not get shorter.",
+   "status": "reviewed",
+   "page": "reconstruction/FR48.md",
+   "run": "experiments/R269/RUN-001.md",
+   "review": "experiments/R269/review.md",
+   "verdicts": {
+    "LGT": [
+     "NEEDED",
+     "experiments/R269/F01.md"
+    ],
+    "BND": [
+     "NEEDED",
+     "experiments/R269/F01.md"
+    ],
+    "ALLS": [
+     "NEEDED",
+     "experiments/R269/F01.md"
+    ],
+    "REL": [
+     "NEEDED",
+     "experiments/R269/F01.md"
+    ],
+    "VPT": [
+     "UNRESOLVED",
+     "experiments/R269/F05.md"
+    ],
+    "OFL": [
+     "UNRESOLVED",
+     "experiments/R269/F01.md"
+    ],
+    "LOC": [
+     "UNRESOLVED",
+     "experiments/R269/F01.md"
+    ],
+    "ACT": [
+     "UNRESOLVED",
+     "experiments/R269/F01.md"
+    ],
+    "GAU": [
+     "REDUNDANT",
+     "experiments/R269/F01.md"
+    ]
+   }
+  },
+  "FR49": {
+   "title": "Thermal weight from the absence of work",
+   "answer": "A state from which no cyclic process draws work, for any number of independent copies, has the thermal weight or the lowest energy. For one system this is the second law in other words, so the list does not get shorter.",
+   "status": "reviewed",
+   "page": "reconstruction/FR49.md",
+   "run": "experiments/R270/RUN-001.md",
+   "review": "experiments/R270/review.md",
+   "verdicts": {
+    "CPS": [
+     "NEEDED",
+     "experiments/R270/F02.md"
+    ],
+    "ALU": [
+     "NEEDED",
+     "experiments/R270/F02.md"
+    ],
+    "ICP": [
+     "NEEDED",
+     "experiments/R270/F02.md"
+    ],
+    "NZT": [
+     "NEEDED",
+     "experiments/R270/F02.md"
+    ],
+    "ADC": [
+     "NEEDED",
+     "experiments/R270/F02.md"
+    ],
+    "TRS": [
+     "REDUNDANT",
+     "experiments/R270/F02.md"
+    ]
+   }
+  },
+  "FR50": {
+   "title": "Radiation of an accelerated point charge",
+   "answer": "Relativistic massless vector light with one point charge, three dimensions, positive wave energy and no incoming waves gives the rate. An extended charge can accelerate without radiating. The local back-force needs a further premise.",
+   "status": "reviewed",
+   "page": "reconstruction/FR50.md",
+   "run": "experiments/R271/RUN-001.md",
+   "review": "experiments/R271/review.md",
+   "verdicts": {
+    "LGT": [
+     "NEEDED",
+     "experiments/R271/F01.md"
+    ],
+    "VEF": [
+     "NEEDED",
+     "experiments/R271/F01.md"
+    ],
+    "REL": [
+     "NEEDED",
+     "experiments/R271/F01.md"
+    ],
+    "BND": [
+     "NEEDED",
+     "experiments/R271/F01.md"
+    ],
+    "DIM": [
+     "NEEDED",
+     "experiments/R271/F01.md"
+    ],
+    "MCP": [
+     "NEEDED",
+     "experiments/R271/F01.md"
+    ],
+    "NIW": [
+     "NEEDED",
+     "experiments/R271/F02.md"
+    ],
+    "PNT": [
+     "NEEDED",
+     "experiments/R271/F02.md"
+    ],
+    "SNG": [
+     "NEEDED",
+     "experiments/R271/F03.md"
+    ],
+    "GAU": [
+     "REDUNDANT",
+     "experiments/R271/F01.md"
+    ],
+    "LIN": [
+     "UNRESOLVED",
+     "experiments/R271/F01.md"
+    ],
+    "FSL": [
+     "UNRESOLVED",
+     "experiments/R271/F01.md"
+    ],
+    "ACT": [
+     "UNRESOLVED",
+     "experiments/R271/F01.md"
     ]
    }
   }

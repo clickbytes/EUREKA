@@ -1,0 +1,59 @@
+{
+  "paper": "P158",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Lorentz-invariant local quadratic action with constant coefficients and two derivatives for one four-vector and no other field; all solutions admitted; energy bounded below; a massless mode.",
+    "A02": "Lorentz-invariant local action of any finite order for one four-vector and no other field; massless helicity one; all states admitted; no negative norm and positive energy; positive spectral representation.",
+    "A03": "Lorentz-invariant two-derivative quadratic action for one symmetric tensor and no other field; all solutions admitted; energy of solutions that fall off bounded below; massless helicity two.",
+    "A04": "As A03 with a massive helicity two in place of the massless one.",
+    "A05": "A linear massless vector field from A01 with bounded energy and two derivatives, and a prescribed source coupled as J.A that leaves its own terms unchanged."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Free vector, two derivatives",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "L=-alpha F^2/4, alpha>0",
+      "domain": "flat 3+1; Proca, the Feynman-gauge action and a two-speed vector lie outside one premise each",
+      "check": "R269"
+    },
+    {
+      "id": "F02",
+      "model": "Free vector, any finite order",
+      "status": "CONDITIONAL",
+      "parents": ["A02"],
+      "expression": "P0=0: the action is invariant under delta A=d lambda",
+      "domain": "uses the spectral representation as a standard result; complex and multiple massive roots not analysed",
+      "check": "R269"
+    },
+    {
+      "id": "F03",
+      "model": "Massless tensor",
+      "status": "CONDITIONAL",
+      "parents": ["A03"],
+      "expression": "b=-2a; kappa=d+a/2-c/2+3c^2/(8a)<=0; 2 kappa box h+mu2 h=0",
+      "domain": "transverse identity only; full symmetry needs no scalar and a choice among at least four kinds of action",
+      "check": "R269"
+    },
+    {
+      "id": "F04",
+      "model": "Massive tensor",
+      "status": "CONDITIONAL",
+      "parents": ["A04"],
+      "expression": "Fierz-Pauli up to h->h+l eta h",
+      "domain": "linear theory; massless limit keeps a scalar",
+      "check": "R269"
+    },
+    {
+      "id": "F05",
+      "model": "Source conservation and self-interaction",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F01"],
+      "expression": "d_mu J^mu=0; survival of the identity under self-interaction unresolved",
+      "domain": "linear field, prescribed source; every massless analytic potential model is superluminal near the vacuum",
+      "check": "R269"
+    }
+  ]
+}

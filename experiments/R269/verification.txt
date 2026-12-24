@@ -1,0 +1,7 @@
+PASS R269 F01: spin-1 and spin-2 free actions
+PASS R269 F02: sources and self-interaction
+PASS R269 F03: mass and the massless limit
+PASS R269 F04: countermodels and premises
+PASS R269 F05: matrix checks
+PASS R269 review
+PASS R269 F01-F05 and review

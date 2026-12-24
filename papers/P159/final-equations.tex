@@ -1,0 +1,37 @@
+\titleline{What forces thermal states?}
+\small
+All results are conditional on the premises named; the ingredients are known physics. $H$ energy (J), $\rho$ density operator, $p_a$ population of energy $E_a$, $\beta=1/kT$, $W=\operatorname{tr}H\rho-\operatorname{tr}HU\rho U^\dagger$.
+\heading{F01 \quad One copy (unitary motion, every unitary can be applied)}
+\[
+ \boxed{W\le0\ \ \forall U\iff[\rho,H]=0\ \text{ and }\ (E_a<E_b\Rightarrow p_a\ge p_b).}
+\]
+\heading{F02 \quad Every number of independent copies, energies add, state above the lowest energy}
+\[
+ \boxed{W\le0\ \text{ for }\rho^{\otimes n}\ \forall n\iff\rho=\frac{e^{-\beta H}}{Z},\qquad\beta\in[0,\infty).}
+\]
+\heading{F03 \quad Two systems together, every number of copies, any joint state above the ground space}
+\[
+ \boxed{\rho_{AB}=\frac{e^{-\beta H_A}}{Z_A}\otimes\frac{e^{-\beta H_B}}{Z_B}\quad\text{with one }\beta.}
+\]
+\heading{F04 \quad Price (conditional)}
+\[
+ \boxed{\text{CAN, CWT replaceable;\quad CSB not (FR38);\quad the premise list gets longer.}}
+\]
+\heading{F05 \quad A conserved number $N$, only $N$-keeping operations, $\beta>0$ (sufficient)}
+\[
+ \boxed{\rho=\frac{e^{-\beta(H-\mu N)}}{Z}\ \text{ is completely passive.}}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & draws work? & what is missing\\ \hline
+$(4,3,1)$, two copies & no & thermal weight\\
+$(4,3,1)$, three copies & yes, $11/512$ & \\
+ratios $1/3$, $1/8$ per gaps 1, 2 & from 19 and 10 copies & one $\beta$\\
+ratios $2^{-N}$, $2^{-(N+1)}$, $N$ copies each & no & one $\beta$\\
+$(4,3,1)$, only $N$-keeping operations & no & every unitary\\
+two disjoint pieces, flows only & no & a map between pieces\\
+degenerate ground level, unequal weights & no & (zero temperature)\\
+\end{tabular}
+\end{center}
+Unresolved: continuous quantum spectra; flows on a connected phase space; FR38's forces; how such a state is reached. No opened experiment separates the premise.

@@ -1,0 +1,191 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P160 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array,url}
+\newcommand{\n}{\mathbf n}
+\newcommand{\av}{\mathbf a}
+\newcommand{\vv}{\mathbf v}
+\newcommand{\J}{\mathbf J}
+\newcommand{\dv}{\mathbf d}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces an accelerated charge to radiate?}
+\textit{The rate, the choices inside it, and the force on the charge: a conditional reconstruction}
+
+\heading{Abstract}
+Not every accelerated charge radiates. A point-like charge radiates $q^2a_\mu a^\mu/6\pi\varepsilon_0c^3$ when the laws are the same for all inertial observers, light is a massless vector field with linear equations and positive wave energy in three dimensions, the charge couples only through its charge, no waves come in and no other source interferes. The derivation also assumes, untested, a local action with at most two derivatives, homogeneity, all states admitted, and flat open space. A charged shell of a special size accelerates and radiates nothing. Energy balance fixes only the average work of the reaction, not the force at each instant. All results are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Larmor obtained the rate from Maxwell's equations, Li\'enard the form for any speed, and Abraham, Lorentz and Dirac treated the reaction. These are recalled from memory; those works were not opened. The rate itself is not used as an input, and retarded fields are stated as a premise. The domain is classical fields with prescribed sources. The expected results were known before the work, so this is a reconstruction.
+
+\heading{Premises}
+\textbf{VEC} light's field is a vector $A_\mu$. \textbf{LGT} light is massless. \textbf{REL} all inertial observers have the same laws. \textbf{FSL} light's speed $c$ is finite; \textbf{FIN} a finite invariant speed exists. \textbf{HOM} homogeneity. \textbf{LOC} local equations. \textbf{ALLS} all states admitted. \textbf{OFL} no other field in light's own action. \textbf{GAU} gauge symmetry. \textbf{LIN} linear field equations. \textbf{BND} positive wave energy. \textbf{DIM} three space dimensions. \textbf{MCP} the charge couples only through its charge. \textbf{NIW} no incoming waves. \textbf{PNT} the charge in question is point-like; other sources may exist. \textbf{STA} the source is small and slow. \textbf{SNG} no other source sends an interfering wave. \textbf{ACT} action. \textbf{TWO} at most two derivatives. \textbf{FLT} flat, open space. \textbf{ONF} no other radiated field. \textbf{CON} energy and momentum conserved. \textbf{NDR} every store of energy ends as it began.
+
+Units are SI unless stated, $\eta={\rm diag}(-1,1,1,1)$, $q$ in C, $\av$ in ${\rm m\,s^{-2}}$, $P$ in W. $\varepsilon_0$ is defined by the static force and $\mu_0=1/\varepsilon_0c^2$. Registry assumptions: A01 field, A02 point-like charge, A03 small slow source, A04 balance.
+
+A premise is called needed when a model breaks it, keeps the other premises listed for that result, and breaks the result. It is called redundant only with a proof. Otherwise it is unresolved.
+
+\newpage\banner{F01 / THE RATE}
+\titleline{Far flux of a conserved source}
+\textbf{Gauge symmetry follows} from REL, FIN, HOM, LOC, ACT, VEC, OFL, DIM, ALLS, LGT, TWO, BND, with LIN [1, 9]. The two-derivative family is $-\frac\alpha4F^2-\frac\beta2(\partial\cdot A)^2-\frac\gamma2A^2$; a massless wave needs $\alpha\ne0$, bounded energy forces $\beta=0$, no mass forces $\gamma=0$. With MCP, $S=\int d^4x\,(-F^2/4\mu_0+A_\mu J^\mu)$, $\partial_\mu F^{\mu\nu}=-\mu_0J^\nu$, and $\partial\cdot J=0$.
+
+With NIW, far from a bounded source,
+\[
+ \mathbf A=\frac{\mu_0}{4\pi r}\int\J\Big(\tau+\frac{\n\cdot\mathbf x}c,\mathbf x\Big)d^3x,\quad\tau=t-\frac rc,\qquad
+ \boxed{\frac{dP}{d\Omega}=\frac{\mu_0}{16\pi^2c}\Big|\n\times\partial_\tau\!\int\!\J\,d^3x\Big|^2.}
+\]
+\textbf{Point-like charge, any speed.} $\int\J\,d^3x$ becomes $q\vv/\kappa$, $\kappa=1-\n\cdot\boldsymbol\beta$, and $\partial_\tau=\kappa^{-1}d/dt'$. One finds $|\n\times\partial_\tau(\vv/\kappa)|=|\n\times((\n-\boldsymbol\beta)\times\av)|/\kappa^3$. Per unit emission time the flux carries one more factor $\kappa$. The sphere integral gives
+\[
+ \boxed{P=\frac{q^2}{6\pi\varepsilon_0c^3}\gamma^6\big(a^2-|\boldsymbol\beta\times\av|^2\big)=\frac{q^2a_\mu a^\mu}{6\pi\varepsilon_0c^3}.}
+\]
+In the momentary rest frame $dP/d\Omega=\mu_0q^2a^2\sin^2\theta/16\pi^2c$ and $\int\sin^2\theta\,d\Omega=8\pi/3$. No momentum leaves in that frame, so the energy per unit emission proper time is invariant. $a$ is taken at the emission time; $P$ is read on a large light sphere.
+
+\textbf{Small slow source.} Dropping the delay across the source, continuity gives $\int\J\,d^3x=\dot\dv$, $\dv=\int\rho\,\mathbf x\,d^3x$, so
+\[
+ \boxed{P=\frac{|\ddot\dv(t-r/c)|^2}{6\pi\varepsilon_0c^3}}
+\]
+as the leading term. Only continuity is used, so MCP is redundant for this form. The point form needs no slow motion; the slow form needs no point source.
+
+\heading{Premises dropped, one at a time}
+\textit{REL.} Two wave speeds, next page.\\
+\textit{LGT.} A mass $m_\gamma$ (in Stueckelberg form GAU is kept) gives, with $\beta_m^2=1-(m_\gamma c^2/\hbar\omega)^2$, $P_m/P=\beta_m(3-\beta_m^2)/2$ above threshold and zero below.\\
+\textit{FSL.} At $c\to\infty$ there are no waves and the formula also gives zero. Finite speed is needed only for a nonzero loss: \textbf{unresolved} for the formula.\\
+\textit{VEC.} A massless scalar ``light'' with the same static strength gives $P=q^2a^2/12\pi\varepsilon_0c^3$. Like charges then attract.\\
+\textit{BND.} With $\mu_0<0$ the source gains energy.\\
+\textit{MCP.} A built-in electric dipole $\mathbf p(t)$ replaces $q\av$ by $q\av+\ddot{\mathbf p}$.\\
+\textit{DIM.} In $D$ dimensions $P\propto\omega^{D+1}|d|^2$; only the power of $\omega$ is derived.
+
+\newpage\banner{F01 / RELATIVITY AND LINEARITY}
+\titleline{Two theories that give another rate}
+\textbf{Without relativity.} With $\varepsilon_0=1$ and no time derivative of $A_0$,
+\[
+ L=\tfrac12\dot{\mathbf A}^2-\tfrac{c_T^2}2(\nabla\times\mathbf A)^2-\tfrac{c_L^2}2(\nabla\cdot\mathbf A)^2+\tfrac12|\nabla A_0|^2-\rho A_0+\J\cdot\mathbf A
+\]
+is a massless linear vector field with positive energy, the Coulomb static force and charge coupling, without gauge symmetry. A slow charge sends transverse waves at $c_T$ (angle average $\frac23|J|^2$) and longitudinal ones at $c_L$ ($\frac13|J|^2$):
+\[
+ \boxed{P=\frac{q^2a^2}{6\pi c_T^3}\Big(1+\frac{c_T^3}{2c_L^3}\Big).}
+\]
+With $c_L=c_T$ this is $\frac32$ of the rate. So REL is needed.
+
+\heading{Without linearity}
+Born--Infeld keeps relativity, the vector field, gauge symmetry, zero mass, the cone of weak waves and positive energy. In units $\varepsilon_0=c=1$, to first order in $1/b^2$ and in slow motion,
+\[
+ \nabla\cdot\Big(\mathbf E+\frac{E^2\mathbf E}{2b^2}\Big)=\rho,\qquad \dv_{\rm eff}=\dv+\frac1{2b^2}\int E_0^2\mathbf E_0\,d^3x,
+\]
+with $\mathbf E_0$ the Coulomb field. The distant wave is linear, so $P=|\ddot\dv_{\rm eff}|^2/6\pi$. Take rigid shells of radius $R_s$ with charges $+q$ at 0 and $-q$ at $s(t)\hat{\mathbf z}$. Self terms vanish by symmetry. Near one shell the other field is $\mathbf E_2=q\hat{\mathbf z}/4\pi s^2$, and the angle average of $|E_1|^2\mathbf E_2+2(\mathbf E_1\cdot\mathbf E_2)\mathbf E_1$ is $\frac53|E_1|^2\mathbf E_2$. With $W=\int E_1^2=q^2/4\pi R_s$,
+\[
+ \boxed{\dv_{\rm eff}=\Big(-qs+\frac{5Wq}{12\pi b^2s^2}\Big)\hat{\mathbf z}+\dots}
+\]
+At a turning point of $s$, $P/(|\ddot\dv|^2/6\pi)=1+5W/(3\pi b^2s^3)$. The regime is: $R_s$ well above $\sqrt{q/4\pi b}$, $s\gg R_s$, $\omega s\ll c$ and $(\omega s/c)^2\ll W/b^2s^3$. Here $\dv$ is the dipole of the charge put in; if it were defined as the dipole of $\nabla\cdot\mathbf E$ the formula would still hold. So LIN is needed for the slow-source form.
+
+For one point charge in Born--Infeld the rate was not computed. LIN is \textbf{unresolved} for the point form.
+
+\heading{Premises not settled}
+\textbf{ACT}: used to fix the coupling and to call the Poynting flux energy. \textbf{TWO}: higher derivatives that add waves are expected to bring negative energy or another field; not proved. \textbf{FLT}: curved space was not computed. An open boundary matters in any case: an oscillating dipole parallel to a conducting plane, much closer than a wavelength, has an opposite image and almost no far field. This changes SNG, since the mirror's charges send waves.
+
+\newpage\banner{F02 / WHICH PART IS A CHOICE}
+\titleline{Incoming waves and the size of the charge}
+Every solution is $A=A_{\rm ret}[J]+A_{\rm in}$ with $\Box A_{\rm in}=0$. NIW sets $A_{\rm in}=0$. It selects a state, not a law.
+
+\textit{Half retarded, half advanced.} The retarded and advanced kernels are $e^{\pm ikR}/R$. The work on the source comes from $\pm\sin kR/R$, which cancels in the half sum: periodic motion loses nothing on average.\\
+\textit{Standing wave.} A dipole $d_0\cos\omega t$ in a free wave $E=-E_0\sin\omega t$ has mean outward flux
+\[
+ \boxed{\langle P_{\rm out}\rangle=\frac{\omega^4d_0^2}{12\pi\varepsilon_0c^3}-\frac{\omega d_0E_0}2,}
+\]
+negative for $E_0>\omega^3d_0/6\pi\varepsilon_0c^3$. The accelerated charge absorbs.
+
+\heading{A charge that accelerates and does not radiate}
+A bounded source of period $T$ radiates nothing exactly when $\n\times\tilde\J(\omega_n\n/c,\omega_n)=0$ for all $\n$ and $\omega_n=2\pi n/T\ne0$: a condition on the light cone only. Take a uniformly charged shell of radius $R$, rigid in the laboratory, on \textit{any} path $\mathbf X(t)$ of period $T$. Then
+\[
+ \tilde\J(\mathbf k,\omega_n)=q\frac{\sin kR}{kR}\int_0^T\dot{\mathbf X}\,e^{i\omega_nt-i\mathbf k\cdot\mathbf X}dt .
+\]
+\[
+ \boxed{R=\frac{mcT}2\ (m=1,2,\dots)\quad\Rightarrow\quad\text{no harmonic radiates.}}
+\]
+Speeds below $c$ allow amplitudes up to about $R/\pi m$. The dipole $q\mathbf X$ is accelerated and the power is zero. The model keeps the field premises and NIW and breaks PNT and STA. So PNT is needed for the point form and STA for the slow form. The shell is not rigid in its rest frame and needs outside forces.
+
+As a control, a shell in a small linear oscillation radiates the point value times $(\sin kR/kR)^2$, $k=\omega/c$: all of it as $R\to0$, $4/\pi^2$ of it at $R=cT/4$, nothing at $R=cT/2$.
+
+\textbf{Bound states.} Time-independent $\rho$ and $\J$ radiate nothing. A stationary Schr\"odinger state, used as a classical source, is such a distribution. It has no worldline, so its acceleration is not defined. This does not derive the stability of atoms. Goedecke's work on radiationless motions [2] was seen only as a search result.
+
+\newpage\banner{F03 / LOWEST MOMENT}
+\titleline{Spin forbids; conservation removes leading terms}
+A massless wave of spin $s$ has helicity $\pm s$, and spin-weighted harmonics start at $\ell=s$ (standard). So there is no spherical light and no spherical or dipole gravity wave. Above that, expand the source in $\n\cdot\mathbf x/c$: a term does not radiate if a conservation law stops its time change.
+\begin{center}
+\begin{tabular}{llll}\toprule
+field & allowed from & general source & charge tied to mass, isolated\\ \midrule
+spin 0 & $\ell=0$ & monopole (dipole if $\int\rho_s$ fixed) & quadrupole order\\
+spin 1 & $\ell=1$ & dipole & quadrupole\\
+spin 2 & $\ell=2$ & (charge is energy--momentum) & quadrupole\\ \bottomrule
+\end{tabular}
+\end{center}
+A fixed scalar charge removes only the leading monopole term: a breathing sphere still radiates through $k^2\int\rho_sr^2$. The spin-2 part is P154 [3].
+
+For light and point charges, $\dot\dv=\sum q_i\vv_i$. With $q_i=\kappa m_i$ and no outside force, $\ddot\dv=\kappa\dot{\mathbf P}=0$ at leading order. The next term has the electric quadrupole $Q_{ij}=\int\rho(x_ix_j-\frac13\delta_{ij}r^2)$, and $\langle|\n\times M\n|^2\rangle={\rm tr}M^2/5$ over the sphere gives, with $\langle\dddot Q\dddot Q\rangle$ a time average,
+\[
+ \boxed{P_{E2}=\frac{\langle\dddot Q_{ij}\dddot Q_{ij}\rangle}{80\pi\varepsilon_0c^5}.}
+\]
+The magnetic dipole is then $\kappa\mathbf L/2$, constant when the orbital angular momentum $\mathbf L$ is.
+
+\heading{Two charges}
+Two equal charges pushing each other both accelerate and send no dipole light. Each is point-like, so PNT holds. The sum of $q^2a^2/6\pi\varepsilon_0c^3$ over the two is wrong: SNG is needed for a rate per charge. It holds when the force comes from a heavy or distant body or a static external field.
+
+\heading{A second field}
+Give the charge a massless scalar charge $g$ with positive energy. In the rest frame the pattern is $(\n\cdot\av)^2$, with mean $a^2/3$, so
+\[
+ \boxed{P_s=\frac{g^2a^2}{12\pi\varepsilon_0c^3}.}
+\]
+The light output is unchanged because the light equation contains only $J$: ONF is redundant there. The total loss and the work of the reaction grow, by $3/2$ for $g=q$: ONF is needed for both.
+
+\newpage\banner{F04 / REACTION}
+\titleline{Balance gives the average work only}
+Let $\tau_0=q^2/6\pi\varepsilon_0mc^3$. With CON, NDR, ONF and slow motion, $\int\mathbf F\cdot\vv\,dt=-\int m\tau_0a^2dt$, and
+\[
+ \boxed{\int_{t_1}^{t_2}\mathbf F\cdot\vv\,dt=\int_{t_1}^{t_2}m\tau_0\,\dot\av\cdot\vv\,dt\quad\text{if }[\vv\cdot\av]_{t_1}^{t_2}=0 .}
+\]
+\textit{CON} is needed: a test charge with $m\av=\mathbf F_{\rm ext}$ radiates without reaction. \textit{NDR} is needed: a stretch cut out of uniform acceleration does not balance. \textit{ONF}: the scalar charge above.
+
+\heading{The local force is not implied}
+Add $\mathbf G=km\tau_0^2\ddot\av$. Its work is $km\tau_0^2\,d(\vv\cdot\dot\av-a^2/2)/dt$ and its impulse $km\tau_0^2[\dot\av]$, both zero between states with $\av=\dot\av=0$. Covariantly,
+\[
+ \boxed{G^\mu=km\tau_0^2\frac d{d\tau_p}\Big(\frac{da^\mu}{d\tau_p}-\frac{3a^2}{2c^2}u^\mu\Big),\qquad u_\mu G^\mu=0 .}
+\]
+The Maxwell field of a given path does not depend on $k$, so the extra energy belongs to the charge's own momentum: another model of the particle. So some further premise is needed. A small-body model [4] is one. A rule is another: if the stored momentum is $B=f(s)u+h(s)a$, $s=a_\nu a^\nu$, then $u\cdot dB/d\tau_p=0$ reads $-c^2f'\dot s-hs=0$ for all motions, so $f$ is constant and $h=0$ ($\dot s$ is free where $s>0$; $u\cdot dB=0$ follows because the other forces are orthogonal to $u$). With Dirac's field balance near the worldline (imported, not opened) this gives
+\[
+ F^\mu=m\tau_0\Big(\frac{da^\mu}{d\tau_p}-\frac{a^2}{c^2}u^\mu\Big).
+\]
+Limiting only the order of derivatives does not suffice without covariance: $d(v^2\vv)/dt$ does total-derivative work for periodic motion or equal end speeds, with the momentum in the particle. Which premise a real particle obeys is unresolved.
+
+\heading{Point charge and uniform acceleration}
+A shell model has bare mass $m(1-c\tau_0/R)$, negative for $R<c\tau_0$. The point equation $m(\av-\tau_0\dot\av)=\mathbf F$ has runaway solutions, or acts before a step force. The reduced form $m\av=\mathbf F+\tau_0\dot{\mathbf F}$ has neither and balances up to $O(\tau_0^2)$. In hyperbolic motion $da^\mu/d\tau_p=a^2u^\mu/c^2$: in the Lorentz--Abraham--Dirac model the reaction force vanishes while the far flux does not; the energy comes from the term $-m\tau_0a^\mu$. Inertial observers detect radiation, comoving observers see a static field [5].
+
+\newpage\banner{F05 / VERDICTS, TESTS AND LIMITS}
+\titleline{What is needed, and what was tested}
+{\small
+\begin{tabular}{p{37mm}p{112mm}}\toprule
+rate & needed: REL, VEC, LGT, BND, DIM, NIW. Redundant: GAU, under the list of F01. Unresolved: FSL (needed for a nonzero loss), ACT, TWO, HOM, LOC, ALLS, OFL, FLT.\\
+point form & needed: PNT, MCP, SNG. Redundant: slow motion. Unresolved: LIN.\\
+slow form & needed: STA, LIN. Redundant: MCP.\\
+light output / total loss & ONF redundant / needed.\\
+average reaction work & needed: CON, NDR, ONF.\\
+local force & needed: a further premise. Which one: unresolved.\\ \bottomrule
+\end{tabular}\par}
+Charge conservation is redundant given gauge symmetry and the action [6]; the invariant form then follows.
+
+\heading{Experimental constraint (cited, not fitted)}
+On a circle of radius $\rho$ the loss per turn is $U_0=q^2\beta^3\gamma^4/3\varepsilon_0\rho$. At NSLS-II measured values 297, 422, 527, 654 kV stand against calculated 287, 412, 538, 664 kV [7]: differences of 3.5, 2.4, 2.0, 1.5 percent. The text there says below 3 percent; the bare ring differs by more. No uncertainty or explanation is given. This tests the size of the relativistic point formula at one ring and energy. It separates none of the alternatives of this paper and does not test the local force. Crystal spectra agree with the Landau--Lifshitz equation with quantum corrections [8] (abstract).
+
+\heading{Verification}
+\texttt{python experiments/R271/check.py} runs exact checks and those of a separate reviewer. No simulation and no new measurement. The Born--Infeld check covers the angle average and field energy, not a field solution.
+
+\heading{Corrections and failed attempts}
+A first nonlinear countermodel had unbounded energy. After review relativity was added as a needed premise (a redundancy row for it was circular), finite speed was lowered to unresolved, the bundled field premise was split, a momentum-breaking force was removed from F04, the store of the extra energy was moved to the particle, the average-reaction row for ONF was added and the local-force verdict was weakened.
+
+\heading{Open questions}
+Linearity for one point charge. The local force without a small-body model or an imported field balance. A route without an action. Why waves are mostly outgoing. Curved space.
+
+\heading{References}
+\footnotesize
+{\sloppy [1] R226/F01 and R249/F01 in this repository. [2] Goedecke, Phys.\ Rev.\ 135, B281 (1964); search result only. [3] P154. [4] Gralla, Harte, Wald, arXiv:0905.2391 (abstract and introduction). [5] de Almeida, Saa, arXiv:physics/0506049 (abstract). [6] P138/F01. [7] Cheng et al., IPAC2017, MOPAB152, \url{https://epaper.kek.jp/ipac2017/papers/mopab152.pdf}. [8] Nielsen et al., arXiv:2008.10411. [9] R269/F04 in this repository.\par}
+\finalpage
+\end{document}
