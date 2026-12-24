@@ -1,0 +1,198 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P148 / REVISION 1}
+\input{../style.tex}
+\usepackage{array,url}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces cross effects to be equal?}
+\textit{A conditional reconstruction of Onsager--Casimir reciprocity}
+
+\heading{Abstract}
+A temperature difference drives a current, and a voltage difference drives heat. We ask which premises make the two coefficients equal, without assuming reciprocity or a symmetric transport matrix. A reversal of the motion that keeps a stationary reference state and the chosen variables, a start that differs from the reference only through those variables, forces conjugate to the fluxes and linear order give $L_{ij}(t)=\varepsilon_i\varepsilon_jL_{ji}(t)$, where $L(t)$ links the flux at time $t$ to the force at the start. The coefficient at equal times is reciprocal only approximately, and needs in addition a closed relaxation law and variables that change negligibly before it. Reciprocity needs no thermal state; naming the forces as temperature and voltage differences does. All results are conditional, and the ingredients are known physics. No novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Onsager (1931) argued from microscopic reversibility and the assumption that fluctuations relax by the macroscopic law; Casimir (1945) added odd variables; the relation $\Pi=T\mathcal S$ is older (Kelvin). These are recalled from memory and those works were not opened. ``NEEDED'' means that a model breaks the named result and keeps its other premises; ``REDUNDANT'' means proved removable; otherwise ``UNRESOLVED''. The case was reviewed internally, in two rounds and a third check, by a separate worker who derived the targets from the frozen plan first [1].
+
+\heading{Definitions}
+$a_1,\dots,a_n$ slow variables, $\delta a=a-\langle a\rangle_0$, $\alpha=\langle a\rangle$, $\rho_0$ reference density, $G=\langle\delta a\,\delta a^T\rangle_0$ (invertible), $C_{ij}(t)=\langle\delta a_i(t)\delta a_j(0)\rangle_0$. Flux $J=d\alpha/dt$. Force $X=\partial S/\partial\alpha$. $L$ has the unit of $a_ia_j/({\rm s}\,k)$. $\theta$ a reversal, $\varepsilon_i=\pm1$ the sign of $a_i$ under it, $B$ a magnetic field.
+
+\heading{Assumptions}
+\textbf{A01} (reversal, one joint premise, RVS): a measure-preserving involution $\theta$ reverses the motion ($\Phi_t\theta=\theta\Phi_{-t}$; for a chain $P_t(x,y)\rho_0(x)=P_t(\theta y,\theta x)\rho_0(y)$), keeps $\rho_0$ and maps the span of $1,a_1,\dots,a_n$ to itself. $\rho_0$ is stationary (STT); for a chain in the written form this follows, since summing over $x$ with $\rho_0(\theta x)=\rho_0(x)$ gives $\rho_0P=\rho_0$.\\
+\textbf{A02} (response): the start is $\rho_\lambda\propto\rho_0e^{\lambda\cdot a}$ (LES); $S=-k\int\rho_\lambda\ln(\rho_\lambda/\rho_0)$, so $X=-k\lambda$, which is $-kG^{-1}\delta\alpha$ to first order; fluxes are rates of the same variables (CJF); first order (LRS).\\
+\textbf{A03} (equal times): on a window $t_1\le t\le t_2$ one closed law $d\delta\alpha/dt=-M\delta\alpha$ holds for every start of A02 (CLO); $C(t_1)\approx G$ (SLO).\\
+\textbf{A04} (force in the energy): $H\to H-\sum f_ja_j$ with $H$ generating the motion (FRC); $\theta$ anticanonical or antiunitary; STT, RVS, first order.\\
+\textbf{A05} (quantum conductor): non-interacting carriers, elastic coherent scattering, each terminal a thermal reservoir, first order (Landauer--B\"uttiker, imported).
+
+Since $\theta$ is an involution that keeps the span, a basis exists in which $a_i\circ\theta=\varepsilon_ia_i$. It is used below. No premise from STO is used.
+
+\newpage\banner{F01 / REVERSAL AND RESPONSE}
+\titleline{The rule for flux at $t$ and force at the start}
+By A01 one may substitute $z\to\theta z$ under the integral, and $a_i(\Phi_t\theta z)=\varepsilon_ia_i(\Phi_{-t}z)$. With stationarity,
+\[
+ C_{ij}(t)=\varepsilon_i\varepsilon_jC_{ij}(-t)=\varepsilon_i\varepsilon_jC_{ji}(t).
+\]
+From A02, $\delta\alpha(0)=G\lambda$ and $J_i(t)=\sum_j\dot C_{ij}(t)\lambda_j$. Hence
+\[
+ \boxed{J(t)=L(t)\,X(0),\qquad L=-\dot C/k,\qquad L_{ij}(t)=\varepsilon_i\varepsilon_jL_{ji}(t).}
+\]
+No Markov property and no separation of time scales enters. With $K_{ij}=\langle\dot a_i(t)\dot a_j\rangle$ and the antisymmetric $V_{ij}=\langle\dot a_ia_j\rangle$, $L=(\int_0^tK-V)/k$; $V$ vanishes between variables of one parity. For one parity $L(-t)=-L(t)$: the rule gives no direction of time.
+
+\heading{Equal times}
+The force at time $t$ is not the force at the start; $X(t)$ is the function $X(\alpha)$ at $\alpha(t)$. Under A03 (at $B=0$), $\dot C=-MC$ on the window, $J(t)=L\,X(t)$ with $L=MG/k$, and $MC(t_1)=-\dot C(t_1)$ obeys the sign rule. Therefore
+\[
+ \boxed{L-\varepsilon L^T\varepsilon=D-\varepsilon D^T\varepsilon,\qquad D=M\,(G-C(t_1))/k.}
+\]
+The rule holds up to the change before $t_1$, and exactly if the law holds from $t=0$. In a smooth stationary system a law from $t=0$ makes $MG=-\dot C(0)$ antisymmetric, so $\delta\alpha^TG^{-1}\delta\alpha$ is constant and nothing relaxes; hence the window. Whether a realistic system has such a law is not derived here.
+
+\heading{Quantum form}
+With $(X,Y)=\int_0^1ds\,{\rm Tr}[\rho_0^sX\rho_0^{1-s}Y]$, which is symmetric and real for Hermitian $X,Y$, and an antiunitary $\theta$, $(A_i(t),A_j)_B=\varepsilon_i\varepsilon_j(A_j(t),A_i)_{-B}$.
+
+\heading{Forces in the energy}
+First-order theory gives $\chi_{ij}(t)=\langle\{a_j,a_i(t)\}\rangle_0$, or $(i/\hbar)\langle[A_i(t),A_j]\rangle$. Reversal and stationarity give
+\[
+ \boxed{\chi_{ij}(t)=\varepsilon_i\varepsilon_j\,\chi_{ji}(t).}
+\]
+No temperature is used: a microcanonical state serves. If $\rho_0=e^{-H/kT}/Z$, then $\chi=L/T$, and after a force switched on at $t=0$ the flux is $L(t)f/T$. A temperature difference is not a term in $H$.
+
+\newpage\banner{F02 / FORCES AND FLUXES}
+\titleline{Which pairs keep the rule}
+New variables $\alpha'=P\alpha$ give $J'=PJ$, $X'=P^{-T}X$, $L'=PLP^T$. More generally, $J'=RJ$, $X'=QX$ keeps every symmetric $L$ symmetric only if $R=cQ^{-T}$: with $N=Q^TR$ one needs $NL=LN^T$ for all symmetric $L$, so $N=c\,1$ (dimension at least two).
+
+\heading{Entropy production does not fix the pairing}
+Ask only that $J'\cdot X'=J\cdot X$ for $X'=QX$, $J'=RJ+WX$. Then $R=Q^{-T}$, $Q^TW$ is antisymmetric and
+\[
+ \boxed{L'=Q^{-T}LQ^{-1}+WQ^{-1}.}
+\]
+An antisymmetric part can be added at will. In a continuum, $q'=q+c\,\hat z\times\nabla T$ changes neither the balance equation nor $q\cdot\nabla(1/T)$. Magnetization currents are of this kind; the Onsager relations hold for the transport currents [2]. The second law involves only $(L+L^T)/2$.
+
+\heading{Seebeck and Peltier}
+Two parts exchange energy $U$ and particles $N$, each at its own thermal state, so that $G$ is the thermal fluctuation matrix. With $\Delta T$, $\Delta\mu$ the differences,
+\[
+ X_U=-\frac{\Delta T}{T^2},\qquad X_N=-\Delta\frac{\mu}{T}.
+\]
+The heat current $J_q=J_U-\mu J_N$ pairs with $-\Delta T/T^2$ and $-\Delta\mu/T$, and $L_{qN}=L_{Nq}$ at $B=0$. With $\Delta\mu=e\Delta V$, $\mathcal S=-\Delta V/\Delta T$ at $J_N=0$ and $\Pi=J_q/eJ_N$ at $\Delta T=0$,
+\[
+ \boxed{\Pi=T\,\mathcal S.}
+\]
+At $B=0$ this is exact for the ratios per initial force. With $J$ and $X$ at equal times it uses A03 and holds only up to $D$: exactly if $C(t_1)=G$, approximately otherwise. With the energy current in place of heat the ratio is $\Pi+\mu/e$. If the forces are taken from thermal formulas while the reference fluctuations are not thermal, the pair can be unequal.
+
+\newpage\banner{F03 / MAGNETIC FIELD}
+\titleline{Two experiments, not one symmetric matrix}
+If $\theta$ reverses the field too,
+\[
+ \boxed{L_{ij}(t;B)=\varepsilon_i\varepsilon_j\,L_{ji}(t;-B).}
+\]
+A charge in a plane with friction rate $\gamma$ and $\omega=qB/m$ has mobility $\mu=[[\gamma,\omega],[-\omega,\gamma]]/m(\gamma^2+\omega^2)$: $\mu(B)=\mu(-B)^T$, not symmetric at fixed $B$. In an isotropic plane, $L^{ab}_{ij}=s_{ab}\delta_{ij}+h_{ab}\epsilon_{ij}$ for particle and heat currents, with $s$ even and $h$ odd in $B$; then $s_{ab}=s_{ba}$, $h_{ab}=h_{ba}$, which relates the Nernst and Ettingshausen effects.
+
+\heading{Quantum conductors}
+Under A05, with $T_{pq}$ the transmission from terminal $q$ to $p$, $N_p$ the channel number, $n=0$ particle and $n=1$ heat current into a reservoir, $X^0_q=-\Delta\mu_q/T$, $X^1_q=-\Delta T_q/T^2$,
+\[
+ L^{nm}_{pq}=\frac Th\int dE\,(-f')(E-\mu)^{n+m}\,[N_p\delta_{pq}-T_{pq}(E,B)].
+\]
+So $L^{nm}_{pq}=L^{mn}_{pq}$ at one field, by the energy weights alone; unitarity and reversal give $T_{pq}(B)=T_{qp}(-B)$ and
+\[
+ \boxed{L^{nm}_{pq}(B)=L^{mn}_{qp}(-B).}
+\]
+\textbf{Two terminals.} The sum rule makes only differences between the terminals matter, so $\Pi=T\mathcal S$ at fixed $B$ follows from $L^{01}_{11}=L^{10}_{11}$ without reversal. Unitarity and reversal together make $G$, $\mathcal S$, $\Pi$ even in $B$. The argument fails with inelastic scattering or superconductors [3].
+
+\textbf{Three terminals.} A chiral $S$ with $S_{21}=S_{32}=S_{13}=1$ is unitary, its field reverse is $S^T$, and $1-|S|^2$ is not symmetric. If it acts at one energy above $\mu$, with total reflection elsewhere, then $L^{01}_{pq}\ne L^{10}_{qp}$ at fixed field. One channel per terminal suffices; the reservoirs are infinite by premise.
+
+\newpage\banner{F04 / REMOVAL}
+\titleline{One model for each premise}
+Model M: $x\in\mathbb Z_N$, $s=\pm1$, $x\to x+s$, $\theta(x,s)=(x,-s)$. $\delta_k$ is the indicator of $x=k$. Results: \textbf{A}, $J(t)=L(t)X(0)$ obeys the rule; \textbf{B}, $J(t)=LX(t)$ does.
+\begin{center}\small
+\begin{tabular}{p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.73\linewidth}}
+removed & model keeping the other premises\\ \hline
+RVS, motion (A) & chain $\frac1{12}[[3,6,3],[4,5,3],[5,1,6]]$: $\theta=1$ keeps state and $\delta_0,\delta_1$; no involution reverses it\\
+RVS, state (A) & M, $N=5$, weights $3/4,1/4$ on $s=\pm1$, variables $\delta_0$, $\delta_1+2\delta_2$: no reversal keeps both weights and span\\
+RVS, span (A) & ring of five, jumps $2/3,1/3$, same variables: reflections reverse it, none keeps the span; $C_{12}\ne\pm C_{21}$\\
+STT (A) & M, $N=4$, weight $p_x/2$, $p=(4,3,2,1)/10$\\
+LES (A) & M, start $\propto1+\sum\lambda_j(\delta_j-\frac13)(1+s)$: same $X$, but a current already in the start\\
+CJF (A) & $J'=J+WX$ (F02)\\
+LRS (A) & M, $N=4$, $e^{\lambda_1}=3$, $\lambda_2=0$: $\partial J_i/\partial\lambda_j=[[-\frac13,\frac5{36}],[\frac16,-\frac7{36}]]$\\
+CLO (B) & chain $\frac1{10}[[5,3,1,1],[3,4,2,1],[1,2,4,3],[1,1,3,5]]$, $\delta_0,\delta_1$: the matrix per force at equal times is symmetric at $n=0$ only\\
+SLO (B) & symmetric chain, eigenvalues $1,\frac12,\frac14,0$ on Hadamard vectors $h_0..h_3$, variables $h_1+h_3$, $h_1+h_2$: the law is exact for $n\ge1$, $MG$ is not symmetric\\
+FRC & force through $N a$, $N=[[1,1],[0,1]]$: response $\chi_{aa}N^T$
+\end{tabular}
+\end{center}
+The LRS model is exactly linear if the force is $-kG^{-1}\delta\alpha$; the failure is for the entropy derivative of A02. In the SLO model the fast mode makes a finite jump in one step, however slow the rest is made.
+
+\heading{Why reversal is one premise}
+Every permutation of a finite set is reversed by an involution that keeps each cycle, so for deterministic finite models the mere existence of a reversal says nothing: the content is that the same map keeps the state and the variables. A basis without single signs is no failure: a biased ring of three with $\delta_0,\delta_1$ obeys $L=\Theta L^T\Theta^T$, $\Theta=[[1,0],[-1,-1]]$.
+
+\newpage\banner{F04 / REMOVAL FOR B AND C}
+\titleline{Each result has its own models}
+\textbf{B, closed law kept} (exact from $n=0$, so SLO holds). $P$ is the three-state chain of the first row. \emph{Two sheets}: one runs $P$, the other $P^T$; $\theta_0$ swaps them.
+\begin{center}\small
+\begin{tabular}{p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.73\linewidth}}
+removed & model; in each, $MG$ (or the flux) breaks the rule\\ \hline
+RVS, motion & $P$ with $\delta_0,\delta_1$, which span all mean-zero functions\\
+RVS, state & two sheets, weights $3/4,1/4$, variables spanning all functions: $\theta_0$ keeps the span, no reversal keeps the weights\\
+RVS, span & two sheets, equal weights, $\delta_0,\delta_1$ on one sheet only\\
+STT & 3-cycle $x\to x+1$, $\theta x=-x$, $\rho_0=(\frac12,\frac14,\frac14)$, not stationary: $J\ne0$ at $X=0$\\
+LES & symmetric chain; start along eigenfunctions $h_j$, variables their projections on a skew plane: same $X$, law closed\\
+CJF & $J'=J+WX$; the law stays closed\\
+LRS & symmetric chain, variables spanning all: the law is linear at any size, $X=\partial S/\partial\alpha$ is not
+\end{tabular}
+\end{center}
+\textbf{C, forces in the Hamiltonian.} Three levels, $\rho={\rm diag}(\frac12,\frac13,\frac16)$, $A=[[1,1,0],[1,-1,0],[0,0,0]]$, $B=[[0,i,0],[-i,1,0],[0,0,-1]]$. No antiunitary keeping $\rho$ keeps the span of $1,A,B$.
+\begin{center}\small
+\begin{tabular}{p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.73\linewidth}}
+removed & model\\ \hline
+RVS, motion & $H={\rm diag}(0,1,3)$, two equal weights; weights $\frac38,\frac38,\frac14$. Here $A=WaW^\dagger$, $B=WbW^\dagger$, $a=[[1,1,1],[1,-1,0],[1,0,0]]$, $b=[[0,1,0],[1,1,1],[0,1,-1]]$, $W=[[\frac35,\frac{4i}5,0],[\frac{4i}5,\frac35,0],[0,0,1]]$; $WKW^\dagger$ keeps $\rho,A,B$, not $H$\\
+RVS, state & $H=0$: $\chi_{AB}=-\chi_{BA}\ne0$ with equal signs\\
+RVS, span & $H={\rm diag}(0,2,3)$, $A=[[1,1,1],[1,-1,0],[1,0,0]]$, $B=[[0,i,1],[-i,1,0],[1,0,-1]]$: $\chi_{AB}=-1$, $\chi_{BA}=-\frac13$ at $t=\pi/2$\\
+STT & $\rho$ real, not commuting with $H$; $A,B$ real\\
+LRS & qubit, $H=0$, $\rho=(1+r\sigma_x)/2$, $\sigma_x,\sigma_z$: second-order response not symmetric\\
+FRC & as for the force $N a$ above
+\end{tabular}
+\end{center}
+A two-level model cannot serve the state clause: some other reversal then keeps the state and the span.
+
+\newpage\banner{F04 / VERDICTS}
+\titleline{Premises}
+Results \textbf{A}, \textbf{B} as above, B up to $D$; \textbf{C}, $\chi_{ij}=\varepsilon_i\varepsilon_j\chi_{ji}$; \textbf{D} ($B=0$), the forces are $\Delta T$, $\Delta\mu$ and $\Pi=T\mathcal S$.
+\begin{center}\small
+\begin{tabular}{p{0.09\linewidth}>{\raggedright\arraybackslash}p{0.43\linewidth}>{\raggedright\arraybackslash}p{0.39\linewidth}}
+result & premise & verdict\\ \hline
+A, B, C & RVS, joint reversal premise & NEEDED (state clause: without CSB)\\
+A, B, C & stationary reference & NEEDED (without CSB; follows for chains)\\
+A, B & start through the variables only & NEEDED at finite time\\
+A & same, after a transient in a mixing system & UNRESOLVED\\
+A, B & conjugate forces and fluxes & NEEDED\\
+A, B, C & linear order & NEEDED (entropy derivative as force)\\
+C & force through the variable read & NEEDED\\
+B & closed law on a window & NEEDED\\
+B & variables unchanged before the law & NEEDED (law starting after $t=0$)\\
+B & existence of the law in a realistic system & UNRESOLVED\\
+A, C & thermal state $e^{-E/kT}$ (CSB) & REDUNDANT for conjugate pairs\\
+D & thermal fluctuations (CSB) & NEEDED\\
+A & large size, ergodicity, Markov, time scales & REDUNDANT for $L(t)$\\
+A & second law & REDUNDANT; alone gives no reciprocity
+\end{tabular}
+\end{center}
+With $\rho_0=e^{-H/kT}/Z$ and $H\circ\theta=H$ the state is stationary and kept by $\theta$ automatically, which is why two verdicts carry ``without CSB''. A microcanonical state, or two temperatures on uncoupled parts with variables that involve both, gives reciprocal coefficients although the friction--fluctuation relation may fail [4].
+
+\heading{Detailed balance}
+For a stationary chain, $C_{fg}(t)$ is symmetric for \emph{all} $f,g$ exactly when detailed balance holds. For a given pair it is not necessary: a reversible chain for $x$ times a driven ring for $y$ has steady entropy production in the usual Markov sense and reciprocal coefficients for variables of $x$. A reflection of $y$ is then a reversal. A chiral active particle has $D_{xy}=-D_{yx}\ne0$ and a symmetric overdamped mobility.
+
+\newpage\banner{F05 / ALTERNATIVES AND EXPERIMENTS}
+\titleline{Other routes and data}
+\heading{Routes without reversal}
+If $J_2=cJ_1$ for all forces and $X^TLX\ge0$, then $L=[[A,B],[cA,cB]]$ with $X^TLX=(x_1+cx_2)(Ax_1+Bx_2)$, which forces $B=cA$. The two-terminal elastic conductor is the second route. Full rotation and mirror symmetry makes each tensor $L^{ab}_{ij}$ a multiple of $\delta_{ij}$ but leaves $L^{Nq}=a\delta$, $L^{qN}=b\delta$ with $a\ne b$.
+
+\heading{Experiments (published values, not fitted)}
+\textbf{Direct.} Panthi et al. [5] measured thermopower and Peltier coefficient of the same Bi$_2$Te$_3$ thermopiles at $320$--$341$ K and zero field. The ratio is free of the unknown contact resistances and is extrapolated to zero temperature difference. Their five values of $\Pi/\mathcal S$ differ from $T$ by $0.02$--$0.47\%$, with $95\%$ intervals of $\pm0.5$ to $\pm3.1$ K. This tests $\Pi=T\mathcal S$; the law for this device is not derived here and no premise is tested separately.
+
+\textbf{Field.} Matthews et al. [6] compare, in a four-terminal ballistic device at $240$ mK, the electric current at terminal $\alpha$ per temperature difference of $\beta$ at $+B$ with that at $\beta$ per difference of $\alpha$ at $-B$. Both are of the same type, so this tests reversal \emph{together with} elastic scattering. The measure is a correlation of the field traces after removing means and dividing by r.m.s. values; it is blind to scale. Examples: $0.77$ (diagonal), $0.78$ (exchanged pair), $0.14$ (unrelated), $0.96$ (repeat). No uncertainty is given and deviations are reported. With stronger heating the diagonal symmetry falls; nonlinear asymmetry is also seen in a quantum dot [7].
+
+\heading{Verification and open questions}
+Exact symbolic and rational checks; no simulation and no new measurement. The general statements are proofs in this text and the notes, not machine checks. The internal review corrected the timing of the rule, several countermodels and the reading of the field experiment [1]. Open: a relaxation law for a realistic system; gradients in a continuum, including those of fluid transport [8]; why the start depends on the slow variables only; interacting and inelastic quantum conductors beyond A02.
+
+\heading{References}
+\small
+{\sloppy [1] EUREKA experiments/R259: review.md, RUN-001.md. [2] Cooper, Halperin, Ruzin, arXiv:cond-mat/9607001 (abstract and introduction read). [3] Jacquod, Whitney, Meair, B\"uttiker, arXiv:1207.1629 (parts read). [4] EUREKA P136. [5] Panthi, Dhawan, Edwards, Lee, Appl. Phys. Lett. 122, 122202 (2023), doi:10.1063/5.0143803 (author copy, text read). [6] Matthews, Battista, S\'anchez, Samuelsson, Linke, arXiv:1306.3694 (text read). [7] Zumb\"uhl, Marcus, Hanson, Gossard, arXiv:cond-mat/0508766 (first part read). [8] EUREKA P137. The Landauer--B\"uttiker formulas are imported as written in [6].\par}
+
+Replay: \texttt{python experiments/R259/check.py}.
+\finalpage
+\end{document}

@@ -1,0 +1,155 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P150 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces matter and antimatter to have equal mass?}
+\textit{A conditional reconstruction from two-point functions and local couplings}
+
+\heading{Abstract}
+We ask which premises give a charged particle a partner of the same mass, without assuming the CPT theorem or equal masses. If the law and the vacuum are relativistic with a finite invariant speed, energy is bounded below, and finitely many local fields that carry the charge create every massive particle, then, for spin 0 and for one Dirac-type field, the particle and antiparticle two-point weights are equal. Numbers of states are then equal. Models with unequal masses show which premises matter. A second derivation gives CPT symmetry for local Hermitian couplings. All results are conditional, and the ingredients are known physics.
+
+\heading{Question and prior knowledge}
+Dirac (1931) read negative-energy solutions as a new particle. L\"uders (1954) and Pauli (1955) proved CPT for local Lorentz-invariant Lagrangians; Jost (1957) from weak local commutativity [1]. These attributions are recalled from memory, except that Jost's theorem is cited through [1]. Greenberg [2] argued that CPT violation implies Lorentz violation; [3--5] dispute or qualify this for interacting theories. We claim no novelty. A difference between answers would show up as $m(X)\ne m(\bar X)$.
+
+\heading{Definitions}
+$c=\hbar=1$, metric $(+,-,-,-)$, three space dimensions. $Q$ is a conserved charge, $q\ne0$. $\chi_k$ are fields. $N_{\pm q}(m)$ is the number of one-particle states of charge $\pm q$ and mass $m$ at one momentum. $\Delta^+_s(z)=\int\frac{d^3p}{(2\pi)^32E}e^{-ip\cdot z}$, $E=\sqrt{p^2+s}$. A field is \textit{local} here if it and its adjoint commute (or anticommute) with the others at spacelike separation.
+
+\heading{Assumptions}
+\textbf{A01} translations and proper orthochronous Lorentz invariance of law and vacuum (imported); finite invariant speed.\\
+\textbf{A02} momenta in the forward cone, $s\ge s_0>0$ (new); one-particle masses isolated and simple.\\
+\textbf{A03} positive norm (new; weakened in F02).\\
+\textbf{A04} finitely many local fields with $[Q,\chi_k]=-q\chi_k$, $Q|0\rangle=0$ (new).\\
+\textbf{A05} $\chi_k^\dagger|0\rangle$ span all one-particle states of charge $q$, $\chi_k|0\rangle$ all of charge $-q$ (new).\\
+\textbf{A06} (couplings) a Hermitian Lagrangian, finitely many derivatives at one point, constant couplings, finitely many scalar, vector and Dirac fields, bosons commuting and spinors anticommuting, normal ordered, $H,\mathbf P,Q$ built by the canonical rules.
+
+Forbidden: the CPT theorem, equal masses. STO was not consulted; its causal cone would only supply the finite speed (P110).
+
+\newpage\banner{F01 / TWO-POINT WEIGHTS}
+\titleline{Locality makes the two weights equal}
+\heading{Spin 0}
+By A01--A04 (K\"all\'en--Lehmann form, imported)
+\[
+\langle\chi_k(x)\chi_l^\dagger(y)\rangle=\int d\rho^+_{kl}(s)\,\Delta^+_s(x-y),\qquad
+\langle\chi_l^\dagger(y)\chi_k(x)\rangle=\int d\rho^-_{kl}(s)\,\Delta^+_s(y-x).
+\]
+For spacelike $z$, $\sigma=\sqrt{-z^2}$,
+\[
+\Delta^+_s(\pm z)=W_s(\sigma)=\frac{\sqrt s\,K_1(\sqrt s\,\sigma)}{4\pi^2\sigma}
+=\frac1{4\pi^2}\int_0^\infty du\,e^{-u\sigma^2}e^{-s/4u}.
+\]
+A local commutator gives $\int d\Delta\rho\,W_s=0$ with $\Delta\rho=\rho^+-\rho^-$. Exchange the integrals: with $L(\tau)=\int e^{-s\tau}d\Delta\rho(s)$, finite since $s\ge s_0>0$,
+\[
+\int_0^\infty du\,e^{-u\sigma^2}L(1/4u)=0\quad\text{for all }\sigma>0 .
+\]
+Uniqueness of the Laplace transform gives $L=0$, and a second use gives $\Delta\rho=0$:
+\[
+\boxed{\rho^+_{kl}(s)=\rho^-_{kl}(s).}
+\]
+No equation of motion and no free field is used. For an unstable particle this says that the line shapes are equal.
+
+\heading{One Dirac-type field}
+$\langle\psi(x)\bar\psi(y)\rangle=\int(i\partial\!\!\!/\rho_V+i\partial\!\!\!/\gamma_5\rho_A+\rho_S+i\gamma_5\rho_P)\Delta^+_s(x-y)$, and $-\langle\bar\psi(y)\psi(x)\rangle$ has the same form with $\rho'_X$ and $\Delta^+_s(y-x)$. The matrices $1,\gamma_5,\gamma^\mu,\gamma^\mu\gamma_5$ are independent. A local anticommutator then gives $\rho_X=\rho'_X$ for $X=V,A,S,P$: for the terms with $\gamma^\mu$, a function with zero gradient that vanishes at infinity is zero. Parity violation changes nothing.
+
+\heading{The free field}
+For $\varphi=\sum_i\alpha_i a_i+\sum_j\beta_j b_j^\dagger$ (Fourier integrals understood), locality reads
+\[\textstyle\sum|\alpha_i|^2W_{m_i^2}=\sum|\beta_j|^2W_{m_j'^2}.\]
+So the weighted mass spectra agree. Weights count vectors reached by the field. Two species $a$ of weight 1 and one $b$ of weight $\sqrt2$ give a local field, but then A05 fails.
+
+\newpage\banner{F02 / COUNTING STATES}
+\titleline{From weights to particles}
+\heading{Spin 0}
+At an isolated mass, $\rho^+_{kl}(m^2)$ is the Gram matrix of the vectors $\chi^\dagger|0\rangle$, and $\rho^-_{lk}$ that of the $\chi|0\rangle$. By A05 and a nondegenerate metric, each rank is the number of states:
+\[
+\boxed{N_{+q}(m)=N_{-q}(m).}
+\]
+\heading{Spin $1/2$}
+With $p^2=m^2\ne0$ the Gram matrices are $M_\pm\gamma^0$, where
+\[
+M_+=p\!\!\!/\rho_V+p\!\!\!/\gamma_5\rho_A+\rho_S+i\gamma_5\rho_P,\qquad
+M_-=p\!\!\!/\rho'_V+p\!\!\!/\gamma_5\rho'_A-\rho'_S-i\gamma_5\rho'_P .
+\]
+Anticommutators give $M_-=-\gamma_5M_+\gamma_5$; commutators, $\rho'=-\rho$, give $M_-=\gamma_5M_+\gamma_5$. The rank is the same, so again $N_{+q}=N_{-q}$.
+
+\heading{Positive norm and statistics are not used}
+The Laplace argument holds for signed measures. So an indefinite, nondegenerate metric changes nothing, with A02 kept. The wrong statistics only flips the sign of $\rho'$, which keeps the rank. (With positive norm the wrong choice forces both sides to vanish.)
+
+\heading{Why the charge and every state matter}
+\textit{Charge of the field.} One species $a$, no antiparticle, field $\chi=a+a^\dagger$: local, creates every particle, $Q=qN_a$ conserved, and no partner.\\
+\textit{Every state created.} Two species $a,a'$ of metric $\pm1$ and the field $a+a'$: local, $\rho^+=0$, no partner. More simply, add to any theory a species that no field creates.\\
+\textit{Charge at all.} A real field is local and its particle is its own antiparticle. Two real fields of different masses combined as $(\phi_1+i\phi_2)/\sqrt2$ carry no conserved charge.
+
+\newpage\banner{F03 / REMOVING PREMISES}
+\titleline{Models with unequal masses}
+\heading{No locality}
+Free species $a$ (mass $m$, charge $q$) and $b$ (mass $m'$, charge $-q$) form a positive, Poincar\'e-invariant theory, even P and T invariant. The charged fields create all states, but $[\varphi,\varphi^\dagger]=W_{m^2}-W_{m'^2}\ne0$ for $\varphi=a+b^\dagger$.
+
+\heading{No relativity, same light speed}
+\[
+\mathcal L=|(\partial_t-iA)\Phi|^2-|\nabla\Phi|^2-\Phi^\dagger M^2\Phi,\quad A=\begin{pmatrix}1&0\\0&0\end{pmatrix},\ M^2=\begin{pmatrix}4&1\\1&9\end{pmatrix}.
+\]
+$\Phi$ has two charged components. The energy is $\int(|\partial_t\Phi|^2+|\nabla\Phi|^2+\Phi^\dagger(M^2-A^2)\Phi)>0$, and the fields are local, since lower-order terms do not change the propagation cone (standard). The frequencies solve
+\[
+P(E,k^2)=((E-1)^2-k^2-4)(E^2-k^2-9)-1=0.
+\]
+No shift $H\to H-cQ$ makes the particle and antiparticle rest energies equal, and the inertial masses differ (exact gcd and resultant checks).
+
+\heading{No finite speed}
+A Galilean Schr\"odinger field is local at equal times and needs no antiparticle; one may be added with any mass.
+
+\heading{No lowest energy}
+Spin $1/2$: $\psi=a\,u\,e^{-ipx}+c\,v\,e^{ipx}$, with $c$ removing quanta of energy $-E$, is local with positive norm (P130/F03). The quanta $c$ carry charge $+q$: there is no state of charge $-q$.\\
+Spin 0, positive norm: a partner of charge $-q$ still exists, possibly with negative energy. The count fails: $\chi=a\,e^{-ipx}+c\,e^{ipx}+\sqrt2\,b^\dagger e^{ipx}$ is local, two charge-$q$ states face one.\\
+Spin 0 with neither: $\chi=a\,e^{-ipx}+c\,e^{ipx}$, $[c,c^\dagger]=-1$, is local and there is no charge $-q$ state at all.
+
+\heading{Infinitely many components, free fields}
+Keep positive norm, and let the fields create every particle (A05). Let $f=\langle[\chi(x),\chi^\dagger(0)]\rangle$ be tempered, on finitely many mass shells. It solves $\prod(\Box+m_i^2)f=0$ and vanishes for $|\mathbf x|>|t|$, so its Cauchy data are derivatives of $\delta$. Hence $\tilde f=\sum\delta(E^2-\omega_i^2)\,{\rm sign}\,E\,(\alpha_i(\mathbf k)+E\beta_i(\mathbf k))$ with polynomials $\alpha_i,\beta_i$. Without an antiparticle at $m_i$, $\alpha_i=\omega_i\beta_i$; $\omega_i=\sqrt{k^2+m_i^2}$ is not rational, so both vanish. Every particle mass is also an antiparticle mass. Such fields can still lack CPT symmetry [6, abstract].
+
+\newpage\banner{F04 / COUPLINGS}
+\titleline{CPT for local couplings}
+Let $\Theta$ be antiunitary with $\phi(x)\to\phi^\dagger(-x)$, $A_\mu\to-A_\mu^\dagger(-x)$, $\psi\to i\gamma_5\psi^*(-x)$ (Dirac representation). Each derivative gives $-1$. For $\Gamma=1,i\gamma_5,\gamma^\mu,\gamma^\mu\gamma_5,\sigma^{\mu\nu}$, with $n=0,0,1,1,2$ indices, the Fermi reordering and the matrix identity $-\gamma_5^T(\gamma^0\Gamma)\gamma_5^*=(-1)^n\gamma^0\Gamma$ give
+\[
+\Theta(\bar\psi_1\Gamma\psi_2)(x)\Theta^{-1}=(-1)^n(\bar\psi_1\Gamma\psi_2)^\dagger(-x).
+\]
+$\psi^c=C\bar\psi^T$ obeys the same rule, which covers $\psi^TC\Gamma\psi$. The invariant tensors $\eta$ and $\epsilon$ have even rank, so a scalar term has an even total number of indices. Hence $\Theta\mathcal L(x)\Theta^{-1}=\mathcal L^\dagger(-x)=\mathcal L(-x)$. The canonical brackets of scalars and spinors are preserved, so $\Theta H\Theta^{-1}=H$, $\Theta Q\Theta^{-1}=-Q$, $\Theta\mathbf J\Theta^{-1}=-\mathbf J$ (vector fields with constraints were not checked). With an invariant vacuum,
+\[
+\boxed{m(\bar X)=m(X),\quad q(\bar X)=-q(X),\quad G_{\bar X}(z)=G_X(z),}
+\]
+where $G_X(z)=\langle X|(z-H)^{-1}|X\rangle$. So total widths are equal. A uniform external $B$ has $-A(-x)=A(x)$, so magnetic moments are opposite and $|q/m|$ and $g$ are equal.
+
+\heading{Premises of this symmetry}
+A constant axial vector term $b_\mu\bar\psi\gamma^\mu\gamma_5\psi$ breaks it. So does $g(x)\phi^\dagger\phi$ with $g=1+\theta(x^0)\theta(x^2)e^{-1/x^2}$, which keeps Lorentz invariance, and $ig\phi^3+J\phi$, which drops Hermiticity. For commuting spinors no $\psi\to M\psi^*$ works: the free action needs $M^TM^*=-1$, but $M^TM^*=(M^\dagger M)^T\ge0$.
+
+\heading{Partial widths}
+With final-state matrix $S=T^2$, CPT and unitarity give $A=Tr$, $\bar A=Tr^*$ (Watson form, imported). For $T=\frac15\left(\begin{smallmatrix}3&4i\\4i&3\end{smallmatrix}\right)$, $r=(1,i)$: $|A|^2=(\frac1{25},\frac{49}{25})$ and $|\bar A|^2=(\frac{49}{25},\frac1{25})$. Totals agree, partial rates do not. C or CP symmetry would force equal masses without locality, but neither is forced, and nature breaks both.
+
+\newpage\banner{ROUTES, TESTS AND LIMITS}
+\titleline{Comparison, experiment and open questions}
+\heading{Alternative routes}
+F01--F02 and F04 share relativity and locality but differ otherwise: F01 uses no Lagrangian, F04 uses no lowest energy and no creating-field count. F04 gives more (widths, moments) for a narrower class.
+
+\heading{Verification}
+Run \texttt{python experiments/R261/check.py}: exact matrix identities, exact rank, gcd and resultant checks, a few Bessel identities at chosen points to high precision, and the reviewer's checks. The Laplace, rank and Cauchy-data proofs are not machine-checked. No simulation and no new measurement.
+
+\heading{Experimental constraints (cited, not fitted)}
+\begin{center}\small
+\begin{tabular}{lll}
+quantity & published value & depth\\ \hline
+$|m_{K^0}-m_{\bar K^0}|$ & $<4.0\times10^{-19}$ GeV, 95\% CL, equal widths assumed & [7], section read\\
+$-(q/m)_p/(q/m)_{\bar p}$ & $1.000\,000\,000\,003(16)$ & [8], abstract\\
+antihydrogen 1S--2S & agrees with hydrogen at $2\times10^{-12}$ & [9], abstract
+\end{tabular}
+\end{center}
+A confirmed difference would break the premises without saying which. Once external long-range fields and their sources are excluded, one that changed with the velocity or orientation of the apparatus would show that relativity fails. Without that exclusion it would not: a relativistic law with a long-range vector field sourced by the surroundings gives a velocity-dependent split. One that showed no such change would leave the failed premise unknown: nonlocality, a species that no field creates, or a preferred frame with small velocity dependence would all allow it.
+
+\heading{Corrections}
+An internal review by a separate worker (not peer review) found that the first version omitted that the creating field must carry the charge, used a coupling for homogeneity that also broke relativity, and claimed that a frame-independent difference would point to nonlocality. All three were corrected, with further gaps (R261 run record). A second round of the same review confirmed the new proofs and found errors in the summaries, which were corrected; those last edits were not reviewed.
+
+\heading{Open questions}
+Locality of fields is assumed; a derivation from locality of observables, and so from no-signalling, was not made. Charged states of gauge theories have no local gauge-invariant creating field and are not covered by F01--F02. Also open: massless particles; several spin-$1/2$ fields and higher spins in F02; interacting infinite multiplets; consistent interacting nonlocal Lorentz-invariant theories with unequal masses [2--5]; an invariant law with a non-invariant vacuum. The next decisive step is a proof from observables alone.
+
+\heading{References}
+{\small\sloppy [1] Greenberg, arXiv:hep-th/9707220. [2] Greenberg, arXiv:hep-ph/0201258; arXiv:1105.0927. [3] Chaichian, Dolgov, Novikov, Tureanu, arXiv:1103.0168 (abstract). [4] D\"utsch, Gracia-Bond\'ia, arXiv:1204.2654 (in part). [5] Colladay, Kosteleck\'y, arXiv:hep-ph/9809521 (abstract). [6] Oksak, Todorov, doi:10.1007/BF01645900. [7] PDG 2024, CPT invariance tests in neutral kaon decay. [8] BASE, arXiv:2311.16006. [9] ALPHA, doi:10.1038/s41586-018-0017-2.\par}
+Also used: P110/F02, P130/F03, P133/F03, R261.
+\finalpage
+\end{document}

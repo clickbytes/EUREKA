@@ -1153,6 +1153,106 @@
    "text": "The solid stores elastic energy",
    "origin": "imported",
    "class": "law"
+  },
+  "TIM": {
+   "text": "The material does not change with time",
+   "origin": "new",
+   "class": "domain"
+  },
+  "CAU": {
+   "text": "The material responds only after the field acts",
+   "origin": "imported",
+   "class": "law"
+  },
+  "DEC": {
+   "text": "The response to a short pulse dies away",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NIP": {
+   "text": "No part of the response is instantaneous",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NDC": {
+   "text": "The material does not conduct direct current",
+   "origin": "new",
+   "class": "domain"
+  },
+  "PAS": {
+   "text": "The material only absorbs energy",
+   "origin": "new",
+   "class": "domain"
+  },
+  "RVS": {
+   "text": "One reversal of the motion keeps the resting state and the chosen variables, up to signs",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "STT": {
+   "text": "The resting state does not change in time",
+   "origin": "new",
+   "class": "domain"
+  },
+  "LES": {
+   "text": "The start differs from the resting state only through the chosen variables",
+   "origin": "new",
+   "class": "domain"
+  },
+  "CJF": {
+   "text": "Fluxes are rates of the variables and forces are entropy slopes of the same variables",
+   "origin": "new",
+   "class": "definition"
+  },
+  "CSY": {
+   "text": "The broken symmetry is continuous",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "SYM": {
+   "text": "That symmetry is exact",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "BRK": {
+   "text": "The state is ordered",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SHR": {
+   "text": "Forces are short-ranged and do not depend on the size of the system",
+   "origin": "new",
+   "class": "law"
+  },
+  "INR": {
+   "text": "Inertia does not vanish at long wavelength",
+   "origin": "new",
+   "class": "law"
+  },
+  "GLB": {
+   "text": "No gauge field is coupled to the symmetry",
+   "origin": "new",
+   "class": "domain"
+  },
+  "LFC": {
+   "text": "Fields of definite charge commute or anticommute at spacelike separation",
+   "origin": "new",
+   "class": "law"
+  },
+  "CHF": {
+   "text": "The creating field lowers the charge",
+   "origin": "new",
+   "class": "definition"
+  },
+  "CRE": {
+   "text": "Every particle is created by such a field",
+   "origin": "new",
+   "class": "law"
+  },
+  "CHG": {
+   "text": "A charge is conserved",
+   "origin": "new",
+   "class": "law"
   }
  },
  "laws": {
@@ -2817,6 +2917,174 @@
     "ENE": [
      "REDUNDANT",
      "experiments/R256/F03.md"
+    ]
+   }
+  },
+  "FR37": {
+   "title": "Refraction and absorption (relations without subtraction)",
+   "answer": "A linear response that follows its cause, dies away and has no instantaneous part ties the two together. Thermal balance and passivity are not needed.",
+   "status": "reviewed",
+   "page": "reconstruction/FR37.md",
+   "run": "experiments/R258/RUN-001.md",
+   "review": "experiments/R258/review.md",
+   "verdicts": {
+    "LRS": [
+     "NEEDED",
+     "experiments/R258/F04.md"
+    ],
+    "TIM": [
+     "NEEDED",
+     "experiments/R258/F04.md"
+    ],
+    "CAU": [
+     "NEEDED",
+     "experiments/R258/F01.md"
+    ],
+    "DEC": [
+     "NEEDED",
+     "experiments/R258/F01.md"
+    ],
+    "NIP": [
+     "NEEDED",
+     "experiments/R258/F02.md"
+    ],
+    "NDC": [
+     "NEEDED",
+     "experiments/R258/F02.md"
+    ],
+    "PAS": [
+     "REDUNDANT",
+     "experiments/R258/F04.md"
+    ]
+   }
+  },
+  "FR38": {
+   "title": "Equal cross effects (flux later, force at the start)",
+   "answer": "A reversal of the motion that keeps the resting state and the chosen quantities up to a sign makes cross effects equal at first order. A thermal state is needed only to name the forces.",
+   "status": "reviewed",
+   "page": "reconstruction/FR38.md",
+   "run": "experiments/R259/RUN-001.md",
+   "review": "experiments/R259/review.md",
+   "verdicts": {
+    "RVS": [
+     "NEEDED",
+     "experiments/R259/F04.md"
+    ],
+    "STT": [
+     "NEEDED",
+     "experiments/R259/F04.md"
+    ],
+    "LES": [
+     "NEEDED",
+     "experiments/R259/F04.md"
+    ],
+    "CJF": [
+     "NEEDED",
+     "experiments/R259/F02.md"
+    ],
+    "LRS": [
+     "NEEDED",
+     "experiments/R259/F04.md"
+    ],
+    "CSB": [
+     "REDUNDANT",
+     "experiments/R259/F01.md"
+    ],
+    "SLL": [
+     "REDUNDANT",
+     "experiments/R259/F02.md"
+    ]
+   }
+  },
+  "FR39": {
+   "title": "Massless modes (classical route)",
+   "answer": "An exact continuous symmetry that the ordered state does not share gives modes whose energy goes to zero, if forces are short-ranged, inertia does not vanish and no gauge field is coupled.",
+   "status": "reviewed",
+   "page": "reconstruction/FR39.md",
+   "run": "experiments/R260/RUN-001.md",
+   "review": "experiments/R260/review.md",
+   "verdicts": {
+    "CSY": [
+     "NEEDED",
+     "experiments/R260/F01.md"
+    ],
+    "SYM": [
+     "NEEDED",
+     "experiments/R260/F04.md"
+    ],
+    "BRK": [
+     "NEEDED",
+     "experiments/R260/F02.md"
+    ],
+    "SHR": [
+     "NEEDED",
+     "experiments/R260/F01.md"
+    ],
+    "INR": [
+     "NEEDED",
+     "experiments/R260/F01.md"
+    ],
+    "GLB": [
+     "NEEDED",
+     "experiments/R260/F04.md"
+    ],
+    "HOM": [
+     "REDUNDANT",
+     "experiments/R260/F02.md"
+    ],
+    "REL": [
+     "REDUNDANT",
+     "experiments/R260/F02.md"
+    ],
+    "ACT": [
+     "REDUNDANT",
+     "experiments/R260/F01.md"
+    ]
+   }
+  },
+  "FR40": {
+   "title": "Equal mass of particle and antiparticle (two-point route)",
+   "answer": "Relativity and local charged fields that create every particle force a partner of equal mass and opposite charge, shown for spin 0 and one Dirac field. Partial decay rates may still differ.",
+   "status": "reviewed",
+   "page": "reconstruction/FR40.md",
+   "run": "experiments/R261/RUN-001.md",
+   "review": "experiments/R261/review.md",
+   "verdicts": {
+    "LFC": [
+     "NEEDED",
+     "experiments/R261/F03.md"
+    ],
+    "CHF": [
+     "NEEDED",
+     "experiments/R261/F01.md"
+    ],
+    "CRE": [
+     "NEEDED",
+     "experiments/R261/F05.md"
+    ],
+    "REL": [
+     "NEEDED",
+     "experiments/R261/F03.md"
+    ],
+    "FIN": [
+     "NEEDED",
+     "experiments/R261/F03.md"
+    ],
+    "CHG": [
+     "NEEDED",
+     "experiments/R261/F01.md"
+    ],
+    "BND": [
+     "NEEDED",
+     "experiments/R261/F03.md"
+    ],
+    "PSN": [
+     "REDUNDANT",
+     "experiments/R261/F01.md"
+    ],
+    "HOM": [
+     "UNRESOLVED",
+     "experiments/R261/F03.md"
     ]
    }
   }

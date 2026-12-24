@@ -1,0 +1,80 @@
+{
+  "paper": "P150",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Translation and proper orthochronous Lorentz invariance of law and vacuum; finite invariant speed.",
+    "A02": "Momenta in the forward cone with s≥s0>0; one-particle masses isolated and simple.",
+    "A03": "Positive norm of states.",
+    "A04": "Finitely many fields with [Q,χ]=−qχ, Q|0>=0, commuting or anticommuting with each other and their adjoints at spacelike separation.",
+    "A05": "χ†|0> span all one-particle states of charge q and χ|0> all of charge −q.",
+    "A06": "Hermitian Lagrangian with finitely many derivatives at one point, constant couplings, finitely many scalar, vector and Dirac fields, spin–statistics, normal ordering, canonical H, P, Q."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Two-point weights of local charged fields",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "P130/F03"
+      ],
+      "expression": "ρ+_kl(s)=±ρ−_kl(s); for one Dirac-type field ρ_X=±ρ'_X",
+      "domain": "spin 0 (finitely many fields) and one Dirac-type field, mass gap",
+      "check": "R261"
+    },
+    {
+      "id": "F02",
+      "model": "Counting of one-particle states",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A05"
+      ],
+      "expression": "N_{+q}(m)=N_{−q}(m)",
+      "domain": "isolated simple mass, nondegenerate metric (positivity not needed)",
+      "check": "R261"
+    },
+    {
+      "id": "F03",
+      "model": "Countermodels",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "F02",
+        "P110/F02",
+        "P130/F03",
+        "P133/F03"
+      ],
+      "expression": "two free species; P(E,k²)=((E−1)²−k²−4)(E²−k²−9)−1; Galilean fields; unfilled Dirac sea; free infinite-component fields keep equal masses",
+      "domain": "each model drops the premise named in the paper",
+      "check": "R261"
+    },
+    {
+      "id": "F04",
+      "model": "CPT for local couplings",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A06"
+      ],
+      "expression": "ΘL(x)Θ⁻¹=L(−x); G_X̄(z)=G_X(z); q→−q, J→−J",
+      "domain": "formal perturbative level; spins 0, 1/2 and vector fields; vector constraints not checked",
+      "check": "R261"
+    },
+    {
+      "id": "F05",
+      "model": "Partial widths",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F04"
+      ],
+      "expression": "A=Tr, Ā=Tr*, equal totals, unequal channels",
+      "domain": "two-channel amplitude model with CPT and unitarity; not a field theory",
+      "check": "R261"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P147 / REVISION 1}
+\input{../style.tex}
+\usepackage{array}
+\newcommand{\Rea}{\mathrm{Re}\,}
+\newcommand{\Ima}{\mathrm{Im}\,}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the link between refraction and absorption?}
+\textit{A conditional reconstruction of the Kramers--Kronig relations and of what they do not give}
+
+\heading{Abstract}
+We ask which premises tie the refraction of a material at one frequency to its absorption at all others, without assuming the relations or analyticity in frequency. A linear, time-independent response that follows its cause and dies away is analytic in the upper half frequency plane, and the relations follow if no part of it is instantaneous. Passivity of a linear response with a quiet remote past implies causality. A signal front moves no faster than $c$ in a linear, time-independent, causal, local, nonmagnetic medium with a regular kernel and non-negative instantaneous susceptibility, whether or not the refractive index is analytic. The relations for the index need a permittivity without zeros in the upper half plane. All results are conditional, and the ingredients are known physics and standard function theory.
+
+\heading{Question, prior knowledge and scope}
+Kronig (1926) and Kramers (1927) obtained the relations from dispersion theory, and Titchmarsh's theorem connects them with causality for square-integrable functions. These statements are from memory; no historical source was opened. Dolgov, Kirzhnits and Maksimov [1] reviewed the sign of the static permittivity (abstract seen through a search). We claim no novelty. The domain is classical linear response of homogeneous media. Titchmarsh's theorem, the Nevanlinna representation and the Schwartz kernel theorem are imported.
+
+\heading{Definitions}
+The drive $f(t)$ is the electric field $E$ and the response is $p=P/\varepsilon_0$. Fields go as $e^{-i\omega t}$. The kernel $K(\tau)$ (s$^{-1}$) is the response a time $\tau$ after a short pulse, $p(t)=\int K(\tau)f(t-\tau)\,d\tau$, and
+\[\chi(\omega)=\int_0^\infty K(\tau)e^{i\omega\tau}d\tau\quad\text{(no units)},\qquad\varepsilon=1+\chi,\qquad n=\sqrt\varepsilon .\]
+$\chi_\infty$ is the coefficient of $\delta(\tau)$ in $K$, $\sigma$ (S/m) the dc conductivity, $\omega_p^2=Nq^2/(\varepsilon_0 m)$ (s$^{-2}$) for $N$ charges per volume.
+
+\heading{Assumptions}
+\textbf{A01}: linear, continuous response; medium constant in time; $K=0$ for $\tau<0$.\\
+\textbf{A02}: the response to the freely set drive dies away: apart from $\chi_\infty\delta$ and a constant dc tail $\sigma/\varepsilon_0$, $K$ is integrable. Unsubtracted relations also take no $\delta$ or derivative of it.\\
+\textbf{A03}: passivity, $\int_{-\infty}^Tf\dot p\,dt\ge0$, and a quiet past, $p\to0$ as $t\to-\infty$ for a drive that was zero.\\
+\textbf{A04}: real kernel; for the sum rule inertia, $K(0^+)=0$, $K'(0^+)=\omega_p^2$, with $K',K''$ integrable.\\
+\textbf{A05}: for waves, a homogeneous nonmagnetic medium; response at a point only; $K=\chi_\infty\delta+K_r$ with $K_r(0^+)$ finite and $K_re^{-s\tau},K_r'e^{-s\tau}$ integrable.\\
+No premise of the STO module is used.
+
+\newpage\banner{F01 / FROM CAUSE TO ANALYTICITY}
+\titleline{Analyticity needs cause and a growth condition}
+\textbf{1.} Let $K=0$ for $\tau<0$ and $\int|K|e^{-s\tau}d\tau<\infty$. For $\Ima\omega\ge s$, $|e^{i\omega\tau}|\le e^{-s\tau}$, so the integral converges uniformly, $\chi$ is continuous and bounded there, and analytic inside (Morera). Approximating $Ke^{-s\tau}$ by a smooth $h$ of compact support and integrating by parts shows $\chi\to0$ as $|\omega|\to\infty$ there.
+
+\textbf{2.} The exact condition for an absolutely convergent transform in the whole upper half plane is
+\[\boxed{\int_0^\infty|K|e^{-s\tau}d\tau<\infty\quad\text{for every }s>0 .}\]
+Integrability at $s=0$ is stronger; it adds boundedness and decay up to the real axis.
+
+\textbf{3.} With $K(0^+)=k_0$, $K'(0^+)=k_1$ and $K',K''$ integrable, two integrations by parts give $\chi=ik_0/\omega-k_1/\omega^2+o(\omega^{-2})$.
+
+\textbf{4.} Analyticity alone is not causality: $e^{-i\omega\tau_0}/(1-i\omega)$ is analytic above, grows like $e^{\tau_0\,\Ima\omega}$, and its kernel starts before the drive.
+
+\heading{Passivity gives cause before effect}
+Let $f_0$ vanish before $T$, let $f_1$ vanish after $T$ and in the remote past, and drive with $f_0+\lambda f_1$. Up to $T$ only $\lambda f_1$ acts, so for all real $\lambda$
+\[0\le\lambda\int_{-\infty}^Tf_1\dot p_0\,dt+\lambda^2\int_{-\infty}^Tf_1\dot p_1\,dt .\]
+Hence $\int^Tf_1\dot p_0=0$ for every $f_1$, $p_0$ is constant before $T$, and by the quiet past $p_0=0$. Time independence is not used. With it, a real and integrable kernel, the two drives $\Rea e^{-i\omega t}$, $\Ima e^{-i\omega t}$, $\omega=u+iv$, $v>0$, give total work $e^{2vT}\,\Ima(\omega\chi)/2v\ge0$. So $\omega\chi$, not $\chi$, is a Herglotz function.
+
+\heading{Countermodels}
+\begin{center}\small
+\begin{tabular}{p{0.22\linewidth}p{0.7\linewidth}}
+dropped & model keeping the other premises\\ \hline
+cause before effect & $K=e^{-|\tau|}/2$, $\chi=1/(1+\omega^2)$: pole at $i$\\
+decay & $\ddot x-x=f$: $K=\sinh\tau$, transform only for $\Ima\omega>1$\\
+linearity (causality) & $p=a\,f$, $a=1$ if $\int f^2>1$, else $2$: passive and acausal\\
+passivity (causality) & $K=e^{-|\tau|}/2$\\
+quiet past & $p=\int_{-\infty}^{\infty}f\,dt$: $\dot p=0$, acausal
+\end{tabular}
+\end{center}
+
+\newpage\banner{F02 / THE RELATIONS}
+\titleline{The exact condition, conductors and passive media}
+\heading{The large half circle}
+Let $\chi$ be analytic above, bounded and continuous up to the axis, H\"older at the real point $\omega$. Integrate $\chi(z)/(z-\omega)$ along the axis, over a small half circle above $\omega$ and a large one of radius $R$. The small one gives $-i\pi\chi(\omega)$ and the large one $i\int_0^\pi\chi(Re^{i\theta})d\theta+o(1)$. Hence
+\[\frac1{\pi i}P\!\!\int\frac{\chi(x)}{x-\omega}dx=\chi(\omega)-c\quad\Longleftrightarrow\quad\frac1\pi\int_0^\pi\chi(Re^{i\theta})\,d\theta\to c .\]
+For A01, A02 without instantaneous part, $c=0$. For a real kernel this gives the forms over $x>0$ on the final page. Decay on the real axis is not necessary: a pure delay obeys the relations.
+
+\heading{What is left free}
+$K$ and $K+a\delta$ have the same absorption: one constant. $K+a\delta''$ adds $-a\omega^2$, also without absorption, so more can be free. If two functions grow slower than $\omega^m$ and have equal $\Ima\chi$, their difference is real on the axis, reflects to an entire function, and is a real polynomial of degree below $m$.
+
+\heading{Conductor}
+$K\to\sigma/\varepsilon_0$ gives $\chi=\chi_1+i\sigma/\varepsilon_0\omega$ with $\chi_1$ as above. Since $P\!\int dx/x(x-\omega)=0$, the relation for $\Rea\chi$ is unchanged and that for $\Ima\chi$ gains $\sigma/\varepsilon_0\omega$. Drude: $\chi=-\omega_p^2/(\omega^2+i\Gamma\omega)$. Lossless lines and free carriers hold as distributions.
+
+\heading{Passive media}
+The representation theorem (imported) then reads, for a real kernel,
+\[\chi=\chi_\infty+\int_{[0,\infty)}\frac{d\nu(x)}{x^2-\omega^2},\quad\chi_\infty\ge0,\ \nu\ge0,\ \int\frac{d\nu}{1+x^2}<\infty .\]
+$\chi$ tends to $\chi_\infty$ along every ray in the upper half plane, so only one constant is free. It need not vanish: $\chi=1$ is passive.
+
+\heading{Sum rule}
+Under cause before effect, A04 and no derivative of $\delta$ in $K$, $\chi=-(\omega_p^2+\int K''e^{i\omega\tau}d\tau)/\omega^2$, so
+\[\int_0^Xx\,\Ima\chi\,dx=-\int_0^\infty K''(\tau)\,\mathrm{Si}(X\tau)\,d\tau\to\frac\pi2\omega_p^2 .\]
+No passivity and no absolute integrability of $x\,\Ima\chi$ is needed. Countermodels: Debye $K=e^{-\tau}$ (no inertia) diverges; adding $b\tau e^{\tau}$ for $\tau<0$ changes the integral by $b\pi/2$; $K=\sinh\tau$ gives $0$ for the continued $\chi$; a $\delta'$ term makes it diverge; a complex term $ib\tau^2e^{-\tau}$ changes it by $-b$. $K$ itself need not be integrable, so conductors are covered.
+
+\newpage\banner{F03 / CONVERSE AND SIGNALS}
+\titleline{From the relations back, and the speed of a front}
+\heading{Converse}
+Let $H$ be the principal-value Hilbert transform. $H[e^{ix\tau}]=i\,\mathrm{sgn}\,\tau\,e^{i\omega\tau}$. For $\chi-\chi_\infty$ square integrable, the two relations say $H\chi=i\chi$, that is $(1-\mathrm{sgn}\,\tau)K=0$. For a real kernel one relation suffices. For a conductor, the relations read only at $\omega\ne0$ are not enough: $K=(\sigma/2\varepsilon_0)\,\mathrm{sgn}\,\tau$ obeys both. The dc pole must be $1/(\omega+i0)$, so that $\Rea\chi$ carries $(\pi\sigma/\varepsilon_0)\delta(\omega)$.
+
+\heading{Front theorem (A01, A05)}
+$\partial_x^2E=c^{-2}\partial_t^2(E+K*E)$ in $x>0$, $E(0,t)=f(t)$ smooth with compact support in $t>0$, $\varepsilon_\infty=1+\chi_\infty>0$. For $\Ima\omega=s$ large, $\chi_r=\chi-\chi_\infty$ is small, $n$ is analytic there, and
+\[E=\frac1{2\pi}\int_{\Ima\omega=s}\tilde f(\omega)e^{i\omega(nx/c-t)}d\omega .\]
+One integration by parts bounds $\omega\chi_r$, and so $\omega(n-\sqrt{\varepsilon_\infty})$, by a constant. Then
+\[|E|\le Ce^{Bx/c}e^{s(t-\sqrt{\varepsilon_\infty}x/c)} .\]
+Letting $s\to\infty$,
+\[\boxed{E(x,t)=0\quad\text{for }t<\sqrt{\varepsilon_\infty}\,x/c .}\]
+So the front moves at most at $c$ if $\chi_\infty\ge0$. Passivity of the matter implies this; inertia gives $\chi_\infty=0$. Stability and zeros of $\varepsilon$ play no part.
+
+\heading{Each premise}
+$K=-a\delta$, $0<a<1$, is causal and local, its total energy $\varepsilon_0(1-a)E^2/2$ is positive, and waves move at $c/\sqrt{1-a}$. A medium drifting at $v>c$, $\partial_tp+v\partial_xp=-\Gamma p+\alpha E$, obeys the relations at fixed $k$ and carries a disturbance at $v$. The advanced kernel $\alpha e^{-(\tau+T)}\theta(\tau+T)$ puts $E\ne0$ ahead of the light front. Both solutions are analytic in small $\alpha$ with nonzero first derivative there.
+
+\heading{Locality is sufficient, not needed}
+A drift with $v<c$ is nonlocal and not superluminal. The condition broken at $v>c$ is: for $\tau\ge0$, $K(x,\tau)=0$ for $|x|>c\tau$. Now take an unbounded medium, an external source $j$ of compact support, $*$ a convolution in $x$ and $t$, and $E_0=G*j$ the field without the medium. For kernels in that cone that are twice differentiable in $\tau$, start with $K=\partial_\tau K=0$, and have $\int|\partial_\tau^2K|dx$ exponentially bounded, $E=E_0+c^{-2}H*E$ with $H=G*\partial_t^2K$ and $G$ the retarded Green function. The Volterra series converges, and convolutions of functions supported in the forward cone stay in it. So the bound $c$ holds. For general kernels in the cone this is unresolved.
+
+\heading{The refractive index}
+$n$ obeys the relations if $\varepsilon$ has no zero above the axis. A passive medium has none. A gain medium $\chi=-F/(\omega_0^2-\omega^2-i\Gamma\omega)$ with $\omega_0=\Gamma=1$, $F=3$ (units of $\omega_0$) has $\varepsilon=(\omega-i)(\omega+2i)/(\omega^2+i\omega-1)$. No square root of $\varepsilon$ on the real axis obeys the relations, since $N^2=\varepsilon$ with analytic $N$ fails at the simple zero. For $0<F<\omega_0^2$ the relations hold, although with $s=-i\omega$, $q=c^2k^2$,
+\[s^4+\Gamma s^3+(\omega_0^2-F+q)s^2+q\Gamma s+q\omega_0^2=0\]
+has two growing roots for every $q>0$ (Routh column $1,\Gamma,\omega_0^2-F,-q\Gamma F/(\omega_0^2-F),q\omega_0^2$).
+
+\newpage\banner{F04 / EXITS}
+\titleline{Models that drop one premise}
+\heading{Time dependence}
+$p(t)=\int K(t,\tau)f(t-\tau)d\tau$. Each instant has a causal kernel. For periodic $K=\sum K_m(\tau)e^{-im\Omega t}$ with an integrable bound, each $\chi_m$ obeys the relations. But one probe with spectrum $F$ measures
+\[X(\omega)=\frac{P(\omega)}{F(\omega)}=\sum_m\chi_m(\omega-m\Omega)\frac{F(\omega-m\Omega)}{F(\omega)} .\]
+For $K=\cos t\,e^{-\tau}$ and $f=(2t-1)e^{-t}$, $F$ vanishes at $i$ while $P(i)=-11/125$: $X$ has a pole. For $K=(1+b\cos\Omega t)K_0(\tau)$ and $\Omega=2\omega$, the absorbed power depends on the phase $\varphi$ of the drive, $\frac\omega2[\Ima\chi_0+\frac b2\Ima(\chi_0^*e^{2i\varphi})]$.
+
+\heading{Nonlinearity}
+$u=e^{-\tau}*f$, $p=u^3$. The response at the drive frequency, amplitude $A$, is $D=3A^2/4(1-i\omega)^2(1+i\omega)$, with a pole at $i$. The relations fail at fixed amplitude.
+
+\heading{Gain}
+Stable gain keeps the relations, with negative absorption. A growing response ($\Gamma<0$) has them only on a line $\Ima\omega=s>|\Gamma|/2$. A gain-slab case with a pole above the axis is discussed as lasing in [2].
+
+\heading{Spatial dispersion}
+At fixed real $k$, with $\int\!\!\int|K|$ finite, the arguments of F01 and F02 apply unchanged. The drive must be free. For longitudinal fields that is the external charge, with response $1/\varepsilon(\omega,k)$. Take
+\[\frac1\varepsilon=1-\frac{3}{1-\omega^2-i\omega}.\]
+It is causal and passive, but $\varepsilon=(\omega^2+i\omega-1)/(\omega-i)(\omega+2i)$ has a pole at $i$, $\varepsilon(0)=-1/2$, and $\Rea\varepsilon$ fails the relations [1].
+
+\heading{Relation to earlier cases}
+\textbf{P115} (light at speed $c$): the vacuum part of the wave operator is assumed; a medium with $\chi_\infty<0$ would be a faster cone. \textbf{P137} (fluids): an instantaneous viscosity is a constant that the relations leave free; a relaxing stress $\kappa/(1-i\omega\tau_0)$ obeys them. \textbf{P136} (fluctuations): classically $S=(2kT/\omega)\chi''$, $\chi''=\Ima\chi$, for one variable. The relations need no temperature.
+
+\heading{One experiment, with its limits}
+Leshchenko et al. [3] measured both parts of the susceptibility change of dressed argon at Fano resonances with XUV interferometry. The measured phase agreed with the reconstruction from absorption; the paper quotes no discrepancy number in the text read (figures not viewed). A simple model of the time-dependent medium allows a failure, and the authors argue that their probe spectrum meets, approximately, the condition under which none is expected. No violating case was measured. The window is finite and gain is not tested. For signals, Stenner et al. [4] (abstract) detected information through a fast-light medium slightly later than through vacuum, while the group velocity far exceeded $c$. A detection time is not the mathematical front; its scope is disputed [5].
+
+\newpage\banner{F05 / PREMISES AND CHECKS}
+\titleline{Which premises were shown to be needed}
+A verdict holds only inside its result and its listed premises. NEEDED: a model breaks it and keeps the others. REDUNDANT: proved. ``Not used'' means the theorem never uses it.
+{\small
+\begin{tabular}{>{\raggedright}p{0.24\linewidth}p{0.69\linewidth}}
+result & premises\tabularnewline \hline
+unsubtracted relations & NEEDED: linearity; time independence (for the one-probe ratio); cause before effect; decay; no instantaneous part; real response (forms over $x>0$); no dc conductivity ($\Ima$ from $\Rea$). REDUNDANT: no dc conductivity ($\Rea$ from $\Ima$); time independence (per instant or periodic harmonic); point response (fixed $k$); passivity; equilibrium\tabularnewline
+causality from relations, conductor & NEEDED: dc pole $1/(\omega+i0)$. UNRESOLVED: square integrability\tabularnewline
+causality from passivity & NEEDED: linearity; passivity; quiet past. REDUNDANT: time independence\tabularnewline
+passive medium & REDUNDANT: causality (given linearity and quiet past); a separate no-growth premise along rays (imported). NEEDED for unsubtracted form: no instantaneous part\tabularnewline
+relations for $n$ & NEEDED: no zero of $\varepsilon$ above the axis. REDUNDANT: passivity; no growing waves\tabularnewline
+front at most $c$ & NEEDED: cause before effect; kernel in the light cone for $\tau\ge0$; $\chi_\infty\ge0$. REDUNDANT: analytic $n$, stability, passivity; point response for smooth flat-starting cone kernels. UNRESOLVED: point response for general cone kernels; linearity; time independence; no magnetism; regularity\tabularnewline
+sum rule & NEEDED: inertia; cause before effect; decay of $K'$; no derivative of $\delta$; real response. REDUNDANT: passivity
+\end{tabular}}
+\heading{Verification}
+Exact symbolic and rational checks; no simulation and no new measurement. The command\par\texttt{python experiments/R258/check.py}\par runs the author checks and the reviewer's own. They cover rational examples (some with poles moved to rational points), identities and countermodels, not the imported theorems or the general estimates.
+
+\heading{Corrections after internal review}
+A separate worker reviewed the run; this is not peer review. Corrected: the sign of the frequency shift in $X$; a claim that only one constant is free; locality named as needed; the exact large-time condition; the converse for a conductor; a sum rule with an unnecessary condition. The cone-kernel series argument was added afterwards and was confirmed for its class in a second round, which also corrected the light-cone premise and the statements of premises. Earlier failed attempts are in the run record.
+
+\heading{Open questions}
+A front theorem for general cone kernels, nonlinear, time-dependent and diamagnetic media. Removal of the regularity condition. A microscopic reason for $\chi_\infty\ge0$.
+
+\heading{References}
+\small
+{\sloppy [1] Rev. Mod. Phys. 53, 81 (1981); abstract via search. [2] Baranov et al., arXiv:1407.5549. [3] Leshchenko et al., Optica 10, 142 (2023), par.nsf.gov/servlets/purl/10423626. [4] Stenner, Gauthier, Neifeld, Nature 425, 695 (2003), abstract. [5] Nimtz, nature.com/articles/nature02586, abstract.\par}
+EUREKA P115, P136, P137; run R258.
+\finalpage
+\end{document}

@@ -1,0 +1,59 @@
+{
+  "paper": "P147",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Linear continuous response, medium constant in time, no response before the drive.",
+    "A02": "The response to the freely set drive dies away: apart from an instantaneous part and a constant dc tail the kernel is integrable; unsubtracted relations take no instantaneous part.",
+    "A03": "Passivity: work delivered by the material never exceeds work received; quiet remote past.",
+    "A04": "Real kernel; for the sum rule inertia K(0+)=0, K'(0+)=ωp² with K', K'' integrable.",
+    "A05": "For waves: homogeneous nonmagnetic medium, response at a point only, regular kernel after t=0 with an exponential bound."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Cause, growth and passivity",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A03"],
+      "expression": "causal K with ∫|K|e^{-sτ} finite for every s>0 gives χ analytic above; linear passive response with quiet past is causal",
+      "domain": "linear response; time independence not used for causality from passivity",
+      "check": "R258"
+    },
+    {
+      "id": "F02",
+      "model": "Dispersion relations and sum rule",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A04", "F01", "P136/F02"],
+      "expression": "χ−c=(1/πi)P∫χ/(x−ω) iff the arc average of χ tends to c; conductor adds σ/(ε0 ω) to Im χ; ∫x Im χ=πωp²/2",
+      "domain": "χ bounded and continuous to the axis, Hölder at ω; sum rule as improper integral; Herglotz representation imported",
+      "check": "R258"
+    },
+    {
+      "id": "F03",
+      "model": "Converse, front speed and index",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A05", "F02", "P115/F04"],
+      "expression": "E=0 for t<sqrt(1+χ∞)x/c; index relations if ε has no zero above the axis; square-integrable relations imply causality",
+      "domain": "front: χ∞>-1, local regular kernel, or smooth flat-starting kernel inside the light cone for τ≥0; conductor converse needs the pole 1/(ω+i0)",
+      "check": "R258"
+    },
+    {
+      "id": "F04",
+      "model": "Exits",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02"],
+      "expression": "one-probe ratio of a modulated medium, a cubic response and ε against total field need not be analytic; stable gain keeps the relations",
+      "domain": "explicit models only",
+      "check": "R258"
+    },
+    {
+      "id": "F05",
+      "model": "Premise matrix",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03", "F04", "P137/F02"],
+      "expression": "verdicts per result: NEEDED, REDUNDANT or UNRESOLVED",
+      "domain": "relative to the listed premises of each result",
+      "check": "R258"
+    }
+  ]
+}

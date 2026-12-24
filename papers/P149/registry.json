@@ -1,0 +1,59 @@
+{
+  "paper": "P149",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Linear classical fields: continuous exact symmetry of the potential, uniform minimum not invariant under it, action with local equations and no friction, no first-order time term (for the count n_BG), inertia bounded below as k→0, one volume-independent summable coupling, no gauge field.",
+    "A02": "Lattice of finite-dimensional sites, finite-range Hamiltonian, conserved charge from site or cell terms generating a compact group, stationary state invariant under a sublattice of translations, nonzero order parameter.",
+    "A03": "Imported quadratic low-energy theory with first-order term M, inertia g≥0 positive on ker M, stiffness h>0, internal symmetry, no other gapless field.",
+    "A04": "Imported relativistic premises: local fields, positive norm, unique invariant vacuum, conserved current.",
+    "A05": "Positive temperature, finite range, uniformly bounded site operators."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Classical flat directions",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "P121/F02"],
+      "expression": "V''(v)T_a v=0; at least n_BG branches with ω→0",
+      "domain": "linear fluctuations about a uniform static state; a finite speed needs positive gradient stiffness",
+      "check": "R260"
+    },
+    {
+      "id": "F02",
+      "model": "Lattice order and zero energy",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A04"],
+      "expression": "Σ_x ω([τ_t q_x,a])=m, hence spectral weight at E→0 as k→0",
+      "domain": "finite range, Hamiltonian and stationary state invariant under a sublattice of translations; absence of a gap without translations for a unique ground state with uniform bounds; no sharp mode claimed; relativistic form imported",
+      "check": "R260"
+    },
+    {
+      "id": "F03",
+      "model": "Mode count",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01"],
+      "expression": "n_modes=n_BG−rank<[Q_a,Q_b]>/(2V)",
+      "domain": "quadratic theory with h>0; crystal treated separately",
+      "check": "R260"
+    },
+    {
+      "id": "F04",
+      "model": "Exits",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F01", "F02", "P128/F01"],
+      "expression": "plasmon and Higgs gaps; order vanishes for D≤2 at T>0; explicit breaking gives a gap",
+      "domain": "linear examples and finite-range lattice; gauge-invariant statement open",
+      "check": "R260"
+    },
+    {
+      "id": "F05",
+      "model": "Dependence matrix and condensates",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03", "F04", "P144/F05"],
+      "expression": "rubidium magnon power above the field gap 2.04±0.01, against 1 for two linear spin waves; sound linear at low k, no power fitted",
+      "domain": "two different internal states and traps; existing measurements",
+      "check": "R260"
+    }
+  ]
+}
