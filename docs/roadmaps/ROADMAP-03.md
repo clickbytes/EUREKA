@@ -1,6 +1,6 @@
 # Roadmap 3 · Do three kinds of clock keep one time?
 
-2026-12-24 · State: running · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
+2026-12-24 · State: **finished early: the answers were known** · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
 
 ## Changed on 2026-12-24, before any derivation
 

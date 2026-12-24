@@ -47,3 +47,20 @@ Why each direction was chosen. New entries are added at the end. Old ones are no
 
 **Chosen: three clocks.** If STO takes the local form, O6 is its one statement that measurements can reach. Roadmap 1 showed that gravity also makes clocks, and O6 does not mention them. In the comparison of roadmap 2 this option lost, because the closure had to be settled first.
 **Risk:** the likely result is an upper limit and not a new effect.
+
+**Outcome of 3:** finished early. Both questions had known answers. A known lunar limit covers the drift that O6 does not mention. [Session 49](../../FINDINGS/session-49.md)
+**Lesson:** a review of the failure conditions before the work starts costs minutes and can save a whole roadmap. Keep it.
+
+## 4 · One short text about STO · 2026-12-24
+
+**Options:** one corrected text; time in quantum matter; space from order alone; an oscillating drift against lunar data.
+
+| Test | One text | Quantum matter | Space from order | Oscillating drift |
+|---|---|---|---|---|
+| Can it fail? | yes: a reader without context may find rows that cannot be checked | hardly, a few lines answer it | hardly, a remark in R327 answers it | only with a new fit of lunar data, which we cannot do |
+| STO's own claim? | all of it | yes | no | no |
+| Unblocks a decision? | yes, it lists what the author must accept or reject | no | no | no |
+| Paper for an outsider? | a short note that can be checked | unlikely | unlikely | no |
+
+**Chosen: one short text.** Three roadmaps have produced corrections and limits, spread over many files. More calculation inside this project now adds little. The next real information comes from a person outside it.
+**Risk:** an outside physicist may say that STO is known physics with an interpretation. The text should say openly where that is true.

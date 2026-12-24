@@ -1586,3 +1586,17 @@ Unresolved: whether matter in a black hole keeps counting in the average; homoge
 Waiting for the author: global or local form of O5; whether to send the [letter](experiments/R340/letter.md).
 
 Next action: [roadmap 3](docs/roadmaps/ROADMAP-03.md), boxes A1 and A2, then A3 with its review.
+
+## 2026-12-24 · Session 49 · R341, R342, roadmap 3 finished early
+
+[Summary](FINDINGS/session-49.md). [Roadmap 3](docs/roadmaps/ROADMAP-03.md). [T03](docs/STO-T03-CLOCKS.md). Evidence E-296, E-297. Plans: 3b46e4f, b097755.
+
+~~~sh
+.venv/bin/python -B experiments/R341/check.py
+.venv/bin/python -B experiments/R342/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: how the lunar fit treats the mass lost by the Sun. Still waiting for the author: global or local form of O5; the [letter](experiments/R340/letter.md); the wording proposals in T01, T02 and T03.
+
+Next action: [roadmap 4](docs/roadmaps/ROADMAP-04.md), box A1.
