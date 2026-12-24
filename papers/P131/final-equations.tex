@@ -1,0 +1,41 @@
+\titleline{What forces the Carnot bound}
+\small
+All results are conditional on the premises named. $Q_i$ is energy lost by bath $i$, $W$ work delivered, $\eta=W/Q_h$ with $Q_h>0$, $kT=1/\beta$, $S_S$ engine entropy in units of $k$, $F_S=U_S-kTS_S$ at the cold temperature. No relation here is new physics.
+\heading{F01 \quad Classical route (energy balance, Clausius, composition, dissipation, reversibility; in the limit with Clausius for limits)}
+\[
+ \boxed{Q_c+r\,Q_h\le0,\quad 0\le r<1,\quad r=\Theta_c/\Theta_h\ (r>0),\quad\eta\le1-\Theta_c/\Theta_h.}
+\]
+Without reversible cycles (finitely many baths and basic cycles, conduction, Clausius for limits):
+\[
+ \boxed{a_1>\dots>a_n\ge0\ (\text{cold to hot}),\qquad\textstyle\sum a_iQ_i\le0,\quad\text{not unique.}}
+\]
+\heading{F02 \quad Statistical route (preserved measure, additive energy, canonical baths, product start)}
+\[
+ \boxed{\beta_hQ_h+\beta_cQ_c=\Delta S_S-D,\qquad D\ge0,\qquad
+ W=(1-\beta_h/\beta_c)Q_h-\Delta F_S-D/\beta_c.}
+\]
+For $\beta_c>0$, $\Delta F_S\ge0$: $\eta\le1-T_c/T_h$, approached as $N$ swaps grow, not reached by a cycle with heat.
+\heading{F03 \quad Correlated start}
+\[
+ \boxed{\beta_hQ_h+\beta_cQ_c=\Delta S_S+C_0-C_1+\textstyle\sum(D_i^0-D_i^1).}
+\]
+\heading{F04 \quad Exits}
+\[
+ \boxed{W\le\eta_C Q_h+(T_c/T_h)\,\hbar\omega(2\bar n+1)\sinh^2\xi\quad(\text{squeezed hot mode}).}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & relation & bound on $\eta$\\ \hline
+reversible engines, classical premises & $r=\Theta_c/\Theta_h$ & $1-\Theta_c/\Theta_h$\\
+no reversible engines & $\sum a_iQ_i\le0$ & $1-a_h/a_c$, not necessarily tight\\
+canonical baths, product start & identity F02 & $1-T_c/T_h$\\
+correlated start & identity F03 & $\eta_C+kT_c(C_0-C_1)/Q_h$\\
+squeezed hot mode & $D_h^0=\beta_h\Delta E$ & $\eta_C+(T_c/T_h)\Delta E/Q_h$\\
+$\beta_h<0<\beta_c$ & identity F02 & $1+|\beta_h|/\beta_c>1$\\
+$\beta_h<\beta_c<0$, hot source & identity F02 & none from it\\
+coupling left on & energy not additive & none
+\end{tabular}
+\end{center}
+\heading{F05 \quad Status of independence}
+The product start is assumed. It has the form of the factorization premise of P127/F02 and is not derived from a cell-uniform start with freely chosen cells (P119/F03).

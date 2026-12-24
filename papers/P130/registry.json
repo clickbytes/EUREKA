@@ -1,0 +1,61 @@
+{
+  "paper": "P130",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Positions differing by a permutation are one configuration; coincident positions removed; a wave is a section of a flat complex line bundle over the result; D≥3.",
+    "A02": "States are antisymmetric vectors in h^⊗N and the one-particle space h carries every label.",
+    "A03": "K>0; free field of mass m>0 with finitely many components; modes of one kind share one bracket; particle and antiparticle modes commute or anticommute with each other.",
+    "A04": "Bilinears of the field (density or current) commute at spacelike separation.",
+    "A05": "Positive norm.",
+    "A06": "Energy bounded below.",
+    "A07": "K=0, rotations of spin s, positive norm, bounded energy, commuting densities at equal times and separated points, D=3."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Exchange factor",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "χ=±1 for D≥3; χ(σ_i)=e^{iθ} for D=2",
+      "domain": "one component; relies on standard fundamental groups, not checked here; D=1 gives a boundary condition instead",
+      "check": "R241"
+    },
+    {
+      "id": "F02",
+      "model": "Exclusion",
+      "status": "CONDITIONAL",
+      "parents": ["A02"],
+      "expression": "<f⊗f|_{ij} ψ=0 for every f iff ψ is antisymmetric",
+      "domain": "any dimension and any nondegenerate swap-invariant metric",
+      "check": "R241"
+    },
+    {
+      "id": "F03",
+      "model": "Free relativistic fields",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "A04", "A05", "A06", "P110/F01"],
+      "expression": "local bilinears force χ=(−1)^{2s} for s=0 and 1/2; A06 is used for s=1/2 only",
+      "domain": "3+1; complex spin 0 and 1/2 and neutral spin 0; not interacting fields, neutral spin 1/2 or higher spin",
+      "check": "R241"
+    },
+    {
+      "id": "F04",
+      "model": "Galilean fields",
+      "status": "CONDITIONAL",
+      "parents": ["A07", "P123/F02"],
+      "expression": "[χ_m(x,t),χ_n†(y,t)]_∓=δ_mn δ³(x−y) for either sign and any s",
+      "domain": "free and density-coupled models; extra premises that might restore the link are unresolved",
+      "check": "R241"
+    },
+    {
+      "id": "F05",
+      "model": "Superselection and bounds",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03"],
+      "expression": "[H,P]=0 implies Π_anti H^n Π_sym=0; β²/2<2.47e-43 and ν<4.0e-11 (90% CL, cited)",
+      "domain": "the electron bound depends on an encounter model; no data fitted",
+      "check": "R241"
+    }
+  ]
+}

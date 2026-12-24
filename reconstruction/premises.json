@@ -648,6 +648,116 @@
    "text": "The cosmological constant is negligible",
    "origin": "imported",
    "class": "domain"
+  },
+  "CAN": {
+   "text": "Each bath starts in a Boltzmann state",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "IND": {
+   "text": "Engine and baths start uncorrelated",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "RET": {
+   "text": "The engine does not use up its own free energy at the cold temperature",
+   "origin": "new",
+   "class": "domain"
+  },
+  "BPS": {
+   "text": "The cold temperature is positive",
+   "origin": "new",
+   "class": "domain"
+  },
+  "CLA": {
+   "text": "No cycle only moves heat from a colder to a hotter bath",
+   "origin": "imported",
+   "class": "law"
+  },
+  "IDP": {
+   "text": "Exchanging identical particles gives the same configuration",
+   "origin": "new",
+   "class": "law"
+  },
+  "DGE3": {
+   "text": "Space has at least three dimensions",
+   "origin": "new",
+   "class": "domain"
+  },
+  "FLB": {
+   "text": "The phase of an exchange does not depend on the path in detail (flat bundle)",
+   "origin": "new",
+   "class": "domain"
+  },
+  "LAB": {
+   "text": "The one-particle state includes every label",
+   "origin": "new",
+   "class": "domain"
+  },
+  "LBC": {
+   "text": "Local observables commute at spacelike separation",
+   "origin": "new",
+   "class": "law"
+  },
+  "PSN": {
+   "text": "States have positive norm",
+   "origin": "new",
+   "class": "law"
+  },
+  "FRF": {
+   "text": "The fields are free and all modes of one kind share one bracket",
+   "origin": "new",
+   "class": "domain"
+  },
+  "FNC": {
+   "text": "The field has finitely many components",
+   "origin": "new",
+   "class": "domain"
+  },
+  "IDN": {
+   "text": "Each vector field keeps one identity among its equations when it interacts (gauge symmetry in another form)",
+   "origin": "new",
+   "class": "symmetry"
+  },
+  "KNV": {
+   "text": "Every vector field has a standard kinetic term",
+   "origin": "new",
+   "class": "domain"
+  },
+  "OVF": {
+   "text": "Only vector fields are present",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "POS": {
+   "text": "Shared causes have ordinary nonnegative probabilities",
+   "origin": "imported",
+   "class": "law"
+  },
+  "PIN": {
+   "text": "A result does not depend on the distant setting, for given shared causes",
+   "origin": "imported",
+   "class": "law"
+  },
+  "OIN": {
+   "text": "A result does not depend on the distant result, for given shared causes",
+   "origin": "imported",
+   "class": "law"
+  },
+  "SET": {
+   "text": "Settings are independent of the shared causes",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "RUN": {
+   "text": "Every run is counted",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "BIN": {
+   "text": "Results lie between -1 and 1",
+   "origin": "imported",
+   "class": "definition"
   }
  },
  "laws": {
@@ -1536,6 +1646,202 @@
     "ISO": [
      "UNRESOLVED",
      "experiments/R236/F05.md"
+    ]
+   }
+  },
+  "FR19": {
+   "title": "Carnot bound (statistical route)",
+   "answer": "Boltzmann baths, motion that preserves the count of states and an uncorrelated start give the bound, on average, for engines of any size. The uncorrelated start is assumed.",
+   "status": "reviewed",
+   "page": "reconstruction/FR19.md",
+   "run": "experiments/R242/RUN-001.md",
+   "review": "experiments/R242/review.md",
+   "verdicts": {
+    "MES": [
+     "NEEDED",
+     "experiments/R242/F02.md"
+    ],
+    "CAN": [
+     "NEEDED",
+     "experiments/R242/F02.md"
+    ],
+    "IND": [
+     "NEEDED",
+     "experiments/R242/F03.md"
+    ],
+    "RET": [
+     "NEEDED",
+     "experiments/R242/F02.md"
+    ],
+    "ADE": [
+     "NEEDED",
+     "experiments/R242/F04.md"
+    ],
+    "BPS": [
+     "NEEDED",
+     "experiments/R242/F02.md"
+    ],
+    "CLA": [
+     "REDUNDANT",
+     "experiments/R242/F02.md"
+    ],
+    "TRS": [
+     "REDUNDANT",
+     "experiments/R242/F02.md"
+    ]
+   }
+  },
+  "FR21": {
+   "title": "Exclusion and spin",
+   "answer": "In three or more dimensions identical particles are bosons or fermions, and the sign of fermions alone gives exclusion. The link with spin needs relativity, local observables and positive probabilities.",
+   "status": "reviewed",
+   "page": "reconstruction/FR21.md",
+   "run": "experiments/R241/RUN-001.md",
+   "review": "experiments/R241/review.md",
+   "verdicts": {
+    "IDP": [
+     "NEEDED",
+     "experiments/R241/F01.md"
+    ],
+    "ONC": [
+     "NEEDED",
+     "experiments/R241/F01.md"
+    ],
+    "DGE3": [
+     "NEEDED",
+     "experiments/R241/F01.md"
+    ],
+    "FLB": [
+     "UNRESOLVED",
+     "experiments/R241/F01.md"
+    ],
+    "LAB": [
+     "NEEDED",
+     "experiments/R241/F02.md"
+    ],
+    "LBC": [
+     "NEEDED",
+     "experiments/R241/F03.md"
+    ],
+    "PSN": [
+     "NEEDED",
+     "experiments/R241/F03.md"
+    ],
+    "BND": [
+     "NEEDED",
+     "experiments/R241/F03.md"
+    ],
+    "FIN": [
+     "NEEDED",
+     "experiments/R241/F04.md"
+    ],
+    "FRF": [
+     "UNRESOLVED",
+     "experiments/R241/F03.md"
+    ],
+    "FNC": [
+     "UNRESOLVED",
+     "experiments/R241/F03.md"
+    ]
+   }
+  },
+  "FR24": {
+   "title": "Gauge interactions",
+   "answer": "Massless vector fields can interact only in the Yang-Mills way if each field keeps its gauge identity. That identity is gauge symmetry in another form, so it is restated rather than derived.",
+   "status": "reviewed",
+   "page": "reconstruction/FR24.md",
+   "run": "experiments/R239/RUN-001.md",
+   "review": "experiments/R239/review.md",
+   "verdicts": {
+    "IDN": [
+     "NEEDED",
+     "experiments/R239/F03.md"
+    ],
+    "BND": [
+     "NEEDED",
+     "experiments/R239/F03.md"
+    ],
+    "ACT": [
+     "UNRESOLVED",
+     "experiments/R239/F05.md"
+    ],
+    "SCL": [
+     "NEEDED",
+     "experiments/R239/F04.md"
+    ],
+    "ANA": [
+     "NEEDED",
+     "experiments/R239/F04.md"
+    ],
+    "KNV": [
+     "NEEDED",
+     "experiments/R239/F05.md"
+    ],
+    "HOM": [
+     "NEEDED",
+     "experiments/R239/F05.md"
+    ],
+    "OVF": [
+     "NEEDED",
+     "experiments/R239/F05.md"
+    ],
+    "FIN": [
+     "NEEDED",
+     "experiments/R239/F05.md"
+    ],
+    "ONE": [
+     "NEEDED",
+     "experiments/R239/F05.md"
+    ],
+    "LOC": [
+     "UNRESOLVED",
+     "experiments/R239/F05.md"
+    ],
+    "DIM": [
+     "UNRESOLVED",
+     "experiments/R239/F05.md"
+    ]
+   }
+  },
+  "FR25": {
+   "title": "Bell bounds",
+   "answer": "One result per run, no influence of the other setting or result, free choice of settings and no selection of runs give 2. Quantum operators give 2.83. No signalling alone allows 4.",
+   "status": "reviewed",
+   "page": "reconstruction/FR25.md",
+   "run": "experiments/R240/RUN-001.md",
+   "review": "experiments/R240/review.md",
+   "verdicts": {
+    "OUT": [
+     "UNRESOLVED",
+     "experiments/R240/F01.md"
+    ],
+    "POS": [
+     "NEEDED",
+     "experiments/R240/F01.md"
+    ],
+    "PIN": [
+     "NEEDED",
+     "experiments/R240/F01.md"
+    ],
+    "OIN": [
+     "NEEDED",
+     "experiments/R240/F01.md"
+    ],
+    "SET": [
+     "NEEDED",
+     "experiments/R240/F01.md"
+    ],
+    "RUN": [
+     "NEEDED",
+     "experiments/R240/F01.md"
+    ],
+    "BIN": [
+     "NEEDED",
+     "experiments/R240/F01.md"
+    ],
+    "NOS": [
+     "REDUNDANT",
+     "experiments/R240/F01.md"
     ]
    }
   }

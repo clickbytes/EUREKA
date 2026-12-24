@@ -1454,6 +1454,61 @@ graph TD
     P119_F05 --> P127_F04
     P127_A06 --> P127_F05
     P127_F01 --> P127_F05
+    P128_A01 --> P128_F01
+    P128_A02 --> P128_F01
+    P128_A03 --> P128_F01
+    P128_A05 --> P128_F01
+    P128_F01 --> P128_F02
+    P128_A04 --> P128_F03
+    P128_F02 --> P128_F03
+    P128_A01 --> P128_F04
+    P128_A02 --> P128_F04
+    P128_A03 --> P128_F04
+    P128_A04 --> P128_F04
+    P115_F03 --> P128_F04
+    P128_A06 --> P128_F05
+    P128_F02 --> P128_F05
+    P129_A01 --> P129_F01
+    P129_A02 --> P129_F01
+    P129_A01 --> P129_F02
+    P129_A03 --> P129_F02
+    P129_A01 --> P129_F03
+    P129_A04 --> P129_F03
+    P129_A04 --> P129_F04
+    P129_A05 --> P129_F04
+    P129_F03 --> P129_F04
+    P129_A06 --> P129_F05
+    P129_F02 --> P129_F05
+    P129_F03 --> P129_F05
+    P124_F04 --> P129_F05
+    P114_F05 --> P129_F05
+    P130_A01 --> P130_F01
+    P130_A02 --> P130_F02
+    P130_A03 --> P130_F03
+    P130_A04 --> P130_F03
+    P130_A05 --> P130_F03
+    P130_A06 --> P130_F03
+    P110_F01 --> P130_F03
+    P130_A07 --> P130_F04
+    P123_F02 --> P130_F04
+    P130_F01 --> P130_F05
+    P130_F02 --> P130_F05
+    P130_F03 --> P130_F05
+    P131_A01 --> P131_F01
+    P131_A02 --> P131_F01
+    P131_A03 --> P131_F02
+    P131_A04 --> P131_F02
+    P131_A05 --> P131_F02
+    P119_F03 --> P131_F02
+    P127_F01 --> P131_F02
+    P131_A03 --> P131_F03
+    P131_F02 --> P131_F03
+    P131_F02 --> P131_F04
+    P131_F03 --> P131_F04
+    P131_A04 --> P131_F05
+    P131_F03 --> P131_F05
+    P119_F03 --> P131_F05
+    P127_F02 --> P131_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -3164,3 +3219,71 @@ graph TD
 | F03 | Maximum Shannon entropy | CONDITIONAL | p_i=e^(−βE_i)/Z | finite spectrum, min E<U<max E; uniqueness theorem imported; continuity needed with the axiom of choice | R238 |
 | F04 | Universal detailed balance | CONDITIONAL | r(x+y)=r(x)r(y), r=e^(−βx), π_a∝e^(−βE_a) | coupled systems with connected transitions; empty on one system with distinct gaps | R238 |
 | F05 | Exchanged conserved charges | CONDITIONAL | P∝exp(−βε_s−Σλ_α q_αs), λ_α=∂lnΩ_B/∂Q_α | replaces the independence of bath states in A01 | R238 |
+
+## [P128](../papers/P128/paper.pdf) · revision 1
+
+- **A01** Constant coefficients, proper Lorentz invariance with one finite light speed, one local action, N real vector fields and nothing else, 3+1 dimensions.
+- **A02** No dimensional constant in the action or identities; both analytic at zero field.
+- **A03** Non-degenerate kinetic matrix of the F^2 term.
+- **A04** Energy bounded below.
+- **A05** N independent local identities among the field equations, one per field, equal to the free identity at zero field. Equivalent to a gauge symmetry of unspecified form.
+- **A06** Left-handed Weyl matter fields (F05 only).
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Cubic couplings | CONDITIONAL | L3=-(1/2) f_abc (dA^a) A^b A^c with f totally antisymmetric; delta A^a=d lambda^a+f^a_bc A^b lambda^c | 3+1, classical; parity-odd cubic terms are total derivatives | R239 |
+| F02 | Closure and action | CONDITIONAL | f satisfies Jacobi; L=-(1/4) alpha_ab F^a F^b, up to total derivatives | polynomial action of degree at most four | R239 |
+| F03 | Compactness | CONDITIONAL | alpha>0; g=u(1)^n plus compact simple ideals | given the identities | R239 |
+| F04 | Positive energy without identities | CONDITIONAL | L=-(1/4) sum (dA^a)^2-(kappa/4)(A1 wedge A2)^2 has H>=0 and is not Yang-Mills | kappa>0; singular at the vacuum and ill-posed on some states, so it shows necessity only relative to A01-A04 | R239 |
+| F05 | Matter representations | CONDITIONAL | [T_a,T_b]=i f^c_ab T_c | classical Weyl fields; abelian charges free; group not selected; anomalies not treated | R239 |
+
+## [P129](../papers/P129/paper.pdf) · revision 1
+
+- **A01** Two parties, two settings each, one outcome per run with a probability, values in [-1,1].
+- **A02** Hidden-variable probability rho>=0, parameter independence, outcome independence, settings independent of lambda, all runs counted.
+- **A03** Hermitian observables of norm at most 1, a positive normalized state, product rule P=omega(E F) with each party's effects independent of the other setting, state independent of settings, all runs counted.
+- **A04** No signalling and nonnegative normalized probability tables.
+- **A05** Information causality with unboundedly many copies of a box; or macroscopic locality for many identical independent pairs.
+- **A06** State-only probabilities, preparable entanglement, no signalling to single parts, conditional-state rule, certainty.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Local bound | CONDITIONAL | &#124;E00+E01+E10-E11&#124;<=2 | single outcomes; expectation values; one countermodel for each premise of A02, for the value bound and for positivity | R240 |
+| F02 | Quantum bound | CONDITIONAL | &#124;S&#124;<=2 sqrt(2); with A^2=B^2=1 and commuting parties S_op^2=4-[A0,A1][B0,B1] | any dimension, no tensor product; commutation not used in the bound; sequential reading needs a projective Lueders first measurement | R240 |
+| F03 | No signalling alone | COUNTEREXAMPLE | P(a,b&#124;x,y)=(1+a b (-1)^(x y))/4, S=4 | only no-signalling table with S=4 for this sign placement; not a complete physical theory | R240 |
+| F04 | Selection principles | CONDITIONAL | information causality or macroscopic locality give &#124;S&#124;<=2 sqrt(2) | CHSH value only; full quantum set not obtained; communication-complexity theorem used gives 4 sqrt(6)/3; two-copy local orthogonality excludes isotropic boxes above 4(sqrt(10)-1)/3 | R240 |
+| F05 | Outcome-rule premises and the conditional-state rule | CONDITIONAL | with CND S<=2 sqrt(2); without it two models reach S=4 | joint rule on local records only; the single-system rule and P124's open item are not settled; measurement includes which parts record | R240 |
+
+## [P130](../papers/P130/paper.pdf) · revision 1
+
+- **A01** Positions differing by a permutation are one configuration; coincident positions removed; a wave is a section of a flat complex line bundle over the result; D≥3.
+- **A02** States are antisymmetric vectors in h^⊗N and the one-particle space h carries every label.
+- **A03** K>0; free field of mass m>0 with finitely many components; modes of one kind share one bracket; particle and antiparticle modes commute or anticommute with each other.
+- **A04** Bilinears of the field (density or current) commute at spacelike separation.
+- **A05** Positive norm.
+- **A06** Energy bounded below.
+- **A07** K=0, rotations of spin s, positive norm, bounded energy, commuting densities at equal times and separated points, D=3.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Exchange factor | CONDITIONAL | χ=±1 for D≥3; χ(σ_i)=e^{iθ} for D=2 | one component; relies on standard fundamental groups, not checked here; D=1 gives a boundary condition instead | R241 |
+| F02 | Exclusion | CONDITIONAL | <f⊗f&#124;_{ij} ψ=0 for every f iff ψ is antisymmetric | any dimension and any nondegenerate swap-invariant metric | R241 |
+| F03 | Free relativistic fields | CONDITIONAL | local bilinears force χ=(−1)^{2s} for s=0 and 1/2; A06 is used for s=1/2 only | 3+1; complex spin 0 and 1/2 and neutral spin 0; not interacting fields, neutral spin 1/2 or higher spin | R241 |
+| F04 | Galilean fields | CONDITIONAL | [χ_m(x,t),χ_n†(y,t)]_∓=δ_mn δ³(x−y) for either sign and any s | free and density-coupled models; extra premises that might restore the link are unresolved | R241 |
+| F05 | Superselection and bounds | CONDITIONAL | [H,P]=0 implies Π_anti H^n Π_sym=0; β²/2<2.47e-43 and ν<4.0e-11 (90% CL, cited) | the electron bound depends on an encounter model; no data fitted | R241 |
+
+## [P131](../papers/P131/paper.pdf) · revision 1
+
+- **A01** Energy balance W=ΣQ; no cycle only moves heat from colder to hotter; cycles can be repeated and combined; work can be turned into the same heat in any bath; a reversible cycle between two baths, or one in the limit together with the Clausius statement for limits.
+- **A02** Only for the inequality without reversible cycles: finitely many baths and basic cycles; any amount of heat conducts from hot to cold; the Clausius statement also for limits.
+- **A03** The joint motion preserves the Liouville measure or is unitary; H=H_S+H_h+H_c+V with V=0 at both ends and fixed bath Hamiltonians; each bath starts with a canonical marginal.
+- **A04** Assumed, not derived: the start is a product of the engine state and the two canonical bath states.
+- **A05** The engine's free energy at the cold temperature does not fall; the cold bath has positive β.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Classical route | CONDITIONAL | Q_c+r Q_h≤0 with r=Θ_c/Θ_h; without reversible cycles Σa_i Q_i≤0 with decreasing a from cold to hot | A01 for one temperature function (r>0 for finite Θ); A02 for the non-unique linear inequality | R242 |
+| F02 | Statistical route | CONDITIONAL | β_h Q_h+β_c Q_c=ΔS_S−D; W=(1−β_h/β_c)Q_h−ΔF_S−D/β_c | classical or finite-dimensional quantum, finite entropies and energies; means; η≤1−T_c/T_h for Q_h>0 | R242 |
+| F03 | Correlated start | CONDITIONAL | β_h Q_h+β_c Q_c=ΔS_S+C_0−C_1+Σ(D_i^0−D_i^1) | any joint start; bath reference states canonical | R242 |
+| F04 | Exits | CONDITIONAL | squeezed hot mode: W≤η_C Q_h+(T_c/T_h)ħω(2n̄+1)sinh²ξ | returning engine, product start; negative β and coupling left on are treated separately | R242 |
+| F05 | Status of the independent start | CONDITIONAL | A04 is needed and has the form of the factorization premise; it does not follow from a cell-uniform start with free cells | relative to the premises of P119 and P127 | R242 |

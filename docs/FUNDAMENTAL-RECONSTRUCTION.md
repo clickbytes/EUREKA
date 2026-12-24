@@ -120,6 +120,11 @@ flowchart LR
 | FR21 exclusion and spin | [R241](../experiments/R241/PLAN.md) |
 | FR19 Carnot bound | [R242](../experiments/R242/PLAN.md) |
 | FR20 heat radiation | [R243](../experiments/R243/PLAN.md) |
+| FR22 Dirac equation | [R244](../experiments/R244/PLAN.md) |
+| FR27 cosmic expansion | [R245](../experiments/R245/PLAN.md) |
+| FR26 horizon entropy | [R246](../experiments/R246/PLAN.md) |
+| FR29 friction and fluctuations | [R247](../experiments/R247/PLAN.md) |
+| FR28 fluids | [R248](../experiments/R248/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 

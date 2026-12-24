@@ -1,0 +1,39 @@
+\titleline{Gauge interactions of several vector fields}
+\small
+All results are conditional and classical; the ingredients are known. $D=3+1$, $c=1$, signature $(-,+,+,+)$, $N$ real vector fields $A^a$ of mass dimension one, $\lambda^a$ dimensionless.
+\heading{F01 \quad Cubic terms (action, identities, no dimensional constant)}
+\[
+ \boxed{\mathcal L_3=-\tfrac12f_{abc}\,(dA^a)_{\mu\nu}A^{b\mu}A^{c\nu},\ \ f_{abc}\ \text{totally antisymmetric};\qquad\delta A^a=d\lambda^a+f^a{}_{bc}A^b\lambda^c,}
+\]
+with $f^a{}_{bc}=\alpha^{ad}f_{dbc}$ and $\alpha$ the kinetic matrix.
+\heading{F02 \quad Closure}
+\[
+ \boxed{f^a{}_{be}f^e{}_{cd}+f^a{}_{ce}f^e{}_{db}+f^a{}_{de}f^e{}_{bc}=0,\qquad\mathcal L=-\tfrac14\alpha_{ab}F^a_{\mu\nu}F^{b\mu\nu},\quad F^a=dA^a+\tfrac12f^a{}_{bc}A^b\wedge A^c.}
+\]
+Up to total derivatives.
+\heading{F03 \quad Bounded energy, given the identities}
+\[
+ \boxed{\alpha>0,\qquad\mathfrak g=\mathfrak u(1)^n\oplus\mathfrak g_1\oplus\dots\oplus\mathfrak g_r\ \ (\mathfrak g_i\ \text{compact simple}).}
+\]
+\heading{F04 \quad Without the identities}
+\[
+ \boxed{\mathcal L_B=-\tfrac14\textstyle\sum_{a=1}^2(dA^a)^2-\tfrac\kappa4(A^1\wedge A^2)^2,\qquad H=\tfrac12\int\big[\boldsymbol\pi^2+\mathbf B^2+\kappa\,\phi^TM\phi+\kappa|\mathbf a_1\times\mathbf a_2|^2\big]\ge0.}
+\]
+Here $\kappa>0$, $A^a=(\phi_a,\mathbf a_a)$, $M_{ab}$ is the Gram matrix of $\mathbf a_a$ and $\nabla\cdot\boldsymbol\pi=\kappa M\phi$. $\mathcal L_B$ is singular at the vacuum and has ill-posed states. A second model, $-\frac14\sum(F^a)^2$, is in the table below.
+\heading{F05 \quad Weyl matter}
+\[
+ \boxed{[T_a,T_b]=i\,f^c{}_{ab}T_c\quad\Rightarrow\quad\text{one coupling per simple factor; abelian charges free; group not selected.}}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{llll}
+model & identities & energy & status\\ \hline
+compact Yang--Mills & yes & $\ge0$ & derived\\
+non-compact Yang--Mills & yes & unbounded & fails bounded energy\\
+$\mathcal L_B$ & no & $\ge0$ & singular vacuum, ill-posed\\
+$-\frac14\sum(F^a)^2$, $\mathfrak{aff}(1)$ & no & $\ge0$ & singular vacuum\\
+Born--Infeld, ModMax copies & abelian & $\ge0$ & scale or non-analytic\\
+$N=1$ (P115) & derived & $\ge0$ & Maxwell
+\end{tabular}
+\end{center}
+UNRESOLVED: whether identities are forced among regular, well-posed theories; whether two polarizations per field imply them.

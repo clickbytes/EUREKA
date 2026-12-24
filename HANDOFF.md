@@ -1309,3 +1309,16 @@ Next action: finish and review FR15 to FR18 (R235–R238).
 Unresolved: single outcomes and infinite dimension in FR15, gauge and derivative interactions in FR17, equal weight of states in FR18.
 
 Commands as in session 27. Next action: finish R239–R243.
+
+## 2026-12-24 · Session 29 · R239–R242
+
+[Summary](FINDINGS/session-29.md). Plan 67e21a5. Evidence E-194–197, papers P128–P131. R243–R248 are frozen.
+
+Unresolved: whether regular, well-posed theories need gauge identities (FR24), a form of the Bell bounds without single results (FR25), neutral spin 1/2 and interacting fields (FR21), why baths start uncorrelated (FR19).
+
+~~~sh
+for n in 239 240 241 242; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: finish R243–R248.

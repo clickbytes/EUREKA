@@ -1,0 +1,60 @@
+{
+  "paper": "P129",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Two parties, two settings each, one outcome per run with a probability, values in [-1,1].",
+    "A02": "Hidden-variable probability rho>=0, parameter independence, outcome independence, settings independent of lambda, all runs counted.",
+    "A03": "Hermitian observables of norm at most 1, a positive normalized state, product rule P=omega(E F) with each party's effects independent of the other setting, state independent of settings, all runs counted.",
+    "A04": "No signalling and nonnegative normalized probability tables.",
+    "A05": "Information causality with unboundedly many copies of a box; or macroscopic locality for many identical independent pairs.",
+    "A06": "State-only probabilities, preparable entanglement, no signalling to single parts, conditional-state rule, certainty."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Local bound",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02"],
+      "expression": "|E00+E01+E10-E11|<=2",
+      "domain": "single outcomes; expectation values; one countermodel for each premise of A02, for the value bound and for positivity",
+      "check": "R240"
+    },
+    {
+      "id": "F02",
+      "model": "Quantum bound",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A03"],
+      "expression": "|S|<=2 sqrt(2); with A^2=B^2=1 and commuting parties S_op^2=4-[A0,A1][B0,B1]",
+      "domain": "any dimension, no tensor product; commutation not used in the bound; sequential reading needs a projective Lueders first measurement",
+      "check": "R240"
+    },
+    {
+      "id": "F03",
+      "model": "No signalling alone",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A01", "A04"],
+      "expression": "P(a,b|x,y)=(1+a b (-1)^(x y))/4, S=4",
+      "domain": "only no-signalling table with S=4 for this sign placement; not a complete physical theory",
+      "check": "R240"
+    },
+    {
+      "id": "F04",
+      "model": "Selection principles",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "A05", "F03"],
+      "expression": "information causality or macroscopic locality give |S|<=2 sqrt(2)",
+      "domain": "CHSH value only; full quantum set not obtained; communication-complexity theorem used gives 4 sqrt(6)/3; two-copy local orthogonality excludes isotropic boxes above 4(sqrt(10)-1)/3",
+      "check": "R240"
+    },
+    {
+      "id": "F05",
+      "model": "Outcome-rule premises and the conditional-state rule",
+      "status": "CONDITIONAL",
+      "parents": ["A06", "F02", "F03", "P124/F04", "P114/F05"],
+      "expression": "with CND S<=2 sqrt(2); without it two models reach S=4",
+      "domain": "joint rule on local records only; the single-system rule and P124's open item are not settled; measurement includes which parts record",
+      "check": "R240"
+    }
+  ]
+}
