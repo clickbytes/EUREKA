@@ -1,0 +1,248 @@
+{
+ "cards": [
+  {
+   "id": "D7-01",
+   "title": "Chandrasekhar mass",
+   "formula": "M_\\star=C\\,\\dfrac{(\\hbar c/G)^{3/2}}{(\\mu_e m_p)^2}",
+   "objective": "The number of nucleons at the limit, $N_\\star=M_\\star/m_p=(C/\\mu_e^2)(M/m_p)^3$, with $M=G^{-1/2}$. $C$ and $\\mu_e$ are pure numbers.",
+   "reader": "matter",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, fp at the point of differentiation, composition μ_e; nucleon mass for every nucleon (binding, electron mass and neutron-proton difference neglected); for the radius also the mass fraction M_s/M_star",
+   "why": "The count of nucleons at the limit moves with m_p/M. The nucleon mass moves as in STO S2; the limit itself is imported.",
+   "responses": [
+    {
+     "of": "M_star",
+     "v": "-2*fp",
+     "L": "-2+2*fp",
+     "M": "3",
+     "dim": "1"
+    },
+    {
+     "of": "N_star = M_star/m_p",
+     "v": "-3*fp",
+     "L": "-3+3*fp",
+     "M": "3",
+     "dim": "0"
+    },
+    {
+     "of": "radius in Bohr radii at fixed M_s/M_star",
+     "v": "-fp",
+     "L": "-1+fp",
+     "M": "1",
+     "dim": "0"
+    },
+    {
+     "of": "compactness G M_s/R at fixed M_s/M_star",
+     "v": "1-fp",
+     "L": "-1+fp",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R304/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R304/review.md",
+    "2": "experiments/R304/review.md"
+   },
+   "silent_on": "degenerate electron gas, gravitational support and the existence of a limit"
+  },
+  {
+   "id": "D7-02",
+   "title": "Luminosity and lifetime of a main-sequence star",
+   "formula": "L\\sim\\dfrac{G^4 m_p^5 M_s^3}{\\sigma_T},\\qquad t\\sim\\dfrac{f\\,N Q}{L}",
+   "objective": "Power per electronic tick squared, $L/m_e^2\\propto\\alpha^{-2}N^3(m_p/M)^8$ (ħ = c = 1). Lifetime in electronic ticks, $m_e t\\propto \\alpha^2 f (Q/m_e) N^{-2}(M/m_p)^8$ up to pure numbers.",
+   "reader": "both",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon number N, composition, burnt fraction f; the same regime (ideal gas, radiative, Thomson opacity, hydrogen burning) before and after; kn = d ln Q / d ln(v/Λ) of the energy Q released per nucleon is unknown; the last row holds M_s/M_star instead of N",
+   "why": "Lifetime in ticks and luminosity in units of the electron clock both move with the ratios. The stellar structure is imported; STO supplies the two-origin masses only (S2).",
+   "responses": [
+    {
+     "of": "L",
+     "v": "2+8*fp",
+     "L": "8-8*fp",
+     "M": "-8",
+     "dim": "2"
+    },
+    {
+     "of": "L/m_e^2",
+     "v": "8*fp",
+     "L": "8-8*fp",
+     "M": "-8",
+     "dim": "0"
+    },
+    {
+     "of": "L/L_Eddington",
+     "v": "6*fp",
+     "L": "6-6*fp",
+     "M": "-6",
+     "dim": "0"
+    },
+    {
+     "of": "lifetime in electronic ticks",
+     "v": "kn-1-8*fp",
+     "L": "-7-kn+8*fp",
+     "M": "8",
+     "dim": "0"
+    },
+    {
+     "of": "lifetime/Eddington time at fixed M_s/M_star",
+     "v": "kn-fp",
+     "L": "-kn+fp",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R304/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R304/review.md",
+    "2": "experiments/R304/review.md"
+   },
+   "silent_on": "stellar structure: hydrostatic support of this star, radiative diffusion, opacity and nuclear burning"
+  },
+  {
+   "id": "D7-03",
+   "title": "Hawking temperature and lifetime",
+   "formula": "k_BT=\\dfrac{\\hbar c^3}{8\\pi G M_h},\\qquad t=\\dfrac{M_h^3}{3gM^4}\\ (\\hbar=c=1)",
+   "objective": "$S\\,(k_BT/M c^2)^2=1/16\\pi$ with $S=4\\pi (M_h/M)^2$. For a hole formed from $N$ nucleons, $M_h=Nm_p$: $k_BT/m_ec^2=M^2/(8\\pi N m_p m_e)$; lifetime in its own ticks $N^4(m_p/M)^4/4g$.",
+   "reader": "both",
+   "status": "REWRITTEN",
+   "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon number N at formation with M_h = N m_p (collapse losses neglected), the emission coefficient g. This compares worlds with different constant scales, not one hole while scales drift",
+   "why": "STO E5, E5b, E5c restate the lifetime as a pure number of M_h/M in the hole's own ticks. The temperature and entropy are not stated by STO. The rows that move need an outside premise on how the hole was made (M_h = N m_p) or an outside electronic unit.",
+   "responses": [
+    {
+     "of": "T",
+     "v": "-fp",
+     "L": "-1+fp",
+     "M": "2",
+     "dim": "1"
+    },
+    {
+     "of": "T/m_e",
+     "v": "-1-fp",
+     "L": "-1+fp",
+     "M": "2",
+     "dim": "0"
+    },
+    {
+     "of": "entropy S",
+     "v": "2*fp",
+     "L": "2-2*fp",
+     "M": "-2",
+     "dim": "0"
+    },
+    {
+     "of": "lifetime in the hole's own ticks",
+     "v": "4*fp",
+     "L": "4-4*fp",
+     "M": "-4",
+     "dim": "0"
+    },
+    {
+     "of": "lifetime in electronic ticks",
+     "v": "1+3*fp",
+     "L": "3-3*fp",
+     "M": "-4",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R304/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R304/review.md",
+    "2": "experiments/R304/review.md"
+   },
+   "silent_on": "Hawking emission, the Hawking temperature and the horizon entropy (imported; E5 to E5c restate the lifetime only), and how a hole's mass is set"
+  },
+  {
+   "id": "D7-04",
+   "title": "Eddington luminosity and time",
+   "formula": "L_E=\\dfrac{4\\pi G M_s m_p c}{\\sigma_T},\\qquad t_E=\\dfrac{M_s c^2}{L_E}=\\dfrac{\\sigma_T c}{4\\pi G m_p}",
+   "objective": "$L_E/m_e^2=(3/2\\alpha^2)\\,N(m_p/M)^2$ and $m_et_E=(2\\alpha^2/3)\\,M^2/(m_em_p)$ with ħ = c = 1, pure hydrogen.",
+   "reader": "both",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon number N of the accretor, one proton per electron, photon energy far below m_e",
+   "why": "The Eddington time counted in electronic ticks is M²/(m_e m_p) and moves with the ratios. STO supplies the masses (S2), not the force balance.",
+   "responses": [
+    {
+     "of": "L_E",
+     "v": "2+2*fp",
+     "L": "2-2*fp",
+     "M": "-2",
+     "dim": "2"
+    },
+    {
+     "of": "L_E/m_e^2",
+     "v": "2*fp",
+     "L": "2-2*fp",
+     "M": "-2",
+     "dim": "0"
+    },
+    {
+     "of": "t_E",
+     "v": "-2-fp",
+     "L": "-1+fp",
+     "M": "2",
+     "dim": "-1"
+    },
+    {
+     "of": "t_E in electronic ticks",
+     "v": "-1-fp",
+     "L": "-1+fp",
+     "M": "2",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R304/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R304/review.md",
+    "2": "experiments/R304/review.md"
+   },
+   "silent_on": "Thomson scattering, radiation force and Newtonian attraction"
+  },
+  {
+   "id": "D7-05",
+   "title": "Heaviest neutron star, scaling only",
+   "formula": "M_{\\max}=C_n\\,\\dfrac{(\\hbar c/G)^{3/2}}{m_p^2}\\ \\ \\text{(premise A)},\\qquad M_{\\max}=\\dfrac{M^3}{\\Lambda^2}F\\!\\left(\\dfrac{v}{\\Lambda}\\right)\\ \\text{(general)}",
+   "objective": "$M_{\\max}/m_p=(M/m_p)^3$ times a pure number under premise A: the equation of state has one mass scale, the nucleon mass. Without it the factor depends on $v/\\Lambda$; $k_h=d\\ln(M_{\\max}/M^3\\Lambda^{-2})/d\\ln(v/\\Lambda)$ is unknown ($k_h=-2f_p$ under A).",
+   "reader": "both",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, fp at the point of differentiation; cold, static, non-rotating star; unknown strong-interaction responses kh (maximum mass) and kc (compactness at the maximum), with kc = 0 and kh = -2 fp under premise A",
+   "why": "The number of nucleons at the maximum moves with M/Λ whatever the unknown kh is. STO E9, E9b, E10 describe balance and clocks inside a given star and give no maximum.",
+   "responses": [
+    {
+     "of": "M_max",
+     "v": "kh",
+     "L": "-2-kh",
+     "M": "3",
+     "dim": "1"
+    },
+    {
+     "of": "M_max/m_p",
+     "v": "kh-fp",
+     "L": "-3-kh+fp",
+     "M": "3",
+     "dim": "0"
+    },
+    {
+     "of": "M_max/M_star (white dwarf)",
+     "v": "kh+2*fp",
+     "L": "-kh-2*fp",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "compactness at the maximum",
+     "v": "kc",
+     "L": "-kc",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R304/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R304/review.md",
+    "2": "experiments/R304/review.md"
+   },
+   "silent_on": "the equation of state of dense matter and the existence of a maximum mass"
+  }
+ ]
+}

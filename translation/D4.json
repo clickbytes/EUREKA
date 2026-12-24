@@ -1,0 +1,236 @@
+{
+ "cards": [
+  {
+   "id": "D4-01",
+   "title": "Ideal gas law",
+   "formula": "p=nkT",
+   "objective": "$p/(nkT)=1$. Companion statement, not the gas law: by STO T1 the trace is $-T=\\rho-3p$, and by STO P2 it counts $\\sum m_i\\tau_i$; per particle $\\int(-T)\\,d^3x/(Nmc^2)=\\langle 1/\\gamma\\rangle=K_1(z)/K_2(z)$ with $z=mc^2/kT$, which is $1-3kT/(2mc^2)$ for a cold gas.",
+   "reader": "matter",
+   "status": "SILENT",
+   "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers and M; atom mass m has the nucleon share fp (electrons and binding neglected); number per Bohr volume n a_B^3 and kT/Rydberg fixed; pressure counted against the gas's own rest energy density n m c^2",
+   "why": "p/(nkT)=1 does not move. STO has no premise for the gas law; T1 and P2 state what the trace of the gas counts. p/(n m c^2) is an extra row.",
+   "responses": [
+    {
+     "of": "p/(n k T)",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "p/(n m c^2) = kT/(m c^2)",
+     "v": "1-fp",
+     "L": "fp-1",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "p a_B^3/Rydberg (control)",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "1 - <1/gamma>, cold gas, first order",
+     "v": "1-fp",
+     "L": "fp-1",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "pressure (not observable alone)",
+     "v": "4",
+     "L": "0",
+     "M": "0",
+     "dim": "4"
+    }
+   ],
+   "note": "experiments/R308/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R308/review.md",
+    "2": "experiments/R308/review.md"
+   },
+   "silent_on": "the gas law itself: no measure on states and no temperature; a velocity distribution (Juttner) is imported"
+  },
+  {
+   "id": "D4-02",
+   "title": "Boltzmann weight",
+   "formula": "P_i/P_j=(g_i/g_j)\\,e^{-(E_i-E_j)/kT}",
+   "objective": "$\\ln(P_i g_j/P_j g_i)=-x$, $x=(E_i-E_j)/kT$. With $kT$ tied to the Rydberg: atomic $x$ is fixed, vibrational $x\\propto(m_e/m)^{1/2}$, rotational $x\\propto m_e/m$.",
+   "reader": "both",
+   "status": "SILENT",
+   "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers and M; atom mass m has the nucleon share fp (electrons and binding neglected); kT/Rydberg fixed; molecular size in Bohr radii; leading Born-Oppenheimer order; levels i, j named",
+   "why": "The weight relates its own quantities and does not move. Rotational and vibrational populations move against a temperature tied to an atomic line, which is brought in from outside. STO S2 gives the mass ratio, not the weight.",
+   "responses": [
+    {
+     "of": "P_i g_j exp(x)/(P_j g_i)",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "x for rotational levels",
+     "v": "1-fp",
+     "L": "fp-1",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "x for vibrational levels",
+     "v": "(1-fp)/2",
+     "L": "(fp-1)/2",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "x for electronic levels (control)",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "population ratio g exp(-x), rotational, divided by g",
+     "v": "-x*(1-fp)",
+     "L": "x*(1-fp)",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R308/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R308/review.md",
+    "2": "experiments/R308/review.md"
+   },
+   "silent_on": "the weight itself: STO states no measure on states, no temperature and no second law"
+  },
+  {
+   "id": "D4-03",
+   "title": "Stefan-Boltzmann law",
+   "formula": "u=\\frac{\\pi^2}{15}\\frac{(kT)^4}{(\\hbar c)^3}",
+   "objective": "$u(\\hbar c)^3/(kT)^4=\\pi^2/15$, a pure number; $p=u/3$, so $-T=0$ and the radiation carries no ticks (STO T3, P3, E6c).",
+   "reader": "light",
+   "status": "SILENT",
+   "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers and M; atom mass m has the nucleon share fp (electrons and binding neglected); kT/Rydberg fixed; the reference is (kT)^4 itself",
+   "why": "The law has no mass in it, so nothing moves. STO states that the trace of the Maxwell field vanishes, which gives p = u/3 and no ticks, but not the T^4 law.",
+   "responses": [
+    {
+     "of": "u (hbar c)^3/(kT)^4",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "p/u",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "u a_B^3/Rydberg",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "u/(n m c^2), radiation against matter at n a_B^3 fixed (not part of the law)",
+     "v": "1-fp",
+     "L": "fp-1",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "u (not observable alone)",
+     "v": "4",
+     "L": "0",
+     "M": "0",
+     "dim": "4"
+    }
+   ],
+   "note": "experiments/R308/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R308/review.md",
+    "2": "experiments/R308/review.md",
+    "3": "experiments/R314/review.md"
+   },
+   "silent_on": "the spectrum, the T^4 law, temperature and the state counting of light"
+  },
+  {
+   "id": "D4-04",
+   "title": "Carnot bound",
+   "formula": "\\eta\\le 1-T_c/T_h",
+   "objective": "$W/Q_h\\le 1-T_c/T_h$: ratios of energies only; no mass, length or clock enters.",
+   "reader": "both",
+   "status": "SILENT",
+   "held": "alpha, Yukawa couplings, pure numbers and M; both bath temperatures tied to the same kind of atomic energy",
+   "why": "A scale-free inequality between ratios. STO states no second law and no temperature.",
+   "responses": [
+    {
+     "of": "1 - T_c/T_h",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "W/Q_h",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R308/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R308/review.md",
+    "2": "experiments/R308/review.md"
+   },
+   "silent_on": "the second law, temperature and heat; a premise such as no work from one equilibrium state (FR49) would be needed"
+  },
+  {
+   "id": "D4-05",
+   "title": "Entropy of an ideal gas (Sackur-Tetrode)",
+   "formula": "\\frac{S}{Nk}=\\ln\\!\\left[\\frac1n\\left(\\frac{mkT}{2\\pi\\hbar^2}\\right)^{3/2}\\right]+\\frac52",
+   "objective": "With $\\eta_B=na_B^3$ and $\\theta=kT/\\mathrm{Ry}$: $S/(Nk)=\\tfrac32\\ln\\!\\big(\\theta m/(4\\pi m_e)\\big)-\\ln\\eta_B+\\tfrac52$.",
+   "reader": "matter",
+   "status": "SILENT",
+   "held": "alpha, Yukawa couplings, pure numbers, strong-interaction pure numbers and M; atom mass m has the nucleon share fp (electrons and binding neglected); monatomic gas in contact with a thermostat: number per Bohr volume and kT/Rydberg fixed; n times the thermal wavelength cubed far below 1",
+   "why": "S/(Nk)+ln(n lambda^3)=5/2 does not move. The shift of (3/2) d ln(m/m_e) per atom is measured against the electron's length and energy, brought in from outside.",
+   "responses": [
+    {
+     "of": "exp(S/(Nk)) n lambda^3 e^(-5/2)",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "exp(S/(Nk)), states per atom",
+     "v": "3*(fp-1)/2",
+     "L": "3*(1-fp)/2",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "S/(Nk), with s its value",
+     "v": "3*(fp-1)/(2*s)",
+     "L": "3*(1-fp)/(2*s)",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R308/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R308/review.md",
+    "2": "experiments/R308/review.md",
+    "3": "experiments/R314/review.md"
+   },
+   "silent_on": "entropy of a gas, the state counting in cells of size h^3, the second law and any measure on states"
+  }
+ ]
+}

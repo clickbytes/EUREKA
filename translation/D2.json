@@ -1,0 +1,203 @@
+{
+ "cards": [
+  {
+   "id": "D2-01",
+   "title": "Inverse-square law",
+   "formula": "F=\\dfrac{G\\,m_1m_2}{r^2}",
+   "objective": "$F r^2 = G m_1 m_2 = N_1 N_2\\,(m_p/M)^2$ (ħ = c = 1, $G=M^{-2}$): a pure number.",
+   "reader": "matter",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon numbers N1, N2; for F itself also the separation counted in Bohr radii",
+   "why": "The strength (m_p/M)^2 follows the two ratios that STO F3 names, through the two-origin mass of S2. STO supplies no premise for the exponent 2 or for G.",
+   "responses": [
+    {
+     "of": "F r^2 = G m1 m2",
+     "v": "2*fp",
+     "L": "2-2*fp",
+     "M": "-2",
+     "dim": "0"
+    },
+    {
+     "of": "F at fixed separation in Bohr radii",
+     "v": "2+2*fp",
+     "L": "2-2*fp",
+     "M": "-2",
+     "dim": "2"
+    },
+    {
+     "of": "G",
+     "v": "0",
+     "L": "0",
+     "M": "-2",
+     "dim": "-2"
+    }
+   ],
+   "note": "experiments/R300/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R300/review.md",
+    "2": "experiments/R300/review.md",
+    "3": "experiments/R313/review.md"
+   },
+   "silent_on": "STO gives no premise for the exponent 2, flux conservation in three dimensions, or the value of G."
+  },
+  {
+   "id": "D2-02",
+   "title": "Gravitational redshift",
+   "formula": "z=\\dfrac{\\nu_{em}-\\nu_{obs}}{\\nu_{obs}}=\\dfrac{\\Delta U}{c^2},\\quad U=\\dfrac{GM_s}{r}",
+   "objective": "For clocks of kind $k$, against the potential $U_B$ read from the fall of a body $B$: $z_k=(1+\\alpha_k)\\,U_B/c^2$, $\\alpha_k=-(K_k-f_B)\\beta$ to first order, $\\beta=d\\ln(v/\\Lambda)/dU$, $K_k=d\\ln(\\omega_k/\\Lambda)/d\\ln(v/\\Lambda)$, $f_B$ the Higgs-made share of $B$. Two kinds: $z_j-z_k=-(K_j-K_k)\\beta U/c^2$.",
+   "reader": "both",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon numbers of the source, its radius counted in Bohr radii, β; observer far away; same kind of clock at both ends for z; universal share s_u of the variation (not an anomaly)",
+   "why": "z of a fixed body moves with the scale ratios. The difference between two clock kinds follows from STO S2 and S3; STO E8 says matter reads the rate field N.",
+   "responses": [
+    {
+     "of": "z (same kind of clock)",
+     "v": "1+fp",
+     "L": "1-fp",
+     "M": "-2",
+     "dim": "0"
+    },
+    {
+     "of": "optical electronic clock frequency",
+     "v": "1",
+     "L": "0",
+     "M": "0",
+     "dim": "1"
+    },
+    {
+     "of": "caesium hyperfine frequency (kg = d ln g_Cs / d ln(v/Λ))",
+     "v": "2-fp+kg",
+     "L": "-1+fp-kg",
+     "M": "0",
+     "dim": "1"
+    }
+   ],
+   "note": "experiments/R300/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R300/review.md",
+    "2": "experiments/R300/review.md",
+    "3": "experiments/R307/review.md"
+   },
+   "silent_on": "STO gives no premise for the field equation that fixes U = GM/r."
+  },
+  {
+   "id": "D2-03",
+   "title": "Deflection and delay of light",
+   "formula": "\\theta=\\dfrac{2(1+\\gamma)GM_s}{b},\\quad \\Delta t=(1+\\gamma)GM_s\\ln\\dfrac{4r_1r_2}{b^2}",
+   "objective": "$\\theta=4(1-f)\\,GM_s/b$, $\\gamma=1-2f$. $\\theta\\,b/(z(R)\\,R)=4(1-f)$ holds for $\\beta=0$, or for $z$ read by clocks that scale like the matter that measures $GM$; otherwise it is $4(1-f)/(1+\\alpha_k)$.",
+   "reader": "light",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon numbers of the source, b, r1, r2 counted in Bohr radii, the universal share f",
+   "why": "θ and the delay in ticks move with the scale ratios under the held list. STO E8 and E8c restate the γ law: light reads the optical geometry and γ = 1 − 2f. The formula with γ is the known PPN one.",
+   "responses": [
+    {
+     "of": "deflection angle θ",
+     "v": "1+fp",
+     "L": "1-fp",
+     "M": "-2",
+     "dim": "0"
+    },
+    {
+     "of": "delay Δt in atomic clock ticks",
+     "v": "1+fp",
+     "L": "1-fp",
+     "M": "-2",
+     "dim": "0"
+    },
+    {
+     "of": "θ b / (z R)",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R300/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R300/review.md",
+    "2": "experiments/R300/review.md",
+    "3": "experiments/R313/review.md"
+   },
+   "silent_on": "STO gives no premise for the source law GM/b or for the general-relativistic form of the non-universal part of the metric; E8 takes both as input."
+  },
+  {
+   "id": "D2-04",
+   "title": "Kepler's third law",
+   "formula": "T^2=\\dfrac{4\\pi^2 r^3}{G(M_1+M_2)}",
+   "objective": "$(\\omega T)^2/(r/a_B)^3=4\\pi^2/\\big(G M_{tot}\\,\\omega^2 a_B^3\\big)$. Under a slow drift the orbit keeps its angular momentum $J$ (a number, ħ = 1): $r=J^2/(G\\mu^2 M_{tot})$, $T=2\\pi J^3/(G^2\\mu^3M_{tot}^2)$.",
+   "reader": "matter",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, fp at the point of differentiation, nucleon numbers of both bodies, angular momentum J and radial action (so the eccentricity is constant), drift slow against the period",
+   "why": "Period in atomic ticks and radius in atomic rods both move with the scale ratios (S2 masses, G = M^-2). STO has no premise about orbits or Kepler's law.",
+   "responses": [
+    {
+     "of": "radius in Bohr radii at fixed J",
+     "v": "1-3*fp",
+     "L": "-3+3*fp",
+     "M": "2",
+     "dim": "0"
+    },
+    {
+     "of": "period in clock ticks at fixed J",
+     "v": "1-5*fp",
+     "L": "-5+5*fp",
+     "M": "4",
+     "dim": "0"
+    },
+    {
+     "of": "(ticks)^2/(rods)^3",
+     "v": "-1-fp",
+     "L": "-1+fp",
+     "M": "2",
+     "dim": "0"
+    },
+    {
+     "of": "period in ticks at fixed radius in rods (for comparison, not the drift law)",
+     "v": "-(1+fp)/2",
+     "L": "-(1-fp)/2",
+     "M": "1",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R300/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R300/review.md",
+    "2": "experiments/R300/review.md"
+   },
+   "silent_on": "STO gives no premise for the inverse-square force or for orbital dynamics; L12 takes the Newtonian force as input."
+  },
+  {
+   "id": "D2-05",
+   "title": "Free fall",
+   "formula": "\\mathbf a=-\\nabla\\Phi,\\qquad m_g=m_i",
+   "objective": "$\\mathbf a_A-\\mathbf a_B=-c^2(f_A-f_B)\\,\\nabla\\ln(v/\\Lambda)$; Eötvös number $\\eta_{AB}=|(f_A-f_B)\\beta|$ for small $\\beta$.",
+   "reader": "matter",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, β = d ln(v/Λ)/dU, two-origin masses m = aΛ + bv for both test bodies",
+   "why": "STO S3 states that a mass depending on position falls with a = −c² ∂ ln m and that two kinds differ by (f_A − f_B) ∂ ln(v/Λ); L12 gives the Newtonian limit. The fall-time response is the strength of gravity (F01), not new content. At β = 0, which all quoted bounds allow, η = 0 and its response is not defined.",
+   "responses": [
+    {
+     "of": "Eötvös number of the pair A, B at fixed β",
+     "v": "1-fA-fB",
+     "L": "-1+fA+fB",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "fall time in clock ticks, height and source radius in rods",
+     "v": "-(1+fp)/2",
+     "L": "-(1-fp)/2",
+     "M": "1",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R300/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R300/review.md",
+    "2": "experiments/R300/review.md",
+    "3": "experiments/R307/review.md"
+   },
+   "silent_on": "STO gives no premise for universal free fall itself (β = 0, m_g = m_i) or for the source law; S3 and L12 state the departure."
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "cards": [
+  {
+   "id": "D5-01",
+   "title": "Rydberg energy",
+   "formula": "E_n=-\\frac{\\alpha^2 m_r}{2n^2},\\quad m_r=\\frac{m_e m_p}{m_e+m_p}",
+   "objective": "$E_n/(m_e)=-\\alpha^2/(2n^2(1+m_e/m_p))$. Same line in D and H: $\\nu_D/\\nu_H=(1+m_e/m_p)/(1+m_e/m_d)$.",
+   "reader": "matter",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, pure numbers (including g_e) and M fixed; v and Λ (three-flavour strong scale) independent, as in STO S2; local share fp of nucleon mass follows v; deuteron taken to have the nucleon share fp; nuclear size, recoil beyond reduced mass and QED left out",
+   "why": "The H over D ratio of one line moves with v/Λ, suppressed by about m_e/(2 m_p); its excess over 1 moves at order one. STO gives no premise for the level law itself (no quantum rules); only the mass ratios come from S2.",
+   "responses": [
+    {
+     "of": "Rydberg energy of H",
+     "v": "1-(1-fp)*mup",
+     "L": "(1-fp)*mup",
+     "M": "0",
+     "dim": "1"
+    },
+    {
+     "of": "nu_D/nu_H, same line",
+     "v": "(1-fp)*(mup-mud)",
+     "L": "-(1-fp)*(mup-mud)",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "nu_D/nu_H - 1",
+     "v": "(1-fp)*(1-mud)",
+     "L": "-(1-fp)*(1-mud)",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R302/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R302/review.md",
+    "2": "experiments/R302/review.md",
+    "3": "experiments/R314/review.md"
+   },
+   "silent_on": "the Coulomb–Schrödinger level law and the value of ħ"
+  },
+  {
+   "id": "D5-02",
+   "title": "Bohr radius",
+   "formula": "a=\\frac{1}{\\alpha m_r}",
+   "objective": "$a\\,m_p=(1+m_p/m_e)/\\alpha$. $a\\,m_e=(1+m_e/m_p)/\\alpha$.",
+   "reader": "matter",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, pure numbers (including g_e) and M fixed; v and Λ (three-flavour strong scale) independent, as in STO S2; local share fp of nucleon mass follows v; nuclear size and QED left out",
+   "why": "The atom's size in proton Compton lengths is the mass ratio over α and moves at order one. In electron Compton lengths it is 1/α up to the reduced-mass term. The law behind a is not supplied by STO.",
+   "responses": [
+    {
+     "of": "Bohr radius of H",
+     "v": "-1+(1-fp)*mup",
+     "L": "-(1-fp)*mup",
+     "M": "0",
+     "dim": "-1"
+    },
+    {
+     "of": "a_H m_p",
+     "v": "-(1-fp)*(1-mup)",
+     "L": "(1-fp)*(1-mup)",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "a_H m_e",
+     "v": "(1-fp)*mup",
+     "L": "-(1-fp)*mup",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R302/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R302/review.md",
+    "2": "experiments/R302/review.md"
+   },
+   "silent_on": "the quantum ground state that fixes a = 1/(αm_r)"
+  },
+  {
+   "id": "D5-03",
+   "title": "Fine structure",
+   "formula": "\\Delta E_{2P_{3/2}-2P_{1/2}}=\\frac{\\alpha^4 m_r}{32}",
+   "objective": "$\\Delta E_{fs}/|E_1|=\\alpha^2/16$ at leading order; both scale with the reduced mass $m_r$.",
+   "reader": "matter",
+   "status": "SILENT",
+   "held": "α, Yukawa couplings, pure numbers (including g_e) and M fixed; v and Λ (three-flavour strong scale) independent, as in STO S2; local share fp of nucleon mass follows v; leading order in Zα and m_e/m_p; QED left out",
+   "why": "The ratio to the gross structure is fixed because both scale with the reduced mass at fixed α. STO has no fine-structure law.",
+   "responses": [
+    {
+     "of": "fine-structure splitting of H",
+     "v": "1-(1-fp)*mup",
+     "L": "(1-fp)*mup",
+     "M": "0",
+     "dim": "1"
+    },
+    {
+     "of": "splitting / Rydberg energy",
+     "v": "0",
+     "L": "0",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R302/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R302/review.md",
+    "2": "experiments/R302/review.md",
+    "3": "experiments/R314/review.md"
+   },
+   "silent_on": "the Dirac fine-structure law and the factor α²/16"
+  },
+  {
+   "id": "D5-04",
+   "title": "Hyperfine splitting",
+   "formula": "E_{hf}=\\frac43\\,g_p\\,\\alpha^4\\,\\frac{m_e^2}{m_p}\\Big(1+\\frac{m_e}{m_p}\\Big)^{-3}(1+a_e)",
+   "objective": "$E_{hf}/|E_1|=\\tfrac83\\alpha^2 g_p (m_e/m_p)(1+m_e/m_p)^{-2}(1+a_e)$.",
+   "reader": "matter",
+   "status": "RESPONDS",
+   "held": "α, Yukawa couplings, pure numbers (including g_e) and M fixed; v and Λ (three-flavour strong scale) independent, as in STO S2; local share fp of nucleon mass follows v except the nuclear factor g_p (moment and size together), with d ln g_p = kg d ln(v/Λ), kg not computed here",
+   "why": "Hyperfine over optical moves as 1-fp+kg. It is not the difference of Higgs-made mass shares of two bodies (S2), so S2 alone does not give it: the unknown response of the nuclear factor enters.",
+   "responses": [
+    {
+     "of": "hyperfine energy of H",
+     "v": "2-fp+kg-3*(1-fp)*mup",
+     "L": "fp-1-kg+3*(1-fp)*mup",
+     "M": "0",
+     "dim": "1"
+    },
+    {
+     "of": "hyperfine / Rydberg energy",
+     "v": "1-fp+kg-2*(1-fp)*mup",
+     "L": "-(1-fp)-kg+2*(1-fp)*mup",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "hyperfine A / hyperfine B, two atoms, leading",
+     "v": "kga-kgb",
+     "L": "kgb-kga",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R302/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R302/review.md",
+    "2": "experiments/R302/review.md",
+    "3": "experiments/R307/review.md"
+   },
+   "silent_on": "the hyperfine law and the nuclear moment and size, with their dependence on quark masses and Λ"
+  },
+  {
+   "id": "D5-05",
+   "title": "Compton wavelength and frequency",
+   "formula": "\\bar\\lambda_C=\\frac{\\hbar}{mc},\\quad\\omega_C=\\frac{mc^2}{\\hbar}",
+   "objective": "$\\omega_C\\,\\tau$ is the Compton phase of a body over its proper time $\\tau$. Two kinds compare as $m_A/m_B$.",
+   "reader": "matter",
+   "status": "REWRITTEN",
+   "held": "α, Yukawa couplings, pure numbers (including g_e) and M fixed; v and Λ (three-flavour strong scale) independent, as in STO S2; local share fp of nucleon mass follows v; m of an atom includes its binding energy (STO E6, E6b); ħ taken as input",
+   "why": "The electron to proton frequency ratio m_e/m_p moves with v/Λ (S2). The Compton relation itself is restated by STO E3 (proper time = Compton phase times ħ/(mc²)), with P1; ħ is an input.",
+   "responses": [
+    {
+     "of": "electron Compton frequency",
+     "v": "1",
+     "L": "0",
+     "M": "0",
+     "dim": "1"
+    },
+    {
+     "of": "electron reduced Compton wavelength",
+     "v": "-1",
+     "L": "0",
+     "M": "0",
+     "dim": "-1"
+    },
+    {
+     "of": "H atom Compton frequency",
+     "v": "(fp*mp+me-Eb*(1-(1-fp)*mup))/(mp+me-Eb)",
+     "L": "(1-fp)*(mp-Eb*mup)/(mp+me-Eb)",
+     "M": "0",
+     "dim": "1"
+    },
+    {
+     "of": "m_e/m_p",
+     "v": "1-fp",
+     "L": "-(1-fp)",
+     "M": "0",
+     "dim": "0"
+    },
+    {
+     "of": "optical frequency / heavy-atom Compton frequency, leading",
+     "v": "1-fp",
+     "L": "-(1-fp)",
+     "M": "0",
+     "dim": "0"
+    }
+   ],
+   "note": "experiments/R302/NOTES.md",
+   "reviewed": {
+    "1": "experiments/R302/review.md",
+    "2": "experiments/R302/review.md",
+    "3": "experiments/R307/review.md"
+   },
+   "silent_on": "the quantum rule that gives a rest mass the frequency mc²/ħ, the value of ħ, and Compton scattering"
+  }
+ ]
+}
