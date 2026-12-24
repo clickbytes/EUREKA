@@ -1,0 +1,164 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P121 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Do symmetries alone force conservation laws?}
+\textit{A conditional premise analysis of $dE/dt=0$ and $d\mathbf P/dt=0$}
+
+\heading{Abstract}
+We ask whether conservation of energy and momentum, used as a premise in reaction arguments, can be replaced by symmetry. It cannot be replaced by symmetry of the laws of motion alone: we give Galilean and Lorentz covariant collision laws with no additive invariant. It follows when one local action covers the whole process, has the stated symmetries, and the incoming and outgoing bodies are free and all listed. For contact events with boosts of that action, time translation implies space translation; for $K>0$ the converse holds too, up to the split of the energy offsets. The replacing premises are stronger than conservation in scope, and no reduction of the number of premises is claimed. All results are conditional, and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+Noether (1918) tied conservation to symmetries of a variational principle. The converse for first integrals and the flow-box theorem are known. So is the variational form of constantly non-reciprocal forces; see Ivlev et al.\ [1], read at abstract depth. The older sources are recalled from memory and were not opened. We claim no novelty. The note records which premises were shown to be needed within one list. The search for prior work was short.
+
+\heading{Definitions}
+$x_a$, $v_a$ are positions and velocities. $r=x_1-x_2$, $u=v_1-v_2$. $K\ge0$ is the boost constant in s$^2$/m$^2$; $K=0$ is Galilean. An \textit{additive invariant} is a set of functions with $\sum_{\rm in}f_a(v_a)=\sum_{\rm out}f_b(v_b)$ for all events. A \textit{quasi-symmetry} changes the Lagrangian by $d\Lambda/dt$; it is \textit{strict} if $\Lambda=0$. $\gamma=(1-Kv^2)^{-1/2}$. For $K>0$ a free body has $L=-A\sqrt{1-Kv^2}+B$ (P109/F01), with $E=A\gamma-B$ and $\mathbf p=AK\gamma\mathbf v$, $A$ and $B$ in J. At $K=0$ it has $L=\frac12mv^2+B$.
+
+\heading{Assumptions}
+\textbf{A01} (symmetric laws): invariance under time and space translations, rotations, reflections and Galilean or Lorentz boosts.\\
+\textbf{A02} (contact locality): bodies move freely except at an event; outgoing velocities depend only on incoming velocities and species.\\
+\textbf{A03} (local action): $S=\int L(q,\dot q,\dots,q^{(k)},t)\,dt$, finite $k$, $L\in C^{k+1}$, Hamilton's principle.\\
+\textbf{A04} (whole process): one action holds every participant's free term and the events; its free coefficients define inertia; it is boost quasi-invariant with the same free terms in every frame.\\
+\textbf{A05} (translations of that action): the event term is invariant under time or space translations.\\
+\textbf{A06} (separation and completeness): in and out states are free, the interaction adds nothing to the charges beyond a constant, and every participant is listed.\\
+\textbf{A07} (converse): first-order $L\in C^3$ with invertible $W_{ij}=\partial^2L/\partial v_i\partial v_j$.
+
+Forbidden inputs: conservation of energy or momentum, and Noether's theorem as an unexamined citation. STO [2] supplies matter actions as input; a keyword search found no derivation of conservation from symmetry there.
+
+\newpage\banner{F01, F03 / WITHOUT AN ACTION}
+\titleline{Symmetry without conservation}
+\heading{Contact laws (A01, A02)}
+Two species meet; in the frame of equal and opposite velocities each returns along the same line. Galilean: $v_{1,2}=V\pm s\mathbf n$,
+\[
+ w_1=V-s\mathbf n,\qquad w_2=V+b(s)\mathbf n,\qquad b=\frac s2\,\frac{c_0^2+2s^2}{c_0^2+s^2},
+\]
+with a fixed speed $c_0$. Lorentz, in units $c=1$: $U_{1,2}=\cosh\chi\,T\pm\sinh\chi\,n$ with $T\propto U_1+U_2$ and unit spacelike $n$, and $W_1=\cosh\chi\,T-\sinh\chi\,n$, $W_2=\cosh b\,T+\sinh b\,n$, $\tanh b=\tfrac12\tanh\chi$. Both are covariant, translation invariant, and the bodies separate.
+
+\heading{No additive invariant}
+Take $f_a\in C^2$. Every pair of velocities lies on a line. Take one line through velocity space, with coordinate $\theta$ equal to velocity or rapidity. With $\theta_{1,2}=\tau\pm\chi$,
+\[
+ f_1(\tau+\chi)+f_2(\tau-\chi)=f_1(\tau-\chi)+f_2(\tau+b(\chi)),
+\]
+where $b'(0)=\tfrac12$, $b''(0)=0$, $b\ne\chi/2$. The first derivative at $\chi=0$ gives $f_1'=\tfrac34f_2'$, so
+$\tfrac34f_2(\tau+\chi)+\tfrac14f_2(\tau-\chi)=f_2(\tau+b)$. The second derivative gives $f_2''=\tfrac14f_2''$. Then $f_2=\alpha\tau+\beta$ and $\alpha(\chi/2-b)=0$. Hence $f_1,f_2$ are constants: there is no additive invariant except constants, so no additive momentum or energy, for any masses. A collision map still has non-additive invariants.
+
+\heading{A law with forces, and its limit}
+$\ddot x_1=-kr$, $\ddot x_2=\lambda|r|^2r$ ($k,\lambda>0$) has all Galilean symmetries and time reversal. A conserved $E(v_1,v_2)$ obeys $-k\,r\cdot\nabla_1E+\lambda|r|^2r\cdot\nabla_2E=0$. The two terms scale differently in $r$, so $E$ is constant.
+
+This holds only for functions of the velocities. The relative energy depends on $r$. In one dimension $r(t+T/2)=-r(t)$, so $g(t)=-\tfrac12\int_0^{T/2}r(t+s)ds$ obeys $\dot g=r$, and $v_1+kg$ is conserved, as is a similar quantity for body 2.
+
+\heading{Other laws}
+$\ddot x=-\gamma_d\dot x$ keeps translations and rotations and conserves no continuous function of $v$. Equal-mass pair friction keeps every Galilean symmetry, conserves momentum and loses energy. The damped laws do have actions, for example $\tfrac12e^{\gamma_dt}\dot x^2$; time translation rescales it, so the symmetry of the equation is not a symmetry of the action.
+
+\heading{Exception: identical pairs}
+For an isolated pair with instantaneous forces $F_a(x,v)$, translations and Galilean boosts give $F_a(r,u)$; exchange of identical bodies gives $F_2(r,u)=F_1(-r,-u)$; inversion gives $F_1(-r,-u)=-F_1(r,u)$. So $F_2=-F_1$ with no action. Energy does not follow. Three identical bodies with $\ddot x_a=\kappa|y_a|^2y_a$, $y_a=x_a-\bar x$, keep all symmetries and have $\sum\ddot x_a\ne0$.
+
+A constant ratio $F_{12}/F_{21}$ is not a counterexample: it follows from an action with re-weighted masses [1]. Lorentz-invariant local field equations without an action were not analysed.
+
+\newpage\banner{F02 / WITH AN ACTION}
+\titleline{What an action gives}
+\heading{The identity (A03)}
+With $L_j=\partial L/\partial q^{(j)}$, $\Pi_j=\sum_{l=0}^{k-1-j}(-d/dt)^lL_{j+1+l}$ and $\mathcal E=\sum_j(-d/dt)^jL_j$,
+\[
+ \delta L=\mathcal E\cdot\delta q+\frac d{dt}\sum_{j=0}^{k-1}\Pi_j\cdot\delta q^{(j)} .
+\]
+Let $\sum_an\cdot\partial L/\partial x_a=d\Lambda_n/dt$ and $\partial_tL=d\Lambda_0/dt$ identically. Taking $\delta x_a=n$, and then $\delta q=\dot q$ with the chain rule, gives on solutions $\mathcal E=0$
+\[
+ \boxed{\dot P_n=\dot H=0,\quad P_n=\sum_a\Pi_{0a}\cdot n-\Lambda_n,\quad H=\sum_{j<k}\Pi_j\cdot q^{(j+1)}-L+\Lambda_0 .}
+\]
+\heading{Where each assumption enters}
+\textit{Boundary term.} $\Lambda$ may depend on time or position. The uniform field $\frac12m\dot x^2+g\cdot x$ conserves $m\dot x-gt$. The planar field $\frac12m\dot x^2+\frac b2(x\dot y-y\dot x)$ is rotation invariant and conserves $(m\dot x-by,\,m\dot y+bx)$. Both break symmetries on the list (rotations; boosts and reflections).\\
+\textit{Order.} For $k\ge2$, $\Pi_0$ is not a function of velocity (R220/F05).\\
+\textit{Locality in time.} The action $\int[\tfrac m2\sum\dot x_a^2-W(f)]dt$, $f=x_1(t)-x_2(t-\tau)$, conserves
+\[
+ P=m\sum v_a-\int_t^{t+\tau}W'(f)\,ds,\quad E=\sum\tfrac m2v_a^2+W(f)-\int_t^{t+\tau}W'(f(s))\,v_2(s-\tau)\,ds .
+\]
+With finite range, equal limits of $W$ and separating pairs, the balance of free states survives. The model is not boost invariant and is one example. Whether locality is needed is unresolved.
+
+\heading{Space translation from time translation and boosts}
+For one body, let $L(x,v)\in C^3$, without explicit $t$, be boost quasi-invariant with $K>0$ in every direction, $D\ge2$. The commutator $[\partial_t,X_n]=n\cdot\partial_x$, $X_n=K(n\cdot x)\partial_t+t\,n\cdot\partial_x$, gives $n\cdot\partial_xL=dM_n(x,t)/dt$. Time independence and integrability give
+\[
+ L=L_0(v)+e\cdot x+\tfrac12F_{jk}x_jv_k+d\chi/dt,\qquad e,F\ \text{constant}.
+\]
+Boost quasi-invariance requires the constant two-form $d(e\cdot x\,dt+\tfrac12F_{jk}x_jdx_k)$ to be Lorentz invariant. For $D\ge2$ there is none but zero. Hence $L=L_0(v)+d\chi/dt$: space translation holds up to a total derivative. In 1+1, or at $K=0$ without rotations, a uniform field survives. This settles an entry left open in R220/F05.
+
+\newpage\banner{F04 / THE CONVERSE}
+\titleline{When a conserved quantity is a symmetry}
+\heading{Theorem (A07)}
+Let $Q(q,v,t)\in C^2$ be constant on all solutions $\dot v=a_s$. Then $\mathcal E=-W(\dot v-a_s)$ and $\dot Q=\partial_vQ\cdot(\dot v-a_s)$. With
+\[
+ \boxed{\xi=W^{-1}\partial_vQ}
+\]
+one has $\xi\cdot\mathcal E=-\dot Q$ and $\delta L=\frac d{dt}(p\cdot\xi-Q)$: a quasi-symmetry whose charge is $Q$. It is the only characteristic with that charge. It is a point symmetry only if $\xi=\eta(q,t)-\tau(q,t)v$. For $L=\sum\frac12m_av_a^2-V$, conservation of $\sum m_av_a\cdot n$ gives $\xi_a=n$: strict translation invariance.
+
+\heading{No point symmetry}
+Kepler motion $L=\frac12v^2+k/r$ conserves $A=v\times(x\times v)-kx/r$. For $A\cdot n$, $\xi=2(x\cdot n)v-(v\cdot n)x-(x\cdot v)n$. The matrix multiplying $v$ is not a multiple of the identity at generic $x$ for $D\ge2$. So no point transformation is a quasi-symmetry of this action with that charge.
+
+\heading{Two actions, two energies}
+$L_1=\frac12(\dot x^2+\dot y^2-x^2-y^2)$ and $L_2=\dot x\dot y-xy$ give the same equations. Their energies $\frac12(\dot x^2+\dot y^2+x^2+y^2)$ and $\dot x\dot y+xy$ are functionally independent. The equations of motion do not say which quantity is the energy. The action does.
+
+\heading{Without an action}
+$\ddot x_1=g$, $\ddot x_2=-g$ conserves $v_1+v_2$ for any $g$. With $g=x_1$ the law is not translation invariant. This does not exclude another symmetry with that charge.
+
+\heading{Which premises give the balance}
+\begin{center}\small
+\begin{tabular}{p{0.34\linewidth}p{0.58\linewidth}}
+premise & verdict (countermodel keeps the others)\\ \hline
+one action with events (A04) & needed: contact law\\
+a translation, time or space & needed: event term $f(KX^2-T^2)$\\
+space, given time and boosts & redundant (contact events; one free body)\\
+time, given space and boosts, $K>0$ & redundant for the whole action (contact events)\\
+strict vs quasi, given boosts & redundant (contact events; one free body); else open\\
+boosts, balance in one frame & redundant if the event term is constant\\
+boosts, for $\sum B$ balance$^*$ & needed: one-frame balance, $\Delta\sum B\ne0$ (R220/F05)\\
+separation & needed (witness at $K=0$)\\
+completeness & needed: unlisted body (R220/F05)\\
+locality in time & unresolved\\
+first order & redundant for conservation\\
+rotations, strict translations & redundant
+\end{tabular}
+\end{center}
+\small $^*$ with a time-independent event term (see F05).
+
+\newpage\banner{F05 / EVENTS AND EFFECT}
+\titleline{The reaction as one action}
+\heading{Balance and boosts}
+Let $S=\sum_{\rm in}\int^TL_a+\sum_{\rm out}\int_TL_b+\Phi(T,\mathbf X)$. Varying the meeting point gives $\Delta\sum\mathbf p=\nabla_X\Phi$, $\Delta\sum E=-\partial_T\Phi$. The offsets add to $-\Delta B\,T$ plus outer terms, $\Delta B=\Delta\sum B$. Boost invariance then reads, for every $n$,
+\[
+ \boxed{T\,(n\cdot\nabla\Phi)+K\,(n\cdot\mathbf X)(\partial_T\Phi-\Delta B)=c_n\ \text{constant}.}
+\]
+$\partial_T\Phi=0$ forces $\nabla\Phi=0$ and, for $K>0$, $\Delta B=0$. For $K>0$, $\nabla\Phi=0$ forces $\partial_T\Phi=\Delta B$; the whole action, with event part $\Phi-\Delta B\,T$, is then time invariant and $\Delta\sum(E+B)=0$. A shift of $\Phi$ by a constant under translations adds nothing new. So $\Delta\sum B=0$ rests on a time-independent event term. Given boosts, $\nabla\Phi=0$ and $K>0$, that premise is equivalent to $\Delta B=0$ and restates it, unless the offsets are fixed independently of the event. The release law does not use it: $\Delta\sum A\gamma=0$ and $A=m/K$ give $Q=-\Delta\sum m/K$.
+
+\heading{Separation}
+Mix two of three bodies, kinetic energy $\frac12v^TWv$ with $W$ positive definite and $W_{12}=\kappa\ne0$, and let body 3 collide with 1 and with 2. Momentum $\sum(Wv)_a$ and energy are conserved. Body 2 jumps in a 3--1 collision although it is not touched, and body 1 in a 3--2 collision. For continuous $f_a$ this forces every additive invariant to be affine in the velocities: there is no additive energy. With only two bodies an additive energy with masses $m_a+\kappa$ would survive.
+
+\heading{Coefficients and completeness}
+With $F_{12}=\alpha G$, $F_{21}=-\beta G$, $\alpha\ne\beta$, an action exists with masses $m_a/\alpha_a$, but $\sum m_av_a$ is not conserved. So the free coefficients of the action must be the inertia. $L=\dot x\dot y+\frac{\gamma_d}2(x\dot y-\dot xy)$ contains a damped body and conserves $\dot x\dot y$ for the pair only.
+
+\heading{What replaces the conservation premise}
+\begin{center}\small
+\begin{tabular}{p{0.16\linewidth}p{0.76\linewidth}}
+case & replacement (sufficient)\\ \hline
+P109 & one action with the reaction, its boosts, a time-independent event term, separation, completeness\\
+P112/F03 & the event as a coupling in one translation-invariant field action with asymptotically free waves\\
+P113/F04 & a static pair potential in an action whose kinetic coefficients are the inertial masses\\
+P116/F02 & the same, for static sources
+\end{tabular}
+\end{center}
+A free action per body is not enough. These premises are stronger in scope than the balance they replace, some are new, and they are not shown necessary. No reduction of a premise count is claimed.
+
+\newpage\banner{TEST, CHECKS AND OPEN QUESTIONS}
+\heading{Experimental constraint (cited, not fitted)}
+The Moon's parts are held by non-gravitational forces, which fix their inertia. An unequal pull between aluminium and iron would push the Moon. Lunar laser ranging limits the active-to-passive mass difference of Al and Fe to $3.9\times10^{-14}$ [3] (abstract; model dependent; no central value quoted). One translation-invariant action with inertial coefficients predicts zero; a symmetric law without it allows a non-zero value. A null result does not prove that an action exists and does not test energy.
+
+\heading{Verification, corrections and open questions}
+Exact symbolic and rational checks of identities and witnesses; no simulation and no new measurement. An internal review by a separate worker found errors in the first version: translation premises listed as needed with countermodels that break boosts; a separation countermodel that keeps additive energy; a missing boost premise for $\sum B$; an unsupported premise count; and a force law described as conserving nothing. All are corrected (R232 run record). Open: when equations have an action; a Lorentz field law with no conserved stress tensor; a reversible Lorentz contact law; general interactions and nonlocal actions.
+
+\heading{References}
+\small
+{\sloppy [1] Ivlev, Bartnick, Heinen, L\"owen, arXiv:1403.2417; Phys. Rev. X 5, 011035. [2] STO \texttt{27f8d86}, E2. [3] Singh et al., Phys. Rev. Lett. 131, 021401 (2023), arXiv:2212.09407.\par}
+
+Parents: P109, P112, P113, P116, R220. Replay: \texttt{python experiments/R232/check.py}.
+\finalpage
+\end{document}

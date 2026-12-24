@@ -1,0 +1,36 @@
+\titleline{What forces the Schr\"odinger equation?}
+\small
+All results are conditional on the premises named. $x\in\mathbb R^3$; $G$ in s$^{-1}$, $\mu$ in s\,m$^{-2}$, $c=K^{-1/2}$. No relation here is new physics.
+\heading{F01 \quad Linear, reversible, continuous group preserving every norm}
+\[
+ \boxed{i\partial_t\psi=G\psi,\qquad G=G^\dagger\quad(U_t=e^{-itG}).}
+\]
+\heading{F02 \quad $K=0$: translations, rotations, boosts carrying $|\psi|^2$, composing up to a phase at $t=0$}
+\[
+ \boxed{G=-\frac{\nabla^2}{2\mu}+E_0,\quad\mu\ne0,\qquad\psi'=e^{i\mu(v\cdot x-v^2t/2)}\psi(t,x-vt);\qquad\mu=m/\lambda .}
+\]
+\heading{F03 \quad Scalar phase, positive frequency, differentiable branch}
+\[
+ \boxed{K\,g\nabla g=\mathbf k\ \Rightarrow\ K>0,\qquad G=c\sqrt{-\nabla^2+\kappa^2}\quad(\text{not a differential operator}).}
+\]
+\heading{F04 \quad Gauge and Galilean covariance do not fix the coupling ($\beta>0$, m$^2$s)}
+\[
+ \boxed{G=\frac{(-i\nabla-a)^2}{2\mu}+a_0+\beta|F|^2,\quad F=E+\tfrac12(V\times B-B\times V),\quad V=\frac{-i\nabla-a}{\mu}.}
+\]
+Here $|F|^2=\sum F_j^\dagger F_j$. The minimal form ($\beta=0$) is unresolved from admissible premises.
+\heading{F05 \quad Linearity is independent: $-\beta\ln(|\psi|^2\ell^3)\psi$ keeps norm and symmetry}
+\[
+ \boxed{\text{joint log flow, local unitary at A:}\quad\langle\sigma_y\rangle_B=\tfrac{24}{25}\sin\big(\beta t\ln\tfrac{16}{9}\big).}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & generator & what is lost or free\\ \hline
+free, $K=0$ & $-\nabla^2/2\mu+E_0$ & $\mu$, $E_0$ free\\
+free, $K>0$, positive & $c\sqrt{-\nabla^2+\kappa^2}$ & locality, covariant $|\varphi|^2$\\
+free, $K>0$, Dirac & $c(\alpha\cdot k+\beta_D\kappa)$ & positive frequency\\
+drift, no rotations & $|k|^2/2\mu+b\cdot k$ & isotropy\\
+coupled, $K=0$ & minimal $+\,\beta|F|^2$ & coupling not fixed\\
+logarithmic & free $-\beta\ln(|\psi|^2\ell^3)$ & superposition
+\end{tabular}
+\end{center}

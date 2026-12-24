@@ -1,0 +1,144 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P126 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Can one shared metric be derived from a massless spin-2 field?}
+\textit{A conditional reconstruction of the equivalence principle}
+
+\heading{Abstract}
+We ask whether a massless spin-2 field that couples to itself consistently forces all matter to feel one spacetime geometry, without assuming the equivalence principle, one metric or the full Einstein equations. With its full gauge symmetry the field couples with one strength to matter linked by potential interactions, and an imported soft-emission theorem gives the same at long wavelength. With a consistent generally covariant completion, matter made of canonical scalar fields with any derivative-free interactions is forced to feel the field's own geometry, even if each species starts with its own. It stays assumed that no other long-range field acts, that matter has no curvature couplings, that couplings are local, and that each species has one geometry and a canonical gradient term. For other matter and interactions it is also assumed that interacting species share one geometry and that matter data are generic. The answer is therefore only partly yes. All results are conditional and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+Weinberg derived the equality of gravitational and inertial mass from Lorentz invariance, the pole structure of the S-matrix and a massless particle of helicity 2 [1]; only the abstract was read, through a fetch tool. That general covariance is the non-abelian completion of a massless spin-2 field with at most two derivatives is taken from Wald [2] (search result only) and Boulanger, Damour, Gualtieri and Henneaux [3] (abstract). Deser's self-coupling construction [4] was not reopened. Transverse gauge theories are discussed by Alvarez, Blas, Garriga and Verdaguer [5] (abstract). We claim no novelty. The note records which premises were shown to be needed within one list, and which were not decided.
+
+\heading{Definitions}
+Signature $(-,+,+,+)$, $3+1$ dimensions, $c=1$ unless a cone is named. $h_{\mu\nu}$ is a dimensionless symmetric tensor on a flat background. A \textit{part} $a$ is a species, or an interaction term, with stress tensor $T_a$ and coupling $\kappa_a$; $Q_a^\nu=\partial_\mu T_a^{\mu\nu}$. $\eta_a={\rm diag}(-c_a^2,1,1,1)$; $g_a$ is the metric felt by $a$; $g_h=\eta_h+\kappa_hh$. $p_n$, $g_n$ and $\eta_n=\pm1$ are momentum, soft coupling and outgoing or incoming sign of leg $n$. $G_0$ has the units of Newton's constant.
+
+\heading{Assumptions}
+\textbf{A01} (field route): a local action with two derivatives for $h$; invariance under $\delta h_{\mu\nu}=\partial_\mu\xi_\nu+\partial_\nu\xi_\mu$ for every $\xi$; a linear coupling $\frac12\int h_{\mu\nu}J^{\mu\nu}$ with $J$ linear in the part stresses and diagonal in the species.\\
+\textbf{A02} (linked parts): the $Q_a$ have rank $N-1$. Derivative-free potential couplings give this.\\
+\textbf{A03} (S-matrix): unitarity and pole factorization, Lorentz invariance, a massless helicity-2 particle, momentum conservation, $g_n\ne0$.\\
+\textbf{A04} (self-consistency): the gravity side of the $h$ equation is generally covariant in $g_h$ and the total field equations have solutions.\\
+\textbf{A05} (matter): each non-interacting block is a covariant action in an algebraic symmetric tensor $g_a(h)$ with $g_a(0)={\rm diag}(-c_a^2,1,1,1)$: no curvature, no derivative of $h$, no other long-range field. A block is a whole linked set, so interacting species are assumed to share $g_a$; A07 removes this for scalars.\\
+\textbf{A06} (generic data): at a point $T_a$ is arbitrary and $\partial T_a$ is restricted only by conservation.\\
+\textbf{A07} (scalar matter): each species is a set of canonical scalars with its own $g_p(h)$, no kinetic term mixes species, and all potentials and interactions form one derivative-free $W(\psi,h)$.
+
+\newpage\banner{F01 / LINEAR COUPLING}
+\titleline{Gauge invariance and one coupling}
+The field equation is $G^{(1)}_{\mu\nu}[h]=8\pi G_0J_{\mu\nu}$ with $\partial^\mu G^{(1)}_{\mu\nu}\equiv0$. Hence $\sum_a\kappa_aQ_a=0$, while total conservation is $\sum_aQ_a=0$.
+
+\heading{Lemma}
+Let $q_1,\dots,q_N$ lie in a real vector space with $\sum q_a=0$. Then
+\[
+ \boxed{\Big(\sum c_aq_a=0\Rightarrow c_1=\dots=c_N\Big)\iff\dim{\rm span}\{q_a\}=N-1.}
+\]
+Proof: the constants lie in the kernel of $c\mapsto\sum c_aq_a$; the kernel contains nothing else exactly at rank $N-1$. The same lemma governs shared action steps [6], with $c_a$ the step and $q_a$ the wave vector.
+
+\heading{Potential couplings}
+Let $V(\phi_1,\dots,\phi_N)$ carry weight $\kappa_{\rm int}$, $T_{\rm int}=-\eta V$. Then $\sum_a(\kappa_a-\kappa_{\rm int})V_{,a}\,\partial\phi_a=0$. The data $\phi_a$, $\partial\phi_a$ are free, so $\kappa_a=\kappa_{\rm int}$ whenever $V_{,a}\not\equiv0$. Several potential terms with separate weights give the same, since distinct monomials have independent derivatives. The source of a bound system then carries its binding energy with the same constant. Trace couplings $\lambda_a\eta\,{\rm tr}\,T_a$ are forbidden: $\partial^\nu{\rm tr}\,T_a$ holds free second derivatives.
+
+\heading{Matter cones}
+With cones $\eta_a$ and $J^{\mu\nu}=\sum M_a^{\lambda\nu}T_a^\mu{}_\lambda$, the same argument gives one constant matrix $M_a=M$. Symmetry of $J$ gives $M=\kappa_a\eta_a^{-1}$. So linked parts have $\kappa_a=\kappa$ and $c_a=c$.
+
+\heading{The cone of $h$ is not fixed at this order}
+Put the free $h$ action on $\eta_h$ with speed $c_h\ne1$ and couple matter with $c=1$. The linearized operator is divergence free and gauge invariant for every $c_h$, and $J=\kappa\sum T$ is conserved and symmetric. All premises A01, A02 hold.
+
+\heading{Countermodels}
+\begin{center}\small
+\begin{tabular}{p{0.25\linewidth}p{0.67\linewidth}}
+dropped & model keeping the other listed premises\\ \hline
+gauge invariance & massive Fierz--Pauli field; the operator is invertible off shell, so $\kappa_a$ are free\\
+all $\xi$ (only $\partial\cdot\xi=0$) & a kinetic term for ${\rm tr}\,h$: matter $\kappa_a$ stay equal, trace couplings $\lambda_a$ are free [5]\\
+rank $N-1$ & two sectors with no common interaction, $\kappa$ and $2\kappa$\\
+diagonal species basis & not decided; $(\phi_1+\phi_2)^4+(\phi_1-\phi_2)^4$ is decoupled after a rotation
+\end{tabular}
+\end{center}
+Identically conserved terms $\partial\partial Y$, with $Y$ having Riemann symmetries, remain free. For a localized stationary system their space integral is a surface term, so the total charge is unchanged; local couplings are not.
+
+\newpage\banner{F02 / SOFT EMISSION}
+\titleline{The soft theorem}
+As $q\to0$ the amplitude for emitting a helicity-2 quantum is (standard form of [1], source formula not opened)
+\[
+ \mathcal M\simeq\mathcal M_0\sum_n\eta_ng_n\frac{\varepsilon_{\mu\nu}p_n^\mu p_n^\nu}{p_n\cdot q}
+\]
+up to an overall constant. A Lorentz transformation shifts $\varepsilon_{\mu\nu}$ by $q_\mu\Lambda_\nu+\Lambda_\mu q_\nu$. Invariance requires
+\[
+ \boxed{\sum_n\eta_ng_np_n^\mu=0.}
+\]
+With $\sum\eta_np_n=0$ the lemma gives one $g$ on a process of rank $N-1$. Elastic $a+b\to a+b$ with transfer $Q\ne0$ gives $(g_a-g_b)Q=0$. If $g_a,g_b\ne0$, one-graviton exchange has residue proportional to $g_ag_b$, so that process exists. No separate linking premise is needed. A composite stable body is an external leg with its total momentum.
+
+\heading{Other helicities}
+Helicity 1 gives $\sum\eta_ne_n=0$: charge conservation with unequal charges. For helicity 3 the gauge parameter is traceless, so $\sum\eta_ng_np_n^\mu p_n^\nu=c\,\eta^{\mu\nu}$; generic momenta give $g=c=0$. Helicity 0 gives no condition.
+
+\heading{Which premises matter}
+\begin{center}\small
+\begin{tabular}{p{0.24\linewidth}p{0.68\linewidth}}
+dropped & model\\ \hline
+massless & massive spin 2: no shift of $\varepsilon$, any $g_n$\\
+Lorentz invariance & $\frac12\int(\dot h_{ij}\dot h_{ij}-c^2\partial_kh_{ij}\partial_kh_{ij})$ with $\sum g_ah_{ij}T_a^{ij}$: no shift, any $g_a$. It also has helicities 1 and 0, and bodies at rest do not attract in it\\
+every species couples & a sector with $g=0$ that exchanges nothing with the rest
+\end{tabular}
+\end{center}
+Factorization and conservation were not tested. Infrared dressing and extended self-gravitating bodies are not covered.
+
+\heading{F03 \quad Exits}
+\textit{Massive tensor:} static exchange $-\frac43G_0\kappa_a\kappa_sM_aM_se^{-mr}/r$; equal fall is not forced, and with equal $\kappa$ light bending is $3/4$ of the Einstein value at linear order ($\gamma=1/2$). Nonlinear screening was not examined. \textit{Added scalar} $g_X=A_X(\varphi)^2g$: universal tensor coupling, $\eta_{XY}=2\alpha_s(\alpha_X-\alpha_Y)/(2+\alpha_s(\alpha_X+\alpha_Y))$. \textit{Added vector} coupled to $B-L$: fall differs by charge over mass. \textit{Two massless tensors:} no ghost-free mixing with two derivatives [3]; the two worlds do not attract. \textit{Massless plus massive tensor:} static exchange $\propto1+\frac43(M_f^2/M_g^2)e^{-mr}$ within the first sector ($M_g^2/M_f^2$ within the second) and $1-\frac43e^{-mr}$ between sectors, in units of the massless one.
+
+\newpage\banner{F04 / SELF-CONSISTENCY}
+\titleline{All orders, and what it assumes}
+Assume A04--A06. With $\mathfrak T_a=\sqrt{-g_a}\,T_a$, the source of the $h$ equation from block $a$ is $S_a=M_a\mathfrak T_a$, $M_a=\partial g_a/\partial h$. Place blocks apart. Then
+\[
+ \partial_\mu S_a^{\mu\nu}+\Gamma^\nu_{\alpha\beta}[g_h]S_a^{\alpha\beta}=0,\qquad
+ \partial_\mu\mathfrak T_a^{\mu\beta}+\Gamma^\beta_{\mu\lambda}[g_a]\mathfrak T_a^{\mu\lambda}=0 .
+\]
+1. $\partial\mathfrak T_a$ may be shifted by any $X_\mu{}^{\alpha\beta}$ with $X_\mu{}^{\mu\beta}=0$. So $M_a{}^{\mu\nu}{}_{\alpha\beta}=\delta^\mu_{(\alpha}B^\nu{}_{\beta)}$.\\
+2. $S_a=B\mathfrak T$ is symmetric for every $\mathfrak T$. So $B=\lambda(h)1$.\\
+3. $\partial g_a/\partial h=\lambda(h)1$ is integrable only for constant $\lambda$. So $g_a=\eta_a+\kappa_ah$ exactly.\\
+4. What remains is $\kappa_a(\kappa_ag_a^{-1}-\kappa_hg_h^{-1})^{\nu\lambda}D_\lambda=0$ with $D_\lambda$ arbitrary. Hence
+\[
+ \boxed{\kappa_a=0\quad\text{or}\quad g_a=g_h\ \ (\kappa_a=\kappa_h,\ c_a=c_h).}
+\]
+Without the normalization of A05 one gets only $g_a=(\kappa_a/\kappa_h)g_h$. The graviton is the common vertex: decoupled sectors get the same constant. The abelian branch $\kappa_h=0$ allows no coupling to stress. This derivation replaced a first version that missed source terms from $O(h^2)$ parts of $g_a$; a second review round confirmed it.
+
+\heading{Interacting species}
+Assume A04 and A07; A06 is then automatic. Second derivatives of $\psi_i$ occur only in $M_p\,\partial\mathfrak T_p$, and the trace-free ones force $M_p=\delta B_p$. The degree-two stress spans all symmetric tensors, so steps 2 and 3 give $g_p=\eta_p+\kappa_ph$. Separate the rest by degree in $\partial\psi$. Degree two gives $\kappa_p=0$ or $g_p=g_h$. Degree one gives $\partial_{\psi_i}(2\,\partial W/\partial h_{\mu\nu}-\kappa_pg_p^{\mu\nu}W)=0$, so a coupled and an uncoupled species cannot interact. Degree zero only requires the same covariance of the $\psi$-independent part. A kinetic term $\sqrt{-g}\,(\partial\psi\cdot\partial\psi)^2$ is Weyl invariant in four dimensions; there equality holds only up to a conformal factor. Derivative and gauge interactions and species with several tensors are not covered. This step was confirmed in a third internal review round.
+
+\heading{How much this says}
+A05 gives each species, or linked block, one symmetric tensor of its own. It does not give one metric: the first model below satisfies A05 and has species-dependent metrics. The consistency condition with generic data makes the tensors equal to $g_h$. A massless spin-2 field adds one symmetric gravitational field and that condition, with general covariance taken from the imported theorem. Constant ratios of rest energies and the absence of other forces need A04 and A06 as well as A05.
+
+\heading{Countermodels}
+\textit{Without self-consistency:} $g_a=\eta+\kappa h+\kappa^2c_a\,h_{\mu\alpha}h^\alpha{}_\nu$ for test matter. It is universal at lowest order and differs at second. It is not a complete theory.\\
+\textit{With curvature couplings:} $S_a=-\int m_a(1+\alpha_a\ell^4R_{\alpha\beta\gamma\delta}R^{\alpha\beta\gamma\delta})d\tau$. It is covariant, has one graviton and no term linear in $h$. Near a mass $M$ ($G=c=1$), to first order in $\ell^4$,
+\[
+ \boxed{a_X-a_Y=(\alpha_X-\alpha_Y)\,\frac{288\,\ell^4M^2}{r^7}\,\hat r .}
+\]
+\textit{With another long-range field:} the scalar and vector of F03.
+
+The curvature term has the form of a tidal response. Finite bodies and spin couple to curvature even when the constituents do not (standard results, sources not opened). So A05 is a statement about elementary fields or point, spinless bodies.
+
+\newpage\banner{F05 / TRADE AND TEST}
+\titleline{Premises spent, premises saved}
+The soft theorem gives one long-wavelength coupling at the price of quantum theory, asymptotic states and helicity 2. The field route needs A01, A02 and then A04--A06 with the deformation theorem. Neither derives constant ratios or ``no other force'' from spin 2 alone.
+
+A separate synthesis of eleven earlier cases counts 26 laws and symmetries (range 23 to 35 by convention) [7]. \textbf{That count does not change.} The statement ``all matter follows one metric'' also follows from general covariance with one shared transformation law and no fixed background, one gravitational tensor, no other force, no curvature couplings and locality, without spin 2. That swaps one entry for minimal coupling at best: minimal coupling had no entry of its own, the synthesis already read ``one metric'' as containing it, and ``no other force'' is weaker wording than ``no other long-range field''.
+
+\heading{One experiment}
+Free fall of two materials toward one source, with the distance varied. MICROSCOPE reports for titanium and platinum [8] (search result only)
+\[
+ \eta=[-1.5\pm2.3\,({\rm stat})\pm1.5\,({\rm syst})]\times10^{-15}.
+\]
+For coupled point spinless bodies under A04--A06 the prediction is $\eta=0$. A non-zero value would point to another field, curvature coupling, a mass, broken boosts, or size and spin. For a long-range scalar with small couplings $\eta\approx\alpha_s(\alpha_{\rm Ti}-\alpha_{\rm Pt})$, which bounds that product only. Theories with equal fall that differ from Einstein are separated by light at linear order (screening not examined): Cassini gives $\gamma-1=(2.1\pm2.3)\times10^{-5}$, quoted from [9] and not reopened here. No data were fitted.
+
+\heading{Verification, corrections and open questions}
+Exact symbolic and rational checks only; no simulation and no new measurement. They cover the algebra, not the imported theorems or the nonlinear consistency of the exits. An internal review by a separate worker (not peer review) found two errors: the cone of $h$ had been claimed, and the replay read files under edit. It also found that ``one metric'' was overstated. A second round confirmed the four-step derivation of F04 and found that the reason given for the partial answer was still wrong. These are corrected. The step for interacting species was confirmed in a third internal review round, after a gap in its text was repaired. Open: derive ``no other long-range field'' and ``no curvature couplings''; genericity of matter data for single fields other than canonical scalars; derivative and gauge interactions; extended bodies; the imported theorems from their full texts.
+
+\heading{References}
+\small
+{\sloppy [1] S. Weinberg, Phys. Rev. 135, B1049 (1964). [2] R. M. Wald, Phys. Rev. D 33, 3613 (1986). [3] arXiv:hep-th/0007220. [4] S. Deser, arXiv:gr-qc/0411023. [5] arXiv:hep-th/0606019. [6] EUREKA P112/F03. [7] EUREKA R231. [8] arXiv:2209.15487. [9] C. Will, arXiv:1403.7377.\par}
+
+Also used: P113/F01, P113/F05, P117/F01, P117/F03.
+
+Replay: \texttt{python experiments/R237/check.py}.
+\finalpage
+\end{document}

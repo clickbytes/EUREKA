@@ -1,0 +1,87 @@
+{
+  "paper": "P125",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Flat R^D at all scales, D≥1 whole; isotropy; static compact source; the force field itself has zero divergence outside the source.",
+    "A02": "Newtonian motion of one body with no other force.",
+    "A03": "Atoms: potential energy is charge times potential; free generator −∇² or √(−∇²+κ²) with positive frequency; static point charge; charges, matter and gravity share the same space.",
+    "A04": "Waves: u_tt+2γu_t+μu=c²∇²u with constant coefficients.",
+    "A05": "Either one one-form with an action quadratic in F without derivatives of F, or a metric as the only gravitational field with a local symmetric tensor equation E=κT of at most second derivatives, E identically divergence-free, and Λ=0.",
+    "A06": "Existence and observation premises, not laws: stable circle, escaping orbit, atom with ground state and ionization, sharp or shape-keeping signals, gravity waves, attraction of static bodies."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Orbits under the flux law",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A06",
+        "P116/F01"
+      ],
+      "expression": "stable circle iff D=2,3; escape iff D≥3; both iff D=3",
+      "domain": "integer D; Newtonian; one static source; isotropy and Newtonian motion not shown needed",
+      "check": "R236"
+    },
+    {
+      "id": "F02",
+      "model": "Non-relativistic atom",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A03",
+        "A06",
+        "P123/F02"
+      ],
+      "expression": "bounded iff D≤3 or D=4 with Z≤1; ground state and ionization iff D=3",
+      "domain": "finite kinetic energy at the charge; standard spectral theorems imported",
+      "check": "R236"
+    },
+    {
+      "id": "F03",
+      "model": "Sharp and shape-keeping waves",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "A06"
+      ],
+      "expression": "sharp iff D odd ≥3; shape kept iff D=1,3; both iff D=3",
+      "domain": "constant-coefficient class, μ=γ²; descent rule imported",
+      "check": "R236"
+    },
+    {
+      "id": "F04",
+      "model": "Maxwell and metric gravity",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A05",
+        "A06",
+        "P115/F03",
+        "P117/F02",
+        "P117/F03"
+      ],
+      "expression": "Weyl invariant iff D=3; waves iff D≥3; unique equation iff D≤3",
+      "domain": "second-order massless gravity; Lovelock imported; P115/F03 needs D≥3 only",
+      "check": "R236"
+    },
+    {
+      "id": "F05",
+      "model": "Stability and attraction",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A03",
+        "A05",
+        "A06",
+        "F02",
+        "F04",
+        "P123/F03"
+      ],
+      "expression": "relativistic atom bounded for some Z>0 and static attraction imply D=3 (known pair, Tegmark gr-qc/9702052)",
+      "domain": "shared flat space, point charge, Λ=0; one-particle model; couplings non-zero",
+      "check": "R236"
+    }
+  ]
+}

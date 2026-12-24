@@ -1,0 +1,40 @@
+\titleline{What forces $P=|\psi|^2$?}
+\small
+All results are conditional on the premises named. $\psi$ unit vector, $\psi_i$ its components, $\Pi$ a projector. Common to all: one result per measurement with a nonnegative probability; Hilbert space. Related derivations are known; no novelty is claimed.
+\heading{F01 \quad Local density $P_i=f(\psi_i)$, same $f\ge0$ on all $N\ge3$ sites, summing to 1 on all states}
+\[
+ \boxed{P_i=(1-Nf_0)|\psi_i|^2+f_0;\qquad f(0)=0\Rightarrow P_i=|\psi_i|^2.}
+\]
+\heading{F02 \quad Probability depends on $\Pi$ only, adds, certainty; $\dim\ge3$ (Gleason imported)}
+\[
+ \boxed{P(\phi|\psi)=|\langle\phi|\psi\rangle|^2.\qquad\dim2\ \text{counterexample: }3c^2-2c^3,\ c=|\langle\phi|\psi\rangle|^2.}
+\]
+\heading{F03 \quad $P_i=g(|\psi_i|^2)$, qubit normalization and product rule}
+\[
+ \boxed{g(r)=r.\qquad\text{Without locality: }|\psi_i|^p/\textstyle\sum|\psi_j|^p\ \text{factorizes for every }p.}
+\]
+\heading{F04 \quad State only, no signalling to each part, conditional state, certainty, entanglement}
+\[
+ \boxed{P(b|\chi)=|\langle b|\chi\rangle|^2\ \ (\text{every finite }\dim;\ \le4\ \text{parts},\ \le2\ \text{measured}).}
+\]
+\[
+ \boxed{\text{joint }p\text{ rule on }(|00\rangle+|01\rangle+|10\rangle)/\sqrt3:\ P_B(0)=\tfrac23\ \text{or}\ \tfrac{2^p}{2^p+2}.}
+\]
+\heading{F05 \quad Three-path term (fixed additive amplitudes, quadratic count)}
+\[
+ \boxed{I_3=0;\qquad\text{toy }|{\rm sum}|^p:\ I_3=3^p-3\cdot2^p+3.}
+\]
+\heading{Comparison by model}
+\begin{center}\footnotesize
+\begin{tabular}{lll}
+model & result & status\\ \hline
+local density, $N\ge3$, $f(0)=0$ & square & conditional\\
+local density, no $f(0)=0$ & $c|z|^2+f_0$ & counterexample to square\\
+single qubit & any $g(s)+g(1-s)=1$ & counterexample\\
+frames, $\dim\ge3$ & square & conditional, imported\\
+normalized $p$ rules & factorize; signal for $p\ne2$ & counterexample\\
+transfer model & no single-part signal, certainty & not square; no conditional rule\\
+no signalling theorem & square & conditional\\
+why one result & & unresolved
+\end{tabular}
+\end{center}

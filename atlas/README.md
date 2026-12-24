@@ -1329,6 +1329,131 @@ graph TD
     P119_A07 --> P119_F04
     P119_A06 --> P119_F05
     P119_F03 --> P119_F05
+    P120_A01 --> P120_F01
+    P120_A02 --> P120_F01
+    P120_A03 --> P120_F01
+    P109_F01 --> P120_F01
+    P110_F01 --> P120_F01
+    P112_F01 --> P120_F01
+    P115_F03 --> P120_F01
+    P117_F02 --> P120_F01
+    P121_F05 --> P120_F01
+    P120_A04 --> P120_F02
+    P120_F01 --> P120_F02
+    P117_F03 --> P120_F02
+    P115_F01 --> P120_F02
+    P120_F01 --> P120_F03
+    P120_A01 --> P120_F04
+    P115_F04 --> P120_F04
+    P117_F05 --> P120_F04
+    P120_F01 --> P120_F05
+    P120_F02 --> P120_F05
+    P121_A01 --> P121_F01
+    P121_A02 --> P121_F01
+    P121_A03 --> P121_F02
+    P109_F01 --> P121_F02
+    P121_A01 --> P121_F03
+    P121_A07 --> P121_F04
+    P121_A04 --> P121_F05
+    P121_A05 --> P121_F05
+    P121_A06 --> P121_F05
+    P121_F02 --> P121_F05
+    P109_F02 --> P121_F05
+    P112_F03 --> P121_F05
+    P113_F04 --> P121_F05
+    P116_F02 --> P121_F05
+    P122_A01 --> P122_F01
+    P122_A01 --> P122_F02
+    P122_F01 --> P122_F02
+    P122_A02 --> P122_F03
+    P122_A03 --> P122_F04
+    P122_F01 --> P122_F04
+    P122_F02 --> P122_F04
+    P122_A04 --> P122_F05
+    P122_A05 --> P122_F05
+    P109_F02 --> P122_F05
+    P112_F04 --> P122_F05
+    P117_F01 --> P122_F05
+    P123_A01 --> P123_F01
+    P123_A02 --> P123_F02
+    P123_F01 --> P123_F02
+    P110_F01 --> P123_F02
+    P123_A03 --> P123_F03
+    P123_F01 --> P123_F03
+    P112_F01 --> P123_F03
+    P123_A04 --> P123_F04
+    P123_F02 --> P123_F04
+    P123_A05 --> P123_F05
+    P123_F01 --> P123_F05
+    P123_F02 --> P123_F05
+    P124_A01 --> P124_F01
+    P124_A02 --> P124_F01
+    P124_A01 --> P124_F02
+    P124_A03 --> P124_F02
+    P124_A01 --> P124_F03
+    P124_A02 --> P124_F03
+    P124_A04 --> P124_F03
+    P124_F01 --> P124_F03
+    P124_A01 --> P124_F04
+    P124_A03 --> P124_F04
+    P124_A05 --> P124_F04
+    P124_A06 --> P124_F04
+    P124_F01 --> P124_F05
+    P124_F02 --> P124_F05
+    P124_F03 --> P124_F05
+    P124_F04 --> P124_F05
+    P114_F02 --> P124_F05
+    P123_F01 --> P124_F05
+    P125_A01 --> P125_F01
+    P125_A02 --> P125_F01
+    P125_A06 --> P125_F01
+    P116_F01 --> P125_F01
+    P125_A01 --> P125_F02
+    P125_A03 --> P125_F02
+    P125_A06 --> P125_F02
+    P123_F02 --> P125_F02
+    P125_A04 --> P125_F03
+    P125_A06 --> P125_F03
+    P125_A05 --> P125_F04
+    P125_A06 --> P125_F04
+    P115_F03 --> P125_F04
+    P117_F02 --> P125_F04
+    P117_F03 --> P125_F04
+    P125_A01 --> P125_F05
+    P125_A03 --> P125_F05
+    P125_A05 --> P125_F05
+    P125_A06 --> P125_F05
+    P125_F02 --> P125_F05
+    P125_F04 --> P125_F05
+    P123_F03 --> P125_F05
+    P126_A01 --> P126_F01
+    P126_A02 --> P126_F01
+    P112_F03 --> P126_F01
+    P117_F01 --> P126_F01
+    P126_A03 --> P126_F02
+    P126_F01 --> P126_F02
+    P126_F01 --> P126_F03
+    P117_F03 --> P126_F03
+    P113_F01 --> P126_F03
+    P126_A04 --> P126_F04
+    P126_A05 --> P126_F04
+    P126_A06 --> P126_F04
+    P126_A07 --> P126_F04
+    P126_F01 --> P126_F04
+    P113_F05 --> P126_F04
+    P126_F02 --> P126_F05
+    P126_F03 --> P126_F05
+    P126_F04 --> P126_F05
+    P127_A01 --> P127_F01
+    P119_F01 --> P127_F01
+    P127_A02 --> P127_F02
+    P127_A03 --> P127_F03
+    P127_A04 --> P127_F03
+    P127_F01 --> P127_F03
+    P127_A05 --> P127_F04
+    P119_F05 --> P127_F04
+    P127_A06 --> P127_F05
+    P127_F01 --> P127_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -2856,7 +2981,7 @@ graph TD
 | F04 | Which flux laws give the inverse square | CONDITIONAL | universal algebraic j must be linear; J=g-l^2 grad(div g) conserved does not imply g~r^-2 | D=3, continuum of masses, Gf nonzero; countermodels alpha=-1 (negative-energy mode) and alpha>0 (positive energy) | R227 |
 | F05 | Combined form and premise matrix | CONDITIONAL | F_XY=-G m_X m_Y n/r^2 | all of A01-A05 and A07 with linear j; minimality within the listed premises only; G not derived | R227 |
 
-## [P117](../papers/P117/paper.pdf) · revision 1
+## [P117](../papers/P117/paper.pdf) · revision 2
 
 - **A01** Flat space, symmetric h, linear Lorentz-covariant constant-coefficient operator of order at most two with symmetric output and identically zero divergence.
 - **A02** Four dimensions; a metric as the only gravitational field; no fixed background; left side local in g and its first two derivatives; identically zero covariant divergence (imported theorem premises).
@@ -2866,7 +2991,7 @@ graph TD
 
 | ID | Model | Status | Expression | Domain | Check |
 |---|---|---|---|---|---|
-| F01 | Linear divergence-free operators | COUNTEREXAMPLE | E=alpha B[h]+gamma(dd-eta box)h; gauge invariance or an action gives gamma=0; gamma!=0 has no second-order completion | flat background; the second-order statement is for expansions g=eta+h with E[eta]=0 | R228 |
+| F01 | Linear divergence-free operators | COUNTEREXAMPLE | E=alpha B[h]+gamma(dd-eta box)h; gauge invariance, or E itself an Euler-Lagrange expression, gives gamma=0; gamma!=0 has no second-order completion | flat background; the second-order statement is for expansions g=eta+h with E[eta]=0 | R228 |
 | F02 | Four-dimensional uniqueness | CONDITIONAL | E=aG+bg; G+Lambda g=kappa T | imported Lovelock theorem; proof not reproduced; G and Lambda free | R228 |
 | F03 | Exits | COUNTEREXAMPLE | R+alpha R^2; Brans-Dicke gamma=(1+omega)/(2+omega); D=5 with free circle gamma=1/2; trace-free G+Lambda(x)g=kappa T | standard theories; weak-field formulas at linear order; no-background and locality premises unresolved | R228 |
 | F04 | Objectivity test | COUNTEREXAMPLE | two-scalar theory with both ratios as fields is not Einstein; frozen dust sector needs V'(phi0)=0 and sum n_i0 m_i'(phi0)=0 | constant-M_Pl frame, expanding space for the frozen condition; no STO claim promoted | R228 |
@@ -2905,3 +3030,137 @@ graph TD
 | F03 | Coarse entropy from a cell-uniform state | CONDITIONAL | S_cg(n)≥S_cg(0) for all n; strict iff ρ_n is not constant on cells | ensemble entropy, not one history; not monotone in general | R230 |
 | F04 | STO duration under reversal | CONDITIONAL | Φ[Θγ]=Φ[γ]≥0, additive over consecutive intervals | classical point matter; no direction; not extended to fields | R230 |
 | F05 | Forward kernel and fluctuation relation | CONDITIONAL | D(pP‖u)≤D(p‖u); u_M P_MM'=u_M' R_M'M; P_F(σ=s)/P_R(σ=−s)=e^s | finite model; ratio relation needs Θφ Θ=φ⁻¹, invariant cells and positive preparations; origin of the low-entropy end unresolved | R230 |
+
+## [P120](../papers/P120/paper.pdf) · revision 1
+
+- **A01** The premise list and verdicts of experiments/R231/ledger-snapshot.json (reconstruction/premises.json at commit 0d718c1, cases FR01-FR11).
+- **A02** Class criterion: definition (description), domain (system, state or regime), symmetry (invariance), law (the rest). A judgement, not a theorem.
+- **A03** An entry is removed only if it follows from kept entries and mathematics; a needed domain clause is added and counted.
+- **A04** Each premise is read in the domain of its case.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Substitution in the premise list | CONDITIONAL | 70 entries, 65 used, 52 kept = 20 laws + 6 symmetries + 18 domain + 8 definitions; 26 laws and symmetries, 23 to 35 by convention | ledger snapshot only; class and reading choices move the number; not minimal | R231 |
+| F02 | Independence and joint models | CONDITIONAL | classical 21: 11 independent, 2 conditional, 8 unresolved; no model of all 26 known | countermodels compared with classical laws and symmetries only; field consistency from standard results | R231 |
+| F03 | Presentations of one theory | DERIVED | Mod{P1..Pn}=Mod{P1 and .. and Pn}; the conjunction of (P or q!=v) over v in {0,1}^k equals P | elementary logic; q must be free of P and of each other when P fails | R231 |
+| F04 | Free constants | CONDITIONAL | in c=hbar=kB=1 there are n+1+k dimensionless combinations of G, Lambda, n masses and k couplings | n and k are not fixed by the premises; dimensional count, not an observable rank | R231 |
+| F05 | Distance to known physics | CONDITIONAL | each listed law or symmetry has a named test or a stated lack of one; outcome rule and quantization are assumed | a list, not a proof of completeness; values quoted from case papers | R231 |
+
+## [P121](../papers/P121/paper.pdf) · revision 1
+
+- **A01** Laws of motion invariant under time and space translations, rotations, reflections and Galilean or Lorentz boosts.
+- **A02** Contact locality: bodies move freely except at an event, and outgoing velocities depend only on incoming velocities and species.
+- **A03** Local action of finite order with Hamilton's principle.
+- **A04** One action for the whole process, events included; its free coefficients define inertia; boost quasi-invariant with the same free terms in every frame.
+- **A05** The interaction or event term is invariant under time or space translations.
+- **A06** Incoming and outgoing bodies are free, the interaction adds nothing to the charges beyond a constant, and every participant is listed.
+- **A07** First-order action of class C³ with an invertible velocity Hessian.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Symmetric laws without an action | COUNTEREXAMPLE | contact laws: Σ f(v) balanced for all events implies f constant | Galilean and Lorentz; C² additive functions of free velocities; non-additive invariants not excluded | R232 |
+| F02 | Translation charges of a local action | CONDITIONAL | P=ΣΠ0·n−Λn, H=ΣΠj·q(j+1)−L+Λ0 are constant; one body, K>0, D≥2: time translation and boosts give L=L0(v)+dχ/dt | classical point bodies; quasi-symmetries identically in paths; the one-body statement needs C³ and no explicit time | R232 |
+| F03 | Exception for an identical pair | CONDITIONAL | F2=−F1 for an isolated identical pair | Galilean, instantaneous forces, exchange and inversion symmetry; momentum only | R232 |
+| F04 | Converse with a regular action | CONDITIONAL | ξ=W⁻¹∂Q/∂v is a quasi-symmetry with charge Q | regular first-order actions; ξ may depend on velocity | R232 |
+| F05 | Balance at a reaction | CONDITIONAL | Δp=∇Φ, ΔE=−∂TΦ; with ∂TΦ=0, boosts and K>0: ΔE=0, Δp=0, ΔΣB=0 | contact events or charges of a whole-process action; free in and out states; complete system; no reduction of premise count claimed | R232 |
+
+## [P122](../papers/P122/paper.pdf) · revision 1
+
+- **A01** A law a=f(t,q,v), C3, local; an action is a first-order L in the same variables with E=g(a−f), det g≠0.
+- **A02** Isotropic two-dimensional oscillator; canonical quantization, imported.
+- **A03** Autonomous law and its vector field on a neighbourhood with contractible fibres.
+- **A04** Boosts with one K>0, rotations and reflections; smooth additive E_s, p_s not identically zero, conserved in every frame by all reactions of a complete system; no further additive invariants; dE=v·dp.
+- **A05** Invariant closed nondegenerate 2-form on wave solutions; E and P generate translations; linear field equations.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Local test for a first-order action | CONDITIONAL | Γg=gN+N^T g, gΦ symmetric, ∂g/∂v totally symmetric, g symmetric and invertible | local, smooth, same variables, first-order L; one degree of freedom always solvable | R233 |
+| F02 | Law without an algebraic multiplier | CONDITIONAL | x''=−y', y''=−y forces det g=0 | given variables (none added, no velocity-dependent change) and algebraic multiplier; doubled, differential-operator and phase-space actions exist | R233 |
+| F03 | Inequivalent actions | CONDITIONAL | spec H1=ħω(n1+n2+1); spec H2=ħω(nu−nw) | isotropic two-dimensional oscillator, canonical quantization | R233 |
+| F04 | Action against invariant structures | CONDITIONAL | regular L(q,qdot) iff invariant symplectic ω with {q,q}=0; then symplectic, then volume | autonomous and local; separations near an equilibrium or for the F02 law | R233 |
+| F05 | Replacements for the action | CONDITIONAL | E_s=m_s γ/K−B_s, p_s=m_s γ v; one linear mode E=Jω, P=Jk; E+((β−α)/2α)η tr E self-adjoint | body premises are stronger than an action; wave premises contain a phase-space action; α≠0, β≠α/2 | R233 |
+
+## [P123](../papers/P123/paper.pdf) · revision 1
+
+- **A01** Complex Hilbert states; complex-linear U_t preserving the norm of every state; group law for all real t; strong continuity.
+- **A02** Translations and rotations commute with U_t; a linear unitary boost takes solutions to solutions and carries |psi|; at t=0 translations, rotations and boosts compose as the Galilei group without time translations up to constant phases, continuous in v.
+- **A03** Boosts unitary in an invariant norm; scalar plane-wave phase; a differentiable branch omega=g(k)>0 for k≠0.
+- **A04** Smooth bounded fields a, a0; gauge covariance; Galilean one-form transformation.
+- **A05** A nonlinear term, if present, is evaluated on the joint configuration amplitude; the Born rule reads statistics.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Unitary time evolution | CONDITIONAL | i d_t psi = G psi with G self-adjoint | psi in the domain of G; with transition probabilities preserved instead of the norm, linearity follows on rays | R234 |
+| F02 | Galilean free particle | CONDITIONAL | G=-laplacian/(2 mu)+E0, mu≠0, boost phase mu(v.x-v^2 t/2) | K=0, one component or common boost phase, R^3; mu=m/lambda uses P112 and p=mv | R234 |
+| F03 | Positive-frequency generator at K>0 | CONDITIONAL | G=c sqrt(-laplacian+kappa^2); K g grad g=k forces K>0 | state vector phi with the invariant norm; not a differential operator; no positive covariant local density shown | R234 |
+| F04 | Velocity-dependent covariant coupling | COUNTEREXAMPLE | G=(-i grad-a)^2/(2 mu)+a0+beta sum F_j† F_j, F=E+(V cross B - B cross V)/2 | beta>0, mu>0, smooth fields bounded with all derivatives, essentially self-adjoint at each time; refutes that gauge and Galilean covariance, second order and locality give minimal coupling | R234 |
+| F05 | Logarithmic nonlinearity | COUNTEREXAMPLE | -beta ln(&#124;psi&#124;^2 ell^3N) psi keeps norm and Galilean symmetry; joint two-site flow gives <sigma_y>=(24/25) sin(beta t ln(16/9)) | refutes linearity from norm preservation and symmetry; signalling witness has no kinetic term | R234 |
+
+## [P124](../papers/P124/paper.pdf) · revision 1
+
+- **A01** One unit vector per system; probabilities depend on it and the measurement only; tensor product composites; outcomes nonnegative; one result per measurement.
+- **A02** Local density: P_i=f(psi_i) with one f>=0 for the sites considered, summing to 1 (normalization is assumed in F01-F03 and derived in F04); f(0)=0 where stated.
+- **A03** A probability depends on its projector only; merged outcomes of one measurement add; a state in the range of a projector gives it with certainty.
+- **A04** Local rule P_i=g(|psi_i|^2) with g(rs)=g(r)g(s).
+- **A05** No signalling to any single part (local marginal independent of measurements, unitaries and uncorrelated parts elsewhere); a local probability ignores any joint unitary on all other parts; every unit vector of a finite composite can be prepared.
+- **A06** Conditional state: P(a,b)=Q(a) P(b|chi_a) with chi_a proportional to the partial inner product.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Normalized local density | CONDITIONAL | f(z)=(1-N f0)&#124;z&#124;^2+f0, 0<=f0<=1/(N-1); f(0)=0 gives &#124;z&#124;^2 | N>=3 finite sites, all unit states, unitaries of one pair of sites; no regularity assumed | R235 |
+| F02 | Frame functions | CONDITIONAL | P(phi&#124;psi)=&#124;<phi&#124;psi>&#124;^2 | separable space, dim>=3, Gleason imported; dim 2 counterexample 3c^2-2c^3; dim 2 with effects or embedding | R235 |
+| F03 | Independent systems | CONDITIONAL | g(r)+g(1-r)=1 and g(rs)=g(r)g(s) give g(r)=r | local rules only; normalized p rules factorize for every p; product rule redundant if the same g is normalized on three or more outcomes | R235 |
+| F04 | No signalling | CONDITIONAL | P(b&#124;chi)=&#124;<b&#124;chi>&#124;^2; joint p rule gives P_B(0)=2/3 or 2^p/(2^p+2) | finite dimensions; normalization derived; at most four parts, at most two measured; of A03 only certainty is used | R235 |
+| F05 | Comparison and three-path test | CONDITIONAL | I3=0 for fixed additive path amplitudes and quadratic count | ideal paths; non-classical paths give a correction; why a measurement has one result is unresolved | R235 |
+
+## [P125](../papers/P125/paper.pdf) · revision 1
+
+- **A01** Flat R^D at all scales, D≥1 whole; isotropy; static compact source; the force field itself has zero divergence outside the source.
+- **A02** Newtonian motion of one body with no other force.
+- **A03** Atoms: potential energy is charge times potential; free generator −∇² or √(−∇²+κ²) with positive frequency; static point charge; charges, matter and gravity share the same space.
+- **A04** Waves: u_tt+2γu_t+μu=c²∇²u with constant coefficients.
+- **A05** Either one one-form with an action quadratic in F without derivatives of F, or a metric as the only gravitational field with a local symmetric tensor equation E=κT of at most second derivatives, E identically divergence-free, and Λ=0.
+- **A06** Existence and observation premises, not laws: stable circle, escaping orbit, atom with ground state and ionization, sharp or shape-keeping signals, gravity waves, attraction of static bodies.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Orbits under the flux law | CONDITIONAL | stable circle iff D=2,3; escape iff D≥3; both iff D=3 | integer D; Newtonian; one static source; isotropy and Newtonian motion not shown needed | R236 |
+| F02 | Non-relativistic atom | CONDITIONAL | bounded iff D≤3 or D=4 with Z≤1; ground state and ionization iff D=3 | finite kinetic energy at the charge; standard spectral theorems imported | R236 |
+| F03 | Sharp and shape-keeping waves | CONDITIONAL | sharp iff D odd ≥3; shape kept iff D=1,3; both iff D=3 | constant-coefficient class, μ=γ²; descent rule imported | R236 |
+| F04 | Maxwell and metric gravity | CONDITIONAL | Weyl invariant iff D=3; waves iff D≥3; unique equation iff D≤3 | second-order massless gravity; Lovelock imported; P115/F03 needs D≥3 only | R236 |
+| F05 | Stability and attraction | CONDITIONAL | relativistic atom bounded for some Z>0 and static attraction imply D=3 (known pair, Tegmark gr-qc/9702052) | shared flat space, point charge, Λ=0; one-particle model; couplings non-zero | R236 |
+
+## [P126](../papers/P126/paper.pdf) · revision 1
+
+- **A01** Flat-space symmetric tensor h with a local two-derivative action, invariant under δh=∂ξ+∂ξ for every ξ; linear coupling to a source J linear in the part stress tensors and diagonal in the species.
+- **A02** Linked parts: the divergences of the N part stress tensors have rank N−1; derivative-free potential couplings give this.
+- **A03** S-matrix in 3+1 dimensions with unitarity and pole factorization, Lorentz invariance, a massless helicity-2 particle, momentum conservation and nonzero couplings (soft theorem imported).
+- **A04** Self-consistency: the gravity side of the h equation is generally covariant in g_h=η_h+κ_h h and the total field equations have solutions (non-abelian completion imported).
+- **A05** Each non-interacting matter block is a covariant action in an algebraic symmetric tensor g_a(h) with g_a(0)=diag(−c_a²,1,1,1): no curvature, no derivative of h, no other long-range field. A block is a whole linked set.
+- **A06** Generic matter data: T_a arbitrary at a point and its derivative restricted only by conservation.
+- **A07** Scalar case: each species is a set of canonical scalar fields with its own algebraic g_p(h), no kinetic term mixes species, and all potentials and interactions form one derivative-free W(ψ,h).
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Linear gauge coupling | CONDITIONAL | Σ κ_a ∂·T_a=0 gives κ_a=κ and c_a=c on linked matter parts; the cone of h is not fixed | linear order; derivative-free potential couplings; identically conserved source terms remain free | R237 |
+| F02 | Soft emission | CONDITIONAL | Σ η_n g_n p_n=0 gives g_a=g_b for coupled species | long-wavelength limit, 3+1 dimensions, imported soft theorem | R237 |
+| F03 | Exits | CONDITIONAL | massive tensor: V=−(4/3)G0 κ_a κ_s M_a M_s exp(−mr)/r; scalar, vector and bimetric models | linear theory or point bodies; nonlinear consistency not examined | R237 |
+| F04 | Self-consistent coupling | CONDITIONAL | κ_a=0 or g_a=g_h; curvature mass term gives a_X−a_Y=288(α_X−α_Y)ℓ⁴M²/r⁷ | point spinless bodies and elementary fields; one tensor per linked block with generic matter data (A05, A06), or per species for canonical scalars with derivative-free interactions (A07; confirmed in a third internal review round) | R237 |
+| F05 | Trade of premises | CONDITIONAL | one metric needs A04 and A06 besides A05; the joint premise count does not change | the premise lists of R231 and R237 | R237 |
+
+## [P127](../papers/P127/paper.pdf) · revision 1
+
+- **A01** Complete closed system of part and bath; one sharp total energy; equal weight of its states; additive energy; every part state goes with every bath state and the bath count does not depend on the part state.
+- **A02** Joint weight of two systems depends on total energy only; independence; each system's energies fill one connected interval with measure equivalent to Lebesgue; distributions have densities with respect to the state measure; for discrete levels every weight is nonzero.
+- **A03** Entropy depends on probabilities only, is continuous, largest at uniform and not identically zero, unchanged by a zero outcome and strongly additive.
+- **A04** Declared, not derived: the state maximizes the entropy with normalization and mean energy as the only constraints.
+- **A05** Markov coarse motion with detailed balance; rate ratio a single measurable function of the energy difference for every coupled system; three-state probes exist for all real gaps.
+- **A06** Further additive conserved quantities are exchanged, so the bath count depends on the part state through them; limit linear in all of them.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Counting with a bath | CONDITIONAL | P(s)∝Ω_B(E−ε_s); P→e^(−βε_s)/Z iff ln Ω_B(E−ε_s) → const−βε_s | finitely many part states; the limit condition is equivalent to the result | R238 |
+| F02 | Composition | CONDITIONAL | W(E1+E2)=w1(E1)w2(E2) gives w_i=c_i e^(−βE); discrete levels, many copies: forced iff all differences commensurate | connected continuum a.e.; discrete theorem for finitely many levels with nonzero weights | R238 |
+| F03 | Maximum Shannon entropy | CONDITIONAL | p_i=e^(−βE_i)/Z | finite spectrum, min E<U<max E; uniqueness theorem imported; continuity needed with the axiom of choice | R238 |
+| F04 | Universal detailed balance | CONDITIONAL | r(x+y)=r(x)r(y), r=e^(−βx), π_a∝e^(−βE_a) | coupled systems with connected transitions; empty on one system with distinct gaps | R238 |
+| F05 | Exchanged conserved charges | CONDITIONAL | P∝exp(−βε_s−Σλ_α q_αs), λ_α=∂lnΩ_B/∂Q_α | replaces the independence of bath states in A01 | R238 |

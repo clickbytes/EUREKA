@@ -1,0 +1,181 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P127 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces $\exp(-E/kT)$?}
+\textit{A conditional reconstruction of the Boltzmann distribution by counting, composition, entropy and rates}
+
+\heading{Abstract}
+We ask which premises give a weight $e^{-\beta E}$ without assuming the canonical ensemble, or a temperature defined by the result. Counting gives the exact weight of a small part of a closed system with equal weights: the number of states of the rest. It is exponential exactly when that number is, on the energies the part samples, so this premise restates the result for the bath. A joint weight that depends on total energy, with independence, gives the exponential on a connected continuum, but not on every discrete spectrum. Maximum Shannon entropy gives it if the maximization is declared. Detailed balance gives it if one rate-ratio function serves probes of all energy gaps. Nothing here explains equal weight. All results are conditional, and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+The distribution goes back to Maxwell, Boltzmann and Gibbs; maximum entropy to Shannon and Jaynes. These are recalled from memory and no historical source was opened. Khinchin's uniqueness theorem, the Shore--Johnson theorem, Cauchy's and Pexider's equations, Kolmogorov's cycle criterion and the matrix-tree formula are standard; they were not reopened. The note separates premises and records which are needed \emph{inside each route}. We claim no novelty. No simulation and no new measurement was made. Models are classical or finite; quantum coherences are not treated.
+
+\heading{Definitions}
+$S$ is the part, $B$ the bath (the rest). $\varepsilon_s$ is the energy of state $s$ of $S$ taken alone (J). $E$ is a total energy (J). $\Omega_B(E_b)$ is a count of bath states, or a density in J$^{-1}$. $\beta$ has units J$^{-1}$ and may have either sign; $kT=1/\beta$ for $\beta\ne0$. $k_{ab}$ is a transition rate from $a$ to $b$ (s$^{-1}$). $p$, $w$ are probabilities or probability densities with respect to the counting or phase-space measure.
+
+\heading{Assumptions}
+\textbf{A01} (bath): a complete closed system $S+B$; one sharp total $E$; all its states of that energy have equal weight; $E=\varepsilon_s+E_b$; every state of $S$ can be joined with every bath state, and $\Omega_B(E_b)$ does not depend on $s$.\\
+\textbf{A02} (composition): the joint weight depends on $E_1+E_2$ only; $p_{12}=p_1p_2$; each distribution has a density over the states; each system's energies fill one connected interval, with the energy measure equivalent to Lebesgue measure. For discrete levels instead: every weight is nonzero.\\
+\textbf{A03} (entropy): $H(p)$ depends on probabilities only; is continuous; is largest at the uniform vector and not identically zero; is unchanged by a zero outcome; $H(AB)=H(A)+\sum p_iH(B|i)$.\\
+\textbf{A04} (declared): the state maximizes $H$ with $\sum p=1$, $\sum pE=U$ as the only constraints.\\
+\textbf{A05} (rates): Markov coarse motion; detailed balance; $k_{ab}/k_{ba}=r(E_b-E_a)$ with one measurable $r$ for every coupled system; three-state probes with gaps $x,y,x+y$ exist for all real $x,y$.\\
+\textbf{A06} (charges, replaces the bath-independence in A01): further additive conserved quantities are exchanged, so the bath count depends on the part's state through them.\\
+Labels such as P119/F01 (a formula in an earlier note of this series) and R238 (a run record) refer to the same repository. STO is its companion proposal, the Special Theory of Objectivity; its theory text was searched for a measure on states, temperature and a distribution. No such premise was found and none is used.
+
+\newpage\banner{F01 / BATH}
+\titleline{Counting states}
+By A01 the number of total states with $S$ in state $s$ is $\Omega_B(E-\varepsilon_s)$. Equal weight gives, for any finite bath,
+\[
+ \boxed{P(s)=\frac{\Omega_B(E-\varepsilon_s)}{\sum_{s'}\Omega_B(E-\varepsilon_{s'})}.}
+\]
+No temperature appears. For finitely many states of $S$, $P(s)/P(s_0)$ is the ratio of counts, so
+\[
+ P(s)\to e^{-\beta\varepsilon_s}/Z\iff\ln\frac{\Omega_B(E-\varepsilon_s)}{\Omega_B(E-\varepsilon_0)}\to-\beta(\varepsilon_s-\varepsilon_0).
+\]
+The right side is the exact condition. It is equivalent to the result and explains nothing by itself. Only the sampled energies matter: $\ln\Omega_B=\beta E_b+\cos(2\pi E_b/\delta)$ is not straight, yet gives an exact exponential if all gaps of $S$ are multiples of $\delta$. With two states of $S$ the test is empty. With infinitely many, one also needs a bound on the normalizing sum.
+
+\heading{A sufficient condition}
+If $\ln\Omega_N(E)=N\sigma(E/N)+\tau(E/N)+o(1)$ uniformly near $u$, with $\sigma\in C^2$, $\tau$ continuous and $E_N=Nu$, then
+\[
+ \ln\frac{\Omega_N(E_N-\varepsilon)}{\Omega_N(E_N)}=-\sigma'(u)\varepsilon+\frac{\sigma''(\xi)\varepsilon^2}{2N}+\tau(u-\varepsilon/N)-\tau(u)+o(1)\to-\sigma'(u)\varepsilon .
+\]
+So $\beta=\sigma'(u)$, fixed by the bath before any distribution is written.
+
+\heading{Finite baths}
+A classical bath of $n$ quadratic energy terms and no other conserved quantity has density $\propto E_b^{n/2-1}$. The phase-space density of $S$ is
+\[
+ p(x_S)\propto\big(1-H_S(x_S)/E\big)^{n/2-1},\qquad H_S\le E,
+\]
+flat for $n=2$ and rising for $n=1$. With $\beta=(n/2-1)/E$, $\ln p={\rm const}-\beta H_S-(\beta H_S)^2/(n-2)+\dots$. A bath of $N$ two-level units with $M$ excitations, when $S$ holds $n$ quanta $\delta$, has $\Omega(n+1)/\Omega(n)=(M-n)/(N-M+n+1)$. It tends to $x/(1-x)$ at $M/N=x$, a negative temperature for $x>1/2$.
+
+Size alone is not enough. At fixed $M$, $N\to\infty$, the successive ratios keep the factor $M-n$. If bath units have levels $0,2\delta$ and $S$ has $0,\delta,2\delta$, the middle level never occurs.
+
+\heading{Premises}
+Each model keeps the others. Weight on the shell $\propto h(s)$: $P\propto h(s)e^{-\beta\varepsilon_s}$. Interaction $\lambda_sE_b$: $P\propto e^{\beta(E-\varepsilon_s)/(1+\lambda_s)}/(1+\lambda_s)$. Bath count $a_s\Omega(E_b)$: $P\propto a_se^{-\beta\varepsilon_s}$ ($a_s$ can be renamed a degeneracy). Two shells with slopes $\beta_1\ne\beta_2$: a sum of exponentials. Bath with $n=4$: $P\propto1-\varepsilon_s/E$. Completeness was not tested alone.
+
+\newpage\banner{F02 / COMPOSITION}
+\titleline{Independence and total energy}
+From $p_1(x_1)p_2(x_2)=W(H_1(x_1)+H_2(x_2))$, fixing a suitable $x_2$ shows that $p_1$ is a function $w_1(H_1)$. Dependence on own energy is therefore redundant.
+\[
+ \boxed{W(E_1+E_2)=w_1(E_1)w_2(E_2)\ \Rightarrow\ w_i=c_ie^{-\beta E}\ \text{a.e.},\quad\text{one }\beta .}
+\]
+\textbf{Proof.} Take $I_i=[0,L_i]$ and $P_i=\{w_i>0\}$. Densities are nonzero on sets of positive measure, so by Steinhaus' theorem $P_1+P_2$ contains an interval on which $W>0$. Let $(a,b)$ be a maximal such interval. Every split of its points has $w_1,w_2>0$, so $w_i>0$ on $(\max(0,a-L_{3-i}),\min(L_i,b))$. The sum of these two intervals reaches below $a$ if $a>0$ and above $b$ if $b<L_1+L_2$. So $(a,b)=(0,L_1+L_2)$. Logarithms give Pexider's equation, whose measurable solutions (a.e. form, imported) are affine with a common slope. Unbounded intervals are covered by bounded pieces. $\square$
+
+\heading{Discrete spectra}
+Take finitely many levels $E_0,\dots,E_{d-1}$, $w_i=e^{f_i}>0$, and $n$ copies with a weight in the total only. Then $f\cdot m=0$ for each realized
+\[
+ m\in L=\{m\in\mathbb Z^d:\textstyle\sum m_i=0,\ \sum m_iE_i=0\}.
+\]
+Over all $n$, $L$ is the kernel of $m\mapsto\sum m_iE_i$ on the sum-zero lattice, whose image is the group $G$ generated by the differences $E_i-E_0$. So $\mathrm{rank}\,L=d-1-r$ with $r=\mathrm{rank}\,G$, and the solutions have $1+r$ free constants:
+\[
+ \boxed{\text{exponential forced for all large }n\iff r=1\ (\text{all differences commensurate}).}
+\]
+Here every $w_i>0$ is assumed; $(1,0,0)$ on levels $0,1,2$ passes otherwise. Levels $0,1,\sqrt2$ pass with any weights. Levels $0,1,2,\sqrt2$ do not pass with any weights, since $w_1^2=w_0w_2$, but still admit non-exponential ones. Levels $0,1,3$ with two copies have six distinct totals; three copies force the exponential. Levels $0,1,N$ need $N$ copies. For infinitely many levels $r=1$ still suffices, without a common spacing ($1-1/k$ has none). It is not necessary: with levels $0,1$ and $k+{\rm frac}(\pm k!\sqrt2)$, $k\ge2$, $r=2$, yet any other slope on the $\sqrt2$ part makes the sum diverge.
+
+\heading{Premises}
+Without the total-energy form any product passes. Without independence, $(1+E_1+E_2)^{-4}$ is a joint weight. With $E_{12}=E_1+E_2+\lambda E_1E_2$, $\lambda>0$, the weights $(1+\lambda E)^{-a}$ satisfy the rest: a power law. Connectedness is needed: on $[0,1]\cup[10,11]$ and two copies, the sum bands are disjoint and the two bands may carry different constants. On the continuum, measurability and nonzero weights follow from having a density, and are redundant; the density itself is needed, since a point mass on the ground state satisfies the rest. The bare functional equation needs both (discontinuous additive functions; the indicator of $E=0$). One temperature for two systems needs the premise for their union: two pairs never composed may have different $\beta$.
+
+\newpage\banner{F03 / ENTROPY}
+\titleline{Maximum entropy, declared}
+The premises A03 give $H=-k\sum p\ln p$, $k>0$ (Khinchin). For $\min E<U<\max E$ one $\beta$ makes $g_i=e^{-\beta E_i}/Z$ have mean $U$, and every $p$ with that mean has $[H(g)-H(p)]/k=\sum p\ln(p/g)\ge0$. Hence
+\[
+ \boxed{p_i=e^{-\beta E_i}/Z.}
+\]
+For $n$ identical copies, $(1/n)\ln$ of the number of sequences with frequencies $p$ tends to $-\sum p\ln p$. So this route repeats the counting of F01; it does not justify equal weight.
+
+\heading{Power laws}
+$T_q=(1-\sum p^q)/(q-1)$ and $R_q=\ln(\sum p^q)/(1-q)$, $q>0$, $q\ne1$, increase together, so they share one maximizer: $p_i=(\alpha+\gamma E_i)^{1/(q-1)}$ with positive bracket for $q<1$, and $[\alpha+\gamma E_i]_+^{1/(q-1)}$ for $q>1$. Levels $0,1,2$, $q=2$, $U=3/4$ give $(11,8,5)/24$. Both fail strong additivity: the table $((\frac12,0),(\frac14,\frac14))$ has $R_2=\ln\frac83$ against $\frac32\ln2$. R\'enyi stays additive on independent systems, so that property does not select the exponential. For two bits with marginals $\tfrac14$ the maximizer is
+\[
+ \begin{pmatrix}1/2&1/4\\1/4&0\end{pmatrix}\ne\begin{pmatrix}9/16&3/16\\3/16&1/16\end{pmatrix},
+\]
+a correlation from data about each bit alone. Shore and Johnson's consistency axioms (standard statement, not opened) are disputed in their reach [1,2]; we do not settle it.
+
+\heading{Continuity is needed}
+Let $d\ne0$ be a real derivation (additive, Leibniz; exists with the axiom of choice), $c>0$, and
+\[
+ H(p)=-\sum p_i\ln p_i-c\sum d(p_i)^2/p_i ,
+\]
+with terms at $p_i=0$ equal to zero; positivity of $H$ is not assumed. It depends on $p$ only, ignores zeros, and is largest at uniform, since $d(1/n)=0$. With $p_{ij}=p_iq_{j|i}$, $\sum_jdq_{j|i}=0$ removes the cross term, so strong additivity is exact. For levels $0,1,2$ and transcendental $0<U<2$, put $t=p_1$, $V=2U-t-U^2$, $a=d(U)\ne0$. Since $\sum dp_i=0$ and $\sum i\,dp_i=a$, one has $\sum dp_i^2/p_i\ge a^2/V$, so $H\le F(t)=S(t)-ca^2/V$, with $S$ Shannon and $F$ strictly concave. Take $t_*$ algebraically independent of $U$ with $p_1^2<p_0p_2$, set $c$ so that $F'(t_*)=0$, and prescribe $d$ on a transcendence basis containing $U,t_*$ so that $d(t_*)=at_*(1-U)/V$, which attains the bound. Then the unique maximizer has
+\[
+ \boxed{p_1^2/(p_0p_2)=e^{-2ca^2/V^2}\ne1.}
+\]
+
+\heading{Other premises}
+$H=\ln(\text{number of outcomes})$ drops only the zero-outcome property and picks no unique state. $H=+\sum p\ln p$ drops only the maximum at uniform and peaks at a vertex. Without the maximization any $p$ with mean $U$ remains. A fixed $\sum pE^2$ adds $\gamma E^2$ to the exponent.
+
+\newpage\banner{F04 / RATES}
+\titleline{Detailed balance}
+On a three-state probe, detailed balance requires equal rate products around the cycle. This reads $r(x)\,r(y)\,r(-x-y)=1$. Since $r(-x)=1/r(x)$, $r(x+y)=r(x)r(y)$ for all real $x,y$, and with measurability
+\[
+ \boxed{r(x)=e^{-\beta x},\qquad\pi_a\propto e^{-\beta E_a}}
+\]
+This holds on every coupled system with connected transitions.
+On one system with distinct gaps the rule is empty: any $\pi>0$ defines a suitable $r$. The content is that $r$ belongs to the bath. Probes with small gaps do not suffice: with $\beta=1$, $r=e^{-x}$ for $|x|<1$ and $e^{-2x}$ otherwise balances all probes with $|x|,|y|<\frac12$, but a two-level gap 5 sits at $e^{-10}$.
+
+\heading{Where balance comes from}
+Group total states by the state $a$ of $S$ ($\Omega_a$ of them). Symmetric microscopic transitions $t_{xy}=t_{yx}$, with states uniform in each group, give $\Omega_ak_{ab}=\Omega_bk_{ba}$. With $\Omega_a=\Omega_B(E-E_a)$ this is F01 again. The rate route therefore is not independent of counting.
+
+\heading{A driven ring}
+$E=(0,1,2)\delta$, $x=e^{-\beta\delta}$, $k_{01}=k_{12}=x$, $k_{10}=k_{21}=1$, $k_{02}=x^2$, $k_{20}=F$, in s$^{-1}$; $F\ne1$ is a drive. Then
+\[
+ \boxed{\pi\propto\big(F(1+x)+1,\ x(1+x+F),\ x^2(2+x)\big).}
+\]
+At $x=\frac12$, $F=4$: $\pi=(56,22,5)/83$ with a current $6/83$ s$^{-1}$, and no $\beta$ fits. In general $\pi_1^2=\pi_0\pi_2$ means $(F-1)(F-x^2-x+1)=0$. At $F=x^2+x-1>0$ the state is uniform while a current flows: an exponential state does not show equilibrium.
+
+\heading{Premises}
+\begin{center}\small
+\begin{tabular}{p{0.24\linewidth}p{0.68\linewidth}}
+dropped & model keeping the others\\ \hline
+detailed balance & $r(x)=2^{-x^3}$ uphill, 1 downhill\\
+one $r$ for all & probes $r=2^{-x}$; a system with levels $0,1,\sqrt2$ and its own $r$, $\pi=(1,\frac12,\frac15)$\\
+probes for all gaps & only that system exists; or the small-gap example above\\
+ratio depends on gap & $k_{ab}/k_{ba}=\varphi(E_b)/\varphi(E_a)$, $\varphi=1/(1+E^2)$; $\pi\propto\varphi$\\
+measurability & $r=e^{g}$, $g$ additive and discontinuous
+\end{tabular}
+\end{center}
+The Markov premise was not tested.
+
+\newpage\banner{F05 / SCOPE AND TEST}
+\titleline{Shared premises, other charges, long range}
+Equal weight is the rule ``uniform inside a cell'' of P119, applied to an energy shell. A shell is a union of whole orbits, so that state does not evolve. A motion that preserves the count makes it stationary but not unique: the identity map leaves every weight stationary. If a shell is a single orbit, stationarity does force equal weight; that is itself an assumption. Typicality arguments [3] replace it by a uniform measure on state vectors, again a chosen measure.
+
+\heading{Exchanged charges}
+Lattice sites are vacant $(\epsilon,q)=(0,0)$, occupied $(0,1)$ or excited $(1,1)$; $S$ is one site, $B$ has $N$ sites, $E,Q$ are totals. With $\Omega=\binom{N}{Q-q}\binom{Q-q}{E-e}$,
+\[
+ \frac{P(1,1)}{P(0,1)}=\frac{E}{Q-E},\qquad\frac{P(0,1)}{P(0,0)}=\frac{Q-E}{N-Q+1}.
+\]
+Two states of equal energy differ in weight (in the large-bath limit, except on the line $2\nu-e=1$, with $\nu=Q/N$, $e=E/N$). The premise that fails is that every bath state goes with every state of $S$. Under that premise, a separate ``no other charge'' premise is redundant (bath route). In the limit $P\propto\exp(-\beta\varepsilon_s-\sum\lambda_\alpha q_{\alpha s})$ with $\lambda_\alpha=\partial\ln\Omega_B/\partial Q_\alpha$.
+
+\heading{Long range}
+For $H=-JM^2/(2N)$ split into halves, $H=H_1+H_2-JM_1M_2/N$. With aligned halves the cross term equals $H_1+H_2$ at every $N$, so energies of macroscopic halves do not add. The whole system in a bath may still have weight $e^{-\beta H}$. See the published survey of long-range systems [4].
+
+\heading{Experiment}
+Langen et al.\ [5] split a one-dimensional Bose gas of $^{87}$Rb and measure phase correlations; $\mu$ is the chemical potential in each half. After one split, one temperature describes the steady state, $k_BT=(0.50\pm0.01)\mu$. After a modified split:
+\begin{center}\small
+\begin{tabular}{lll}
+model of the second state & fit & reduced $\chi^2$\\ \hline
+one temperature & $k_BT=(0.38\pm0.01)\mu$ & $\approx25$\\
+even and odd modes, $T\pm\Delta T$ & $k_BT=(0.64\pm0.01)\mu$, $\Delta T=(0.48\pm0.01)T$ & $\approx6$\\
+lowest 9 modes free, one for the rest & 10 multipliers & near 1
+\end{tabular}
+\end{center}
+The two-temperature fit is still poor. The data separate a single Boltzmann weight from a weight with several conserved charges. They do not test equal weight, nor the exponential form of one mode, whose occupation is fitted. The authors report that correlations up to tenth order also agree. The text was read in part; nothing was refitted. No measurement of the bend of $\ln P$ for a bath of known finite size was searched for.
+
+\newpage\banner{CHECKS AND LIMITS}
+\titleline{Verification, corrections and open questions}
+Exact symbolic and rational checks; the general statements rest on the proofs above and in the run notes. Replay: \texttt{python experiments/R238/check.py}.
+
+An internal review by a separate worker found errors in the first version, all accepted: probes with small gaps only; ``incommensurate levels allow any weights''; ``one lattice'' for infinitely many levels; a charge model said to keep the bath premises; an omitted one-temperature fit. It also supplied the construction that shows continuity is needed, checked here line by line. A second round found that one new countermodel broke the probe premise, that a condition for infinitely many levels was wrong in one direction, and that nonzero weights must be assumed for discrete levels. Both rounds are applied.
+
+\heading{Open}
+Why states of one energy have equal weight. Whether completeness and the Markov premise can be removed. The reach of the Shore--Johnson axioms. Quantum coherences and KMS states. Gravity and relativistic frames. A measurement with a small bath of known size.
+
+\heading{References}
+\small
+{\sloppy [1] Press\'e, Ghosh, Lee, Dill, Phys. Rev. Lett. 111, 180604 (2013), arXiv:1312.1186; abstract. [2] Jizba and Korbel, Phys. Rev. Lett. 122, 120601 (2019), arXiv:1808.01172; abstract. [3] Popescu, Short, Winter, arXiv:quant-ph/0511225; abstract. [4] Campa, Dauxois, Ruffo, arXiv:0907.0323; abstract. [5] Langen et al., arXiv:1411.7185; text read in part.\par}
+
+Also used, from this repository: P119/F01 (counting entropy), P119/F05 (forward kernel), runs R230 and R238. STO pinned at \texttt{27f8d86}.
+\finalpage
+\end{document}

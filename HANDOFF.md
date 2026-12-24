@@ -1,6 +1,6 @@
 # Current checkpoint · 2026-12-24
 
-[Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Results](reconstruction/README.md) · [Session 26](FINDINGS/session-26.md) · [Session 25](FINDINGS/session-25.md) · [Session 24](FINDINGS/session-24.md)
+[Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Results](reconstruction/README.md) · [Session 28](FINDINGS/session-28.md) · [Session 27](FINDINGS/session-27.md) · [Session 26](FINDINGS/session-26.md) · [Session 25](FINDINGS/session-25.md) · [Session 24](FINDINGS/session-24.md)
 
 [Next 30 minutes · R216](docs/STO-R216-30-MIN.md) · [Queued findings audit](docs/FINDINGS-AUDIT-NEXT.md) · [Atlas by subject](docs/STO-FORMULA-TREE.md#subject-areas)
 
@@ -1286,3 +1286,26 @@ Unresolved: locality and three dimensions in FR06, locality and fixed background
 ~~~
 
 Next action: finish and review R231, then FR12 to FR15.
+
+## 2026-12-24 · Session 27 · R231–R234
+
+[Summary](FINDINGS/session-27.md). Plans 96689c0 and 3e6f570. Evidence E-186–189, papers P120–P123, P117 revision 2. `reconstruction/premises.json` now has a class for every premise. R231 counts against `experiments/R231/ledger-snapshot.json`, not the live ledger.
+
+Unresolved: one model of all premises, independence of the shared symmetries, strictness for general interactions in FR12, a weaker replacement for the action in FR13, minimal coupling in FR14.
+
+~~~sh
+.venv/bin/python tools/premises.py --write
+.venv/bin/python tools/atlas_coverage.py --write
+.venv/bin/python tools/check.py --analytical --write
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: finish and review FR15 to FR18 (R235–R238).
+
+## 2026-12-24 · Session 28 · R235–R238
+
+[Summary](FINDINGS/session-28.md). Plans 3e6f570 and edccd8d. Evidence E-190–193, papers P124–P127. R239–R243 are frozen.
+
+Unresolved: single outcomes and infinite dimension in FR15, gauge and derivative interactions in FR17, equal weight of states in FR18.
+
+Commands as in session 27. Next action: finish R239–R243.

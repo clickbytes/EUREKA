@@ -1,0 +1,76 @@
+{
+  "paper": "P122",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "A law a=f(t,q,v), C3, local; an action is a first-order L in the same variables with E=g(a−f), det g≠0.",
+    "A02": "Isotropic two-dimensional oscillator; canonical quantization, imported.",
+    "A03": "Autonomous law and its vector field on a neighbourhood with contractible fibres.",
+    "A04": "Boosts with one K>0, rotations and reflections; smooth additive E_s, p_s not identically zero, conserved in every frame by all reactions of a complete system; no further additive invariants; dE=v·dp.",
+    "A05": "Invariant closed nondegenerate 2-form on wave solutions; E and P generate translations; linear field equations."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Local test for a first-order action",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "Γg=gN+N^T g, gΦ symmetric, ∂g/∂v totally symmetric, g symmetric and invertible",
+      "domain": "local, smooth, same variables, first-order L; one degree of freedom always solvable",
+      "check": "R233"
+    },
+    {
+      "id": "F02",
+      "model": "Law without an algebraic multiplier",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "F01"
+      ],
+      "expression": "x''=−y', y''=−y forces det g=0",
+      "domain": "given variables (none added, no velocity-dependent change) and algebraic multiplier; doubled, differential-operator and phase-space actions exist",
+      "check": "R233"
+    },
+    {
+      "id": "F03",
+      "model": "Inequivalent actions",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02"
+      ],
+      "expression": "spec H1=ħω(n1+n2+1); spec H2=ħω(nu−nw)",
+      "domain": "isotropic two-dimensional oscillator, canonical quantization",
+      "check": "R233"
+    },
+    {
+      "id": "F04",
+      "model": "Action against invariant structures",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "F01",
+        "F02"
+      ],
+      "expression": "regular L(q,qdot) iff invariant symplectic ω with {q,q}=0; then symplectic, then volume",
+      "domain": "autonomous and local; separations near an equilibrium or for the F02 law",
+      "check": "R233"
+    },
+    {
+      "id": "F05",
+      "model": "Replacements for the action",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04",
+        "A05",
+        "P109/F02",
+        "P112/F04",
+        "P117/F01"
+      ],
+      "expression": "E_s=m_s γ/K−B_s, p_s=m_s γ v; one linear mode E=Jω, P=Jk; E+((β−α)/2α)η tr E self-adjoint",
+      "domain": "body premises are stronger than an action; wave premises contain a phase-space action; α≠0, β≠α/2",
+      "check": "R233"
+    }
+  ]
+}

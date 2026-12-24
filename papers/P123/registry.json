@@ -1,0 +1,59 @@
+{
+  "paper": "P123",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Complex Hilbert states; complex-linear U_t preserving the norm of every state; group law for all real t; strong continuity.",
+    "A02": "Translations and rotations commute with U_t; a linear unitary boost takes solutions to solutions and carries |psi|; at t=0 translations, rotations and boosts compose as the Galilei group without time translations up to constant phases, continuous in v.",
+    "A03": "Boosts unitary in an invariant norm; scalar plane-wave phase; a differentiable branch omega=g(k)>0 for k≠0.",
+    "A04": "Smooth bounded fields a, a0; gauge covariance; Galilean one-form transformation.",
+    "A05": "A nonlinear term, if present, is evaluated on the joint configuration amplitude; the Born rule reads statistics."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Unitary time evolution",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "i d_t psi = G psi with G self-adjoint",
+      "domain": "psi in the domain of G; with transition probabilities preserved instead of the norm, linearity follows on rays",
+      "check": "R234"
+    },
+    {
+      "id": "F02",
+      "model": "Galilean free particle",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01", "P110/F01"],
+      "expression": "G=-laplacian/(2 mu)+E0, mu≠0, boost phase mu(v.x-v^2 t/2)",
+      "domain": "K=0, one component or common boost phase, R^3; mu=m/lambda uses P112 and p=mv",
+      "check": "R234"
+    },
+    {
+      "id": "F03",
+      "model": "Positive-frequency generator at K>0",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01", "P112/F01"],
+      "expression": "G=c sqrt(-laplacian+kappa^2); K g grad g=k forces K>0",
+      "domain": "state vector phi with the invariant norm; not a differential operator; no positive covariant local density shown",
+      "check": "R234"
+    },
+    {
+      "id": "F04",
+      "model": "Velocity-dependent covariant coupling",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A04", "F02"],
+      "expression": "G=(-i grad-a)^2/(2 mu)+a0+beta sum F_j† F_j, F=E+(V cross B - B cross V)/2",
+      "domain": "beta>0, mu>0, smooth fields bounded with all derivatives, essentially self-adjoint at each time; refutes that gauge and Galilean covariance, second order and locality give minimal coupling",
+      "check": "R234"
+    },
+    {
+      "id": "F05",
+      "model": "Logarithmic nonlinearity",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A05", "F01", "F02"],
+      "expression": "-beta ln(|psi|^2 ell^3N) psi keeps norm and Galilean symmetry; joint two-site flow gives <sigma_y>=(24/25) sin(beta t ln(16/9))",
+      "domain": "refutes linearity from norm preservation and symmetry; signalling witness has no kinetic term",
+      "check": "R234"
+    }
+  ]
+}

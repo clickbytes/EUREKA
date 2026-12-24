@@ -1,0 +1,185 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P125 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Does any law select three space dimensions?}
+\textit{A conditional reconstruction of classical dimensional arguments}
+
+\heading{Abstract}
+We ask which premises can replace the assumption that space has $D=3$ dimensions. Taken one at a time, the arguments mostly give bounds. Several sets of premises give $D=3$. One set is a stability law and an observed law: a relativistic atom is stable for some non-zero charge ($D\le3$), and bodies attract under Einstein's second-order equation ($D\ge3$). Charge and attraction are known to exist only from observation, and both laws are continued to other $D$ in a chosen way. This pair is known: Tegmark states both halves [1]. All results are conditional. Most arguments are known in the literature (Ehrenfest, Tangherlini, Huygens--Hadamard, Lovelock). No novelty, experimental confirmation or peer review is claimed. The run had an internal review by a separate worker.
+
+\heading{Question, prior knowledge and scope}
+Kant linked the inverse square to three dimensions. Ehrenfest (1917) found that orbits and atoms fail for $D>3$, and Tangherlini (1963) treated general relativity and the Schr\"odinger atom; Tegmark [1] reviews these. He also states that for $D<3$ General Relativity gives no gravitational force, citing Deser, Jackiw and 't Hooft (1984, not opened) and Misner, Thorne and Wheeler. So both halves of the pair in F05 are prior work. This note adds an explicit premise list, the relativistic form of the atom half and removal tests, with no novelty claimed. Hadamard studied sharp signal propagation [2]. Lovelock (1971) classified second-order metric field equations. The history is recalled from memory except where a source is cited. Forbidden inputs: $D=3$ in any derivation, and observers as a physical law.
+
+\heading{Definitions}
+$D\ge1$ is a whole number of space dimensions; $n=D+1$; there is one time. $\mathbf n=\mathbf x/r$. $C>0$ (m$^D$ s$^{-2}$) is the source strength in the force per unit mass $\mathbf g=-C\mathbf n/r^{D-1}$. $L=r^2\dot\phi$ (m$^2$ s$^{-1}$). For atoms, $Z>0$ is the coupling in $H$; with $\hbar^2/2\mu=1$ it has units length$^{D-4}$. In the relativistic atom $\hbar=c=1$ and $\kappa\ge0$ is an inverse length. Metric signature $(-,+,\dots,+)$.
+
+\heading{Assumptions}
+\textbf{A01}: flat $\mathbb R^D$ at all scales, isotropy, a static compact source, and a force field that itself has zero divergence outside it.\\
+\textbf{A02}: Newtonian motion of one body, no other force.\\
+\textbf{A03}: atoms: the potential energy is charge times potential; the free generator is $-\nabla^2$ (non-relativistic) or $\sqrt{-\nabla^2+\kappa^2}$ (relativistic, positive frequency; P123).\\
+\textbf{A04}: waves: $u_{tt}+2\gamma u_t+\mu u=c^2\nabla^2u$ with constant coefficients.\\
+\textbf{A05}: fields: one one-form with an action quadratic in $F$ without derivatives of $F$; or a metric as the only gravitational field with a local, identically divergence-free left side of at most second derivatives, $E=\kappa T$, and vacuum term $\Lambda=0$.\\
+\textbf{A06}: existence or observation premises, named where used. They are not laws.
+
+The premises STO supplies were searched by keyword only; it states that three dimensions are not derived.
+
+\newpage\banner{F01 / ORBITS}
+\titleline{Stable circles and escape}
+With $V=L^2/2r^2+U(r)$, $U'=C/r^{D-1}$, circles have $L^2=Cr^{4-D}$ and
+\[
+ \boxed{V''=\frac{(4-D)\,C}{r^{D}} .}
+\]
+Circles exist for $D\ge2$ and are stable for $D=2,3$. At $D=4$ a radial push drifts linearly. For $D=2$, $U=C\ln r$ and nothing escapes. For $D\ge3$, $U\to0$ and fast orbits escape. For $D=1$ there is no circle and no escape. Hence
+\[
+ \boxed{\text{a stable circle and an escaping orbit}\iff D=3 .}
+\]
+\textbf{Closed orbits.} Near a circle the apsidal angle tends to $\pi/\sqrt{4-D}$. If all bounded orbits close, this angle is a rational multiple of $\pi$, continuous in $(E,L)$, hence constant and equal to its limit. For $D=2$ the limit is irrational. So a stable circle with all bounded orbits closed gives $D=3$.
+
+\heading{Each premise, removed once}
+\begin{center}\small
+\begin{tabular}{p{0.24\linewidth}p{0.68\linewidth}}
+removed & model keeping the others\\ \hline
+stable circle & $D=4$\\
+escape & $D=2$\\
+flat space & $H^2$: $U=C\ln\tanh(r/2)$; every circle has $V''=C(\cosh^2r+1)/(\cosh r\sinh^2r)>0$, and $U\to0$\\
+flux law & $D=2$, $U=-CK_0(r/\ell)$: small circles stable, escape\\
+compact source & $D=4$, orbit inside a transparent ball: $g\propto r$, stable circles\\
+no other force & $D=4$, added $b/r^4$: minimum at $r^2=4b/(C-L^2)$
+\end{tabular}
+\end{center}
+Attraction is redundant, since a circle needs it. Isotropy and Newtonian motion are unresolved.
+
+\heading{Corrections to the law}
+A finite range in $D\ge3$ gives $3+rf'/f=4-D-xK_\nu(x)/K_{\nu+1}(x)$, $\nu=(D-2)/2$, $x=r/\ell$, $f=|U'|$: negative for $D\ge4$. With special-relativistic momentum, or for geodesics of the exterior metric $f=1-\mu/r^{D-2}$ (quoted), there is no stable circle for $D\ge4$. In the latter case $dV^2/du=u[2L^2-(D-2)\mu u^{D-4}-D\mu L^2u^{D-2}]$, $u=1/r$, and the bracket only decreases.
+
+\newpage\banner{F02 / ATOMS}
+\titleline{Where the atom has a floor}
+Non-relativistic: $H=-\nabla^2+U$, $U=-Z/r^{D-2}$ ($D\ge3$), $Z\ln(r/r_0)$ ($D=2$), $Z|x|$ ($D=1$). For $D=1,2$ the potential confines: a ground state and no ionization. For $D=3$, Hardy's inequality gives $E\ge-Z^2\|\psi\|^2$, and $e^{-Zr/2}$ has $E=-Z^2/4$. For $D=4$, $E\ge0$ if $Z\le1$; if $Z>1$, $\psi=r^{-a}e^{-r}$ has
+\[
+ \frac{\int|\nabla\psi|^2}{\int|\psi|^2/r^2}=\frac{3-a}{2}\to1,
+\]
+and scaling gives $E\to-\infty$. For $D\ge5$, a test function away from the source has $E[\psi_s]=s^2T-Zs^{D-2}P\to-\infty$. So
+\[
+ \boxed{\text{bounded}\iff D\le3\ \text{or}\ D=4,\,Z\le1;\qquad\text{ground state and ionization}\iff D=3 .}
+\]
+The second statement assumes finite kinetic energy at the source (no contact term).
+
+\heading{Escapes}
+\begin{itemize}
+\item $D=4$, $0<Z\le1$: with $u=r^{3/2}\psi$, $\nu^2=1-Z$, the function $u=\sqrt r\,K_\nu(\kappa r)$ belongs to another self-adjoint extension. It has one bound state at an arbitrary energy $-\kappa^2$.
+\item A charge spread over a ball has bounded $U$. In $D=5$ a large charge then gives a ground state and a continuum.
+\item $(-\nabla^2)^2-Z/r^3$ in $D=5$ is bounded below (Hardy--Rellich, imported) and binds at large $Z$.
+\item On $\mathbb R^3\times S^1$ of radius $R$, $U=-(Z/r)\sinh(r/R)/[\cosh(r/R)-\cos(y/R)]$. Near the charge $U\approx-2ZR/(r^2+y^2)$, so $H$ is bounded iff $2ZR\le1$. The $y$-average is $-Z/r$. Hence a ground state below the continuum exists with four space dimensions if $R\le1/(2Z)$.
+\item $H^2$ with $U=k\ln\tanh(r/2)$, or $D=2$ with $U=-kK_0$: ground state and continuum for large $k$.
+\end{itemize}
+These give the removal tests for: no contact term, point charge, kinetic term, flat space, flux law. A weakly charged $D=4$ atom and $D=2$ test the ground state and ionization. The compact model tests flatness at all scales. Isotropy, the coupling and linearity are unresolved.
+
+\newpage\banner{F03 / WAVES}
+\titleline{Sharp signals and faithful signals}
+For $\gamma=\mu=0$ the fundamental solutions obey the descent rule $G_{D+2}=-(1/2\pi r)\partial_rG_D$ (standard), with $G_1=\theta(ct-r)/2c$ and $G_2=\theta(ct-r)/(2\pi c\sqrt s)$, $s=c^2t^2-r^2$. Inside the cone $G_{3},G_5,\dots$ vanish, and the even ones do not. So signals are sharp for all data iff $D$ is odd and at least 3. With $M^2=(\mu-\gamma^2)/c^2\ne0$, the interiors are derivatives of $J_0(M\sqrt s)/2c$ or $\cos(M\sqrt s)/(2\pi c\sqrt s)$, which are not polynomials in $s$: there are tails. Hadamard's condition extends the odd-dimension requirement to general second-order hyperbolic operators [2].
+
+\heading{Shape}
+Put $u=A(r)f(t-\tau(r))$ with arbitrary smooth $f$. The coefficients of $f''$, $f'$, $f$ give $\tau'=\pm1/c$, $A=r^{-(D-1)/2}e^{\mp\gamma r/c}$ and $(D-1)(3-D)/4r^2=(\mu-\gamma^2)/c^2$. Hence
+\[
+ \boxed{\text{shape kept}\iff D\in\{1,3\},\ \mu=\gamma^2;\qquad\text{sharp and shape kept}\iff D=3 .}
+\]
+A point source with time signal $s(t)$ radiates $s(t-r/c)/4\pi c^2r$ in $D=3$. In $D=5$ it radiates $[s/r^3+s'/(cr^2)](t-r/c)/8\pi^2c^2$. So a source radiating a copy of its signal also selects $D=3$ in this class.
+
+Sharpness is needed ($D=1$ keeps shape) and shape is needed ($D=5$ is sharp). The absence of a tail term is redundant given shape. Constant coefficients, flatness, linearity and second order are unresolved. On $\mathbb R^3\times S^1$, data independent of the fifth coordinate obey the three-dimensional equation exactly; other data are massive and need frequencies above $c/R$.
+
+\heading{Scope}
+These are properties of signals that we observe. No law used here asks for them. Fields of a general electromagnetic source also carry near-zone terms; only the leading radiation field is a copy.
+
+\newpage\banner{F04 / FIELDS}
+\titleline{Maxwell and metric gravity}
+\textbf{Maxwell.} Rigid scaling $x\to\lambda x$, $A\to\lambda^{-(n-2)/2}A$ is a symmetry in every $n$. What singles out $n=4$ is local rescaling with $A$ fixed: $\sqrt{-g}F^2\to\Omega^{n-4}\sqrt{-g}F^2$, $T^\mu{}_\mu=(1-n/4)F^2$ [3]. So \textbf{Weyl invariance iff $D=3$}. Free Maxwell in $n=5$ removes Weyl invariance; a two-form in $n=6$ removes the one-form; $(F^2)^2$ in $n=8$ removes the quadratic action.
+
+\heading{A premise of an earlier theorem}
+P115/F03 obtains free Maxwell theory in $3+1$ from scale freedom, bounded energy and analyticity among other premises. A term $A^p\partial^s$ is scale free iff $p(n-2)/2+s=n$. For $n\ge5$ only quadratic two-derivative terms remain, so that theorem holds for every $D\ge3$. In $2+1$, $-F^2/4-\lambda(A^2)^3$ has, with $A^\mu=(\phi,\mathbf a)$ and $X=a^2-\phi^2$,
+\[
+ H=\int\Big[\tfrac12(E^2+B^2)+\lambda X^2(a^2+5\phi^2)\Big]\ge0 .
+\]
+Its constraint has several solutions and degenerates in the vacuum, and its perturbations can move at $\sqrt5$ times the matter limit. In $D=1$, $-(1-c\tanh A^2)F^2/4$, $0<c<1$, is another counterexample, with limits: no transverse waves (the $F^2$ premise holds only formally), no mode about zero field, a degenerate vacuum and constraint. So that theorem needs $D\ge3$; it does not select $D=3$.
+
+\heading{Metric gravity}
+For $n=2$, $G_{\mu\nu}\equiv0$. For $n=3$ Riemann and Ricci have six components each, so vacuum solutions have constant curvature. For $n\ge4$ the linear theory has $N=n(n-3)/2$ polarizations. By Lovelock (imported) the $k$-th allowed term has $2k+1$ antisymmetric indices and vanishes for $n\le 2k$. Hence
+\[
+ \boxed{\text{waves}\iff D\ge3,\quad\text{unique equation}\ aG+bg\iff D\le3,\quad N=2\iff D=3 .}
+\]
+These are second-order, massless statements. New massive gravity in $2+1$, a metric theory with higher derivatives, has two massive states [4]. Uniqueness is a choice of theory: in $D=4$ the Gauss--Bonnet coefficient may be zero. $N=2$ is an idealized observation premise; data favour pure tensor over pure vector or scalar modes and do not count modes [5]. Removal tests: $D=2$ for waves; $D=4$ for uniqueness; topologically massive gravity (standard, not derived) for second order; Brans--Dicke in $2+1$, where $R_{ab}=\partial_a\partial_b\psi/\phi_0$ for a wave $\psi$ ($\omega\ne-2$), for ``metric only''.
+
+\newpage\banner{F05 / A PAIR OF LAWS}
+\titleline{Stability and attraction}
+\textbf{Prior work.} Both bounds are stated in [1] (atoms above three dimensions; no Einstein force below three). \textbf{Premises.} Charges, matter and gravity share one flat $\mathbb R^D$. The electric force of a static point charge is its flux. $H=\sqrt{-\nabla^2+\kappa^2}-Z/r^{D-2}$ (confining forms for $D\le2$). \textit{Stability}: $H$ is bounded below for some $Z>0$. Gravity: the metric case of A05, whose tensor equation is $E=\kappa T$ with $\Lambda=0$. \textit{Attraction}: a static isolated body attracts a body at rest, more strongly for larger mass.
+
+\heading{Upper bound}
+For $D\ge4$ take a smooth $\psi\ne0$ supported away from the charge and $\psi_s=s^{D/2}\psi(sx)$. Since $\sqrt{p^2+\kappa^2}\le|p|+\kappa$,
+\[
+ E[\psi_s]\le s\langle|p|\rangle+\kappa-Zs^{D-2}\langle r^{2-D}\rangle\to-\infty
+\]
+for every $Z>0$. For $D=3$, $H$ is bounded for $Z\le2/\pi$ (Kato, imported). For $D\le2$ the potential confines or is weaker than $|p|$.
+
+\heading{Lower bound}
+For $n=2$, $G\equiv0$, so the allowed tensor is $bg$; $\Lambda=0$ makes it zero, hence $T=0$: there are no bodies. For $n=3$, $E=aG+bg$ with $a\ne0$ (or again $T=0$), and $R_{\mu\nu}=\kappa'(T_{\mu\nu}-g_{\mu\nu}T)$. A static weak field, density $\rho$, isotropic stress $p$, gives
+\[
+ \nabla^2\Phi=2\kappa'p,\qquad g_{00}=-(1+2\Phi).
+\]
+An isolated static body has $\int p\,d^2x=0$, so outside a round body $\Phi'=0$: no attraction. For $n\ge4$, dust gives $\nabla^2\Phi=\kappa'\rho(n-3)/(n-2)\ne0$. Therefore
+\[
+ \boxed{\text{stability and attraction}\Rightarrow D=3,\ \text{and}\ D=3\ \text{satisfies the premises}.}
+\]
+
+\heading{What the premises are}
+Stability is a law-type requirement; ``some charge'' also asserts that a charge exists. Attraction is an observation stated as a law: Einstein's equation in $2+1$ is consistent without it. Neither asks for a particular orbit or bound state. The continuation of both laws to other $D$ is a choice. With $-\nabla^2$, ``some charge'' allows $D=4$ with $Z\le1$, and one must ask for every charge. That stronger demand fails in $D=3$ for the relativistic form, so the relativistic form is used.
+
+\heading{Each premise, removed once}
+\begin{center}\small
+\begin{tabular}{p{0.3\linewidth}p{0.62\linewidth}}
+removed & model keeping the others\\ \hline
+stability; attraction & $D=5$; $D=2$ Einstein\\
+point charge & $D=5$, charged ball\\
+relativistic kinetic term & $D=4$, $-\nabla^2$, $Z\le1$\\
+force equals electric flux & $D=5$, flux $|g|^2g$, $\Phi\propto r^{-1/3}$\\
+one shared space & gravity in $D=5$; charges, their field and matter in three\\
+second order & $D=2$, $R+\alpha R^2$: $\Phi=-(\kappa M/4\pi)K_0(r/\sqrt{8\alpha})$\\
+metric only & $D=2$, Brans--Dicke: $R_{00}=8\pi\rho/[\phi_0(\omega+2)]$\\
+tensor equation $E=\kappa T$ & $D=1$, $R=\kappa T$: $\Phi=\kappa M|x|/4$
+\end{tabular}
+\end{center}
+The divergence identity and the source law are one joint premise here. Unresolved: $\Lambda=0$, flatness, isotropy, coupling.
+
+\newpage\banner{COMPARISON AND TESTS}
+\titleline{What selects what}
+\begin{center}\small
+\begin{tabular}{p{0.46\linewidth}p{0.24\linewidth}p{0.2\linewidth}}
+premise & kind & allowed $D$\\ \hline
+bounded non-relativistic atom & law & 1,2,3; 4 weak\\
+stable relativistic atom, some charge & law, coupling & $\le3$\\
+bodies attract, Einstein gravity & observed law & $\ge3$\\
+Weyl-invariant quadratic vector & law-like & 3\\
+stable circle; escape & existence & 2,3; $\ge3$\\
+atom with ground state and ionization & existence & 3\\
+closed orbits with a stable one & observation & 3\\
+sharp; shape kept & observation & odd $\ge3$; 1,3\\
+gravity waves; unique equation & observation; choice & $\ge3$; $\le3$
+\end{tabular}
+\end{center}
+The flux law, wave equations, Maxwell's and Einstein's equations each have models in several $D$, and $D=4$ meets the orbit and field-law premises without the added ones. So the reconstructions that used $D=3$ needed an independent premise. It can be traded for the sets above.
+
+\heading{Experimental constraints (cited, not refitted)}
+A torsion balance limits a gravitational-strength Yukawa term to range $<38.6\,\mu$m at 95\% and the largest toroidal extra dimension to radius $<30\,\mu$m [6]. It tests gravity only. GW170817 gives spacetime dimension $4.02^{+0.07}_{-0.10}$ or $3.98^{+0.07}_{-0.09}$ (68\%, two Hubble constants) for one leakage model [7]. No measurement excludes a small enough dimension. The one-particle stability argument would exclude any compact direction that a point charge and its partner fill; this is not a statement about quantum field theory.
+
+\heading{Verification, corrections and open questions}
+Exact symbolic checks of identities and witnesses only; no simulation and no new measurement. The spectral theorems, inequalities, descent rule, Lovelock's theorem and the exterior metric are imported and their sources were not opened. The internal review corrected: the two-polarization claim (second order was missing); the reach of the $2+1$ counterexample; and the earlier statement that no pair of laws gives three. Open: why three; the unresolved premises; waves in curved or inhomogeneous media.
+
+\heading{References}
+\small
+{\sloppy [1] M. Tegmark, arXiv:gr-qc/9702052. [2] Encyclopedia of Mathematics, ``Huygens principle'' (summary). [3] El-Showk, Nakayama, Rychkov, arXiv:1101.5385. [4] Bergshoeff, Hohm, Townsend, arXiv:0901.1766 (abstract). [5] LIGO/Virgo, arXiv:1811.00364. [6] Lee et al., arXiv:2002.11761. [7] Pardo et al., arXiv:1801.08160 (abstract).\par}
+
+Also used: P115/F03, P116/F01, P116/F04, P117/F02, P117/F03, P123/F03, R236.
+
+Replay: \texttt{python experiments/R236/check.py}.
+\finalpage
+\end{document}
