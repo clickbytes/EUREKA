@@ -14,7 +14,7 @@ You can answer in a few words:
 2. A20 is an error too, but it adds a new argument, so answer it separately.
 3. Clarifications: A2, A9 to A19 and A22, one by one or all together.
 4. Closure: "global", "local" or "leave open".
-5. Choices C1 to C10 and the question Q1.
+5. Choices C1 to C11 and the question Q1.
 
 The files: accepting all of A gives `common.patch`. Refusing single items means leaving out their lines below.
 

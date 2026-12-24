@@ -32,7 +32,7 @@ A pass counts after review by a separate worker. The bar measures coverage, not 
 
 [Session 53 · A known field theory behind the model](FINDINGS/session-53.md) · [New letter](experiments/R348/letter-2.md)
 
-[Session 52 · All corrections for STO in one list](FINDINGS/session-52.md) · [List](experiments/R347/LIST.md)
+[Session 52 · All corrections for STO in one list](FINDINGS/session-52.md) · [List](experiments/R347/LIST.md) · [in Polish](experiments/R347/LIST-PL.md)
 
 [Session 51 · STO fixes no number of its own, as far as we found](FINDINGS/session-51.md) · [Note T04 to the author of STO](docs/STO-T04-NUMBERS.md)
 
