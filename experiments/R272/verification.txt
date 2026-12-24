@@ -1,0 +1,43 @@
+PASS R272
+== F01.py
+('listed', 103)
+('SCL and NOF read as regime clauses', 101)
+('material and sample clauses read as domain', 94)
+('EQW read as a preparation', 93)
+('IEO read as a statement about the state', 92)
+('new entries about one system or preparation read as domain', 79)
+('priced and contested substitutions refused', 123)
+('UNQ read as a group property', 124)
+('CEL, KER, STR, REG read as laws', 128)
+('CBF and NIW read as laws', 130)
+law 87 ACT FST QNT CNT SPC RAT NOF SHW BOR DIM LOC VEC ANA BND FLX ATT MTO ORD MES LGT ALP WHL PHM MIN NRM TRV SVO CND CRT OUT EQW GIT SLF BLK ONF RSA FFX SSP IDP LBC PSN POS PIN OIN OSP NOO CLN REW EVF NDF MCP QFD MGE HEN GEN INS AGR SLL GFL ANM LMT NRN GDC SGV ONZ NBO LFE DFS FGR CAU SHR INR LFC CRE CHG INC ADV FLO ONR XPO NWT SPE EGN AEQ CPS ALU VEF
+symmetry 16 REL ISO HOM FIN SCL NBG CTX CTV REV PRJ IDN IEO MIR RVS CSY SYM
+domain 117 CLS PER PRE CEN LIN LNK LNE FLT CEL SPR KER COS RAY PHN CUR COM EVO SEP DGE2 NSG STA ALLS EVN FMS MSB CTY GAL ONC ENT SHE ADE IBS SLP KNT PTC ZLA CAN IND RET BPS FLB LAB FRF FNC KNV OVF SET RUN CWT LCA MSS SPN RBH THB CSB LRS AMB FLD TRN UNB INT DSP OPR NZR CFL PRS UGS TZE DCL SRM CLD NMG FXC NOR LFG UMN TLN QRT NLT NMM SFR SMG NXF MIS TIM DEC NIP NDC STT LES BRK GLB SIS STS FSC WAD NIM DIL UNF RCH LNM EPR SLW NIW NCC EXS FTI CBF NEX CVX NSE IRR ICP NZT ADC PNT SNG
+definition 20 UNQ STR PHA CGR REG GIV AMU PLG LAG GRG HGG BIN SZR FRC RST GVN FAV CJF CHF VPT
+PASS F01
+== F02.py
+PASS F02
+== F03.py
+M1 held 84 of 134 ; among the kept 67 of 103 {'H': 84, 'S': 11, 'F': 10, 'X': 29}
+M2 held 35 of 134 ; among the kept 23 of 103 {'H': 35, 'S': 6, 'F': 16, 'X': 77}
+M3 held 22 of 134 ; among the kept 20 of 103 {'H': 22, 'F': 1, 'X': 111}
+M4 held 73 of 134 ; among the kept 56 of 103 {'H': 73, 'F': 13, 'X': 41, 'S': 7}
+same matter and light (judged): 70 of which kept 55 ; keeping EAF CAU: 72
+PASS F03
+== F04.py
+on a cycle 12 BOO CON CTV CTX FIN FSL HOM ISO MES ONE REL REV
+removable together at most 20 of 25 ; a smallest cut: BOO CON FIN MES ONE
+dependent 25 BLK BOO CON CTV CTX EAF EJO FIN FSL GRP HOM ISO KRE MES MET NOS ONE QKE REL REV ROT TRA TRV WAV XCL
+independent 28 ACT ALP ALU BND BOR CAU CHS CND CPS CRE CRT CSY DFS DIM EQW GDC IDN LFC MCP NOO ONF PIN POS PSN RVS SGV SYM VEF
+unresolved 31 AEQ ANA CHG CLN EBL EGN EVF FGR FLO FST IDP INR LBC LFE LGT LOC NBO NDF NRM ONZ OSP OUT PRJ QNT RAT SCL SHR SHW SPC SVO WHL
+PASS F04
+== F05.py
+PASS F05
+== review_independent.py
+counts 278 -> 237 (84,16,117,20), 100; VEF refused 101 ; VEF and LGT refused 102 ; range 76 128 ; with untaken readings 73 131
+dependent on a cycle: 14 BOO CON CTV CTX FIN FLO FSL HOM ISO MES ONE QNT REL REV
+at most 22 of 28 removable together; one minimal cut: BOO CON FIN FLO MES ONE
+group without the separate medium sectors: 71 ; also without ONF and SCL: 69
+witnesses: SHW variant breaks momentum conservation; RAT variant breaks one metric; Maxwell constraint; SLL/MES coexist on separate systems
+second round: 240 (87,16,117,20), 103; range 79 130 (76 133); 36 cases under the same rule 183, 82; group 85 (68), 70; 25/29/31; on a cycle 12, removable at most 20
+PASS R272 review

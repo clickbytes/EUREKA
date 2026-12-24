@@ -6,6 +6,8 @@
 
 [**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
 
+[Session 37 · The premises with the most users, and a third synthesis](session-37.md) · [Synthesis of 50 cases](../reconstruction/SYNTHESIS-3.md) · [P161](../papers/P161/paper.pdf), [P163](../papers/P163/paper.pdf)–[P166](../papers/P166/paper.pdf)
+
 [Session 36 · Can shared premises be derived?](session-36.md) · [P157](../papers/P157/paper.pdf)–[P160](../papers/P160/paper.pdf)
 
 [Session 35 · Gravitational waves, closed orbits and superfluid flow](session-35.md) · [P154](../papers/P154/paper.pdf)–[P156](../papers/P156/paper.pdf)

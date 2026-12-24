@@ -1,0 +1,59 @@
+{
+  "paper": "P165",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Collisions at low speed: energy of the complete system conserved in every uniformly moving frame, one formula for a free body in all frames, total energy a sum over free bodies, velocities subtract.",
+    "A02": "The same with boosts of finite speed limit.",
+    "A03": "During an interaction: a stored energy with the same value in all frames (low speed), or energy density and flux as components of a local tensor, with no flux at infinity for totals.",
+    "A04": "The premise ledger of the project as registered at the run.",
+    "A05": "The premises of F01 to F03, compared with one preferred frame."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Slow frames",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "P137/F01"],
+      "expression": "Delta sum grad E=0; E=mv^2/2+U gives Delta sum mv=0, Delta sum m=0; one kind, d>=2, radial energy gives Delta sum v=0",
+      "domain": "known energy, or one kind with continuous non-constant radial energy of power growth; d=1 and mixed kinds differ",
+      "check": "R276"
+    },
+    {
+      "id": "F02",
+      "model": "Finite speed limit",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "P109/F01"],
+      "expression": "A gamma+B gives Delta P=0; polynomial F(gamma) with one deflected head-on collision gives F=a gamma+b; gamma^2 is a counterexample without it",
+      "domain": "c=1; d+2 frames; energies not polynomial in gamma unresolved",
+      "check": "R276"
+    },
+    {
+      "id": "F03",
+      "model": "Interaction",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01", "F02"],
+      "expression": "frame-independent store gives dP/dt=0; tensor energy density gives partial_a T^ab=0; totals need no flux at infinity",
+      "domain": "slow limit for the store; finite speed limit for the tensor",
+      "check": "R276"
+    },
+    {
+      "id": "F04",
+      "model": "Price",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F01", "F02", "F03", "P109/F01", "P112/F03"],
+      "expression": "momentum half of CON follows with premises not all listed; no entry counted as removed",
+      "domain": "cases that name CON or EAF at the run",
+      "check": "R276"
+    },
+    {
+      "id": "F05",
+      "model": "Comparison and test",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "F01", "F02", "F03", "P121/F05"],
+      "expression": "energy defect at frame velocity V is -V.Delta p at first order; a head-on in, head-on out deflected elastic scattering excludes higher polynomials in gamma",
+      "domain": "only processes and speeds tested; no measured value quoted",
+      "check": "R276"
+    }
+  ]
+}

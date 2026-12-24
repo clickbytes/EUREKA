@@ -10,6 +10,8 @@ The 81 are not shown to be independent or all needed. They are not one consisten
 
 [Run](../experiments/R257/RUN-001.md) · [plan](../experiments/R257/PLAN.md) · [paper P146](../papers/P146/paper.pdf) · [first synthesis](SYNTHESIS.md) · [internal review](../experiments/R257/review.md). Result: CONDITIONAL, corrected after that review by a separate worker (not peer review). Earlier versions of this page said 172 and 75, then 180 and 80. The ingredients are known physics.
 
+**Correction, 24 December 2026.** The counts on this page are one too low. The case on redshift (FR10) uses the premise that light is massless, and the derivation that removed it assumes that no other field is present, which does not hold there. Under the rule used by [R272](../experiments/R272/F01.md) (see the [third synthesis](SYNTHESIS-3.md)) the 36 cases give **183** premises and **82** laws and symmetries, not 182 and 81. A related clause on the momentum step is not counted in either figure; counting it would give 184 and 83. The other numbers below, the range included, have not been recomputed, and the text and paper P146 are left as written.
+
 ## The counts
 
 The counts refer to the list at commit a83195a, kept as [ledger-snapshot.json](../experiments/R257/ledger-snapshot.json). The case labels FR01 to FR36 link from the [results page](README.md).

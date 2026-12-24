@@ -1,0 +1,202 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P165 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces momentum to be conserved?}
+\textit{Energy conservation seen from moving frames, with and without a speed limit: a conditional reconstruction}
+
+\heading{Abstract}
+We ask whether energy conservation for every uniformly moving observer forces momentum conservation. For any differentiable body energy it forces a conserved vector, the change of energy under a change of frame. That this vector is the usual momentum needs more. It follows when the energy of a free body is known and, in addition, every observer uses one formula, every participant is listed and the bodies are free before and after. For bodies of one kind at low speed, in two or more dimensions, a continuous, non-constant energy of speed with polynomial growth is enough. With a speed limit it is not enough: energy $m\gamma^2$ is conserved for all observers in suitable collisions that change $\sum m\gamma v$. One observed deflected head-on collision restores $a\gamma+b$ among polynomials in $\gamma$. All results are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Huygens used a relativity argument for impacts. Textbooks derive the balance of energy and momentum from Lorentz covariance, taking the four-vector as known, or from space translation. These are recalled from memory; no historical or external source was opened. Momentum conservation, mass conservation and the relation of energy to momentum are not assumed. Six earlier cases of this project name conservation of energy and momentum in every frame, and one (fluids) uses energy alone. The fluid version of the slow-frame identity is P137/F01 and is not claimed again. No premise is taken from STO.
+
+\heading{Definitions}
+Bodies come in and go out. $\Delta$ is out minus in. $V$ is the velocity of a uniformly moving frame, $v$ that of a body, $\gamma=(1-v^2/c^2)^{-1/2}$. Sections F02 and F03 use $c=1$ where stated. $E$ is energy in J, $m$ mass in kg, $P=\sum mv$ or $\sum m\gamma v$ in kg m/s.
+
+\heading{Premises}
+\textbf{EAF} the energy of the whole system is the same before and after, in every uniformly moving frame. \textbf{SFM} every frame uses the same formula for the energy of a free body. \textbf{SEP} before and after, the total energy is the sum over free bodies. \textbf{CLS} every participant is listed. \textbf{GAL} a frame sees $v-V$. \textbf{BOO, FIN} frames are related by boosts with a finite speed limit. \textbf{EFB} the energy of a free body is known: $mv^2/2+U$, or $A\gamma+B$, with constants of its kind. \textbf{DFE} $E$ is differentiable. \textbf{CTE} it is continuous. \textbf{TMP} it grows at most like a power. \textbf{ISO} it depends on speed only. \textbf{NCE} it is not constant. \textbf{DGE2} two or more dimensions. \textbf{IDB} the bodies are of one kind. \textbf{PLY} the energy is a polynomial in $\gamma$. \textbf{TWB} some collision has, in some frame, two bodies in head-on and two out head-on along another line. \textbf{SFV, LTN, NFI} are defined in F03. Origins: imported are EAF, GAL, BOO and ISO; all others named here are new, as SEP, CLS, FIN and DGE2 are in the project's register. REL (imported: all inertial frames are equivalent for all processes) implies SFM when the energy of a body counts among the laws. SFM is the weaker premise that the proofs use; with REL the models for EAF must be frame invariant, and one is: relative to body 2, the velocity of body 1 is reversed.
+
+A premise is called needed for a result when a model breaks it, keeps the other premises listed for that result, and breaks the result. It is called redundant only with a proof. Verdicts hold within the listed set. Registry models: A01 slow collisions (F01), A02 speed limit (F02), A03 interaction (F03), A04 ledger (F04), A05 comparison (F05).
+
+\newpage\banner{F01 / SLOW FRAMES}
+\titleline{A conserved vector, then momentum}
+EAF, SFM, SEP, CLS and GAL give for all $V$
+\[
+ \Delta\sum_iE_i(v_i-V)=0. \tag{1}
+\]
+With DFE, the derivative at $V=0$ is
+\[
+ \boxed{\Delta\sum_i\nabla E_i(v_i)=0.}
+\]
+So a conserved additive vector follows for any energy. For $E=|v|^4$ it is $4|v|^2v$, not a mass times $v$.
+
+\heading{Known energy}
+With EFB, (1) reads $\Delta E-V\cdot\Delta\sum mv+\frac12|V|^2\Delta\sum m=0$. A polynomial that vanishes for all $V$ has vanishing coefficients:
+\[
+ \boxed{\Delta E=0,\qquad\Delta\sum mv=0,\qquad\Delta\sum m=0.}
+\]
+The constants $U$ drop out of the last two; the released kinetic energy is $-\Delta\sum U$. The rows $(1,-V,|V|^2/2)$ are independent exactly when the $d+2$ frame velocities lie on no common sphere or plane, for example $0,\pm we_1,we_2,\dots,we_d$. So $d+2$ frames suffice. Any $d+1$ frames leave a nonzero solution, which bodies with chosen $m,U,v$ realize. In $d=1$, frames $V=0,1$: a body $m=2$, $U=1/12$ at rest goes to two bodies $m=3/2$, $U=0$, at $0$ and $1/3$. Energy agrees in both frames; $\Delta\sum mv=1/2$, $\Delta\sum m=1$.
+
+An additive conserved charge $q$ changes nothing: $E+\lambda q$ is conserved too. An energy that is only such a count says nothing about velocities.
+
+\heading{Countermodels}
+\begin{center}
+\begin{tabular}{p{21mm}p{128mm}}\toprule
+broken & model (masses 1; momentum of the listed bodies is not conserved)\\ \midrule
+EAF & a law in one frame $S$: $(1,0)\to(-1,0)$; in frame $V$ energy changes by $2V$\\
+SFM & the same process, every observer using the value computed in $S$\\
+SEP & $(v,0)\to(0,0)$ with a stored energy $v^2/2-Vv$ seen from frame $V$\\
+CLS & three bodies $(1,0,0)\to(0,0,1)$; only the first two are listed\\
+EFB, $d=1$ & $E=1-\cos(v/v_0)$; $v/v_0$: $(0,\pi)\to(\pi/2,-\pi/2)$; $\sum v$ changes\\
+EFB, $d=2$ & $E=\sum_a[1-\cos(v_a/v_0)]$; $(0,0),(\pi,\pi)\to\pm(\pi/2,\pi/2)$\\ \bottomrule
+\end{tabular}
+\end{center}
+In the SEP row both sides equal $v^2/2-Vv+V^2$. In the cosine rows each side of (1) is checked to vanish for every $V$. GAL is the domain of this section; no verdict beyond UNRESOLVED is given for it.
+
+\heading{What the result does not say}
+The constants $m$ in EFB are the same numbers that appear as conserved mass and in the momentum. This is a consequence of the form, not an independent input. At low speed, mass and internal energy balance separately.
+
+\newpage\banner{F01 / UNKNOWN ENERGY}
+\titleline{One kind of body needs no formula}
+Let all bodies have the energy $f(v)$ and put $\mu=\sum_{\rm out}\delta_v-\sum_{\rm in}\delta_v$.
+
+\textbf{Theorem.} Assume EAF, SFM, SEP, CLS, GAL, IDB, DGE2, CTE, TMP, ISO and NCE. Then every collision conserves $\sum v$. If $\mu\ne0$, then $f$ is a polynomial in $|v|^2$ and the number of bodies is conserved.
+
+\textit{Proof.} If $\mu=0$ there is nothing to show. (1) says $f*\mu=0$, so $\hat\mu\,\hat f=0$ with $\hat\mu(q)=\sum c_je^{-iq\cdot v_j}$, distinct $v_j$, $c_j\ne0$. The support of $\hat f$ lies in the zeros of $\hat\mu$ and is rotation invariant. Suppose it contains $|q|=k>0$. Then $\hat\mu$ vanishes on that sphere, and by analytic continuation on the complex quadric $q\cdot q=k^2$, connected for $d\ge2$. Take a unit $b$ with all $b\cdot v_j$ different, a unit $a\perp b$ and $q=\sqrt{k^2+T^2}\,a+iTb$. Then $|e^{-iq\cdot v_j}|=e^{Tb\cdot v_j}$. For large $T$ the term with the largest $b\cdot v_j$ dominates, so its $c_j=0$: a contradiction. Hence $\hat f$ is supported at $q=0$ and $f$ is a polynomial,
+\[
+ f=\sum_{k\le n}a_k|v|^{2k},\qquad n\ge1,\ a_n\ne0 .
+\]
+Differentiate (1) in $V$. A derivative of order $2n-1$ kills every term with $k<n$ and turns $a_n|v|^{2n}$ into a linear form in $v$. These forms are not all zero and their set is rotation invariant, so it contains every component. A derivative of order $2n$ gives a nonzero constant. Therefore
+\[
+ \boxed{\Delta\sum_iv_i=0,\qquad\Delta N=0\quad(\mu\ne0).}\qquad\square
+\]
+The distribution facts used are standard; no source was opened.
+
+\heading{Each premise of the theorem}
+EAF, SFM, SEP and CLS: the first four countermodels above, with $f=v^2/2$, one kind. DGE2: the cosine model on a line. ISO: the sum of cosines in the plane. NCE: $f$ constant and $(1,0)\to(-1,0)$. So each of these is needed.
+
+CTE, TMP and IDB are UNRESOLVED. The argument also works for locally integrable $f$ that is not constant almost everywhere; no model for wilder functions was built. Growth faster than a power was not treated. With several kinds one still has $\Delta\sum\nabla E_i=0$, but mixed reactions between unrelated energies were not classified.
+
+\heading{Reading the theorem}
+The energy need not be $mv^2/2$. A quartic energy passes: its third derivatives are linear in $v$, so momentum is conserved along with further quantities. At low speed, derivatives of polynomials lower the degree until they reach momentum. The next section shows that this step fails when there is a speed limit.
+
+\newpage\banner{F02 / A FINITE SPEED LIMIT}
+\titleline{Why energy alone is not enough}
+Units $c=1$; $u=(\gamma,\gamma v)$, and $o\cdot u$ is the $\gamma$ seen by a frame $o$. The derivative of (1) now gives $\Delta\sum(1-vv^T)\nabla_vE_i=0$.
+
+\textbf{Known energy} $E_i=A_i\,o\cdot u_i+B_i$: $\gamma_V(\Delta\sum A\gamma-V\cdot\Delta P)+\Delta\sum B=0$ with $P=\sum A\gamma v$. For $d+2$ frames whose four-velocities lie in no common affine hyperplane,
+\[
+ \boxed{\Delta P=0,\qquad\Delta\sum A\gamma=0,\qquad\Delta\sum B=0.}
+\]
+With $B=0$ everywhere, $d+1$ frames suffice. With $B\ne0$ they do not: $d=1$, frames $0$ and $3/5$, a body $A=23/2$, $B=9/4$ at rest goes to bodies $A=5$ at $\pm3/5$ and $A=1$ at $3/5$. Energy agrees in both frames and momentum changes by $3/4$.
+
+\heading{The counterexample $m\gamma^2$}
+For motion on a line let $y=(1+v)/(1-v)$. Then $\gamma^2=(y+2+1/y)/4$ and a boost multiplies every $y$ by one number. The collision
+\[
+ y:(2,8,8)\to(3,3,12),\qquad v:(\tfrac13,\tfrac79,\tfrac79)\to(\tfrac12,\tfrac12,\tfrac{11}{13})
+\]
+keeps the number, $\sum y=18$ and $\sum1/y=3/4$. So $\sum(\gamma\ \hbox{seen})^2$ is conserved for every observer. But $\sum\gamma v$ goes from $4/\sqrt2$ to $19/(4\sqrt3)$. The conserved object is the tensor $\sum u^\mu u^\nu$, so the model holds in any dimension with all velocities on one line. It keeps EAF, SFM, SEP, CLS, BOO, FIN, one kind, isotropy, and a positive increasing energy. EFB is therefore needed.
+
+\heading{One collision restores the form}
+\textbf{Theorem.} EAF, SFM, SEP, CLS, IDB, PLY, NCE and TWB give $F(\gamma)=a\gamma+b$, $a\ne0$.
+
+\textit{Proof.} Let $\pm v$ go in and $\pm w$ come out, $N\ge1$ the degree of $F$. Take $o=(\cosh\chi,\sinh\chi\,n)$, so $o\cdot u=\gamma_v(\cosh\chi-\sinh\chi\,n\cdot v)$. Let $\chi$ grow in EAF:
+\[
+ \gamma_w^N\,g_w(n\cdot\hat w)=\gamma_v^N\,g_v(n\cdot\hat v),\qquad g_v(x)=(1-|v|x)^N+(1+|v|x)^N .
+\]
+$g_v$ is even with minimum 2 at $x=0$. The deflection needs $d\ge2$, so $n$ can be orthogonal to either line: $\gamma_w=\gamma_v$. Equal speeds need not be assumed. For $N\ge2$, $g$ increases strictly with $|x|$; then $n=\hat v$ gives $g(1)>g(\hat v\cdot\hat w)$. So $N=1$. $\square$
+
+Hence every collision of these bodies, with any number in and out, has
+\[
+ \boxed{\Delta\sum a\gamma v=0,\qquad\Delta\sum a\gamma=0,\qquad b\,\Delta N=0.}
+\]
+
+\heading{Countermodels for the theorem}
+TWB: the $m\gamma^2$ model. NCE: constant $F$; then $F=a\gamma+b$ with $a\ne0$ and the balance of $\sum\gamma v$ fail. IDB: one kind with $m\gamma$ and the head-on collision, another with $m\gamma^2$ and the triple. EAF: $m\gamma^2$ with a law in one frame. SFM: the same with every observer using that frame's values. SEP: $m\gamma^2$ with a store that takes the difference; CLS: the store as an unlisted participant. PLY: no model, UNRESOLVED.
+
+\newpage\banner{F03 / DURING AN INTERACTION}
+\titleline{Stored energy and fields}
+\heading{Low speed}
+Let the total be $\sum mv^2/2+U$, masses possibly depending on time. \textbf{SFV}: $U$ has the same value in every uniformly moving frame. Then
+\[
+ \frac{dE_V}{dt}=\frac{dE}{dt}-V\cdot\frac{dP}{dt}+\frac{|V|^2}2\frac{dM}{dt},\qquad
+ \boxed{\frac{dP}{dt}=0,\qquad\frac{dM}{dt}=0.}
+\]
+No action and no third law is used. Each premise is needed. EAF: a potential $kx^2/2$ fixed to one frame, read equally by all. SFV: let $U$ be $kx^2/2+Vmv$ in frame $V$; energy $mv^2/2+kx^2/2+mV^2/2$ is conserved for all, and $mv$ is not; the store holds momentum $-mv$. SFM: the fixed potential with every observer also using the kinetic energy of that frame. EFB: energy $1-\cos v$, two bodies with $v_1=t$, $v_2=t+\pi$; the total is constant in every frame and $v_1+v_2$ grows (a kinematic history, $d=1$).
+
+\heading{Simultaneity}
+With bodies only, kick two bodies at one time in frame $S$ at different places, momenta by $\pm q$, energies by $\pm\delta$. In a moving frame the kicks happen at different times, and in between the total differs from its earlier value by $\gamma(\delta-Vq)$. Energy conservation at every instant in every frame forces $q=\delta=0$. Without a store, bodies exchange momentum only where they meet. Totals long before and long after are not affected.
+
+\heading{Local balance}
+\textbf{LTN}: energy density and flux are the components $T^{\alpha0}$ of a local tensor. With $C^\beta=\partial_\alpha T^{\alpha\beta}$ a boost gives $C'^0=\gamma(C^0-V\cdot C)$. EAF read locally in $d+1$ frames with affinely independent $V$ gives
+\[
+ \boxed{\partial_\alpha T^{\alpha\beta}=0.}
+\]
+LTN is strong. It names the densities $T^{\alpha i}$ that go with energy under boosts, the momentum densities, and so fixes how energy flow enters their balance. It does not say that they balance. \textbf{NFI}: nothing flows out at infinity and the integrals are finite. Then $\int T^{0\beta}d^dx$ is constant; for sources of compact support in every frame it is a four-vector. The conserved momentum $\int T^{0i}d^dx$ includes the field. It is not the momentum of the bodies.
+
+\heading{Countermodels}
+EAF: a friction medium with $C=(0,f)$; energy holds in its frame only, $C'^0=-\gamma V\cdot f$.\\
+LTN: bodies with $m\gamma^2$ and the triple collision at one event. In frame $o$ the energy current is $J_o^\mu=M^{\mu\alpha\beta}o_\alpha o_\beta$, $M^{\mu\alpha\beta}=\sum m\int u^\mu u^\alpha u^\beta\delta^4(x-z)\,d\tau$. Its divergence is $\Delta\sum mu^\alpha u^\beta=0$: energy balances locally for all observers. The density comes from a rank-three object. The momentum current of the bodies has the source $\Delta\sum mu^i\ne0$.\\
+NFI ($d=1$): $T^{00}=-t\,{\rm sech}^2x$, $T^{x0}=\tanh x$, $T^{\alpha1}=0$. The balance holds and $\int T^{00}dx=-2t$. No positivity of energy is assumed.
+
+\heading{A statement that costs nothing}
+If $E_V(t)$ is conserved for each $V$, its derivative in $V$ is conserved. The physics lies in what that derivative is: the momentum of bodies, of bodies and store, or of a field.
+
+\newpage\banner{F04 AND F05 / PRICE AND COMPARISON}
+\titleline{What is saved, and what separates}
+\small
+The ledger entry CON is energy and momentum in every frame. Replacing it by EAF needs SFM, SEP, CLS and the energy of a body. A removal counts only if all replacing premises are in the list of the case.
+\begin{center}
+\begin{tabular}{p{45mm}p{62mm}p{40mm}}\toprule
+case & entries (register / implicit not counted) & status\\ \midrule
+mass--energy (FR01) & $1\to3$ / $1\to1$; adds EAF, SFM, SEP; $1\to2$ if REL supplies SFM & not counted as removed\\
+wave quanta (FR04) & $1\to4$ / $1\to1$; adds CLS too; $1\to3$ if REL supplies SFM & not counted as removed\\
+masses, inverse square (FR07, FR08) & $1\to4$ (EAF, SFV, SFM, $mv^2/2$), 5 with CLS / at least $1\to2$; slow limit only & traded, not removed\\
+gravity, radiation (FR09, FR44) & already redundant there & unchanged\\
+fluids (FR28) & uses EAF already & unchanged\\ \bottomrule
+\end{tabular}
+\end{center}
+REL supplies SFM. Both cases carry REL in their inherited lists, and FR04 found it redundant for one of its results; using it again brings it back, so both counts are given. For FR01 the energy form follows from its action premises (P109), without CON. SFM is contained there in the wording that one Lagrangian serves in both frames. FR01 holds its action premise as unresolved, and that premise already names momentum as a conserved charge. Given SFM, SEP, CLS and the energy of a body, EAF and CON allow the same models. CON stays in the ledger.
+
+\heading{Matrix}
+\begin{center}
+\begin{tabular}{p{48mm}p{45mm}p{52mm}}\toprule
+setting & energy in every frame gives & added premise\\ \midrule
+low speed, $mv^2/2+U$ & momentum, mass & none\\
+low speed, one kind, $d\ge2$ & momentum; number if velocities change & continuous, non-constant, speed only, power growth\\
+low speed, $d=1$, unknown energy & a vector & a known energy\\
+speed limit, $A\gamma+B$ & momentum, $\sum A\gamma$, $\sum B$ & none\\
+speed limit, unknown energy & a vector & one kind, non-constant polynomial, deflected head-on collision\\
+during interaction & derivative of the total & SFV, or LTN with NFI\\ \bottomrule
+\end{tabular}
+\end{center}
+With an action for the whole process, symmetry gives the same balances (P121). Here no action is used; energy conservation itself is the input.
+
+\heading{Other consistent results}
+One preferred frame; a store that holds momentum; $m\gamma^2$ with three-body collisions; $1-\cos(v/v_0)$ on a line; an energy that is only a count.
+
+\heading{Separating experiment}
+A momentum defect $\Delta p$ appears in a frame moving with $V$ as an energy defect $-V\cdot\Delta p$ at first order. An energy balance with resolution $\delta E$ there bounds the component of $\Delta p$ along $V$ by about $\delta E/V$, only for the processes and speeds tested. For $m\gamma$ against $m\gamma^2$: one elastic two-body scattering of identical particles with deflection rejects $m\gamma^2$ under the premises, since that energy allows none (two bodies with equal $\sum u^\mu u^\nu$ keep their velocities). Higher polynomials are rejected only if, in one frame, the pair comes in head-on and leaves head-on along another line. The test does not test other energies or unlike particles. No measured value is quoted, because no experimental source was opened.
+
+\normalsize\newpage\banner{ROUTES, CHECKS AND LIMITS}
+\titleline{What was verified and what was not}
+\heading{Alternative routes}
+Momentum balance also follows from one action with space translations, or with time translation and boosts for contact events (P121), and for fluids from the local identity (P137). These use different premises and are not independent confirmations of one another.
+
+\heading{Verification}
+\texttt{python experiments/R276/check.py} runs exact symbolic and rational checks and the reviewer's own script. They cover the frame ranks, the finite countermodels, the derivative step of the F01 theorem and the leading boost term of F02. The support argument of F01 and the limits are written proofs, not machine checks. No simulation and no measurement was made. A separate worker derived the targets before reading the notes (internal review, not peer review).
+
+\heading{Corrections and failed attempts}
+It was first expected that the formula $mv^2/2$ is needed in every dimension; for one kind of body it is not. A cosine model was first meant for all dimensions; its radial analogue has no nontrivial collision, which led to the theorem. Harmonic analysis on the hyperboloid was tried for F02 and replaced by the boost limit. Two bodies cannot give the $m\gamma^2$ counterexample. After review: two origin tags were fixed; a particle count used as a countermodel for LTN was replaced; NFI, continuity and differentiability were tagged; the price count was redone and FR01 and FR04 no longer count as removals; the assumptions of constant mass and of equal outgoing speed were dropped; missing conditions were added to the summaries; checks were added for the countermodels.
+
+\heading{Open questions}
+The speed-limit theorem for energies that are not polynomials in $\gamma$. Mixed reactions between kinds with unrelated unknown energies. Whether power growth and continuity can be dropped. A premise weaker than LTN that fixes how a moving observer sees stored energy. Next decisive step: classify pairs of unrelated energies that admit one mixed reaction.
+
+\heading{References}
+\small
+P109 (free-body action and mass), P112 (wave quanta), P121 (symmetry and conservation), P137 (fluid equations). Case page FR53, run R276 with its internal review. No external source was opened.
+\finalpage
+\end{document}

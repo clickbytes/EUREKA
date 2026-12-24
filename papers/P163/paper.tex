@@ -1,0 +1,150 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P163 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\R}{\mathbb R}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces space to be the same everywhere?}
+\textit{Isotropy about every point, homogeneity and moving frames: a conditional reconstruction}
+
+\heading{Abstract}
+Mechanics and cosmology use homogeneity, isotropy and the equality of moving frames as separate principles. We ask which of them follow from isotropy about every place. A connected metric space in which the symmetries fixing any point act transitively on every sphere about it is homogeneous; the proof takes a point equidistant from two given points. Symmetries of small patches give only local homogeneity. In flat space-time with a finite invariant speed, the rest-frame rotations of two relatively moving observers at two events generate the Poincar\'e group. Without the finite speed time shifts do not follow. None of this shortens the premise lists of the earlier cases of this program. The mathematics is known, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Helmholtz and Lie studied spaces in which rigid bodies move freely. Schur showed that equal curvature in all directions at every point forces constant curvature in three or more dimensions. Spaces that are alike for every pair of points at equal distance are a known subject. Robertson and Walker obtained the cosmological metric from isotropy about the matter's observers. These are recalled from memory; no historical source was opened. The search for prior work was short and targeted. STO was not searched and supplies no premise here. The domain is classical geometry and the invariance of laws. No simulation and no new measurement was made.
+
+\heading{Definitions}
+$(M,d)$ is a metric space, $d$ in metres. A \textit{symmetry} is a distance preserving bijection of all of $M$. \textit{Homogeneous}: a symmetry takes any point to any other. \textit{A law is unchanged} by a map if the map takes solutions to solutions. $c$ is in m/s, $K=1/c^2$ for Lorentz and $K=0$ for Galilean kinematics. $u$ is the velocity of an observer, $p,q$ are points or events.
+
+\newpage\banner{PREMISES AND VERDICT RULE}
+\titleline{What is assumed}
+\textbf{ISE} (new): for every point $m$ and all $x,y$ with $d(m,x)=d(m,y)$ a symmetry fixes $m$ and sends $x$ to $y$. \textbf{ISD}: on a connected Riemannian manifold, the symmetries fixing $m$ take every unit direction at $m$ to every other, for every $m$. \textbf{CNX} (new): $M$ is connected.
+
+\textbf{FIN} (new): a finite invariant speed. \textbf{FLT} (imported): space is flat. \textbf{FLS} (new): space-time is $\R^4$ with $\eta={\rm diag}(-c^2,1,1,1)$ and its shifts exist. \textbf{ISV} (new): the law is unchanged by the rotations in the rest frame of observer $u$ about event $p$,
+\[
+ x\to p+R(x-p),\qquad R^{\rm T}\eta R=\eta,\quad Ru=u,\quad\det R=1 .
+\]
+This form needs FIN and FLS, and FLS presupposes FIN. At $K=0$, FLS is replaced by flat Galilean space-time (absolute time, flat space) and ISV is the separate statement $t\to t$, ${\bf x}\to{\bf x}_w(t)+R({\bf x}-{\bf x}_w(t))$ with ${\bf x}_w(t)={\bf x}_0+{\bf w}(t-t_0)$. In curved space-time it is read with local symmetries at an event. ISV uses the Lorentz form; it cannot be a way to derive that form.
+
+Registry models: A01 distance isotropy and connectedness (F01); A02 rest-frame isotropy in flat space-time (F02); A03 isotropy of a law (F03). F04 recounts premises, F05 compares and tests.
+
+A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Verdicts hold within the listed set.
+
+\heading{Direction form and distance form}
+ISE implies ISD: for small $r$ the points $\exp_m(rv)$ and $\exp_m(rw)$ have unique shortest geodesics to $m$, so a symmetry taking one to the other takes $v$ to $w$. For complete manifolds ISD implies ISE by the Hopf--Rinow theorem (standard, not reopened): turn one shortest geodesic into the other. Without completeness ISD still gives homogeneity, proved in F01.
+
+\heading{Standard results used}
+Sources were not opened: Hopf--Rinow; convex neighbourhoods; completeness of homogeneous Riemannian manifolds; Schur's lemma; the symmetry group of a connected manifold is a Lie group acting properly (Myers--Steenrod, van Dantzig--van der Waerden); $SO(3)$ is a maximal connected subgroup of the proper orthochronous Lorentz group; Whitehead's lemma.
+
+\newpage\banner{F01 / SPACE}
+\titleline{An equidistant point is enough}
+\textbf{Theorem 1.} ISE and CNX imply homogeneity.\\
+\textit{Proof.} $h(z)=d(z,p)-d(z,q)$ is continuous, $h(p)\le0\le h(q)$. On a connected space $h(m)=0$ for some $m$. So $d(m,p)=d(m,q)$, and ISE at $m$ sends $p$ to $q$. $\square$
+
+\textbf{Direction form.} In a convex neighbourhood join $p,q$ by the geodesic $\gamma$ with midpoint $m=\gamma(0)$. ISD gives a symmetry $\varphi$ fixing $m$ with $d\varphi\,\gamma'(0)=-\gamma'(0)$, so $\varphi\gamma(s)=\gamma(-s)$ and $\varphi p=q$. Orbits are therefore open; $M$ is connected; there is one orbit. $\square$
+
+\textbf{Needed premises.} \textit{Every point:} $dr^2+(r+r^3/\ell^2)^2d\Omega^2$ is isotropic about $r=0$ only. \textit{The whole space:} $\R^3$ divided by $(x,y,z)\to(x+1,-y,z)$ and $(x,y,z)\to(x,y+3,z)$ is connected and flat, so each patch is isotropic. The shortest closed loop has length $1$ at $y=0$ and $\sqrt{13}/2$ at $y=3/4$ (metres). \textit{One piece:} two spheres of radii 1 m and 2 m with all mutual distances 10 m satisfy ISE. Dimension, smoothness and completeness are not used.
+
+\textbf{Curvature only.} If the curvature tensor alone has no preferred direction at each point, Schur gives local homogeneity for $D\ge3$. For $D=2$ the condition is empty: an ellipsoid has it.
+
+\heading{Two centres}
+\textbf{Theorem 2.} Let $M$ be a connected Riemannian manifold, $D\ge2$, and let $SO(D)$ about $p\ne q$ be symmetries. Then $M$ is homogeneous, or all rotations about each centre fix the other.\\
+\textit{Proof.} Let $G$ be the closure of the group they generate. Rotations about $p$ preserve the tangent space at $p$ of the orbit $Gp$, which is therefore $0$ or $T_pM$. In the second case $Gp$ is open and closed, so $Gp=M$. In the first $Gp=\{p\}$; then $Gq$ misses $p$, hence is not $M$, hence $Gq=\{q\}$. $\square$
+
+In flat space, with $R_p$ a rotation about $p$,
+\[
+ \boxed{R_pR_q^{-1}x=x+(R-1)(q-p).}
+\]
+The vectors on the right form a sphere through $0$; sums of them fill an open set, so they generate all shifts. \textit{The exception is real:} $dr^2+f(r)^2d\Omega^2$ with $f=\sin r(1+\frac14\sin^2r)$, $0\le r\le\pi$, is smooth, isotropic about both poles and not homogeneous.
+
+\newpage\banner{F02 / TIME AND MOVING FRAMES}
+\titleline{Two observers and two events}
+\textbf{Theorem 3.} FIN, FLS and ISV for two observers $u\ne u'$ at two events $p\ne q$ make the law Poincar\'e invariant.\\
+\textit{Proof.} The rotations keeping $u$ are maximal among the connected subgroups, and $u'$ adds others. So at $p$, and at $q$, all proper orthochronous Lorentz maps are obtained. Then
+\[
+ \boxed{\Lambda_p\,(\Lambda^{-1})_q:\quad x\to x+(\Lambda-1)(q-p).}
+\]
+For $d=q-p\ne0$ the set $\{(\Lambda-1)d\}$ is connected with tangents spanning $\R^4$, so sums of its points fill an open set, and a subgroup of $\R^4$ with an interior point is $\R^4$. $\square$
+
+\textbf{Theorem 4.} The same holds for $u\ne u'$, with $u$ about events on a line $\ell$ along $u$ and $u'$ about events on a line $\ell'$ along $u'$, if the lines never meet. \textit{Proof.} The Lie algebra projects onto $\mathfrak{so}(3,1)$; its pure shifts are $0$ or $\R^4$. If $0$, Whitehead's lemma gives a common fixed point, which lies on both lines. $\square$
+
+\heading{Removing premises}
+\textit{Second observer:} a scalar field with mass term $m_0^2(1+(u\cdot x)^2/\ell^2)$ keeps ISV for $u$ at every event. It has no time shifts and no boosts.\\
+\textit{Second event:} $-\frac14F^2+a\,[(x-p)\cdot(x-p)]^2({\bf E}\cdot{\bf B})^2$ keeps ISV for every observer at $p$ and has no shifts.\\
+\textit{Finite speed, for time:} two particles with $\ddot{\bf x}_1=-k(t)({\bf x}_1-{\bf x}_2)=-\ddot{\bf x}_2$, $k=k_0(1+t^2/\tau^2)$. Galilean rotations of every observer about every event turn ${\bf r}={\bf x}_1-{\bf x}_2$ and keep the law. A shift by $s$ needs $k(t+s)=k(t)$, so $s=0$.\\
+\textit{Finite speed, for equal frames:} redundant for $K\ge0$. At $K=0$ one composition of two observers' rotations is the boost ${\bf x}\to{\bf x}+(1-R){\bf w}t$.\\
+\textit{Flat space-time, for commuting shifts:} de Sitter, $-dt^2+e^{2Ht}d{\bf x}^2$, has $R^a{}_{bcd}=H^2(\delta^a_cg_{bd}-\delta^a_dg_{bc})$. It is isotropic for every observer at every event and homogeneous, but four commuting shifts would make it flat.
+
+\heading{Without assuming flatness}
+Local symmetries turning every observer's rest space at every event force $R_{abcd}=k(g_{ac}g_{bd}-g_{ad}g_{bc})$ with constant $k$: de Sitter, Minkowski or anti-de Sitter, locally. One observer field alone gives an expanding universe with locally homogeneous space and no law in time, as in R245.
+
+\newpage\banner{F03 / LAWS}
+\titleline{Space can be uniform while the law is not}
+Here ISE is asked of a law in a space that itself has these rotations. In flat $\R^D$, $D\ge2$,
+\[
+ \boxed{\text{law isotropic about two points}\iff\text{isotropic about one point and unchanged by shifts.}}
+\]
+\textit{Proof.} Two centres generate all rigid motions (F01). Conversely conjugate a rotation by a shift. $\square$
+
+With ISE at every point: a \textit{scalar coupling} is constant, since theorem 1 moves any point to any other. A \textit{background force} satisfies ${\bf F}(p)=R\,{\bf F}(p)$, so ${\bf F}=0$. A \textit{symmetric coefficient} of rank two is a constant times the metric. A linear second-order wave equation for one field in flat space becomes
+\[
+ \boxed{\partial_t^2u=c(t)^2\nabla^2u-\gamma(t)\,\partial_tu-\mu(t)\,u .}
+\]
+The premise says nothing about $t$.
+
+\heading{Removing premises}
+\textit{Exact invariance.} Ask only that no coefficient show a direction at any point: $\partial_t^2u=c({\bf x})^2\nabla^2u$ with $c^2=c_0^2(1+x^2/\ell^2)$ does so, yet differs from place to place and is invariant under the full rotation group about no point. Needed.\\
+\textit{Second centre.} $g(r)=1+r^2/\ell^2$ is isotropic about the origin. Needed.\\
+\textit{Two dimensions, for two centres.} On a line $\cos(\pi x/d)$ is mirrored into itself about $0$ and $d$. Needed.\\
+\textit{Centres not mutually fixed.} On $S^3$ the coupling $\cos\chi$, $\chi$ the angle from one centre, is isotropic about two antipodal centres. Needed; flat space has this property automatically.\\
+\textit{Flatness and smoothness}, under ISE at every point: redundant for a constant scalar coupling.
+
+\heading{Time from space and boosts}
+With $K>0$, a boost turns a space shift into a shift with a time part, and these span $\R^4$. So a Lorentz invariant law that satisfies ISE in one frame's space is homogeneous in space and time. With $K=0$ this fails, by the pair force of F02.
+
+\newpage\banner{F04 AND F05 / PRICE AND TEST}
+\titleline{No premise list gets shorter}
+The ledger's ISO names no point; the cases use it about one place or one material point. ISE is stronger than ISO used about one place; this is not shown for the ISO of FR02, a reflection property of its frame changes. The cases use HOM as shifts, and shifts need flatness, which they do not list. An entry is a premise a case still uses, with boosts expanded into the premises of their own derivation.
+\begin{center}
+\begin{tabular}{llll}\toprule
+case & HOM replaced by ISE + FLT? & entries & change\\ \midrule
+Lorentz (FR02) & unresolved: HOM is about frame changes & 7 & --\\
+light (FR06) & HOM remains through the boosts & 14 to 16 & $+2$\\
+conservation (FR12) & yes; picks the space kind of shift & 6 to 7 & $+1$\\
+gauge (FR24), as listed & yes & 12 to 13 & $+1$\\
+gauge (FR24), with boosts & HOM returns & 17 to 19 & $+2$\\ \bottomrule
+\end{tabular}
+\end{center}
+FR24's row does not list the boost entry, but its evidence uses boosts; both counts are given. ISO and REL cannot be traded in FR02 without assuming its result. The boost premise stays needed in the cases on mass and energy, moving clocks, wave energy and momentum, light and equal fall. Isotropy of the pull about one body (inverse square, closed orbits) or of a material law at a point is a different premise and is untouched.
+
+\heading{Consistent alternatives}
+Locally isotropic spaces without global homogeneity; spaces isotropic about one point or two poles; $S^3$, $H^3$, de Sitter and anti-de Sitter, homogeneous without commuting shifts; expanding universes; Galilean laws whose strength changes in time; laws with a preferred frame.
+
+\heading{The separating experiment}
+Spatial isotropy does not fix how a law changes in time. Lange et al.\ [1] compare two optical transitions of one ytterbium ion, with caesium clocks, over several years and report
+\[
+ \dot\alpha/\alpha=(1.0\pm1.1)\times10^{-18}\ {\rm yr}^{-1},\qquad (c^2/\alpha)\,d\alpha/d\Phi=(14\pm11)\times10^{-9}
+\]
+for the fine-structure constant and the Sun's potential $\Phi$. This separates a coupling that drifts in the laboratory's time from a constant one, for one constant, now and at one place. It does not test isotropy about other places or flatness, and a null result does not prove homogeneity. No measurement was re-fitted.
+
+\newpage\banner{CHECKS, CORRECTIONS, OPEN QUESTIONS}
+\titleline{Scope of the checks}
+\heading{Verification}
+\texttt{python experiments/R274/check.py} runs exact checks of the Lie closures (parallel worldlines 6, meeting worldlines 6, skew worldlines 10, two observers at two events 10, Galilean case 9 without time shifts), the loop lengths, the pole model, the de Sitter curvature, operator commutators, the pair force and the ledger counts, and the reviewer's independent checks. The topological steps of theorems 1 and 2, Schur's lemma and Whitehead's lemma are not machine checked.
+
+\heading{Internal review}
+A separate worker derived the targets from the frozen plan before reading the notes and confirmed the main theorems. This is not peer review.
+
+\heading{Corrections and failed attempts}
+A first proof of theorem 1 used a geodesic midpoint and completeness; neither is needed. Two centres were first thought to suffice always; the two-pole space shows the exception. Review found that the first graded-medium model, $\nabla\cdot(c^2\nabla u)$, has a vector coefficient; that a first Galilean model with coupling $e^{t/\tau}$ keeps time shifts after rescaling the field; that the direction form lacked a proof without completeness; that rest-frame isotropy was used in three settings under one definition; and that the recount of the light case was wrong, because homogeneity also enters through its boosts. All were corrected.
+
+\heading{Open questions}
+Whether the homogeneity of the frame changes follows from isotropy without assuming the boosts. How to state isotropy for a moving observer before the Lorentz form is known. What gives flatness. What homogeneity follows from isotropy observed from one place. Next decisive step: a derivation of the frame changes from a premise on each observer's laws that contains no transformation between observers.
+
+\heading{References}
+\small
+[1] Lange, Huntemann, Rahm, Sanner, Shao, Lipphardt, Tamm, Weyers, Peik, arXiv:2010.06620 (abstract page, read through a fetch tool).\\
+Also used: R221 (case FR02), R226 (FR06), R232 (FR12), R239 (FR24), R245 (FR27); case page FR51.
+\finalpage
+\end{document}

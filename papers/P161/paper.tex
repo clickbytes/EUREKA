@@ -1,0 +1,174 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P161 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Which premises can hold together, and which are independent?}
+\textit{A count of the premises behind fifty known laws of physics, conditional on its list}
+
+\heading{Abstract}
+Fifty known laws were each taken apart into premises. The shared list has 278 premises that some case needs or leaves unresolved. After the derivations accepted here 240 remain; 103 are classed as laws or symmetries, and the readings examined give 79 to 130. The list has no common model. At least 22 of its 134 used laws and symmetries are shown to hold together for one single system. For one matter and one light, gravity apart, we judge at least about 70. For separate sectors side by side we argue at least 84. These are lower bounds, not maxima. Of the 84, 28 are argued to be independent of the other 83 (26 without two weak claims), 25 follow from others and 31 are undecided. All counts depend on the wording of the premises and on the choice of cases. None is the number of laws of nature. The physics used is known; no novelty is claimed.
+
+\heading{Question}
+The second synthesis [1] counted the premises of 36 cases and left two points open: the entries have no single common model, and they are not shown to be independent. What holds for 50 cases, how large a part of the list holds in one model, and which of its entries are independent there? No new physical law may be added to shorten the list.
+
+\heading{Words used}
+A \textbf{case} is one law taken apart. A \textbf{premise} is an assumption it uses; the \textbf{ledger} lists all of them with a verdict per case: needed, redundant, or unresolved. A premise is \textbf{used} if some case marks it needed or unresolved. Classes: a \textbf{definition} depends on the description alone; a \textbf{domain} clause on the system, state or regime; a \textbf{symmetry} states invariance; a \textbf{law} is the rest. The classes are judgements. Each status below is one of \textbf{shown} (from standard results and exact algebra), \textbf{argued} (by hand, entry by entry) or \textbf{judged} (an estimate about a model not built). Three-letter codes are ledger keys. FR01--FR50 name the cases.
+
+\heading{Inputs}
+The ledger at commit \texttt{1394edc}, copied byte for byte: 292 entries, of which 278 are used (110 laws, 24 symmetries, 120 domain clauses, 24 definitions).
+
+\newpage\banner{SUBSTITUTION AND COUNT}
+\titleline{F01. What remains after derivations}
+An entry is removed only if (i) every replacing premise is in the list, (ii) the derivation covers the case that uses it, and (iii) the derivation graph has no loop. A clause that a derivation needs and the list lacks is added and counted.
+
+Of the 37 derivations of [1], 36 are kept. The route to massless light on the shared cone (LGT) uses the premise VEC, which says that no other field is present. FR50 has a charge coupled to light, so the route does not cover it and LGT stays. Two further entries are removed: OFL (no other field, FR48) is the second clause of VEC, and FSL (light has a finite speed) follows from LGT and a finite invariant speed. Refused: VEF (light is a vector field) from VEC, for the same reason as LGT; FLO (a floor on momentum over wave number) from the step premise QNT, whose words do not say that the step links momentum and wave number.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule class & used & after derivations\\ \midrule
+law & 110 & 87\\ symmetry & 24 & 16\\ domain & 120 & 117\\ definition & 24 & 20\\ \midrule all & 278 & 240\\ \bottomrule
+\end{tabular}
+\end{center}
+\[87+16=103\quad\text{laws and symmetries;\qquad readings examined: }79\text{ to }130.\]
+The low end reads clauses about one material, system or preparation as domain clauses. The high end refuses priced and contested derivations and reads seven entries as laws, or one of them as a property of a group. An end never joins sentences, adds a clause or weakens a case. Readings not taken would give 76 and 133. The range is not a mathematical bound.
+
+\textbf{The 36 earlier cases.} FR10 also uses LGT, next to a Higgs field and gravity. Under the same rule the 36 cases give 183 premises and 82 laws and symmetries, not the 182 and 81 of [1]. The step clause that FLO states is counted here and is a parent of KRE and QKE; in the 36 cases it has no row, and counting it there too would give 184 and 83. If the three refused steps were taken, the 50 cases would give 100.
+
+\newpage\banner{CONFLICTS}
+\titleline{F02. What cannot hold together}
+\textbf{Reading rule.} A sentence with ``all'', ``every'', ``no'' or a bare existence claim binds the whole world. Any other sentence binds the system of its case.
+\begin{center}
+\footnotesize
+\begin{tabular}{l>{\raggedright}p{50mm}>{\raggedright}p{50mm}>{\raggedright\arraybackslash}p{40mm}}
+\toprule & one side & other side & status\\ \midrule
+C1 & FIN, BOO, REL, UNQ: a finite invariant speed, equal inertial frames, one change of frame per velocity & GBO: a free wave is covariant under Galilean boosts & contradiction, given a massive free wave\\
+C2 & OUT, POS, PIN, OIN: one outcome, fixed by local causes with ordinary probabilities & SVO, NOS, CND, CRT: the quantum rules for probabilities & contradiction, with auxiliaries\\
+C3 & INC: the fluid is incompressible & REL, FIN, BOO & needs: in every inertial frame\\
+C4 & NWT, XPO: Newton's law with a pull set by position & REL, FIN, BOO & needs: in every inertial frame\\
+C6 & SRE, ATT: the metric answers to matter; gravity attracts & REL, HOM, ISO: the same everywhere and in every frame & needs: global frames, matter\\
+C7 & VEC: light is one vector field, no other field present & GIT, MCP: a gravity field; charge couples to fields & words contradict\\
+C8 & ONF, NOF: no other long-range field or force acts on matter & LGT, MCP and a charge: light acts on it & words contradict\\
+C9 & SHR: forces are short-ranged & gravity (GIT, ATT) or light (LGT, MCP) & if SHR means every force\\
+C10 & EVF: every starting value is allowed & IDN, GIT: a gauge identity, so a constraint & words contradict\\
+C11 & ALU: every reversible operation is allowed & CON, CHG: energy, momentum and charge are conserved & if operations act on the whole world\\
+C12 & IEO: no comoving observer sees a preferred direction & a fact, not an entry: a body in one place & clash with a fact\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{C1.} A Galilean covariant free wave of mass $m\neq0$ has $\omega=k^2/2m+C$. Lorentz covariance with $K>0$ needs $\omega^2-k^2/K$ constant, but that expression has the term $k^4/4m^2$.
+
+\textbf{C2.} POS, PIN and OIN with single outcomes, independent settings and bounded values give $|S|\le2$. SVO, NOS, CND and CRT with preparable entangled states give the squared-amplitude rule, and then $S=2\sqrt2$ is reachable. Auxiliaries: composites in the tensor product and every local projective test available.
+
+\textbf{C3.} A divergence-free forced flow $u=f(t)\hat y$, seen from a frame moving along $y$, has $\partial_{y'}u'\neq0$ when $K>0$. \textbf{C4.} A boost makes the acceleration of a body depend on its velocity, so a pull cannot depend on position alone in two frames.
+
+\textbf{C10.} With a charge, Gauss's law $\nabla\cdot E=\rho/\epsilon_0$ ties the field to the charge, so not every starting value is allowed, unless only the values left after solving it count.
+
+\textbf{Not contradictions.} Strict entropy growth (SLL) and friction with noise (GEN) speak of other systems than reversible motion (MES, REV). Only on one finite system would each pair contradict.
+
+The search was by hand and is not exhaustive.
+
+\newpage\banner{COMMON MODELS}
+\titleline{F03. How much holds together}
+\begin{center}
+\small
+\begin{tabular}{>{\raggedright}p{95mm}rl}
+\toprule world & of 134 & status\\ \midrule
+one finite quantum system in a thermal state, no space or light & at least 22 & shown\\
+flat space-time, one matter and one light & at least about 70 & judged\\
+flat space-time, separate sectors (M1) & at least 84 & argued\\
+Galilean sectors with Newtonian gravity (M4) & at least 73 & argued\\
+Einstein--Maxwell equations with a perfect fluid (M2) & at least 35 & argued\\
+\bottomrule
+\end{tabular}
+\end{center}
+M1 holds separate sectors that do not interact: free particles; free Maxwell light; free Dirac and charged scalar fields and a positive-energy massive wave; an abelian Higgs field; an elastic solid and a perfect fluid; a complex field with a Mexican-hat potential; finite quantum systems. It holds 67 of the 103 entries of F01. All rows are lower bounds, not maxima; those for separate sectors are argued, not checked by machine.
+
+Its size depends on choices. Light acts on no charge, so there is no electricity and no radiating charge; only for that reason does ``no other long-range field acts on matter'' hold. Every particle is read as a quantum of a free field. Every starting value is allowed for Maxwell only in transverse variables. Operations come from outside. Five sentences do not count because they would speak of nothing: four about gradient fluxes in a perfect fluid, and one about the excitations of a body that touches nothing.
+
+\textbf{Same matter and light.} Twelve of the 84 are held only by separate medium sectors: stress laws of a solid (DFS, FGR), its causal response (CAU), energy balance in moving fluids and an expanding volume (EAF, EBL), and the sentences on a broken symmetry and a single-valued phase field (CSY, SYM, SHR, INR, SGV, ONZ, NBO). Two more, ``no other long-range field'' (ONF) and no fixed scale in light's theory (SCL), would be lost if light acted on that matter. This leaves $84-12-2=70$: a list of what is left, not an argument that it holds together.
+
+M1 fails: Galilean covariance, Newton's law and the transport rule for $|\psi|^2$ (the particle is Lorentzian); incompressibility and the advective coefficient; ``no other field'' and ``no other force''; ``every free wave is relativistic'' (sound is not); ``no fixed background''; outcome independence. Gravity, horizons, transfer events and bound Coulomb systems cannot be expressed in it.
+
+\newpage\banner{INDEPENDENCE}
+\titleline{F04. Inside the 84}
+An entry is \textbf{independent} here if a variant of M1 breaks it and keeps the other 83. This is relative to that set and the reading rule, not to physics. All 28 claims were gone through entry by entry; the reasons are in [2]. This is an argument, not a machine check. PIN and POS are weak: they change no observation and count only if hidden causes are part of a model. Without them there are 26.
+\begin{center}
+\footnotesize\renewcommand{\arraystretch}{0.9}
+\begin{tabular}{lll}
+\toprule entry & what it says (short) & variant that breaks it\\ \midrule
+DIM & three space dimensions & world in $4+1$ dimensions\\
+ACT & laws follow from an action & fluid label, $u\cdot\partial\chi=-\chi/\tau$, no further variable\\
+BND & energy bounded below & added free field of negative energy\\
+PSN & positive norm & added free field of negative norm\\
+ALP & couplings do not vary & two fields with $V=(1+\sigma^2)\chi^4$\\
+VEF & light is a vector field & light is a free massless scalar\\
+ALU & all reversible operations allowed & only unitaries that keep one observable\\
+CPS & no work from copies of the state & inverted Gibbs state\\
+EQW & equal energy, equal weight & unequal weights on a degenerate ground space\\
+LFC & charged fields (anti)commute at distance & two unequal masses in one charged field\\
+CRE & each particle has a field & a free species with no field\\
+IDN & vector fields keep a gauge identity & massive vector with $g\phi^2A^2$, $\phi$ neutral\\
+MCP & minimal coupling of charge & $-\frac g4|\phi|^2F^2$, $F$ the massive Higgs vector\\
+ONF & no other long-range field & second massless vector on a new charge\\
+CHS & charges in equal steps & a field of charge $\sqrt2\,q$\\
+GDC & fixed number of ground states & $H(s)=s\sigma_z$\\
+CSY & the broken symmetry is continuous & real double-well field\\
+SYM & that symmetry is exact & small breaking term (``broken'' read loosely)\\
+SGV & the field is single-valued & field identified with its negative\\
+DFS & stress is differentiable & unequal stiffness in tension, compression\\
+CAU & response only after the cause & the advanced response\\
+NOO & a mode's lowest action is zero & zero-point term kept\\
+BOR & outcomes follow squared waves & smeared position statistics\\
+CND & rule for joint probabilities & transfer model, at most two measured parts\\
+CRT & prepared state gives certainty & all outcomes equally likely\\
+PIN & no dependence on distant setting & hidden cause $b=\lambda+x$ (weak)\\
+POS & causes have nonnegative probabilities & signed hidden weights (weak)\\
+RVS & a reversal keeps chosen variables & three levels, complex cycle $A_{12}A_{23}A_{31}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Dependent, 25:} the two boost and shared-speed entries (BOO, ONE), wave momentum (WAV), relativistic energy, confinement cost and mode energy (KRE, QKE, EJO), two electrons per state (XCL), no signalling (NOS), conservation laws (CON, EAF), date, shift and turn invariance (GRP, TRA, ROT), finite light speed (FSL), the frame symmetries (REL, ISO, HOM, CTX, CTV, FIN), one shared metric (MET, BLK), count preservation and reversal (MES, REV), backward evolution (TRV). Twelve lie on a loop of the parent table, so at most 20 can be removed together. \textbf{Unresolved, 31}, among them fixed action steps (QNT), massless light (LGT) and locality (LOC).
+
+\newpage\banner{ANSWER AND NEXT}
+\titleline{F05. What is known about the smallest number}
+The smallest number of independent laws that reproduces known physics is not known here. 103 is a count under one listed reading on 50 chosen laws; a different wording, choice of cases or derivation could move it either way. 28 is not a lower bound: joining sentences changes any such number. Fifty cases do not cover physics, and the case pages use conditions that have no row.
+
+\heading{Candidates, by judgement}
+\begin{center}
+\small
+\begin{tabular}{r>{\raggedright}p{70mm}>{\raggedright\arraybackslash}p{62mm}}
+\toprule rank & candidate & could touch\\ \midrule
+1 & heaviest cold stars with the gravity equation or weak fields & FLX, the conserved gravitational flux\\
+2 & recoil of light: momentum of a mode step & SPC; one of QNT and FLO\\
+3 & soft emission of a massless quantum & CHG, IDN, BLK, part of GIT\\
+4 & why closed systems reach states that give no work & CSB, CPS, CWT, CAN, EQW\\
+5 & hydrodynamics from kinetic theory & INS, AGR, TRN, FLD, EAF\\
+6 & second sound & INS\\
+7 & junction frequency $2eV=hf$ & SPC, PRS, SGV\\
+8 & absorption and emission of an atom in a bath & OSP, CWT, CSB\\
+\bottomrule
+\end{tabular}
+\end{center}
+Six further candidates test whether rows cohere: work fluctuation relations, the circulation theorem, distance duality, total cross sections, running couplings and the first light elements. A law of one material or device would mostly lengthen the list.
+
+\heading{Overlap with frozen plans}
+Four cases on HOM, ACT, CON and BND (FR51--FR54) and a run on open verdicts were frozen before this run [3]. Those four entries are among the most used and are left out of the ranking for that reason. Neighbours of ranked candidates: rank 1 and the open verdicts (rotation in FR34), rank 2 and momentum conservation, rank 4 and thermal states with a lowest energy. No result of those runs is used here, and their corrections are not included.
+
+\newpage\banner{REVIEW, CHECKS, REFERENCES}
+\titleline{Corrections and verification}
+\heading{Corrections after review}
+The first version gave 237 premises and 100 laws and symmetries (range 76 to 128), 88 for the separate sectors, and 28 dependent, 34 independent and 26 undecided. A separate worker reviewed it in two rounds (not peer review). All findings were checked and accepted. In the first round three derivations, one conflict, the claims for SHW, CHG, RAT and OSP and the derivation of QNT were withdrawn; the author also withdrew CLN. The second round corrected the figures for the 36 earlier cases, removed SPE from the group (85 to 84, 29 independent to 28), listed FLO as a parent of KRE and QKE and narrowed two conflicts.
+
+\heading{Verification}
+\texttt{python experiments/R272/check.py} checks the copy of the ledger, evidence paths, that the graph has no loop, the counts, exact algebra for some conflicts and variants with negative controls, the completeness of the model table and the loops among dependent entries. It also runs the reviewer's script, which tests the witnesses and the counts after the first round. The checks cannot show that a model keeps each entry, that a parent list matches its proof, or that a class is right. No simulation and no new measurement was made.
+
+\heading{Weakest step}
+The claims that a variant keeps the other 83 entries. The reading rule, which lets separate systems sit side by side, carries both the size 84 and the number 28.
+
+\heading{References}
+\small
+{\sloppy [1] P146 and experiments/R257; reconstruction/SYNTHESIS-2.md. [2] experiments/R272: F01--F05, subs.py, models.py, review.md and the ledger snapshot (commit \texttt{1394edc}). [3] experiments/R273--R277, plans only; reconstruction/CANDIDATES.md. No external source was opened. The Bell--CHSH bound and the inverse Noether theorem are used as standard results from memory.\par}
+\finalpage
+\end{document}

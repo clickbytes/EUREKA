@@ -1,0 +1,57 @@
+{
+  "paper": "P163",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Space is a connected metric space in which, for every point, the symmetries of the whole space fixing it act transitively on every sphere about it.",
+    "A02": "Flat space-time, a finite invariant speed where stated, and invariance of the law under the rest-frame rotations of stated observers about stated events.",
+    "A03": "A law in flat space of two or more dimensions is unchanged by the rotations about the stated points."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Space",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "d(m,p)=d(m,q) for some m, so a symmetry about m takes p to q",
+      "domain": "connected space; symmetries of the whole space; two centres need D>=2 and not mutually fixed",
+      "check": "R274"
+    },
+    {
+      "id": "F02",
+      "model": "Time and moving frames",
+      "status": "CONDITIONAL",
+      "parents": ["A02"],
+      "expression": "rest-frame rotations of two observers at two events generate the Poincare group",
+      "domain": "flat space-time, K>0; for K=0 boosts follow and time shifts do not",
+      "check": "R274"
+    },
+    {
+      "id": "F03",
+      "model": "Laws",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01"],
+      "expression": "isotropy about two points = isotropy about one point and shift invariance",
+      "domain": "flat R^D, D>=2; time dependence is not fixed",
+      "check": "R274"
+    },
+    {
+      "id": "F04",
+      "model": "Premise recount",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03"],
+      "expression": "adding isotropy everywhere and flatness for the direct use of HOM: entries 14 to 16 (HOM stays), 6 to 7, 12 to 13",
+      "domain": "ledger rows of FR06, FR12, FR24 as listed; FR24 with the boost entry used by its evidence 17 to 19",
+      "check": "R274"
+    },
+    {
+      "id": "F05",
+      "model": "Test of time independence",
+      "status": "CONDITIONAL",
+      "parents": ["F02"],
+      "expression": "dot(alpha)/alpha=(1.0+-1.1)e-18 per year (quoted)",
+      "domain": "one constant, present epoch, one place; no test of isotropy elsewhere",
+      "check": "R274"
+    }
+  ]
+}

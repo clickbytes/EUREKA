@@ -1463,6 +1463,106 @@
    "text": "Light has a finite speed",
    "origin": "new",
    "class": "law"
+  },
+  "ISE": {
+   "text": "Space is isotropic about every point, by symmetries of the whole space",
+   "origin": "new",
+   "class": "symmetry"
+  },
+  "CNX": {
+   "text": "Space is connected",
+   "origin": "new",
+   "class": "domain"
+  },
+  "ISV": {
+   "text": "The law is unchanged by rotations in the rest frame of two observers in relative motion, about two separate events",
+   "origin": "new",
+   "class": "symmetry"
+  },
+  "FLS": {
+   "text": "Space-time is flat",
+   "origin": "new",
+   "class": "law"
+  },
+  "SLS": {
+   "text": "The generator has a smooth slow limit with controlled derivatives",
+   "origin": "new",
+   "class": "law"
+  },
+  "HSR": {
+   "text": "The velocity determines the momentum",
+   "origin": "new",
+   "class": "domain"
+  },
+  "PKT": {
+   "text": "The wave packet is narrow at the start",
+   "origin": "new",
+   "class": "domain"
+  },
+  "ONL": {
+   "text": "One constant λ serves all species",
+   "origin": "new",
+   "class": "law"
+  },
+  "SFM": {
+   "text": "Every uniformly moving observer uses the same energy formula",
+   "origin": "new",
+   "class": "symmetry"
+  },
+  "EFB": {
+   "text": "The energy of a free body is the known function of its speed, up to a constant",
+   "origin": "new",
+   "class": "law"
+  },
+  "SFV": {
+   "text": "Stored energy has the same value for all observers",
+   "origin": "new",
+   "class": "domain"
+  },
+  "LTN": {
+   "text": "Energy density and energy flow belong to one local tensor",
+   "origin": "new",
+   "class": "law"
+  },
+  "NFI": {
+   "text": "Nothing flows out at infinity",
+   "origin": "new",
+   "class": "domain"
+  },
+  "QM": {
+   "text": "States and measured quantities follow quantum theory",
+   "origin": "imported",
+   "class": "law"
+  },
+  "BWT": {
+   "text": "The whole system has one normalised thermal weight",
+   "origin": "new",
+   "class": "domain"
+  },
+  "TPO": {
+   "text": "The temperature in that weight is positive",
+   "origin": "new",
+   "class": "domain"
+  },
+  "WGM": {
+   "text": "The weight is built from the energy that moves the system",
+   "origin": "new",
+   "class": "law"
+  },
+  "FWK": {
+   "text": "One state gives only a limited amount of work",
+   "origin": "new",
+   "class": "law"
+  },
+  "CPM": {
+   "text": "The energy–momentum of each part is not spacelike",
+   "origin": "new",
+   "class": "law"
+  },
+  "FUT": {
+   "text": "All parts share one direction of time",
+   "origin": "new",
+   "class": "law"
   }
  },
  "laws": {
@@ -3719,6 +3819,182 @@
     "ACT": [
      "UNRESOLVED",
      "experiments/R271/F01.md"
+    ]
+   }
+  },
+  "FR51": {
+   "title": "Homogeneity from isotropy about every point",
+   "answer": "If a symmetry of the whole space turns any direction into any other at every point, and space is connected, all points are alike. For time and moving frames this needs two observers, two events and a finite speed limit. No case gets a shorter list.",
+   "status": "reviewed",
+   "page": "reconstruction/FR51.md",
+   "run": "experiments/R274/RUN-001.md",
+   "review": "experiments/R274/review.md",
+   "verdicts": {
+    "ISE": [
+     "NEEDED",
+     "experiments/R274/F01.md"
+    ],
+    "CNX": [
+     "NEEDED",
+     "experiments/R274/F01.md"
+    ],
+    "ISV": [
+     "NEEDED",
+     "experiments/R274/F02.md"
+    ],
+    "FIN": [
+     "NEEDED",
+     "experiments/R274/F02.md"
+    ],
+    "FLS": [
+     "NEEDED",
+     "experiments/R274/F02.md"
+    ],
+    "HOM": [
+     "REDUNDANT",
+     "experiments/R274/F01.md"
+    ]
+   }
+  },
+  "FR52": {
+   "title": "Stationary action from quantum evolution",
+   "answer": "Linear evolution that keeps the norm, with one component and a smooth slow limit, gives an action for paths. The usual action in positions and velocities needs more. For interacting fields this is open, and no case can drop its action premise because of it.",
+   "status": "reviewed",
+   "page": "reconstruction/FR52.md",
+   "run": "experiments/R275/RUN-001.md",
+   "review": "experiments/R275/review.md",
+   "verdicts": {
+    "LIN": [
+     "NEEDED",
+     "experiments/R275/F02.md"
+    ],
+    "NRM": [
+     "NEEDED",
+     "experiments/R275/F02.md"
+    ],
+    "SLS": [
+     "NEEDED",
+     "experiments/R275/F02.md"
+    ],
+    "ONC": [
+     "NEEDED",
+     "experiments/R275/F02.md"
+    ],
+    "GIV": [
+     "NEEDED",
+     "experiments/R275/F02.md"
+    ],
+    "HSR": [
+     "NEEDED",
+     "experiments/R275/F02.md"
+    ],
+    "PKT": [
+     "NEEDED",
+     "experiments/R275/F02.md"
+    ],
+    "GRP": [
+     "NEEDED",
+     "experiments/R275/F02.md"
+    ],
+    "TRA": [
+     "NEEDED",
+     "experiments/R275/F02.md"
+    ],
+    "ONL": [
+     "UNRESOLVED",
+     "experiments/R275/F02.md"
+    ]
+   }
+  },
+  "FR53": {
+   "title": "Momentum conservation from energy conservation",
+   "answer": "Energy conservation for every uniformly moving observer gives momentum conservation if all use the same energy formula, the list of free bodies is complete and the energy of a body is known. No case gets a shorter list.",
+   "status": "reviewed",
+   "page": "reconstruction/FR53.md",
+   "run": "experiments/R276/RUN-001.md",
+   "review": "experiments/R276/review.md",
+   "verdicts": {
+    "EAF": [
+     "NEEDED",
+     "experiments/R276/F01.md"
+    ],
+    "SFM": [
+     "NEEDED",
+     "experiments/R276/F01.md"
+    ],
+    "SEP": [
+     "NEEDED",
+     "experiments/R276/F01.md"
+    ],
+    "CLS": [
+     "NEEDED",
+     "experiments/R276/F01.md"
+    ],
+    "EFB": [
+     "NEEDED",
+     "experiments/R276/F02.md"
+    ],
+    "SFV": [
+     "NEEDED",
+     "experiments/R276/F03.md"
+    ],
+    "LTN": [
+     "NEEDED",
+     "experiments/R276/F03.md"
+    ],
+    "NFI": [
+     "NEEDED",
+     "experiments/R276/F03.md"
+    ],
+    "GAL": [
+     "UNRESOLVED",
+     "experiments/R276/F01.md"
+    ]
+   }
+  },
+  "FR54": {
+   "title": "Lowest energy from a thermal state or a work limit",
+   "answer": "For a quantum system a normalised thermal weight at positive temperature, or a limit on the work from one state, forces a lowest energy. Both contain the statement almost by definition. Relativity alone does not force it. No case gets a shorter list.",
+   "status": "reviewed",
+   "page": "reconstruction/FR54.md",
+   "run": "experiments/R277/RUN-001.md",
+   "review": "experiments/R277/review.md",
+   "verdicts": {
+    "QM": [
+     "NEEDED",
+     "experiments/R277/F01.md"
+    ],
+    "BWT": [
+     "NEEDED",
+     "experiments/R277/F01.md"
+    ],
+    "TPO": [
+     "NEEDED",
+     "experiments/R277/F01.md"
+    ],
+    "WGM": [
+     "NEEDED",
+     "experiments/R277/F01.md"
+    ],
+    "ALU": [
+     "NEEDED",
+     "experiments/R277/F02.md"
+    ],
+    "FWK": [
+     "NEEDED",
+     "experiments/R277/F02.md"
+    ],
+    "CPM": [
+     "NEEDED",
+     "experiments/R277/F03.md"
+    ],
+    "FUT": [
+     "NEEDED",
+     "experiments/R277/F03.md"
+    ],
+    "BND": [
+     "REDUNDANT",
+     "experiments/R277/F01.md"
     ]
    }
   }

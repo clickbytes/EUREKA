@@ -81,6 +81,28 @@ Added on 2026-12-24 after the [second synthesis](SYNTHESIS-2.md). It found that 
 | FR49 | Thermodynamics | Thermal states | CSB, CAN, CWT | Extra conserved quantities, steady states |
 | FR50 | Electrodynamics | Radiation of an accelerated charge | none expected | Bound charges that do not radiate |
 
+## Fourth wave · Premises with the most users
+
+Added on 2026-12-24 after the third wave. Each candidate asks for one of the entries that most cases use.
+
+| ID | Field | Question | Premises it could replace | Alternative to test |
+|---|---|---|---|---|
+| FR51 | Space and time | Does isotropy about every place force homogeneity? | HOM, part of REL and BOO | Isotropy about one centre |
+| FR52 | Mechanics | Does quantum evolution force an action? | ACT in the slow limit | Friction, open systems |
+| FR53 | Mechanics | Does energy conservation in every frame force momentum conservation? | CON, EAF | One preferred frame, stored field energy |
+| FR54 | Stability | Do thermal states force a lowest energy? | BND | Unbounded but stable motion |
+
+## Fifth wave · Entries that few cases hold in place
+
+Added on 2026-12-24. The third and fourth waves exchanged premises without a gain. These four candidates aim at entries that one or two cases keep in the list.
+
+| ID | Field | Question | Premises it could replace | Alternative to test |
+|---|---|---|---|---|
+| FR55 | Optics | Why does a light step carry momentum ħk? | SPC | Light in a medium, standing waves |
+| FR56 | Particle physics | What do low-energy massless quanta demand? | CHG, BLK, part of IDN and GIT | Small mass, no asymptotic states |
+| FR57 | Optics | Why are emission and absorption linked? | OSP | Classical light |
+| FR58 | Astrophysics | Can the heaviest cold star do without the flux law? | FLX | Strong gravity |
+
 ## Constants that a reconstruction cannot fix
 
 A premise set can explain why c, ħ, k_B or G appears and why it is universal. Its number in SI units is a convention or a measurement. Dimensionless numbers such as the fine-structure constant, mass ratios and v/M_Pl are different. A theory could predict them, and none of the present cases does.

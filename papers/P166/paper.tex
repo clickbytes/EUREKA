@@ -1,0 +1,177 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P166 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\tr}{\operatorname{tr}}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces energy to have a lowest value?}
+\textit{Thermal weights, limits on work and relativity: a conditional reconstruction}
+
+\heading{Abstract}
+Six earlier reconstructions assume that the energy is bounded below. We ask whether thermal equilibrium, a limit on work or relativity can supply this premise. For a finite quantum system, a normalised thermal weight at positive temperature, built from the energy that moves the system, gives $E\ge-kT\ln Z$; this is close to the premise itself. With all unitaries allowed, bounded work from a single state is equivalent to a floor. Neither statement holds for classical systems, and the second needs all operations on one state space. Relativity turns a floor in one frame into $E\ge c|{\bf p}|$ in all, but gives neither the floor nor its sign. No earlier case gets shorter, and two would get longer. The results are conditional, the ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+A lowest energy is usually postulated: the filled sea of Dirac, the spectrum condition of field theory, the rejection of actions with negative kinetic terms. Passive states are due to Pusz and Woronowicz and to Lenard. These statements are recalled from memory; no historical source was opened. The forbidden inputs are a lowest energy, positive energy of free particles and the thermal weight as unexamined premises. Domain: quantum systems with a self-adjoint energy, classical phase spaces, and special-relativistic kinematics. STO was not used.
+
+\heading{Notation and units}
+$H$ is the energy (J), $\rho$ a state, $\beta=1/kT$ (1/J), $Z=\tr e^{-\beta H}$, $\varepsilon$ a mode energy. Momentum ${\bf p}$, speed of light $c$, $\gamma=(1-v^2/c^2)^{-1/2}$, $P=(E/c,{\bf p})$, signature $(+,-,-,-)$. Work is a mean, positive when given out. BND means: the energy is bounded below (the floor).
+
+\heading{Premises}
+\textbf{QM} states are density operators, $H$ is self-adjoint. \textbf{BWT} the whole system has one normalised thermal weight $e^{-\beta K}/Z$ for one $\beta\ne0$ and a self-adjoint $K$ (classically a normalisable density). \textbf{TPO} $\beta>0$. \textbf{WGM} $K$ is the energy that moves the system. \textbf{ALU} every reversible operation on the whole state space, on which $H$ acts, is allowed. \textbf{FWK} the work from one state of finite mean energy is bounded. \textbf{REL} with each state its boosted states exist. \textbf{FIN} $c$ is finite. \textbf{FVL} energy and momentum have the standard transformation law, with no constant offset. \textbf{CPM} $E^2\ge c^2|{\bf p}|^2$ for each part. \textbf{FUT} all parts with causal $P$ have one time direction, called the future. \textbf{TMW} each mode of the free field, or of the field linearised about the empty field, on the physical states, zero-frequency modes excluded, has a normalised state obeying the KMS condition for its own motion at one $\beta>0$.
+
+Here a finite system means only that the weight is trace class, or that all unitaries act on one state space; it is not a further premise.
+
+A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Verdicts hold within the listed set.
+
+Registry models: A01 thermal weight (F01); A02 work (F02); A03 relativity (F03); A04 mode weights in the earlier cases (F04); A05 stable motion without a floor (F05).
+
+\newpage\banner{F01 / THERMAL WEIGHT}
+\titleline{A finite quantum system}
+\textbf{Proposition 1.} QM, BWT, TPO and WGM give a ground state and
+\[
+ \boxed{E_n\ge-kT\ln Z .}
+\]
+\textit{Proof.} $e^{-\beta H}$ is positive with finite trace, hence compact with norm at most $Z$. Its eigenvectors are complete and its eigenvalues $\mu_n\le Z$ tend to zero. So $H$ has eigenvalues $E_n=-\ln\mu_n/\beta\ge-\ln Z/\beta$, and in infinite dimension $E_n\to+\infty$. $\square$
+
+The premise is strong. It contains the floor in one line and asks for more: levels that thin out fast enough. A free particle on an infinite line has a floor and no weight. Hydrogen has a ground state and $Z=\infty$, since each shell contributes at least $n^2$. Levels $\varepsilon\ln n$ give $Z=\zeta(\beta\varepsilon)$. So the result is not an explanation of the floor. For a quantum system a weight at one temperature gives one at every lower temperature.
+
+\heading{Each premise is needed}
+\textit{TPO.} $H=-\omega N$, $\beta<0$: $Z=(1-e^{-|\beta|\omega})^{-1}$, and there is no floor.\\
+\textit{WGM.} $H=\omega(n_1-n_2)$, $K=\omega(n_1+n_2)$. The weight of $K$ is normalisable and stationary, since $[H,K]=0$. There is no weight of $H$ and no floor.\\
+\textit{BWT.} The same $H$ with no thermal weight; there is no $\beta$ or $K$, so TPO and WGM ask nothing.\\
+\textit{QM.} A classical particle with a smooth bump $b$ ($0\le b\le1$, $b(0)=1$, $b=0$ for $|x|\ge1/2$) and
+\[
+ \boxed{H=\frac{p^2}2+\frac{q^2}2-\sum_{n\ge1}n^3\,b\big(e^{n^4}(q-n)\big),\quad
+ Z\le\frac{2\pi}\beta+\sqrt{\frac{2\pi}\beta}\sum_{n\ge1}e^{-n^4+\beta n^3}<\infty .}
+\]
+The dips are disjoint, the $n$-th has width at most $e^{-n^4}$, and $H(n,0)=n^2/2-n^3\to-\infty$. The weight is normalisable for every $\beta>0$, the mean energy is finite and each motion stays in a bounded region. Phase-space volume can be arbitrarily small; a quantum level cannot. A singular example is $H=p^2/2+q^2/2+a\ln|q|$, $a>0$, with finite $Z$ only for $\beta a<1$.
+
+\heading{An infinite lattice: the zero of energy matters}
+Take sites $n\in\mathbb Z$ with energies $0$ and $n\varepsilon$ and the product of the site states; it obeys the KMS condition at every $\beta>0$. Box energies counted from the empty configuration reach $-\varepsilon L(L+1)/2$ for $|n|\le L$, without a floor per volume. Counted from the filled sea, $H'=\sum_{n>0}n\varepsilon x_n+\sum_{n<0}|n|\varepsilon(1-x_n)\ge0$ differs from each box energy by a constant, and on finite changes of the sea the same state is $e^{-\beta H'}/Z'$ with $Z'<\infty$. So the lattice does not escape Proposition 1. A claim that it did is withdrawn. The model is not translation invariant.
+
+\heading{What infinite systems do give}
+If boxes $\Lambda$ have $Z_\Lambda$ with $-kT\ln Z_\Lambda\ge-C|\Lambda|$, Proposition 1 gives $E_{\min}(\Lambda)\ge-C|\Lambda|$: a floor per volume. The premise is now the free-energy bound. Whether a KMS state of a translation-invariant interacting system forces such a floor is unresolved.
+
+\newpage\banner{F02 / LIMITS ON WORK}
+\titleline{One state is enough}
+\textbf{Proposition 2.} With QM and ALU, for a state $\rho$ of finite mean energy (its eigenvectors in the domain of $H$),
+\[
+ \boxed{\sup_U\big(\tr H\rho-\tr HU\rho U^\dagger\big)<\infty\iff\inf{\rm spec}\,H>-\infty .}
+\]
+\textit{Proof.} If $H\ge E_0$ the work is at most $\langle H\rangle-E_0$. Otherwise take $\rho\psi=p\psi$, $p>0$. For infinitely many $k$ the spectral subspace of $[-k-1,-k]$ holds a unit vector $\varphi_k$; these tend weakly to zero. Let $\varphi$ be the normalised part of $\varphi_k$ orthogonal to $\psi$, so $\langle H\rangle_\varphi\le-k+o(1)$ and $\|H\varphi\|\le k+1+o(1)$. Let $U$ swap $\psi$ and $\varphi$, and put $q=\langle\varphi|\rho\varphi\rangle$, $Q=1-|\psi\rangle\langle\psi|-|\varphi\rangle\langle\varphi|$. Expansion gives
+\[
+ \tr H(U\rho U^\dagger-\rho)=(p-q)\big(\langle H\rangle_\varphi-\langle H\rangle_\psi\big)+2\,{\rm Re}\big[\langle H\psi|Q\rho\varphi\rangle-\langle H\varphi|Q\rho\varphi\rangle\big].
+\]
+$\rho$ is compact, so $\rho\varphi\to0$ and $q\to0$. The cross terms are $o(k)$ and the change is at most $-pk+o(k)$. $\square$
+
+No discrete spectrum, copies or thermal form of $\rho$ is used. A floor obtained this way need not be attained.
+
+\heading{No work at all}
+For a discrete spectrum a state that gives no work has populations that do not increase with energy (passive states, R270). If $p_b>0$, at most $1/p_b$ levels lie below level $b$. So a passive density operator exists only if $H$ has a lowest eigenvalue. The demand of P159 (no work from any number of copies) therefore already contains a floor in its quantum, discrete domain. Its proof does not assume one, so this is not circular.
+
+\heading{Each premise is needed}
+\textit{ALU.} $H=\omega(n_1-n_2)$ with only the unitaries that keep $N=n_1+n_2$: the work is at most $\langle H\rangle+\omega\langle N\rangle$. An earlier second model, the lattice with local operations, is withdrawn: counted from the sea it has a floor.\\
+\textit{FWK.} $H=\omega(n_1-n_2)$ with all unitaries. Given QM and ALU, FWK is the floor in other words.\\
+\textit{QM.} In the classical model of F01 allow every measure-preserving map, and let $\sigma$ be the moved density of $\rho=e^{-\beta H}/Z$. Both have the same entropy, so
+\[
+ \beta\big(\langle H\rangle_\sigma-\langle H\rangle_\rho\big)=\int\sigma\ln\frac\sigma\rho\ge0 .
+\]
+No work comes out, from this state or from any number of copies of it, and $H$ has no floor. So a classical demand of no work does not force a lowest energy. Whether every classical state gives bounded work in this model is not claimed.
+
+\heading{Stable motion is a different property}
+Two oscillators with energies of opposite sign have bounded orbits and no floor. The pendulum $p^2/2+\cos q$ has a floor and exponentially separating motion near $q=0$. A free particle has a floor and no normalisable ground state. A floor protects against every coupling; it is neither needed for stable motion nor enough for it.
+
+\newpage\banner{F03 / RELATIVITY}
+\titleline{A floor becomes positivity}
+\textbf{Proposition 3.} With REL, FIN and FVL,
+\[
+ \boxed{E\ge-C\ \text{on all states}\iff E\ge c|{\bf p}|\ \text{on all states}.}
+\]
+\textit{Proof.} A boost gives $E'=\gamma(E-{\bf v}\cdot{\bf p})$. If $E<c|{\bf p}|$, boosting along ${\bf p}$ gives $E'\to-\infty$ as $v\to c$. If $E\ge c|{\bf p}|$ then $E'\ge0$. $\square$
+
+The same argument applied to the joint spectrum of $(H,c{\bf P})$ gives the spectrum condition. It is an equivalence given a floor, not a derivation of the floor. Each premise is needed for ``floor implies $E\ge0$'':\\
+\textit{REL.} Particles at rest with $E=-\epsilon$ in one preferred frame only.\\
+\textit{FIN.} A Galilean particle with internal energy, $E=mv^2/2-\epsilon$.\\
+\textit{FVL.} $E=\gamma mc^2-C_0$, ${\bf p}=\gamma m{\bf v}$, $C_0>mc^2$.
+
+\heading{The direction of the energy--momentum vector}
+$E^2-c^2|{\bf p}|^2$ is invariant. Under CPM, on a connected mass shell that avoids $P=0$, the sign of $E$ is the same for all states and all proper orthochronous frames. CPM is needed: a tachyon, $E^2-c^2|{\bf p}|^2=-\mu^2c^4$, has both signs.
+
+Relativity does not choose the sign. The Lagrangian $L=+mc^2\sqrt{1-v^2/c^2}$ has the same equations and symmetries as the usual one, gives $E=-\gamma mc^2$ and ${\bf p}=-\gamma m{\bf v}$, and keeps REL, FIN, FVL and CPM. For an isolated system this is a convention. What matters is the relative sign between parts that can exchange energy.
+
+\heading{What would have to be assumed}
+Say CPM and FUT of each part. Together they give $E\ge c|{\bf p}|$ for every part and, if energies and momenta of parts add without an interaction term, for the total. That is the floor, at zero, in other words. A future and a past particle are each causal although their total can be spacelike. Each premise is needed, keeping the other and REL, FIN, FVL:\\
+\textit{FUT.} Two particles with $L=-m_1c^2/\gamma_1+m_2c^2/\gamma_2$. Every vector is causal; the total energy is unbounded on both sides although each motion is stable.\\
+\textit{CPM.} A tachyon beside a future-pointing particle. FUT speaks of causal vectors only and holds; the tachyon has boosts with $E\to-\infty$.
+
+A thermal weight also ties the signs together: at one $\beta>0$ the integral of $e^{-\beta E}$ over boost states converges for a future-pointing massive particle and diverges for a past-pointing one. With F01 this restates the floor; it does not derive it from relativity.
+
+\heading{Limits}
+Interacting quantum fields are treated only through the spectrum statement. A constant offset is excluded by FVL, not derived. In curved space the total energy is in general not a four-vector, and nothing is claimed there.
+
+\newpage\banner{F04 / THE PRICE}
+\titleline{Two facts about modes}
+A classical quadratic mode $H=z^TMz/2$ has $\int e^{-\beta H}d^{2n}z<\infty$ only if $M$ is positive definite. So TMW gives positive energy of every physical mode. A quantum mode with $a(t)=e^{-i\varepsilon t}a$ obeys $\langle a^\dagger a\rangle=e^{-\beta\varepsilon}\langle aa^\dagger\rangle$ in a KMS state, so
+\[
+ \boxed{\text{boson: }n=\frac1{e^{\beta\varepsilon}-1}\ge0\iff\varepsilon>0;\qquad
+ \text{fermion: }n=\frac1{e^{\beta\varepsilon}+1}\in(0,1)\ \text{for every }\varepsilon .}
+\]
+Thermal weights force positive energy for boson modes and say nothing about fermion modes.
+
+\heading{Spin and statistics (P130)}
+The one use of the floor there is to reject, at spin $\tfrac12$, commutators with negative-energy quanta $c$. TMW rejects bosonic $c$. Fermionic $c$ leaves one new case: particle $a$ a boson. Write $\rho=\psi^\dagger\psi$ and $X_x=\sum M^x_{ij}a_i^\dagger c_j$, $M^x_{ij}=u_i^\dagger(x)w_j(x)$, the only part that turns a $c$ into an $a$. Then
+\[
+ [X_x,X_y]=2\sum M^x_{ij}M^y_{kl}\,a_i^\dagger a_k^\dagger c_jc_l .
+\]
+The coefficient of $a_i^{\dagger2}c_jc_l$ is $2(M^x_{ij}M^y_{il}-M^x_{il}M^y_{ij})$. With $a$ at rest, $c$ momenta $k_1\hat z\ne k_2\hat z$ and $x-y=d\hat z$, the two ratios $M_{il}/M_{ij}$ differ by the phase $e^{\pm i(k_1-k_2)d}$, so it does not vanish at spacelike separation. The coefficient is continuous in the momenta, so narrow non-negative packets about these values (disjoint for the two $c$) give a nonzero matrix element; it is continuous in $x,y$, so smearing near them stays nonzero. At spin 0 the one-particle kernel is $(|\alpha|^2+|\gamma|^2)W\ne0$ for any statistics. So P130's conclusions for free fields follow with TMW in place of the floor.
+
+\heading{Gauge groups, gauge symmetry and radiation}
+In P128, P158 and P160 the floor only fixes signs of quadratic terms, which TMW on the free or linearised modes also does. These are restatements: the entry is renamed. P158 and P160 also list massless light, whose derivation (P115) needs the floor, so there the floor stays.
+
+\heading{Where the exchange fails}
+\textit{Light (P115).} $L=-\frac14F^2-\frac\lambda4(A^2)^2$, $\lambda\ne0$, has Maxwell modes about the empty field, keeps the other premises and is not linear Maxwell theory. A thermal demand on every background field is stronger and is not analysed.\\
+\textit{Antiparticle masses (P150).} A Dirac field with negative-energy fermion quanta has local fields and KMS states at every $\beta>0$, and no opposite-charge partner. Its vacuum is the empty state. Low-temperature states approach the filled sea; asking the vacuum to be that cold limit would be a form of the floor.
+
+\heading{The count}
+\vspace{-8pt}
+\begin{center}
+\begin{tabular}{llll}\toprule
+case & entries & direct floor entry replaced by & entries after\\ \midrule
+FR06 (P115) & 14 & not replaced & 14\\
+FR21 (P130) & 11 & TMW & 11\\
+FR24 (P128) & 12 & TMW & 12\\
+FR40 (P150) & 8 & not replaced & 8\\
+FR48 (P158), classical route & 17 & TMW, floor stays & 18\\
+FR50 (P160) & 21 & TMW, floor stays & 22\\ \bottomrule
+\end{tabular}
+\end{center}
+None gets shorter; the combined list would gain TMW.
+
+\newpage\banner{F05 / ALTERNATIVES AND TEST}
+\titleline{Consistent models without a floor}
+The Pais--Uhlenbeck oscillator with $\omega_1\ne\omega_2$ has bounded solutions and a conserved energy of both signs. Some interacting models with one negative kinetic term have bounded motion for all initial data [3] (abstract). Further examples are the two opposite oscillators, negative temperature, the classical wells above, and the following trap.
+
+In the ideal Penning trap, $\omega_++\omega_-=\omega_c$ and $\omega_+\omega_-=\omega_z^2/2$, and a circular orbit of radius $R$ in either planar mode has
+\[
+ \boxed{E_\pm=\frac{mR^2}2\,\omega_\pm(\omega_\pm-\omega_\mp),\qquad E_+>0>E_- .}
+\]
+The slow (magnetron) mode has negative energy. A review [1] (section read) states this, and that collisions with a buffer gas tend to enlarge the orbit. A theory paper [2] (read) reports that the mode is observed to stay stable over weeks at $\omega_c/2\pi=164$ GHz and $\omega_z/2\pi=62$ MHz, while the fast mode decays within a fraction of a second; it gives no data or uncertainty for this. Its radiation-reaction formula gives an energy decay time of $0.075$ s for the fast mode, in agreement with its printed $8\times10^{-2}$ s. For the growth time of the magnetron radius the formula gives $4\times10^{20}$ s; the printed $3\times10^{14}$ s we do not reproduce.
+
+\textbf{Limits of the test.} The electrodes have finite size and voltage, so the real energy has a floor. The trap is not a system without one. It separates none of the thermal, work and floor premises, and no opened experiment does. No new measurement is made or fitted.
+
+\heading{Verification}
+Exact symbolic and rational checks, and one floating-point evaluation of the source formula: \texttt{python experiments/R277/check.py}. They cover identities and witnesses, not the general proofs. No simulation was made. An internal review by a separate worker derived the targets before reading the notes. It is not peer review.
+
+\heading{Corrections and failed attempts}
+Two classical models failed first: one had a floor, one had a divergent $Z$. The first work theorem assumed a discrete spectrum. After review: the premise on one time direction had implied the premise on causal vectors; the weight and the motion, and the finite system and the allowed operations, had not been split so that each model broke one premise; the registered thermal premise did not cover the reading used; and a remark that a printed decay time could not be reproduced was wrong. A second round found that the lattice does have a weight when energy is counted from the filled sea, that two cases get longer through massless light, and that the premises on energy--momentum must be said of parts. These were corrected; the last corrections were not reviewed again.
+
+\heading{Open questions}
+A floor from a premise that is not about thermal weights, work or a floor. A translation-invariant interacting system with a KMS state and no floor per volume. Thermal states of nonlinear classical fields. Interacting quantum fields in the antiparticle case. Gravity. Next decisive step: settle the translation-invariant case.
+
+\heading{References}
+\small
+{\sloppy [1] Knoop, Madsen, Thompson, arXiv:1311.7220. [2] Spohn, arXiv:physics/9911027. [3] Deffayet, Mukohyama, Vikman, arXiv:2108.06294.\par}
+Also used: R270 (passive states), P159, and the case pages FR06, FR21, FR24, FR40, FR48, FR50, FR54.
+\finalpage
+\end{document}
