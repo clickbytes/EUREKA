@@ -4,7 +4,7 @@
 
 Can the author of STO accept or reject every correction in one place?
 
-**Answer: yes.** The [list](../experiments/R347/LIST.md) has 25 corrections, 10 choices and one question. Every item says what changes if it is refused. Patches are ready for both forms of the closure. **Nothing was applied to STO.**
+**Answer: yes.** The [list](../experiments/R347/LIST.md) has 25 corrections, 10 choices (11 since [session 53](session-53.md)) and one question. A short [Polish version](../experiments/R347/LIST-PL.md) is for the author. Every item says what changes if it is refused. Patches are ready for both forms of the closure. **Nothing was applied to STO.**
 
 ## What came out
 

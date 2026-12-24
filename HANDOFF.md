@@ -1666,3 +1666,5 @@ Next action: the author of STO answers the list. Then apply the accepted items i
 Unresolved: the light-quark part of the alpha shift; tuning in the gluon case.
 
 Next action: the author of STO answers [the list](experiments/R347/LIST.md).
+
+**Added later the same day.** A short Polish version of the list, [LIST-PL.md](experiments/R347/LIST-PL.md), was checked by one worker against the full list and by one worker as a lay reader. The corrected text was not read again.
