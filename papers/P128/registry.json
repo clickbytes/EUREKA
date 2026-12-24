@@ -1,0 +1,60 @@
+{
+  "paper": "P128",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Constant coefficients, proper Lorentz invariance with one finite light speed, one local action, N real vector fields and nothing else, 3+1 dimensions.",
+    "A02": "No dimensional constant in the action or identities; both analytic at zero field.",
+    "A03": "Non-degenerate kinetic matrix of the F^2 term.",
+    "A04": "Energy bounded below.",
+    "A05": "N independent local identities among the field equations, one per field, equal to the free identity at zero field. Equivalent to a gauge symmetry of unspecified form.",
+    "A06": "Left-handed Weyl matter fields (F05 only)."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Cubic couplings",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "A05"],
+      "expression": "L3=-(1/2) f_abc (dA^a) A^b A^c with f totally antisymmetric; delta A^a=d lambda^a+f^a_bc A^b lambda^c",
+      "domain": "3+1, classical; parity-odd cubic terms are total derivatives",
+      "check": "R239"
+    },
+    {
+      "id": "F02",
+      "model": "Closure and action",
+      "status": "CONDITIONAL",
+      "parents": ["F01"],
+      "expression": "f satisfies Jacobi; L=-(1/4) alpha_ab F^a F^b, up to total derivatives",
+      "domain": "polynomial action of degree at most four",
+      "check": "R239"
+    },
+    {
+      "id": "F03",
+      "model": "Compactness",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F02"],
+      "expression": "alpha>0; g=u(1)^n plus compact simple ideals",
+      "domain": "given the identities",
+      "check": "R239"
+    },
+    {
+      "id": "F04",
+      "model": "Positive energy without identities",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "A04", "P115/F03"],
+      "expression": "L=-(1/4) sum (dA^a)^2-(kappa/4)(A1 wedge A2)^2 has H>=0 and is not Yang-Mills",
+      "domain": "kappa>0; singular at the vacuum and ill-posed on some states, so it shows necessity only relative to A01-A04",
+      "check": "R239"
+    },
+    {
+      "id": "F05",
+      "model": "Matter representations",
+      "status": "CONDITIONAL",
+      "parents": ["A06", "F02"],
+      "expression": "[T_a,T_b]=i f^c_ab T_c",
+      "domain": "classical Weyl fields; abelian charges free; group not selected; anomalies not treated",
+      "check": "R239"
+    }
+  ]
+}

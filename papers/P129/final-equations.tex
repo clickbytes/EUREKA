@@ -1,0 +1,39 @@
+\titleline{The Bell bounds and their premises}
+\small
+All results are conditional on the premises named. Two parties, settings $x,y\in\{0,1\}$, values in $[-1,1]$, $S=E_{00}+E_{01}+E_{10}-E_{11}$. The ingredients are known physics.
+\heading{F01 \quad OUT, BIN, POS, PIN, OIN, SET, RUN}
+\[
+ \boxed{P(a,b|x,y,\lambda)=P(a|x,\lambda)\,P(b|y,\lambda),\quad\rho(\lambda|x,y)=\rho(\lambda)\ge0\ \Rightarrow\ |S|\le2 .}
+\]
+\heading{F02 \quad OPS, PSD, JPR, SET, RUN (and OUT)}
+\[
+ \boxed{|S|\le2\sqrt2;\qquad A^2=B^2=1,\ [A,B]=0:\ \ \hat S^2=4-[A_0,A_1][B_0,B_1].}
+\]
+\heading{F03 \quad No signalling (NOS), positivity}
+\[
+ \boxed{P(a,b|x,y)=\tfrac14\big(1+ab(-1)^{xy}\big),\qquad S=4 .}
+\]
+\heading{F04 \quad NOS boxes with one further premise}
+\[
+ \boxed{\text{information causality (many copies) or macroscopic locality}\ \Rightarrow\ |S|\le2\sqrt2 .}
+\]
+\[
+ \boxed{\text{nontrivial communication complexity}\ \Rightarrow\ S\le4\sqrt6/3\qquad(\text{theorem used}).}
+\]
+\heading{F05 \quad SVO, ENT, NOS, CND, CRT}
+\[
+ \boxed{\text{with CND: }S\le2\sqrt2;\qquad\text{without CND a model reaches }S=4\text{ on local records}.}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & maximum of $S$ & note\\ \hline
+local variables, F01 & 2 & \\
+quantum, real or complex & $2\sqrt2$ & same two-party maximum\\
+$Q^1$, almost quantum & $2\sqrt2$ & larger sets than quantum\\
+no signalling only & 4 & \\
+selection by results (RUN dropped) & 4 & local\\
+dependent settings (SET dropped) & 4 & local
+\end{tabular}
+\end{center}
+Not derived: why a measurement has one result; which principle gives the full quantum set of $P(a,b|x,y)$.

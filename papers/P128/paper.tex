@@ -1,0 +1,146 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P128 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces gauge interactions of Yang--Mills type?}
+\textit{A conditional reconstruction for several massless vector fields}
+
+\heading{Abstract}
+Several massless vector fields interact in a $3+1$ dimensional, local, scale-free and analytic action. If each keeps the identity of the free field, the only cubic couplings are those of Yang--Mills theory, the next degree forces the Jacobi identity, and bounded energy makes the algebra compact. By Noether's second theorem that identity is a gauge symmetry of unspecified form, so gauge symmetry is restated, not derived. Without it, the listed premises allow models with non-negative energy that are not Yang--Mills. The quartic model is singular at the vacuum and ill-posed, and a two-field case of the other kind is singular there too. So whether regular, well-posed theories force the identity is unresolved. The ingredients are known physics. No novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+P115 obtained Maxwell's theory for one vector field from scale freedom, analyticity and bounded energy, without gauge symmetry. We ask what the same premises give for $N$ fields. Gauge symmetry, a group and the Yang--Mills Lagrangian are not used as inputs, apart from the restatement noted above. Yang and Mills (1954; not opened) began with a local symmetry. That consistent self-interaction of massless vectors leads to Yang--Mills theory is established: by deformation of free gauge theories [1] and, for tree amplitudes under constructibility, by a four-particle test [2]. The results are classical. The expected outcomes were visible before the run.
+
+\heading{Definitions}
+Signature $(-,+,+,+)$, $c=1$. $A^a_\mu$, $a=1,\dots,N$, has mass dimension one; $A^\mu=(\phi,\mathbf a)$. $F_0^a=dA^a$. $\alpha_{ab}$ is the symmetric matrix of the kinetic term $-\frac14\alpha_{ab}F_0^aF_0^b$. $f^a{}_{bc}$ are dimensionless constants and contain the coupling strengths. $[X,Y]^a=f^a{}_{bc}X^bY^c$. $\mathcal E^\nu_a$ is the Euler expression of the action.
+
+\heading{Assumptions}
+\textbf{A01}: constant coefficients; proper Lorentz invariance with one finite light speed; one local action; $N$ vector fields and nothing else; $3+1$ dimensions.\\
+\textbf{A02}: no dimensional constant, and analyticity at zero field, in the action and the identities.\\
+\textbf{A03}: $\det\alpha\ne0$.\\
+\textbf{A04}: the energy is bounded below.\\
+\textbf{A05} (identities): $N$ independent local identities among the field equations, one per field, equal to $\partial_\nu\mathcal E^\nu_a=0$ at zero field.\\
+\textbf{A06} (matter, F05 only): left-handed Weyl fields.
+
+A05 is the premise ``each field keeps two polarizations'' made precise. A count at linear order about $A=0$ would be empty, since every cubic or quartic term keeps it. That a count of two per field implies A05 is not proved. STO supplies no statement about several internal fields that we found by text search [5].
+
+\newpage\banner{F01 / CUBIC TERMS}
+\titleline{Which cubic couplings are possible}
+\heading{Reduction}
+A02 gives terms of degree two, three and four in $A$. A05 at quadratic order removes $(\partial\cdot A)^2$. With no dimensional constant the identity is $\delta S=0$ with
+\[\delta A^a_\mu=\partial_\mu\lambda^a+h^a{}_{bc}A^b_\mu\lambda^c .\]
+Its part of degree two in $A$ is
+\[\partial_\nu E^\nu_d=h_{abd}\,(\partial_\mu F_0^{a\,\mu\nu})A^b_\nu,\qquad h_{abd}=\alpha_{ae}h^e{}_{bd},\]
+identically in $A$, where $E$ is the Euler expression of the cubic term. Up to divergences that term is
+\[c_{abc}A^a_\mu A^b_\nu\partial^\mu A^{c\nu}+e_{abc}\epsilon^{\mu\nu\rho\sigma}A^a_\mu A^b_\nu\partial_\rho A^c_\sigma,\qquad e_{abc}=-e_{bac}.\]
+\heading{Parity-even part}
+\[E^\rho_d=c_{dbc}A^b_\nu\partial^\rho A^{c\nu}+m_{adc}A^a_\mu\partial^\mu A^{c\rho}-c_{acd}(\partial\cdot A^a)A^{c\rho},\qquad m_{adc}=c_{adc}-c_{acd}.\]
+Comparing independent monomials:
+\begin{center}\small
+\begin{tabular}{ll}
+$\Box A^{a\nu}A^b_\nu$ & $h_{abd}=c_{dba}$\\
+$\partial_\rho A^b_\nu\partial^\rho A^{c\nu}$ & $c_{dbc}+c_{dcb}=0$\\
+$(\partial\cdot A^a)(\partial\cdot A^c)$ & $c_{acd}+c_{cad}=0$\\
+$A^c\cdot\partial(\partial\cdot A^a)$ & $c_{cda}-c_{cad}-c_{acd}=-h_{acd}$\\
+$\partial_\rho A^a_\mu\partial^\mu A^{c\rho}$ & $m_{adc}+m_{cda}=0$
+\end{tabular}
+\end{center}
+The second and third lines make $c$ antisymmetric in both adjacent pairs, hence totally antisymmetric; the others then hold.
+\heading{Parity-odd part}
+$E^\kappa_d=2(e_{dbc}-e_{bcd})\epsilon^{\kappa\nu\rho\sigma}A^b_\nu\partial_\rho A^c_\sigma$. The right side of the identity is parity even, and $\epsilon\,\partial A^b\partial A^c$ is symmetric in $b,c$. This gives $e_{dbc}+e_{dcb}=0$. So $e$ is totally antisymmetric and the term is a total derivative.
+
+With $f_{abc}=-c_{abc}$:
+\[\boxed{\mathcal L_3=-\tfrac12f_{abc}(F_0^a)_{\mu\nu}A^{b\mu}A^{c\nu},\qquad\delta A^a=d\lambda^a+f^a{}_{bc}A^b\lambda^c.}\]
+For $N=1,2$ there is none.
+\heading{Where each antisymmetry comes from}
+Without an action one asks for $\partial_\mu F_0^{a\mu\nu}=J^{a\nu}$ with $J$ bilinear. Conservation of $J$ on free solutions already makes it antisymmetric in the two \emph{source} indices. Antisymmetry between the \emph{equation} index and a source index, with the metric $\alpha$, needs $J$ to be the Euler expression of one action.
+
+\newpage\banner{F02 / CLOSURE}
+\titleline{The next degree}
+Put $F=F_0+\frac12[A\wedge A]$ and write the action as $-\frac14\alpha F\cdot F+X$ with $X$ an unknown quartic term without derivatives. A direct computation gives
+\[\delta F_{\mu\nu}=[F_{\mu\nu},\lambda]+J(A_\mu,A_\nu,\lambda),\qquad J(x,y,z)=[x,[y,z]]+[y,[z,x]]+[z,[x,y]].\]
+Total antisymmetry removes $F\cdot\alpha[F,\lambda]$. The part of $\delta S=0$ of degree three in $A$ is
+\[\delta_0X=\tfrac12J_{abcd}(F_0^a)^{\mu\nu}A^b_\mu A^c_\nu\lambda^d,\qquad J_{abcd}=\alpha_{ae}J^e{}_{bcd},\qquad\delta_0A=d\lambda,\]
+and $J_{abcd}$ is totally antisymmetric. Since $\delta_0X=-\int\lambda^d\partial_\mu(\partial X/\partial A^d_\mu)$, each $\Phi_d=J_{abcd}\partial_\mu A^a_\nu A^{b\mu}A^{c\nu}$ must be a divergence, so its Euler expression must vanish identically.
+
+Suppose $J_{ebcd}\ne0$. Evaluate the Euler expression of $\Phi_d$ for $A^e_\rho$ where the only nonzero jet values are $A^c_y=1$ and $\partial_xA^b_x=1$. It equals $-J_{ebcd}\delta^\rho_y\ne0$. Hence $J=0$:
+\[\boxed{f^a{}_{be}f^e{}_{cd}+f^a{}_{ce}f^e{}_{db}+f^a{}_{de}f^e{}_{bc}=0.}\]
+\heading{Uniqueness}
+With $J=0$, $X=0$ works. Another solution obeys $\delta_0X=0$: a function of $A$ without derivatives, unchanged under $A\to A+d\lambda$, hence constant. No expansion in the coupling is used, because A02 makes the action polynomial. Therefore
+\[\boxed{\mathcal L=-\tfrac14\alpha_{ab}F^a_{\mu\nu}F^{b\mu\nu},\qquad F^a=dA^a+\tfrac12f^a{}_{bc}A^b\wedge A^c,}\]
+up to total derivatives. A term $\theta_{ab}F^a\tilde F^b$ with invariant $\theta$ is one of them.
+\heading{Alternative routes}
+The deformation route [1] starts from free abelian gauge theory, deforms action and symmetry together, and finds the same cubic vertex and Jacobi condition. The amplitude route [2] uses no action: massless helicity one, dimensionless couplings and constructibility by BCFW recursion give complete antisymmetry and, from the four-particle test, Jacobi. It relies on a positive Hilbert space and does not reach the non-compact case.
+
+\newpage\banner{F03 / ENERGY}
+\titleline{Compactness}
+For the action above, after a surface term,
+\[H=\tfrac12\int\alpha_{ab}(\mathbf E^a\cdot\mathbf E^b+\mathbf B^a\cdot\mathbf B^b),\qquad D_i(\alpha\mathbf E)^i=0 .\]
+Suppose $\alpha(v,v)<0$ and take $\mathbf E=0$, $\mathbf A^a=v^a\mathbf a(x)$. Gauss's law holds and $[v,v]=0$, so $H=\frac12\alpha(v,v)\int|\nabla\times\mathbf a|^2<0$, without bound under scaling. Hence $\alpha>0$. Each $\mathrm{ad}_x$ is then antisymmetric, so the orthogonal complement of an ideal is an ideal, and the Killing form is $-|\mathrm{ad}_x|^2\le0$, zero only for central $x$:
+\[\boxed{\mathfrak g=\mathfrak u(1)^n\oplus\mathfrak g_1\oplus\dots\oplus\mathfrak g_r,\qquad\mathfrak g_i\ \text{compact simple}.}\]
+$\mathfrak{sl}(2,\mathbb R)$ and the Nappi--Witten algebra satisfy Jacobi with a non-degenerate invariant metric and fail here. $\mathfrak{aff}(1)$ and the Heisenberg algebra have no such metric.
+
+\titleline{F04 / Models without the identities}
+\heading{Model A}
+$\mathcal L=-\frac14\sum_a(F^a)^2$ with any $f^a{}_{bc}=-f^a{}_{cb}$. The potential $A^a_0$ enters the Hamiltonian linearly, so $H=\frac12\int(\boldsymbol\pi^2+\mathbf B^2)\ge0$ on every admissible state. For $\mathfrak{aff}(1)$ the Gauss functions close but $H$ is not invariant. Preserving them imposes further conditions such as $|\mathbf B^1|^2=|\boldsymbol\pi^1|^2$, so free data near the vacuum are not admissible. For $f\sim e_{123}+e_{145}$ a partial check on constant states finds that the constraint rank jumps at the vacuum. Other non-Lie $f$ are not analyzed.
+\heading{Model B}
+$\mathcal L_B=-\frac14\sum_{a=1}^2(dA^a)^2-\frac\kappa4(A^1\wedge A^2)^2$, $\kappa>0$, has no cubic term. With $M$ the Gram matrix of $\mathbf a_1,\mathbf a_2$, the constraint is $\nabla\cdot\boldsymbol\pi=\kappa M\phi$, and
+\[\boxed{H=\tfrac12\int\big[\boldsymbol\pi^2+\mathbf B^2+\kappa\,\phi^TM\phi+\kappa|\mathbf a_1\times\mathbf a_2|^2\big]\ge0.}\]
+Where $\mathbf a_1\times\mathbf a_2\ne0$ there are three modes per field. For one field $A\wedge A=0$ and the quartic $(A^2)^2$ fails bounded energy, which is why P115 needed no identity.
+
+\newpage\banner{COUNTEREXAMPLES / LIMITS}
+\titleline{Defects of the models}
+\heading{Singular vacuum}
+In Model B take $\mathbf a_a=\epsilon\,\mathbf e_a$, $\nabla\cdot\boldsymbol\pi=\epsilon(1,0)$. Then $\phi_1=1/(\kappa\epsilon)$ and the energy density $\kappa\phi^TM\phi/2$ stays $1/(2\kappa)$ as $\epsilon\to0$. It is not a small perturbation of two Maxwell fields.
+\heading{Ill-posed states}
+For a short-wave perturbation $\delta A^a=\partial\chi^a$ the leading symbol is $G_{ab}=k_\mu k_\nu\,\partial^2V/\partial A^a_\mu\partial A^b_\nu$ with $V=\frac\kappa4(A^1\wedge A^2)^2$. For $A^1=(\phi,\hat x)$, $|\phi|>1$, $\mathbf a_2=\hat y$, one factor of $\det G$ gives
+\[(\omega\mp\phi k_x)^2+(\phi^2-1)k_z^2=0,\]
+with complex frequencies that grow with $k$. The state is admissible. Non-negative energy does not control these modes. So well-posedness would exclude Model B; whether it excludes Model A is not checked.
+\heading{Premises}
+\begin{center}\small
+\begin{tabular}{p{0.34\linewidth}p{0.56\linewidth}}
+premise & verdict and witness\\ \hline
+identities (A05) & needed within A01--A04; UNRESOLVED among regular, well-posed theories\\
+bounded energy & needed: $\mathfrak{sl}(2,\mathbb R)$\\
+action & UNRESOLVED: $\mathfrak{aff}(1)$ equations keep the identities but no energy is defined\\
+no scale & needed: Born--Infeld copies\\
+analyticity & needed: ModMax copies\\
+$\det\alpha\ne0$ & needed: a spare field that appears nowhere\\
+homogeneity & needed: $-\frac14\sum(dA^a)^2+c\,(x\cdot x)^2(\mathbf E^1\cdot\mathbf B^1)^2$, $c>0$\\
+vector fields only & needed: a scalar with a vacuum value gives massive vectors\\
+finite light speed & needed: $-\frac12\sum\mathbf B_a^2$\\
+one speed for all sectors & needed across decoupled factors; UNRESOLVED inside one\\
+locality, $3+1$ & UNRESOLVED\\
+Jacobi, invariant metric, compactness, parity & redundant, given identities and action
+\end{tabular}
+\end{center}
+\heading{Other exits}
+Proca mass; Higgs vacuum; Freedman--Townsend two-forms, the deforming vertex for free two-forms in four dimensions [3]; Chern--Simons terms in $2+1$, which have no $F^2$ term; prescribed background tensors or sources.
+
+\newpage\banner{F05 / MATTER AND TEST}
+\titleline{Representations, what stays free, and one experiment}
+\heading{Matter}
+For Weyl fields the only scale-free coupling is $\psi^\dagger\bar\sigma^\mu A^a_\mu T_a\psi$ with constant hermitian $T_a$. With $D=\partial-iA^aT_a$ and $\delta\psi=i\lambda^aT_a\psi$,
+\[\delta(D_\mu\psi)-i\lambda^aT_aD_\mu\psi=A^a_\mu\lambda^b([T_a,T_b]-if^c{}_{ab}T_c)\psi .\]
+The identity requires
+\[\boxed{[T_a,T_b]=if^c{}_{ab}T_c.}\]
+If $T$ is a representation of a nonabelian factor, $cT$ is one only for $c=0,1$. So each species couples with the strength of the factor or not at all. Abelian charges are unrestricted real numbers. The group, its couplings and the representations are not selected. Anomalies and the global group are not treated.
+
+\heading{Experimental constraints (cited, not fitted)}
+The LEP colour-factor average [4] combines four-jet, event-shape, fragmentation-function and gluon-jet multiplicity analyses:
+\[C_A=2.89\pm0.03\,({\rm stat})\pm0.21\,({\rm syst}),\qquad C_F=1.30\pm0.01\,({\rm stat})\pm0.09\,({\rm syst}),\]
+with correlation $0.82$. $SU(3)$ with triplet quarks gives $3$ and $4/3$; the abelian comparison model has $C_A=0$. The data agree with $SU(3)$ and disfavour the other groups compared in [4]. They rest on perturbative QCD with free colour factors. LEP triple gauge couplings [6], $g_1^Z=0.984^{+0.018}_{-0.020}$, $\kappa_\gamma=0.982\pm0.042$, $\lambda_\gamma=-0.022\pm0.019$, agree with the Yang--Mills values $1,1,0$; the W is massive, so this concerns the Higgs case.
+
+\heading{Verification, corrections and open questions}
+Exact symbolic checks only; no simulation and no new measurement. The identity conditions were solved by computer for two and three fields; general $N$ rests on the argument above. A separate worker reviewed the run internally. The review found a degree-counting slip, the singular vacuum and ill-posedness of the models, a wrong description of the $\mathfrak{aff}(1)$ constraints, an unsupported citation and several overstatements; all were corrected (R239 run record). Open: whether regular, well-posed theories force the identities; whether two polarizations per field imply them; one light speed inside a simple factor; scalars and higher derivatives.
+
+\heading{References}
+\small
+{\sloppy [1] M. Henneaux, arXiv:hep-th/9712226, eqs. (7.4)--(7.5) and the second-order passage. [2] P. Benincasa, F. Cachazo, arXiv:0705.4305, introduction and spin-1 passage. [3] M. Henneaux, arXiv:hep-th/9511145, abstract. [4] S. Kluth, arXiv:hep-ex/0603011, eq. (66). [5] Special Theory of Objectivity (STO), a pinned source module of this project, commit \texttt{27f8d86}. [6] LEP Electroweak Working Group, arXiv:1302.3415, abstract.\par}
+
+Also used: P115/F01, P115/F03, R239.
+
+Replay: \texttt{.venv/bin/python experiments/R239/check.py}.
+\finalpage
+\end{document}

@@ -1,0 +1,163 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P131 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the Carnot bound?}
+\textit{A conditional reconstruction of $\eta\le1-T_c/T_h$ from a classical and a statistical premise set}
+
+\heading{Abstract}
+We ask which premises give the efficiency bound without assuming entropy increase, the bound itself or a thermodynamic temperature. Classically, energy balance, the Clausius statement, composition of cycles, dissipation of work and a reversible engine give the bound and a universal temperature function. Statistically, a motion that preserves the count of states, additive energies, canonical baths and an uncorrelated start give an exact identity. With a positive cold temperature and an engine whose free energy there does not fall, the bound follows for any size. The uncorrelated start is assumed, not derived: a recorded bit drives heat from cold to hot with no work. All results are conditional, and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+The bound goes back to Carnot, Clausius and Kelvin; these are recalled from memory and no historical source was opened. The statistical identity is known [1,2] (search result and abstract). We claim no novelty. No simulation and no new measurement was made. Models are classical or finite-dimensional quantum; heats and work are means.
+
+\heading{Definitions}
+Baths $h$ (hot), $c$ (cold), engine $S$ (working system with any memory). $Q_i$ is the energy lost by bath $i$ (J), positive into the engine; $W$ is work delivered (J); $\eta=W/Q_h$ for $Q_h>0$. $\beta_i$ (J$^{-1}$) is the parameter of a canonical state $g_i=e^{-\beta_iH_i}/Z_i$, and $kT_i=1/\beta_i$. $S_S$ is the engine's entropy $-{\rm Tr}\,\rho\ln\rho$ (dimensionless), $F_S=U_S-S_S/\beta_c$.
+
+\heading{Assumptions}
+\textbf{A01} (classical): $W=\sum Q_i$; no cycle only moves heat from colder to hotter; cycles can be repeated and combined; work can be turned into the same heat in any bath; between two baths there is a reversible cycle, or one in the limit together with the Clausius statement for limits.\\
+\textbf{A02} (only for the inequality without reversible cycles): finitely many baths and basic cycles; any amount of heat conducts from hot to cold; the Clausius statement also for limits.\\
+\textbf{A03} (statistical): the joint motion preserves the Liouville measure or is unitary; $H=H_S(t)+H_h+H_c+V(t)$ with $V=0$ at both ends and fixed bath Hamiltonians; each bath starts with marginal $g_i$.\\
+\textbf{A04}: the start is a product $\rho_S\,g_h\,g_c$. It has the form of the factorization premise of P127/F02. Assumed.\\
+\textbf{A05}: the engine's free energy $F_S$ does not fall (a return of state and $H_S$ is enough); $\beta_c>0$.
+
+A03 shares the measure premise with P119/F03 and additive energy with P127/F01. The canonical marginal is what P127/F01 derives for a small part of a large shell, here applied to each bath. STO supplies none of these premises and is not used.
+
+\newpage\banner{F01 / CLASSICAL ROUTE}
+\titleline{From Clausius to a temperature}
+\heading{The range of $r$}
+Let the reversible cycle take $Q_h=1$, $Q_c=-r$. If $r\ge1$, run it backwards and dump the work into the hot bath: heat $r$ has only moved from cold to hot. If $r<0$, run it forwards and do the same. So $0\le r<1$.
+
+\heading{The bound}
+Take any cycle $A$ with heats $(Q_h,Q_c)$ and suppose $x=Q_c+rQ_h>0$. Combine $m$ copies of $A$ with $n$ reversed copies of $R$ ($n<0$: forward copies):
+\[
+ y=Q_c^{\rm tot}=mQ_c+nr,\qquad W^{\rm tot}=m(Q_h+Q_c)-n(1-r),\qquad Q_h^{\rm tot}+y=W^{\rm tot}.
+\]
+For $r>0$, $y>0$ and $W^{\rm tot}\ge0$ mean $-Q_c/r<n/m\le(Q_h+Q_c)/(1-r)$, a non-empty interval exactly when $x>0$ (for $r=0$ take $n$ small enough). Dumping $W^{\rm tot}$ into the hot bath leaves heat $y>0$ moved from cold to hot. That is excluded. Hence
+\[
+ \boxed{Q_c+r\,Q_h\le0},\qquad\eta\le1-r\quad(Q_h>0).
+\]
+If only cycles with heats tending to $\pm(1,-r)$ exist, pick $n/m$ strictly inside the interval; the strict inequalities survive for large index. So the bound needs reversibility only in the limit. The range $0\le r<1$ then needs Clausius for limits: with conduction and cycles $(-1,1-1/N)$, $r=1$.
+
+\heading{The temperature function}
+Reversible cycles bound each other, so $r=r(h,c)$ is independent of the working substance. For $h>m>c$ combine $n_1$ copies of $R_{hm}$ with $n_2\ge n_1r_{hm}$ of $R_{mc}$ and dissipate $n_2-n_1r_{hm}$ into bath $m$. The bound gives $r_{hc}\le r_{mc}\,n_2/n_1$. Reversed copies give the opposite inequality. Hence $r_{hc}=r_{hm}r_{mc}$, and for $r>0$
+\[
+ \boxed{r(h,c)=\Theta_c/\Theta_h,}
+\]
+with $\Theta>0$ increasing with hotness and unique up to a unit. No continuity is used; $\Theta$ may jump. If $r=0$ for the hottest bath, $\eta\le1$ and it has no finite $\Theta$.
+
+\newpage\banner{F01 / PREMISES}
+\titleline{With and without reversible engines}
+\heading{A linear inequality remains}
+Number the baths from cold to hot and let $K$ be the cone spanned by the basic cycle vectors, conduction $d_k=e_{k+1}-e_k$ and dissipation $-e_k$; it is closed. Let $u_k=-d_k$. A nonzero $u=\sum\lambda_ku_k$ cannot lie in $K$. Let $\lambda_j>0$. If $u=\sum\mu_ig_i+c_0$ with engine vectors $g_i$, Dirichlet's approximation gives $N$ and integers $n_i$ near $N\mu_i$ with
+\[
+ \sum n_ig_i+Nc_0+(N-1)(-u)=u-\sum(N\mu_i-n_i)g_i\ \to\ u,
+\]
+using whole cycles. Adding the conduction $\sum_{k\ne j}\lambda_kd_k$ gives cycles that tend to $\lambda_ju_j$, a two-bath transfer, excluded by Clausius for limits. Separating $K$ from the cone of the $u_k$ (standard) gives
+\[
+ \boxed{a_1>a_2>\dots>a_n\ge0,\qquad\sum a_iQ_i\le0.}
+\]
+The $a_i$ are not unique and need not be attained. For infinitely many basic cycles the closed-cone form of Clausius is assumed.
+
+\heading{One scale does not}
+Baths $3>2>1$; heats listed for baths $(3,2,1)$. Engines $(1,-\tfrac34,0)$, $(0,1,-\tfrac34)$, $(1,0,-\tfrac12)$, with conduction and dissipation. $a=(8,12,16)$ and $a'=(9,12,24)$ for baths $(3,2,1)$ are non-positive on all, so Clausius holds; no engine can be run backwards. The least rejected heats are $r_{32}=r_{21}=\tfrac34$, $r_{31}=\tfrac12\ne\tfrac9{16}$.
+
+\heading{Countermodels}
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.72\linewidth}}
+dropped & model keeping the others (heats hot, cold)\\ \hline
+Clausius & reversible cycles of ratio $r$ plus a cycle $(1,-r/2)$\\
+composition & cycles $\pm(1,-\frac12)$ and $(1,-\frac14)$, never combined\\
+energy balance & $\pm(1,-\frac12)$ and a cycle with the same heats and $W=1$\\
+dissipation & cycles $(1,-1)$, $(-1,2)$, $(1,-2)$: work $(0,1)$ from the cold bath alone
+\end{tabular}
+\end{center}
+In the last model zero work forces equal numbers of the two engines, so heat never moves up. Its only linear bound has $a=(-2,-1)$: negative temperatures.
+
+\newpage\banner{F02 / STATISTICAL ROUTE}
+\titleline{One exact identity}
+The motion preserves $S(\rho)$; the start is a product with canonical baths. Let $D=D(\rho^1\|\rho^1_Sg_hg_c)\ge0$. Then $D=-S(\rho^1)+S_S^1+\sum(\beta_i\langle H_i\rangle_1+\ln Z_i)$, and inserting $S(\rho^1)=S(\rho^0)$ gives
+\[
+ \boxed{\beta_hQ_h+\beta_cQ_c=\Delta S_S-D.}
+\]
+$D$ is the total correlation at the end plus $\sum D(\rho^1_i\|g_i)$. With $W=Q_h+Q_c-\Delta U_S$,
+\[
+ \boxed{W=\Big(1-\frac{\beta_h}{\beta_c}\Big)Q_h-\Delta F_S-\frac{D}{\beta_c}.}
+\]
+So $\eta\le1-\beta_h/\beta_c=1-T_c/T_h$ for $\beta_c>0$, $\Delta F_S\ge0$, $Q_h>0$. No sign of $\beta_h$ is used. For a returning engine $\eta=\eta_C-kT_cD/Q_h$. $D=0$ forces unchanged bath marginals, so a cycle with heat stays strictly below the bound. A returning engine with $W=0$ moves heat only from smaller to larger $\beta$: the Clausius statement is now a theorem.
+
+\heading{The bound is approached}
+Take $0<\beta_h<\beta_c$. A qubit engine swaps with $N$ fresh bath qubits while $x=\beta_h\epsilon$ falls from $x_a$ to $x_b>0$; its gap is changed to $\beta_c\epsilon=x_b$; it swaps with $N$ cold qubits back to $x_a$. With $p=1/(1+e^x)$,
+\[
+ D=\sum_{k=1}^N(\Delta p_k)(x_{k-1}-x_k)\le\frac{(x_a-x_b)(p(x_b)-p(x_a))}{N}\to0,
+\]
+while $Q_h$ stays bounded below. The reverse sequence gives a refrigerator with the same limit. Hence $\Theta=kT$. At $N=1$ with $p_h=\frac13$, $p_c=\frac15$, $\beta_c=4\beta_h$: $\eta=\frac12$, $\eta_C=\frac34$.
+
+\heading{Countermodels}
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.72\linewidth}}
+dropped & model keeping the others\\ \hline
+measure & map both states of a cold qubit to the ground state: work from one bath\\
+canonical & levels $0,1,2$ with populations $(\frac12,\frac1{10},\frac25)$; swap the upper two: $W=\frac3{10}$\\
+free energy & pure degenerate engine bit swaps with a bath qubit: $W=Q>0$, engine entropy rises\\
+additivity & after the $N=1$ cycle leave $J\,n_hn_c$ on, $J<0$: $\eta=\frac12+|J|/(15Q_h)$\\
+$\beta_c>0$ & $\beta_h=-2$, $\beta_c=-1$; flip the hot qubit: $W=Q_h>0$, bound negative
+\end{tabular}
+\end{center}
+An engine whose entropy \emph{rises} can turn heat wholly into work, so the needed direction is $\Delta F_S\ge0$. Reversibility in time, a large bath and weak coupling are not used. A doubly stochastic map also gives the inequality. A sequence of cycles is one motion: totals obey the bound, a later cycle taken alone need not.
+
+\newpage\banner{F03 / CORRELATIONS}
+\titleline{Heat from cold to hot}
+Let the start be any state, $C$ the total correlation of $S,h,c$, and $D_i=D(\rho_i\|g_i)$. Then
+\[
+ \boxed{\beta_hQ_h+\beta_cQ_c=\Delta S_S+C_0-C_1+\sum_{i=h,c}(D_i^0-D_i^1).}
+\]
+The bound holds when $C_1\ge C_0$; unused correlation does no harm.
+
+\heading{A recorded bit}
+Bath bits, cold excited with probability $\frac15$, hot with $\frac13$; the engine bit is a copy of the cold bit. If it is 1, swap the bath bits. The motion is a permutation that conserves energy and returns the engine bit, and both marginals are canonical. Yet $Q_c=-Q_h=2\epsilon/15>0$. Here $C_0=H(\frac15)=0.500$ and $\beta_cQ_c+\beta_hQ_h=\frac2{15}\ln2=0.092$.
+
+\heading{The cost}
+Start with a blank bit, copy, swap, and blank it again. The identity applied to the whole motion, with $\Delta S_S=0$, gives $\sum\beta_iQ_i=-D\le0$: the closed cycle obeys the bound. The erasure leg alone is not covered, since its start is correlated. An eraser that couples only to the bit and a fresh bath must send at least $H(\frac15)$ (units of its $kT$) into it. One that may condition on the used bath bits needs only $H(S|h,c)=\frac25H(\frac13)=0.255$, reached as a limit of swaps. The reversed heat stays.
+
+\heading{Without an engine}
+Add $\chi(|01\rangle\langle10|+{\rm h.c.})$, $\chi=\frac2{15}$, to the product of the two bits (basis $|hc\rangle$). A rotation with $\cos\theta=\frac45$ in that block, of the right sense, raises the hot bit's energy by $\frac{2\epsilon}{25}$; without $\chi$ it falls by $\frac{6\epsilon}{125}$ (compare [3]).
+
+\heading{Is independence implied?}
+Not by a cell-uniform start (P119/F03) as stated: the cells are free, and with one-state cells every state is uniform. A sharper version does imply it: if only the two reservoir energies and the separately prepared engine are fixed, and all such joint states have equal weight, the start is a product. P127/F02 assumes factorization as a premise. A shell with one total energy gives one $\beta$, so it cannot supply two temperatures. Independence is therefore declared.
+
+\newpage\banner{F04, F05 / SCOPE AND TEST}
+\titleline{Exits and an experiment}
+\heading{Squeezed bath}
+$\rho_h=Ug_hU^\dagger$ for one mode with squeezing $\xi$ has the thermal entropy and extra energy $\hbar\omega(2\bar n+1)\sinh^2\xi$ (standard), so $D_h^0=\beta_h\Delta E$ and, for a returning engine and product start,
+\[
+ W\le\Big(1-\frac{T_c}{T_h}\Big)Q_h+\frac{T_c}{T_h}\Delta E .
+\]
+$T_h$ is the temperature before squeezing. See [4,5].
+
+\heading{Negative temperatures}
+The identity holds for any sign. With $\beta_h<0<\beta_c$ the bound $1-\beta_h/\beta_c$ exceeds 1. With both negative and source $h$ there is no upper bound; with the colder bath as source the inequality becomes a lower bound. Accounts differ on which cycle to call Carnot's [6,7].
+
+\heading{Coupling energy}
+Long-range forces inside one bath change nothing. A coupling between parts that remains at an end makes energies non-additive, and the coupling energy can be delivered as work.
+
+\heading{Experiment}
+Two nuclear spins, each locally thermal, exchange energy without work [3]. Uncorrelated ($\alpha=0.00\pm0.01$; $\beta^{-1}=4.66\pm0.13$ and $3.31\pm0.08$ peV), heat goes from hot to cold. Correlated ($\alpha=-0.19\pm0.01$; $4.30\pm0.11$ and $3.66\pm0.09$ peV), the net transfer since the start goes from cold to hot for $0<\tau<2.1$ ms. The mutual information is least near 1.05 ms. In a two-level model with $J=215.1$ Hz and the reversing phase, the net transfer vanishes at $\tan\pi J\tau=2|\alpha|/(p_A-p_B)$. The populations $0.28\pm0.01$, $0.24\pm0.01$ of the paper's supplement give 2.09--2.25 ms; the sampling step is 0.11 ms. This is consistent, and not a fit. The experiment tests the role of the independent start, not an engine efficiency.
+
+\newpage\banner{CHECKS AND LIMITS}
+\titleline{Verification, corrections and open questions}
+Exact symbolic and rational checks; the general statements rest on the proofs above and in the run notes. The arithmetic on the experiment evaluates closed formulas in floating point. Replay: \texttt{python experiments/R242/check.py}.
+
+An internal review by a separate worker found errors in the first version, all accepted: the erasure cost ignored an eraser that uses the bath bits; independence was called new although P127/F02 has its form; a positive hot temperature was listed as needed; the comparison with the experiment was worded wrongly; a cone step and the passage to the reversible limit were missing; three checks tested nothing.
+
+\heading{Open}
+Why the baths start uncorrelated. Efficiency at finite power. Fluctuations of single cycles. An exact treatment of infinite-dimensional quantum baths. Relativistic and gravitating baths.
+
+\heading{References}
+\small
+{\sloppy [1] Esposito, Lindenberg, Van den Broeck, arXiv:0908.1125; search result. [2] Reeb and Wolf, arXiv:1306.4352; abstract. [3] Micadei et al., arXiv:1711.03323; text read in part. [4] Niedenzu et al., arXiv:1703.02911; abstract. [5] Klaers et al., arXiv:1703.10024; abstract. [6] Frenkel and Warren, arXiv:1403.4299; abstract. [7] Campisi, arXiv:1606.05244; abstract.\par}
+
+Also used, from this repository: P119/F03 (cell-uniform start), P127/F01 (bath counting), P127/F02 (factorization), runs R230, R238 and R242.
+\finalpage
+\end{document}

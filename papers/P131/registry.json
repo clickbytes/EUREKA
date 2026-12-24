@@ -1,0 +1,59 @@
+{
+  "paper": "P131",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Energy balance W=ΣQ; no cycle only moves heat from colder to hotter; cycles can be repeated and combined; work can be turned into the same heat in any bath; a reversible cycle between two baths, or one in the limit together with the Clausius statement for limits.",
+    "A02": "Only for the inequality without reversible cycles: finitely many baths and basic cycles; any amount of heat conducts from hot to cold; the Clausius statement also for limits.",
+    "A03": "The joint motion preserves the Liouville measure or is unitary; H=H_S+H_h+H_c+V with V=0 at both ends and fixed bath Hamiltonians; each bath starts with a canonical marginal.",
+    "A04": "Assumed, not derived: the start is a product of the engine state and the two canonical bath states.",
+    "A05": "The engine's free energy at the cold temperature does not fall; the cold bath has positive β."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Classical route",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02"],
+      "expression": "Q_c+r Q_h≤0 with r=Θ_c/Θ_h; without reversible cycles Σa_i Q_i≤0 with decreasing a from cold to hot",
+      "domain": "A01 for one temperature function (r>0 for finite Θ); A02 for the non-unique linear inequality",
+      "check": "R242"
+    },
+    {
+      "id": "F02",
+      "model": "Statistical route",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "A04", "A05", "P119/F03", "P127/F01"],
+      "expression": "β_h Q_h+β_c Q_c=ΔS_S−D; W=(1−β_h/β_c)Q_h−ΔF_S−D/β_c",
+      "domain": "classical or finite-dimensional quantum, finite entropies and energies; means; η≤1−T_c/T_h for Q_h>0",
+      "check": "R242"
+    },
+    {
+      "id": "F03",
+      "model": "Correlated start",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F02"],
+      "expression": "β_h Q_h+β_c Q_c=ΔS_S+C_0−C_1+Σ(D_i^0−D_i^1)",
+      "domain": "any joint start; bath reference states canonical",
+      "check": "R242"
+    },
+    {
+      "id": "F04",
+      "model": "Exits",
+      "status": "CONDITIONAL",
+      "parents": ["F02", "F03"],
+      "expression": "squeezed hot mode: W≤η_C Q_h+(T_c/T_h)ħω(2n̄+1)sinh²ξ",
+      "domain": "returning engine, product start; negative β and coupling left on are treated separately",
+      "check": "R242"
+    },
+    {
+      "id": "F05",
+      "model": "Status of the independent start",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F03", "P119/F03", "P127/F02"],
+      "expression": "A04 is needed and has the form of the factorization premise; it does not follow from a cell-uniform start with free cells",
+      "domain": "relative to the premises of P119 and P127",
+      "check": "R242"
+    }
+  ]
+}
