@@ -1,0 +1,154 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P149 / REVISION 1}
+\input{../style.tex}
+\usepackage{array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces waves that cost no energy at long wavelength?}
+\textit{A conditional reconstruction of gapless modes and their number}
+
+\heading{Abstract}
+We ask which premises force excitations with energy $\to0$ as $k\to0$, without assuming Goldstone's theorem or a count. For linear classical fields, an exact continuous symmetry broken at a uniform minimum, a short-range coupling, non-vanishing inertia, no gauge field and no first-order time term give at least as many branches with $\omega\to0$ as there are broken generators. On a finite-range quantum lattice, order in a stationary state puts spectral weight at zero energy as $k\to0$. In the quadratic low-energy theory the number of such branches is $n_{BG}-\tfrac12\,{\rm rank}\,\langle[Q_a,Q_b]\rangle/V$. All results are conditional and the ingredients are known physics. An internal review by a separate worker found missing premises in the first version; they are included here.
+
+\heading{Question, prior knowledge and scope}
+Nambu and Goldstone related massless modes to broken symmetry; Goldstone, Salam and Weinberg proved the relativistic theorem. Swieca and Landau, Perez and Wreszinski treated non-relativistic systems. Nielsen and Chadha began the count without relativity. These are recalled from memory; those sources were not opened. The counting rule was derived by Watanabe and Murayama [1] and Hidaka [2] (abstracts read). We claim no novelty. No simulation was run and no new measurement made.
+
+\heading{Definitions}
+$D$ is the number of space dimensions. $\phi$ are real fields, $T_a$ symmetry generators, $v$ a uniform state. $n_{BG}={\rm rank}\{T_av\}$ counts broken generators. $k$ is a wave vector in the rest frame of the state, $\omega$ a frequency, $V$ the volume, $Q_a$ conserved charges. ``Gapless'' means $\omega\to0$ or spectral weight at $E\to0$ as $k\to0$. It does not mean a sharp particle. Units are arbitrary; $\hbar=1$.
+
+\heading{Assumptions}
+\textbf{A01} (classical): continuous symmetry of the potential (CSY, SYM); $v$ a minimum not invariant under it (BRK); action with local equations, no friction (ACT); no first-order time term (used for the count $n_{BG}$, not for the existence of a gapless branch); kinetic matrix $K(k)\ge\kappa>0$ (INR); one coupling on $\mathbb Z^D$ or the continuum, independent of the volume and summable (SHR); no gauge field (GLB).\\
+\textbf{A02} (quantum lattice): finite-dimensional sites of $\mathbb Z^D$; finite-range $H$; a charge $Q=\sum q_x$ on sites or cells generating a compact group, $[H,Q]=0$; a stationary state $\omega$, invariant under a sublattice of translations; a local $a$ with $m=\omega([Q_S,a])\ne0$.\\
+\textbf{A03} (quadratic low-energy theory, imported): $L=\frac12\pi^TM\dot\pi+\frac12\dot\pi^Tg\dot\pi-\frac12\nabla\pi^Th\nabla\pi$ with $M^T=-M$ of rank $2r$, $h>0$ (NDM), $g\ge0$ and positive on $\ker M$; internal symmetry (ISY); no other gapless field.\\
+\textbf{A04} (relativistic, imported): local fields, positive norm, unique invariant vacuum, conserved current.\\
+\textbf{A05} (finite temperature): $T>0$, finite range, uniformly bounded site operators.
+
+STO supplies none of these; its text was not searched.
+
+\newpage\banner{F01 / CLASSICAL CORE}
+\titleline{Flat directions and when they become waves}
+From $V(e^{\epsilon T_a}\phi)=V(\phi)$, two derivatives at the minimum give $V''(v)\,T_av=0$. So there are $n_{BG}$ flat directions. Linear waves obey $(V''+G(k))\delta=\omega^2K(k)\delta$ with $G(k)\ge0$ and $G(0)=0$. Min-max on the span of the $T_av$ gives
+\[
+ \boxed{\omega_n^2(k)\le\max_{\delta\in{\rm span}\{T_av\}}\frac{\delta^TG(k)\delta}{\delta^TK(k)\delta}\to0,\qquad n\le n_{BG}.}
+\]
+It uses $G(k)\to0$ (SHR) and $K(k)\ge\kappa$ (INR). With local gradient energy, $G=G_2k^2$, so $\omega_n\le c_{\max}|k|$. If moreover $G_2>0$ on the flat space and $\ker V''$ equals it, then $\omega_a^2=c_a^2k^2+O(k^4)$.
+
+\heading{Short range}
+For an angle field with pair energy $J(x-y)(1-\cos(\theta_x-\theta_y))$, $\omega^2=\sum_rJ(r)(1-\cos k\cdot r)$. One volume-independent summable $J$ gives $\omega\to0$. A bound on the sum uniform in the volume is not enough: $J_N=g/N$ has $\sum_rJ_N<g$ and $\omega^2=g$ for every $k\ne0$. Forces $1/r^{D+\sigma}$ with $0<\sigma<2$ give $\omega^2\propto k^\sigma$: gapless without a speed.
+
+\heading{Inertia}
+$L=\frac12(\nabla\dot\theta)^2-\frac12(\nabla\theta)^2$ is local, symmetric, ordered and frictionless, and has $\omega^2=1$ for all $k\ne0$. Its uniform mode is undetermined and its charge vanishes; INR excludes this. In a Hamiltonian the momentum term is long ranged, so on the quantum lattice INR is part of SHR.
+
+\heading{Countermodels, each keeping the rest of A01}
+\begin{center}\small
+\begin{tabular}{p{0.16\linewidth}p{0.55\linewidth}p{0.2\linewidth}}
+dropped & model & result\\ \hline
+CSY & $\lambda(\phi^2-v^2)^2/4$, one field & $\omega^2=k^2+2\lambda v^2$\\
+SYM & tilt $-\varepsilon\rho\cos\theta$ of the Mexican hat & $\omega^2=k^2+\varepsilon/\rho_0$\\
+BRK & $m^2|\phi|^2/2$ & gap $m$\\
+ACT (for waves) & $\dot\theta=\nabla^2\theta$ & $\omega=-ik^2$\\
+NDM & $(\nabla^2\theta)^2/2$ & $\omega=k^2$
+\end{tabular}
+\end{center}
+A symmetric local flow without an action keeps the zero mode, so ACT is not needed for $\omega\to0$; it is needed for a wave.
+
+\newpage\banner{F02 / QUANTUM STATEMENT}
+\titleline{Order, short range and a gap exclude each other}
+Average each term of $H$ over the group, so that $[\Phi(X),Q_X]=0$. Let $\tau_t$ be the time evolution, $x$ a cell and $F(t,x)=\omega([\tau_t q_x,a])$.
+
+\textbf{1.} For a box $R$, $\frac d{dt}\omega([\tau_tQ_R,a])=\omega([\tau_t(i[H,Q_R]),a])$. Only boundary terms of $R$ survive in $[H,Q_R]$. By the Lieb--Robinson bound [3] their total vanishes as $R\to\infty$. Hence $\sum_xF(t,x)=m$ for all $t$.
+
+\textbf{2.} $G(t,k)=\sum_xe^{-ik\cdot x}F(t,x)$ converges absolutely, grows at most as $(1+|t|)^D$ and tends to $m$ as $k\to0$. For a Schwartz $g$ with Fourier transform supported in $(-\Delta,\Delta)$ and equal to $1$ at $0$, $\int g(t)G(t,k)\,dt\to m$. Therefore
+\[
+ \boxed{\forall\Delta>0\ \exists k_0:\ 0<|k|<k_0\Rightarrow{\rm spectral\ weight\ at}\ |E|<\Delta,\ {\rm momentum}\ \pm k.}
+\]
+\textbf{3.} Without translation invariance, take uniformly bounded terms and charges of one finite range, and a ground state $\Omega$ that is unique in its representation with the rest of the spectrum above $\Delta$. With $g$ real and even and $b=\int g(t)\,\tau_t(a-\omega(a))\,dt$ one has $b\Omega=b^\dagger\Omega=0$. Step 1 gives $m=\lim_R\omega([Q_R,b])=0$. So translation invariance is not needed to exclude a gap. Uniqueness is: for $H=0$ everything has energy zero. Thermal states are not covered by this step.
+
+\heading{Countermodels}
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.54\linewidth}p{0.16\linewidth}}
+dropped & model & spectrum\\ \hline
+short range & $-(J/N)\,\vec S_{\rm tot}^2$, all up & one flip, $k\ne0$: $J$\\
+order & $\Delta\sum(S^z_x)^2$, spin 1 & gap $\Delta$\\
+exact symmetry & ferromagnet in a field $h$, $Q=S^x$ & gap $h$\\
+continuity & Ising $-J\sum\sigma^z\sigma^z$, broken flip & gap $4J$ ($D=1$)
+\end{tabular}
+\end{center}
+The Ising model has a continuous rotation that is not broken; the premise dropped is that the \emph{broken} symmetry is continuous.
+
+\heading{With relativity (imported)}
+Under A04, $\langle[j^\mu(x),\varphi(0)]\rangle=\int d\mu^2\rho(\mu^2)\,\partial^\mu i\Delta(x;\mu^2)$ and $\partial_\mu j^\mu=0$ give $\rho=Z\delta(\mu^2)$, with $Z\ne0$ if $\langle[Q,\varphi]\rangle\ne0$: a massless spin-0 particle. This textbook argument was not rederived.
+
+\newpage\banner{F03 / THE COUNT}
+\titleline{How many modes?}
+The shifts $\pi\to\pi+\epsilon$ change the first term by a total derivative. The charges are $Q_a=\int(p_a-\frac12M_{ab}\pi^b)$, with Poisson bracket $\{Q_a,Q_b\}=-M_{ab}V$. So $M$ is the mean commutator density of the broken charges. The frequencies obey
+\[
+ \det(-\omega^2g+i\omega M+hk^2)=0 .
+\]
+At $k=0$ exactly $2(n-r)$ roots vanish, $n=n_{BG}$. The scaling $\omega=sk$ gives $n-2r$ branches on $\ker M$; the scaling $\omega=sk^2$, after eliminating $\ker M$, gives $r$ branches, because the Schur complement of $h$ is positive. Hence
+\[
+ \boxed{n_{\rm modes}=n_{BG}-\tfrac12{\rm rank}\,\langle[Q_a,Q_b]\rangle/V;\quad n_{BG}-2r\ \text{linear},\ r\ \text{quadratic}.}
+\]
+If $g$ is positive definite, the other $r$ partners have finite gaps. Lorentz invariance forces $M=0$ and $h=c^2g$.
+
+\heading{Magnets}
+Both break $SO(3)$ to $SO(2)$, $n_{BG}=2$. The ferromagnet has $\langle S^z\rangle\ne0$: one branch, $\omega\propto k^2$. The antiferromagnet has $M=0$: two branches, $\omega\propto|k|$; in linear spin-wave theory, an approximation, $\omega=2JSD\sqrt{1-\gamma_k^2}$ with $\gamma_k=D^{-1}\sum\cos k_\mu$. With $g>0$, $h$ and $M_{12}=\mu$ the ferromagnetic type has $\omega\approx hk^2/\mu$ and a gap $\mu/g$. So zero mean commutators (NCM) are needed both for the count and for a speed.
+
+\heading{Crystal ($D\ge2$)}
+A crystal breaks $D$ translations and $D(D-1)/2$ rotations. A rotation with a position-dependent angle is a displacement, $u^i=\Omega_{ij}(x)x^j$, so the fields are the $D$ components of $u$. Uniform rotations cost nothing, so the energy depends on the strain. An isotropic solid has $\rho\omega^2=\mu k^2$ ($D-1$ branches) and $(\lambda+2\mu)k^2$ (one), with $\mu>0$, $\lambda+2\mu>0$. The count $D$ is less than $D(D+1)/2$: an internal symmetry is needed. The crystal state is periodic, not uniform.
+
+\newpage\banner{F04 / EXITS}
+\titleline{Long range, gauge fields, low dimension, explicit breaking}
+\heading{Coulomb forces}
+For a charged superfluid with phase $\theta$ and density deviation $n$, $\omega^2=\rho_sk^2(1/\chi+U(k))$. $U=4\pi q^2/k^2$ ($D=3$) gives $\omega^2\to4\pi q^2\rho_s$. $U=2\pi q^2/k$ ($D=2$) gives $\omega^2\approx2\pi q^2\rho_sk$: gapless. In Hamiltonian form the interaction is not summable; in Lagrangian form the inertia vanishes as $k$. So neither summability nor INR is necessary for every model.
+
+\heading{Gauge field}
+Abelian Higgs model, temporal gauge, $m=ev$: $\omega^2=k^2+m^2$ (three), $k^2+2\lambda v^2$ (one), and a zero mode removed by Gauss's law. No physical gapless wave. The order is that of a minimum in a gauge; there is no gauge-invariant local order parameter (standard, not opened).
+
+\heading{Low dimension (A05)}
+Read the order as the volume average $m=N^{-1}\sum_x\omega([q_x,a_x])$, with a selecting field $-h\sum o_x$. Bogoliubov's inequality, $|\langle[C^\dagger,A]\rangle|^2\le\frac\beta2\langle\{A,A^\dagger\}\rangle\langle[[C^\dagger,H_h],C]\rangle$, with $C$, $A$ the Fourier sums of $q_x$, $a_x$, and $\langle[[C^\dagger,H_h],C]\rangle\le ck^2+c'|h|$, summed over $k$, gives
+\[
+ \boxed{m^2\le\frac{\beta\max\|a_x\|^2}{N^{-1}\sum_k(ck^2+c'|h|)^{-1}}\ \xrightarrow{N\to\infty,\ h\to0}\ 0\qquad(D\le2,\ T>0).}
+\]
+This removes the order, not every gapless excitation. It does not apply at $T=0$: the ferromagnetic chain orders there.
+
+\heading{Explicit breaking}
+With inertia and no first-order term, ${\rm gap}^2=\varepsilon/\rho_0$. The ferromagnet in a field has ${\rm gap}=h$.
+
+\heading{F05 \quad Parents and dependence}
+Conservation does not follow from symmetric equations alone [4]. Massless vector fields are gapless through gauge identities, with no broken symmetry [5]; so gapless modes do not imply broken symmetry. The positive stiffness NDM is the $q^2$ premise of the universality note [6].
+\begin{center}\small
+\begin{tabular}{p{0.30\linewidth}p{0.62\linewidth}}
+claim & premises that cannot be dropped\\ \hline
+spectrum reaches zero & CSY, SYM, BRK, SHR, GLB; INR (classical)\\
+wave with $\omega=c|k|$ & also ACT, NDM, NCM\\
+one mode per generator & NCM, ISY
+\end{tabular}
+\end{center}
+Redundant: translation invariance (unique ground state, uniform bounds), Lorentz invariance (finite-range lattice), $D\ge3$ given order. Unresolved: whether stationarity and one-cell charges can be dropped; sharp quasiparticles.
+
+\newpage\banner{EXPERIMENT AND LIMITS}
+\titleline{Sound and magnons in rubidium condensates}
+A ferromagnetic Bose condensate breaks the number phase and two spin rotations. One linear mode per generator predicts three linear branches. The paired count predicts one linear and one quadratic branch.
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.5\linewidth}p{0.2\linewidth}}
+mode & published result & source\\ \hline
+sound, $^{87}$Rb $F=2$, $m_F=2$, 2 G trap bias & linear regime; speed $2.0\pm0.1$ mm/s from a Bogoliubov fit; no power fitted & [7], text\\
+magnon, $^{87}$Rb $F=1$, 115 mG & $\omega(k)-\omega(0)\propto k^\alpha$, $\alpha=2.04\pm0.01$ (stat) & [8], text\\
+ & $m^*/m=1.038\pm0.002\pm0.008$ & \\
+ & Larmor gap $\hbar\omega_L$, $\omega_L/2\pi=80$ kHz & \\
+ & residual gap $h\times(2.5\pm0.1\pm0.2)$ Hz, dipolar & 
+\end{tabular}
+\end{center}
+The field breaks spin rotation explicitly; its gap is removed by a rotating frame, and the method measures the frequency above the gap. Two linear spin waves would give $\alpha=1$. The sound gas has a fixed spin, so it tests only the phase mode; the separation rests on the magnon. Limits: the two modes were measured in different internal states and traps, so no single system tested all three generators. The gases are trapped and the sound analysis uses a local-density approximation. $\alpha$ differs from 2 by four statistical errors and the mass from mean-field theory; the authors leave this open. The data do not test gauge fields or long-range forces.
+
+\heading{Verification, corrections and open questions}
+Exact symbolic and rational checks only. They do not check the Lieb--Robinson bound, the limits or the relativistic representation. The internal review found that inertia was missing as a premise, that ``summable'' did not exclude the all-to-all model, that the stiffness premise was misworded, that a gap formula was wrong for the ferromagnet, and that the first experiment compared a measurement with a theory. All were corrected (R260 run record). Open: decaying quantum interactions and continuum bosons; when the weight is a sharp mode; a gauge-invariant Higgs statement; ground states at a chemical potential.
+
+\heading{References}
+\small
+{\sloppy [1] Watanabe and Murayama, arXiv:1203.0609. [2] Hidaka, arXiv:1203.1494. [3] Nachtergaele and Sims, arXiv:math-ph/0506030. [4] EUREKA P121/F02. [5] EUREKA P128. [6] EUREKA P144/F05. [7] Steinhauer et al., arXiv:cond-mat/0111438. [8] Marti et al., arXiv:1404.5631.\par}
+
+Replay: \texttt{python experiments/R260/check.py}.
+\finalpage
+\end{document}

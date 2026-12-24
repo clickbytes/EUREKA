@@ -1715,6 +1715,66 @@ graph TD
     P145_F02 --> P145_F05
     P136_F02 --> P145_F05
     P137_F02 --> P145_F05
+    P147_A01 --> P147_F01
+    P147_A03 --> P147_F01
+    P147_A01 --> P147_F02
+    P147_A02 --> P147_F02
+    P147_A04 --> P147_F02
+    P147_F01 --> P147_F02
+    P136_F02 --> P147_F02
+    P147_A01 --> P147_F03
+    P147_A05 --> P147_F03
+    P147_F02 --> P147_F03
+    P115_F04 --> P147_F03
+    P147_F01 --> P147_F04
+    P147_F02 --> P147_F04
+    P147_F01 --> P147_F05
+    P147_F02 --> P147_F05
+    P147_F03 --> P147_F05
+    P147_F04 --> P147_F05
+    P137_F02 --> P147_F05
+    P148_A01 --> P148_F01
+    P148_A02 --> P148_F01
+    P148_A04 --> P148_F01
+    P136_F02 --> P148_F01
+    P148_F01 --> P148_F02
+    P148_A03 --> P148_F02
+    P148_F01 --> P148_F03
+    P148_A05 --> P148_F03
+    P148_F01 --> P148_F04
+    P148_F02 --> P148_F04
+    P148_F02 --> P148_F05
+    P148_F03 --> P148_F05
+    P149_A01 --> P149_F01
+    P121_F02 --> P149_F01
+    P149_A02 --> P149_F02
+    P149_A04 --> P149_F02
+    P149_A03 --> P149_F03
+    P149_F01 --> P149_F03
+    P149_A05 --> P149_F04
+    P149_F01 --> P149_F04
+    P149_F02 --> P149_F04
+    P128_F01 --> P149_F04
+    P149_F01 --> P149_F05
+    P149_F02 --> P149_F05
+    P149_F03 --> P149_F05
+    P149_F04 --> P149_F05
+    P144_F05 --> P149_F05
+    P150_A01 --> P150_F01
+    P150_A02 --> P150_F01
+    P150_A03 --> P150_F01
+    P150_A04 --> P150_F01
+    P130_F03 --> P150_F01
+    P150_F01 --> P150_F02
+    P150_A05 --> P150_F02
+    P150_F01 --> P150_F03
+    P150_F02 --> P150_F03
+    P110_F02 --> P150_F03
+    P130_F03 --> P150_F03
+    P133_F03 --> P150_F03
+    P150_A01 --> P150_F04
+    P150_A06 --> P150_F04
+    P150_F04 --> P150_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -3731,3 +3791,68 @@ graph TD
 | F03 | Rotation and stress symmetry | CONDITIONAL | sigma=F S F^T/det F symmetric; P=S0+(eps+omega)S0+C:eps+o(H) | force stress; a wider definition of stress is not analysed | R256 |
 | F04 | Bounds | CONDITIONAL | -1<nu<1/(d-1); real wave speeds need only mu>0 and lambda+2mu>0 | isotropic linear solid, d>=2 | R256 |
 | F05 | Fluid, thermal response and flat sheet | CONDITIONAL | volume-only energy gives mu=0; d<x>/df=Var(x)/kT; flat sheet load=4 E(1) delta^3 | Z finite near zero load and x not constant; Foppl sheet with E(1)>0; large-size limit of fluctuating sheets unresolved | R256 |
+
+## [P147](../papers/P147/paper.pdf) · revision 1
+
+- **A01** Linear continuous response, medium constant in time, no response before the drive.
+- **A02** The response to the freely set drive dies away: apart from an instantaneous part and a constant dc tail the kernel is integrable; unsubtracted relations take no instantaneous part.
+- **A03** Passivity: work delivered by the material never exceeds work received; quiet remote past.
+- **A04** Real kernel; for the sum rule inertia K(0+)=0, K'(0+)=ωp² with K', K'' integrable.
+- **A05** For waves: homogeneous nonmagnetic medium, response at a point only, regular kernel after t=0 with an exponential bound.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Cause, growth and passivity | CONDITIONAL | causal K with ∫&#124;K&#124;e^{-sτ} finite for every s>0 gives χ analytic above; linear passive response with quiet past is causal | linear response; time independence not used for causality from passivity | R258 |
+| F02 | Dispersion relations and sum rule | CONDITIONAL | χ−c=(1/πi)P∫χ/(x−ω) iff the arc average of χ tends to c; conductor adds σ/(ε0 ω) to Im χ; ∫x Im χ=πωp²/2 | χ bounded and continuous to the axis, Hölder at ω; sum rule as improper integral; Herglotz representation imported | R258 |
+| F03 | Converse, front speed and index | CONDITIONAL | E=0 for t<sqrt(1+χ∞)x/c; index relations if ε has no zero above the axis; square-integrable relations imply causality | front: χ∞>-1, local regular kernel, or smooth flat-starting kernel inside the light cone for τ≥0; conductor converse needs the pole 1/(ω+i0) | R258 |
+| F04 | Exits | CONDITIONAL | one-probe ratio of a modulated medium, a cubic response and ε against total field need not be analytic; stable gain keeps the relations | explicit models only | R258 |
+| F05 | Premise matrix | CONDITIONAL | verdicts per result: NEEDED, REDUNDANT or UNRESOLVED | relative to the listed premises of each result | R258 |
+
+## [P148](../papers/P148/paper.pdf) · revision 1
+
+- **A01** A measure-preserving involution reverses the motion, keeps the stationary reference state and maps the span of the variables (with 1) to itself.
+- **A02** Start proportional to the reference times exp(λ·a); force the derivative of the relative entropy of the start; flux the rate of the same variables; first order.
+- **A03** On a time window one closed law dδα/dt=−Mδα holds for every such start, and the covariance changes negligibly before it.
+- **A04** Force entering the generating energy as H−Σf a; anticanonical or antiunitary reversal that keeps state and variables; stationary reference; first order.
+- **A05** Non-interacting carriers, elastic coherent scattering, thermal reservoirs, first order (Landauer–Büttiker, imported).
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Reciprocity of the propagator coefficient | CONDITIONAL | J(t)=L(t)X(0), L=−dC/dt/k, L_ij(t;B)=ε_i ε_j L_ji(t;−B); χ_ij(B)=ε_i ε_j χ_ji(−B) | finite classical or quantum systems; L(t) links the flux at t to the force at the start; equal times need A03 and then J(t)=(MG/k)X(t), reciprocal up to M(G−C(t1))/k | R259 |
+| F02 | Choice of forces and fluxes | CONDITIONAL | L'=Q^{-T}LQ^{-1}+WQ^{-1} under J·X kept; Π=T𝒮 with J_q=J_U−μJ_N | Π=T𝒮 at B=0, exact per initial force, at equal times only up to M(G−C(t1))/k; reference with thermal fluctuations | R259 |
+| F03 | Magnetic field and scattering | CONDITIONAL | L^{nm}_{pq}(B)=L^{mn}_{pq}(B)=L^{mn}_{qp}(−B) | elastic non-interacting scattering; two terminals give Π=T𝒮 at fixed field | R259 |
+| F04 | Removal of premises | CONDITIONAL | one exact model for each NEEDED premise; thermal state redundant for conjugate pairs | finite chains and deterministic maps; verdicts relative to the premises of the named result | R259 |
+| F05 | Routes without reversal | CONDITIONAL | J2=cJ1 and X·LX≥0 for all X force B=cA in L=[[A,B],[cA,cB]] | tight coupling; two-terminal elastic conductor; spatial symmetry does not relate two different cross scalars | R259 |
+
+## [P149](../papers/P149/paper.pdf) · revision 1
+
+- **A01** Linear classical fields: continuous exact symmetry of the potential, uniform minimum not invariant under it, action with local equations and no friction, no first-order time term (for the count n_BG), inertia bounded below as k→0, one volume-independent summable coupling, no gauge field.
+- **A02** Lattice of finite-dimensional sites, finite-range Hamiltonian, conserved charge from site or cell terms generating a compact group, stationary state invariant under a sublattice of translations, nonzero order parameter.
+- **A03** Imported quadratic low-energy theory with first-order term M, inertia g≥0 positive on ker M, stiffness h>0, internal symmetry, no other gapless field.
+- **A04** Imported relativistic premises: local fields, positive norm, unique invariant vacuum, conserved current.
+- **A05** Positive temperature, finite range, uniformly bounded site operators.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Classical flat directions | CONDITIONAL | V''(v)T_a v=0; at least n_BG branches with ω→0 | linear fluctuations about a uniform static state; a finite speed needs positive gradient stiffness | R260 |
+| F02 | Lattice order and zero energy | CONDITIONAL | Σ_x ω([τ_t q_x,a])=m, hence spectral weight at E→0 as k→0 | finite range, Hamiltonian and stationary state invariant under a sublattice of translations; absence of a gap without translations for a unique ground state with uniform bounds; no sharp mode claimed; relativistic form imported | R260 |
+| F03 | Mode count | CONDITIONAL | n_modes=n_BG−rank<[Q_a,Q_b]>/(2V) | quadratic theory with h>0; crystal treated separately | R260 |
+| F04 | Exits | CONDITIONAL | plasmon and Higgs gaps; order vanishes for D≤2 at T>0; explicit breaking gives a gap | linear examples and finite-range lattice; gauge-invariant statement open | R260 |
+| F05 | Dependence matrix and condensates | CONDITIONAL | rubidium magnon power above the field gap 2.04±0.01, against 1 for two linear spin waves; sound linear at low k, no power fitted | two different internal states and traps; existing measurements | R260 |
+
+## [P150](../papers/P150/paper.pdf) · revision 1
+
+- **A01** Translation and proper orthochronous Lorentz invariance of law and vacuum; finite invariant speed.
+- **A02** Momenta in the forward cone with s≥s0>0; one-particle masses isolated and simple.
+- **A03** Positive norm of states.
+- **A04** Finitely many fields with [Q,χ]=−qχ, Q|0>=0, commuting or anticommuting with each other and their adjoints at spacelike separation.
+- **A05** χ†|0> span all one-particle states of charge q and χ|0> all of charge −q.
+- **A06** Hermitian Lagrangian with finitely many derivatives at one point, constant couplings, finitely many scalar, vector and Dirac fields, spin–statistics, normal ordering, canonical H, P, Q.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Two-point weights of local charged fields | CONDITIONAL | ρ+_kl(s)=±ρ−_kl(s); for one Dirac-type field ρ_X=±ρ'_X | spin 0 (finitely many fields) and one Dirac-type field, mass gap | R261 |
+| F02 | Counting of one-particle states | CONDITIONAL | N_{+q}(m)=N_{−q}(m) | isolated simple mass, nondegenerate metric (positivity not needed) | R261 |
+| F03 | Countermodels | CONDITIONAL | two free species; P(E,k²)=((E−1)²−k²−4)(E²−k²−9)−1; Galilean fields; unfilled Dirac sea; free infinite-component fields keep equal masses | each model drops the premise named in the paper | R261 |
+| F04 | CPT for local couplings | CONDITIONAL | ΘL(x)Θ⁻¹=L(−x); G_X̄(z)=G_X(z); q→−q, J→−J | formal perturbative level; spins 0, 1/2 and vector fields; vector constraints not checked | R261 |
+| F05 | Partial widths | CONDITIONAL | A=Tr, Ā=Tr*, equal totals, unequal channels | two-channel amplitude model with CPT and unitarity; not a field theory | R261 |

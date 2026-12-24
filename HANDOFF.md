@@ -1361,3 +1361,16 @@ for n in 252 253 254 255 256; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: the second synthesis R257, then R258–R267.
+
+## 2026-12-24 · Session 33 · R258–R261
+
+[Summary](FINDINGS/session-33.md). Plan 723bd36. Evidence E-213–216, papers P147–P150. P146 and E-212 stay reserved for the synthesis R257.
+
+Unresolved: a front theorem for general nonlocal kernels (FR37), a relaxation law for a realistic system (FR38), gapless modes with slowly decaying quantum interactions (FR39), locality of charged fields in gauge theories (FR40).
+
+~~~sh
+for n in 258 259 260 261; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: finish the synthesis R257, then R262–R267.

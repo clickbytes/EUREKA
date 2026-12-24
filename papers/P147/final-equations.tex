@@ -1,0 +1,30 @@
+\titleline{Refraction, absorption and signals}
+\small
+Conditional results; known physics and standard function theory. $p=K*E$, $\chi=\int_0^\infty Ke^{i\omega\tau}d\tau$, $\varepsilon=1+\chi$, $n=\sqrt\varepsilon$, fields $e^{-i\omega t}$.
+\heading{F01 \quad Analyticity and passivity (linear response)}
+\[\boxed{K|_{\tau<0}=0,\ \int_0^\infty|K|e^{-s\tau}<\infty\ \forall s>0\ \Rightarrow\ \chi\ \text{analytic in }\Ima\omega>0 .}\]
+\[\boxed{\text{passive}+\text{quiet past}\Rightarrow\text{causal}.}\]
+\heading{F02 \quad Relations (linear, constant in time, causal, real, integrable, nothing instantaneous)}
+\[\boxed{\Rea\chi=\frac2\pi P\!\!\int_0^\infty\frac{x\,\Ima\chi}{x^2-\omega^2}dx,\qquad\Ima\chi=-\frac{2\omega}\pi P\!\!\int_0^\infty\frac{\Rea\chi}{x^2-\omega^2}dx+\frac{\sigma}{\varepsilon_0\omega}.}\]
+The last term is for a conductor. With inertia: $\int_0^\infty x\,\Ima\chi\,dx=\pi\omega_p^2/2$.
+\heading{F03 \quad Front (linear, constant in time, causal, local, nonmagnetic, regular kernel, $\chi_\infty\ge0$)}
+\[\boxed{E(x,t)=0\quad\text{for }t<\sqrt{1+\chi_\infty}\,x/c .}\]
+Index relations: $\varepsilon\ne0$ in $\Ima\omega>0$.
+\heading{F04 \quad Exits}
+\[\boxed{X(\omega)=\sum_m\chi_m(\omega-m\Omega)\,F(\omega-m\Omega)/F(\omega)\quad\text{need not be analytic.}}\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & relations for $\chi$ & front\\ \hline
+passive, nothing instantaneous & hold & at most $c$\\
+instantaneous $\chi_\infty\delta$ & up to a constant & $c/\sqrt{1+\chi_\infty}$ at most\\
+conductor & dc term in $\Ima\chi$ & at most $c$\\
+stable gain, weak & hold; also for $n$ & at most $c$\\
+stable gain, $F=3\omega_0^2$, $\Gamma=\omega_0$ & hold; fail for $n$ & at most $c$\\
+growing response & shifted line & at most $c$\\
+time dependent & per harmonic & unresolved\\
+nonlinear (cubic) & fail at fixed amplitude & unresolved\\
+drifting medium, $v>c$ & hold at fixed $k$ & exceeds $c$
+\end{tabular}
+\end{center}
+The front entries assume the regularity of A05 and, except in the last row, a point response.

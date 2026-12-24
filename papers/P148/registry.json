@@ -1,0 +1,59 @@
+{
+  "paper": "P148",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "A measure-preserving involution reverses the motion, keeps the stationary reference state and maps the span of the variables (with 1) to itself.",
+    "A02": "Start proportional to the reference times exp(λ·a); force the derivative of the relative entropy of the start; flux the rate of the same variables; first order.",
+    "A03": "On a time window one closed law dδα/dt=−Mδα holds for every such start, and the covariance changes negligibly before it.",
+    "A04": "Force entering the generating energy as H−Σf a; anticanonical or antiunitary reversal that keeps state and variables; stationary reference; first order.",
+    "A05": "Non-interacting carriers, elastic coherent scattering, thermal reservoirs, first order (Landauer–Büttiker, imported)."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Reciprocity of the propagator coefficient",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A04", "P136/F02"],
+      "expression": "J(t)=L(t)X(0), L=−dC/dt/k, L_ij(t;B)=ε_i ε_j L_ji(t;−B); χ_ij(B)=ε_i ε_j χ_ji(−B)",
+      "domain": "finite classical or quantum systems; L(t) links the flux at t to the force at the start; equal times need A03 and then J(t)=(MG/k)X(t), reciprocal up to M(G−C(t1))/k",
+      "check": "R259"
+    },
+    {
+      "id": "F02",
+      "model": "Choice of forces and fluxes",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "A03"],
+      "expression": "L'=Q^{-T}LQ^{-1}+WQ^{-1} under J·X kept; Π=T𝒮 with J_q=J_U−μJ_N",
+      "domain": "Π=T𝒮 at B=0, exact per initial force, at equal times only up to M(G−C(t1))/k; reference with thermal fluctuations",
+      "check": "R259"
+    },
+    {
+      "id": "F03",
+      "model": "Magnetic field and scattering",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "A05"],
+      "expression": "L^{nm}_{pq}(B)=L^{mn}_{pq}(B)=L^{mn}_{qp}(−B)",
+      "domain": "elastic non-interacting scattering; two terminals give Π=T𝒮 at fixed field",
+      "check": "R259"
+    },
+    {
+      "id": "F04",
+      "model": "Removal of premises",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02"],
+      "expression": "one exact model for each NEEDED premise; thermal state redundant for conjugate pairs",
+      "domain": "finite chains and deterministic maps; verdicts relative to the premises of the named result",
+      "check": "R259"
+    },
+    {
+      "id": "F05",
+      "model": "Routes without reversal",
+      "status": "CONDITIONAL",
+      "parents": ["F02", "F03"],
+      "expression": "J2=cJ1 and X·LX≥0 for all X force B=cA in L=[[A,B],[cA,cB]]",
+      "domain": "tight coupling; two-terminal elastic conductor; spatial symmetry does not relate two different cross scalars",
+      "check": "R259"
+    }
+  ]
+}
