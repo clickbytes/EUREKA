@@ -1,3 +1,5 @@
+**2026-12-24: replaced by [../R348/letter-2.md](../R348/letter-2.md), because the question of this letter has a known answer. Not sent.**
+
 # R347 F05 · Letter to go with P186 (draft, not sent)
 
 ## English

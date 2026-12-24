@@ -650,6 +650,7 @@ Nothing changes if you leave a choice unanswered.
 | C8 | `docs/theory.md:58` | Print the number from tracking the Moon, (-2.5 +- 4.8) x 10^-15 per year, with its assumptions? | Readers see how well the shared change of A1 is limited. It restates a known limit. | E-297 |
 | C9 | postulates | Add an extra assumption that data could prove wrong? | Recommended: add none. | E-300 |
 | C10 | `docs/theory.md:165` | Say what WOULD count against the two-origin mass model? Proposed text: "What would count against the two-origin model is a set of detected clock drifts or free-fall differences that one d ln(v/Λ_QCD), with the log-slopes of E7 and the differences of S2 and S3, cannot explain. A drift of α would break the premise of the model." | Without it STO names no result of this kind. With it, the author names one. | E-299 (decision 4) |
+| C11 | `docs/theory.md`, after N1 | Should STO name a field theory as an example of its two-origin model? | Recommended: name it only as an example, not part of STO: "Example, not part of STO: a light scalar coupled to the Higgs mass term (Piazza and Pospelov 2010) gives this model up to a shift of alpha of about 0.24 % of that of v/Lambda_QCD (from Dent, Stern and Wetterich 2008); a gluon-coupled scalar gives a shift of similar size and opposite sign. For the Higgs-coupled case, a drift visible to present clocks needs fine-tuning." Leaving it out is also defensible. It would change N1's "alpha fixed" to "fixed up to about 0.2-0.3 %", and it gives no new test of STO. | E-303 |
 
 ## One question to the author
 

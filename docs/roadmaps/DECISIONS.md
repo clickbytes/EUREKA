@@ -115,3 +115,6 @@ Why each direction was chosen. New entries are added at the end. Old ones are no
 **Options:** wait for the author; triples of postulates; a known field theory for STO's model.
 **Chosen: the field theory.** The letter asks an outside physicist whether one exists. If a short search answers that, the letter must ask something better. A concrete theory also links the drift of alpha to the drift of v/Lambda_QCD, which STO leaves open.
 **Risk:** the link will belong to the known theory and not to STO. The text must say so.
+
+**Outcome of 8:** two known theories realise the model closely. The first letter would have asked about something known. [Session 53](../../FINDINGS/session-53.md)
+**Lesson:** answer a question ourselves before we ask someone else.

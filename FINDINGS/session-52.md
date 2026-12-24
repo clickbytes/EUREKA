@@ -13,7 +13,7 @@ Can the author of STO accept or reject every correction in one place?
 | The patches apply cleanly to the pinned STO commit. The tests that ran on a reduced copy give the same result before and after: 172 passed, and the same 28 failed because data were left out of the copy. Three test files could not run there. | check | E-302 · [R347](../experiments/R347/NOTES.md) |
 | With the corrected clock bound, one registered prediction of STO fails in one variant. It said that an allowed mass range is narrower than one factor of ten. In the sudden variant it is 1.02 powers of ten wide. In the free-field variant the prediction still holds. The registered conditions that would end the model are not met. | recomputed by a second worker | E-302 · [R347](../experiments/R347/NOTES.md) |
 | A paper of 2025 on the strong scale and clocks gives no stronger bound. It uses the same clock data. | reading | E-302 · [lead](../experiments/R347/lead.md) |
-| A [letter](../experiments/R347/letter.md) for an outside physicist, with one question. | draft, not sent | E-302 |
+| A [letter](../experiments/R347/letter.md) for an outside physicist, with one question. Replaced in [session 53](session-53.md). | draft, not sent | E-302 |
 
 ## What failed or was corrected
 
