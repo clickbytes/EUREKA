@@ -1426,3 +1426,16 @@ for n in 272 274 275 276 277; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: R273, then the fifth wave R278–R281.
+
+## 2026-12-24 · Session 38 · R273
+
+[Summary](FINDINGS/session-38.md). Plan d390c75. Evidence E-228, paper P162. Changed verdicts: FR02 CTX and CTV, FR08 STA, FR09 TOR, FR14 PRJ and GAL, FR16 ISO, FR18 CLS, FR21 FLB and FNC.
+
+Unresolved: 34 entries of the premise list among those tried, each with its obstacle in [open verdicts](reconstruction/OPEN-VERDICTS.md).
+
+~~~sh
+.venv/bin/python experiments/R273/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: the fifth wave R278–R281.

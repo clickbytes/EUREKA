@@ -1,0 +1,7 @@
+cmd: .venv/bin/python experiments/R273/check.py
+base: 895b5d8; head: 061a054
+Python 3.12.16
+sympy 1.14.0
+PASS R273 (F01-F05 and internal review checks)
+exit 0 ; seconds 7
+registry json ok

@@ -1,0 +1,155 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P162 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Which open verdicts can be decided?}
+\textit{Removal tests for 44 undecided assumptions in a set of conditional reconstructions}
+
+\heading{Abstract}
+This project rebuilds known laws of physics from listed assumptions and tests which of them can be removed. At one fixed state of its records, 44 such tests were undecided. We read each against the wording of its law and its full assumption list. After an internal review, 3 assumptions are needed, 9 are redundant and 32 stay open. The needed ones are static sources for the inverse-square law, exact invariance of the whole action for energy balance at infinite limiting speed, and a finite number of field components for the spin rule. The redundant ones include continuity of the changes of frame, and the rule that translations, rotations and boosts combine up to a phase. We also show that relativistic motion admits no central force law that closes all orbits near every stable circle, when a stable circle exists, or a non-circular orbit with nonzero angular momentum whose radius stays between two positive values for all times. Two of the decided rows hold only for a reworded premise. All results are conditional. The ingredients are known mathematics and physics, and no novelty is claimed.
+
+\heading{Question, words and scope}
+A \textit{case} is one law with its assumption list, named FR01 to FR45. An assumption is a \textit{premise}. A premise is \textit{needed} when a model drops it, keeps every other premise of the case and breaks the law. It is \textit{redundant} when the law is proved from the others. Otherwise it is \textit{unresolved}. The table of verdicts is the \textit{ledger}; the version used is that of commit 895b5d8, copied byte for byte into the run. An entry is a premise in one case. A verdict holds for that case's wording and list only. Two redundant premises need not be redundant together. No simulation and no measurement was used.
+
+\heading{Prior knowledge}
+The earlier verdicts were visible, so nothing here is blind. The arguments are those of Cauchy's functional equation, Noether's theorem, Bargmann's phase rule, Bertrand's closed orbits and the theory of line bundles. No targeted search for prior work was made beyond one existence theorem [1].
+
+\heading{Premise tags used below}
+\textbf{HOM} space and time are the same everywhere. \textbf{REL} frame changes form a group. \textbf{UNQ} one change of frame per velocity, velocities filling an interval $V$. \textbf{ISO} no preferred direction (mirror symmetry in one dimension). \textbf{ACT} the laws follow from an action whose charges are energy and momentum. \textbf{LOC} local field equations. \textbf{STR} the action is strictly invariant, not only up to a constant. \textbf{SEP} bodies free before and after. \textbf{WHL} one action covers the whole process. \textbf{CLS} all participants listed. \textbf{GBO} free wave evolution is covariant under Galilean boosts. \textbf{DEN} boosts carry $|\psi|^2$ along. \textbf{STA} static or slow sources. \textbf{FNC} finitely many field components.
+
+Registry assumptions: A01 the ledger and case wording; A02 frame changes (HOM, REL, UNQ, ISO); A03 a whole-process action strictly invariant under shifts, finite, with force dying out; A04 free waves (linear, norm keeping, translation and rotation invariant, GBO, DEN, one component); A05 central position-only force in flat space with relativistic motion.
+
+\newpage\banner{F01 / THE ACTION PREMISE}
+\titleline{Five entries, none decided}
+Cases: mass and energy (FR01), light (FR06), one metric (FR17), gauge interactions (FR24), the radiation formula (FR44).
+
+\heading{Light: a model that fails}
+Drop ACT and add to Maxwell's equations a term with no action ($K=1$):
+\[
+\partial_\mu F^{\mu\nu}+\kappa\,{}^*F^{\nu\mu}A_\mu=0,\qquad F=dA .
+\]
+The coupling $\kappa$ is a pure number. The divergence gives ${}^*F^{\nu\mu}F_{\mu\nu}=0$, that is ${\bf E\cdot B}=0$, and then the Maxwell stress tensor is conserved with energy not negative. Linearly polarised plane waves solve it; two in quadrature do not. But FR06 also asks for a smooth weak-field limit. With $A_\mu=(-\phi,{\bf a})$, keeping ${\bf E\cdot B}=0$ in time gives
+\[
+\boxed{\kappa\phi=\frac{{\bf B}\cdot\nabla\times{\bf B}-{\bf E}\cdot\nabla\times{\bf E}+\kappa{\bf B}\cdot({\bf a}\times{\bf E})}{B^2}.}
+\]
+For ${\bf E}=0$, ${\bf a}=\varepsilon z\nabla(y+xz)$ (data from the review) Gauss's law holds and $\kappa\phi=1/(1+z^2)$ for every $\varepsilon$. The departure from Maxwell is first order in the field. So this is not a countermodel. \textit{Missing:} a model without an action with smooth weak fields, or a proof.
+
+\heading{Mass and energy: the wording decides}
+The derivation of $E_0=m/K-B$ and of the release law uses conservation and the free motion of each body. If the conserved energy and momentum are the charges of the free actions, ACT adds nothing that is used. If they may be any conserved, additive, correctly transforming quantities, ACT is needed: take free actions $-A_X\sqrt{1-v^2}$ and reactions conserving $\sum w_XA_X\gamma(1,{\bf v})$. A body with $A=3$, $w=1$ at rest decays into two with $A=1$, $w=6/5$, $\gamma=5/4$. The kinetic energy released is $1/2$, while $-\Delta\sum m=1$.
+
+\heading{The other three}
+\textit{FR17:} without an action nothing ties a source to the response of the metric. \textit{FR24:} equations $\partial_\nu F^{a\,\nu\mu}+\tfrac12c^a{}_{bc}{}^*F^{b\,\mu\nu}A^c_\nu=0$, $c$ antisymmetric in $bc$, keep one identity per field with no gauge group, but no conserved energy was found, so bounded energy cannot be tested. \textit{FR44:} for linear invariant conserved kernels the field operator should be self-adjoint, so that the gravity equation has an action (standard projector facts, not opened and not checked by the review); no premise says how the source responds.
+
+\newpage\banner{F02 / LOCALITY}
+\titleline{Balance without locality}
+\textbf{Proposition 1.} Let bodies have the action $S_{\rm free}+S_{\rm int}$ (WHL, CLS), where $S_{\rm int}$ is finite, differentiable, unchanged by one common shift of all positions and by a shift of all times (HOM, STR read for the whole action), with no boundary term at infinity, and with forces $F_a(t)=\delta S_{\rm int}/\delta x_a(t)$ that are integrable and die out before and after the event (SEP). Then total momentum and energy are the same before and after.
+
+\textit{Proof.} Motions obey $\dot p_a=F_a$. Invariance under $x_a\to x_a+\varepsilon n$ gives $\int\sum_aF_a\cdot n\,dt=0$. Invariance under $x(t)\to x(t+\varepsilon)$ gives $\int\sum_aF_a\cdot v_a\,dt=0$. For a free body $v\cdot dp=dE$. Hence
+\[
+\boxed{\Delta\sum_a p_a=0,\qquad\Delta\sum_aE_a=0.}
+\]
+$S_{\rm int}$ may couple all times. $\square$
+
+\textit{Reactions.} Let incoming and outgoing lines join at an event point $X=(T,x)$, with $S_{\rm int}$ (event term included) differentiable in $X$, the action stationary in $X$, and invariance when lines and $X$ are shifted together. Define $Q$ by $\delta S_{\rm int}=\int\sum F\cdot\delta x\,dt+Q_x\cdot\delta x+Q_T\delta T$, where $Q_T$ includes the effect of moving the line ends. Stationarity in $X$ and $\dot p=F$ on each half-line give $\sum_{\rm out}p(+\infty)=\sum_{\rm in}p(-\infty)$; the time shift gives $\sum_{\rm out}E(+\infty)=\sum_{\rm in}E(-\infty)$. With several event points a shift moves them all; adding all vertex equations and line integrals, the internal lines cancel.
+
+This is Noether's argument over the whole history. So LOC is redundant in FR12 under these conditions. It gives no conserved quantity at each instant, and it is not proved here for fields. The ledger words STR as strict invariance of the \textit{free} action; the proof needs the whole action, as the case page words it. Under the ledger text both FR12 entries stay unresolved.
+
+\heading{The other four locality entries}
+\textit{Light and gauge fields} (FR06, FR24): no fixed scale forbids a form factor $f(\Box/\Lambda^2)$. Scale-free quadratic kernels keep $k^2=0$. Scale-free nonlinear kernels such as $(F^2)\Box^{-2}(F^2)$ keep the symmetries but are nonlocal in time, and bounded energy has no agreed meaning for them. \textit{Einstein's equations} (FR09): the uniqueness theorem uses a left side that is a function of $g,\partial g,\partial^2g$ at a point, which contains locality; the premise is worded only as ``at most second derivatives''. \textit{One metric} (FR17): locality is not separated from minimal coupling.
+
+\heading{A side fact}
+In $n\ge5$ spacetime dimensions a polynomial vector action without a dimensional constant has no interaction term: with $m$ fields and $k$ derivatives, $m(n-2)/2+k=n$ has no admissible solution with $m\ge3$. It bears on the three-dimensions premise of FR24 and does not settle it, since one and two space dimensions remain.
+
+\newpage\banner{F03 / SMOOTHNESS AND STRUCTURE}
+\titleline{Frames, waves and components}
+\heading{Continuity of frame changes is redundant (FR02, two entries)}
+One space dimension; each change $T$ is a bijection fixing the origin. HOM makes $T$ additive. UNQ and REL make every change send every line with velocity in $V$ to a straight line; this replaces continuity. Three such directions $d_1,d_2,d_1+d_2$ and then $d_1+nd_2$ give $T(sd_1+rd_2)=\alpha(s)e_1+\alpha(r)e_2$ with $\alpha(sn)=\alpha(s)\alpha(n)$. An additive multiplicative nonzero $\alpha$ is the identity, so $T$ is linear. Velocities then transform by M\"obius maps that keep $V$ and have no fixed point unless trivial. With ISO, $V=\mathbb R$ or $(-c,c)$, and $T=\lambda(v)L_K(v)$ with $L_K$ Galilean or Lorentzian. $\lambda$ is a positive homomorphism of the rapidity group and even under the mirror, so $\lambda=1$.
+
+\heading{The phase law is redundant (FR14)}
+Under A04, $U_t=e^{-itg(|P|)}$. Translation symmetry gives $\theta(v,x)=q(v)\cdot x+c(v)$ for the boost phase: otherwise a periodicity argument (with a standard spectral step) makes $g$ constant, against DEN. Then $g(k)-g(k-q(v))=(k-q(v))\cdot v+c'(v)$. Two differences commute, so $q(w)\cdot v=q(v)\cdot w$, hence $q$ is linear; rotations give $q=\mu v$:
+\[
+\boxed{g(k)=\frac{k^2}{2\mu}+E_0 .}
+\]
+So translations, rotations and boosts combine as Galilei up to a phase. The missing speed limit is also redundant: GBO is already Galilean. The one-component premise is used, so these cannot be combined with dropping it.
+
+\heading{Strict invariance is needed (FR12), infinite limiting speed}
+Add the event term $-hT$ at collision time $T$ to free bodies. Shifts in space, rotations and Galilean boosts hold, time shifts hold up to a constant, and $\Delta\sum E=h\ne0$. The free actions stay strictly invariant, so this removes the premise only when it is read for the whole action. The ledger keeps the entry unresolved.
+
+\heading{Finitely many components are needed (FR21)}
+Take fields $\phi_n(x)$, $n$ on the unit future hyperboloid,
+\[
+\phi_n(x)=\int d\mu(p)\sqrt{n\cdot p}\,[a_ne^{-ipx}+b_n^\dagger e^{ipx}],\qquad\{a,a^\dagger\}\ \text{fermionic}.
+\]
+Then $\{\phi_n(x),\phi^\dagger_{n'}(y)\}=\delta(n,n')\,in\cdot\partial[W(x-y)-W(y-x)]$ and $\{\phi,\phi\}=0$, which vanish at spacelike separation. Norm and energy are positive. The rest frame carries every integer spin, including zero, with fermion statistics. One particle then has a continuous label. Whether the premise of free fields can be dropped stays open.
+
+\newpage\banner{F04 / DOMAIN CLAUSES}
+\titleline{Where a law applies}
+\heading{Decided}
+\textit{Static sources are needed} (FR08). Maxwell's equations for a charge proportional to mass, with attraction, keep the flux law and the listed premises. An accelerating source has a field of order $a/r$, so the force is not $1/r^2$. ``Every kind'' means every composition at equal velocity; field momentum counts in conservation. \textit{Redundant:} no torsion in Einstein's equations (FR09; neither side uses it); a complete list of participants in the Boltzmann weight (FR18, given energies of part and bath add with no third term); no preferred direction in the three-dimensions pair (FR16); a path-independent exchange phase (FR21). For the last: with $D\ge3$, line bundles over distinct unordered positions are classified by $\mathbb Z_2$ (standard results), so a curved connection is a flat one plus a force, and the wave still obeys $\psi(Px)=\pm\psi(x)$.
+
+\heading{Open}
+Minimal coupling and one metric (FR09) enter the source law as the earlier run defined it. A negligible cosmological constant (FR16): de Sitter space has flat slices and $\Lambda\ne0$; one would need the empty background to be flat and static. Flatness (FR16): an argument exists on curved space, but two premises have no listed meaning there, and space must be smooth at the charge. Also open: finite speed and self-gravity (FR07), background (FR09), non-rotation and the local gas (FR34).
+
+\heading{Result: no relativistic law closes the orbits (FR45)}
+Let $d(\gamma v)/dt=-f(r)\hat x$, $c=1$, $f\in C^1$, with closure of orbits near every stable circle, and suppose a stable circle exists, or a non-circular orbit with nonzero angular momentum whose radius stays between two positive values for all times (one such orbit implies a stable circle). With $u=1/r$ and $s=v^2$ on circles, the small-oscillation frequency must be one rational $\beta$, so
+\[
+\boxed{\frac{ds}{d\ln u}=\frac{2s(1-s)(2-s-\beta^2)}{2-s}.}
+\]
+The second-order frequency shift, including the change of orbit energy, has numerator of degree five in $s$ with leading coefficient $\pm5\beta^4$, so $s$ must be constant, $s=2-\beta^2$. Then $6s^3-9s^2+6s-4=0$, which has no rational root. Hence no such $f$ exists. The entry on Newton's law stays open: other laws of motion are not decided.
+
+\heading{Result: rotating stars above the limit (FR34)}
+For a rotating equilibrium of a massless gas $P=K\rho^{4/3}$, the virial theorem gives $|W|=3\!\int\! P+2T>U=3\!\int\! P$, while $|W|\le(M/M_*)^{2/3}U$; so $M>M_*$. Such stars exist for small constant rotation by the theorem of Jang and Makino [1], imported. Real electrons have mass, so the ledger entry is unchanged.
+
+\newpage\banner{F05 / THE LEDGER}
+\titleline{All 44 entries}
+\begin{center}\small
+\begin{tabular}{p{34mm}p{42mm}p{68mm}}\toprule
+case and tag & premise & verdict and condition\\ \midrule
+FR08 STA & static sources & needed\\
+FR12 STR & strict invariance & needed: whole action, $K=0$\\
+FR21 FNC & finitely many components & needed\\ \midrule
+FR02 CTX, CTV & continuity (two) & redundant: one space dimension\\
+FR09 TOR & no torsion & redundant: form of the equation\\
+FR12 LOC & locality & redundant: Proposition 1, bodies\\
+FR14 PRJ, GAL & phase law; no speed limit & redundant: one component\\
+FR16 ISO & no preferred direction & redundant: others kept\\
+FR18 CLS & all participants listed & redundant: energies add\\
+FR21 FLB & path-independent phase & redundant: swap symmetry\\ \bottomrule
+\end{tabular}
+\end{center}
+\heading{Eight proposals withdrawn after review}
+FR01 ACT (wording of conservation); FR06 ACT (no smooth weak fields); FR15 SVO (contained in the rule for joint probabilities); FR10 RAY (slowness had been moved to another premise); FR09 MET and MIN (source law); FR16 ZLA and FLT (need new readings).
+
+\heading{The 32 open entries}
+\textit{Wording would decide:} FR01 ACT; FR09 LOC, MET, MIN, SRE; FR15 SVO; FR16 ZLA, FLT; FR34 LFG.\\
+\textit{Cannot be tested inside the list:} FR15 and FR25 OUT (single outcomes); FR40 HOM (mass needs translations); FR33 OPR (no unique two-field version).\\
+\textit{Missing premise or meaning:} FR07 FIN, NSG; FR17 ACT; FR26 MGE; FR32 MCP; FR44 ACT.\\
+\textit{Missing model or proof:} FR06 ACT, LOC; FR09 NBG; FR10 RAY; FR17 BLK, KNT, LOC; FR21 FRF; FR24 ACT, LOC, DIM; FR34 NOR; FR45 NWT.
+
+The grouping is a summary of the obstacles, not a further result. FR12 STR and LOC are decided only for a reworded premise about the whole action: the ledger takes 2 needed and 8 redundant and keeps both unresolved.
+
+\newpage\banner{ROUTES, CHECKS AND LIMITS}
+\titleline{Constraints, failed attempts, next questions}
+\heading{Routes not independent}
+Each verdict uses one argument. The plan asked the internal reviewer to derive F01, F02 and five further items before reading the notes. That was not done; this is a departure from the protocol. The reviewer checked the arguments after reading and recomputed the orbit expansion with separate code. This is a check, not an independent confirmation by another method, and not peer review.
+
+\heading{Experimental position}
+No new measurement and no fit. The verdicts concern which assumptions imply a law inside a stated list. A needed verdict says the list admits another model; it does not say nature realises it. The orbit result concerns exact closure, which no observation shows; the known advance of planetary orbits is not used as a test here.
+
+\heading{Verification}
+\texttt{python experiments/R273/check.py} runs five exact symbolic and rational checks and the reviewer's checks. They cover identities and countermodel algebra. They do not check the topology, the spectral step, function classes or the reading of premises.
+
+\heading{Corrections and failed attempts}
+The first version claimed 4 needed and 16 redundant. The review removed eight. Before that, a model for Newton's law with position-dependent mass was withdrawn (it has no action), as was a model for minimal coupling whose averaged conductance is an integer after all. A first orbit expansion omitted the change of orbit energy; the low-speed limit did not detect it.
+
+\heading{Next questions}
+A field equation without an action whose weak fields are smooth, or a proof that none exists. A second-order, background-dependent divergence-free tensor. A meaning of bounded energy for nonlocal scale-free theories. Laws of motion other than Newton's and the relativistic one that close orbits.
+
+\heading{References}
+\small
+{\sloppy [1] J. Jang, T. Makino, arXiv:1611.02812 (abstract, introduction and Theorems 1 and 2 read; proof not checked).\par}
+Noether's theorem, Lovelock's theorem, spectral synthesis, universal coefficients and configuration-space cohomology are used as standard results; their sources were not opened. Repository records: run R273 and the case pages it names, base commit 895b5d8.
+\finalpage
+\end{document}

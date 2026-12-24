@@ -1895,6 +1895,18 @@ graph TD
     P161_F01 --> P161_F05
     P161_F03 --> P161_F05
     P161_F04 --> P161_F05
+    P162_A01 --> P162_F01
+    P162_A01 --> P162_F02
+    P162_A03 --> P162_F02
+    P162_A01 --> P162_F03
+    P162_A02 --> P162_F03
+    P162_A04 --> P162_F03
+    P162_A01 --> P162_F04
+    P162_A05 --> P162_F04
+    P162_F01 --> P162_F05
+    P162_F02 --> P162_F05
+    P162_F03 --> P162_F05
+    P162_F04 --> P162_F05
     P163_A01 --> P163_F01
     P163_A02 --> P163_F02
     P163_A03 --> P163_F03
@@ -4206,6 +4218,22 @@ graph TD
 | F03 | Common models | CONDITIONAL | 22 of 134 for one system (shown); about 70 for one matter and light (judged); 84 for separate sectors (argued) | all three are lower bounds, not maxima; the 70 is an estimate | R272 |
 | F04 | Independence | CONDITIONAL | 84 = 25 dependent + 28 independent (26 without two weak claims) + 31 unresolved; at most 20 dependent removable together | relative to the set of 84; variants argued, not machine checked | R272 |
 | F05 | Smallest number | UNRESOLVED | smallest number of laws unknown; ranked candidates | judgement | R272 |
+
+## [P162](../papers/P162/paper.pdf) · revision 1
+
+- **A01** The ledger and case wording at commit 895b5d8; a verdict holds for one case's premise list and statement.
+- **A02** Homogeneity, frame changes forming a group, one change per velocity in an interval, mirror symmetry; one space dimension.
+- **A03** A whole-process action of finitely many bodies, finite and differentiable, strictly invariant under space and time shifts, no boundary term at infinity, forces integrable and dying out.
+- **A04** Linear norm-keeping free wave of one component in three dimensions, translation and rotation invariant, covariant under Galilean boosts that carry the density.
+- **A05** Central static position-only C1 force in flat space with relativistic motion, a stable circle exists, or a non-circular orbit with nonzero angular momentum whose radius stays between two positive values for all times, closure near every stable circle.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Action premise | UNRESOLVED | kappa phi = [B.curl B - E.curl E + kappa B.(a x E)]/B^2 for the no-action light equations | shows that the model has no smooth weak-field limit; all five action entries stay open | R273 |
+| F02 | Locality | CONDITIONAL | Delta sum p = 0 and Delta sum E = 0 without locality | bodies; strict invariance of the whole action; four other locality entries open | R273 |
+| F03 | Smoothness and structure | CONDITIONAL | frame changes linear without continuity; g(k)=k^2/2mu+E0 without the phase law; event term -hT breaks energy balance at K=0; infinitely many components allow spin-0 fermions | 1+1 dimensions for frames; one-component waves; free fields for the component model | R273 |
+| F04 | Domain clauses | CONDITIONAL | ds/dln u = 2s(1-s)(2-s-beta^2)/(2-s) and no central force closes all near-circle relativistic orbits; static sources needed; rotating massless gas has M>M* | C1 forces; existence of rotating stars imported from Jang and Makino | R273 |
+| F05 | Ledger | CONDITIONAL | 44 entries: 3 needed, 9 redundant, 32 unresolved | ledger at 895b5d8; conditions per row in the run notes | R273 |
 
 ## [P163](../papers/P163/paper.pdf) · revision 1
 
