@@ -171,6 +171,8 @@ flowchart LR
 | FR66 no copying of quantum states | [R291](../experiments/R291/PLAN.md) |
 | FR67 momentum of light in a medium | [R292](../experiments/R292/PLAN.md) |
 | FR68 spectrum of old heat radiation | [R293](../experiments/R293/PLAN.md) |
+| FR69 charge and slow light | [R294](../experiments/R294/PLAN.md) |
+| FR70 strength of a force and scale | [R295](../experiments/R295/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 

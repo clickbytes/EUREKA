@@ -1,0 +1,58 @@
+{
+  "paper": "P182",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Start: Boltzmann weight at one temperature, the energy of light equals a constant times its frequency, the same action values and state counts at every frequency, and the same temperature over redshift factor at all last-contact places of a ray.",
+    "A02": "Way: light rays exist and are the rays of one wave phase on the cone of one smooth metric; no quantum is made, lost or passed to another ray or frequency; the energy of light stays a fixed constant times its frequency.",
+    "A03": "Countermodels that change one premise of A01 or A02 and keep the others.",
+    "A04": "Free Maxwell theory in a uniform flat universe."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Preservation",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02"],
+      "expression": "dn/dlambda=0 along rays; n_o(w)=n_th(w/T_o) with T_o=T_s/(1+z)",
+      "domain": "one direction; short waves; Liouville's theorem imported",
+      "check": "R293"
+    },
+    {
+      "id": "F02",
+      "model": "What is not needed",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "A04"],
+      "expression": "no field equation, balance, symmetry or Planck law; Maxwell modes in conformal time obey A''+c^2 k^2 A=0",
+      "domain": "the conformal statement holds for four space-time dimensions and uniform flat space; rays stay unresolved in general",
+      "check": "R293"
+    },
+    {
+      "id": "F03",
+      "model": "Distortions",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01", "P176/F01"],
+      "expression": "n=(1-p)n0(x)+(p/8)n0(x/2) with x=lambda0 w/(kB T); tired light reads s^3 n0(s lambda0 nu/(kB T_s)) by quantum energy or n0(lambda0 w/(kB T_s))/s by wave frequency",
+      "domain": "countermodels; no mechanism is claimed for the quantum-moving rule",
+      "check": "R293"
+    },
+    {
+      "id": "F04",
+      "model": "Coherence and price",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F03", "P176/F02", "P132/F02", "P118/F02"],
+      "expression": "324 to 328 base premises: EIK, FRE, SPA, TSL new to the ledger at a276b31",
+      "domain": "bookkeeping of premises; not a physical law",
+      "check": "R293"
+    },
+    {
+      "id": "F05",
+      "model": "Temperature at redshift",
+      "status": "CONDITIONAL",
+      "parents": ["F01"],
+      "expression": "T(z)=T0(1+z); 5.13+-0.06 K measured at z=0.89 against 5.156 K",
+      "domain": "uniform isotropic universe; comoving cloud and observer; molecules excited by radiation alone; abstracts read",
+      "check": "R293"
+    }
+  ]
+}

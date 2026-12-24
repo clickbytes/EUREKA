@@ -1,0 +1,45 @@
+\titleline{Why can an unknown quantum state not be copied?}
+\small
+All results are conditional on the premises named; the ingredients are known. $\tau(\chi)=\chi\chi^\dagger$, $e_0$ blank, $\mu$ device state, finite dimension. HSP states are vectors; TNS tensor product; LDV linear devices; DST no device raises distinguishability.
+\heading{F01 \quad Two routes}
+\[
+ \boxed{a\otimes a\otimes\mu_a+b\otimes b\otimes\mu_b\ne(a+b)\otimes(a+b)\otimes\mu}\qquad(\text{HSP, TNS, LDV; }a,b\text{ independent}).
+\]
+\[
+ \boxed{F\Big(\sum_aq_a\tau(\chi_a)\Big)=\sum_aq_aF(\tau(\chi_a))}\qquad(\text{ENT, NOS, CDV, outcome rule}).
+\]
+\heading{F02 \quad Independence}
+\[
+ \boxed{\text{LDV}+\text{NRM}\ \Rightarrow\ \text{DST}\ \Leftarrow\ \text{route 2 (pure outputs)};\quad\text{neither reverses.}}
+\]
+\heading{F03 \quad What can be copied (TNS, linear devices that are allowed)}
+\[
+ \boxed{\text{surely (norms kept): orthogonal states;\quad sometimes: linearly independent states.}}
+\]
+\[
+ \boxed{\bar F_{1\to2}^{\rm qubit}\le\frac56}\qquad(\text{complex space, affine on }\rho,\ \text{outputs states, average over inputs}).
+\]
+\heading{F04 \quad Needed premises, within each route}
+\[
+ \boxed{\{\text{TNS},\text{LDV}\},\quad\{\text{TNS},\text{DST}\},\quad\{\text{NOS},\text{CDV},\text{CRT}\};\qquad\text{HSP, TNS, ALU}\Rightarrow\text{ENT}^*.}
+\]
+{\footnotesize $^*$given that one product state can be prepared.}
+\heading{F05 \quad Three inputs do not test the bound}
+\[
+ \boxed{F_{z,x,y}=\tfrac7{12}+\tfrac{\sqrt3}{12}+\tfrac{\sqrt2}6\approx0.963\quad\text{by one linear device.}}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & copies? & what is missing\\ \hline
+quantum theory & orthogonal sets only & --\\
+norm-keeping nonlinear device & every state & linearity, DST, no signalling\\
+$\rho\mapsto\rho\otimes\rho$ & every lone pure state & conditional-state rule\\
+direct sum of two systems & $(\psi,\psi)/\sqrt2$ & tensor product\\
+uniform chances & vectors only & certainty\\
+classical sharp states & every sharp state & (nothing to tell apart)\\
+classical probabilities, linear & broadcast only & --\\
+Bu\v{z}ek--Hillery & imperfect, $F=5/6$ & --\\
+\end{tabular}
+\end{center}
+Unresolved: HSP; ALU, SVO, OUT, TNS in route 2. Measured: $0.81,0.80,0.81\ (\pm0.01)$, a test of $5/6$ only with rotation symmetry assumed.

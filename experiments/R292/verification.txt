@@ -1,0 +1,7 @@
+F01 ok
+F02 ok
+F03 ok
+F04 ok, ledger entries at a276b31: 344
+F05 ok
+PASS R292 independent review
+PASS R292

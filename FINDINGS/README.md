@@ -6,6 +6,8 @@
 
 [**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
 
+[Session 42 · Questions left open by finished cases](session-42.md) · [FR65](../reconstruction/FR65.md)–[FR68](../reconstruction/FR68.md) · [P179](../papers/P179/paper.pdf)–[P182](../papers/P182/paper.pdf)
+
 [Session 41 · Why is the list so hard to shorten?](session-41.md) · [Synthesis of 62 cases](../reconstruction/SYNTHESIS-4.md) · [FR63](../reconstruction/FR63.md) · [FR64](../reconstruction/FR64.md) · [P176](../papers/P176/paper.pdf)–[P178](../papers/P178/paper.pdf)
 
 [Session 40 · Do the rows fit together?](session-40.md) · [Independence](../reconstruction/INDEPENDENCE.md) · [FR59](../reconstruction/FR59.md)–[FR62](../reconstruction/FR62.md) · [P171](../papers/P171/paper.pdf)–[P175](../papers/P175/paper.pdf)

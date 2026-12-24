@@ -1482,3 +1482,20 @@ for n in 287 288 289; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: finish R290–R293.
+
+## 2026-12-24 · Session 42 · R290–R293
+
+[Summary](FINDINGS/session-42.md). Plan 37a317e. Evidence E-245–248, papers P179–P182.
+
+Changed older entry: FR10 has the additional premise FRE and a dated note. The count of R289 was made before this change.
+
+Unresolved: whether the operations in the no-signalling premise of FR15 can be carried out (this decides its verdict on ENT); the value per step in a medium without the rule KMR (FR67); whether FRE and EIK follow from registered free-field entries; how many of the counted premises can hold together.
+
+For the author to decide: the five choices in SYNTHESIS-4.
+
+~~~sh
+for n in 290 291 292 293; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: decide the five choices, or freeze a protocol for "why closed systems become thermal" (level 3).
