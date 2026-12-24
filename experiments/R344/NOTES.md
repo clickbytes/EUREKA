@@ -31,3 +31,5 @@ Weakest step: the reading of earlier authors is mostly search summaries and memo
 ## F03 · Decisions for the author
 
 [decisions.md](decisions.md), 8 decisions.
+
+2026-12-24, after [R346](../R346/NOTES.md): item 8 of [decisions.md](decisions.md) is settled inside the project (two reviews), and footnote [a] of P186 no longer says that a quark part is removed twice.
