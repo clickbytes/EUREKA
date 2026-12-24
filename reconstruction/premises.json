@@ -1638,6 +1638,91 @@
    "text": "The coupling is weak and rates follow the golden rule",
    "origin": "imported",
    "class": "domain"
+  },
+  "HSL": {
+   "text": "Energy density and heat flow are the only slow quantities of the body",
+   "origin": "new",
+   "class": "domain"
+  },
+  "RTL": {
+   "text": "The rate of change of each slow quantity is fixed by the present local values and finitely many of their slopes",
+   "origin": "new",
+   "class": "law"
+  },
+  "EXA": {
+   "text": "The law holds as written at all wavelengths and times",
+   "origin": "new",
+   "class": "domain"
+  },
+  "EXE": {
+   "text": "The entropy depends on the heat flow too, is largest without it, and flows as heat flux over temperature",
+   "origin": "new",
+   "class": "law"
+  },
+  "VMR": {
+   "text": "The voltmeter reads the potential at which the condensate rests",
+   "origin": "new",
+   "class": "domain"
+  },
+  "EQS": {
+   "text": "Deep in each piece the condensate rests at one electrochemical potential, undisturbed by the junction current",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NJS": {
+   "text": "The junction has no dynamical variable of its own, and its law has period 2π in the phase difference",
+   "origin": "new",
+   "class": "law"
+  },
+  "SST": {
+   "text": "The voltage at the junction repeats once per turn of the phase difference",
+   "origin": "new",
+   "class": "domain"
+  },
+  "HR1": {
+   "text": "The current has a nonzero first harmonic in the phase difference",
+   "origin": "new",
+   "class": "domain"
+  },
+  "WTR": {
+   "text": "Both energy readings are exact, and W is their difference",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NFB": {
+   "text": "What is done between the readings does not depend on the result of the first one",
+   "origin": "new",
+   "class": "domain"
+  },
+  "FUL": {
+   "text": "The start gives weight to every state on which the motion acts",
+   "origin": "new",
+   "class": "domain"
+  },
+  "MVL": {
+   "text": "The velocity is that of the matter itself, and the loop moves with it",
+   "origin": "new",
+   "class": "law"
+  },
+  "ISP": {
+   "text": "The only internal force is the gradient of a pressure",
+   "origin": "new",
+   "class": "domain"
+  },
+  "BAR": {
+   "text": "The pressure depends on the density alone",
+   "origin": "new",
+   "class": "domain"
+  },
+  "PTF": {
+   "text": "Every other force per unit mass has a single-valued potential",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SMF": {
+   "text": "The motion is smooth and the loop stays a closed smooth loop",
+   "origin": "new",
+   "class": "domain"
   }
  },
  "laws": {
@@ -4374,6 +4459,234 @@
     "NOR": [
      "UNRESOLVED",
      "experiments/R281/F05.md"
+    ]
+   }
+  },
+  "FR59": {
+   "title": "Heat with a finite speed",
+   "answer": "If energy density and heat flow are the only slow quantities and their rates are fixed by the present local values, the heat flow relaxes with one time and temperature has a finite front speed. It stays at or below the invariant speed if effects follow causes for every steadily moving observer. The second law then needs an entropy that depends on the heat flow.",
+   "status": "reviewed",
+   "page": "reconstruction/FR59.md",
+   "run": "experiments/R283/RUN-001.md",
+   "review": "experiments/R283/review.md",
+   "verdicts": {
+    "HSL": [
+     "NEEDED",
+     "experiments/R283/F01.md"
+    ],
+    "RTL": [
+     "NEEDED",
+     "experiments/R283/F01.md"
+    ],
+    "EXA": [
+     "NEEDED",
+     "experiments/R283/F02.md"
+    ],
+    "EXE": [
+     "NEEDED",
+     "experiments/R283/F03.md"
+    ],
+    "TRN": [
+     "NEEDED",
+     "experiments/R283/F01.md"
+    ],
+    "LRS": [
+     "NEEDED",
+     "experiments/R283/F01.md"
+    ],
+    "ISO": [
+     "NEEDED",
+     "experiments/R283/F01.md"
+    ],
+    "DEC": [
+     "NEEDED",
+     "experiments/R283/F01.md"
+    ],
+    "EAF": [
+     "NEEDED",
+     "experiments/R283/F02.md"
+    ],
+    "CAU": [
+     "NEEDED",
+     "experiments/R283/F02.md"
+    ],
+    "REL": [
+     "NEEDED",
+     "experiments/R283/F02.md"
+    ],
+    "FIN": [
+     "NEEDED",
+     "experiments/R283/F02.md"
+    ],
+    "SLL": [
+     "REDUNDANT",
+     "experiments/R283/F03.md"
+    ],
+    "MIR": [
+     "REDUNDANT",
+     "experiments/R283/F01.md"
+    ],
+    "BOO": [
+     "UNRESOLVED",
+     "experiments/R283/F02.md"
+    ]
+   }
+  },
+  "FR60": {
+   "title": "Frequency of a superconducting junction",
+   "answer": "At constant voltage the phase difference of two superconductors turns 2eV/h times a second, for any shape of the current law. The premise that the junction has no variable of its own nearly restates the result. The proof covers pieces that are not coupled.",
+   "status": "reviewed",
+   "page": "reconstruction/FR60.md",
+   "run": "experiments/R284/RUN-001.md",
+   "review": "experiments/R284/review.md",
+   "verdicts": {
+    "EGN": [
+     "NEEDED",
+     "experiments/R284/F02.md"
+    ],
+    "VMR": [
+     "NEEDED",
+     "experiments/R284/F02.md"
+    ],
+    "EQS": [
+     "UNRESOLVED",
+     "experiments/R284/F01.md"
+    ],
+    "NJS": [
+     "NEEDED",
+     "experiments/R284/F02.md"
+    ],
+    "SST": [
+     "NEEDED",
+     "experiments/R284/F02.md"
+    ],
+    "HR1": [
+     "NEEDED",
+     "experiments/R284/F02.md"
+    ],
+    "SNG": [
+     "NEEDED",
+     "experiments/R284/F02.md"
+    ],
+    "PRS": [
+     "NEEDED",
+     "experiments/R284/F03.md"
+    ],
+    "MCP": [
+     "NEEDED",
+     "experiments/R284/F02.md"
+    ],
+    "OPR": [
+     "UNRESOLVED",
+     "experiments/R284/F02.md"
+    ],
+    "CHF": [
+     "UNRESOLVED",
+     "experiments/R284/F02.md"
+    ],
+    "CHG": [
+     "UNRESOLVED",
+     "experiments/R284/F02.md"
+    ],
+    "NZR": [
+     "UNRESOLVED",
+     "experiments/R284/F02.md"
+    ]
+   }
+  },
+  "FR61": {
+   "title": "Work and free energy",
+   "answer": "For a thermal start and two exact energy readings the average of exp(-W/kT) equals exp(-ΔF/kT), however fast the process, if the motion keeps the count of states, does not depend on the first reading, every state has weight at the start and every run is counted. The second law follows on average only.",
+   "status": "reviewed",
+   "page": "reconstruction/FR61.md",
+   "run": "experiments/R285/RUN-001.md",
+   "review": "experiments/R285/review.md",
+   "verdicts": {
+    "CSB": [
+     "NEEDED",
+     "experiments/R285/F04.md"
+    ],
+    "WTR": [
+     "NEEDED",
+     "experiments/R285/F04.md"
+    ],
+    "NFB": [
+     "NEEDED",
+     "experiments/R285/F04.md"
+    ],
+    "MES": [
+     "NEEDED",
+     "experiments/R285/F04.md"
+    ],
+    "FUL": [
+     "NEEDED",
+     "experiments/R285/F04.md"
+    ],
+    "RUN": [
+     "NEEDED",
+     "experiments/R285/F04.md"
+    ],
+    "TPO": [
+     "NEEDED",
+     "experiments/R285/F04.md"
+    ],
+    "TRS": [
+     "NEEDED",
+     "experiments/R285/F02.md"
+    ],
+    "NRM": [
+     "REDUNDANT",
+     "experiments/R285/F01.md"
+    ]
+   }
+  },
+  "FR62": {
+   "title": "Circulation in an ideal fluid",
+   "answer": "The circulation around a loop that moves with the matter does not change if each parcel obeys Newton’s law, the only internal force is a pressure that depends on density alone, and other forces have a potential. The symmetry of exchanging parcel labels gives the same result and is not a separate reason.",
+   "status": "reviewed",
+   "page": "reconstruction/FR62.md",
+   "run": "experiments/R286/RUN-001.md",
+   "review": "experiments/R286/review.md",
+   "verdicts": {
+    "NWT": [
+     "NEEDED",
+     "experiments/R286/F01.md"
+    ],
+    "MVL": [
+     "NEEDED",
+     "experiments/R286/F01.md"
+    ],
+    "ISP": [
+     "NEEDED",
+     "experiments/R286/F01.md"
+    ],
+    "BAR": [
+     "NEEDED",
+     "experiments/R286/F01.md"
+    ],
+    "PTF": [
+     "NEEDED",
+     "experiments/R286/F01.md"
+    ],
+    "SMF": [
+     "UNRESOLVED",
+     "experiments/R286/F01.md"
+    ],
+    "INC": [
+     "REDUNDANT",
+     "experiments/R286/F01.md"
+    ],
+    "GIL": [
+     "REDUNDANT",
+     "experiments/R286/F01.md"
+    ],
+    "ISO": [
+     "REDUNDANT",
+     "experiments/R286/F01.md"
+    ],
+    "DIM": [
+     "REDUNDANT",
+     "experiments/R286/F01.md"
     ]
    }
   }

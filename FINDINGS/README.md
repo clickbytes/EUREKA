@@ -6,6 +6,8 @@
 
 [**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
 
+[Session 40 · Do the rows fit together?](session-40.md) · [Independence](../reconstruction/INDEPENDENCE.md) · [FR59](../reconstruction/FR59.md)–[FR62](../reconstruction/FR62.md) · [P171](../papers/P171/paper.pdf)–[P175](../papers/P175/paper.pdf)
+
 [Session 39 · Entries that few cases hold in place](session-39.md) · [FR55](../reconstruction/FR55.md)–[FR58](../reconstruction/FR58.md) · [P167](../papers/P167/paper.pdf)–[P170](../papers/P170/paper.pdf)
 
 [Session 38 · Which open verdicts can be decided?](session-38.md) · [Open verdicts](../reconstruction/OPEN-VERDICTS.md) · [P162](../papers/P162/paper.pdf)

@@ -1,0 +1,211 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P173 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\tr}{\operatorname{tr}}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What fixes the frequency of a junction of two superconductors?}
+\textit{Phase rate, exactness, the charge of pairs and one constant: a conditional reconstruction}
+
+\heading{Abstract}
+We ask which premises make the current between two superconductors at a voltage difference $V$ oscillate at $2e|V|/h$. A condensate at rest at a potential turns its phase at a rate set by the energy per removed object. With a junction that is the same after one turn of the phase difference, a voltage that repeats once per turn and no other source, all spectral lines are multiples of $|qV|/h$. The assumption on the junction is close to the conclusion, and gauge symmetry does not supply it. That the charge is $2e$ is the input that electrons pair. All results are conditional, and the phase rate is proved only for decoupled pieces. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Josephson derived the voltage--frequency relation from a tunnelling model in 1962, Anderson related the phase rate to the chemical potential, and Shapiro saw voltage steps under radiation. These are recalled from memory; no historical source was opened. The forbidden inputs are the two Josephson relations and the value $2e$ as an unexamined premise. The flux step (case FR33) and the Hall step (FR32) are compared. STO was not searched.
+Assumed and not tested: complex state space, linear unitary evolution, a density matrix for a resting piece.
+
+\heading{Definitions}
+$N_j$ electron number of piece $j=1,2$; $N_e$ electrons in the condensed object; $\Psi_j$ the condensate field; $\bar\mu_j$ electrochemical potential per electron (J), which contains $-e\phi_j$; $e>0$; $q=-N_ee$; $\lambda$ (J\,s) the constant of the energy relation, $h=2\pi\lambda$; $\mathbf A$ vector potential;
+\[
+ V=\frac{\bar\mu_2-\bar\mu_1}{e}-\partial_t\!\int_1^2\mathbf A\cdot d\mathbf l,\qquad
+ \gamma=\arg\langle\Psi_1^\dagger\Psi_2\rangle-\frac q\lambda\int_1^2\mathbf A\cdot d\mathbf l .
+\]
+$\bar V$ is the mean of $V$ over a period; $f=|q\bar V|/h$.
+
+\heading{Premises}
+\textbf{EGN} energy is $\lambda$ times the generator of evolution. \textbf{CHG} electron number is conserved. \textbf{OPR} one complex field describes each piece deep inside. \textbf{CHF} that field removes $N_e$ electrons. \textbf{NZR} it does not vanish. \textbf{EQS} each piece rests at one $\bar\mu_j$, undisturbed by the junction current. \textbf{VMR} the voltmeter reads that $\bar\mu_j$. \textbf{NJS} the junction has no dynamical variable of its own, and its law has period $2\pi$ in $\gamma$. \textbf{SST} the voltage repeats once per turn of $\gamma$. \textbf{SNG} no other source interferes (the list's wording; here the dc bias is not counted, and the use is wider than interfering radiation). \textbf{HR1} the current has a first harmonic in $\gamma$. \textbf{PRS} the objects are electron pairs. \textbf{MCP} charge couples minimally to the potentials. \textbf{SAM} both samples of a comparison carry electrons of one charge. EQS, VMR, NJS, SST, HR1, SAM and the joint linear space \textbf{JSS} of R268 are new to the premise list.
+
+A premise is called \textsc{needed} for a result when a model breaks it, keeps the other listed premises and breaks the result. It is \textsc{redundant} only with a proof, and otherwise \textsc{unresolved}. Verdicts hold within the listed set.
+
+Registry models: A01 (F01), A02 (F02), A03 (F03), A04 (F04). F05 is the matrix and experiment.
+
+\newpage\banner{F01 / THE PHASE RATE}
+\titleline{From the energy of one removed object}
+\textbf{Proposition 1.} Take the two pieces without the junction coupling. With EGN, CHG, CHF, NZR and EQS,
+\[
+ \boxed{\langle\Psi_j\rangle(t)=\langle\Psi_j\rangle(0)\,e^{-iN_e\bar\mu_jt/\lambda}.}
+\]
+\textit{Proof.} Put $K=H-\bar\mu N$. Since $[H,N]=0$, $e^{iHt/\lambda}=e^{iKt/\lambda}e^{i\bar\mu Nt/\lambda}$. From $[N,\Psi]=-N_e\Psi$ follows $e^{i\bar\mu Nt/\lambda}\Psi e^{-i\bar\mu Nt/\lambda}=e^{-iN_e\bar\mu t/\lambda}\Psi$. The remaining evolution by $K$ drops out of the trace because the state commutes with $K$. $\square$
+
+No large-number approximation is used. A state with $\langle\Psi\rangle\ne0$ that commutes with $K$ mixes states of $N$ and $N-N_e$ electrons with $E_N-E_{N-N_e}=N_e\bar\mu$. Over a wide spread of $N$ this holds only approximately and the phase spreads. With VMR and $\gamma=\theta_2-\theta_1$,
+\[
+ \boxed{\dot\gamma=-\frac{N_e(\bar\mu_2-\bar\mu_1)}{\lambda}=\frac{qV}{\lambda}.}
+\]
+The units are C\,V/(J\,s)$=$s$^{-1}$.
+
+\heading{Varying voltage and fixed charge}
+If $H(t)=K+\bar\mu(t)N$ with a state stationary under $K$, the same steps give the phase $-N_e\int\bar\mu\,dt/\lambda$, so the rate $qV(t)/\lambda$ still holds. A nonzero $\langle\Psi_j\rangle$ needs a superposition of charges. At fixed total charge use $\Psi_1^\dagger\Psi_2$: for a state stationary under $H-\bar\mu_1N_1-\bar\mu_2N_2$ the same proof gives the rate of $\gamma=\arg\langle\Psi_1^\dagger\Psi_2\rangle$.
+
+\heading{What is not proved}
+The proposition has no junction coupling. With coupling it is used as a limit, large pieces and weak coupling, which is not proved here.
+
+\heading{Gauge symmetry}
+Under $\mathbf A\to\mathbf A+\nabla\chi$, $\phi\to\phi-\partial_t\chi$, $\theta\to\theta+q\chi/\lambda$ (MCP), $\gamma$ is unchanged and $\dot\gamma=qV/\lambda$ with the full $V$. Gauge symmetry lets the pieces couple only through $\gamma$ and makes potentials and induced emf one $V$. It does not fix the rate or the period of the current. For a steady electrochemical difference MCP is not used: there $q$ is a count of electrons.
+
+\heading{Neutral condensates}
+With $N_a$ atoms per object and $\mu_a$ per atom, $f=N_a|\Delta\mu_a|/h$; no charge appears. For superfluid $^3$He pairs $\Delta\mu_a=m_3\Delta P/\rho$, so $f=2m_3|\Delta P|/\rho h$. Pereverzev et al.\ [1] (abstract) state $f=(\mu_2-\mu_1)/h$ per particle and a sound frequency proportional to the pressure difference.
+
+\heading{Scope of the leads}
+The part of EQS that says ``undisturbed by the junction current'' is not a definition; it carries the unproved coupled limit. At fixed total charge, NZR in the pieces reads $\langle\Psi_1^\dagger\Psi_2\rangle\ne0$. No field outside the two pieces enters the proof. Given VMR, nothing is needed about the condensate in the leads. Vortices that cross a lead are a failure of VMR: the meter then reads a mean voltage different from that of the pieces.
+
+\newpage\banner{F02 / WHAT CAN CORRECT IT}
+\titleline{The lines of the junction}
+\textbf{Proposition 2.} Add NJS, SST, SNG. Every junction observable has lines only at whole multiples of
+\[
+ \boxed{f=\frac{|q\bar V|}{h}.}
+\]
+For a constant voltage the current has the line at $f$ itself if and only if HR1 holds.
+
+\textit{Proof.} By NJS and SNG an observable is $F(\gamma,\dot\gamma)$, of period $2\pi$ in $\gamma$, with no other time dependence. By SST, $T=1/f$ satisfies $\gamma(t+T)=\gamma(t)\pm2\pi$ and $\dot\gamma(t+T)=\dot\gamma(t)$. $\square$
+
+\textbf{NJS is nearly the result.} At constant voltage, period $2\pi$ in $\gamma$ is period $1/f$. That period is assumed, not derived.
+
+The shape of $I(\gamma)$, dependence on $\dot\gamma$, barrier material, gap, critical current, size and temperature do not enter the proof, as long as the premises hold. A circuit acts through $V(t)$; under SST it changes the waveform, not the period.
+
+\heading{Gauge symmetry allows a period of $4\pi$}
+Electrons carry charge $-e$, and their phase turns by half of $\gamma$. Gauge symmetry gives $H(\gamma+2\pi)=UH(\gamma)U^\dagger$ with a fixed unitary $U$, or $U=1$ in another gauge. The set of levels then has period $2\pi$; one continued level need not return.
+
+\textit{Countermodel.} Two Majorana states (standard fractional-junction model, source not opened): $H=E_M\cos(\gamma/2)\sigma_z$, $H(\gamma+2\pi)=\sigma_xH\sigma_x$. If the local parity $\sigma_z$ is conserved, $I\propto\sin(\gamma/2)$. With an ordinary channel $I_1\sin\gamma$ in parallel, HR1 holds and there is a line at $f/2$. All other premises hold. NJS is the only listed premise that excludes this.
+
+A strictly periodic Hamiltonian can also have levels that exchange: $E\cos\frac\gamma2\,(\cos\frac\gamma2\sigma_z+\sin\frac\gamma2\sigma_x)$ has a continued level $E\cos(\gamma/2)$. This shows the levels only.
+
+\heading{A sufficient ground for a $2\pi$-periodic current}
+Let $H(\gamma+2\pi)=UH(\gamma)U^\dagger$ with $U$ independent of $\gamma$, the lowest state unique and gapped at every $\gamma$, temperature zero and the drive slow. The adiabatic theorem (standard, source not opened) keeps the state lowest, and $\tr(P\,\partial_\gamma H)$ has period $2\pi$. The route is not necessary: with fast parity relaxation at $T>0$ the Majorana model gives $I\propto\sin\frac\gamma2\tanh(E_M\cos\frac\gamma2/2kT)$, of period $2\pi$.
+
+\heading{Countermodels for the other premises}
+\textit{EGN.} Generator $(H+\beta H^2)/\lambda$: the rate becomes $(N_e\bar\mu/\lambda)[1+\beta\bar\mu(2N-N_e)]$ and depends on the size of the piece.\\
+\textit{VMR.} Charge imbalance: the condensate rests at $(1+\kappa)$ times the voltage that the meter reads, so $f$ changes by $|1+\kappa|$.\\
+\textit{SST.} $I=I_c\sin\gamma$, $\gamma=\omega t+a\sin(\omega t/2)$: the mean frequency is $f$ and there is a line at $f/2$ of relative weight $-a/2$ to first order (reviewer's model). The modulation enters through $V$, from the circuit, with no second source; a realising circuit is not constructed.\\
+\textit{SNG.} $I=I_c(1+b\cos\omega_dt)\sin\gamma$ gives lines at $f\pm f_d$.\\
+\textit{HR1.} $\sin2\gamma$ gives $2f,4f,\ldots$. A junction holding one flux quantum has $\int_0^1\sin(\gamma+2\pi y)\,dy=0$. Geometry can remove the line, not move it.\\
+\textit{MCP,} induced emf: a coupling $(1+\kappa)q\mathbf A$ with the pair charge unchanged breaks gauge invariance and gives $|1+\kappa|f$.
+
+\newpage\banner{F03 / THE CHARGE OF PAIRS}
+\titleline{Why twice the electron charge}
+The charge is defined by the field: $[N,\Psi]=-N_e\Psi$ gives
+\[
+ \boxed{q=-N_ee,\qquad f=\frac{N_ee|\bar V|}{h}.}
+\]
+Electron statistics and parity superselection make $N_e$ even; this is taken from case FR33, not proved again. $N_e=2$ is the premise PRS. It is \textsc{needed}: a quartet condensate keeps every other premise and gives $4e|V|/h$. Why electrons pair is not derived.
+
+\heading{Against the flux step}
+A ring of the same condensed object has flux steps $\Phi_q=h/|q|$, so
+\[
+ \boxed{\Phi_q\,\frac{f}{|\bar V|}=1.}
+\]
+The two are the space and time parts of one phase, but they use different premises. The flux step needs a loop on which no current flows and a single-valued field. The junction needs rest at a potential and a junction without memory. A $\sin2\gamma$ junction shows $2f$ between condensates whose rings step by $h/2e$.
+
+\heading{Against the Hall step}
+\begin{center}
+\begin{tabular}{llll}\toprule
+ & flux step & junction & Hall step\\ \midrule
+object & pair & pair & one carrier\\
+value & $h/2e$ & $2e/h$ & $e^2/h$ (times $C$)\\
+charge enters & flux coupling & electron count & flux coupling\\
+fraction from & cut loop & state returns late & several lowest states\\
+\bottomrule
+\end{tabular}
+\end{center}
+In FR32, $d$ lowest states give $C/d$. A junction state that returns only after $d$ turns gives lines at multiples of $f/d$. A unique gapped lowest state, with zero temperature and a slow steady drive, removes both.
+
+\heading{Where the input is visible}
+The junction relation fixes only the ratio $N_ee/h$. Its value $2e/h$ uses PRS and the premise that the pair is made of two of the electrons whose charge is $e$. A condensate of another composite object, neutral or charged, obeys the same theorem with its own count. The measurement of a junction ratio alone therefore cannot separate the count $N_e$ from the constant $\lambda$; the flux step of a ring of the same material gives the same product and does not separate them either. An independent value of $e$ or $h$ is needed.
+
+\newpage\banner{F04 / ONE CONSTANT}
+\titleline{Junction, Hall sample and light}
+Let $K_J=f/|V|=N_ee_J/h_J$ and let a Hall plateau have $R_H=h_H/(Ce_H^2)$, $R_K=CR_H$, with $C$ the integer of FR32. The indices say whose constant is meant. Then
+\[
+ \boxed{K_J^2R_K=\frac{N_e^2e_J^2h_H}{h_J^2e_H^2}\;=\;\frac4h\quad\text{for pairs, }e_J=e_H,\ h_J=h_H=h.}
+\]
+
+\heading{What the identification needs}
+\textit{PRS:} quartets give $16/h$. \textit{MCP on the Hall side:} a flux coupling $(1+\kappa)q\mathbf A$ gives $4/[h(1+\kappa)]$. \textit{SAM:} if the samples are linked by radiation only, carriers of charge $(1+\delta)e$ give $4/[h(1+\delta)^2]$. With a wire that passes electrons and conserves charge (CHG) they have one charge, and SAM is redundant.
+
+One $h$ for two linked systems follows in the scattering theorem of R268 (case FR47) from EGN, a joint linear space, free bodies before and after (SEP), additive and conserved energy (ADE, CON) and enough exchanges (LNK). The verdicts on CON, ADE and LNK hold in this scattering setting only, which excludes the wire used for SAM. That run gives models in which dropping CON, ADE or LNK leaves two constants. \textbf{Missing:} the theorem excludes permanently coupled systems, and two samples joined by a wire are permanently coupled. So $h_J=h_H$ rests on ``one constant for electrons wherever they are'', which is open. The pair field is built of two electron fields, so pairs add no further constant.
+
+\heading{Light}
+A current term of order $k$ turns at $k\omega_J$, $\omega_J=|qV|/\lambda_J$. A first-order transition into a mode needs resonance, $\omega_\gamma=k\omega_J$. If energy balances in the event,
+\[
+ \boxed{\lambda_\gamma\,k\omega_J=k|qV|\ \Rightarrow\ \lambda_\gamma=\lambda_J\quad\text{for every }k.}
+\]
+So the premise that the number of steps equals the exponent is redundant here, as FR47 finds. \textbf{Missing:} a driven junction is never free, so the balance per event is not established by the scattering theorem.
+
+\heading{What is measured}
+In the SI since 2019, $h$ and $e$ are defined numbers (recalled from memory). The measurements are pure numbers or agreements of realisations.\\
+\textit{Two junctions} under one radiation compare $N_e/\lambda$ and VMR. No $e$ or $h$ is needed.\\
+\textit{Triangle.} With a pump moving $Q_p$ per cycle at $f_p$ and $V=n_Jf_J/K_J$,
+\[
+ K_JR_KQ_p=\frac{n_Jf_JC}{f_p}\qquad(\text{expected }2).
+\]
+With one $h$ the left side is $2Q_p/e$ and the value of $h$ cancels. With two it is $2Q_ph_H/(eh_J)$ for one electron charge, so the triangle also tests $h_H/h_J$.\\
+\textit{Kibble balance.} The electrical power involves $h_x=4/(K_J^2R_K)$. With $h$ defined, agreement of the mass so realised with another realisation tests $h_x=h$.
+
+A disagreement refutes some premise of the chain, or the pump's charge. One number does not say which.
+
+\newpage\banner{F05 / ANSWER AND EXPERIMENT}
+\titleline{Premise matrix}
+\begin{center}\small
+\begin{tabular}{p{47mm}p{55mm}p{43mm}}\toprule
+result & premises & verdict\\ \midrule
+phase rate & EGN, VMR & \textsc{needed}\\
+phase rate & EQS; OPR, CHF, CHG, NZR in pieces & \textsc{unresolved}\\
+phase rate & NZR in the leads (given VMR) & \textsc{redundant}\\
+steady voltage & MCP & \textsc{redundant}\\
+induced emf & MCP & \textsc{needed}\\
+multiples of $f$ & NJS, SST, SNG & \textsc{needed}\\
+line at $f$ & HR1 & \textsc{needed}\\
+frequency & flux premises SGV, CFL, ONZ, NBO & \textsc{redundant}\\
+frequency & current shape, material, size, temperature; circuit given SST & \textsc{redundant}\\
+value $2e/h$ & PRS & \textsc{needed}\\
+$K_J^2R_K=4/h$ & MCP (Hall) & \textsc{needed}\\
+same, scattering, no wire & CON, ADE, LNK & \textsc{needed}\\
+$K_J^2R_K=4/h$ & SAM without electron link & \textsc{needed}\\
+$K_J^2R_K=4/h$ & SAM with wire and CHG & \textsc{redundant}\\
+$K_J^2R_K=4/h$ & SEP, SPC, JSS & \textsc{unresolved}\\
+junction and light & step number (CNT) & \textsc{redundant}\\
+\bottomrule
+\end{tabular}
+\end{center}
+CON, ADE, LNK rest on the models of R268 and inside its scattering setting.
+
+\heading{Price}
+Against the premise list at commit \texttt{1394edc}: at least seven new entries (EQS, VMR, NJS, SST, HR1, SAM, JSS) and no entry leaves. The coupled limit and the event balance are open and not counted. The Josephson relations were never an entry. No loop arises: $h$ enters through EGN.
+
+\heading{Experimental constraint (cited, not fitted)}
+Tsai, Jain and Lukens [2] (abstract) compared an indium microbridge with a niobium junction with a copper barrier and found the same voltage--frequency ratio to at least 2 parts in $10^{16}$. This bounds a material-dependent part of $N_e/\lambda$ or of VMR for these two junctions. It does not test the value $2e/h$.
+
+Deacon et al.\ [3] (abstract) see emission at half the Josephson frequency from HgTe topological junctions, with coherence 0.3 to 4 ns against 3 to 4 ns for the main line. On the authors' model of gapless Andreev states this junction would not satisfy NJS on short times. A failure of the periodic state would also give such a line.
+
+A review [4] (read in part) quotes the CODATA 2010 fit of fractional corrections to $2e/h$ and $h/e^2$: $(15\pm49)\times10^{-8}$ and $(2.8\pm1.8)\times10^{-8}$, and from a NIST triangle with other data a pump-charge correction $(-9\pm92)\times10^{-8}$. These are pre-2019 analyses.
+
+\newpage\banner{ROUTES, CHECKS AND OPEN QUESTIONS}
+\titleline{Constraints, failed attempts, limits}
+\heading{Alternative routes}
+The phase rate can also be written with a canonical pair of phase and number. That uses the same quantum input and is not an independent confirmation. The adiabatic route and thermal relaxation give a $2\pi$-periodic current from different premises.
+
+\heading{Verification}
+Exact symbolic checks: \texttt{python experiments/R284/check.py}. They cover finite models and hand-coded identities, not the adiabatic theorem, the large-system limit or the coupled junction. No simulation and no new measurement was made. An internal review by a separate worker derived the targets and checked them independently; it is not peer review.
+
+\heading{Corrections and failed attempts}
+A first attempt took the $2\pi$ period of the current from gauge symmetry; the Majorana model refutes it. The first version lacked the premise of a repeating voltage, counted one premise where there are two for the potential, required the condensate in the leads, called the step-number premise needed with an off-resonance model, joined ``no other source'' to NJS, used single equations as countermodels for conservation and additivity, and put the triangle next to $K_J^2R_K$ although the value of $h$ cancels there. A second round found that NJS as first worded excluded outside sources, that a method was attributed to an abstract, and that a half-frequency line was taken to single out NJS. These were corrected.
+
+\heading{Open questions}
+A premise weaker than the conclusion that gives the period $2\pi$. A proof of the phase rate with the junction coupling kept. One constant for systems that are never free of each other. Why energy is a constant times the rate of evolution, and why electrons pair. Current-driven junctions and small islands with indefinite phase. Next decisive step: a solvable lead--junction--lead model with fixed total charge.
+
+\heading{References}
+\small
+{\sloppy [1] Pereverzev et al., Nature 388, 449 (abstract via ideas.repec.org). [2] Tsai, Jain, Lukens, Phys.\ Rev.\ Lett.\ 51, 316. [3] Deacon et al., arXiv:1603.09611. [4] Scherer, Camarota, arXiv:1204.6500.\par}
+Also used: cases FR32, FR33, FR47; run R268 (F02, F03).
+\finalpage
+\end{document}

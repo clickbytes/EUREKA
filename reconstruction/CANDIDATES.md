@@ -113,6 +113,8 @@ Added on 2026-12-24 from the ranking of the [third synthesis](../experiments/R27
 | FR60 | Condensed matter | What forces the frequency of a superconducting junction? | SPC, GAU, one constant | Neutral condensates |
 | FR61 | Statistical physics | What forces the relations between work and free energy? | CSB, REV, MES | Starts that are not thermal |
 | FR62 | Fluid mechanics | What forces circulation to be conserved? | ADV, INC, GIL | Friction, pressure that depends on heat |
+| FR63 | Cosmology | What ties the two distances of a far source together? | PHN, RAY, MET | Light that is lost on the way |
+| FR64 | Scattering | Why does scattering straight ahead know the total loss? | NRM, CAU | Loss of norm, forces of long range |
 
 ## Constants that a reconstruction cannot fix
 

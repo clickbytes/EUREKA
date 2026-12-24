@@ -1,0 +1,211 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P171 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Which of 22 statements are independent?}
+\textit{A table of variant models for one small quantum system, and why its count depends on the wording}
+
+\heading{Abstract}
+An earlier synthesis of this project held 22 laws and symmetries together in one finite quantum system and argued their dependences. We make each a statement about a finite model, build variant models, and let a program decide in each which statements fail. For the wording and the class of systems stated here, one statement cannot fail, nine follow from others, and 13 of the 22 give all of them; no smaller subset does. The count is not a property of nature: the readings we looked at give from 8 to 14, partly by argument. The derivations are hand proofs. The ingredients are known physics, and no novelty is claimed. The work had an internal review only, not peer review.
+
+\heading{Question, inputs and scope}
+The 22 rows come from the premise list of the project at commit \texttt{1394edc}; they are the ones held by the third model of the synthesis R272. None comes from STO, the parent theory. The parents and the expected outcomes were visible, so this is a reconstruction. No simulation and no measurement is used. There is no space, field or gravity.
+
+\heading{The class of systems (assumed, not counted)}
+\small
+\begin{enumerate}\setlength\itemsep{0pt}
+\item States are rays of $\mathbb C^d$, $d$ finite (finite dimension), with a Hermitian form $\eta$, not assumed positive. Two parts form a tensor product; at most two parts are measured.
+\item Motion is a family $\Phi_{t,s}$ of maps on states with $\Phi_{t,r}=\Phi_{t,s}\Phi_{s,r}$, not necessarily linear.
+\item Energy $E(t)$ is $\eta$-self-adjoint and its lowest level has no date. There is one resting state $\omega$ (standing for one bath), chosen variables $A_i$, a set of allowed operations, a family $H(X)$ with $H(X_0)=E$ and an $\eta$-self-adjoint $M$. $\langle E\rangle$ is the ordinary product in a basis where a definite $\eta$ is $\pm1$.
+\item An outcome rule gives weights of joint and of single records.
+\item A hidden description exists: values $\lambda$, weights $w(\lambda)$, responses whose weighted sum is the rule.
+\item The weights do not depend on the settings (premise SET of the Bell case, needed there, not among the 22).
+\item A setting is anything done to that part: a measurement, an operation, or its absence.
+\item The temperature is positive where a free energy is used.
+\end{enumerate}
+\normalsize
+A statement is \textbf{needed} when a model breaks it and keeps the other 21, and \textbf{redundant} only with a proof. A statement no model of the class can break is removed from the count.
+
+\newpage\banner{F01 / THE STATEMENTS}
+\titleline{What each row is taken to say}
+\footnotesize
+\begin{tabular}{@{}lp{0.87\textwidth}@{}}\toprule
+MES & every $\Phi_{t,s}$ keeps the invariant volume on the set of states\\
+REV & a unitary or antiunitary $\Theta$, $\Theta^2\sim1$, and a date $c$ with $\Phi_{2c-s,2c-t}(\Theta\Phi_{t,s}\Theta^{-1})={\rm id}$\\
+RVS & such a $\Theta$ keeps $\omega$ and each $A_i$ up to a sign\\
+GRP & $\Phi_{t+u,s+u}=\Phi_{t,s}$\\
+TRV & every $\Phi_{t,s}$ is onto, so the family extends to $t<s$\\
+NRM & the norm of every state is preserved\\
+ACT & $iW\dot\psi=\partial h/\partial\psi^*$, date-free, $W>0$ constant, $h=\langle E\rangle$ plus a number times $|\psi|^2$\\
+EGN & one $\lambda>0$ with $E(t)/\lambda$ generating the motion on states\\
+BND & $E(t)$ has a lowest value\\
+PSN & $\eta(\psi,\psi)>0$ for $\psi\ne0$\\
+SVO & weights depend on state vector and measurement only\\
+NOS & the weight of a part's record does not depend on anything done on the other part, or on parts added or removed\\
+CND & $P(a,b)=Q(a)R(b|\chi_a)$ when $\langle a|\Psi\rangle\ne0$, $R$ one function of state and measurement\\
+CRT & a system in the tested state records that outcome with weight 1 and no other\\
+OUT & each run records exactly one outcome, with probabilities as weights\\
+POS & $w(\lambda)\ge0$ and responses $\ge0$\\
+PIN & at fixed $\lambda$ the weight that $b$ is recorded does not depend on the distant setting; same for $a$\\
+CPS & no allowed cycle lowers ${\rm tr}\,E\,\omega^{\otimes n}$, for every $n$\\
+ALU & every unitary is allowed\\
+EQW & $\omega$ gives states of equal energy equal weight\\
+LFE & the free energy of $H-hM$ in the order parameter has four continuous derivatives\\
+GDC & the lowest level of $H(X)$ has the same multiplicity for every $X$\\ \bottomrule
+\end{tabular}
+\normalsize
+
+\heading{One that cannot fail, two that follow from PSN}
+\textbf{NRM}: states are rays and motion maps states, so no norm can change. (With motion on vectors it can fail.) \textbf{BND from PSN}: for positive $\eta$, $E$ is similar to a Hermitian matrix, with a lowest eigenvalue. \textbf{LFE from PSN}: then $Z(h)={\rm tr}\,e^{-\beta(E-hM)}$ is entire and positive for real $h$; for $M$ not a multiple of 1, $F''<0$ (Kubo--Mori variance, standard, source not opened), so the Legendre transform is analytic. Without PSN both fail: $\eta={\rm diag}(1,-1)$, $E=\bigl(\begin{smallmatrix}0&2\\-2&0\end{smallmatrix}\bigr)$, $M={\rm diag}(1,-1)$ give eigenvalues $\pm2i$ and $Z=2\cosh\sqrt{h^2-4}$, zero at $h^2=4-\pi^2/4$ ($kT=1$). Both also rest on finite dimension.
+
+\heading{Conventions that matter}
+A motion on states fixes its generator only up to a date-dependent multiple of 1. Without a date-free zero of energy, $G=E=E_0+t$ would satisfy EGN and GRP with a date-dependent energy. Work is a mean, ${\rm tr}(E\rho)$, not read through the outcome rule.
+
+\newpage\banner{F02 / ONE MODEL; F03 / VARIANTS}
+\titleline{A model with all 22, and its changes}
+Two two-level parts, basis $00,01,10,11$; $\eta=1$, $E={\rm diag}(0,0,1,3)$, $G=E$, $W=1$, $\Theta=$ complex conjugation, $\omega={\rm diag}(8,8,4,1)/21$ (Gibbs), variables $|00\rangle\langle00|$ and a real matrix joining the levels $00,10,11$ in a cycle, all operations allowed, $H(X)={\rm diag}(0,0,1+X^2,3)$, weights $|\psi_{ab}|^2$, one hidden value with the rule as response. All 22 hold. $\omega$ passes CPS by the theorem on passive states [1].
+
+\heading{Single variants: each breaks one statement and keeps 21}
+\small
+\begin{tabular}{@{}lp{0.85\textwidth}@{}}\toprule
+RVS & one cycle entry becomes $1+i$. Levels $\{0,0,1,3\}$ exclude a unitary reversal; an antiunitary one must be diagonal, and the cycle product $1\pm i$ is neither real nor imaginary\\
+EGN & $W={\rm diag}(1,1,2,1)$, $G=W^{-1}E$: still an action with conserved $\langle E\rangle$, two constants\\
+PSN & $\eta=-1$\\
+CRT & every record of a part has weight $1/2$, joint ones $1/4$; $\omega=1/4$\\
+CND & transfer rule [2]; $\omega=1/4$\\
+OUT & every outcome of nonzero Born weight is recorded; $\omega=1/4$\\
+POS & hidden weights $1,1,-1$, same responses\\
+PIN & $\lambda=\pm1$: $P_\lambda(a,b)=P(a,b)+\lambda s_xd_bm_a$, $m_a=\min_bP(a,b)$, $d=(1,-1)$\\
+CPS & $\omega={\rm diag}(1,1,2,3)/7$\\
+ALU & only unitaries commuting with ${\rm diag}(0,0,1,0)$\\
+EQW & $\omega=|00\rangle\langle00|$\\
+GDC & $H(X)={\rm diag}(0,X^2,1,3)$\\ \bottomrule
+\end{tabular}
+\normalsize
+
+\heading{OUT, and the wording of PIN}
+With record indicators, $[P(a,b)]=[Q(a)][R(b|\chi_a)]$, so CND holds; Bob's record appears exactly when $(\rho_B)_{bb}>0$, so NOS and PIN hold. On $(|00\rangle+|11\rangle)/\sqrt2$ two outcomes are recorded: OUT fails. PIN was first worded as a \emph{sum} over $a$. That sum is 1 when Alice measures in $\{0,1\}$ and 2 in $\{+,-\}$, so with that wording the variant also breaks PIN. The internal review found this; the code had tested something else. The entry reads ``a result does not depend on the distant setting''; we take it to be about whether the result $b$ is recorded.
+
+\heading{Variants that break several}
+Energy, generator and family times $1+t^2$: GRP, ACT. Weights $|\psi_{ab}|^4$, normalised: NOS, PIN (on $(|00\rangle+|01\rangle+|10\rangle)/\sqrt3$ Bob records 0 with weight $2/3$ or $8/9$). A hidden label choosing square or fourth power: SVO, NOS, CND, PIN. The flow $\psi\to A\psi/|A\psi|$, $A={\rm diag}(1,e^{-t},e^{-t},e^{-2t})$: MES, EGN, ACT. A dephasing channel: MES, REV, RVS, TRV, ACT, EGN.
+
+\newpage\banner{F03 / THE TABLE}
+\titleline{Variant against statement}
+$\times$ fails, $\cdot$ holds. Columns: 0 default; 1 control $G=E+t$ (the same motion); 2 RVS; 3 EGN; 4 date-dependent energy; 5 PSN; 6 CRT; 7 CND; 8 OUT; 9 POS; 10 PIN; 11 CPS; 12 ALU; 13 EQW; 14 GDC; 15 fourth power; 16 hidden label; 17 flow; 18 dephasing.
+\par\medskip
+{\scriptsize\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{lccccccccccccccccccc}\toprule
+ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15 & 16 & 17 & 18\\ \midrule
+MES & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\times$\\
+REV & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$\\
+RVS & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$\\
+GRP & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+TRV & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$\\
+\addlinespace[2pt]
+NRM & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+ACT & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\times$\\
+EGN & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\times$\\
+\addlinespace[2pt]
+BND & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+PSN & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+SVO & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$\\
+\addlinespace[2pt]
+NOS & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\times$ & $\cdot$ & $\cdot$\\
+CND & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$\\
+CRT & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+OUT & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+\addlinespace[2pt]
+POS & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+PIN & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\times$ & $\cdot$ & $\cdot$\\
+\addlinespace[2pt]
+CPS & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+ALU & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+EQW & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+\addlinespace[2pt]
+LFE & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+GDC & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$ & $\times$ & $\cdot$ & $\cdot$ & $\cdot$ & $\cdot$\\
+\bottomrule
+\end{tabular}}
+
+\heading{What the program does and does not do}
+The outcome statements and PIN are computed from the rule and the hidden description of each model: a failure on an exact instance, a truth on general symbols. NRM is a literal. MES, TRV, CPS and the analyticity in LFE rest on theorems outside the program. A planted false claim of independence is rejected. Planted wrong codings are noticed when they change the table: a statement coded as always false (all 22), or as always true (all but NRM, BND, LFE, which no column breaks), PIN as a sum, the square rule forced into CND, GRP asked of the matrix $G$. Six are \textbf{not} noticed: CPS asked of one copy only, CRT of a single system only, REV without its condition on dates, EQW of the lowest level only, POS of the weights only, RVS without the resting state. Column 18, dephasing, lies outside the class (it sends pure states to mixed ones); no bound uses it. The expected sets were written together with the codings.
+
+\newpage\banner{F04 / DEPENDENCE AND BOUNDS}
+\titleline{Nine that follow (BND and LFE: page 2)}
+\textbf{MES from EGN, PSN.} $E/\lambda$ is self-adjoint for a positive form, so it generates unitaries; they keep the volume on states. $\square$\\
+\textbf{REV from RVS.} RVS asserts a reversal. $\square$\\
+\textbf{TRV from REV.} $\Phi_{2c-s,2c-t}B={\rm id}$ with $B=\Theta\Phi_{t,s}\Theta^{-1}$, so the map over the mirrored interval is onto. Every interval is a mirror of one. $\square$\\
+\textbf{GRP from ACT.} The equation of motion has no date; solutions are unique. $\square$\\
+\textbf{ACT from EGN, GRP, PSN.} By GRP the generator on states is date-free, so $E(t)=E_1+c(t)$. The zero of energy has no date, so $E$ is constant. Take $W=\lambda\eta$ and $h=\eta(\psi,E\psi)$. $\square$\\
+\textbf{NOS from PIN, OUT, with items 5--7.} With one outcome Bob's weight is $\sum_\lambda w(\lambda)P(b|x,y,\lambda)$. PIN removes $x$ from each term, item 6 from $w$. $\square$\\
+\textbf{SVO from CND, CRT, NOS, OUT.} Add a second system in a state $a_0$ of the measured basis. NOS: the weight of $b$ is unchanged. CRT: $Q(a_0)=1$. CND: $P(a_0,b)=R(b|\chi)$. So the weight is a function of state and measurement. $\square$
+
+\heading{Two kinds of redundancy}
+REV sits inside RVS, GRP inside ACT, and the rule of the state inside CND (which gives SVO): these sentences overlap and imply nothing about nature. MES from EGN, ACT from EGN and GRP, and NOS from PIN carry a physical step. TRV is elementary.
+
+\heading{Bounds}
+RVS, EGN, ACT, PSN, CRT, CND, OUT, POS, PIN, CPS, ALU, EQW, GDC give all 22. A generating subset must contain the 12 needed ones, and ACT or GRP, since the date-dependent model breaks exactly these two. Hence
+\[
+ \boxed{N_{\rm generating}=13\quad\text{of the 21 statements that can fail.}}
+\]
+With PIN as first worded only 11 are shown needed: the bounds are 12 and 13, and whether OUT then follows is unresolved.
+
+\heading{Cheap independence}
+Six of the 13 have a variant that changes a part no other statement reads, or reads in a way the change cannot touch: RVS, GDC, ALU, POS, PIN, PSN. For three of these, POS, PIN, PSN, the variant changes nothing observable (an indefinite $\eta$ can be observed: it can break MES, BND, LFE). EQW is independent only for a resting state on a degenerate lowest level.
+
+\heading{MES and REV}
+REV does not give MES for a quantum system: the flow is reversed by reversing the order of the four basis states together with conjugation, yet it maps the set $|\psi_0|^2>1/2$ strictly inside itself. The synthesis R272 said the two follow from each other on a finite system; that holds for finitely many states with a date-free motion. The count here is volume on states, not on vectors. Without date independence MES does not give REV: $G(t)=e^t{\rm diag}(0,1,3)$ is unitary; an antiunitary $\Theta$ needs $e^{2c-t}=e^t$, a unitary one needs the level gaps $(1,2)$ and $(2,1)$ to match.
+
+\newpage\banner{F05 / MEANING AND RANGE}
+\titleline{The number depends on the wording}
+\begin{center}\small
+\begin{tabular}{lp{0.62\textwidth}l}\toprule
+set & reading & status\\ \midrule
+13 & as worded above & program + proofs\\
+12--13 & PIN as a sum over the other side's records & program\\
+11 & PSN, PIN, POS \emph{assumed}; NOS then kept & program\\
+10 & then one action constant, $W=1$: EGN follows & argued\\
+9 & then state assumed not confined to the lowest level: EQW follows from CPS [1] & argued\\
+8 & then NOS, CND as sums over single outcomes, which presupposes OUT & argued\\
+14 & the premise on hidden weights counted as a sentence & argued\\
+13 or 14 & PIN for distant measurement settings only & unresolved\\ \bottomrule
+\end{tabular}
+\end{center}
+\[
+ \boxed{\text{readings looked at: 8 to 14}\qquad(\text{11, 12--13, 13 checked by the program}).}
+\]
+These are chosen readings, not bounds. More sentences could be moved into the assumptions; SET counted with the narrow PIN would give up to 15. A class of infinite dimension, where BND and LFE fail even with PSN, was not built.
+
+\heading{What the numbers do not mean}
+They are not a number of laws of nature. The class assumes a complex vector space, finite dimension, tensor products and hidden weights that ignore settings. They say nothing about the other laws and symmetries of the project's cases, and the count of sentences is not a measure of content: sentences can be joined or split.
+
+\heading{Compared with the earlier synthesis}
+Of the same 22 it counted 12 independent, 5 dependent, 5 unresolved, by argument inside a larger model. Here 12 are needed, 9 redundant, 1 cannot fail. Agreeing as needed: RVS, PSN, CRT, CND, POS, PIN, CPS, ALU, EQW, GDC. ACT moves to redundant (paired with GRP); BND and LFE to redundant (from PSN); NRM to cannot fail; EGN and OUT from unresolved to needed; SVO from unresolved to redundant. A change need not be an error there, since its variants lived in another model, except the remark on MES and REV.
+
+\heading{One experiment}
+A Bell-type run with distant settings, chosen independently of any hidden cause, with all runs counted, asking whether one side's record frequencies depend on the other side's setting. Such a dependence would break NOS, and then PIN or OUT for every description with setting-independent weights. No data are quoted or fitted.
+
+\newpage\banner{CHECKS, CORRECTIONS AND REFERENCES}
+\titleline{What was checked and what failed}
+\heading{Verification}
+\texttt{python experiments/R282/check.py} runs the five checks, requires the planted false claim to be rejected, and runs a script written by the reviewer without the author's code. A separate worker reviewed the run. This is an internal review.
+
+\heading{Corrections after review}
+The first wording of PIN and its code differed, and the first table had a wrong entry for that wording. NRM was listed as derived although it cannot fail. REV demanded more than a reversal for a date-dependent motion. The zero of energy and the phase of the generator were not fixed. The premise on hidden weights was not named. Many truth values were literals. A second round found that BND and LFE can fail when the form is indefinite, and that 8 to 14 is not a bound. Each was corrected.
+
+\heading{Failed attempts}
+Asking only that \emph{some} hidden description exists makes POS and PIN follow from NOS. A first outcome-recording variant recorded outcomes of zero weight and broke CRT. A first derivation of SVO let the rule in CND read the hidden label and so proved nothing.
+
+\heading{Weakest step}
+The match between each short entry of the list, its exact statement and its code. A program cannot check the first, and it missed a mismatch of the second.
+
+\heading{Open}
+Whether OUT follows from the others under the first wording of PIN. Infinite dimension, three measured parts, and machine proofs of the derivations. Whether any such count can be made for the whole list.
+
+\heading{References}
+\small
+{\sloppy [1] Passive states: Pusz and Woronowicz (1978), Lenard (1978), neither opened; used through the proof in R270/F02. Skrzypczyk, Silva, Brunner, arXiv:1412.5485 (read in R270, not reopened). [2] Transfer model: R235/F04 of this project. [3] Third synthesis: R272. [4] Premise list at commit \texttt{1394edc}.\par}
+\finalpage
+\end{document}

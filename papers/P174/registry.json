@@ -1,0 +1,59 @@
+{
+  "paper": "P174",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Thermal start in H0 at beta; two exact energy readings, W their difference; the process does not depend on the first reading; each motion keeps the count of states; start weight on every state; every run counted. Quantum with projective readings or classical phase space; discrete spectra, finite partition functions.",
+    "A02": "A01 with a thermal reverse start in H1; either the inverse (adjoint) motion is run, or the same protocol backwards with time-reversal symmetry of every step and of H0 and H1.",
+    "A03": "A01 without the full-weight premise, with beta > 0 and a finite mean work.",
+    "A04": "A01 with one premise changed per model; for the converse finite dimension, beta nonzero, one final energy not a multiple of 1, all unitaries.",
+    "A05": "Classical bath-contact route: thermal start, Markov steps keeping the thermal weight of the present setting, state known at each switching, schedule independent of the state, finite energies, all runs."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Work equality",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A05"],
+      "expression": "<exp(-beta W)>=tr[exp(-beta H1) Phi(Pi)]/Z0 = exp(-beta dF) if Pi=1 and Phi(1)=1",
+      "domain": "for one H1 the exact condition is tr[exp(-beta H1)(Phi(1)-1)]=0; bath route under A05",
+      "check": "R285"
+    },
+    {
+      "id": "F02",
+      "model": "Two-way relation",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01"],
+      "expression": "P_F(w)=exp(beta(w-dF)) P_R(-w)",
+      "domain": "finite work values; time reversal of every step and of H0, H1 needed for the same protocol run backwards (three-level countermodel)",
+      "check": "R285"
+    },
+    {
+      "id": "F03",
+      "model": "Average bound",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01"],
+      "expression": "<W> >= dF",
+      "domain": "mean over runs, one start, one temperature",
+      "check": "R285"
+    },
+    {
+      "id": "F04",
+      "model": "Failures and forced start",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F01"],
+      "expression": "<exp(-beta W)>=gamma exp(-beta dF), 0<=gamma<=1; equality for all unitaries forces P_n rho P_n=exp(-beta E_n) P_n/Z0",
+      "domain": "gamma for unital Phi; converse in finite dimension, coherences between levels not forced",
+      "check": "R285"
+    },
+    {
+      "id": "F05",
+      "model": "Premise matrix, price and experiment",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03", "F04"],
+      "expression": "no ledger case gets shorter; new premises WTR, NFB, FUL",
+      "domain": "ledger at commit 1394edc; experiments cited, not fitted",
+      "check": "R285"
+    }
+  ]
+}
