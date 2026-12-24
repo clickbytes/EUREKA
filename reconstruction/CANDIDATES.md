@@ -127,6 +127,21 @@ Added on 2026-12-24. All four test whether rows agree. None is expected to short
 | FR67 | Optics | What momentum does light carry in a medium? | EGN, HOM | Two conserved quantities |
 | FR68 | Cosmology | Why does old heat radiation keep its spectrum? | PHN, CWT | Energy added late |
 
+## Eighth wave · What to ask next
+
+Added on 2026-12-24 from the [ranking of the fourth synthesis](../experiments/R289/F05.md). Calibre A: the conclusion is an entry that several cases use. Calibre B: the question tests whether rows agree. Calibre C: a law of one kind of matter. Difficulty runs from 1 to 3.
+
+| ID | Field | Question | Calibre | Difficulty | Premises it aims at |
+|---|---|---|---|---|---|
+| FR69 | Particle physics | What fixes how charge couples to slow light? | A | 2–3 | MCP |
+| FR70 | Particle physics | Why does the strength of a force change with the scale? | B | 2 | SCL |
+| open | Statistical physics | Why do closed systems reach thermal states, or fail to? | A | 3 | CSB, CPS, EQW, CAN |
+| open | Field theory | Do cause and effect with relativity force local equations? | A | 3 | LOC |
+| open | Nuclear astrophysics | What fixes the first light elements? | B | 2 | CSB, DIM |
+| open | Fluid mechanics | Do the laws of fluids follow from moving molecules? | C | 3 | INS, FLD |
+
+Reaction rates, plasma waves, binding-energy formulas, elasticity of crystals, molecular motors and channel capacity would mostly add premises about one material or device.
+
 ## Constants that a reconstruction cannot fix
 
 A premise set can explain why c, ħ, k_B or G appears and why it is universal. Its number in SI units is a convention or a measurement. Dimensionless numbers such as the fine-structure constant, mass ratios and v/M_Pl are different. A theory could predict them, and none of the present cases does.
