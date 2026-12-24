@@ -35,7 +35,8 @@
    "note": "experiments/R303/NOTES.md",
    "reviewed": {
     "1": "experiments/R303/review.md",
-    "2": "experiments/R303/review.md"
+    "2": "experiments/R303/review.md",
+    "3": "experiments/R307/review.md"
    },
    "silent_on": "the value of fp, a QCD matrix element"
   },
@@ -212,7 +213,8 @@
    "note": "experiments/R303/NOTES.md",
    "reviewed": {
     "1": "experiments/R303/review.md",
-    "2": "experiments/R303/review.md"
+    "2": "experiments/R303/review.md",
+    "3": "experiments/R314/review.md"
    },
    "silent_on": "the isospin split of the nucleon and its electromagnetic self-energy"
   }

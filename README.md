@@ -3,19 +3,19 @@
 ## Progress
 
 <!-- translation:start -->
-**Known physics translated into STO: 90 of 180 card passes (50%)** `▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱`
+**Known physics translated into STO: 113 of 180 card passes (62%)** `▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱`
 
 | Field | 1 · form and status | 2 · response to scales | 3 · measurement | 4 · extension |
 |---|---|---|---|---|
-| [D1 · Mechanics and special relativity](translation/D1.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| [D2 · Gravitation](translation/D2.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| [D3 · Electromagnetism and optics](translation/D3.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| [D4 · Heat and statistics](translation/D4.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| [D5 · Quantum and atomic physics](translation/D5.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| [D6 · Nuclei and particles](translation/D6.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| [D1 · Mechanics and special relativity](translation/D1.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▰▰▰▰▱ 4/5 | ▱▱▱▱▱ 0/5 |
+| [D2 · Gravitation](translation/D2.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▰▰▰▰▱ 4/5 | ▱▱▱▱▱ 0/5 |
+| [D3 · Electromagnetism and optics](translation/D3.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▰▰▰▱▱ 3/5 | ▱▱▱▱▱ 0/5 |
+| [D4 · Heat and statistics](translation/D4.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▰▰▱▱▱ 2/5 | ▱▱▱▱▱ 0/5 |
+| [D5 · Quantum and atomic physics](translation/D5.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▰▰▰▰▱ 4/5 | ▱▱▱▱▱ 0/5 |
+| [D6 · Nuclei and particles](translation/D6.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▰▰▱▱▱ 2/5 | ▱▱▱▱▱ 0/5 |
 | [D7 · Astrophysics](translation/D7.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| [D8 · Cosmology](translation/D8.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
-| [D9 · Condensed matter and metrology](translation/D9.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▱▱▱▱▱ 0/5 | ▱▱▱▱▱ 0/5 |
+| [D8 · Cosmology](translation/D8.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▰▰▱▱▱ 2/5 | ▱▱▱▱▱ 0/5 |
+| [D9 · Condensed matter and metrology](translation/D9.md) | ▰▰▰▰▰ 5/5 | ▰▰▰▰▰ 5/5 | ▰▰▱▱▱ 2/5 | ▱▱▱▱▱ 0/5 |
 
 Reviewed cards by status: IDENTICAL 4 · REWRITTEN 5 · RESPONDS 23 · SILENT 13. STO is silent on the law behind 42 of 45.
 
@@ -25,6 +25,8 @@ A pass counts after review by a separate worker. The bar measures coverage, not 
 ## Research
 
 [**Fundamental reconstruction**](reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](reconstruction/CANDIDATES.md)
+
+[Session 45 · Known physics translated into STO](FINDINGS/session-45.md) · [Roadmap](docs/STO-TRANSLATION-ROADMAP.md) · [Note to the author of STO](docs/STO-T00-TRANSFER.md)
 
 [Session 43 · Charge, slow light and scale](FINDINGS/session-43.md) · [FR69](reconstruction/FR69.md) · [FR70](reconstruction/FR70.md) · [P183](papers/P183/paper.pdf) · [P184](papers/P184/paper.pdf)
 

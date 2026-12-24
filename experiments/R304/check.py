@@ -134,7 +134,7 @@ zero(written("D7-04", r"L_E/m_e\^2=(.*?)\$") - LE / me**2)
 zero(written("D7-04", r"m_et_E=(.*?)\$") - tE * me)
 zero(written("D7-05", r"M_\{\\max\}/m_p=(.*?)\$") - (M / mp) ** 3)
 zero(Mmax.subs(kh, -2 * fp) / mp - (M / mp) ** 3)
-assert card["D7-03"]["status"] == "REWRITTEN" and all(c["reviewed"] == {} for c in cards)
+assert card["D7-03"]["status"] == "REWRITTEN"
 # negative control: letting the nucleon follow v entirely is not the card's vector
 assert resp(Nst) != resp(Nst.subs(fp, 1))
 print("PASS R304")

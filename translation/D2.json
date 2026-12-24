@@ -35,7 +35,8 @@
    "note": "experiments/R300/NOTES.md",
    "reviewed": {
     "1": "experiments/R300/review.md",
-    "2": "experiments/R300/review.md"
+    "2": "experiments/R300/review.md",
+    "3": "experiments/R313/review.md"
    },
    "silent_on": "STO gives no premise for the exponent 2, flux conservation in three dimensions, or the value of G."
   },
@@ -74,7 +75,8 @@
    "note": "experiments/R300/NOTES.md",
    "reviewed": {
     "1": "experiments/R300/review.md",
-    "2": "experiments/R300/review.md"
+    "2": "experiments/R300/review.md",
+    "3": "experiments/R307/review.md"
    },
    "silent_on": "STO gives no premise for the field equation that fixes U = GM/r."
   },
@@ -113,7 +115,8 @@
    "note": "experiments/R300/NOTES.md",
    "reviewed": {
     "1": "experiments/R300/review.md",
-    "2": "experiments/R300/review.md"
+    "2": "experiments/R300/review.md",
+    "3": "experiments/R313/review.md"
    },
    "silent_on": "STO gives no premise for the source law GM/b or for the general-relativistic form of the non-universal part of the metric; E8 takes both as input."
   },
@@ -191,7 +194,8 @@
    "note": "experiments/R300/NOTES.md",
    "reviewed": {
     "1": "experiments/R300/review.md",
-    "2": "experiments/R300/review.md"
+    "2": "experiments/R300/review.md",
+    "3": "experiments/R307/review.md"
    },
    "silent_on": "STO gives no premise for universal free fall itself (β = 0, m_g = m_i) or for the source law; S3 and L12 state the departure."
   }

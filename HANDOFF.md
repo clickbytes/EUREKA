@@ -1525,3 +1525,17 @@ Next action: the author decides the five choices in SYNTHESIS-4; then freeze a p
 R296/F01: equal weight is not removed; it returns in the choice of the measure over states. F02: a part settles if energy gaps do not repeat and the start is spread over many levels; the bound gives no time scale. F03: a system can settle without becoming thermal. Excluding conserved quantities on a part is necessary for one strong reading and not enough.
 
 Next action: execute R296 F04 and F05 with case page and paper, and repeat F03 for starts in a narrow energy window.
+
+## 2026-12-24 · Session 45 · R298 to R314
+
+[Summary](FINDINGS/session-45.md). [Roadmap](docs/STO-TRANSLATION-ROADMAP.md). [Note to the author of STO](docs/STO-T00-TRANSFER.md). Evidence E-253 to E-269. E-251 and E-252 stay reserved for FR71 and FR72. Plans: 1197261, 45bea53, 8eaf1ff, 74830f7.
+
+Unresolved: the strong-interaction responses named on the cards (deuteron, nuclear g-factors, dense matter); the strange-quark term in the Oklo and helium bounds; the lunar ranging fit with drifting masses, which was not redone; pass 4 for every field.
+
+~~~sh
+for n in $(seq 298 314); do .venv/bin/python -B experiments/R$n/check.py; done
+.venv/bin/python -B tools/translation.py --write
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: the author picks one field for pass 4. Recommended: heat, with the question which rule for states STO can accept (open targets F04 and F05 of R296 belong to it).

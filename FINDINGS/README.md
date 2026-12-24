@@ -6,6 +6,8 @@
 
 [**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
 
+[Session 45 · Known physics translated into STO](session-45.md) · [Roadmap](../docs/STO-TRANSLATION-ROADMAP.md) · [Note to the author of STO](../docs/STO-T00-TRANSFER.md)
+
 [Session 43 · Charge, slow light and scale](session-43.md) · [FR69](../reconstruction/FR69.md) · [FR70](../reconstruction/FR70.md) · [P183](../papers/P183/paper.pdf) · [P184](../papers/P184/paper.pdf)
 
 [Session 42 · Questions left open by finished cases](session-42.md) · [FR65](../reconstruction/FR65.md)–[FR68](../reconstruction/FR68.md) · [P179](../papers/P179/paper.pdf)–[P182](../papers/P182/paper.pdf)

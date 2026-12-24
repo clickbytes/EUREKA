@@ -28,7 +28,8 @@
    "note": "experiments/R301/NOTES.md",
    "reviewed": {
     "1": "experiments/R301/review.md",
-    "2": "experiments/R301/review.md"
+    "2": "experiments/R301/review.md",
+    "3": "experiments/R312/review.md"
    },
    "silent_on": "The inverse-square law (Maxwell's equations). Fixed alpha is a restriction taken in N1, not a result."
   },
@@ -67,7 +68,8 @@
    "note": "experiments/R301/NOTES.md",
    "reviewed": {
     "1": "experiments/R301/review.md",
-    "2": "experiments/R301/review.md"
+    "2": "experiments/R301/review.md",
+    "3": "experiments/R312/review.md"
    },
    "silent_on": "Maxwell's equations, the massless photon, and why light follows the same cones as matter's limit."
   },
@@ -159,7 +161,8 @@
    "note": "experiments/R301/NOTES.md",
    "reviewed": {
     "1": "experiments/R301/review.md",
-    "2": "experiments/R301/review.md"
+    "2": "experiments/R301/review.md",
+    "3": "experiments/R312/review.md"
    },
    "silent_on": "The scattering law: Maxwell's equations and the equation of motion of the charge."
   },

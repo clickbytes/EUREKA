@@ -35,7 +35,8 @@
    "note": "experiments/R302/NOTES.md",
    "reviewed": {
     "1": "experiments/R302/review.md",
-    "2": "experiments/R302/review.md"
+    "2": "experiments/R302/review.md",
+    "3": "experiments/R314/review.md"
    },
    "silent_on": "the Coulomb–Schrödinger level law and the value of ħ"
   },
@@ -106,7 +107,8 @@
    "note": "experiments/R302/NOTES.md",
    "reviewed": {
     "1": "experiments/R302/review.md",
-    "2": "experiments/R302/review.md"
+    "2": "experiments/R302/review.md",
+    "3": "experiments/R314/review.md"
    },
    "silent_on": "the Dirac fine-structure law and the factor α²/16"
   },
@@ -145,7 +147,8 @@
    "note": "experiments/R302/NOTES.md",
    "reviewed": {
     "1": "experiments/R302/review.md",
-    "2": "experiments/R302/review.md"
+    "2": "experiments/R302/review.md",
+    "3": "experiments/R307/review.md"
    },
    "silent_on": "the hyperfine law and the nuclear moment and size, with their dependence on quark masses and Λ"
   },
@@ -198,7 +201,8 @@
    "note": "experiments/R302/NOTES.md",
    "reviewed": {
     "1": "experiments/R302/review.md",
-    "2": "experiments/R302/review.md"
+    "2": "experiments/R302/review.md",
+    "3": "experiments/R307/review.md"
    },
    "silent_on": "the quantum rule that gives a rest mass the frequency mc²/ħ, the value of ħ, and Compton scattering"
   }

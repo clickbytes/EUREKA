@@ -155,7 +155,8 @@
    "note": "experiments/R308/NOTES.md",
    "reviewed": {
     "1": "experiments/R308/review.md",
-    "2": "experiments/R308/review.md"
+    "2": "experiments/R308/review.md",
+    "3": "experiments/R314/review.md"
    },
    "silent_on": "the spectrum, the T^4 law, temperature and the state counting of light"
   },
@@ -226,7 +227,8 @@
    "note": "experiments/R308/NOTES.md",
    "reviewed": {
     "1": "experiments/R308/review.md",
-    "2": "experiments/R308/review.md"
+    "2": "experiments/R308/review.md",
+    "3": "experiments/R314/review.md"
    },
    "silent_on": "entropy of a gas, the state counting in cells of size h^3, the second law and any measure on states"
   }

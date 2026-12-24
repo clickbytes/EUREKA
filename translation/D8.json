@@ -88,7 +88,8 @@
    "note": "experiments/R305/NOTES.md",
    "reviewed": {
     "1": "experiments/R305/review.md",
-    "2": "experiments/R305/review.md"
+    "2": "experiments/R305/review.md",
+    "3": "experiments/R307/review.md"
    }
   },
   {
@@ -186,7 +187,8 @@
    "note": "experiments/R305/NOTES.md",
    "reviewed": {
     "1": "experiments/R305/review.md",
-    "2": "experiments/R305/review.md"
+    "2": "experiments/R305/review.md",
+    "3": "experiments/R313/review.md"
    },
    "silent_on": "the weak rate, the freeze-out criterion, the neutron-proton difference and nuclear reactions."
   },

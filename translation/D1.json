@@ -35,7 +35,8 @@
    "note": "experiments/R299/NOTES.md",
    "reviewed": {
     "1": "experiments/R299/review.md",
-    "2": "experiments/R299/review.md"
+    "2": "experiments/R299/review.md",
+    "3": "experiments/R312/review.md"
    },
    "silent_on": "The ordinary force and the equation of motion with it. S3 covers only the mass-gradient term for a body released at rest."
   },
@@ -74,7 +75,8 @@
    "note": "experiments/R299/NOTES.md",
    "reviewed": {
     "1": "experiments/R299/review.md",
-    "2": "experiments/R299/review.md"
+    "2": "experiments/R299/review.md",
+    "3": "experiments/R312/review.md"
    },
    "silent_on": "The dynamics behind the relation: STO states no mass-shell relation and takes the point action as input."
   },
@@ -106,7 +108,8 @@
    "note": "experiments/R299/NOTES.md",
    "reviewed": {
     "1": "experiments/R299/review.md",
-    "2": "experiments/R299/review.md"
+    "2": "experiments/R299/review.md",
+    "3": "experiments/R312/review.md"
    }
   },
   {
@@ -169,7 +172,8 @@
    "note": "experiments/R299/NOTES.md",
    "reviewed": {
     "1": "experiments/R299/review.md",
-    "2": "experiments/R299/review.md"
+    "2": "experiments/R299/review.md",
+    "3": "experiments/R312/review.md"
    },
    "silent_on": "The light wave itself: STO keeps intervals and light cones and supplies no Maxwell equations."
   }
