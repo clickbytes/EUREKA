@@ -116,6 +116,17 @@ Added on 2026-12-24 from the ranking of the [third synthesis](../experiments/R27
 | FR63 | Cosmology | What ties the two distances of a far source together? | PHN, RAY, MET | Light that is lost on the way |
 | FR64 | Scattering | Why does scattering straight ahead know the total loss? | NRM, CAU | Loss of norm, forces of long range |
 
+## Seventh wave · Questions left open by finished cases
+
+Added on 2026-12-24. All four test whether rows agree. None is expected to shorten the list.
+
+| ID | Field | Question | Premises it tests | Alternative to test |
+|---|---|---|---|---|
+| FR65 | Quantum decay | Can decay be exactly exponential? | KER, BND | Motion without a lowest energy |
+| FR66 | Quantum information | Why can an unknown state not be copied? | NRM, NOS | Classical information |
+| FR67 | Optics | What momentum does light carry in a medium? | EGN, HOM | Two conserved quantities |
+| FR68 | Cosmology | Why does old heat radiation keep its spectrum? | PHN, CWT | Energy added late |
+
 ## Constants that a reconstruction cannot fix
 
 A premise set can explain why c, ħ, k_B or G appears and why it is universal. Its number in SI units is a convention or a measurement. Dimensionless numbers such as the fine-structure constant, mass ratios and v/M_Pl are different. A theory could predict them, and none of the present cases does.
