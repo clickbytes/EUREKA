@@ -1,6 +1,6 @@
 # Roadmap 4 · One short text about STO
 
-2026-12-24 · State: running · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
+2026-12-24 · State: **finished inside the project; box D2 waits for the author** · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
 
 ## Question
 
@@ -45,3 +45,7 @@ flowchart TD
 ## Expected ending
 
 This is a guess before the work. Two rows can probably be refuted by a measurement: the ratios between clock drifts, once any drift is seen, and closed space in the global form. The rest is known physics in a new arrangement.
+
+## How it ended
+
+The guess was nearly right. Three rows can be contradicted by a measurement, each under a condition: the ratios of clock drifts, the same rule for what clocks and bodies can show, and closed space in the global form. The rest is known physics in a new arrangement. The [text](../../papers/P186/README.md) and the [decisions](../../experiments/R344/decisions.md) are ready. Nothing was sent to anyone.

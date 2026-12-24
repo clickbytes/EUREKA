@@ -102,3 +102,7 @@ Note below the table:
 **What it does not claim.** No new observable. No statement about drifts that oscillate or are screened. No statement that black hole ringing has been measured against atoms. No adoption of a choice about Lambda/M (G3 stays a proposal).
 
 **Verdict.** Proposed, with the wording of two reviews applied. The amended text itself has not been reviewed again. STO not edited.
+
+## Correction to F05, 2026-12-24
+
+The O6 sentence proposed in F05 is still false as worded, because the orbit of the Moon is made of matter too ([R344 review, E1](../R344/review.md)). Use instead: "In a model where only mass scales vary, comparing at one place clocks that do not run on gravity, and the fall of test bodies, reveals a change of scale only if it differs between kinds of matter." The note of F05 stays.

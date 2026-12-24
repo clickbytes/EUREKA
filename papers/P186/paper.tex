@@ -1,0 +1,143 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P186 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array,fancyhdr}
+\pagestyle{fancy}\fancyhf{}\cfoot{\thepage}
+\lhead{\sffamily\bfseries\color{sea}EUREKA \quad / \quad \paperid}
+\newcommand{\stoq}[2]{``#2'' {\footnotesize (STO, line #1)}}
+\newcommand{\LQ}{\Lambda_{\rm QCD}}
+\newcommand{\MP}{M_{\rm Pl}}
+\begin{document}
+\thispagestyle{plain}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{The Special Theory of Objectivity in brief: what is assumed, what is known and what could fail}
+
+\heading{What the theory proposes, and what this text is}
+The Special Theory of Objectivity (STO) proposes that only statements unchanged under five kinds of redescription are objective, and adds a rule that the ratios of particle mass scales to the Planck mass should be able to vary. It is an unpublished proposal that has not been peer reviewed. \textbf{This text is a reading of it by the EUREKA project. It was not written by the author of STO and the author of STO has not accepted it.} EUREKA is a research repository in which AI workers draft and review texts under the direction of a person. \textbf{STO at present arranges known physics. It has one optional additional hypothesis, which implies that space as a whole is closed.} STO says of itself: \stoq{6}{Every ingredient is known physics; what is proposed is how the pieces are put together.} It names one added observable, a composition-dependent variation of scale, and, in one of its forms, one added equation. Neither STO's ingredients nor the calculations here are claimed as new. ``STO, line $n$'' means line $n$ of STO's main text; the table at the end says where each item can be checked.
+
+\textbf{Words used.} $T$ is the trace of the energy-momentum tensor; it vanishes for light. $v$ is the Higgs value, $\LQ$ the strong-interaction scale, $\alpha$ the fine-structure constant, which sets the strength of electricity. $G$ is Newton's constant and $\MP^2$ is proportional to $1/G$. $m_i,\tau_i$ are the mass and proper time of particle $i$; $\hbar$ is Planck's constant; $\kappa=8\pi G/c^4$. $\Lambda$ (without index) is the cosmological constant, $R$ the curvature scalar, $\Omega_K$ the curvature parameter (negative for closed space), $\Omega_m$ the present matter fraction, $H_0$ the present expansion rate, $a(t)$ the size of the universe relative to today. $\Phi$ is the gravitational potential divided by $c^2$, $m_N$ the nucleon mass. A \emph{matter clock} is set by particle masses and couplings (an atom). A \emph{gravity clock} also depends on $G$ (an orbit). A \emph{drift} is a slow change of something usually taken to be constant.
+
+\heading{The principle}
+STO starts from a definition: \stoq{12}{A statement about the world is objective exactly when it stays the same under every admissible change of description at once.} It names five changes: of coordinates, of units, of the reference clock, of the labelling of a history, and of the renormalisation scale (the energy at which quantum couplings are quoted), STO lines 18--22. \stoq{14}{The proposal is that there are five, and that they belong together.} That the list is complete, and that its members belong together, is a proposal and is not proved. ``Admissible'' means only ``one of these five''; the content of the definition is therefore the list. The definition alone cannot be contradicted by any observation.
+
+STO adds a selection rule, a premise: \stoq{46}{an objective theory contains no absolute structure except the causal class.} An \emph{absolute structure} is, in STO's words, \stoq{46}{a field that is not dynamical, or whose solutions are all locally equivalent}; the causal class is the set of light cones. One scale alone can always be set to 1 by a choice of coordinates, so the rule is applied to ratios: it asks that $v/\MP$ and $\LQ/\MP$ be fields. A null search cannot refute the rule, because a field may couple arbitrarily weakly; STO says so itself.
+
+\heading{What is known, and from whom}
+The search was limited; the last column says how much of each source was read. The table does not settle who was first.
+\begin{center}\small
+\begin{tabular}{>{\raggedright}p{0.33\textwidth}>{\raggedright}p{0.48\textwidth}>{\raggedright\arraybackslash}p{0.11\textwidth}}\toprule
+idea used by STO & earlier or standard source & read\\\midrule
+objectivity as invariance & Weyl, \emph{Symmetry} (1952) [1]; Nozick, \emph{Invariances} (2001) [2] & summary\\
+changing units changes no law & Dicke 1962 [3] & abstract\\
+no absolute structures & Anderson 1967, Friedman 1983 [4] (memory); Giulini [5] & passages\\
+no fixed mass scales, only fields & Wetterich 1988 (memory), 2020 [16] & passages\\
+light gives causal structure; free fall gives more & Ehlers, Pirani, Schild 1972 [6] & summary\\
+no clock without a broken scale & Penrose [7]; Rugh and Zinkernagel [8]: close in substance & passages\\
+trace of point matter counts $m\tau$ & textbook identity (Landau and Lifshitz) [9] & memory\\
+quantum running enters $T$ (trace anomaly) & Crewther; Chanowitz and Ellis; Collins, Duncan and Joglekar [10] & memory\\
+Higgs coupling and its running vanish at $\MP$ & Froggatt and Nielsen 1996 [17]; Shaposhnikov and Wetterich 2009 [11] & summary\\
+two-origin mass model & Damour and Donoghue [12] & passages\\
+$\Lambda$ fixed by an average over history (``sequestering'') & Kaloper and Padilla and coauthors [13] & passages\\
+closed histories that satisfy it & Avelino [14] & passages\\
+\bottomrule
+\end{tabular}
+\end{center}
+The search did not find the five changes taken as one principle, or the selection rule in the words above; Wetterich's programme is close in part. It was too limited to show that they are new.
+
+\heading{What STO adds, and what it does not forbid}
+Is there an observation that STO forbids and that the Damour--Donoghue mass framework together with sequestering allows? \textbf{As far as this project found, there is none.} What STO adds is the principle as a motivation and a particular choice among known options. Its postulate on the Higgs coupling is also borrowed; STO reports that it can be met by adding new fields, and that the solution it gives predicts no observable.
+
+\heading{What follows inside the two-origin model}
+\textbf{Premises of this section.} Classical point matter for the first step. For the others, every mass is $m_i=p_i\LQ+q_iv$ with constant $p_i,q_i$, and $\alpha$ and the Yukawa couplings are held fixed. STO calls the second the two-origin model and notes that it is a case of [12].
+
+\textbf{1. The trace counts proper time.} With $c=1$ and signature $-{+}{+}{+}$, point particles have $\sqrt{-g}\,T=-\sum_i m_i\,(d\tau_i/dt)\,\delta^3(x-x_i)$. Integrating over all space and time,
+\[
+ \int(-T)\sqrt{-g}\,d^4x=\sum_i\int m_i\,d\tau_i\;\big(=\sum_i m_i\tau_i\ \text{for constant masses}\big).
+\]
+Divided by $\hbar$ this is the total Compton phase. It is mass times time, not a time: two equal particles side by side give twice the number. This is the content behind STO's postulate on duration, which adds that \stoq{53}{where T = 0 there is order but no duration carried by matter}. The identity is proved; reading it as \emph{what duration is} is a definition.
+
+\textbf{2. Two clocks see one number.} For bodies $A,B$ write $\ln m_A=\ln\LQ+\ln(p_A+q_Av/\LQ)$ and differentiate; $f_A$ is the fraction of the mass of $A$ that comes from $v$:
+\[
+ d\ln m_A=d\ln\LQ+f_A\,d\ln(v/\LQ),\quad f_A=\frac{q_Av}{m_A};\qquad
+ d\ln\frac{m_A}{m_B}=(f_A-f_B)\,d\ln\frac{v}{\LQ}.
+\]
+A body whose mass depends on position falls, when at rest, with acceleration $-c^2\nabla\ln m$, so two bodies differ in free fall by $-c^2(f_A-f_B)\nabla\ln(v/\LQ)$. Real clock frequencies are not rest masses; $f$ must then be read as the logarithmic slope of the frequency in $v/\LQ$.
+
+\textbf{3. A common change.} If $v/\MP$ and $\LQ/\MP$ change by the same factor, then $d\ln(v/\LQ)=0$: no comparison of matter clocks, or of the fall of test bodies, with one another can see it. Gravity can: the strength $Gm_Am_B$ changes by $2\,d\ln(m/\MP)$, so an orbit of material bodies timed by atoms drifts. STO's sentence, \stoq{57}{time carried by matter can be seen only where scale is broken differently for different kinds of matter}, is worded too widely for this. The corrected sentence is: \emph{In a model where only mass scales vary, comparing at one place clocks that do not run on gravity, and the fall of test bodies, reveals a change of scale only if it differs between kinds of matter.}
+
+\textbf{Sources of scale.} STO's third postulate says that scale is broken from two sources, classical masses (from $v$ and $\LQ$) and quantum running. More exactly: the classical part is the mass terms (from $v$ and any other mass parameter); quantum running includes the whole strong scale. A massless scalar field with a non-conformal coupling (one that spoils its scale invariance) also has $T\neq0$, as STO itself shows.
+
+\heading{Duration without matter}
+STO's second postulate says that \stoq{53}{objective duration is the scale breaking accumulated along a history}, and that where $T=0$ there is no duration \emph{carried by matter}. For point matter the first statement is the identity above. If it is meant for all duration, it is a definition, or else doubtful. In general relativity, if duration means proper time in the frame where $G$ is constant, some solutions without matter, such as a black hole, have several characteristic times (such as the periods of its ringing) whose ratios are fixed by the equations. Two black holes orbiting each other also act as a clock, to the extent that the orbit is nearly periodic. So gravity carries duration too, through $\MP$. The measurable question is therefore: do matter clocks and gravity clocks keep the same time? Dirac and Dicke asked it long ago (from memory).
+
+\heading{The closure, in two forms}
+STO's fifth postulate reads \stoq{56}{Closure: the vacuum curvature is fixed by the history of matter}. It is taken from \emph{vacuum-energy sequestering} [13], a mechanism that removes the vacuum energy of matter by a constraint over the whole history. Averages $\langle\ \rangle$ are over the four-volume of the whole history, which must be finite.
+\begin{itemize}
+\item \textbf{Global form:} $\Lambda=\kappa\langle T\rangle/4$, $\kappa=8\pi G/c^4$. With Einstein's equations, whose trace is $4\Lambda-R=\kappa T$, this is the same as $\langle R\rangle=0$.
+\item \textbf{Local form} [13, the 2016 paper]: $\Lambda=\kappa\langle T\rangle/4+\Delta\Lambda$ with $\Delta\Lambda$ a free constant. By itself it then says nothing about $\Lambda$.
+\end{itemize}
+The author of STO has not chosen; an AI recommendation in STO's note on the choice (marked there as not the author's) favours the global form. EUREKA proposes the local form as the base and the global form as a separately named optional hypothesis.
+
+\textbf{Why the global form needs closed space.} Take uniform space with scale factor $a(t)$, curvature sign $k$, and a finite history that starts expanding and ends contracting, with finite integrals. From $R=6(\ddot a/a+\dot a^2/a^2+k/a^2)$,
+\[
+ \int_1^2 a^3R\,dt=6\big[a^2\dot a\big]_1^2+6\int_1^2a\,(k-\dot a^2)\,dt .
+\]
+At the start $a^2\dot a\ge0$, at the end $a^2\dot a\le0$, so the bracket is not positive. For $k\le0$ the integrand is not positive, and it is negative wherever $\dot a\ne0$, which happens at least near the start. Hence $\int a^3R\,dt<0$ and $\langle R\rangle=0$ is impossible. \emph{Under these premises the global form needs closed space, for any matter.} Isotropy is essential: shear adds a positive term and the proof does not cover it. It also does not cover histories with other ends, for example one that begins while contracting or is still expanding where it is stopped; there the end term can have either sign.
+
+\textbf{The cut.} A singular end is often removed by stopping the integral at some high density. The boundary term is then evaluated where the integral is stopped. If the retained history still begins in expansion and ends in contraction, that term is negative or zero, as the proof requires. Kaloper and Padilla ([13], 2014, section 4) reach the same conclusion from $\langle R\rangle=0$ for a large old universe, but call the quick argument hasty because of this boundary term. They allow that small inhomogeneous universes may evade it, and that for small ones the boundary term is large enough to allow any $k$; under the ends stated here its sign is fixed.
+
+\textbf{Two bounds} (derived in an earlier working paper of this project). Premises: $\langle R\rangle=0$; a uniform closed universe with one expansion and one collapse; at least today's conserved dust and nothing else with negative $\rho+p$ (no phantom energy); the integrals either converge at both ends or are stopped once before and once after the maximum size. With $a=1$ today,
+\[
+ a_{\max}\ge0.5159\,\Omega_m/|\Omega_K|,\qquad t_{\rm life}\ge0.912\,\Omega_m|\Omega_K|^{-3/2}H_0^{-1}\quad(\text{convergent ends}),
+\]
+where $a_{\max}$ is the largest size and $t_{\rm life}$ the duration of the whole history. For $|\Omega_K|\le0.0031$, $\Omega_m\ge0.29$ and $H_0=67.4$ km/s/Mpc: at least 48 times today's size and about 22\,000 billion years. If the integral is stopped at a low density, the lifetime bound need not hold. Neither bound can be tested by observation.
+
+\heading{What could contradict it}
+\begin{center}\small
+\begin{tabular}{>{\raggedright}p{0.21\textwidth}>{\raggedright}p{0.40\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}}\toprule
+claim tested & observation that would contradict it & numbers today\\\midrule
+two-origin model, $\alpha$ fixed: ratios of clock drifts are set by $f_A-f_B$ & clock drifts that do not fit one $d\ln(v/\LQ)$: a detection for one pair, and for another pair either a different value or a null result too tight & none detected; $|d\ln(v/\LQ)/dt|<1.04\times10^{-16}$ per year (about $2\sigma$; [a])\\[2pt]
+the same, in free fall & composition-dependent forces that are not proportional to $f_A-f_B$ from one pair of bodies to another, or that do not match through $f$ the change of clock ratios with position (gravitational potential) & $|d\ln(v/\LQ)/d\Phi|<2.5\times10^{-12}$ [b]\\[2pt]
+global closure (optional) & a measured $\Omega_K>0$ (open space) at five standard deviations (our choice of threshold), fitted with dark energy of the kind this form needs, taking the whole universe to be like the observed part. Also named in STO's note on the choice: dark energy constant for ever, or no recollapse; neither can be observed to completion & $10^3\Omega_K=2.3\pm1.1$ (constant dark energy), $1.1\pm1.3$ (free dark energy) [c]\\[2pt]
+\emph{not a test of STO:} a common drift & STO predicts none; general relativity neither & $d\ln(m_N/\MP)/dt=(-2.5\pm4.8)\times10^{-15}$ per year ($1\sigma$; [d])\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small [a] STO prints $8.4\times10^{-17}$. EUREKA's recomputation gives $1.04\times10^{-16}$, because the published input seems to have had a quark-mass contribution removed already, so that it is removed twice (not confirmed, not accepted by the author of STO). [b] From the MICROSCOPE satellite test of free fall with titanium and platinum [15]; assumes one light, long-range, linearly coupled field sourced by the Earth; the original was not reopened for this text. [c] The DESI galaxy survey (second data release) with microwave background data (first number) and also Pantheon+ supernovae (second), as recorded by STO; not reopened here. Neither number is a refutation. The first leans toward open space by about two standard deviations, but assumes a constant dark energy, which the global form does not allow; the second leans the same way by about one. [d] From published lunar ranging and clock data: the familiar limit on a change of $G$, rewritten with the nucleon mass as the unit.\par}
+
+A drift larger than these bounds would \emph{not} contradict STO: it would be the effect STO allows, and would show the earlier limits wrong. STO fixes no size of the effect; zero is allowed. If $\alpha$ also drifts, the ratio rule no longer applies: the model's assumption would be wrong, but not the principle. Flat data can never refute the global form.
+
+\heading{Tensions and open points}
+\textbf{$\alpha$ against the selection rule.} The rule objects to absolute structure. Yet $\alpha$ and the Yukawa couplings (which set fermion masses in units of $v$) are fixed numbers, and the two-origin model holds $\alpha$ fixed. STO applies the rule only to ratios of scales. Why fixed pure numbers are acceptable is not derived. With fixed high-energy couplings $\alpha$ would in fact move a little with $v$ (about $1.9\times10^{-3}$ of the relative change, in the lowest-order quantum estimate).
+
+\textbf{Singularities.} Near an initial or final singularity the averages depend on where the integral is stopped; STO claims only an inequality there. STO does not settle whether matter that fell into a black hole keeps counting in $\langle T\rangle$; EUREKA's reading of STO's text leans to ``no''.
+
+\textbf{Global or local.} The global form says something about the world but needs a finite history, a recollapse and closed space; what is derived from it here also assumes uniformity for more than a thousand times the present age. Its minimal version (a negative constant plus fields that are never phantom) also cannot follow the change in dark energy that current fits prefer; that note records a cost of 4 to 15 in $\chi^2$, a measure of misfit, in flat space. The local form cannot be contradicted by these data, and does not explain $\Lambda$.
+
+\textbf{Other.} STO also postulates that the Higgs self-coupling and its running vanish at the Planck scale; nothing above uses this, and STO reports that the Standard Model alone does not meet both conditions. It has not been shown that the statements about clocks above hold for quantum fields in general states. No law for how $v/\LQ$ varies in time is given.
+
+\heading{Where to check}
+STO items are in \texttt{docs/theory.md} of the STO repository at commit \texttt{27f8d868}. Other codes are files of the EUREKA repository. The program \texttt{experiments/R344/check.py} tests the quotations, the identities and some arithmetic, not the steps made in words or the measurements.
+\begin{center}\small
+\begin{tabular}{>{\raggedright}p{0.42\textwidth}>{\raggedright\arraybackslash}p{0.50\textwidth}}\toprule
+item in this text & where\\\midrule
+selection rule and its counting & STO lines 46, 139--141; \texttt{proofs/absolute.py}\\
+two-origin model, ratio and free-fall rules & STO S1--S4, N1; wording of frequencies: note T00\\
+corrected sentences on observability and sources & STO O6, O3, T2; notes T00, T03; runs R342, R343\\
+duration without matter & note T01; run R328\\
+closure, choice between the forms & STO O5, \texttt{docs/decision-o5.md}; note T02\\
+size and lifetime bounds & paper P185; runs R339, R340\\
+clock and free-fall bounds [a], [b] & STO N5, N2; runs R302, R316; [d]: run R342\\
+black holes; $\alpha$ moving with $v$ & note T02, run R338; run R301\\
+Higgs postulate & STO O4, D3, D4\\
+earlier authors and reading depth & run R343\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\heading{References}
+\small
+{\sloppy
+[1] H. Weyl, \emph{Symmetry}, 1952.\quad [2] R. Nozick, \emph{Invariances}, 2001.\quad [3] R. H. Dicke, Phys. Rev. 125, 2163 (1962).\quad [4] J. L. Anderson, \emph{Principles of Relativity Physics}, 1967; M. Friedman, \emph{Foundations of Space-Time Theories}, 1983.\quad [5] D. Giulini, arXiv:gr-qc/0603087.\quad [6] J. Ehlers, F. Pirani, A. Schild, 1972.\quad [7] R. Penrose, EPAC 2006, THESPA01.\quad [8] S. Rugh, H. Zinkernagel, arXiv:0805.1947.\quad [9] L. Landau, E. Lifshitz, \emph{The Classical Theory of Fields}.\quad [10] R. Crewther (1972); M. Chanowitz, J. Ellis (1972); J. Collins, A. Duncan, S. Joglekar (1977).\quad [11] M. Shaposhnikov, C. Wetterich, arXiv:0912.0208.\quad [12] T. Damour, J. Donoghue, arXiv:1007.2792.\quad [13] N. Kaloper, A. Padilla, arXiv:1309.6562, arXiv:1406.0711; with D. Stefanyszyn and G. Zahariade, arXiv:1505.01492 (2016).\quad [14] P. P. Avelino, arXiv:1410.4555.\quad [15] P. Touboul et al., MICROSCOPE, arXiv:2209.15487.\quad [16] C. Wetterich (1988); arXiv:2007.08805.\quad [17] C. Froggatt, H. Nielsen, Phys. Lett. B 368, 96 (1996), arXiv:hep-ph/9511371.\par}
+\finalpage
+\end{document}

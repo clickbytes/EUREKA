@@ -1600,3 +1600,17 @@ Next action: [roadmap 3](docs/roadmaps/ROADMAP-03.md), boxes A1 and A2, then A3 
 Unresolved: how the lunar fit treats the mass lost by the Sun. Still waiting for the author: global or local form of O5; the [letter](experiments/R340/letter.md); the wording proposals in T01, T02 and T03.
 
 Next action: [roadmap 4](docs/roadmaps/ROADMAP-04.md), box A1.
+
+## 2026-12-24 · Session 50 · R343, R344, P186, roadmap 4 finished inside the project
+
+[Summary](FINDINGS/session-50.md). [P186](papers/P186/README.md). [Decisions](experiments/R344/decisions.md). Evidence E-298, E-299. Plans: 30a55ef, 9086ac7.
+
+~~~sh
+.venv/bin/python -B experiments/R343/check.py
+.venv/bin/python -B experiments/R344/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: STO fixes no number of its own that data could contradict; the clock bound N5 (8.4e-17 or 1.04e-16 per year).
+
+Next action: the author of STO answers decisions 1 and 2. Then roadmap 5 can be planned.
