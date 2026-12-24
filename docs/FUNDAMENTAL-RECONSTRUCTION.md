@@ -155,6 +155,10 @@ flowchart LR
 | FR52 stationary action from quantum evolution | [R275](../experiments/R275/PLAN.md) |
 | FR53 momentum conservation | [R276](../experiments/R276/PLAN.md) |
 | FR54 lowest energy | [R277](../experiments/R277/PLAN.md) |
+| FR55 momentum of light | [R278](../experiments/R278/PLAN.md) |
+| FR56 low-energy massless quanta | [R279](../experiments/R279/PLAN.md) |
+| FR57 emission and absorption | [R280](../experiments/R280/PLAN.md) |
+| FR58 heaviest cold star from the gravity equation | [R281](../experiments/R281/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 
