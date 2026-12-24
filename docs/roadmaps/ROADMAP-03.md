@@ -1,6 +1,10 @@
 # Roadmap 3 · Do three kinds of clock keep one time?
 
-2026-12-24 · State: planned · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
+2026-12-24 · State: **finished early: the answers were known** · [All roadmaps](README.md) · [Why this one](DECISIONS.md)
+
+## Changed on 2026-12-24, before any derivation
+
+The literature and a review of the failure conditions showed that gates K1 and K2 can be answered in a few lines from known results. Boxes B1 to B3, C1 and C2 are therefore one checking run, [R342](../../experiments/R342/PLAN.md). The chart below is the original plan. [Reason](../../experiments/R341/NOTES.md)
 
 ## Question
 

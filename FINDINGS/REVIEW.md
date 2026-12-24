@@ -324,3 +324,7 @@ The following statements are narrower than their evidence entries. These specifi
 | E-293 | CONDITIONAL | [R338](../experiments/R338/RUN-001.md) · [plan](../experiments/R338/PLAN.md) · [check](../experiments/R338/check.py) | [Independent review](../experiments/R338/review.md) |
 | E-294 | CONDITIONAL | [R339](../experiments/R339/RUN-001.md) · [plan](../experiments/R339/PLAN.md) · [check](../experiments/R339/check.py) | [Independent review](../experiments/R339/review.md) |
 | E-295 | CONDITIONAL | [R340](../experiments/R340/RUN-001.md) · [plan](../experiments/R340/PLAN.md) · [check](../experiments/R340/check.py) | [Independent review](../experiments/R340/review.md) |
+| E-296 | CONDITIONAL | [R341](../experiments/R341/RUN-001.md) · [plan](../experiments/R341/PLAN.md) · [check](../experiments/R341/check.py) | [Independent review](../experiments/R341/review.md) |
+| E-297 | CONDITIONAL | [R342](../experiments/R342/RUN-001.md) · [plan](../experiments/R342/PLAN.md) · [check](../experiments/R342/check.py) | [Independent review](../experiments/R342/review.md) |
+| E-298 | CONDITIONAL | [R343](../experiments/R343/RUN-001.md) · [plan](../experiments/R343/PLAN.md) · [check](../experiments/R343/check.py) | [Independent review](../experiments/R343/cold-1.md) |
+| E-299 | CONDITIONAL | [R344](../experiments/R344/RUN-001.md) · [plan](../experiments/R344/PLAN.md) · [check](../experiments/R344/check.py) | [Independent review](../experiments/R344/review.md) |

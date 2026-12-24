@@ -6,6 +6,10 @@
 
 [**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
 
+[Session 50 · STO in a few pages](session-50.md) · [P186](../papers/P186/README.md) · [Decisions for the author of STO](../experiments/R344/decisions.md)
+
+[Session 49 · Three kinds of clock](session-49.md) · [Note T03 to the author of STO](../docs/STO-T03-CLOCKS.md)
+
 [Session 48 · The closure is possible, but not testable today](session-48.md) · [P185](../papers/P185/README.md) · [Note T02 to the author of STO](../docs/STO-T02-CLOSURE.md)
 
 [Session 47 · Roadmap 1 ends at its first gate](session-47.md) · [Note T01 to the author of STO](../docs/STO-T01-DURATION.md)

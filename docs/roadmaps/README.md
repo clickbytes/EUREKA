@@ -6,8 +6,9 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 |---|---|---|
 | [1](ROADMAP-01.md) | Is duration carried by matter, and order by space and light? | finished at gate K1: stopped |
 | [2](ROADMAP-02.md) | Does any universe satisfy the global closure and look like ours? | finished: possible by construction, not testable today |
-| [3](ROADMAP-03.md) | Do atoms, orbits and black holes keep one time? | planned |
-| 4 | chosen by the last gate of roadmap 3 | open |
+| [3](ROADMAP-03.md) | Do atoms, orbits and black holes keep one time? | finished early: the answers were known |
+| [4](ROADMAP-04.md) | What does STO say, in a few pages that an outsider can check? | finished: a text of five pages and eight decisions |
+| 5 | Does STO itself fix any number? | proposed, waits for decisions 1 and 2 of [this page](../../experiments/R344/decisions.md) |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 

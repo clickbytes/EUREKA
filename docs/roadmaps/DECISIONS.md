@@ -47,3 +47,35 @@ Why each direction was chosen. New entries are added at the end. Old ones are no
 
 **Chosen: three clocks.** If STO takes the local form, O6 is its one statement that measurements can reach. Roadmap 1 showed that gravity also makes clocks, and O6 does not mention them. In the comparison of roadmap 2 this option lost, because the closure had to be settled first.
 **Risk:** the likely result is an upper limit and not a new effect.
+
+**Outcome of 3:** finished early. Both questions had known answers. A known lunar limit covers the drift that O6 does not mention. [Session 49](../../FINDINGS/session-49.md)
+**Lesson:** a review of the failure conditions before the work starts costs minutes and can save a whole roadmap. Keep it.
+
+## 4 · One short text about STO · 2026-12-24
+
+**Options:** one corrected text; time in quantum matter; space from order alone; an oscillating drift against lunar data.
+
+| Test | One text | Quantum matter | Space from order | Oscillating drift |
+|---|---|---|---|---|
+| Can it fail? | yes: a reader without context may find rows that cannot be checked | hardly, a few lines answer it | hardly, a remark in R327 answers it | only with a new fit of lunar data, which we cannot do |
+| STO's own claim? | all of it | yes | no | no |
+| Unblocks a decision? | yes, it lists what the author must accept or reject | no | no | no |
+| Paper for an outsider? | a short note that can be checked | unlikely | unlikely | no |
+
+**Chosen: one short text.** Three roadmaps have produced corrections and limits, spread over many files. More calculation inside this project now adds little. The next real information comes from a person outside it.
+**Risk:** an outside physicist may say that STO is known physics with an interpretation. The text should say openly where that is true.
+
+**Outcome of 4:** the text exists. STO at present arranges known physics, with one optional hypothesis. We found nothing that STO forbids and its known ingredients allow. [Session 50](../../FINDINGS/session-50.md)
+**Lesson:** a reader without context found errors that three rounds of our own work had missed. Use one early.
+
+## 5 · Decide and show, before calculating · 2026-12-24
+
+| Option | What it could give | Problem |
+|---|---|---|
+| Decide what STO claims, then show P186 to a physicist | the first information from outside this project | needs the author |
+| Look for one number that STO itself fixes | a real test, the thing a reader missed most | its content depends on decisions 1 and 2 |
+| Translate more fields of physics into STO | more rows in the table | repeats known physics, and no row would become testable |
+
+**Chosen: decide and show.** The second option follows as roadmap 5, if the author wants STO to be more than an arrangement.
+**Starting point for it:** two postulates may be able to fix numbers. The Higgs postulate (O4) relates the Higgs mass to the top mass, but this is known since 2009 and fails in the Standard Model alone. The global closure (O5) needs closed space and a recollapse, but fixes no size. The first question is whether both together leave fewer free numbers than their sources do.
+**Risk:** the answer may be no. Then STO stays an interpretation, and that should be said.

@@ -1,0 +1,94 @@
+{
+  "paper": "P186",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Classical point matter; signature -+++; c=1.",
+    "A02": "Every mass p Lambda_QCD + q v with constant p, q; alpha and Yukawa couplings fixed (two-origin model).",
+    "A03": "Vacuum-energy sequestering imported (Kaloper and Padilla): finite four-volume history; Einstein gravity.",
+    "A04": "Uniform (homogeneous, isotropic) finite history with finite integrals that starts expanding and ends contracting.",
+    "A05": "<R>=0, closed uniform universe, one expansion and one collapse, at least today's conserved dust and no other negative rho+p, ends convergent or cut on both sides of the maximum.",
+    "A06": "For the bounds: one light long-range linearly coupled field sourced by the Earth (free fall); uniform slow drift and fixed alpha (clocks); published inputs as recorded by STO and EUREKA."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Trace and proper time",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "int(-T) sqrt(-g) d4x = sum int m_i dtau_i",
+      "domain": "classical point matter; an action, not a time",
+      "check": "R344"
+    },
+    {
+      "id": "F02",
+      "model": "Two origins of mass",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02"
+      ],
+      "expression": "dln(m_A/m_B) = (f_A-f_B) dln(v/Lambda_QCD)",
+      "domain": "f=q v/m; clock frequencies need log-slopes",
+      "check": "R344"
+    },
+    {
+      "id": "F03",
+      "model": "Common change",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F02"
+      ],
+      "expression": "dln(v/Lambda_QCD)=0: matter ratios fixed, dln(G m_A m_B)=2 dln(Lambda_QCD/M_Pl)",
+      "domain": "G=1/M_Pl^2",
+      "check": "R344"
+    },
+    {
+      "id": "F04",
+      "model": "Closure",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03"
+      ],
+      "expression": "global: Lambda=kappa<T>/4 iff <R>=0; local: adds free Delta Lambda",
+      "domain": "finite history",
+      "check": "R339"
+    },
+    {
+      "id": "F05",
+      "model": "Uniform history",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A04"
+      ],
+      "expression": "int a^3 R dt = 6[a^2 adot] + 6 int a(k-adot^2) dt < 0 for k<=0",
+      "domain": "isotropy essential",
+      "check": "R344"
+    },
+    {
+      "id": "F06",
+      "model": "Size and life",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F04",
+        "A05"
+      ],
+      "expression": "a_max>=0.5159 Omega_m/|Omega_K|; life>=0.912 Omega_m |Omega_K|^(-3/2)/H0",
+      "domain": "lifetime: convergent ends",
+      "check": "R339"
+    },
+    {
+      "id": "F07",
+      "model": "Bounds today",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F02",
+        "A06"
+      ],
+      "expression": "|dln(v/Lambda_QCD)/dt|<1.04e-16 per year; per unit potential <2.5e-12",
+      "domain": "about 2 sigma; inputs not reopened",
+      "check": "R344"
+    }
+  ]
+}

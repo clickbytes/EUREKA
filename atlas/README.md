@@ -2177,6 +2177,15 @@ graph TD
     P185_A04 --> P185_F06
     P185_F01 --> P185_F07
     P185_A02 --> P185_F07
+    P186_A01 --> P186_F01
+    P186_A02 --> P186_F02
+    P186_F02 --> P186_F03
+    P186_A03 --> P186_F04
+    P186_A04 --> P186_F05
+    P186_F04 --> P186_F06
+    P186_A05 --> P186_F06
+    P186_F02 --> P186_F07
+    P186_A06 --> P186_F07
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4813,3 +4822,22 @@ graph TD
 | F05 | The end of time | CONDITIONAL | int a^3 V' dt = P_bang - P_end; nonzero P gives a logarithmic divergence | one canonical scalar, bounded V' | R334 |
 | F06 | Black holes | CONDITIONAL | J = b Omega_m T/2 >= 0 | open choice; extension to F01 and F02 one-line proof in the paper, checked by the R340 referee | R338 |
 | F07 | Today | CONDITIONAL | only the sign Omega_K<0 is limited today | fluid-level continuation | R339 |
+
+## [P186](../papers/P186/paper.pdf) · revision 1
+
+- **A01** Classical point matter; signature -+++; c=1.
+- **A02** Every mass p Lambda_QCD + q v with constant p, q; alpha and Yukawa couplings fixed (two-origin model).
+- **A03** Vacuum-energy sequestering imported (Kaloper and Padilla): finite four-volume history; Einstein gravity.
+- **A04** Uniform (homogeneous, isotropic) finite history with finite integrals that starts expanding and ends contracting.
+- **A05** <R>=0, closed uniform universe, one expansion and one collapse, at least today's conserved dust and no other negative rho+p, ends convergent or cut on both sides of the maximum.
+- **A06** For the bounds: one light long-range linearly coupled field sourced by the Earth (free fall); uniform slow drift and fixed alpha (clocks); published inputs as recorded by STO and EUREKA.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Trace and proper time | CONDITIONAL | int(-T) sqrt(-g) d4x = sum int m_i dtau_i | classical point matter; an action, not a time | R344 |
+| F02 | Two origins of mass | CONDITIONAL | dln(m_A/m_B) = (f_A-f_B) dln(v/Lambda_QCD) | f=q v/m; clock frequencies need log-slopes | R344 |
+| F03 | Common change | CONDITIONAL | dln(v/Lambda_QCD)=0: matter ratios fixed, dln(G m_A m_B)=2 dln(Lambda_QCD/M_Pl) | G=1/M_Pl^2 | R344 |
+| F04 | Closure | CONDITIONAL | global: Lambda=kappa<T>/4 iff <R>=0; local: adds free Delta Lambda | finite history | R339 |
+| F05 | Uniform history | CONDITIONAL | int a^3 R dt = 6[a^2 adot] + 6 int a(k-adot^2) dt < 0 for k<=0 | isotropy essential | R344 |
+| F06 | Size and life | CONDITIONAL | a_max>=0.5159 Omega_m/&#124;Omega_K&#124;; life>=0.912 Omega_m &#124;Omega_K&#124;^(-3/2)/H0 | lifetime: convergent ends | R339 |
+| F07 | Bounds today | CONDITIONAL | &#124;dln(v/Lambda_QCD)/dt&#124;<1.04e-16 per year; per unit potential <2.5e-12 | about 2 sigma; inputs not reopened | R344 |

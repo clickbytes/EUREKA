@@ -18,7 +18,7 @@ We tested the global form of O5, Λ = κ⟨T⟩/4, in a uniform universe with or
 | Global or local form | Take the **local** form as the base of the theory, since no measurement of the shape of space can refute it. The price: STO then gives up explaining the value of Λ. Keep the global form as a named optional bet with one test today: the whole space is not open. Choosing the global form to give O5 its own content is legitimate, but it is a choice of principle and not a result of data. |
 | Does matter that fell into a black hole keep counting in ⟨T⟩? | STO does not say. C3 counts the Compton phase of matter. Phase builds up along a particle's path, and the path ends at the singularity, so this leans to "it stops counting" (our reading) ([R338](../experiments/R338/NOTES.md)). |
 
-This differs from decision-o5.md, which recommends the global form.
+This differs from the recommendation in decision-o5.md, which favours the global form and is marked there as Claude's, not the author's.
 
 ## Proposed changes of wording
 
