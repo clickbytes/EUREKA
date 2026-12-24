@@ -49,7 +49,8 @@
    "note": "experiments/R308/NOTES.md",
    "reviewed": {
     "1": "experiments/R308/review.md",
-    "2": "experiments/R308/review.md"
+    "2": "experiments/R308/review.md",
+    "3": "experiments/R323/review.md"
    },
    "silent_on": "the gas law itself: no measure on states and no temperature; a velocity distribution (Juttner) is imported"
   },
@@ -102,7 +103,8 @@
    "note": "experiments/R308/NOTES.md",
    "reviewed": {
     "1": "experiments/R308/review.md",
-    "2": "experiments/R308/review.md"
+    "2": "experiments/R308/review.md",
+    "3": "experiments/R323/review.md"
    },
    "silent_on": "the weight itself: STO states no measure on states, no temperature and no second law"
   },

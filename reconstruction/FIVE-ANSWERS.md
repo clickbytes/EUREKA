@@ -18,4 +18,4 @@
 
 **What the eleven rows share.** In no row do the foundations of STO give the law without further premises. In most rows a familiar ingredient can go. What stays is usually one of three things: a finite top speed, a fixed quantum step, or a special starting state. This is a reading of the table, not a theorem.
 
-The same five questions are answered on each later case page, FR12 to FR70, in the sections numbered 1 to 5. [All cases](README.md) · [Fourth synthesis](SYNTHESIS-4.md) · [Candidates](CANDIDATES.md)
+The same five questions are answered on each later case page, FR12 to FR72, in the sections numbered 1 to 5. [All cases](README.md) · [Fourth synthesis](SYNTHESIS-4.md) · [Candidates](CANDIDATES.md)

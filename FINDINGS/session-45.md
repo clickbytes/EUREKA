@@ -39,3 +39,5 @@ for n in $(seq 298 314); do .venv/bin/python -B experiments/R$n/check.py; done
 ~~~
 
 **Next.** Pass 4 for one field, chosen by the author. Heat is the clearest gap: which rule for states can STO accept?
+
+**Correction, 24 December 2026.** The helium limit of 0.4 % is replaced by −0.35 % to +0.7 %, for negative deuteron responses only. One recent calculation leaves a 1 % shift possible at about 2σ on helium. See [R315](../experiments/R315/NOTES.md).
