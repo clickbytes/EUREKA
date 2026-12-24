@@ -104,3 +104,5 @@ Why each direction was chosen. New entries are added at the end. Old ones are no
 | Decisions 1 and 2, then a physicist from outside | The only option that brings information this project does not have. |
 
 **Chosen: the last one.** It needs the author. Work inside the project has reached the point where more of it mostly checks itself.
+
+**Added the same day.** While the decisions wait, one useful step does not depend on them. **Roadmap 7** puts all corrections for STO into one list and patches, with one version for each form of the closure. It also opens the one paper that R346 could not read. Risk: low. Gain: the author can act on one page.
