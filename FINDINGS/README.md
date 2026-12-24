@@ -6,6 +6,10 @@
 
 [**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
 
+[Session 39 · Entries that few cases hold in place](session-39.md) · [FR55](../reconstruction/FR55.md)–[FR58](../reconstruction/FR58.md) · [P167](../papers/P167/paper.pdf)–[P170](../papers/P170/paper.pdf)
+
+[Session 38 · Which open verdicts can be decided?](session-38.md) · [Open verdicts](../reconstruction/OPEN-VERDICTS.md) · [P162](../papers/P162/paper.pdf)
+
 [Session 37 · The premises with the most users, and a third synthesis](session-37.md) · [Synthesis of 50 cases](../reconstruction/SYNTHESIS-3.md) · [P161](../papers/P161/paper.pdf), [P163](../papers/P163/paper.pdf)–[P166](../papers/P166/paper.pdf)
 
 [Session 36 · Can shared premises be derived?](session-36.md) · [P157](../papers/P157/paper.pdf)–[P160](../papers/P160/paper.pdf)

@@ -1,0 +1,199 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P167 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\bk}{\mathbf k}
+\newcommand{\bP}{\mathbf P}
+\newcommand{\bG}{\mathbf G}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces light to give momentum in proportion to its steps?}
+\textit{What may be assumed to obtain $\bP=\lambda\bk$: a conditional reconstruction}
+
+\heading{Abstract}
+We ask which premises give one step of light of energy $\lambda\omega$ the momentum $\lambda\bk$. For classical travelling modes of a linear wave with a translation-invariant action, momentum is $\bk/\omega$ times energy; relativity is not used. This ratio alone does not fix the momentum of a quantum step. Two further routes do: (1) energy is $\lambda$ times the generator of the motion, and energy and momentum change under a boost as the shift generators do; (2) energy comes in equal steps and the classical ratio holds for the means in every quantum state. Route 1 gives one $\lambda$ for a system; route 2 gives one constant for each mode. In each route the second premise is, given the first, equivalent to the result. The paper shows what may be assumed; it does not force the result from weaker facts. All results are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Maxwell and Poynting gave light the momentum $E/c$; Einstein (1917) gave a light quantum $h\nu/c$; Compton (1923) used it; de Broglie (1924) obtained $p=h/\lambda_{\rm wave}$ by covariance; Bohr, Kramers and Slater (1924) proposed conservation only on average. These are recalled from memory; no historical source was opened. Forbidden inputs: photons with a given momentum, one constant for energy and momentum, and the momentum of a mode as an unexamined premise. The domain is free fields, free bodies and scattering events. STO was not searched and supplies no premise here.
+
+\heading{Definitions}
+$\omega>0$ (rad/s), $\bk$ (1/m, in a medium the wave vector in the medium), $E$ (J), $\bP$ (kg m/s, sign of $\bk$), $\lambda$ (J s), $c$ the invariant speed, $D$ the dimension of space. $G^\mu=(G^0,\bG)$ generate shifts, $e^{-i(G^0t-\bG\cdot\mathbf a)}$, and equal $(\omega,\bk)$ on a mode. $P^\mu=(E,\bP)$, written with $c=1$. $J$ is the action of a mode.
+
+\heading{Premises}
+\textbf{Background:} complex state space, positive norm, self-adjoint observables, linear unitary evolution; frame changes act unitarily with $U^\dagger G^\mu U=\Lambda^\mu{}_\nu G^\nu$ (with a central mass term for Galilean boosts).\\
+\textbf{HOM} shifts of everything are symmetries. \textbf{ACT} $E,\bP$ are the Noether charges of the action. \textbf{LIN} linear wave equation. \textbf{EGN} $E=\lambda G^0+c_0$ with one $\lambda$ for all states of a system. \textbf{MCV} energy and momentum mix under a boost as the shift generators do (central mass terms where there is no finite speed). \textbf{MMR} in every state the mean momentum is $\sum(\bk_n/\omega_n)$ times the mean energy of each mode. \textbf{CON} energy and momentum are conserved; \textbf{CON$_{\rm mean}$} their means, for every initial state. \textbf{SEP}, \textbf{ADE} bodies are free before and after and their energies and momenta add. \textbf{BOR} outcome probabilities follow the spectral measure. \textbf{LNK} enough independent events link the systems.
+
+Registry models: A01 classical waves (F01); A02 the step (F02); A03 one event (F03); A04 the ledger rule (F04); A05 several systems (F05). A premise is called needed when a model breaks it, keeps every other premise listed for that result, and breaks the result; redundant only with a proof; else unresolved. Verdicts hold within the listed set.
+
+\newpage\banner{F01 / THE CLASSICAL RATIO}
+\titleline{Momentum of a travelling mode}
+\textbf{Proposition 1} (HOM, ACT, LIN). For a finite sum of real-frequency modes in a periodic box,
+\[
+ \boxed{E=\sum_n\omega_nJ_n,\qquad\bP=\sum_n\bk_nJ_n,\qquad\bP_n=\frac{\bk_n}{\omega_n}E_n .}
+\]
+\textit{Proof} (R223/F04). Let $\mathcal L$ be quadratic with constant coefficients, $\pi_a=\partial\mathcal L/\partial\dot\phi^a$, and average over the phase $\theta$ of one mode $\phi^a={\rm Re}(B^ae^{i\theta})$. With $J=-V\langle\pi_a\partial_\theta\phi^a\rangle$, $\dot\phi=-\omega\partial_\theta\phi$ and $\nabla\phi=\bk\partial_\theta\phi$,
+\[
+ E=\omega J-V\langle\mathcal L\rangle,\qquad\bP=\bk J .
+\]
+On solutions $2\mathcal L=\partial_\mu(\phi^a\,\partial\mathcal L/\partial(\partial_\mu\phi^a))$, whose phase average vanishes. Cross terms between different modes vanish because a bilinear form of two solutions is conserved. $\square$ No Lorentz invariance and no particular dispersion enter. Gauge fields are included only after gauge fixing; complex and zero frequencies are excluded.
+
+\heading{Packets}
+For $\omega=c|\bk|$ and $E_n\ge0$, $|\bP|=|\sum(E_n/c)\hat k_n|\le E/c$, with equality exactly when all occupied modes point the same way. Two equal opposite waves have $\bP=0$ and $E>0$. For a narrow packet of $\omega^2=c^2(k^2+\mu^2)$, $\bP\simeq E\mathbf v_g/c^2$.
+
+\heading{Countermodels}
+\textit{ACT needed.} For $\partial_t^2\phi=c^2\nabla^2\phi$ take $E'=\tau^2\sum\omega_n^3J_n$ ($\tau$ a fixed time) and $\bP=\sum\bk_nJ_n$. Both are conserved and additive; $\bP_n=\bk_nE'_n/(\tau^2\omega_n^3)$.\\
+\textit{LIN needed.} For $\mathcal L=a(|\dot\phi|^2/c^2-|\nabla\phi|^2-\mu^2|\phi|^2)-ag|\phi|^4$, the plane wave $Ae^{i\theta}$ is exact with $\omega^2/c^2=k^2+\mu^2+2g|A|^2$, $J=2a\omega|A|^2V/c^2$,
+\[
+ \bP=J\bk,\qquad E=J\omega-ag|A|^4V .
+\]
+Both models keep Lorentz invariance of the wave equation. Relativity and the particular wave equation are redundant by the proof. HOM is unresolved: without it $\bk$ is not defined. A medium keeps shifts of the wave alone; their charge is then not the momentum of wave and medium.
+
+\heading{A second route}
+If $(E,\bP)$ of a free wave of one $\bk$ is assumed to be a four-vector, then $D\ge2$ (or parity) gives $p=\lambda k$ (R223/F01) with no action. In that longer list ACT is redundant. The two routes replace each other.
+
+\newpage\banner{F02 / ONE STEP}
+\titleline{Two routes, and what each assumes}
+\textbf{Theorem A} (background, HOM, EGN, MCV). $\boxed{\bP=\lambda\bG}$, and $c_0=0$ for Lorentz boosts.\\
+\textit{Proof.} For a boost with speed $\beta$ along $x$, MCV and EGN give
+\[
+ \lambda\gamma(G^0-\beta G^x)+c_0=\gamma(\lambda G^0+c_0-\beta P^x),\quad\text{so}\quad P^x=\lambda G^x+c_0\,\frac{\gamma-1}{\gamma\beta}.
+\]
+The last term is odd in $\beta$; hence $c_0=0$. For Galilean boosts, with a central $\mu$ and total mass $m$ (standard form, source not opened), $\mathbf v\cdot(\bP-\lambda\bG)=(m-\lambda\mu)v^2/2$ for all $\mathbf v$. Replacing $\mathbf v$ by $-\mathbf v$ gives $\bP=\lambda\bG$ and $m=\lambda\mu$; $c_0$ stays free. $\square$ So a finite speed is redundant for MCV worded for both kinds of boost, and no action or wave equation is used. One step of a mode is $(\lambda\omega,\lambda\bk)$.
+
+Given EGN and the group law, MCV and $\bP=\lambda\bG$ (with $c_0=0$) are \textbf{equivalent}. The result is as strong as this input.
+
+\textbf{Theorem B} (background, equal steps, MMR). The energy $E_n$ of mode $n$ comes in steps $\lambda_n\omega_n$ (FR47, mode by mode). MMR says $\langle\psi,X\psi\rangle=0$ for all $\psi$, $X=\bP-\sum(\bk_n/\omega_n)E_n$. By polarisation $X=0$:
+\[
+ \boxed{\bP=\sum_n\frac{\bk_n}{\omega_n}E_n,\qquad\text{one step of mode }n:\ (\lambda_n\omega_n,\lambda_n\bk_n).}
+\]
+No ladder formula is used. The constant is one per mode: two modes with constants 1 and 2 obey both premises. One constant across frequencies needs Theorem C, hence MCV. A constant left over is excluded by rotation or parity invariance of the vacuum. MMR is this identity in other words: F01 proves the ratio for classical waves only, and nothing here carries it to quantum states.
+
+\textbf{Theorem C.} Let $P^\mu|k\rangle=\lambda_kk^\mu|k\rangle$, $U|k\rangle\propto|\Lambda k\rangle$ and MCV hold. Then $\lambda_{\Lambda k}(\Lambda k)^\mu U|k\rangle=P^\mu U|k\rangle=U\Lambda^\mu{}_\nu P^\nu|k\rangle=\lambda_k(\Lambda k)^\mu U|k\rangle$, so
+\[
+ \boxed{\lambda_{\Lambda k}=\lambda_k.}
+\]
+For $D\ge2$: one constant for all frequencies and directions of each polarisation of a free massless field, without cavity walls. Helicities are not joined.
+
+\heading{Countermodels}
+\textit{MCV:} $\bP=2\lambda\bG$. \textit{EGN:} $P^\mu=(1+M^2/M_0^2)G^\mu$, $M^2=(G^0)^2-\bG^2$: no one constant, though $\bP/E=\bG/G^0$ still holds and one massless step is unchanged. \textit{MMR in every state:} $\bP=\lambda\bk(N+1-\delta_{N0})$, correct at large $N$, first step $2\lambda\bk$. \textit{Equal steps:} the Koopman form of a classical field with $\bP=(\bk/\omega)E$.
+
+\heading{Standing waves, packets, media}
+A standing mode $(a_\bk+a_{-\bk})/\sqrt2$ has one step of energy $\lambda\omega$ and momentum $\pm\lambda\bk$ with equal odds. A packet $\sum f(k)|k\rangle$ has neither sharp; each joint outcome obeys $\mathbf p=\lambda\bk$. A medium picks a rest frame, so MCV fails for the wave alone and a constant $\lambda\bk$ is not derived there. In one dilute gas of index $n$ the measured recoil is $n\hbar k_{\rm vac}=\hbar k_{\rm med}$ [1]. Without dispersion the field's kinetic momentum is $\hbar\omega/(nc)$, which differs [2].
+
+\newpage\banner{F03 / ONE EVENT}
+\titleline{From means to each event}
+\textbf{Theorem} (unitary $S$, CON$_{\rm mean}$). For all $\psi$ with a finite mean, on a domain preserved by $S$, $\langle\psi,(S^\dagger\bP S-\bP)\psi\rangle=0$. By polarisation
+\[
+ \boxed{S^\dagger\bP S=\bP,\qquad[S,\bP]=0.}
+\]
+So the whole distribution of total momentum is preserved. With SEP, ADE, BOR and a quantum carrying $\lambda\bk$ (F02), an atom with sharp initial momentum $\mathbf p$ and no light gives, in every joint outcome,
+\[
+ \boxed{\mathbf p'=\mathbf p-\lambda\bk .}
+\]
+Sharpness is meant in a periodic box or as a narrow interval. ``In each event'' needs this sharp initial value: for an unsharp atom one run has no earlier value to compare with. A separate premise of conservation of the distribution is redundant here.
+
+\heading{Countermodels}
+\textit{Unitarity needed.} On states without light let atom and light be kicked independently,
+\[
+ \Phi(\rho)=\sum_{\bk,\bk'}w_\bk w_{\bk'}\,T_{-\lambda\bk'}\rho\,T^\dagger_{-\lambda\bk'}\otimes|\bk\rangle\langle\bk|,\qquad\sum w=1,
+\]
+$T_{\mathbf q}$ a momentum shift, and extend by $\rho\mapsto\Phi(V\rho V)+Q\rho Q$, $V$ the projector on no light, $Q=1-V$. This is linear, completely positive, commutes with shifts and keeps the mean total momentum in every state. Single events have total $\mathbf p+\lambda(\bk-\bk')$. It is conservation on average in the sense of Bohr, Kramers and Slater.\\
+An isometry is not enough either: $V^\dagger\bP V=\bP$ on its input can still spread $\bP$.\\
+\textit{CON needed:} emission with no recoil is unitary and gives $\mathbf p'=\mathbf p$.\\
+SEP, ADE and BOR are unresolved: no model keeping all other premises was built.
+
+\heading{The atom's own constant}
+Let the atom have $\bP_a=\lambda_a\bG_a$, and let $S$ commute with shifts, $[S,\bG_a+\bG_f]=0$, and with momentum, $[S,\lambda_a\bG_a+\lambda\bG_f]=0$. Then
+\[
+ (\lambda-\lambda_a)\,[S,\bG_f]=0 .
+\]
+An event that changes the wave number of the light forces $\lambda_a=\lambda$. One event suffices for two systems, also in elastic scattering with no energy passing.
+
+\heading{Limits}
+Bound atoms, cavity walls and permanently coupled systems have no free states before and after. The kinematics of the recoil shift in $\omega$ is not needed for the momentum statement.
+
+\newpage\banner{F04 / THE PREMISE LIST}
+\titleline{What leaves and what enters}
+The register at commit 1394edc holds the premises of 50 cases; 275 entries are used. A case that imports $p=\lambda k$ from FR04 imports, by the register rule, all of FR04's premises.
+
+\begin{center}
+\begin{tabular}{lll}\toprule
+entry & users & verdict\\ \midrule
+SPC, one step per species & FR04, FR20; inherited FR05, FR43 & stays\\
+QNT, fixed steps of action & FR04, FR05, FR20; inherited FR43 & stays\\
+FLO, floor on $|\lambda|$ & FR43 (FR05 files it under QNT) & depends on reading\\
+MCV & this paper & new, $+1$\\ \bottomrule
+\end{tabular}
+\end{center}
+
+\heading{The floor: two readings}
+FR43 asks $|\lambda|\ge\lambda_0>0$ for every preparation; the earlier countermodel lets $\lambda_\psi\to0$.\\
+\textit{Ledger reading:} the imported $p=\lambda k$ carries FR04's premises. SPC (the $\lambda$ of $p=\lambda k$ depends on the species only) and QNT give one constant $\lambda_a$ for all preparations of a particle, nonzero if a fixed step is nonzero. Then $|\lambda_\psi|=|\lambda_a|>0$; the countermodel breaks SPC and the floor is redundant.\\
+\textit{Bare reading:} only the formula $p=\lambda_\psi k$ is imported. The floor stays needed.
+
+R272/F01 refused this substitution: that the step is the constant between momentum and wave number is ``a further clause with no row''. Its review named the argument above as the alternative. The readings are not settled here. FLO is \textbf{not} removed. Even in the ledger reading the gain would be bookkeeping: state independence is already in QNT as used by FR04, and $\lambda\ne0$ is read into the words ``fixed steps''.
+
+\heading{Why SPC and QNT stay}
+FR04's model with constants $\hbar$ and $2\hbar$ on two sectors (a state label) is covariant. In FR20, Theorem C removes frequency and direction but not helicity: $\lambda_+\ne\lambda_-$ keeps every listed premise and MCV. EGN read for a whole species contains SPC, which restates it and does not derive it. FR20 also needs an endless ladder $J=\lambda n$; a two-level mode obeys EGN, the amplitude equation and irreducibility and has two rungs.
+
+\heading{Count}
+\begin{center}
+\begin{tabular}{lc}\toprule
+registered & entries\\ \midrule
+register at 1394edc & 275\\
+with MCV (route 1) & 276\\
+with MCV and MMR (both routes) & 277\\ \bottomrule
+\end{tabular}
+\end{center}
+The total does not fall. (In the ledger reading of FLO, not adopted, the numbers are 274, 275, 276.) MCV's classical form, ``$(E,\bP)$ is a covector'', is already a needed row of FR04 without a key of its own. For the totals of a finite free classical packet it follows from a Lorentz invariant action. Whether the two should be one entry is unresolved.
+
+\newpage\banner{F05 / SEVERAL SYSTEMS AND A TEST}
+\titleline{Momentum adds no condition}
+Let each system obey $E_i=\lambda_iG^0_i$ and $\bP_i=\lambda_i\bG_i$ (F02, route 1; route 2 needs Theorem C across frequencies), let events conserve $\sum P_i^\mu$ (CON) and commute with shifts (HOM). The transfers $\delta_i^\mu$ obey $\sum_i\delta_i^\mu=0$ and $\sum_i\lambda_i\delta_i^\mu=0$. Let $M$ have rows $(\delta_1^\mu,\dots,\delta_N^\mu)$ for all events and $\mu=0,\dots,D$. Then
+\[
+ \boxed{\lambda_1=\dots=\lambda_N\ \text{is forced}\iff{\rm rank}\,M=N-1 .}
+\]
+\textit{Proof.} $\lambda$ and $(1,\dots,1)$ lie in the null space of $M$; it is one line exactly at rank $N-1$, and otherwise small positive deviations satisfy all events. $\square$ Momentum rows can only raise the rank, and they use the same $\lambda_i$. One three-body event with two independent four-momenta has rank 2. For the model of FR47 (three modes, $\omega=(1,1,2)$, $\lambda=(1,3,2)$) independent $\bk_a,\bk_b$ with $\bk_c=\bk_a+\bk_b$ exclude it. For parallel massless momenta the momentum rows add nothing.
+
+Needed: LNK (two sectors that never exchange); CON (a shift-invariant event with $\delta_a=-\delta_b$ and constants $\lambda,2\lambda$); HOM ($\delta_a=2\bk$, $\delta_b=-\bk$ with constants 1, 2 conserves momentum, not wave number). SEP and ADE unresolved.
+
+\heading{Consistent alternatives}
+A preferred frame with $\bP=\lambda'\bG$; a medium, where the constant is not derived; $P^\mu=f(M^2)G^\mu$; classical waves $\bP=J\bk$; irreversible kicks; different constants for helicities, labels or unlinked sectors.
+
+\heading{One experiment}
+Compton and Simon [3] (abstract): of the last 850 of nearly 1300 cloud-chamber photographs, 38 show both a recoil electron and a secondary electron. In 18 the scattered quantum is within $20^\circ$ of the direction that conservation requires for the recoil angle, four times the number expected for a spreading wave; chance about $1/250$. This favours conservation in each event over conservation on average.\\
+\textit{Limits.} Only directions are compared, not energy and momentum. The sample is small; the other 20 events are ascribed to stray radiation. The expected direction assumes the kinematics with one constant. Nothing measures $\lambda$, tests $\lambda_a=\lambda$ or separates unitary quantum theory from other models with conservation in each event. No data were refitted.
+
+\newpage\banner{ROUTES, CHECKS AND OPEN QUESTIONS}
+\titleline{Constraints, failed attempts, next step}
+\heading{Relation to earlier cases and other routes}
+FR04 had $p=\lambda k$ from covariance of a map $k\mapsto p$; Theorem A is its operator form and needs no $D\ge2$. FR20 assumed one step for all frequencies (or adiabatic invariance); Theorem C obtains it from boosts. FR47 derived equal constants from energy transfers; F05 adds momentum rows. The routes through ACT and through a four-vector, and routes 1 and 2 of F02, rest on different premises; they are not independent confirmations.
+
+\heading{Verdicts}
+\begin{center}
+\small
+\begin{tabular}{lll}\toprule
+result & needed & redundant; unresolved\\ \midrule
+classical ratio & ACT, LIN & relativity, dispersion; HOM\\
+step, route 1 & EGN, MCV & finite speed, action, ratio; background\\
+step, route 2 & MMR, equal steps & background\\
+one event & unitarity, CON$_{\rm mean}$ & separate per-event premise; SEP, ADE, BOR\\
+one constant & LNK, CON, HOM & SEP, ADE\\ \bottomrule
+\end{tabular}
+\end{center}
+
+\heading{Verification}
+\texttt{python experiments/R278/check.py} runs exact symbolic and rational checks of the hand-coded identities, countermodels and register counts, and the checks of an internal review by a separate worker (not peer review). They do not prove the operator statements in infinite dimension. No simulation and no new measurement was made.
+
+\heading{Corrections and failed attempts}
+A first attempt to derive $\lambda_{\Lambda k}=\lambda_k$ from boosts of energy alone leaves the unknown momentum in the equation. After review: a medium example that used the vacuum wave number was corrected; the short answer no longer suggests that the classical ratio gives the step; the equivalence of each second premise with the result is stated; the removal of FLO was withdrawn and the counts restated; the models for EGN, equal steps and unitarity were narrowed or completed.
+
+\heading{Open questions}
+Why energy is $\lambda$ times the rate of the state, and why $\lambda\ne0$. A statement about states, weaker than MCV or MMR, that gives the momentum of a step. Equal constants for the two helicities without parity or a shared event. Momentum in media and in bound or permanently coupled systems. Next decisive step: ask whether a symmetry statement already registered gives MCV for quantum states.
+
+\heading{References}
+\small
+{\sloppy [1] Campbell et al., \textit{Photon recoil momentum in dispersive media}, arXiv:cond-mat/0502014 (abstract). [2] Barnett, Phys.\ Rev.\ Lett.\ 104, 070401 (2010) (abstract). [3] Compton and Simon, Phys.\ Rev.\ 26, 289 (1925) (abstract).\par}
+Repository inputs: FR04, FR05, FR20, FR43, FR47; runs R223, R225, R243, R264, R268, R272; case page FR55, run R278.
+\finalpage
+\end{document}

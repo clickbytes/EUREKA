@@ -1563,6 +1563,81 @@
    "text": "All parts share one direction of time",
    "origin": "new",
    "class": "law"
+  },
+  "MCV": {
+   "text": "Energy and momentum of a state change with the observer like the shifts in time and space",
+   "origin": "imported",
+   "class": "symmetry"
+  },
+  "HE1": {
+   "text": "A massless quantum of helicity ±1 can be emitted",
+   "origin": "new",
+   "class": "law"
+  },
+  "HE2": {
+   "text": "A massless quantum of helicity ±2 can be emitted",
+   "origin": "new",
+   "class": "law"
+  },
+  "POL": {
+   "text": "The leading soft terms come only from external legs",
+   "origin": "new",
+   "class": "law"
+  },
+  "OCC": {
+   "text": "A collision with generic momenta happens",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SMX": {
+   "text": "Collisions are described by a unitary matrix between free particle states",
+   "origin": "new",
+   "class": "law"
+  },
+  "IRS": {
+   "text": "The infrared part can be split off in the same way for every observer",
+   "origin": "new",
+   "class": "domain"
+  },
+  "LCP": {
+   "text": "One operator lowers the light by one step, for emission and absorption alike",
+   "origin": "new",
+   "class": "law"
+  },
+  "LOW": {
+   "text": "The light has one lowest state",
+   "origin": "new",
+   "class": "law"
+  },
+  "NTP": {
+   "text": "The light has no highest step",
+   "origin": "new",
+   "class": "law"
+  },
+  "ABL": {
+   "text": "Absorption grows in a straight line with the energy of the light, in every state",
+   "origin": "new",
+   "class": "law"
+  },
+  "SUB": {
+   "text": "The substates of an atomic level are equally filled",
+   "origin": "new",
+   "class": "domain"
+  },
+  "UEX": {
+   "text": "The energy of the light is counted above its lowest step",
+   "origin": "new",
+   "class": "definition"
+  },
+  "ISL": {
+   "text": "The light comes from all sides or the atoms point at random",
+   "origin": "new",
+   "class": "domain"
+  },
+  "GLD": {
+   "text": "The coupling is weak and rates follow the golden rule",
+   "origin": "imported",
+   "class": "domain"
   }
  },
  "laws": {
@@ -1641,12 +1716,12 @@
      "experiments/R221/F01.md"
     ],
     "CTX": [
-     "UNRESOLVED",
-     "experiments/R221/F01.md"
+     "REDUNDANT",
+     "experiments/R273/F03.md"
     ],
     "CTV": [
-     "UNRESOLVED",
-     "experiments/R221/F01.md"
+     "REDUNDANT",
+     "experiments/R273/F03.md"
     ]
    }
   },
@@ -1941,8 +2016,8 @@
      "experiments/R227/F04.md"
     ],
     "STA": [
-     "UNRESOLVED",
-     "experiments/R227/F02.md"
+     "NEEDED",
+     "experiments/R273/F04.md"
     ]
    }
   },
@@ -1987,8 +2062,8 @@
      "experiments/R228/F05.md"
     ],
     "TOR": [
-     "UNRESOLVED",
-     "experiments/R228/F05.md"
+     "REDUNDANT",
+     "experiments/R273/F04.md"
     ],
     "ACT": [
      "REDUNDANT",
@@ -2253,12 +2328,12 @@
      "experiments/R234/F02.md"
     ],
     "PRJ": [
-     "UNRESOLVED",
-     "experiments/R234/F02.md"
+     "REDUNDANT",
+     "experiments/R273/F03.md"
     ],
     "GAL": [
-     "UNRESOLVED",
-     "experiments/R234/F02.md"
+     "REDUNDANT",
+     "experiments/R273/F03.md"
     ],
     "ONC": [
      "REDUNDANT",
@@ -2337,8 +2412,8 @@
      "experiments/R238/F01.md"
     ],
     "CLS": [
-     "UNRESOLVED",
-     "experiments/R238/F01.md"
+     "REDUNDANT",
+     "experiments/R273/F04.md"
     ],
     "NXC": [
      "REDUNDANT",
@@ -2449,8 +2524,8 @@
      "experiments/R236/F05.md"
     ],
     "ISO": [
-     "UNRESOLVED",
-     "experiments/R236/F05.md"
+     "REDUNDANT",
+     "experiments/R273/F04.md"
     ]
    }
   },
@@ -2517,8 +2592,8 @@
      "experiments/R241/F01.md"
     ],
     "FLB": [
-     "UNRESOLVED",
-     "experiments/R241/F01.md"
+     "REDUNDANT",
+     "experiments/R273/F04.md"
     ],
     "LAB": [
      "NEEDED",
@@ -2545,8 +2620,8 @@
      "experiments/R241/F03.md"
     ],
     "FNC": [
-     "UNRESOLVED",
-     "experiments/R241/F03.md"
+     "NEEDED",
+     "experiments/R273/F03.md"
     ]
    }
   },
@@ -3995,6 +4070,310 @@
     "BND": [
      "REDUNDANT",
      "experiments/R277/F01.md"
+    ]
+   }
+  },
+  "FR55": {
+   "title": "Momentum of light in proportion to its steps",
+   "answer": "A classical travelling wave has momentum k/ω times its energy. That alone does not give λk for one step. It follows if the energy is λ times the generator and energy and momentum change with the observer like the shifts. The second assumption then says the same as the answer. A second route has the same feature. The list does not get shorter.",
+   "status": "reviewed",
+   "page": "reconstruction/FR55.md",
+   "run": "experiments/R278/RUN-001.md",
+   "review": "experiments/R278/review.md",
+   "verdicts": {
+    "ACT": [
+     "NEEDED",
+     "experiments/R278/F01.md"
+    ],
+    "LIN": [
+     "NEEDED",
+     "experiments/R278/F01.md"
+    ],
+    "EGN": [
+     "NEEDED",
+     "experiments/R278/F02.md"
+    ],
+    "MCV": [
+     "NEEDED",
+     "experiments/R278/F02.md"
+    ],
+    "CON": [
+     "NEEDED",
+     "experiments/R278/F03.md"
+    ],
+    "LNK": [
+     "NEEDED",
+     "experiments/R278/F05.md"
+    ],
+    "HOM": [
+     "NEEDED",
+     "experiments/R278/F05.md"
+    ],
+    "NRM": [
+     "NEEDED",
+     "experiments/R278/F03.md"
+    ],
+    "FIN": [
+     "REDUNDANT",
+     "experiments/R278/F02.md"
+    ],
+    "SEP": [
+     "UNRESOLVED",
+     "experiments/R278/F03.md"
+    ],
+    "ADE": [
+     "UNRESOLVED",
+     "experiments/R278/F05.md"
+    ]
+   }
+  },
+  "FR56": {
+   "title": "Charge balance and one gravity from soft quanta",
+   "answer": "If a massless quantum of spin one can be given off, charge balances in every collision that happens. For spin two every linked species has the same coupling. Spin three and higher gives no inverse-square force. The premises concern collisions of free particles and replace no earlier premise.",
+   "status": "reviewed",
+   "page": "reconstruction/FR56.md",
+   "run": "experiments/R279/RUN-001.md",
+   "review": "experiments/R279/review.md",
+   "verdicts": {
+    "HE1": [
+     "NEEDED",
+     "experiments/R279/F01.md"
+    ],
+    "HE2": [
+     "NEEDED",
+     "experiments/R279/F02.md"
+    ],
+    "POL": [
+     "NEEDED",
+     "experiments/R279/F01.md"
+    ],
+    "REL": [
+     "NEEDED",
+     "experiments/R279/F01.md"
+    ],
+    "CON": [
+     "NEEDED",
+     "experiments/R279/F02.md"
+    ],
+    "LNK": [
+     "NEEDED",
+     "experiments/R279/F02.md"
+    ],
+    "ONF": [
+     "NEEDED",
+     "experiments/R279/F05.md"
+    ],
+    "OCC": [
+     "UNRESOLVED",
+     "experiments/R279/F03.md"
+    ],
+    "SMX": [
+     "UNRESOLVED",
+     "experiments/R279/F01.md"
+    ],
+    "IRS": [
+     "UNRESOLVED",
+     "experiments/R279/F01.md"
+    ],
+    "FIN": [
+     "UNRESOLVED",
+     "experiments/R279/F01.md"
+    ],
+    "ONE": [
+     "UNRESOLVED",
+     "experiments/R279/F01.md"
+    ],
+    "CHG": [
+     "REDUNDANT",
+     "experiments/R279/F01.md"
+    ],
+    "DIM": [
+     "REDUNDANT",
+     "experiments/R279/F01.md"
+    ]
+   }
+  },
+  "FR57": {
+   "title": "Emission and absorption linked",
+   "answer": "A thermal atom in balance with light obeying Planck’s law fixes the ratios of the three rates. Without temperature the same ratios follow from one lowering operator, equal steps with one lowest and no highest state, and absorption proportional to the energy in every state. The last demand is the result in other words. The verdicts are for the second route.",
+   "status": "reviewed",
+   "page": "reconstruction/FR57.md",
+   "run": "experiments/R280/RUN-001.md",
+   "review": "experiments/R280/review.md",
+   "verdicts": {
+    "NRM": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "LCP": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "EGN": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "AEQ": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "LOW": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "NTP": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "ABL": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "SUB": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "UEX": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "ISL": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "ONL": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "DIM": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "LCA": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "VEC": [
+     "NEEDED",
+     "experiments/R280/F02.md"
+    ],
+    "GLD": [
+     "UNRESOLVED",
+     "experiments/R280/F02.md"
+    ],
+    "CSB": [
+     "REDUNDANT",
+     "experiments/R280/F02.md"
+    ],
+    "OSP": [
+     "REDUNDANT",
+     "experiments/R280/F02.md"
+    ]
+   }
+  },
+  "FR58": {
+   "title": "Heaviest cold star with the gravity equation",
+   "answer": "With the gravity equation in place of the flux law, static cold stars of the ideal kind have a gravitational mass below 0.9944 of the old limit, and the largest mass tends to it for light electrons. This is a weaker claim than that of FR34, which keeps its premises.",
+   "status": "reviewed",
+   "page": "reconstruction/FR58.md",
+   "run": "experiments/R281/RUN-001.md",
+   "review": "experiments/R281/review.md",
+   "verdicts": {
+    "FLX": [
+     "REDUNDANT",
+     "experiments/R281/F02.md"
+    ],
+    "SRM": [
+     "REDUNDANT",
+     "experiments/R281/F02.md"
+    ],
+    "KRE": [
+     "NEEDED",
+     "experiments/R281/F05.md"
+    ],
+    "QKE": [
+     "NEEDED",
+     "experiments/R281/F05.md"
+    ],
+    "XCL": [
+     "NEEDED",
+     "experiments/R281/F05.md"
+    ],
+    "ATT": [
+     "NEEDED",
+     "experiments/R281/F05.md"
+    ],
+    "NOF": [
+     "NEEDED",
+     "experiments/R281/F05.md"
+    ],
+    "ZLA": [
+     "NEEDED",
+     "experiments/R281/F05.md"
+    ],
+    "NMG": [
+     "NEEDED",
+     "experiments/R281/F05.md"
+    ],
+    "CLD": [
+     "NEEDED",
+     "experiments/R281/F05.md"
+    ],
+    "FXC": [
+     "NEEDED",
+     "experiments/R281/F05.md"
+    ],
+    "DIM": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "MTO": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "NBG": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "ORD": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "LOC": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "DIV": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "SRE": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "MET": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "TOR": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "MIN": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "LFG": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "STA": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
+    ],
+    "NOR": [
+     "UNRESOLVED",
+     "experiments/R281/F05.md"
     ]
    }
   }

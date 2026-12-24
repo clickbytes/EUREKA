@@ -1895,6 +1895,18 @@ graph TD
     P161_F01 --> P161_F05
     P161_F03 --> P161_F05
     P161_F04 --> P161_F05
+    P162_A01 --> P162_F01
+    P162_A01 --> P162_F02
+    P162_A03 --> P162_F02
+    P162_A01 --> P162_F03
+    P162_A02 --> P162_F03
+    P162_A04 --> P162_F03
+    P162_A01 --> P162_F04
+    P162_A05 --> P162_F04
+    P162_F01 --> P162_F05
+    P162_F02 --> P162_F05
+    P162_F03 --> P162_F05
+    P162_F04 --> P162_F05
     P163_A01 --> P163_F01
     P163_A02 --> P163_F02
     P163_A03 --> P163_F03
@@ -1940,6 +1952,45 @@ graph TD
     P158_F01 --> P166_F04
     P160_F01 --> P166_F04
     P166_A05 --> P166_F05
+    P167_A01 --> P167_F01
+    P167_A02 --> P167_F02
+    P167_F01 --> P167_F02
+    P167_A03 --> P167_F03
+    P167_F02 --> P167_F03
+    P167_A04 --> P167_F04
+    P167_A05 --> P167_F05
+    P167_F02 --> P167_F05
+    P168_A01 --> P168_F01
+    P168_A01 --> P168_F02
+    P168_A02 --> P168_F02
+    P168_A01 --> P168_F03
+    P168_A03 --> P168_F03
+    P168_F02 --> P168_F03
+    P168_A04 --> P168_F04
+    P168_F01 --> P168_F04
+    P168_F02 --> P168_F04
+    P168_A05 --> P168_F05
+    P168_F02 --> P168_F05
+    P169_A01 --> P169_F01
+    P169_A02 --> P169_F02
+    P169_A03 --> P169_F03
+    P169_F01 --> P169_F03
+    P169_F02 --> P169_F03
+    P169_F02 --> P169_F04
+    P169_F03 --> P169_F04
+    P169_F01 --> P169_F05
+    P169_F02 --> P169_F05
+    P170_A01 --> P170_F01
+    P170_A01 --> P170_F02
+    P170_A02 --> P170_F02
+    P143_F01 --> P170_F02
+    P170_A03 --> P170_F03
+    P170_F02 --> P170_F03
+    P170_A04 --> P170_F04
+    P170_F01 --> P170_F04
+    P170_F02 --> P170_F04
+    P170_A05 --> P170_F05
+    P170_F02 --> P170_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4207,6 +4258,22 @@ graph TD
 | F04 | Independence | CONDITIONAL | 84 = 25 dependent + 28 independent (26 without two weak claims) + 31 unresolved; at most 20 dependent removable together | relative to the set of 84; variants argued, not machine checked | R272 |
 | F05 | Smallest number | UNRESOLVED | smallest number of laws unknown; ranked candidates | judgement | R272 |
 
+## [P162](../papers/P162/paper.pdf) · revision 1
+
+- **A01** The ledger and case wording at commit 895b5d8; a verdict holds for one case's premise list and statement.
+- **A02** Homogeneity, frame changes forming a group, one change per velocity in an interval, mirror symmetry; one space dimension.
+- **A03** A whole-process action of finitely many bodies, finite and differentiable, strictly invariant under space and time shifts, no boundary term at infinity, forces integrable and dying out.
+- **A04** Linear norm-keeping free wave of one component in three dimensions, translation and rotation invariant, covariant under Galilean boosts that carry the density.
+- **A05** Central static position-only C1 force in flat space with relativistic motion, a stable circle exists, or a non-circular orbit with nonzero angular momentum whose radius stays between two positive values for all times, closure near every stable circle.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Action premise | UNRESOLVED | kappa phi = [B.curl B - E.curl E + kappa B.(a x E)]/B^2 for the no-action light equations | shows that the model has no smooth weak-field limit; all five action entries stay open | R273 |
+| F02 | Locality | CONDITIONAL | Delta sum p = 0 and Delta sum E = 0 without locality | bodies; strict invariance of the whole action; four other locality entries open | R273 |
+| F03 | Smoothness and structure | CONDITIONAL | frame changes linear without continuity; g(k)=k^2/2mu+E0 without the phase law; event term -hT breaks energy balance at K=0; infinitely many components allow spin-0 fermions | 1+1 dimensions for frames; one-component waves; free fields for the component model | R273 |
+| F04 | Domain clauses | CONDITIONAL | ds/dln u = 2s(1-s)(2-s-beta^2)/(2-s) and no central force closes all near-circle relativistic orbits; static sources needed; rotating massless gas has M>M* | C1 forces; existence of rotating stars imported from Jang and Makino | R273 |
+| F05 | Ledger | CONDITIONAL | 44 entries: 3 needed, 9 redundant, 32 unresolved | ledger at 895b5d8; conditions per row in the run notes | R273 |
+
 ## [P163](../papers/P163/paper.pdf) · revision 1
 
 - **A01** Space is a connected metric space in which, for every point, the symmetries of the whole space fixing it act transitively on every sphere about it.
@@ -4268,3 +4335,65 @@ graph TD
 | F03 | Relativity | CONDITIONAL | E >= -C on all states iff E >= c&#124;p&#124; on all states | set of states closed under boosts; gives neither the floor nor its sign | R277 |
 | F04 | Thermal modes and the earlier cases | CONDITIONAL | n_boson=1/(exp(beta e)-1) needs e>0; n_fermion=1/(exp(beta e)+1) for any e | direct floor entry exchangeable one for one in P128 and P130; in P158 and P160 the floor stays through massless light (17 to 18, 21 to 22); not in P115 or P150; no count falls | R277 |
 | F05 | Negative-energy mode that stays put | CONDITIONAL | E_pm = m R^2 w_pm (w_pm - w_mp)/2, E_- < 0 | ideal trap; a real trap has a floor | R277 |
+
+## [P167](../papers/P167/paper.pdf) · revision 1
+
+- **A01** Shifts of everything are symmetries; E and P are the Noether charges of a quadratic translation-invariant action; real frequencies, periodic box, gauge fixed.
+- **A02** Complex state space, linear unitary evolution, frame changes acting on states; either E = lambda G^0 + c0 with one lambda (EGN) and energy-momentum mixing under boosts as the shift generators do (MCV), or equal energy steps and the classical ratio for the means in every state (MMR).
+- **A03** Unitary scattering map; mean total momentum conserved for every initial state; free states before and after, additive momenta, spectral outcome rule; a light quantum carries lambda k.
+- **A04** Premise register at commit 1394edc and its substitution rule; WAV read either with FR04's premises or bare.
+- **A05** Several systems with E_i = lambda_i G^0_i and P_i = lambda_i G_i, conserved totals, shift-invariant events between free bodies.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Classical ratio | CONDITIONAL | P_n = (k_n/omega_n) E_n; omega = c&#124;k&#124;: &#124;P&#124; <= E/c | free linear waves; not complex or zero frequencies | R278 |
+| F02 | One step | CONDITIONAL | route 1: P = lambda G; route 2: one step (lambda_n omega_n, lambda_n k_n); with MCV for momentum: lambda(Lambda k) = lambda(k) | empty space; each second premise is equivalent to the result; frequency statement D >= 2 and per polarisation; F01 motivates MMR and does not prove it | R278 |
+| F03 | One event | CONDITIONAL | [S,P] = 0; sharp initial p: p' = p - lambda k | scattering between free states | R278 |
+| F04 | Premise list | CONDITIONAL | 275 -> 276 with MCV, 277 with MCV and MMR; no entry leaves | register at 1394edc; FLO depends on reading | R278 |
+| F05 | One constant | CONDITIONAL | lambda_1 = ... = lambda_N forced iff rank(delta_i^mu) = N - 1 | free bodies before and after; momentum rows only add to the energy rows | R278 |
+
+## [P168](../papers/P168/paper.pdf) · revision 1
+
+- **A01** A unitary S-matrix between free particle states; terms of order 1/q come only from external legs; Lorentz invariance with one finite speed; a Lorentz-invariant infrared separation; a massless quantum of helicity one or two, or of spin three or more, can be emitted.
+- **A02** Either processes with generic momenta connect all matter species, with conserved wave vectors and one action constant; or every matter species couples to one helicity-two quantum and the amplitude factorizes on its exchange.
+- **A03** A quantum of small mass with all its polarizations, in the energy window mass much smaller than energy of the quantum much smaller than the process energy.
+- **A04** Ledger entries and their users as at commit 1394edc; an entry is removed only if every replacement is listed, the using case is covered and no loop arises.
+- **A05** Slow bodies, the static potential of one-quantum exchange, no other long-range field.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Spin one charge balance | CONDITIONAL | q.J=0, so the sum of g over outgoing legs equals the sum over incoming legs | processes with non-zero amplitude; additive law of free states; lowest order in q; D>=4 | R279 |
+| F02 | One gravity strength | CONDITIONAL | sum eta g p=0 and g_n=g | two alternative premise lists; linear order; momenta are wave vectors | R279 |
+| F03 | Higher spin and small mass | CONDITIONAL | g_n=0 for spin s>=3 at order 1/q; eps_L.J=(mu/w)J3+(k/(mu w)) q.J | inverse-square forces only excluded; assumes a process on an open set cut out by a linear law or nothing, or exchange factorization with conserved wave vectors and two preparable particles of one species | R279 |
+| F04 | Price | CONDITIONAL | no entry removed; at least five entries would be added | bookkeeping judgement; CHG, IDN, BLK, GIT | R279 |
+| F05 | Equal fall | CONDITIONAL | eta=0; with an added scalar eta=2(aX-aY)aS/(2+(aX+aY)aS) | weak static fields; static potential imported | R279 |
+
+## [P169](../papers/P169/paper.pdf) · revision 1
+
+- **A01** Radiative rates affine in u with constants fixed in T and light, nonzero absorption; thermal weights of the two atomic levels; the two radiative jumps balance alone; fixed gap; one sharp line; Planck light, or unbounded light with Wien scaling and the classical high-temperature value.
+- **A02** One unitary quantum evolution; one lowering operator of light in the coupling; golden-rule rates; equal steps; one lowest state and no highest step; absorption affine in the mode energy for every state; equal sublevel filling; orientation average or isotropic light; light counted above its lowest step; three dimensions, large space, two polarisations.
+- **A03** Field with a lowering step operator, thermal mode with finite traces, thermal atom at resonance.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Thermal route | CONDITIONAL | g1 B12=g2 B21; A/B=8 pi h nu^3/c^3; Delta E=h nu | two levels, broad-band light, sharp line; sharp-line premise unresolved | R280 |
+| F02 | Dynamical route | CONDITIONAL | a+a=alpha N; aa+=alpha(N+1); A/B=rho lambda omega | linear absorption for every state is equivalent to the commutator given the ladder premises; golden rule unresolved | R280 |
+| F03 | Balance identity and independence | CONDITIONAL | <aa+>=exp(h nu/kT)<a+a> | any number of states per step; finite traces | R280 |
+| F04 | Price in premise entries | CONDITIONAL | 275 -> at least 278 on the atom route for FR20; 282 with the listed additions; no upper bound claimed | register at commit 1394edc | R280 |
+| F05 | Alternatives and test | CONDITIONAL | A follows the mode density; classical light and quadratic rates have no spontaneous emission | experiment cited from its abstract, not fitted | R280 |
+
+## [P170](../papers/P170/paper.pdf) · revision 1
+
+- **A01** The gravity equation G+Lambda g = 8 pi G T/c^4 with the premises of case FR09, G>0, weak static fields for F01.
+- **A02** Static spherical star of finite radius and bounded density, Lambda=0; ideal cold electron gas (relativistic, hbar>0, two per state, local, isotropic pressure); ions give rest mass only; no other force, no magnetic field, zero temperature, fixed composition.
+- **A03** A02 near the limit: x_c much larger than 1, eps x_c much smaller than 1, comparison at fixed central density.
+- **A04** Owner revision of case FR34, with the weak-field reading of FR08 and the field-equation derivation for FR27; ledger at commit 1394edc with the substitution graph of R272.
+- **A05** Countermodels: one premise of A01 and A02 broken at a time, limit eps to 0.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Weak fields | PROVEN | Lap Phi = 4 pi G (rho + 3p/c^2); flux of grad Phi conserved outside matter | leading order in weak static fields | R281 |
+| F02 | Bound and limit | CONDITIONAL | M<0.99431 M_*; sup M/M_* -> 1; estimate M/M_*=1+2eps-a/x^2-beta eps x | gravitational mass, mu_e=2; bound and limit proven, maximum estimated; rest mass not bounded | R281 |
+| F03 | Newtonian error | CONDITIONAL | (M_N-M)/M_* = 10.1 GM/(R c^2) - 2 eps | first order, near the limit | R281 |
+| F04 | Price | CONDITIONAL | FLX stays; if FR34 is revised: 103 -> 102, FLX and SRM leave | a revision of a case, not a derivation of its old claim | R281 |
+| F05 | Premise matrix | CONDITIONAL | NEEDED: KRE QKE XCL ATT NOF ZLA NMG CLD FXC; REDUNDANT: FLX SRM; rest UNRESOLVED | the revised claim; continuity arguments imported | R281 |

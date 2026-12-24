@@ -1,0 +1,7 @@
+PASS F01: Lap(Phi)=4 pi G (rho+3p/c^2); central p/(rho c^2)=0.854 C, mean 3p/(rho c^2)=1.5 C
+PASS F02: M<0.99431 M_*; a=5.495 beta=2.962 x=23.8 M=1.4148 Msun rho=2.64e+13 kg/m3 R=1124 km C=1.86e-03
+PASS F03: GR deficit=10.12 C; C at maximum 1.91e-03 (1.9 per cent); Sirius B C=2.67e-04
+PASS F04: FLX stays; if all three cases are revised, 103 -> 102; no loop, no new key
+PASS F05: dln M/d lambda=6.125>0; non-relativistic M=2 M_* at x=2.61
+PASS R281 review: sup ratio 0.99244; a=5.495 beta=2.962; first order without 2eps 0.97097 M_*, with it 0.97151, quadrature 0.97275 M_* (rest mass 0.97296) at x=23
+PASS R281

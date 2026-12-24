@@ -1,0 +1,8 @@
+Thu Dec 24 08:03:40 AM CET 2026
+d0c24b7f189417f2c137d2be2cbf367b3305d055
+Tectonic 0.17.0
+pdftocairo version 25.03.0
+Command from the repository root: sh tools/render.sh P167
+paper.pdf bytes: 102962
+Pages:           8
+Changed pages 1, 3, 5, 6, 8 inspected as PNG after the second review round; all eight pages were inspected at the first render.

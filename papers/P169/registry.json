@@ -1,0 +1,71 @@
+{
+  "paper": "P169",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Radiative rates affine in u with constants fixed in T and light, nonzero absorption; thermal weights of the two atomic levels; the two radiative jumps balance alone; fixed gap; one sharp line; Planck light, or unbounded light with Wien scaling and the classical high-temperature value.",
+    "A02": "One unitary quantum evolution; one lowering operator of light in the coupling; golden-rule rates; equal steps; one lowest state and no highest step; absorption affine in the mode energy for every state; equal sublevel filling; orientation average or isotropic light; light counted above its lowest step; three dimensions, large space, two polarisations.",
+    "A03": "Field with a lowering step operator, thermal mode with finite traces, thermal atom at resonance."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Thermal route",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "g1 B12=g2 B21; A/B=8 pi h nu^3/c^3; Delta E=h nu",
+      "domain": "two levels, broad-band light, sharp line; sharp-line premise unresolved",
+      "check": "R280"
+    },
+    {
+      "id": "F02",
+      "model": "Dynamical route",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02"
+      ],
+      "expression": "a+a=alpha N; aa+=alpha(N+1); A/B=rho lambda omega",
+      "domain": "linear absorption for every state is equivalent to the commutator given the ladder premises; golden rule unresolved",
+      "check": "R280"
+    },
+    {
+      "id": "F03",
+      "model": "Balance identity and independence",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A03",
+        "F01",
+        "F02"
+      ],
+      "expression": "<aa+>=exp(h nu/kT)<a+a>",
+      "domain": "any number of states per step; finite traces",
+      "check": "R280"
+    },
+    {
+      "id": "F04",
+      "model": "Price in premise entries",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F02",
+        "F03"
+      ],
+      "expression": "275 -> at least 278 on the atom route for FR20; 282 with the listed additions; no upper bound claimed",
+      "domain": "register at commit 1394edc",
+      "check": "R280"
+    },
+    {
+      "id": "F05",
+      "model": "Alternatives and test",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "F02"
+      ],
+      "expression": "A follows the mode density; classical light and quadratic rates have no spontaneous emission",
+      "domain": "experiment cited from its abstract, not fitted",
+      "check": "R280"
+    }
+  ]
+}

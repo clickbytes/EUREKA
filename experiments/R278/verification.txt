@@ -1,0 +1,16 @@
+R278 verification, 2026-12-24, after the second review round
+base d0c24b7f189417f2c137d2be2cbf367b3305d055; ledger 1394edc
+Python 3.12.16 SymPy 1.14.0
+command: .venv/bin/python experiments/R278/check.py
+F01 ok
+F02 ok
+F03 ok
+F04 ok
+F05 ok
+SPC users: ['FR04', 'FR05', 'FR20', 'FR43']
+QNT users: ['FR04', 'FR05', 'FR20', 'FR43']
+PASS R278 independent review
+PASS R278
+exit 0
+paper: sh tools/render.sh P167; pages listed in papers/P167/render.txt
+not checked: operator domains in infinite dimension; standard results at source; no simulation

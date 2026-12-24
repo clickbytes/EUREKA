@@ -103,6 +103,17 @@ Added on 2026-12-24. The third and fourth waves exchanged premises without a gai
 | FR57 | Optics | Why are emission and absorption linked? | OSP | Classical light |
 | FR58 | Astrophysics | Can the heaviest cold star do without the flux law? | FLX | Strong gravity |
 
+## Sixth wave · Do the rows fit together?
+
+Added on 2026-12-24 from the ranking of the [third synthesis](../experiments/R272/F05.md). Most of these candidates test whether listed premises agree with each other. A shorter list is not expected.
+
+| ID | Field | Question | Premises it tests | Alternative to test |
+|---|---|---|---|---|
+| FR59 | Heat transport | Can heat spread with a finite speed? | INS, CAU | Diffusion |
+| FR60 | Condensed matter | What forces the frequency of a superconducting junction? | SPC, GAU, one constant | Neutral condensates |
+| FR61 | Statistical physics | What forces the relations between work and free energy? | CSB, REV, MES | Starts that are not thermal |
+| FR62 | Fluid mechanics | What forces circulation to be conserved? | ADV, INC, GIL | Friction, pressure that depends on heat |
+
 ## Constants that a reconstruction cannot fix
 
 A premise set can explain why c, ħ, k_B or G appears and why it is universal. Its number in SI units is a convention or a measurement. Dimensionless numbers such as the fine-structure constant, mass ratios and v/M_Pl are different. A theory could predict them, and none of the present cases does.

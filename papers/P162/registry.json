@@ -1,0 +1,59 @@
+{
+  "paper": "P162",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "The ledger and case wording at commit 895b5d8; a verdict holds for one case's premise list and statement.",
+    "A02": "Homogeneity, frame changes forming a group, one change per velocity in an interval, mirror symmetry; one space dimension.",
+    "A03": "A whole-process action of finitely many bodies, finite and differentiable, strictly invariant under space and time shifts, no boundary term at infinity, forces integrable and dying out.",
+    "A04": "Linear norm-keeping free wave of one component in three dimensions, translation and rotation invariant, covariant under Galilean boosts that carry the density.",
+    "A05": "Central static position-only C1 force in flat space with relativistic motion, a stable circle exists, or a non-circular orbit with nonzero angular momentum whose radius stays between two positive values for all times, closure near every stable circle."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Action premise",
+      "status": "UNRESOLVED",
+      "parents": ["A01"],
+      "expression": "kappa phi = [B.curl B - E.curl E + kappa B.(a x E)]/B^2 for the no-action light equations",
+      "domain": "shows that the model has no smooth weak-field limit; all five action entries stay open",
+      "check": "R273"
+    },
+    {
+      "id": "F02",
+      "model": "Locality",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A03"],
+      "expression": "Delta sum p = 0 and Delta sum E = 0 without locality",
+      "domain": "bodies; strict invariance of the whole action; four other locality entries open",
+      "check": "R273"
+    },
+    {
+      "id": "F03",
+      "model": "Smoothness and structure",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A04"],
+      "expression": "frame changes linear without continuity; g(k)=k^2/2mu+E0 without the phase law; event term -hT breaks energy balance at K=0; infinitely many components allow spin-0 fermions",
+      "domain": "1+1 dimensions for frames; one-component waves; free fields for the component model",
+      "check": "R273"
+    },
+    {
+      "id": "F04",
+      "model": "Domain clauses",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A05"],
+      "expression": "ds/dln u = 2s(1-s)(2-s-beta^2)/(2-s) and no central force closes all near-circle relativistic orbits; static sources needed; rotating massless gas has M>M*",
+      "domain": "C1 forces; existence of rotating stars imported from Jang and Makino",
+      "check": "R273"
+    },
+    {
+      "id": "F05",
+      "model": "Ledger",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03", "F04"],
+      "expression": "44 entries: 3 needed, 9 redundant, 32 unresolved",
+      "domain": "ledger at 895b5d8; conditions per row in the run notes",
+      "check": "R273"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P168 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\M}{\mathcal M}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What do massless quanta of low energy demand?}
+\textit{Charge balance, one gravity strength and the limits of the argument: a conditional reconstruction}
+
+\heading{Abstract}
+We list the premises under which the emission of a very soft massless quantum restricts its couplings. For helicity one the sum of the couplings is the same before and after a collision. For helicity two, with the momentum counted from the wave vector conserved, all linked matter species have one coupling. For spin three and more the coupling at order $1/q$ vanishes. Each result is conditional on statements about an S-matrix that are assumed, not derived. No entry of the program's premise ledger can be dropped. The physics is Weinberg's [1]; no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+The question is which premises the soft argument uses and which earlier premises it could replace: a conserved charge, one identity per vector field, one metric for interacting species, and a gauge-symmetric tensor field. Charge conservation, equal fall and gauge symmetry of the interacting theory are not used as premises. The case list and the expected results were known, so this is a reconstruction. Domain: flat spacetime with $3+1$ dimensions, signature $(-,+,+,+)$, $\hbar=c=1$, lowest order in the energy $\omega$ of the quantum.
+
+\heading{Notation}
+Leg $n$ has momentum $p_n$ (its wave vector), $p_n^2=-m_n^2$, and $\eta_n=+1$ (out) or $-1$ (in). The quantum has momentum $q$, $q^2=0$, and polarization $\eps$, $q\cdot\eps=0$, $\eps^2=0$. $g_n$ is the strength with which leg $n$ emits the quantum: dimensionless for spin one, a length for spin two, mass$^{2-s}$ for spin $s$. $\M$ is the amplitude without the quantum.
+
+\heading{Premises}
+\textbf{SMX} a unitary S-matrix between free particle states, positive norm. \textbf{POL} terms of order $1/q$ come only from the quantum leaving an external particle. \textbf{REL} the S-matrix is Lorentz invariant. \textbf{HE1}, \textbf{HE2} a massless quantum of helicity $\pm1$, $\pm2$ can be emitted. \textbf{CON} $p_n$ is the wave vector, one action constant holds for all species, and $\sum\eta_np_n=0$. \textbf{LNK} processes with generic momenta connect all matter species into one set (in LNK and in ``every species couples'', species means matter species; the soft quanta are not counted). \textbf{EXF} the amplitude factorizes on an exchanged massless quantum, with a pole at zero momentum transfer, and is analytic around it. \textbf{OCC} the species take part in a process with $\M\ne0$ on an open set of on-shell momenta cut out by a linear law or by nothing. \textbf{IRS} with charged particles, the infrared factor separates in a Lorentz-invariant way. \textbf{FIN}, \textbf{ONE} matter and quantum share one finite invariant speed. \textbf{ONF} no other long-range field.
+
+Registry models: A01 emission of one soft quantum (F01--F03); A02 linking two or more species (F02); A03 massive quanta (F03); A04 price (F04); A05 slow bodies (F05).
+
+A premise is called needed when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Verdicts hold within the listed set.
+
+\newpage\banner{F01 / SPIN ONE}
+\titleline{The charge balance}
+By POL, with the only available vertex $2g_np_n\cdot\eps^*$ and the propagator $\pm1/(2p_n\cdot q)$,
+\[
+ \M_{+1}=\M\,J\cdot\eps^*+O(q^0),\qquad J^\mu=\sum_n\eta_ng_n\frac{p_n^\mu}{p_n\cdot q}.
+\]
+$\eps$ is not a four-vector: a null rotation $W$ that keeps $q$ fixed sends $\eps\to\eps+\alpha q$ with $\alpha\ne0$, while the quantum's state is unchanged. $\M$ turns by the little-group matrices of its legs, which act in the same way on $\M_{+1}$ and cancel at leading order. REL therefore requires $J\cdot q=0$:
+\[
+ \boxed{\sum_{\rm out}g_n=\sum_{\rm in}g_n\quad\text{for every process with }\M\ne0.}
+\]
+This is an additive law of free states. It is no local equation $\partial J=0$, gives no equal units, and is empty if all $g_n=0$. Momentum conservation and a gauge symmetry are not used.
+
+\heading{Infrared}
+With charged particles the amplitude without extra soft quanta vanishes as the cutoff goes to zero, and finite statements are inclusive rates [2]. The argument is applied to the reduced amplitude at a fixed cutoff. That this can be done in a Lorentz-invariant way is IRS.
+
+\heading{Countermodels}
+For a timelike $u$ let $\Pi_up=p-u\,(p\cdot q)/(u\cdot q)$, so $q\cdot\Pi_up=0$ identically. For each matter state $a$ put $J_u(a)=\sum_{n\in a}g_n\Pi_up_n/(p_n\cdot q)$, let $D(J)$ create the coherent state of helicity $\pm1$ quanta with amplitudes $\eps^*\cdot J$ (soft modes between two cutoffs), and set $W=\sum_a|a\rangle\langle a|\otimes D(J_u(a))$, $S=W(S_h\otimes1)W^\dagger$. Here $S_h$ is a unitary Lorentz-invariant matter S-matrix that changes $\sum g$. $S$ is unitary and its one-quantum term is $S_{h,\beta\alpha}\,\eps^*\cdot(J_u(\beta)-J_u(\alpha))$. It conserves momentum only at leading order in $q$.
+
+\textit{POL.} $u=P$, the total momentum. $S$ is Lorentz invariant, but
+\[
+ J_P^\mu=J^\mu-\Big(\sum_n\eta_ng_n\Big)\frac{P^\mu}{P\cdot q}:
+\]
+a $1/q$ singularity that belongs to no external particle. POL is shown needed at leading soft order.
+
+\textit{REL.} The field $\frac12\int(\dot A_i\dot A_i-c^2\partial_kA_i\partial_kA_i)+\sum_ag_a\int A_iJ^i_a$ in a fixed frame, coupled to matter that does not conserve $\sum g$. It is local and conserves momentum exactly. Its soft factor has $\eps^0=0$ in that frame and no restriction. It also has a helicity 0, which no listed premise forbids.
+
+\textit{HE1 (massless).} A Proca quantum of mass $\mu$ in the window $\mu\ll\omega\ll E$: no null rotation, no restriction. As a field theory it is unitary below a cutoff; the dressing above with all three polarizations and $J=\sum\eta gp/(p\cdot q)$ is an exact unitary soft-sector model.
+
+\textit{SMX} cannot be dropped with the others kept, because they are statements about it: unresolved.
+
+\newpage\banner{F02 / SPIN TWO}
+\titleline{One gravity strength}
+With the vertex $\propto g_n(p_n\cdot\eps^*)^2$, the shift $\eps\to\eps+\alpha q$ changes the sum of poles by $2\bar\alpha V\cdot\eps^*+\bar\alpha^2V\cdot q$, where $V=\sum\eta_ng_np_n$. It must vanish for all $\alpha$. So $V\cdot q=0$ for every null $q$, and null vectors span spacetime:
+\[
+ \boxed{\sum_n\eta_ng_np_n^\mu=0.}
+\]
+\textbf{Lemma.} If $\M\ne0$ on an open set of momenta allowed by the mass shells and CON, all legs of the process have one $g$. \textit{Proof.} $\sum\eta_ng_np_n$ vanishes on the set, so its differential vanishes on tangent vectors, $p_n\cdot\delta p_n=0$, $\sum\eta_n\delta p_n=0$. For each basis vector $e_a$ there are numbers with $g_ne_a=\mu_a+\lambda_{an}p_n$ for all $n$. So $(g_n-g_m)e_a$ lies in the plane of $p_n,p_m$ for four independent $e_a$. $\square$
+
+A connected set of non-forward processes, for example $N-1$ elastic ones for $N$ species, then gives one $g$. A forward process gives no condition.
+
+\heading{Two premise lists}
+\textbf{List A:} SMX, POL, REL, HE2, CON, LNK. One $g$ follows from the lemma. With several quanta $h^I$ each $g^I$ is universal, so ``only one graviton'' is redundant; ``every species couples'' and EXF are redundant.
+
+\textbf{List B:} LNK is replaced by: every species couples, there is one helicity-two quantum, and EXF. Then the exchange $a+b\to a+b$ has at $Q^2=0$ a residue $\propto g_ag_b[2(p_a\cdot p_b)^2-m_a^2m_b^2]\ne0$, so the process occurs and $g_a=g_b$. LNK is redundant.
+
+``Every species couples'' and ``only one graviton'' cannot both be dropped: two decoupled gravities satisfy the first and have no single strength.
+
+\heading{Countermodels}
+\begin{center}\small
+\begin{tabular}{llp{9.3cm}}\toprule
+list & premise & model that breaks it and the result\\ \midrule
+A, B & HE2 & massive Fierz--Pauli, unequal $g_a$, window $\mu\ll\omega\ll E$\\
+A, B & REL & $\frac12\int(\dot h_{ij}^2-c^2(\partial_kh_{ij})^2)+\sum g_a\int h_{ij}T_a^{ij}$, fixed frame\\
+A & POL & the dressing with $J^{\mu\nu}=\sum\eta g(\Pi_Pp)^\mu(\Pi_Pp)^\nu/(p\cdot q)$, leading order\\
+A, B & CON & conserve $\sum k_ap_a$ instead of $\sum p_a$\\
+A & LNK & a free species with $g=0$ beside coupled ones\\
+B & couples & the same free species\\
+B & one quantum & species $a$ on one quantum, $b$ on another\\
+B & EXF & two sectors, $S=W(S_a\otimes S_b)W^\dagger$, $g_a\ne g_b$, no exchange, leading order\\
+\bottomrule\end{tabular}
+\end{center}
+The POL model was given no exchange pole, so POL is shown needed in list A only.
+
+\heading{What the CON model shows}
+It is the ordinary theory in $\pi_a=k_ap_a$ with masses $k_am_a$, so $g_a=gk_a$: a different action constant per species. Velocities $p/E=\pi/E_\pi$ and the fall of all bodies are unchanged. So CON is needed for one strength per unit wave vector, not shown needed for equal fall. If $p$ is not fixed as the wave vector, relabelling absorbs any positive $g$, and the premise is unresolved as a physical one. With no linear conservation law at all, $V=0$ forces every $g=0$.
+
+\newpage\banner{F03 / HIGHER SPIN AND SMALL MASS}
+\titleline{Where the coupling vanishes}
+For spin $s$ the vertex is $g_n(p_n\cdot\eps^*)^s$. The top power of $\alpha$ after the shift is
+\[
+ \sum_n\eta_ng_n(p_n\cdot q)^{s-1}=0\quad\text{for every real null }q .
+\]
+For $s\ge3$ the tangent argument gives $g_n(p_n\cdot q)^{s-2}=g_m(p_m\cdot q)^{s-2}$ on an open set of momenta and $q$, hence
+\[
+ \boxed{g_n=0\qquad(s\ge3).}
+\]
+No $1/r$ potential follows from such a quantum. Couplings with more derivatives are not excluded; their forces fall faster.
+
+\textbf{List A:} SMX, POL, REL, a massless spin-$s$ quantum, OCC. CON is then redundant: with a linear law $\sum\eta k_np_n=0$ the same step gives $g_n(p_n\cdot q)^{s-2}/k_n$ equal, and with none $g_n=0$ at once. Nonlinear laws are not covered by OCC.
+
+\textbf{List B:} OCC is replaced by EXF, CON and two preparable particles of one species. With complex null $q=(1,0,0,1)$ and $p\cdot q=0$ one has $p\cdot\eps_+=imu/\sqrt2$, $p\cdot\eps_-=im/(u\sqrt2)$, and for $e^y=u_a/u_b$, $\cosh y=-p_a\cdot p_b/(m_am_b)$,
+\[
+ \sum_\pm(p_a\cdot\eps_\pm)^s(p_b\cdot\eps_\mp)^s=2\Big(-\frac{m_am_b}{2}\Big)^s\cosh sy\ne0 .
+\]
+Several quanta add with positive weights for like particles. So a coupled species scatters, and then cannot be coupled. OCC is redundant here; CON is not shown redundant in this list.
+
+Needed: masslessness (massive spin 3), REL (fixed-frame field), POL at leading order (total momentum). OCC and EXF are unresolved: for free particles, $S=1$, nothing is emitted, so every $g$ is zero and the conclusion holds.
+
+\heading{A small mass}
+With $q=(\omega,0,0,k)$, $k^2=\omega^2-\mu^2$, $\eps_L=(k,0,0,\omega)/\mu$, and $D=q\cdot J$,
+\[
+ \eps_L\cdot J=\frac{\mu}{\omega}J^3+\frac{k}{\mu\omega}D .
+\]
+The limit $\mu\to0$ is continuous only if $D=0$; otherwise longitudinal emission grows as $1/\mu^2$ [3]. For massive spin two the helicity $\pm1$ parts behave so with $V$ in place of $D$. For a conserved tensor current the helicity-0 part is
+\[
+ \eps^{(0)}_{\mu\nu}J^{\mu\nu}=\frac{-J^\mu{}_\mu+3J^{33}\mu^2/\omega^2}{\sqrt6},
+\]
+which does not vanish for massive legs. The linear massless limit is then not the massless theory.
+
+\heading{Limits of the argument}
+It needs free states long before and after: it says nothing about confined quanta, curved or expanding spacetime, strong fields or classical external sources. Massless charges have collinear singularities. Continuous-spin representations were not treated. The self-coupling of several vector quanta needs two soft quanta and was not done.
+
+\newpage\banner{F04 / PRICE}
+\titleline{No entry leaves the ledger}
+An earlier premise counts as removed only if every replacing premise is in the list, the derivation covers the case that uses it, and no loop arises. Users are those of the ledger at commit \texttt{1394edc}.
+\begin{center}\small
+\begin{tabular}{llp{9.2cm}}\toprule
+entry & used by & why it stays\\ \midrule
+CHG & FR40 & covers only a charge with a massless vector quantum, as a law of free states; FR40 holds for any charge and uses it on a local field\\
+IDN & FR23, FR24 & FR23 concerns field equations with sources; FR24 classical self-interacting vectors\\
+BLK & FR17 & linear order only; BLK serves the all-orders metric\\
+GIT & FR17, FR44 & no action is obtained; FR44 derives a classical radiation law from field equations\\
+\bottomrule\end{tabular}
+\end{center}
+Using the argument would add at least SMX, POL, IRS, HE1 and HE2. That is the least number of names. Their new content is smaller than the number suggests, since SMX overlaps the ledger's positive norm and free bodies, and HE1 contains masslessness of light. The entries REL, FIN, ONE, CON, LNK and ONF are already in the ledger, but its CON speaks of energy and momentum; that $p$ is the wave vector with one action constant is an added clause, not counted here. List B also names ``every species couples'' and ``one quantum''; spin three names OCC, or EXF with two preparable particles.
+
+POL and SMX are usually justified from a quantum field theory, often a gauge theory. Here they are assumed, so there is no loop, and they are not derived.
+
+\heading{Relation to earlier cases}
+FR17 already used the soft theorem; here the proof covers any number of legs, factorization gets a countermodel at leading order, and the exchange premise is named. FR23's conservation gets a second sufficient route for scattering only. FR48 obtained the free gauge symmetry from masslessness, relativity and bounded energy; here the on-shell invariance of the emission amplitude follows from masslessness and relativity given SMX and POL, with no action.
+
+\newpage\banner{F05 / EQUAL FALL, CHECKS AND TESTS}
+\titleline{The further step and its test}
+For slow bodies the exchange pole gives $V=-g^2m_am_b/(8\pi r)$ (standard normalization and sign, not derived here). With $m$ the $\sqrt{-p^2}$ of the same $p$, and no other long-range field, $\mathbf a=-GM\hat{\mathbf r}/r^2$, $G=g^2/8\pi$, for every test body. A scalar with charges $\alpha_X,\alpha_Y$ on two bodies and $\alpha_S$ on the source gives instead
+\[
+ \boxed{\eta=\frac{2(\alpha_X-\alpha_Y)\alpha_S}{2+(\alpha_X+\alpha_Y)\alpha_S}.}
+\]
+So ONF is needed. The static potential is unresolved. This step is weak, static and linear; it is not one metric at all orders.
+
+\heading{Experimental constraint (cited, not fitted)}
+MICROSCOPE, titanium and platinum [4] (abstract): $\eta=[-1.5\pm2.3\,({\rm stat})\pm1.5\,({\rm syst})]\times10^{-15}$. A null result bounds other fields at this range and does not prove the premises; a signal would not say which premise failed. For charge, $e\to\nu\gamma$ has $\tau>6.6\times10^{28}$ yr at 90\% C.L. [5] (abstract); with a massive photon the analysis changes, so this is no bound on $\mu$ alone.
+
+\heading{Verification}
+\texttt{python experiments/R279/check.py}. Exact symbolic and rational checks of the algebra: the null rotation, the transverse dressing, the tangent lemma on examples, the higher-spin equations, the massive polarizations and the residue for $s\le5$. They do not check SMX, POL or any limit. No simulation and no new measurement. An internal review by a separate worker derived the targets before reading the notes; it is not peer review.
+
+\heading{Corrections and failed attempts}
+The first version called ``every species couples'' and ``only one graviton'' redundant together, which is false; worded LNK so that two decoupled gravities passed; used an unlisted exchange factorization; claimed no long-range force at all for spin three and more; and used REL and POL models without exact momentum conservation while listing it as kept. These were corrected after review.
+
+\heading{Open questions}
+Drop or derive SMX, POL and IRS. A POL model with exact momentum conservation and an exchange pole. The two-quantum condition for several vectors. A route from amplitudes to the quadrupole law. The sign of spin-two exchange.
+
+\heading{References}
+\small
+{\sloppy [1] Weinberg, Phys.\ Rev.\ 135, B1049 (1964), abstract. [2] Weinberg, Phys.\ Rev.\ 140, B516 (1965), search result. [3] arXiv:hep-ph/0210267, search result. [4] MICROSCOPE, arXiv:2209.15487. [5] Borexino, arXiv:1509.01223.\par}
+Also used: cases FR04, FR17, FR23, FR24, FR40, FR44, FR48 and note R237/F02; run R279 (case page FR56).
+\finalpage
+\end{document}

@@ -1426,3 +1426,31 @@ for n in 272 274 275 276 277; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: R273, then the fifth wave R278–R281.
+
+## 2026-12-24 · Session 38 · R273
+
+[Summary](FINDINGS/session-38.md). Plan d390c75. Evidence E-228, paper P162. Changed verdicts: FR02 CTX and CTV, FR08 STA, FR09 TOR, FR14 PRJ and GAL, FR16 ISO, FR18 CLS, FR21 FLB and FNC.
+
+Unresolved: 34 entries of the premise list among those tried, each with its obstacle in [open verdicts](reconstruction/OPEN-VERDICTS.md).
+
+~~~sh
+.venv/bin/python experiments/R273/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: the fifth wave R278–R281.
+
+## 2026-12-24 · Session 39 · R278–R281
+
+[Summary](FINDINGS/session-39.md). Plan 061a054. Evidence E-233–236, papers P167–P170.
+
+Decision for the owner: whether FR34 may be restated with the gravity equation ([R281 F04](experiments/R281/F04.md)). Until then the flux law stays.
+
+Unresolved: why absorption is proportional to energy in every state (FR57), one constant for both polarisations (FR55), the premises of the scattering matrix (FR56), the exact largest mass (FR58).
+
+~~~sh
+for n in 278 279 280 281; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: R282, then the sixth wave R283–R286.

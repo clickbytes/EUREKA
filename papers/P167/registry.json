@@ -1,0 +1,19 @@
+{
+  "paper": "P167",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Shifts of everything are symmetries; E and P are the Noether charges of a quadratic translation-invariant action; real frequencies, periodic box, gauge fixed.",
+    "A02": "Complex state space, linear unitary evolution, frame changes acting on states; either E = lambda G^0 + c0 with one lambda (EGN) and energy-momentum mixing under boosts as the shift generators do (MCV), or equal energy steps and the classical ratio for the means in every state (MMR).",
+    "A03": "Unitary scattering map; mean total momentum conserved for every initial state; free states before and after, additive momenta, spectral outcome rule; a light quantum carries lambda k.",
+    "A04": "Premise register at commit 1394edc and its substitution rule; WAV read either with FR04's premises or bare.",
+    "A05": "Several systems with E_i = lambda_i G^0_i and P_i = lambda_i G_i, conserved totals, shift-invariant events between free bodies."
+  },
+  "equations": [
+    {"id": "F01", "model": "Classical ratio", "status": "CONDITIONAL", "parents": ["A01"], "expression": "P_n = (k_n/omega_n) E_n; omega = c|k|: |P| <= E/c", "domain": "free linear waves; not complex or zero frequencies", "check": "R278"},
+    {"id": "F02", "model": "One step", "status": "CONDITIONAL", "parents": ["A02", "F01"], "expression": "route 1: P = lambda G; route 2: one step (lambda_n omega_n, lambda_n k_n); with MCV for momentum: lambda(Lambda k) = lambda(k)", "domain": "empty space; each second premise is equivalent to the result; frequency statement D >= 2 and per polarisation; F01 motivates MMR and does not prove it", "check": "R278"},
+    {"id": "F03", "model": "One event", "status": "CONDITIONAL", "parents": ["A03", "F02"], "expression": "[S,P] = 0; sharp initial p: p' = p - lambda k", "domain": "scattering between free states", "check": "R278"},
+    {"id": "F04", "model": "Premise list", "status": "CONDITIONAL", "parents": ["A04"], "expression": "275 -> 276 with MCV, 277 with MCV and MMR; no entry leaves", "domain": "register at 1394edc; FLO depends on reading", "check": "R278"},
+    {"id": "F05", "model": "One constant", "status": "CONDITIONAL", "parents": ["A05", "F02"], "expression": "lambda_1 = ... = lambda_N forced iff rank(delta_i^mu) = N - 1", "domain": "free bodies before and after; momentum rows only add to the energy rows", "check": "R278"}
+  ]
+}
