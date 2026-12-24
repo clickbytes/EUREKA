@@ -79,7 +79,7 @@ STO states its own limits. General relativity's dynamics, the limiting speed and
 | FR10 | Expansion as the cause | One common scale factor makes both descriptions equal. | Composition-dependent scales. Scalar waves with ξ≠1/6. | Equivalence and prediction |
 | FR11 | Second law | Reversible dynamics admits no universally increasing state function. STO duration has no time orientation. | Low-entropy condition at the middle of a history. | Barrier |
 
-**Tension to test in FR09.** STO's selection rule asks v/M_Pl and Λ_QCD/M_Pl to be fields. That removes the "metric only" premise. Einstein's equations would then follow only in the frozen sector (E7), or with the extra global equation for Λ (C1).
+**Tension to test in FR09.** STO's selection rule asks v/M_Pl and Λ_QCD/M_Pl to be fields. That removes the "metric only" premise. This page first said that Einstein's equations would follow in the frozen sector (E7) or with the extra global equation for Λ (C1). [FR09](../reconstruction/FR09.md) corrected that on 2026-12-24. C1 assumes Einstein gravity, and in the frozen sector both ratios must sit at a stationary point.
 
 ## Work order
 

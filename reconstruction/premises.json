@@ -113,6 +113,176 @@
   "ORI": {
    "text": "All masses have a common origin",
    "origin": "new"
+  },
+  "WAV": {
+   "text": "Momentum follows the wave vector, p = λk",
+   "origin": "imported",
+   "from": "FR04"
+  },
+  "SHW": {
+   "text": "One wave describes both the position and the momentum statistics",
+   "origin": "new"
+  },
+  "BOR": {
+   "text": "Outcomes of position and momentum follow |ψ|² and |ψ̂|²",
+   "origin": "new"
+  },
+  "LNE": {
+   "text": "Position lies on the whole line",
+   "origin": "new"
+  },
+  "DIM": {
+   "text": "Space has three dimensions at all scales",
+   "origin": "imported"
+  },
+  "LOC": {
+   "text": "The field equations are local",
+   "origin": "imported"
+  },
+  "VEC": {
+   "text": "Light is one vector field with transverse waves and no other field present",
+   "origin": "imported"
+  },
+  "SCL": {
+   "text": "The theory of light contains no fixed scale",
+   "origin": "new"
+  },
+  "ANA": {
+   "text": "The Lagrangian is analytic at zero field",
+   "origin": "new"
+  },
+  "BND": {
+   "text": "The energy is bounded below",
+   "origin": "new"
+  },
+  "GAU": {
+   "text": "Gauge symmetry of light",
+   "origin": "imported"
+  },
+  "FLT": {
+   "text": "Space is flat",
+   "origin": "imported"
+  },
+  "FLX": {
+   "text": "A flux is conserved in empty space",
+   "origin": "imported"
+  },
+  "ALG": {
+   "text": "That flux is a universal algebraic function of the force field",
+   "origin": "imported"
+  },
+  "SRC": {
+   "text": "The flux of a body is proportional to its additive mass",
+   "origin": "imported"
+  },
+  "PFF": {
+   "text": "Bodies of every kind fall equally in the field of every other body",
+   "origin": "imported"
+  },
+  "ATT": {
+   "text": "Gravity attracts",
+   "origin": "imported"
+  },
+  "MTO": {
+   "text": "The metric is the only gravitational field",
+   "origin": "imported"
+  },
+  "NBG": {
+   "text": "No fixed background structure exists",
+   "origin": "imported"
+  },
+  "ORD": {
+   "text": "The gravitational equation has at most second derivatives",
+   "origin": "imported"
+  },
+  "DIV": {
+   "text": "The left side of the gravitational equation has zero divergence identically",
+   "origin": "imported"
+  },
+  "SRE": {
+   "text": "The metric responds to the stress tensor alone, E = κT, with a curvature term present",
+   "origin": "imported"
+  },
+  "TOR": {
+   "text": "The connection has no torsion",
+   "origin": "imported"
+  },
+  "OMG": {
+   "text": "Entropy depends only on the number of states",
+   "origin": "imported"
+  },
+  "MUL": {
+   "text": "Numbers of states of independent systems multiply",
+   "origin": "imported"
+  },
+  "ADD": {
+   "text": "Entropies of independent systems add",
+   "origin": "imported"
+  },
+  "MON": {
+   "text": "Entropy does not fall when the number of states grows",
+   "origin": "imported"
+  },
+  "CGR": {
+   "text": "A division of states into coarse cells is chosen",
+   "origin": "imported"
+  },
+  "MES": {
+   "text": "The motion preserves the count of states",
+   "origin": "imported"
+  },
+  "CEL": {
+   "text": "The state is uniform inside each cell at one end of the history",
+   "origin": "imported"
+  },
+  "SPR": {
+   "text": "The evolved state is not uniform inside the cells",
+   "origin": "new"
+  },
+  "KER": {
+   "text": "Coarse states evolve forward with fixed transition probabilities",
+   "origin": "imported"
+  },
+  "TRS": {
+   "text": "The law is symmetric under time reversal",
+   "origin": "imported"
+  },
+  "LGT": {
+   "text": "Light is massless and moves on the shared cone",
+   "origin": "imported",
+   "from": "FR06"
+  },
+  "ALP": {
+   "text": "Dimensionless couplings do not vary",
+   "origin": "imported"
+  },
+  "REG": {
+   "text": "Quantum cut-off scales follow the same factor as the masses",
+   "origin": "imported"
+  },
+  "COS": {
+   "text": "The universe is homogeneous and isotropic on large scales",
+   "origin": "imported"
+  },
+  "RAY": {
+   "text": "Light follows rays while the universe expands slowly",
+   "origin": "imported"
+  },
+  "PHN": {
+   "text": "The number of photons is conserved",
+   "origin": "imported"
+  },
+  "CUR": {
+   "text": "Coupling of the Higgs field to curvature is negligible",
+   "origin": "new"
+  },
+  "COM": {
+   "text": "Source and observer move with the expansion",
+   "origin": "imported"
+  },
+  "EVO": {
+   "text": "The sources do not evolve",
+   "origin": "imported"
   }
  },
  "laws": {
@@ -147,6 +317,10 @@
     "STR": [
      "NEEDED",
      "experiments/R220/F02.md"
+    ],
+    "ACT": [
+     "UNRESOLVED",
+     "experiments/R220/F05.md"
     ]
    }
   },
@@ -276,6 +450,106 @@
     ]
    }
   },
+  "FR05": {
+   "title": "Uncertainty",
+   "answer": "Δx Δk ≥ ½ holds for every wave. The physics is in p = λk and in the rule for outcomes. The bound does not select quantum mechanics.",
+   "status": "reviewed",
+   "page": "reconstruction/FR05.md",
+   "run": "experiments/R225/RUN-001.md",
+   "review": "experiments/R225/review.md",
+   "verdicts": {
+    "WAV": [
+     "NEEDED",
+     "experiments/R225/F02.md"
+    ],
+    "QNT": [
+     "NEEDED",
+     "experiments/R225/F02.md"
+    ],
+    "SHW": [
+     "NEEDED",
+     "experiments/R225/F02.md"
+    ],
+    "BOR": [
+     "NEEDED",
+     "experiments/R225/F02.md"
+    ],
+    "LNE": [
+     "NEEDED",
+     "experiments/R225/F03.md"
+    ],
+    "LIN": [
+     "REDUNDANT",
+     "experiments/R225/F02.md"
+    ]
+   }
+  },
+  "FR06": {
+   "title": "Light and Maxwell",
+   "answer": "Light moves at the limiting speed if its theory has no scale, a smooth weak-field limit and bounded energy. Gauge symmetry and linearity then follow.",
+   "status": "reviewed",
+   "page": "reconstruction/FR06.md",
+   "run": "experiments/R226/RUN-001.md",
+   "review": "experiments/R226/review.md",
+   "verdicts": {
+    "BOO": [
+     "NEEDED",
+     "experiments/R226/F03.md"
+    ],
+    "FIN": [
+     "NEEDED",
+     "experiments/R226/F03.md"
+    ],
+    "ONE": [
+     "NEEDED",
+     "experiments/R226/F04.md"
+    ],
+    "HOM": [
+     "NEEDED",
+     "experiments/R226/F03.md"
+    ],
+    "ACT": [
+     "UNRESOLVED",
+     "experiments/R226/F03.md"
+    ],
+    "VEC": [
+     "NEEDED",
+     "experiments/R226/F02.md"
+    ],
+    "SCL": [
+     "NEEDED",
+     "experiments/R226/F03.md"
+    ],
+    "ANA": [
+     "NEEDED",
+     "experiments/R226/F03.md"
+    ],
+    "BND": [
+     "NEEDED",
+     "experiments/R226/F03.md"
+    ],
+    "DIM": [
+     "UNRESOLVED",
+     "experiments/R226/F03.md"
+    ],
+    "LOC": [
+     "UNRESOLVED",
+     "experiments/R226/F03.md"
+    ],
+    "GAU": [
+     "REDUNDANT",
+     "experiments/R226/F03.md"
+    ],
+    "LIN": [
+     "REDUNDANT",
+     "experiments/R226/F03.md"
+    ],
+    "LOR": [
+     "REDUNDANT",
+     "experiments/R226/F04.md"
+    ]
+   }
+  },
   "FR07": {
    "title": "Inertial and gravitational mass",
    "answer": "Equal fall needs one metric and constant rest-energy ratios. A common origin of mass is neither necessary nor sufficient.",
@@ -307,6 +581,206 @@
     "ORI": [
      "REDUNDANT",
      "experiments/R224/F02.md"
+    ]
+   }
+  },
+  "FR08": {
+   "title": "Inverse-square law",
+   "answer": "The exponent is the dimension minus one if the force itself is the conserved flux. Attraction and G are not derived.",
+   "status": "reviewed",
+   "page": "reconstruction/FR08.md",
+   "run": "experiments/R227/RUN-001.md",
+   "review": "experiments/R227/review.md",
+   "verdicts": {
+    "DIM": [
+     "NEEDED",
+     "experiments/R227/F04.md"
+    ],
+    "FLT": [
+     "NEEDED",
+     "experiments/R227/F04.md"
+    ],
+    "ISO": [
+     "NEEDED",
+     "experiments/R227/F05.md"
+    ],
+    "FLX": [
+     "NEEDED",
+     "experiments/R227/F04.md"
+    ],
+    "ALG": [
+     "NEEDED",
+     "experiments/R227/F04.md"
+    ],
+    "SRC": [
+     "NEEDED",
+     "experiments/R227/F04.md"
+    ],
+    "PFF": [
+     "NEEDED",
+     "experiments/R227/F02.md"
+    ],
+    "CON": [
+     "NEEDED",
+     "experiments/R227/F02.md"
+    ],
+    "ATT": [
+     "NEEDED",
+     "experiments/R227/F04.md"
+    ]
+   }
+  },
+  "FR09": {
+   "title": "Einstein's equations",
+   "answer": "Objectivity, locality and conservation do not select them. A metric as the only field in four dimensions does, up to G and Λ.",
+   "status": "reviewed",
+   "page": "reconstruction/FR09.md",
+   "run": "experiments/R228/RUN-001.md",
+   "review": "experiments/R228/review.md",
+   "verdicts": {
+    "MTO": [
+     "NEEDED",
+     "experiments/R228/F03.md"
+    ],
+    "NBG": [
+     "UNRESOLVED",
+     "experiments/R228/F01.md"
+    ],
+    "ORD": [
+     "NEEDED",
+     "experiments/R228/F03.md"
+    ],
+    "LOC": [
+     "UNRESOLVED",
+     "experiments/R228/F03.md"
+    ],
+    "DIM": [
+     "NEEDED",
+     "experiments/R228/F03.md"
+    ],
+    "DIV": [
+     "NEEDED",
+     "experiments/R228/F02.md"
+    ],
+    "SRE": [
+     "UNRESOLVED",
+     "experiments/R228/F05.md"
+    ],
+    "MET": [
+     "UNRESOLVED",
+     "experiments/R228/F05.md"
+    ],
+    "TOR": [
+     "UNRESOLVED",
+     "experiments/R228/F05.md"
+    ],
+    "ACT": [
+     "REDUNDANT",
+     "experiments/R228/F02.md"
+    ],
+    "CON": [
+     "REDUNDANT",
+     "experiments/R228/F02.md"
+    ]
+   }
+  },
+  "FR10": {
+   "title": "Redshift",
+   "answer": "Expanding space and growing masses are one theory in two sets of variables, provided every scale takes part. Tired light is a different theory and is excluded by supernova light curves.",
+   "status": "reviewed",
+   "page": "reconstruction/FR10.md",
+   "run": "experiments/R229/RUN-001.md",
+   "review": "experiments/R229/review.md",
+   "verdicts": {
+    "RAT": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "ALP": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "REG": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "LGT": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "COS": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "RAY": [
+     "UNRESOLVED",
+     "experiments/R229/F05.md"
+    ],
+    "PHN": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "CUR": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "COM": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ],
+    "EVO": [
+     "NEEDED",
+     "experiments/R229/F05.md"
+    ]
+   }
+  },
+  "FR11": {
+   "title": "Entropy and the arrow of time",
+   "answer": "Reversible laws give no arrow to a reversal-even entropy. The rise needs a special state at one end. Why that end is special stays open.",
+   "status": "reviewed",
+   "page": "reconstruction/FR11.md",
+   "run": "experiments/R230/RUN-001.md",
+   "review": "experiments/R230/review.md",
+   "verdicts": {
+    "OMG": [
+     "NEEDED",
+     "experiments/R230/F01.md"
+    ],
+    "MUL": [
+     "NEEDED",
+     "experiments/R230/F01.md"
+    ],
+    "ADD": [
+     "NEEDED",
+     "experiments/R230/F01.md"
+    ],
+    "MON": [
+     "NEEDED",
+     "experiments/R230/F01.md"
+    ],
+    "CGR": [
+     "NEEDED",
+     "experiments/R230/F02.md"
+    ],
+    "MES": [
+     "NEEDED",
+     "experiments/R230/F03.md"
+    ],
+    "CEL": [
+     "NEEDED",
+     "experiments/R230/F03.md"
+    ],
+    "SPR": [
+     "NEEDED",
+     "experiments/R230/F03.md"
+    ],
+    "KER": [
+     "NEEDED",
+     "experiments/R230/F05.md"
+    ],
+    "TRS": [
+     "REDUNDANT",
+     "experiments/R230/F03.md"
     ]
    }
   }

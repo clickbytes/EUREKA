@@ -1,0 +1,10 @@
+# .venv/bin/python experiments/R227/check.py
+# 2026-12-24T01:48:31Z
+# Python 3.12.16 SymPy 1.14.0
+F01 ok
+F02 ok
+F03 ok
+F04 ok
+F05 ok
+PASS R227 independent review checks
+PASS R227: F01-F05 and reviewer exact checks

@@ -1,0 +1,159 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P119 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Entropy and the arrow of time: what a declared beginning does}
+\textit{A conditional reconstruction from finite reversible models}
+
+\heading{Abstract}
+We ask whether a direction of time follows from material processes and lost information, without assuming the second law or a preferred time direction. A count-only, additive, monotone entropy is $k\ln\Omega$. No state function that is even under reversal can rise along every history, and on a finite invariant measure no measurable one can rise on a set of histories without falling. A state uniform on coarse cells at one instant gives an ensemble entropy that is no lower at any other instant, before or after. A rise on an interval needs that state at one end and an evolved density that is not constant on cells. The declared state is not derived. All results are conditional, and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+Boltzmann related entropy to a count of microstates and obtained its rise from an assumption of uncorrelated collisions. Loschmidt objected that reversed motions are solutions; Zermelo that bounded motion recurs. Later answers declare a low-entropy past or read our past as a fluctuation [1]. Fluctuation theorems are standard [2,3]. The question here is which premises do which work. We claim no novelty. No search for prior statements of the individual lemmas was made. An earlier low-entropy state in the middle of a history with two opposite arrows is already reported in the pinned time-matters archive [4].
+
+\heading{Definitions}
+$X$ is a state space, $\varphi_t$ its motion, $\Theta$ an involution called reversal. A \textit{cell} $M$ is a block of a chosen partition of a finite $X$, $|M|$ its number of states, $p_M$ the weight of an ensemble $\rho$ on it, and $\bar\rho$ the average of $\rho$ over each cell. The equilibrium cell weights are $u_M=|M|/|X|$. $k$ is in J/K. Two entropies must be kept apart. One history has $S_B=k\ln|M(x)|$. An ensemble has
+\[
+ S_{cg}=k\Big(\sum_Mp_M\ln|M|-\sum_Mp_M\ln p_M\Big).
+\]
+The fine-grained entropy is $S_G=-k\sum_x\rho\ln\rho$.
+
+\heading{Assumptions}
+\textbf{A01} (counting, imported): each entropy is a function $f(\Omega)$; independent counts multiply; entropies add; $f$ is nondecreasing.\\
+\textbf{A02} (reversal, imported): $\varphi_{s+t}=\varphi_s\varphi_t$; $\Theta^2=1$; $\Theta\varphi_t\Theta\varphi_t=1$; all states are admitted.\\
+\textbf{A03} (finite measure, imported): a map $T$ preserves a finite measure; $S$ is measurable.\\
+\textbf{A04} (coarse model, imported): finite $X$, a bijection $\varphi$, a chosen partition.\\
+\textbf{A05} (declared, imported as the Past Hypothesis): at $n=0$ the ensemble is constant on cells.\\
+\textbf{A06} (forward kernel, imported): $p(n+1)=p(n)P$ for $0\le n<N$, with $P_{MM'}=|M\cap\varphi^{-1}M'|/|M|$.\\
+\textbf{A07} (matter, STO [5]): classical point masses with duration given by the accumulated trace.
+
+The second law and a direction of time are not assumed.
+
+\newpage\banner{F01--F02 / COUNTING AND REVERSAL}
+\titleline{The logarithm and two no-go statements}
+\heading{F01 \quad Why a logarithm}
+Let $g=f_{AB}-f_{AB}(1)$. A01 gives $g(mn)=g(m)+g(n)$ with $g$ nondecreasing. If $2^a\le n^b<2^{a+1}$ then $a\,g(2)\le b\,g(n)\le(a+1)g(2)$, so $g(n)/g(2)$ and $\ln n/\ln2$ differ by at most $1/b$. Hence
+\[
+ \boxed{S=k\ln\Omega+s,\qquad k\ge0\ \text{common to composable systems},\quad s_{AB}=s_A+s_B.}
+\]
+Without monotonicity, $k_0\times$(exponent of 2 in $n$) satisfies the rest. The argument does not fix the number $k$, the measure behind $\Omega$, or the partition.
+
+\heading{F02 \quad Reversal}
+Put $J=\Theta\varphi_t$, so $J^2=1$. With $y=Jx$ one has $\varphi_ty=\Theta x$. If $S\Theta=S$, the changes $\Delta(x)=S(\varphi_tx)-S(x)$ obey
+\[
+ \boxed{\Delta(Jx)=-\Delta(x).}
+\]
+So $S(\varphi_tx)\ge S(x)$ for all $x$ forces equality. An invariant measure gives rises and falls equal weight. If $J$ maps null sets to null sets, $\Delta\ge0$ almost everywhere forces $\Delta=0$ almost everywhere.
+
+\heading{Finite measure}
+Under A03, if $S(Tx)\ge S(x)$ a.e., then for each rational $q$ the set $\{S\ge q\}$ lies in its preimage, which has the same finite measure. Hence
+\[
+ \boxed{S\circ T\ge S\ \text{a.e.}\ \Longrightarrow\ S\circ T=S\ \text{a.e.}}
+\]
+This needs no reversal and no parity. It concerns change along histories; a conserved energy may differ between histories.
+
+\heading{Fine-grained entropy}
+An invertible measure-preserving motion carries $\rho$ as $\rho\circ\varphi^{-1}$, so $S_G$ is constant. So is the von Neumann entropy under unitary motion.
+
+\heading{Witnesses}
+\begin{center}\small
+\begin{tabular}{p{0.3\linewidth}p{0.62\linewidth}}
+dropped & model with rising $S$\\ \hline
+$S$ even under $\Theta$ & free particle, $S=qp$, $\Delta=p^2t/m>0$ for $p\ne0$\\
+a reversing $\Theta$ & $x\mapsto x+1$ on $\mathbb Z$, $\Theta=1$, $S=x$\\
+all states admitted & free particle, $S=q^2$, only states with $qp>0$\\
+finite measure & free particle, $S=qp$\\
+invariant measure & $\{0,1\}$, $T x=1$, $S=x$\\
+measurable $S$ & irrational rotation, $S(x_0+n\alpha)=n$ (axiom of choice)\\
+\end{tabular}
+\end{center}
+``Almost everywhere'' cannot be dropped: with all mass on a fixed point of $\{a\}\cup\mathbb Z$ and $n\mapsto n+1$ elsewhere, $S=n$ rises on a null set.
+
+\newpage\banner{F03 / LOST INFORMATION}
+\titleline{Coarse graining raises entropy both ways}
+Under A04 and A05 let $\rho_n=\rho_0\circ\varphi^{-n}$. Then $S_G(\rho_n)=S_G(\rho_0)=S_{cg}(0)$, and
+\[
+ S_{cg}(n)-S_{cg}(0)=k\sum_x\rho_n\ln\frac{\rho_n}{\bar\rho_n}\ge0 .
+\]
+The sign of $n$ was not used:
+\[
+ \boxed{S_{cg}(n)\ge S_{cg}(0)\quad(n\in\mathbb Z),\qquad S_{cg}(n)>S_{cg}(0)\iff\rho_n\ne\bar\rho_n.}
+\]
+If a $\Theta$ with $\Theta\varphi\Theta=\varphi^{-1}$ preserves cell sizes and $\rho_0$, then $S_{cg}(-n)=S_{cg}(n)$. A product state likewise has $H_A(n)+H_B(n)\ge H_A(0)+H_B(0)$ for every $n$, by subadditivity.
+
+\heading{Limits of the statement}
+It is about an ensemble. With cells of 9 and 1 states, a uniform start on the 9 and one state swapped out, the mean of $\ln|M|$ falls to $\tfrac89\ln9$ while $S_{cg}$ rises. Leaving the start cell is not enough: with cells $\{0,1\},\{2\},\{3\}$ and $\varphi$ swapping $\{0,1\}$ with $\{2,3\}$, all weight leaves and $S_{cg}$ stays $k\ln2$. The rise need not be monotone:
+
+\begin{center}\small
+\begin{tabular}{l|ccccc}
+$\mathbb Z_{12}$, $x\mapsto x+1$, cell $\{11,0,1\}$ & $n=0$ & $\pm1$ & $\pm2$ & $\pm3$ & $\pm12$\\ \hline
+$p$ on the start cell & 1 & 2/3 & 1/3 & 0 & 1\\
+$S_{cg}/k$ & $\ln3$ & 2.101 & 2.468 & $\ln9$ & $\ln3$
+\end{tabular}
+\end{center}
+\heading{Premises}
+A start not constant on cells can lose entropy: move $\rho_0$ three steps first, then $S_{cg}$ goes from $\ln9$ to $\ln3$. A map that does not preserve the measure can too: send every state to one point.
+
+\heading{Decision}
+Lost information makes a prepared coarse state a lower bound on entropy at both signs of $n$. It does not choose one of them. A $T$-violating $\varphi$ may give unequal entropies at $\pm n$; the bound is the same.
+
+\heading{F04 \quad What a material clock supplies}
+Under A07, $\Phi=\sum_i(m_ic^2/\hbar)\int\sqrt{1-v_i^2/c^2}\,dt$ with $m_i\ge0$. Here $c=1/\sqrt K$ is the invariant speed of STO. The integrand is even in $v$, so
+\[
+ \boxed{\Phi[\Theta\gamma]=\Phi[\gamma]\ge0,\qquad\Phi_{13}=\Phi_{12}+\Phi_{23}.}
+\]
+This is a duration. It grows from whichever end it is counted. A light-cone structure relates events but does not say which cone is the future. STO supplies no direction, and itself lists an arrow from renormalisation-group flow as not derived: the $a$-theorem [6] ``orders theories by scale, not states by time''. For a classical minimal scalar with $\phi=A\cos mt$ ($c=\hbar=1$), $-T=m^2A^2(3\cos^2mt-1)$ takes both signs; accumulated trace is then not monotone. STO proves its statement for point matter only.
+
+\newpage\banner{F05 / CONDITIONS}
+\titleline{Which condition gives which arrow}
+On $[0,N]$: T1 is $S_{cg}(N)>S_{cg}(0)$; T2 is a nondecreasing $S_{cg}$ with T1. C2 is $\rho_N\ne\bar\rho_N$. Under A05, C2 is necessary and sufficient for T1. Under A06, $uP=u$, and the log-sum inequality gives
+\[
+ \boxed{S_{cg}=k\big(\ln|X|-D(p\|u)\big),\qquad D(pP\|u)\le D(p\|u),\qquad D=\sum p\ln(p/u).}
+\]
+So A06 gives a monotone rise whenever $D$ drops, without A05. A05 with C2 and A06 with a drop are incomparable on two or more steps. The $\mathbb Z_{12}$ model on $[0,3]$ has the first only. A register of $L\ge N+2$ bits under cyclic shift, with cells given by one bit, has the second only, from a start that fixes some other bits.
+
+\heading{Where the one-sidedness sits}
+Let $R_{MM'}=|M\cap\varphi M'|/|M|$, the same assumption applied after a step. Then
+\[
+ \boxed{u_MP_{MM'}=u_{M'}R_{M'M}.}
+\]
+Uniformity before each step gives $p(n+1)=p(n)P$; uniformity after gives $p(n-1)=p(n)R$, with entropy growing toward the past. Both hold on one stretch only if $D$ is constant there.
+
+\heading{Typicality and fluctuations}
+With a reversal and Θ-invariant cells, conditioning on the present cell alone gives $p(-n)=p(n)$: higher entropy is predicted and retrodicted. A lower past must be declared or derived from a law. A stationary ensemble in which our past is a fluctuation is consistent; then a higher-entropy state holding only the present evidence is more probable than one with the whole past.
+
+\heading{Fluctuation relation}
+Take $\Theta\varphi\Theta=\varphi^{-1}$, invariant cells, and positive preparations $q_0,q_1$. With $\sigma(x)=\ln[q_0(M_x)/|M_x|]-\ln[q_1(M_{\varphi x})/|M_{\varphi x}|]$,
+\[
+ \boxed{P_F(\sigma=s)/P_R(\sigma=-s)=e^{s},\qquad\langle e^{-\sigma}\rangle_F=1,\qquad\langle\sigma\rangle_F\ge0.}
+\]
+For a preparation on a single cell, $\langle e^{-\sigma}\rangle_F$ can be below 1, because some reverse trajectories have no forward partner; $\langle\sigma\rangle_F\ge0$ remains. The asymmetry is in ``prepare, then evolve''.
+
+\heading{Dynamical collapse}
+For self-adjoint $L$, $\dot\rho=-(i/\hbar)[H,\rho]-(\gamma/2)[L,[L,\rho]]$ is unital, so the von Neumann entropy does not fall for $t>0$. The same equation arises from unitary motion in external white noise: for $H=0$, $n$ kicks $e^{\pm i\theta L}$ with $\theta^2=\gamma t/n$ multiply $\rho_{ab}$ by $\cos^n\theta(l_a-l_b)\to e^{-\gamma t(l_a-l_b)^2/2}$. There the arrow comes from future kicks being independent of the state. The averaged state cannot tell the two apart.
+
+\newpage\banner{EXPERIMENT AND CHECKS}
+\titleline{Constraints, verification and open questions}
+\heading{Experimental constraints (cited, not fitted)}
+White-noise, mass-proportional collapse heats a mass $M$ with $P=3\hbar^2\lambda M/(4m_0^2r_C^2)$. A review [7] quotes an unexplained residual of about 10 pW/kg in low-temperature data and $\lambda<3.3\times10^{-11}$ s$^{-1}$ at $r_C=10^{-7}$ m, without a confidence level there. Coloured noise [8] or dissipation [9] weakens or removes the signal. The bound tests a model, not the origin of the arrow. Fluctuation relations have been tested on RNA unfolding [3]. $T$ violation in B mesons is observed [10]; the models above show it is neither needed for the arrow nor enough for it. No experiment is named that separates an arrow from initial conditions from an arrow from dynamics.
+
+\heading{Alternative routes}
+The two no-go statements have different premises: reversal with parity, or finite invariant measure. The monotone rise has one route here (A06); a derivation of A06 for a realistic Hamiltonian over a stated time was not attempted.
+
+\heading{Numerical verification}
+No simulation and no new measurement. Python 3.12 with SymPy, exact arithmetic: \texttt{python experiments/R230/check.py}. The checks cover finite instances and symbolic identities. The general proofs are on the pages above.
+
+\heading{Counterexamples, corrections}
+An internal review by a separate worker found that a first version claimed that leaving the start cell suffices, stated the finite-measure result without measurability and ``almost everywhere'', and called one condition the weakest. All three were wrong and were corrected (R230 run record).
+
+\heading{Open questions}
+Why one end has low entropy, and whether a law can fix it. A partition not chosen by the describer. Measurement outcomes, gravity and expanding spacetime are outside these models.
+
+\heading{References}
+\small
+{\sloppy [1] Stanford Encyclopedia of Philosophy, \textit{Thermodynamic asymmetry in time}; summary of the first part read. [2] G. E. Crooks, Phys. Rev. E 60, 2721 (1999); abstract. [3] Collin et al., Nature 437, 231 (2005); abstract. [4] time-matters \texttt{4ba4355}, claims ARC-043 and study P04. [5] STO \texttt{27f8d86}, O1, O2, P1, T2. [6] Komargodski and Schwimmer, arXiv:1107.3987; abstract. [7] Carlesso et al., arXiv:2203.04231; CSL passages read. [8] Adler and Vinante, Phys. Rev. A 97, 052119 (2018); abstract. [9] Smirne and Bassi, arXiv:1408.6446; abstract. [10] BABAR, arXiv:1207.5832; abstract.\par}
+
+Also used: P048/F02, P088/F01, R230. Standard results used from memory, sources not opened: the log-sum inequality, subadditivity, unital-map monotonicity of entropy.
+\finalpage
+\end{document}

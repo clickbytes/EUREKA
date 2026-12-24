@@ -1,0 +1,170 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P116 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{The inverse square: what geometry gives and what a law must add}
+\textit{A conditional reconstruction of the form of Newton's law}
+
+\heading{Abstract}
+We ask which premises give $F=-Gm_1m_2/r^2$ between point bodies at rest, without assuming the inverse square, the Poisson equation or a value of $G$. Isotropy and vacuum conservation of a flux that \emph{is} the force give $r^{-(D-1)}$. Free fall for every pair with equal and opposite forces gives the product of masses. Central pair laws with the shell property are classified. A conserved flux built also from derivatives of the force does not give the inverse square. All results are conditional, and the ingredients are known physics. No novelty is claimed.
+
+\heading{Question and prior knowledge}
+Which parts of Newton's law come from three-dimensional geometry and conserved flux, and which need a dynamical law? Flux (Gauss) arguments, the shell theorem, Bertrand's theorem, Yukawa potentials, fourth-order (Bopp--Podolsky) potentials, nonlinear-flux theories and extra dimensions are all established. This note separates their premises. No prior-work search was made for the shell classification or the linearity lemma; shell-theorem characterizations are classical. Expected outcomes were discussed before execution.
+
+\heading{Definitions}
+$D$ is the number of space dimensions, $r$ the separation, $n$ the unit vector from the source. $g$ is the force per unit passive mass (m/s$^2$). $J$ is a local vector field, $\Phi=-\oint g\cdot dS$. $m$ is inertial mass. $V(r)$ is a pair potential per unit masses. Static or slow bodies only.
+
+\heading{Premises}
+\begin{center}\small
+\begin{tabular}{ll}
+P1 & three spatial dimensions at all scales\\
+P2 & flat Euclidean space\\
+P3 & isotropy; bodies carry no axis of their own\\
+P4 & $\nabla\cdot J=0$ outside matter\\
+P5a & $J=j(|g|)\,n_g$ with one continuous increasing $j$, $j(0)=0$\\
+P5b & $j$ is linear\\
+S & the flux of an isolated body is $\oint J=qm$\\
+P6 & universal free fall in the field of every body\\
+P7 & equal and opposite forces\\
+P8 & attraction
+\end{tabular}
+\end{center}
+P1--P5b, S, P7, P8 are imported. P6 is imported from the equivalence result [1], which obtains it from further premises. ``$J=g$'' is P5a with P5b, up to a constant.
+
+\heading{Sources of premises}
+STO [2] supplies none of P1--P5 as a result. Its L8 obtains a $1/r$ potential from a massless linear field in three dimensions, which assumes the law in question, and leaves the amplitude free. It states that three dimensions are not derived.
+
+\newpage\banner{F01 AND F02}
+\titleline{Geometry and the product of masses}
+\heading{F01 \quad Radial law}
+Take flat $R^D$, $D\ge2$, $g(Rx)=Rg(x)$ for $R\in O(D)$, and $\nabla\cdot g=0$ for $r>0$. A reflection fixing $x$ forces $g=-h(r)n$. Then $(r^{D-1}h)'=0$, and with $\Omega_D=2\pi^{D/2}/\Gamma(D/2)$
+\[
+ \boxed{g=-\frac{\Phi}{\Omega_D\,r^{D-1}}\,n .}
+\]
+The sign and size of $\Phi$ are free. In $D=2$ the group $SO(2)$ alone also allows a tangential part. Conservation of an unrestricted $J$ says nothing about $g$: $J=Cn/r^{D-1}$ is always conserved. In the Schwarzschild exterior the conserved flux is that of $Na$, with $N$ the lapse, not of the acceleration $a$.
+
+\heading{F02 \quad Product of masses}
+Let the force of $Y$ on $X$ be central, $F_{X\leftarrow Y}=-m_Xh_Y(r)n$ (free fall for every pair). Equal and opposite forces give $m_Xh_Y=m_Yh_X$, so $h_Y/m_Y$ is one function of $r$:
+\[
+ \boxed{F_{X\leftarrow Y}=-\,G\,m_Xm_Y\,f(r)\,n .}
+\]
+Active mass is then proportional to inertial mass, and all sources share $f$. Superposition is not used.
+
+\heading{Countermodels}
+Without equal and opposite forces: $F_{X\leftarrow Y}=-m_X\lambda_Ym_Yfn$. Without universal free fall: $F=-G(m_Xm_Y+q_Xq_Y)fn$.
+
+\heading{Composites and separated sources}
+Two bound bodies, treated as one point body with additive mass, give $h_{YZ}=h_Y+h_Z$ in that limit. Separated sources need not add: the three-body potential $m_1m_2m_3W$ with $W=r_{12}^2r_{13}^2r_{23}^2e^{-r_{12}^2-r_{13}^2-r_{23}^2}$ (lengths in a fixed unit) keeps momentum and free fall of each body, has no force when two bodies coincide, and is not a sum of pairs. A real composite has binding mass, so additivity is then an approximation.
+
+\newpage\banner{F03 / SHELLS}
+\titleline{Which pair laws have the shell property}
+Let $V\in C^2(0,\infty)$, $U(x)=V(|x|)$, $D\ge2$. The potential of a uniform unit shell of radius $a$ is the spherical mean $\Phi(x;a)=M_aU(x)$. With $L_a=\partial_a^2+\frac{D-1}{a}\partial_a$, the Darboux equation holds where $U$ is $C^2$ near the sphere:
+\[
+ \Delta_x\Phi=M_a\Delta U=L_a\Phi .
+\]
+\heading{Outside}
+Require for every $a$ and $r>a$ that the shell force is $\lambda(a)$ times that of a point at the centre: $\Phi=\lambda(a)U+c(a)$. Then
+\[
+ \boxed{\text{this holds}\iff\Delta V-kV=\beta\quad(r>0),\ \text{$k,\beta$ constants}.}
+\]
+\textit{Necessity.} For non-constant $V$ and small $a$, two points with different $U$ make $\lambda,c$ twice differentiable, and continuity gives $\lambda\to1$, $c\to0$ as $a\to0$. Darboux gives $\lambda\Delta U=(L_a\lambda)U+L_ac$, hence $\Delta U=kU+\beta$ on $r>a$. Radial solutions are analytic, so a non-constant one is not constant on any tail, and $k,\beta$ are the same for all small $a$. Then $L_a\lambda=k\lambda$ with $\lambda$ bounded and $\lambda(0)=1$. \textit{Sufficiency.} $M_aU(x)$ is regular for $a<r$, solves $L_a\psi=k\psi+\beta$ with $\psi(0)=U(x)$, $\psi'(0)=0$, so $\psi=j(a)U+\beta p(a)$ with $Lj=kj$, $j(0)=1$, $Lp=kp+1$, $p(0)=0$.
+
+\heading{The laws in $D=3$, up to a constant}
+\begin{center}\small
+\begin{tabular}{lll}
+$k$ & $V(r)$ & $\lambda(a)$\\\hline
+$0$ & $\alpha r^2+B/r$ & $1$\\
+$\kappa^2$ & $(C_+e^{\kappa r}+C_-e^{-\kappa r})/r$ & $\sinh\kappa a/\kappa a$\\
+$-q^2$ & $(A\cos qr+B\sin qr)/r$ & $\sin qa/qa$
+\end{tabular}
+\end{center}
+The strict statement $\lambda\equiv1$ gives $k=0$: in all $D$, $\alpha r^2+Br^{2-D}$ ($\ln r$ for $D=2$). The factor depends on radius and range, not on mass. At $qa=\pi$ a shell exerts no exterior force. A demand at one radius only is not classified.
+
+\heading{Inside}
+Require that $\Phi(x;a)$ does not depend on $x$ for $|x|<a$, for every $a$. At $x=0$, $\Phi=V(a)$. So $L_aV(a)=\Delta_x\Phi=0$. The converse follows since a regular radial harmonic function is constant. Hence
+\[
+ \boxed{\text{no force inside every shell}\iff V=A+Br^{2-D}\quad(A+B\ln r\ \text{for }D=2).}
+\]
+\heading{What flux selects}
+$\nabla\cdot g=0$ for $g=-\nabla V$ is $k=\beta=0$. So superposition of a central pair law with the interior null implies vacuum flux conservation, in a given $D$. It does not fix $D$.
+
+\newpage\banner{F04 / ALTERNATIVES}
+\titleline{Consistent alternatives}
+\heading{Derivative flux: why $J=g$ cannot be dropped}
+Take $\varphi=-(GM/r)(1+\alpha e^{-r/\ell})$, $g=-\nabla\varphi$, with $\alpha=-1$ or $\alpha>0$. Then
+\[
+ J=g-\ell^2\nabla(\nabla\cdot g)=-\frac{GM}{r^2}\,n,
+\]
+so $J$ is local, conserved and additive, yet $g$ is not inverse square. The theory is linear and satisfies P1--P4, S and P6--P8. $\alpha=-1$ is the fourth-order law $(1-\ell^2\nabla^2)\nabla^2\varphi=4\pi G\rho$; its massive mode has negative energy. $\alpha>0$ is a massless plus a massive scalar, both of positive energy, with $(1-\ell^2\nabla^2)\nabla^2\varphi=4\pi G[\rho-\ell^2(1+\alpha)\nabla^2\rho]$.
+
+\heading{What the pair premises do imply}
+Under P5a, F02 gives $h_M=Gf(r)M$ for an isolated pair of any mass. S and P4 for one isolated source give $j(GfM)=qM/4\pi r^2$. At fixed $r$ with $Gf\ne0$, $j$ is linear for all $M>0$, so $f\propto r^{-2}$. Without S, $j=s^2$ with $\oint J=qm^2$ gives a product force $\propto1/r$.
+
+\heading{Nonlinear flux}
+$\nabla\cdot(|g|g)=-4\pi Ga_0\rho$ gives $g=-\sqrt{Ga_0M}\,n/r$ for test bodies. It is conserved, isotropic and momentum conserving, but its two-body force [3]
+\[
+ F=\frac{2}{3}\frac{\sqrt{Ga_0}}{r}\left[(m_1+m_2)^{3/2}-m_1^{3/2}-m_2^{3/2}\right]
+\]
+is not a product, so free fall fails for comparable masses. With test-body free fall only, P5b is needed.
+
+\heading{Other removals}
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.72\linewidth}}
+removed & model keeping the others\\\hline
+P1 & $D=4$: $g\propto r^{-3}$. One circle of radius $R$: $V=-(GM/r)\coth(r/2R)$\\
+P2 & $H^3$ with curvature $-k^2$: $g=Qk^2/4\pi\sinh^2kr$\\
+P3 & $F=-Gm_Xm_Y\,c(n)\,n/r^2$, $c=1+b(n\cdot e)^2$, $b>-1$; no potential for $b\ne0$\\
+P4 & $\varphi=-GMe^{-r/\ell}/r$: flux $4\pi GM(1+r/\ell)e^{-r/\ell}$\\
+P8 & $G<0$
+\end{tabular}
+\end{center}
+A $D=4$ law $|g|^{1/2}g$ also gives test-body $g\propto r^{-2}$, with $g\propto M^{2/3}$. In general relativity on a torus the short-range strength of one circle is $8/3$; the scalar sum above gives $2$ [4].
+
+\heading{Sign of the force}
+Flux does not fix it. With free mediator fields of positive wave energy and static sources: spin 0, $H=\int(\frac12|\nabla\phi|^2+\rho\phi)$, $\nabla^2\phi=\rho$, two like point sources have $U=-q_1q_2/4\pi d$ (attraction). Spin 1, $H=-\int(\frac12|\nabla A^0|^2-\rho A^0)$, $\nabla^2A^0=-\rho$, gives $U=+q_1q_2/4\pi d$ (repulsion). Spin 2 attracting like energy sources is imported, not derived.
+
+\newpage\banner{F05 / PREMISES AND TESTS}
+\titleline{What is needed, and what measurements say}
+Verdicts hold within the listed premises only.
+\begin{center}\small
+\begin{tabular}{ll}
+premise & verdict\\\hline
+P1, P2, P3, P4 & needed\\
+P5a, universal algebraic flux law & needed\\
+P5b, linearity, given P4, P5a, S, P6, P7 & redundant\\
+P5b with test-body free fall only & needed\\
+S, additive source, given P5a & needed\\
+P6, P7 (product of masses), P8 & needed\\
+central force, given P3 & redundant\\
+active mass $\propto$ inertial mass, superposition (product form) & redundant\\
+moving sources & unresolved, not treated
+\end{tabular}
+\end{center}
+\heading{Alternative routes}
+No force inside any shell replaces P4 and P5 for a central superposable pair law. Strictly point-like shells leave potentials $1/r$, $r^2$ and their sums. Bertrand's theorem (closed bounded orbits; quoted from a summary [5]) leaves forces $r^{-2}$ and $r$ and says nothing about $D$.
+
+\heading{Orbits}
+Near-circular orbits in a force $r^{-p}$ have apsidal angle $\pi/\sqrt{3-p}$. For $p=2+\delta$ the perihelion advance per orbit is $\pi\delta$. For a small Yukawa term $\alpha e^{-r/\lambda}$ in the potential it is $\pi\alpha(r/\lambda)^2e^{-r/\lambda}$.
+
+\heading{Experimental constraints (cited, not fitted)}
+\begin{center}\small
+\begin{tabular}{p{0.2\linewidth}p{0.72\linewidth}}
+torsion balance [6] & gravitational-strength Yukawa range $<38.6\,\mu$m (95\%); largest toroidal extra-dimension radius $<30\,\mu$m\\
+lunar perigee [4] & anomalous $\delta\omega/\omega<1.6\times10^{-11}$ (95\%); as a pure exponent, our reading $|\delta|\lesssim3.2\times10^{-11}$\\
+galaxies [7] & departure from visible-matter Newtonian value below $g^\dagger=(1.20\pm0.02\pm0.24)\times10^{-10}$ m/s$^2$\\
+Saturn ranging [8] & several forms of the nonlinear-flux theory excluded
+\end{tabular}
+\end{center}
+The galaxy relation does not decide between a changed law and unseen mass. One short-range experiment does not exclude a Yukawa term of arbitrarily long range.
+
+\heading{Verification, corrections and open questions}
+Exact symbolic checks only; no simulation and no new measurement. An internal review by a separate worker found that the first version called $J=g$ redundant. The derivative flux shows that it is not. It also found a published bound of $30\,\mu$m where an own conversion had been used, a missing central-force row and checks that could not fail. All findings were accepted. Open: why $D=3$; why the vacuum conserves this flux; the value of $G$; self-gravitating sources; moving sources.
+
+\heading{References}
+\small
+{\raggedright [1] EUREKA R224, P113. [2] STO \texttt{27f8d86}, L8 and ``What is not proved''. [3] Milgrom, arXiv:1311.2579, eq.~23. [4] Adelberger, Heckel, Nelson, arXiv:hep-ph/0307284. [5] en.wikipedia.org/wiki/Bertrand's\_theorem. [6] Lee et al., arXiv:2002.11761. [7] McGaugh, Lelli, Schombert, arXiv:1609.05917. [8] Hees et al., arXiv:1402.6950. References [3], [4], [6]--[8] were read in part. The Darboux equation and the spin-2 sign are standard results whose sources were not opened.\par}
+
+Also used: P039/F01, R207, R227. Replay: \texttt{python experiments/R227/check.py}.
+\finalpage
+\end{document}

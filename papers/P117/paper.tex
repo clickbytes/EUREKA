@@ -1,0 +1,190 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P117 / REVISION 1}
+\input{../style.tex}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Are Einstein's equations necessary?}
+\textit{A conditional reconstruction and its exits}
+
+\heading{Abstract}
+We ask whether objectivity with locality and energy--momentum conservation selects Einstein's equations. It does not. In four dimensions, with a metric as the only gravitational field, no fixed background, a local left side of at most second derivatives with identically vanishing divergence, the source law $E_{\mu\nu}=\kappa_0T_{\mu\nu}$ and a non-zero curvature coefficient, Lovelock's theorem gives $G_{\mu\nu}+\Lambda g_{\mu\nu}=\kappa T_{\mu\nu}$. The numbers $G$ and $\Lambda$ stay free. We give the exits and mark which premise verdicts are not established. All results are conditional. The theorem and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+Lovelock proved uniqueness in 1971--72 [1,2]; reviews list the ways around it [3]. Jacobson obtained the equation from horizon thermodynamics [4] and Deser from the self-coupling of a massless spin-2 field [5]; Padmanabhan disputes parts of the latter argument [6]. Trace-free equations are reviewed in [7]. We claim no novelty. The search for prior work was short. The note sorts the premises into needed, redundant and unresolved, within one list.
+
+\heading{Definitions}
+Spacetime dimension $D$; signature $(-,+,\dots,+)$; $R>0$ for de Sitter. $G_{\mu\nu}=R_{\mu\nu}-\frac12g_{\mu\nu}R$ (m$^{-2}$), $\Lambda$ (m$^{-2}$), $T_{\mu\nu}$ (J m$^{-3}$), $\kappa$ (N$^{-1}$). A tensor is \textit{natural} when it is built covariantly from the fields named and nothing else. A premise is \textit{needed} when a model keeping the others breaks the target; \textit{redundant} when the target is proved without it; otherwise \textit{unresolved}.
+
+\heading{Assumptions}
+\textbf{A1} four dimensions. \textbf{A2} the only gravitational variable is a metric. \textbf{A3} no fixed background: $E_{\mu\nu}$ is natural. \textbf{A4} $E_{\mu\nu}(x)$ depends on $g,\partial g,\partial^2g$ at $x$ (order two and locality). \textbf{A5} $\nabla^\mu E_{\mu\nu}\equiv0$. \textbf{A6} $E_{\mu\nu}=\kappa_0T_{\mu\nu}$, with $T$ the stress of matter coupled to $g$. \textbf{A7} $a\ne0$ below. All are imported. STO [8] supplies none of them.
+
+\heading{Forbidden inputs}
+The Einstein--Hilbert action as a premise, and $G_{\mu\nu}$ as a named object before the linear derivation produces it.
+
+\newpage\banner{F01 / LINEAR ORDER}
+\titleline{A zero divergence leaves two constants}
+On flat space take a symmetric $h_{\mu\nu}$ and a linear, Lorentz-covariant, constant-coefficient operator of order at most two with symmetric output. No parity-odd term survives the symmetries, and odd order has no invariant tensor. With $h=h^\mu{}_\mu$ and $\partial\partial h=\partial^\alpha\partial^\beta h_{\alpha\beta}$, the condition $\partial^\mu E_{\mu\nu}\equiv0$ on the seven possible terms leaves
+\[
+ \boxed{E_{\mu\nu}=\alpha B_{\mu\nu}+\gamma(\partial_\mu\partial_\nu-\eta_{\mu\nu}\Box)h,}
+\]
+\[
+ B_{\mu\nu}=\Box h_{\mu\nu}-\partial_\mu\partial^\alpha h_{\alpha\nu}-\partial_\nu\partial^\alpha h_{\alpha\mu}+\partial_\mu\partial_\nu h+\eta_{\mu\nu}(\partial\partial h-\Box h).
+\]
+Gauge invariance under $h\to h+\partial\xi+\partial\xi$, or derivation from an action, gives $\gamma=0$. Then $E=\alpha B=-2\alpha G^{(1)}_{\mu\nu}$, with $G^{(1)}$ the linearized Einstein tensor. There are two polarizations at $k^2=0$.
+
+For $\alpha\ne0$, $\gamma\ne0$ the operator does not determine the metric: for any compactly supported $f$,
+\[
+ h_{\mu\nu}=\eta_{\mu\nu}\Box f-2\Big(\frac{\alpha}{\gamma}+2\Big)\partial_\mu\partial_\nu f
+\]
+solves $E=0$ and has curvature.
+
+\heading{No second-order completion}
+Let $g=\eta+h$, $E=E^{(1)}+E^{(2)}+\dots$, $E[\eta]=0$, and keep $\nabla^\mu E_{\mu\nu}\equiv0$ with the connection of $g$. At second order
+\[
+ \partial^\mu E^{(2)}_{\mu\nu}=h^{\mu\lambda}\partial_\lambda E^{(1)}_{\mu\nu}+\Gamma^\rho{}_\mu{}^\mu E^{(1)}_{\rho\nu}+\Gamma^\rho{}_{\mu\nu}E^{(1)\mu}{}_\rho .
+\]
+Integrate with $h$ of compact support. The left side is a total divergence for every local $E^{(2)}$. Since $\partial^\mu E^{(1)}_{\mu\nu}=0$, the first two terms cancel after integration by parts, and the third gives $\int\partial_\nu h^{\rho\mu}E^{(1)}_{\rho\mu}=0$. The $B$ part is self-adjoint and satisfies it. The rest requires $\gamma\int h\,\partial_\nu(\partial\partial h)=0$. For $h_{\mu\nu}=\eta_{\mu\nu}a+\partial_\mu\partial_\nu b$ this integral is $3\gamma\int a\,\partial_\nu\Box^2b$, not zero for suitable $a,b$. Hence
+\[
+ \boxed{\gamma\ne0\ \Rightarrow\ \text{no local }E^{(2)}\text{ preserves the identity at second order.}}
+\]
+The linear family is therefore no counterexample to A3 in the full theorem. The obstruction holds for expansions about flat space with $E[\eta]=0$; it does not prove A3 redundant.
+
+\newpage\banner{F02 / THE THEOREM}
+\titleline{Lovelock in four dimensions}
+Under A1--A5 [1--3]
+\[
+ \boxed{E_{\mu\nu}=aG_{\mu\nu}+bg_{\mu\nu},\qquad a,b\ \text{constants}.}
+\]
+Symmetry of $E$, linearity in $\partial^2g$ and an action are not assumed in the form of the theorem restated in [2]. The proof is imported and was not reproduced. With A6, A7: $G_{\mu\nu}+\Lambda g_{\mu\nu}=\kappa T_{\mu\nu}$, $\Lambda=b/a$, $\kappa=\kappa_0/a$.
+
+\heading{What we checked}
+With $g=\eta$, $\partial g=0$ at a point and all 200 third derivatives free, $\partial^\mu G_{\mu\nu}=0$, while $\partial^\mu R_{\mu\nu}\ne0$. The Gauss--Bonnet tensor, quadratic in curvature, vanishes for a general curvature tensor in $D=4$ and not in $D=5$; on $S^2(a)\times S^2(b)\times\mathbb R$ its $tt$ component is $-4/(a^2b^2)$.
+
+\heading{Where the divergence identity comes from}
+If the gravity action $S_g[g]$ is coordinate invariant, $\delta g_{\mu\nu}=\nabla_\mu\xi_\nu+\nabla_\nu\xi_\mu$ with compact $\xi$ gives $\int\sqrt{-g}\,(\nabla_\mu E^{\mu\nu})\xi_\nu=0$ for all $\xi$, so $\nabla E\equiv0$. The same step on the matter action gives $\nabla_\mu T^{\mu\nu}=0$ only when the matter equations hold. A5 and A6 imply $\nabla T=0$. The converse fails: conservation and $E=\kappa_0T$ give $\nabla E=0$ on solutions only.
+
+\heading{Conservation in place of the identity}
+Take $E=aR_{\mu\nu}+(bR+c)g_{\mu\nu}$ and require $\nabla T=0$. A solution with non-constant trace of $T$ forces $a\ne0$ and $b=-a/2$. So inside this class A5 follows from A6, conservation and such a solution. For a general nonlinear $E$ it is unresolved. Without conservation, $R_{\mu\nu}=\kappa T_{\mu\nu}$ keeps A1--A4, A6 and breaks A5; it differs from Einstein only if $T$ is identified independently of the equation.
+
+\heading{Coupling between species}
+Let $G+\Lambda g=\kappa_1T_1+\kappa_2T_2$ with $\nabla T_1=Q=-\nabla T_2$. The identity gives $(\kappa_1-\kappa_2)Q=0$. Species that exchange momentum share $\kappa$. This uses total conservation and a species-blind left side. Species that never exchange momentum can absorb $\kappa_i$ into their action normalizations.
+
+\newpage\banner{F03 / EXITS}
+\titleline{Other consistent results}
+\heading{Higher derivatives (A4)}
+$S=(2\kappa)^{-1}\int\sqrt{-g}\,(R+\alpha_RR^2)+S_m$, $\alpha_R>0$. All other premises hold. The trace is $6\alpha_R\Box R-R=\kappa T$, a scalar of mass $m^2=1/(6\alpha_R)$. Outside a point mass ($c=G=1$)
+\[
+ \Phi=-\frac Mr\Big(1+\frac13e^{-mr}\Big),\qquad\Psi=-\frac Mr\Big(1-\frac13e^{-mr}\Big),
+\]
+with $g_{00}=-(1+2\Phi)$, $g_{ij}=(1-2\Psi)\delta_{ij}$.
+
+\heading{An extra scalar (A2)}
+Brans--Dicke, $\omega>-3/2$: $(3+2\omega)\Box\phi=8\pi T$ and $\gamma=\Psi/\Phi=(1+\omega)/(2+\omega)$. The metric equation is divergence-free on the scalar equation, not identically; A5 is restated in that sense.
+
+\heading{Five dimensions (A1)}
+$aG+bg+\alpha_{GB}H$ keeps the other premises. With a flat non-compact fifth direction a point source falls as $1/r^3$. On a circle with nothing fixing its size, $ds^2=g+e^{2\sigma}dy^2$ reduces $\sqrt{-g_5}R_5$ to $\sqrt{-g}\,(\phi R-2\Box\phi)$, $\phi=e^\sigma$. This is Brans--Dicke with $\omega=0$, so $\gamma=1/2$ at every circle size, at distances large compared with it. A stabilizing potential is an added ingredient; none is built here.
+
+\heading{Trace-free equations and lost conservation}
+$R_{\mu\nu}-\frac14gR=\kappa(T_{\mu\nu}-\frac14gT)$ changes A5 and the source law. It gives $\partial_\nu(R+\kappa T)=4\kappa J_\nu$, $J_\nu=\nabla^\mu T_{\mu\nu}$, hence
+\[
+ G_{\mu\nu}+\Lambda(x)g_{\mu\nu}=\kappa T_{\mu\nu},\qquad\partial_\nu\Lambda=\kappa J_\nu .
+\]
+For $J=0$, $\Lambda$ is an integration constant and local predictions equal Einstein's. For $J\ne0$ it must be a gradient, and no law for it is given here.
+
+\heading{What does not count as an exit}
+$G+F[g]g$, with $F$ one number computed from the whole spacetime, is nonlocal. Its local equations are Einstein's, so it does not show that locality is needed. A nonlocal term that changes local equations was not checked. Massive gravity drops A3 and A5 together; at linear order it gives $\gamma=1/2$.
+
+\newpage\banner{F04 / THE STO TEST}
+\titleline{Objectivity does not select the equations}
+STO's selection rule [8] asks for no absolute structure except the causal class, and so asks $v/M_{\rm Pl}$ and $\Lambda_{\rm QCD}/M_{\rm Pl}$ to be fields. It is a postulate. Take
+\[
+ S=\int\!\sqrt{-g}\,\frac{\phi R-\omega(\nabla\phi)^2/\phi-\nu\phi(\nabla\chi)^2}{16\pi}+S_m[g,\psi;\,v/\Lambda_{\rm QCD}=x(\chi)]
+\]
+with pure numbers $\omega,\nu$ and no potential. Both ratios are fields. The metric trace plus $\phi$ times the $\phi$ equation gives $(3+2\omega)\Box\phi=8\pi T$, so $\phi$ is not constant around dust. Matter stress alone is not conserved; the total is.
+
+\heading{The frozen sector}
+STO states that general relativity is the sector with $G$, $\Lambda$ and every mass ratio constant. Freezing $v/\Lambda_{\rm QCD}$ alone fixes clock ratios but still allows Brans--Dicke. The frozen value must also solve the field equations. For dust species in expanding space, in the constant-$M_{\rm Pl}$ frame, $\phi=\phi_0$ needs
+\[
+ V'(\phi_0)=0,\qquad\sum_in_{i0}\,m_i'(\phi_0)=0 .
+\]
+Each $m_i'=0$ follows only if the sector must exist for any matter content. When the conditions hold, the metric obeys Einstein's equation exactly on that solution. So the rule permits it in some theories and excludes it in others. The sector supplies constant scalars; A1 and A4--A7 are still needed.
+
+\heading{Sequestering and local scale invariance}
+STO's global sequestering condition $\Lambda=\kappa\langle T\rangle/4$ presupposes Einstein gravity. It fixes $\Lambda$, not the equations. The action $\int\sqrt{-g}\,[\chi^2R/12+(\nabla\chi)^2/2-\lambda\chi^4/4]$ is locally scale invariant; the gauge $\chi^2=6M^2$ gives $(M^2/2)(R-2\Lambda)$, $\Lambda=9\lambda M^2$. The invariance restricts nothing: any covariant $F[g]$ becomes invariant as $F[\chi^2g/6M^2]$.
+
+\heading{F05 \quad The coupling}
+For slow matter falling with $g_{00}=-(1+2\Phi/c^2)$ (one metric, constant mass ratios [9]) and negligible pressure, $R_{\mu\nu}=\kappa(T_{\mu\nu}-\frac12gT)+\Lambda g_{\mu\nu}$ gives
+\[
+ \nabla^2\Phi=\frac{\kappa c^4}{2}\rho-\Lambda c^2,\qquad\kappa=\frac{8\pi G}{c^4}.
+\]
+$G$, with its sign, is measured. Outside a point mass $\Psi=-GM/r+\Lambda c^2r^2/12$, while $\Phi=-GM/r-\Lambda c^2r^2/6$. For $\Lambda=0$, $\nabla^2\Phi=0$ is the conserved linear flux that the Newtonian reconstruction [10] had to import.
+
+\newpage\banner{EXPERIMENTS AND PREMISES}
+\titleline{What data and premises decide}
+Published values, cited and not fitted. No new data.
+\begin{center}\small
+\begin{tabular}{p{0.21\linewidth}p{0.43\linewidth}p{0.27\linewidth}}
+exit & published value & assumption\\ \hline
+massless scalar & $\gamma-1=(2.1\pm2.3)\times10^{-5}$ [11] & $\omega>40000$, no screening\\
+$\beta$ & $\beta-1=(-4.1\pm7.8)\times10^{-5}$ [11] & $\gamma$ fixed by Cassini\\
+dipole radiation & $\kappa_D=(-0.8\pm1.6)\times10^{-4}$ [12] & scalar--tensor\\
+wave speed & $\Delta v/v\in[-3\times10^{-15},7\times10^{-16}]$ [13] & emission delay window\\
+polarization & $\log_{10}$ Bayes factor tensor over vector 20.8, over scalar 23.1 [14] & pure modes, position fixed\\
+short range & strength 1: range $<38.6\,\mu$m [15] & $R^2$ has strength $1/3$, not read
+\end{tabular}
+\end{center}
+An unstabilized circle gives $\gamma=1/2$ and is excluded. Data bound the parameters of the other exits; they do not show that they vanish. Trace-free equations with $J=0$ have no local test.
+
+\heading{Premise matrix}
+\begin{center}\small
+\begin{tabular}{p{0.34\linewidth}p{0.58\linewidth}}
+premise & verdict\\ \hline
+metric only (A2) & needed: Brans--Dicke\\
+no fixed background (A3) & unresolved; needed for the linear question only\\
+order at most two & needed: $R+\alpha_RR^2$\\
+locality & unresolved\\
+four dimensions (A1) & needed: $D=5$\\
+symmetric $E$; action & redundant in the imported theorem\\
+identical divergence (A5) & needed without conservation; redundant with it in the linear-curvature class; else unresolved\\
+matter conservation & redundant given A5, A6\\
+source law (A6) & unresolved\\
+$a\ne0$ (A7) & needed: $bg=\kappa T$ allows no dust\\
+equal $\kappa$, interacting species & redundant under the stated conditions\\
+minimal coupling, torsion-free & unresolved, not tested
+\end{tabular}
+\end{center}
+
+\heading{Alternative routes}
+Jacobson [4] trades A4 and A5 for entropy proportional to horizon area, the Clausius relation and the Unruh temperature, keeps conservation and leaves $\Lambda$ an integration constant. Deser [5] trades A3--A5 for a massless spin-2 field on flat space coupled to the total current. Neither is claimed complete, and neither fixes $G$ and $\Lambda$.
+
+\newpage\banner{CHECKS, CORRECTIONS, REFERENCES}
+\titleline{Verification and open questions}
+Exact symbolic and rational checks only; no simulation. They test stated identities, not the premises or Lovelock's proof. An internal review by a separate worker found errors in the first version: the linear counterexample was used against A3 although it has no second-order completion; $\Psi=\Phi$ was stated with $\Lambda\ne0$; an unstabilized compact dimension was said to leave no trace at long range; locality, the several-species frozen sector and the Brans--Dicke divergence identity were overstated; and two source premises were missing from the table. All were corrected (R228 run record). The integral form of the obstruction was added afterwards and confirmed in a second internal review round.
+
+\heading{Open}
+Derive A1, A2 or the order from something weaker. Decide A3 and locality. Decide A5 for a general left side. Test minimal coupling and an independent connection.
+
+\heading{References}
+\small
+{\sloppy
+[1] D. Lovelock, J. Math. Phys. 13, 874 (1972), search result of the abstract only; J. Math. Phys. 12, 498 (1971), quoted through [3].
+[2] E. Curiel, arXiv:1601.03032, pages 1--2.
+[3] T. Clifton et al., arXiv:1106.2476, section 2.4.1.
+[4] T. Jacobson, arXiv:gr-qc/9504004.
+[5] S. Deser, arXiv:gr-qc/0411023, abstract.
+[6] T. Padmanabhan, arXiv:gr-qc/0409089, conclusions.
+[7] G. Ellis et al., arXiv:1008.1196, abstract.
+[8] STO \texttt{27f8d86}, docs/theory.md and correspondence.md.
+[9] EUREKA P113.
+[10] EUREKA P116.
+[11] C. Will, arXiv:1403.7377.
+[12] P. Freire et al., arXiv:1205.1450.
+[13] Abbott et al., arXiv:1710.05834, abstract.
+[14] Abbott et al., arXiv:1811.00364.
+[15] J. Lee et al., arXiv:2002.11761, abstract.\par}
+
+Standard results used without opening a source: Noether's second identity, the Brans--Dicke and $f(R)$ field equations, the massive spin-2 propagator.
+
+Replay: \texttt{python experiments/R228/check.py}.
+\finalpage
+\end{document}

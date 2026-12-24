@@ -1,0 +1,61 @@
+{
+  "paper": "P116",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Three spatial dimensions, flat Euclidean space, static or slow point bodies.",
+    "A02": "Isotropy under O(D); bodies carry no axis of their own, so pair forces lie along the joining line.",
+    "A03": "A local vector J is divergence free outside matter and the flux of an isolated body is qm.",
+    "A04": "J=j(|g|)n_g with one continuous increasing j, j(0)=0 (flux law universal and algebraic). Linearity of j is stated separately.",
+    "A05": "Universal free fall in the field of every body and equal and opposite pair forces.",
+    "A06": "A central pair potential V in C^2 per unit masses, superposed over a uniform thin shell; property required for every radius.",
+    "A07": "Attraction G>0; not derived."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Radial law from a conserved force flux",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03"],
+      "expression": "g=-Phi n/(Omega_D r^(D-1))",
+      "domain": "flat R^D, D>=2, r>0 outside a point source, J=g; sign and size of Phi free",
+      "check": "R227"
+    },
+    {
+      "id": "F02",
+      "model": "Product of masses",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A05", "P113/F04"],
+      "expression": "F_XY=-G m_X m_Y f(r) n",
+      "domain": "static or slow point bodies; superposition not used; f, G and sign free",
+      "check": "R227"
+    },
+    {
+      "id": "F03",
+      "model": "Shell property",
+      "status": "CONDITIONAL",
+      "parents": ["A06"],
+      "expression": "exterior shell force is lambda(a) times point force iff (Delta-k)V=beta; lambda=1 iff k=0; no interior force iff V=A+B r^(2-D)",
+      "domain": "V in C^2(0,infinity), D>=2 flat, every shell radius; A+B ln r for D=2",
+      "check": "R227"
+    },
+    {
+      "id": "F04",
+      "model": "Which flux laws give the inverse square",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "A04", "A05", "F01", "F02", "P039/F01"],
+      "expression": "universal algebraic j must be linear; J=g-l^2 grad(div g) conserved does not imply g~r^-2",
+      "domain": "D=3, continuum of masses, Gf nonzero; countermodels alpha=-1 (negative-energy mode) and alpha>0 (positive energy)",
+      "check": "R227"
+    },
+    {
+      "id": "F05",
+      "model": "Combined form and premise matrix",
+      "status": "CONDITIONAL",
+      "parents": ["A07", "F01", "F02", "F04"],
+      "expression": "F_XY=-G m_X m_Y n/r^2",
+      "domain": "all of A01-A05 and A07 with linear j; minimality within the listed premises only; G not derived",
+      "check": "R227"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "paper": "P118",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Diffeomorphism-invariant action of metric, gauge fields, spinors, a Higgs doublet and point bodies; a prescribed smooth positive Omega that is not varied; signature (-+++).",
+    "A02": "All classical mass parameters grow by Omega and Lambda by Omega^2; couplings at the regulator scale are unchanged; the regulator grows by Omega (one-loop running imported).",
+    "A03": "FLRW g=a^2 ghat with ghat static; geometric optics; massless conserved photons; comoving source and observer; atoms slow against expansion; curvature coupling neglected in atomic constants; no source evolution.",
+    "A04": "Static geometry, constant matter scales and couplings, conserved photons that lose energy, emission-independent travel time.",
+    "A05": "Two transitions from one emission event, achromatic propagation, frequencies equal to a common reference scale times a function of dimensionless numbers."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Common change of scales",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "P108/F01"],
+      "expression": "g=Ω²ĝ, μ̂=Ωμ (masses, v, μ_P), Λ̂=Ω²Λ, with gradient terms 3(∂μ̂_P)² and (6ξ−1)Ŵ|Ĥ|²",
+      "domain": "smooth Ω>0; classical identity up to boundary terms; quantum equivalence conditional on a scaled regulator; necessity only under this map",
+      "check": "R229"
+    },
+    {
+      "id": "F02",
+      "model": "Observables in the two descriptions",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01"],
+      "expression": "1+z=a_o/a_e; D_L=(1+z)²D_A; brightness (1+z)^-4; Θ∝1+z; static field 1+z=N_r/N_e",
+      "domain": "ray optics, comoving slow atoms; the static form needs emitter and receiver at rest and static scales",
+      "check": "R229"
+    },
+    {
+      "id": "F03",
+      "model": "Static space with photon energy loss",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A04", "F02"],
+      "expression": "duration 1; D_L=(1+z)^(1/2) D_A; brightness (1+z)^-1; spectrum (1+z)^3 n_Planck(T/(1+z))",
+      "domain": "this model only; spectrum for one path length of an initially Planckian bath",
+      "check": "R229"
+    },
+    {
+      "id": "F04",
+      "model": "Composition-dependent scales",
+      "status": "CONDITIONAL",
+      "parents": ["A05", "P113/F01", "F02"],
+      "expression": "ln[(1+z_X)/(1+z_Y)]=Σ(K_X−K_Y)Δln q; β−s=A*(s*−s)/(A*−A)",
+      "domain": "constant sensitivities for the sum; static two-state atom with A*>A>0 and recoil neglected for β",
+      "check": "R229"
+    },
+    {
+      "id": "F05",
+      "model": "Premise matrix",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03", "F04"],
+      "expression": "two targets, equivalence of descriptions and standard redshift formulas, each premise needed, redundant or unresolved",
+      "domain": "within the listed premises; fast expansion unresolved for the formulas",
+      "check": "R229"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "paper": "P114",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "A normalized complex function in L²(R) and its unitary Fourier transform (imported mathematics).",
+    "A02": "Position is one Cartesian coordinate on the whole line; momentum p=λk imported from P112 with its conditions (K>0; D≥2, or parity and p parallel to k in 1+1).",
+    "A03": "Quantum premises, not derived: one wave family serves position outcomes |ψ|² and momentum outcomes λk with density |ψ̂|²; |λ|≥λ0>0.",
+    "A04": "Complex Hilbert space, symmetric operators, translations as a unitary group; unitary time evolution for the energy relation.",
+    "A05": "Finite-dimensional indirect measurement model with Ozawa's error and disturbance definitions.",
+    "A06": "Phase-space ensembles restricted to Gaussians with γ+iλJ/2≥0 (Bartlett, Rudolph, Spekkens)."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Fourier pair",
+      "status": "DERIVED",
+      "parents": ["A01"],
+      "expression": "Δx Δk ≥ 1/2",
+      "domain": "normalized L²(R), infinite spreads included; equality only for unchirped Gaussians with a linear phase",
+      "check": "R225"
+    },
+    {
+      "id": "F02",
+      "model": "Outcome bound",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A03", "F01", "P112/F01"],
+      "expression": "Δx Δp ≥ λ0/2",
+      "domain": "one Cartesian coordinate on the whole line; mixtures included; standard deviations",
+      "check": "R225"
+    },
+    {
+      "id": "F03",
+      "model": "Robertson route and circle",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "A02"],
+      "expression": "Δθ ΔL ≥ |1−2π|ψ(π)|²|/2; ΔE τ_A ≥ λ/2",
+      "domain": "periodic states on the circle; bounded self-adjoint A and λ>0 for the energy relation; τ_A is a rate-of-change time",
+      "check": "R225"
+    },
+    {
+      "id": "F04",
+      "model": "Error and disturbance",
+      "status": "CONDITIONAL",
+      "parents": ["A05"],
+      "expression": "unbiased joint: ε_A ε_B ≥ c/2; sharp qubit measurement: ε_Z η_X = 0 < 1",
+      "domain": "finite dimensions, c=|<[A,B]>|; unbiasedness for all states; Ozawa definitions",
+      "check": "R225"
+    },
+    {
+      "id": "F05",
+      "model": "Non-selection",
+      "status": "CONDITIONAL",
+      "parents": ["A06", "F02"],
+      "expression": "restricted Liouville mechanics satisfies the premises of F02 and has local hidden values",
+      "domain": "one degree of freedom for the covariance argument; Gaussian preparations",
+      "check": "R225"
+    }
+  ]
+}
