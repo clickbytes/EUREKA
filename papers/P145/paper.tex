@@ -1,0 +1,168 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P145 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\eps}{\varepsilon}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces Hooke's law?}
+\textit{Linearity, the number of elastic constants and their bounds: a conditional reconstruction}
+
+\heading{Abstract}
+We ask which premises make small deformations proportional to loads, and which fix the number of elastic constants. Linearity follows when the stress is a function of the present strain with an invertible derivative at a stress-free state, on the states near that state; a stored energy is not used. A stable energy alone does not give it. For an isotropic, first-gradient solid with symmetric stress in three dimensions there are two constants, with or without an energy. An energy is needed for the count in the plane without mirror symmetry and in the tetrahedral cubic class. All results are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question, prior knowledge and scope}
+Hooke stated that the extension of a spring is as the force. Cauchy built the continuum law, a central-force molecular model gave fewer constants, and Green started from an energy function with 21. These are recalled from memory; no historical source was opened. Odd elasticity, which drops the energy, is treated by Scheibner et al.\ [1] (abstract read). The search for prior work was short and targeted. The domain is classical continua and small displacement gradients about a stress-free state. STO [2] was searched by keyword and supplies no premise on elasticity.
+
+\heading{Definitions}
+A reference point $X$ moves to $x=X+u$; $F=1+H$, $H=\nabla u$, $\det F>0$, $\eps=(H+H^T)/2$, $\omega=(H-H^T)/2$, $E=(F^TF-1)/2$. $P$ is force per reference area and $\sigma=PF^T/\det F$ force per present area, both in Pa, tension positive. $\lambda,\mu$ are in Pa, $\nu$ is Poisson's ratio, $d$ the dimension. \textit{Stress} means the force stress: the tensor in the local force balance after higher-order terms of the energy are integrated by parts. Where couple stresses $m$ are used, the moment balance $\sigma_{yx}-\sigma_{xy}+{\rm div}\,m=0$ (plane) fixes its antisymmetric part.
+
+\heading{Premises}
+\textbf{STF} stress is a function of the present strain. \textbf{SFR} stress-free reference. \textbf{DIF} differentiable there. \textbf{NDG} invertible derivative. \textbf{SMB} strains go to zero with the load. \textbf{ENE} stored (free) energy. \textbf{STB} strict energy minimum. \textbf{MEM} no memory. \textbf{FGR} dependence on the first gradient at the point only. \textbf{NXF} no further field. \textbf{ISO} space has no preferred direction: turning the deformed body leaves the energy unchanged and turns the stress with it. \textbf{MSY} stated material symmetry. \textbf{SYT} symmetric stress. \textbf{SMG} $|H|$ small. \textbf{PSD} $W(\eps)>W(0)$ for every strain $\eps\ne0$. \textbf{CPF} central pair forces; \textbf{AFF} affine motion of every atom; \textbf{NTM} no thermal motion.
+
+Registry models: A01 linearity (F01); A02 counting (F02); A03 rotation and stress (F03); A04 bounds (F04); A05 central forces (F02). F05 reuses F01 and F02.
+
+A premise is called needed for a result when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Verdicts hold within the listed set.
+
+\newpage\banner{F01 / LINEARITY}
+\titleline{What smoothness gives}
+\textbf{Proposition 1.} Let $s=\sigma(e)$, $\sigma(0)=0$, $\sigma$ differentiable at 0 with invertible derivative $C$. States $e(s)\to0$ obey
+\[
+ \boxed{\sigma(e)=Ce+o(|e|),\qquad e(s)=C^{-1}s+o(|s|).}
+\]
+\textit{Proof.} The first is the definition of the derivative. Write $s=Ce+r(e)$, $|r|\le\eta(e)|e|$, $\eta\to0$. Near zero $|C^{-1}|\eta\le\frac12$, so $|e|\le2|C^{-1}||s|$. Then $e-C^{-1}s=-C^{-1}r=o(|s|)$. $\square$
+
+If $\sigma$ is continuously differentiable near 0, the inverse function theorem (standard, not reopened) gives that such a state exists and is unique near 0. Neither ENE nor STB is used. For increments SFR is not needed, with DIF, NDG and SMB taken at the loaded state.
+
+\heading{What a stable energy adds}
+With $W$ twice differentiable at a minimum, $C=\partial^2W$ is symmetric and positive semidefinite, not necessarily invertible. For one variable and analytic $W$ with a strict minimum, the first nonzero Taylor term is $ae^n$ with $a>0$ and $n$ even, so the leading term is
+\[
+ \sigma\simeq c\,e^{2m-1},\qquad c>0,\quad m\ge1 .
+\]
+Hooke is the case $m=1$.
+
+\heading{Countermodels}
+\textit{NDG.} Two linear springs ($k$, natural length $L$) join a mass to points $2L$ apart. Across the line, $W=k(\sqrt{L^2+x^2}-L)^2$ and $F=kx^3/L^2+O(x^5)$. Each spring is linear; the system has no linear regime. A continuum version is $W=\kappa(E{:}E)^2$. A Hertz contact has force $\propto$ approach$^{3/2}$ although its material is linear (standard, source not opened).\\
+\textit{DIF.} $W=E_+e^2/2$ for $e>0$, $E_-e^2/2$ for $e<0$, $E_+\ne E_-$.\\
+\textit{STF.} A Maxwell body under a step load has $e=s(1/E+t/\eta)$. At each time $e$ is proportional to $s$, but no single function $s=\sigma(e)$ exists.\\
+\textit{SMB.} $W=e^2(1-e)^2$ holds a small load also near $e=1+s/2$.
+
+\heading{Temperature}
+For finitely many coordinates, a Boltzmann state, a coordinate $x$ that is not constant, a load entering as $H-fx$ and $Z(f)$ finite near $f=0$,
+\[
+ \frac{d\langle x\rangle}{df}=\frac{{\rm Var}_f\,x}{kT}>0 .
+\]
+The springs at low $T$ (quartic term, $\kappa=k/L^2$) then have compliance $\frac{2\Gamma(3/4)}{\Gamma(1/4)}(\kappa kT)^{-1/2}$. A finite system in a heat bath therefore responds linearly; for these springs the range closes as $T\to0$. The condition on $Z$ fails for bonds that break under tension, and for large systems a finite nonzero constant is not proved.
+
+\newpage\banner{F02 / THE NUMBER OF CONSTANTS}
+\titleline{Counting by symmetry}
+For a linear local law $s=Ce$ with symmetric $s,e$, material symmetry is $\rho(R)C=C\rho(R)$, with $\rho(R)e=ReR^T$ orthogonal in an orthonormal basis; ENE is $C=C^T$. These linear equations were solved exactly.
+\begin{center}
+\begin{tabular}{lll}\toprule
+symmetry & no energy & energy\\ \midrule
+3D, none & 36 & 21\\
+3D, isotropic & 2 & 2\\
+cube rotations $O$ ($O_h$, $T_d$) & 3 & 3\\
+tetrahedral rotations $T$ ($T_h$) & 4 & 3\\
+plane, rotations & 3 & 2\\
+plane, rotations and mirrors & 2 & 2\\ \bottomrule
+\end{tabular}
+\end{center}
+Symmetric tensors split into inequivalent blocks: trace and deviator under $SO(3)$; trace, diagonal deviator and shear under $O$. Each gives one constant. Under $T$ and under planar rotations a two-dimensional block also admits a turn $J$ inside it, which is antisymmetric:
+\[
+ \boxed{\sigma=\lambda(\tr\eps)1+2\mu\eps\ \ (\text{isotropic}),\qquad
+ \sigma=\lambda(\tr\eps)1+2\mu\eps+K(J\eps-\eps J)\ \ (\text{plane, no energy, no mirrors}).}
+\]
+The odd modulus $K$ does work $8K\times$(enclosed area) per strain cycle in $(u,v)$, $\eps=\bigl(\begin{smallmatrix}u&v\\v&-u\end{smallmatrix}\bigr)$, up to orientation. In class $T$, $\sigma_{11}=a\eps_{11}+b\eps_{22}+c\eps_{33}$ and cyclic permutations; ENE forces $b=c$.
+
+\heading{Other premises behind ``two''}
+MSY: a cubic solid has three. FGR: $\sigma=C\eps-\ell^2C\nabla^2\eps$ is isotropic with an energy and a third constant $\ell$. SYT: a micro-rotation solid (F03) has a further antisymmetric modulus. SYT follows from the premises of the theorem of F03.
+
+\heading{Central forces}
+Take CPF, AFF, NTM, SFR. With $r^2=R\cdot(1+2E)R$, $\psi(r^2)=\varphi(r)$ and $W=(2V_a)^{-1}\sum_R\psi(r^2)$,
+\[
+ C_{ijkl}=\frac{2}{V_a}\sum_R\psi''(R^2)R_iR_jR_kR_l
+\]
+is symmetric in all indices: 15 constants; isotropy gives $\lambda=\mu$ and $\nu=1/4$.\\
+\textit{CPF needed:} a volume term $w(\det F)$, $w'(1)=0$, breaks the relation.\\
+\textit{SFR needed:} under pressure $p$ the stress increment is $C\eps-p(2\eps-(\tr\eps)1)$. For bonds of one length spread over all directions and held compressed, $\lambda_{\rm eff}-\mu_{\rm eff}=2p$. For cubic symmetry, with $\Delta\sigma_{11}=B_{12}\eps_{22}$ and $\Delta\sigma_{12}=2B_{44}\eps_{12}$, $B_{12}-B_{44}=2p$.\\
+\textit{Isotropy needed:} a simple cubic lattice with bonds to first and second neighbours at their minima ($\psi''=8b$ and $b$) has $C_{12}=C_{44}$ and $\nu=1/7$ along an axis.\\
+\textit{AFF, NTM and the linear law:} unresolved; not tested.
+
+\newpage\banner{F03 / ROTATION AND STRESS SYMMETRY}
+\titleline{Which premises remove the rotation}
+\textbf{Theorem.} ENE, FGR, NXF, ISO give a symmetric stress. ISO with the polar decomposition $F=RU$ gives $W(F)=W(U)=\hat W(E)$, so
+\[
+ \boxed{P=FS,\quad S=\partial\hat W/\partial E=S^T,\quad\sigma=FSF^T/\det F=\sigma^T.}
+\]
+For $S=S_0+C{:}E+o(E)$,
+\[
+ P=S_0+(\eps+\omega)S_0+C{:}\eps+o(H).
+\]
+Thus $P$ is free of $\omega$ only if $S_0=0$, and $\sigma$ only if $S_0=-p1$. In a string under tension $\hat T$ with free sides, $P_{xy}=2\mu\eps_{xy}=0$ and $P_{yx}=\hat T\,\partial_xu_y$: the restoring force comes from rotation. The two springs stretched to half-length $a$ have stiffness $2T/a$, $T=k(a-L)$.
+
+\heading{Two claims about the linear law}
+\textbf{(a) $\sigma=C{:}\eps+o(H)$ at the point}, premises MEM, DIF, ISO, SFR, SMG, FGR, NXF. Without energy, an objective stress is $R\hat\sigma(U)R^T=C\eps+o(H)$, so ENE is redundant. Each listed premise is needed:\\
+MEM: an upper-convected Maxwell body (standard, source not opened). DIF: $\lambda$ taking two values by the sign of $\tr E$. ISO: $W=\mu|H|^2/2$. SFR: the string. SMG: under a rigid turn $\eps=(\cos\theta-1)1\ne0$ with zero stress. FGR: $W=\frac12E{:}CE+\frac12\ell^2\nabla E{:}C\nabla E$, with force stress $C\eps-\ell^2C\nabla^2\eps$. NXF: the micro-rotation solid below.
+
+\textbf{(b) The rotation itself does not enter.} FGR is redundant here at any finite gradient order, when $H$ and its gradients up to that order are small. Let $\sigma(F,\nabla F,\dots,\nabla^nF)$ be objective, stress-free and differentiable. Turning the undeformed body by $e^{tW}$ shows $A_0{:}W=0$ for the coefficient $A_0$ of $H$. All other linear terms are derivatives of strain, since
+\[
+ u_{i,jk}=\partial_k\eps_{ij}+\partial_j\eps_{ik}-\partial_i\eps_{jk}.
+\]
+ISO, SFR, SMG, NXF are needed for (b); DIF, MEM and the finite number of gradients were not tested.
+
+\heading{Micro-rotation solid}
+With $R(\phi)$ a turn by a micro-angle $\phi$, in the plane,
+\[
+ W=\mu E{:}E+\tfrac\lambda2(\tr E)^2+\tfrac\alpha8|R(\phi)^TF-F^TR(\phi)|^2+\tfrac\gamma2|\nabla\phi|^2
+\]
+is unchanged by $F\to QF$, $\phi\to\phi+q$ for every turn $Q=R(q)$. To second order the coupling is $\alpha(\theta-\phi)^2$, $\theta=(\partial_xu_y-\partial_yu_x)/2$. An equilibrium of the linearised model (times any small amplitude): $u=(0,v(x))$, $\phi=\cosh(x/\ell)$, $v'=2\theta$, $\theta=\alpha\phi/(2\mu+\alpha)$, $\ell^2=\gamma(2\mu+\alpha)/(4\alpha\mu)$. Then $P_{yx}=0$ and $P_{xy}=-2\alpha(\theta-\phi)\ne0$.
+
+\heading{Symmetry of the stress}
+ENE needed: $\sigma=R(2\mu\hat E+\lambda\tr\hat E\,1+A\tr\hat E\,J)R^T$, $\hat E=U-1$, needs an outside torque. ISO needed: the fixed-axes body. NXF needed: the solid above. FGR needed for the force stress: with $\beta|\nabla\vartheta|^2$, $\vartheta$ the polar rotation angle, the couple stress $m=2\beta\nabla\vartheta$ forces an antisymmetric part $A_{xy}=\beta\nabla^2\vartheta=-A_{yx}$ at linear order. The definition matters: $\tau=-\beta\nabla^2(\eps-({\rm div}\,u)1)$ is symmetric with ${\rm div}\,\tau={\rm div}\,A$. If any tensor with the right divergence counts as stress, these rows do not stand as shown: even the fixed-axes body then has the symmetric equivalent $2\mu\eps-\mu(\tr\eps)1$. Boundary tractions were not compared.
+
+\newpage\banner{F04 / BOUNDS}
+\titleline{Poisson's ratio and wave speeds}
+Isotropic, linear, $K=\lambda+2\mu/d$, $d\ge2$. A pull with free sides gives $\nu=\lambda/((d-1)\lambda+2\mu)$. PSD is $\mu>0$, $K>0$ since $W=\mu|\eps'|^2+\frac K2(\tr\eps)^2$, $\eps'$ traceless. Hence
+\[
+ \boxed{-1<\nu<\frac1{d-1}.}
+\]
+The bound is necessary, not sufficient: $(\mu,K)\to(-\mu,-K)$ leaves $\nu$ unchanged. A free body admits every homogeneous strain, so its stability requires $W\ge0$. PSD makes $\eps=0$ stationary, so SFR is redundant given PSD.
+
+Plane waves have $c_T^2=\mu/\rho$, $c_L^2=(\lambda+2\mu)/\rho$. Real speeds need only $\mu>0$, $\lambda+2\mu>0$, which in 3D excludes only $1/2\le\nu\le1$ and in 2D gives only $\nu<1$. The same holds for a body clamped on its whole boundary, where
+\[
+ \int W=\frac12\int\Big[\mu\sum_{i<j}(\partial_iu_j-\partial_ju_i)^2+(\lambda+2\mu)({\rm div}\,u)^2\Big].
+\]
+PSD needed: $\mu=1$, $\lambda=-3/4$ has squared speeds $1,5/4$ (at $\rho=1$) and $\nu=-3/2$. Isotropy needed: the compliance $S_{11}=1$, $S_{22}=5$, $S_{33}=1$, $S_{12}=-2$, with positive shear compliances, is positive with $\nu_{12}=2$. Whether a bound survives without the linear law was not tested.
+
+\heading{F05 / Fluid, sheets, comparison}
+If $W(FM)=W(F)$ for all $\det M=1$, then $W(F)=W((\det F)^{1/d}1)$: the energy depends on volume only and $\mu=0$. A fluid fails NDG in shear. In the plane without mirrors the fluid law of P137 has four coefficients, one a pressure proportional to vorticity; the solid without energy has three. ISO forbids a rotation term in the solid, while the fluid premises ask only for invariance between uniformly moving frames.
+
+A freely jointed chain of $N$ links of length $b$ has $\langle z\rangle=Nb(\coth q-1/q)$, $q=fb/kT$: linear with stiffness $3kT/(Nb^2)$ and no internal energy change.
+
+\textit{Flat sheet} (F\"oppl model, no tension, bending or temperature): strain ${\rm sym}\nabla u+\frac12\nabla w\nabla w^T$, clamped edge, load conjugate to $\delta=\int qw$. The map $(u,w)\to(\delta^2u,\delta w)$ scales the energy by $\delta^4$, so $\mathcal E(\delta)=\delta^4\mathcal E(1)$ and the load is $4\mathcal E(1)\delta^3$, assuming $\mathcal E(1)>0$. Bending gives a linear term for deflections well below the thickness (dimensional estimate). For fluctuating crystalline membranes, simulations report moduli vanishing with size [3] (abstract); this is left unresolved here.
+
+\newpage\banner{ROUTES, CHECKS AND TESTS}
+\titleline{Constraints, failed attempts, open questions}
+\heading{Alternative routes}
+A symmetric stress also follows from balance of angular momentum with no couple stress and no body couple (P137), without an energy. The linear law follows from Proposition 1 or, for finite thermal systems, from the Boltzmann mean. These use different premises and are not independent confirmations of one another.
+
+\heading{Experimental constraint (cited, not fitted)}
+MgO single crystals [4] (page read as a fetch summary): zero-pressure values of polynomial fits to Brillouin data at 300 K, with earlier ultrasonic points included, $C_{11}=297.0\pm0.1$, $C_{12}=95.2\pm0.7$, $C_{44}=155.7\pm0.5$ GPa. CPF, AFF, NTM and SFR together predict $C_{12}=C_{44}$; the difference is $-60.5$ GPa. This excludes the four premises jointly for MgO. The data are at 300 K, where NTM does not hold, and the thermal part was not estimated; the result says little about CPF unless that part is small compared with 60.5 GPa. It does not test ENE. A piezoelectric beam with feedback shows an odd micropolar modulus and does work in cycles [5] (abstract); it is driven from outside.
+
+\heading{Verification}
+Exact symbolic and rational checks: \texttt{python experiments/R256/check.py}. They cover the symmetry counts and the hand-coded countermodels, not the limit proofs. No simulation and no new measurement was made. An internal review by a separate worker rederived the targets and checked the counts independently.
+
+\heading{Corrections and failed attempts}
+The first version omitted the near-reference branch in its short answer; left the first-gradient premise open for claim (b) and for the stress symmetry without defining stress; used a micro-rotation model invariant only under small turns; and treated central forces as one premise. A second round found the first definition of force stress wrong for the gradient models, a false general statement that the thermal linear range closes, and a missing smallness condition on gradients. These were corrected after review. An early attempt to obtain Hooke's law from a stable energy by Taylor expansion fails for a quartic minimum.
+
+\heading{Open questions}
+A premise, weaker than the conclusion, that keeps the derivative nonzero for large systems. Symmetric stress under the wider definition, including boundary tractions. Whether AFF and NTM are needed for the Cauchy relations. Linear response of fluctuating sheets and jammed matter at large size. Stability with odd moduli and bounds under prestress. Next decisive step: a lattice with internal relaxation or a thermal lattice that settles AFF or NTM.
+
+\heading{References}
+\small
+{\sloppy [1] Scheibner et al., arXiv:1902.07760. [2] STO \texttt{27f8d86}. [3] Los, Fasolino, Katsnelson, arXiv:1508.05257. [4] Zha, Mao, Hemley, pmc.ncbi.nlm.nih.gov/articles/PMC17603. [5] Chen et al., arXiv:2009.07329.\par}
+Also used: P136/F02, P137/F02, R256 (case page FR35).
+\finalpage
+\end{document}

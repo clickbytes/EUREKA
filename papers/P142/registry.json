@@ -1,0 +1,59 @@
+{
+  "paper": "P142",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "No force except uniform E and B and internal forces that sum to zero (no lattice, disorder or walls); B nonzero; no steady mean acceleration.",
+    "A02": "Independent fermions of charge q; periodic Hamiltonian with rational flux per cell; filled bands separated by a gap; T=0; static linear response; infinite size.",
+    "A03": "Finite torus; charge conserved and coupled only through p-QA; every charge a multiple of q; unique ground state at every boundary flux; T=0; static linear response.",
+    "A04": "Lowest-level occupation model with repulsion between first and second neighbouring orbitals, couplings independent of the fluxes; not derived from a pair potential.",
+    "A05": "Quantum mechanics with the constant h, imported."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Shift-invariant system",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A05"],
+      "expression": "sigma_xy=rho/B",
+      "domain": "any interaction; Newtonian mixtures with interaction energy bounded below, or any kinetic energy given bounded momentum; time average",
+      "check": "R253"
+    },
+    {
+      "id": "F02",
+      "model": "Filled gapped bands",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "A05"],
+      "expression": "sigma_xy=C q^2/h, C integer",
+      "domain": "torus of momenta; gap between filled and empty states at every k",
+      "check": "R253"
+    },
+    {
+      "id": "F03",
+      "model": "Flux insertion on a torus",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "A05", "F02"],
+      "expression": "average sigma_xy=C q^2/h; C/d for an equal mixture of d separated states",
+      "domain": "average over the two boundary fluxes; single flux value and mobility gap not proved",
+      "check": "R253"
+    },
+    {
+      "id": "F04",
+      "model": "Thin-torus fraction",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F01", "F03"],
+      "expression": "sigma_xy=(1/3) q^2/h",
+      "domain": "filling 1/3, three ground states, gap U2; not a local two-dimensional interaction",
+      "check": "R253"
+    },
+    {
+      "id": "F05",
+      "model": "Corrections and relation",
+      "status": "CONDITIONAL",
+      "parents": ["F02", "F03", "P141/F05"],
+      "expression": "thermal error at most exp(-Delta/kT)/(1-exp(-hbar omega_c/kT)); size error O(exp(-a min(Lx,Ly))); KJ^2 RK=4/h",
+      "domain": "clean Landau levels at fixed chemical potential; filled bands; same e and h in both effects",
+      "check": "R253"
+    }
+  ]
+}

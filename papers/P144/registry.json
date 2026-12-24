@@ -1,0 +1,59 @@
+{
+  "paper": "P144",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Canonical weight e^{-H/kT}.",
+    "A02": "g=min_m(f-hm), f in C^4, unique minimum at t=0, simple zero of the quadratic coefficient, positive quartic term, no linear term along h=0.",
+    "A03": "Homogeneous singular free energy with nonzero amplitudes, homogeneous correlations, fluctuation formula, hyperscaling, thermodynamic stability.",
+    "A04": "Exact map on finitely many couplings, shared smooth hyperbolic fixed point, one relevant thermal and one relevant field direction, transverse controls that respect the symmetry (u_t=c t+O(h^2), u_h=k h(1+O(t,h^2))), no dangerous irrelevant variable, nonzero amplitudes.",
+    "A05": "Stated model Hamiltonians: mean spherical model, Gaussian spin wave, Ising models on diamond hierarchical lattices."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Mean field",
+      "status": "CONDITIONAL",
+      "parents": ["A02"],
+      "expression": "(alpha,beta,gamma,delta)=(0,1/2,1,3)",
+      "domain": "one scalar order parameter, leading powers; the pointwise heat-capacity jump without evenness needs one lower branch",
+      "check": "R255"
+    },
+    {
+      "id": "F02",
+      "model": "Scaling relations",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A03", "P127/F01"],
+      "expression": "alpha+2beta+gamma=2; gamma=beta(delta-1); gamma=nu(2-eta); 2-alpha=D nu; from stability alpha'+2beta+gamma'>=2",
+      "domain": "homogeneity assumed; only 2-alpha=D nu contains D; alpha' is that of the total heat capacity",
+      "check": "R255"
+    },
+    {
+      "id": "F03",
+      "model": "Spherical model and continuously varying exponents",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A01", "A05"],
+      "expression": "2<D<4: gamma=2/(D-2), delta=(D+2)/(D-2), alpha=(D-4)/(D-2), beta=1/2; spin wave eta_p=p^2 kT/(2 pi J)",
+      "domain": "gamma, nu, alpha above Tc; eight-vertex exponents imported, not rederived",
+      "check": "R255"
+    },
+    {
+      "id": "F04",
+      "model": "Fixed points and exact maps",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "A05", "F02", "F03"],
+      "expression": "2-alpha=D/y_t; beta=(D-y_h)/y_t; spherical class, 2<D<4: all exponents equal; decorated diamond: f_X=g_X+N f_D(K_X(T))",
+      "domain": "spherical class needs a nonnegative dispersion, zero only at q=0 and quadratic there; decorated lattices at h=0 only, value of alpha needs a nonzero amplitude; no proof for short-range D=3 magnets or fluids",
+      "check": "R255"
+    },
+    {
+      "id": "F05",
+      "model": "Dependence matrix and helium",
+      "status": "CONDITIONAL",
+      "parents": ["F03", "F04"],
+      "expression": "long range: gamma=sigma/(D-sigma); degenerate q^4 minimum: gamma=4/(D-4); helium alpha=-0.0127(3) against -0.0153(3)",
+      "domain": "spherical model, sigma<D<2 sigma and 4<D<8; disorder heuristic; helium gap open",
+      "check": "R255"
+    }
+  ]
+}

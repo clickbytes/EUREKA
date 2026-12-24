@@ -1,0 +1,67 @@
+{
+  "paper": "P141",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "One complex order parameter Psi on the material.",
+    "A02": "Psi is single-valued and continuous.",
+    "A03": "|Psi|>0 on the loop C.",
+    "A04": "The current density vanishes on C.",
+    "A05": "Where |Psi|>0, at given A the local current law vanishes at one value of grad theta only.",
+    "A06": "No built-in offset: where |Psi|>0, at A=0, grad theta=0 is a zero of the current.",
+    "A07": "Gauge covariance of the current with one constant charge q.",
+    "A08": "Psi is the expectation value of a product of N electron and M conjugate fields, in a symmetry-broken or large-system description.",
+    "A09": "Electron fields anticommute and states commute with fermion parity.",
+    "A10": "Pairing, an input: |N-M|=2.",
+    "A11": "The free energy is a local gauge-invariant functional of the charge-2e field.",
+    "A12": "In each electrode hbar d_t theta + q phi = -mu, mu per condensed object.",
+    "A13": "The junction current is a 2pi-periodic function of the phase step alone, with harmonics that have no common divisor."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Flux steps from a single-valued field",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "A04", "A05", "A06", "A07"],
+      "expression": "Phi=n h/q on C",
+      "domain": "local current law; C nonzero and current free; q not fixed; the need for A01 is unresolved",
+      "check": "R252"
+    },
+    {
+      "id": "F02",
+      "model": "Charge of the condensate and flux period",
+      "status": "CONDITIONAL",
+      "parents": ["A08", "A09", "A10", "A11", "F01", "P130/F01"],
+      "expression": "q=-(N-M)e; q in 2eZ from A08 and A09; |q|=2e from A10; F(Phi+h/2e)=F(Phi) from A11",
+      "domain": "electron charge universal; without A11 a four-site ring has different energies at 0 and h/2e",
+      "check": "R252"
+    },
+    {
+      "id": "F03",
+      "model": "Corrections to the step",
+      "status": "CONDITIONAL",
+      "parents": ["F01"],
+      "expression": "thin wall Phi=(n h/q+beta Phi_ext)/(1+beta); rotation Phi=n h/q-2M Omega.S/q",
+      "domain": "long thin cylinder, beta=2 lambda_L^2/Rd; nonrelativistic rigid rotation; M not fixed",
+      "check": "R252"
+    },
+    {
+      "id": "F04",
+      "model": "Sign-reversing junction ring",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01"],
+      "expression": "theta=beta_L sin theta, theta=2 pi q Phi/h; half quantum as beta_L grows",
+      "domain": "lumped ring with one reversed junction, no applied field",
+      "check": "R252"
+    },
+    {
+      "id": "F05",
+      "model": "Josephson frequency",
+      "status": "CONDITIONAL",
+      "parents": ["A12", "A13", "P112/F05"],
+      "expression": "d gamma/dt=qV/hbar; fundamental frequency f=|qV|/h",
+      "domain": "constant electrochemical voltage; current a function of gamma alone",
+      "check": "R252"
+    }
+  ]
+}

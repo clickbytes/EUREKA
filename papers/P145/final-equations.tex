@@ -1,0 +1,38 @@
+\titleline{What forces Hooke's law?}
+\small
+All results are conditional on the premises named; the ingredients are known physics. $\eps={\rm sym}\nabla u$, $\sigma$ force stress (Pa, tension positive), $\lambda,\mu$ (Pa), $\nu$ Poisson's ratio, $d$ dimension.
+\heading{F01 \quad Linearity (stress a function of strain, stress-free, invertible derivative $C$, states near 0)}
+\[
+ \boxed{e=C^{-1}s+o(|s|)}\qquad\text{no energy used.}
+\]
+\heading{F02 \quad Two constants (linear, first gradient, symmetric stress, isotropic material, 3D)}
+\[
+ \boxed{\sigma=\lambda(\operatorname{tr}\eps)1+2\mu\,\eps}\qquad\text{with or without energy.}
+\]
+\heading{F03 \quad Symmetric force stress (energy, first gradient, no further field, objectivity)}
+\[
+ \boxed{\sigma=FSF^T/\det F=\sigma^T,\qquad P=S_0+(\eps+\omega)S_0+C{:}\eps+o(H).}
+\]
+\heading{F04 \quad Bounds (isotropic, linear, positive energy for all strains, $d\ge2$)}
+\[
+ \boxed{-1<\nu<\frac1{d-1};\qquad\text{real wave speeds only: }\mu>0,\ \lambda+2\mu>0.}
+\]
+\heading{F05 \quad Flat sheet (F\"oppl, no tension, bending or temperature, $\mathcal E(1)>0$)}
+\[
+ \boxed{\text{load}=4\,\mathcal E(1)\,\delta^3.}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & response & what is missing\\ \hline
+two unstretched springs & $F=kx^3/L^2$ (leading) & invertible derivative\\
+same, stretched to $a>L$ & $F=2k(a-L)x/a$ & stress-free reference\\
+same, low $T>0$ & $x\propto F/\sqrt{kT\,k/L^2}$ & (thermal response)\\
+fluid & $\sigma=K(\operatorname{tr}\eps)1$ & shear rigidity\\
+cubic, cube group & 3 constants & isotropy\\
+class $T$, no energy & 4 constants & isotropy, energy\\
+plane, no mirrors, no energy & $\lambda,\mu$, odd $K$ & energy or mirrors\\
+central pair forces, affine, $T=0$, $p=0$ & $\nu=1/4$ (isotropic) & (extra premises)\\
+\end{tabular}
+\end{center}
+Unresolved: affine motion and zero temperature for the Cauchy relations; symmetric stress under a wider definition of stress; finite nonzero constants for large systems.

@@ -1,0 +1,8 @@
+ok F01
+ok F02
+ok F03
+ok F04 lambda 1.6785735 y2 0.747236 y3 0.73814
+ok F05 y3 0.83007 sigmas 6.06
+alpha diamond -0.67653 alpha tuned -3.3531
+PASS R255 review
+PASS R255

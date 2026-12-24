@@ -1348,3 +1348,16 @@ for n in 247 248 249 250 251; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: finish R252–R254, then R255 and R256, then the synthesis R257.
+
+## 2026-12-24 · Session 32 · R252–R256
+
+[Summary](FINDINGS/session-32.md). Plans 9048a3f and e7d0116. Evidence E-207–211, papers P141–P145. Plans R258–R267 are frozen in 723bd36.
+
+Unresolved: what makes electrons condense in pairs (FR33), plateaus through a mobility gap (FR32), rotation and a Fermi gas that is not local (FR34), a proof of shared exponents for real lattice models (FR36), thin sheets at large size (FR35).
+
+~~~sh
+for n in 252 253 254 255 256; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: the second synthesis R257, then R258–R267.

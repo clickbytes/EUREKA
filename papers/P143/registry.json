@@ -1,0 +1,90 @@
+{
+  "paper": "P143",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Particle momentum is a wave operator, p=hbar k, hbar>0.",
+    "A02": "Electron kinetic energy sqrt(p^2c^2+m^2c^4)-mc^2.",
+    "A03": "At most two electrons per phase-space cell.",
+    "A04": "Three flat space dimensions; Newtonian attraction between mass elements.",
+    "A05": "Gravity comes from rest mass only.",
+    "A06": "Electrons stay with nuclei, which give mass mu_e m_u per electron and no pressure; mu_e constant.",
+    "A07": "Zero temperature; no other force, rotation or magnetic field.",
+    "A08": "Local Fermi gas (semiclassical)."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Existence and sharp threshold",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "P130/F02"
+      ],
+      "expression": "energy bounded iff M<=M*; static spherical star has M<M*",
+      "domain": "existence: one-species model, any statistics, without A03 and A08; static: finite radius, bounded density, absolutely continuous pressure",
+      "check": "R254"
+    },
+    {
+      "id": "F02",
+      "model": "Value of the limit",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "P116/F01"
+      ],
+      "expression": "M*=(sqrt(3 pi)/2) omega (hbar c/G)^(3/2)/(mu_e m_u)^2, omega in [2.0182359,2.0182360]",
+      "domain": "supremum of the cold ideal model",
+      "check": "R254"
+    },
+    {
+      "id": "F03",
+      "model": "Removal of premises",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "F02",
+        "P116/F01",
+        "P125/F05"
+      ],
+      "expression": "no limit for p^2/2m or D=2; no ground state for D=4; limit survives without exclusion",
+      "domain": "verdicts hold within the premise set; several only in the energy sense",
+      "check": "R254"
+    },
+    {
+      "id": "F04",
+      "model": "Corrections",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "F02"
+      ],
+      "expression": "GR, Coulomb lattice, capture lower; entropy and frozen field raise; rotation does not lower",
+      "domain": "GR spherical static; magnetic field idealised as isotropic; rotation increase imported",
+      "check": "R254"
+    },
+    {
+      "id": "F05",
+      "model": "Premise matrix and Sirius B",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "F02",
+        "P130/F02",
+        "P133/F01",
+        "P116/F01",
+        "P125/F05"
+      ],
+      "expression": "at 1.018 solar masses: radius 0.0127 (non-relativistic) against 0.0080 (relativistic) solar radii; observed 0.008098",
+      "domain": "ideal cold gas; temperature, Coulomb and envelope omitted; does not measure M*",
+      "check": "R254"
+    }
+  ]
+}

@@ -134,6 +134,16 @@ flowchart LR
 | FR36 critical exponents | [R255](../experiments/R255/PLAN.md) |
 | FR35 Hooke's law | [R256](../experiments/R256/PLAN.md) |
 | second synthesis | [R257](../experiments/R257/PLAN.md) |
+| FR37 Kramers–Kronig relations | [R258](../experiments/R258/PLAN.md) |
+| FR38 Onsager reciprocity | [R259](../experiments/R259/PLAN.md) |
+| FR39 massless modes (Goldstone) | [R260](../experiments/R260/PLAN.md) |
+| FR40 CPT and equal masses | [R261](../experiments/R261/PLAN.md) |
+| FR41 four-fifths law | [R262](../experiments/R262/PLAN.md) |
+| FR42 law of mass action | [R263](../experiments/R263/PLAN.md) |
+| FR43 uncertainty relations | [R264](../experiments/R264/PLAN.md) |
+| FR44 quadrupole formula | [R265](../experiments/R265/PLAN.md) |
+| FR45 Kepler’s laws and closed orbits | [R266](../experiments/R266/PLAN.md) |
+| FR46 superfluid flow and critical speed | [R267](../experiments/R267/PLAN.md) |
 
 The order follows the owner's priorities. Independent cases can run in parallel. Each case has five linked targets, one author, one independent reviewer and a case page that answers five questions.
 

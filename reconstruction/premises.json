@@ -988,6 +988,171 @@
    "text": "The number of lowest-energy states does not depend on the setting",
    "origin": "new",
    "class": "law"
+  },
+  "OPR": {
+   "text": "One complex field describes the material",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SGV": {
+   "text": "That field is single-valued",
+   "origin": "new",
+   "class": "law"
+  },
+  "NZR": {
+   "text": "That field is nowhere zero on the loop",
+   "origin": "new",
+   "class": "domain"
+  },
+  "CFL": {
+   "text": "No current flows on the loop",
+   "origin": "new",
+   "class": "domain"
+  },
+  "ONZ": {
+   "text": "The current vanishes at one phase gradient only",
+   "origin": "new",
+   "class": "law"
+  },
+  "NBO": {
+   "text": "The phase gradient without current is zero when no potential acts",
+   "origin": "new",
+   "class": "law"
+  },
+  "PRS": {
+   "text": "The field describes pairs of electrons",
+   "origin": "new",
+   "class": "domain"
+  },
+  "UGS": {
+   "text": "The lowest-energy state is unique for every flux",
+   "origin": "new",
+   "class": "domain"
+  },
+  "CHS": {
+   "text": "All carriers have charges in steps of q",
+   "origin": "new",
+   "class": "law"
+  },
+  "TZE": {
+   "text": "The temperature is zero",
+   "origin": "new",
+   "class": "domain"
+  },
+  "DCL": {
+   "text": "The driving field is steady and weak",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "FAV": {
+   "text": "The conductance is averaged over the two fluxes",
+   "origin": "new",
+   "class": "definition"
+  },
+  "QKE": {
+   "text": "Confining a particle costs kinetic energy (ħ > 0)",
+   "origin": "imported",
+   "class": "law"
+  },
+  "XCL": {
+   "text": "At most two electrons share a state of motion",
+   "origin": "imported",
+   "class": "law"
+  },
+  "SRM": {
+   "text": "Only rest mass is a source of gravity",
+   "origin": "new",
+   "class": "domain"
+  },
+  "CLD": {
+   "text": "The electrons are at zero temperature",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NMG": {
+   "text": "No frozen magnetic field supports the star",
+   "origin": "new",
+   "class": "domain"
+  },
+  "FXC": {
+   "text": "The number of nucleons per electron is fixed",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NOR": {
+   "text": "The star does not rotate",
+   "origin": "new",
+   "class": "domain"
+  },
+  "LFG": {
+   "text": "The electrons act as a local free gas",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "LFE": {
+   "text": "The free energy has four continuous derivatives in the order parameter",
+   "origin": "imported",
+   "class": "law"
+  },
+  "UMN": {
+   "text": "The free energy has one minimum above the transition",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "TLN": {
+   "text": "The quadratic coefficient passes through zero linearly in temperature",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "QRT": {
+   "text": "The fourth-order coefficient is positive at the transition",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "NLT": {
+   "text": "No linear term appears at zero field",
+   "origin": "new",
+   "class": "domain"
+  },
+  "NMM": {
+   "text": "Stress depends on the present strain and not on the past",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "DFS": {
+   "text": "Stress is differentiable at the reference state",
+   "origin": "new",
+   "class": "law"
+  },
+  "SFR": {
+   "text": "The reference state carries no stress",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "SMG": {
+   "text": "Displacement gradients are small",
+   "origin": "new",
+   "class": "domain"
+  },
+  "FGR": {
+   "text": "Stress depends on first gradients only",
+   "origin": "new",
+   "class": "law"
+  },
+  "NXF": {
+   "text": "The solid has no further field, such as rotating grains",
+   "origin": "new",
+   "class": "domain"
+  },
+  "MIS": {
+   "text": "The material has no preferred direction",
+   "origin": "new",
+   "class": "domain"
+  },
+  "ENE": {
+   "text": "The solid stores elastic energy",
+   "origin": "imported",
+   "class": "law"
   }
  },
  "laws": {
@@ -2434,6 +2599,224 @@
     "GDC": [
      "NEEDED",
      "experiments/R251/F02.md"
+    ]
+   }
+  },
+  "FR33": {
+   "title": "Flux quantum h/2e",
+   "answer": "Flux comes in steps h/q when one single-valued field of charge q describes the ring and carries no current on a loop inside it. The step h/2e needs pairs as a further input.",
+   "status": "reviewed",
+   "page": "reconstruction/FR33.md",
+   "run": "experiments/R252/RUN-001.md",
+   "review": "experiments/R252/review.md",
+   "verdicts": {
+    "OPR": [
+     "UNRESOLVED",
+     "experiments/R252/F02.md"
+    ],
+    "SGV": [
+     "NEEDED",
+     "experiments/R252/F01.md"
+    ],
+    "NZR": [
+     "NEEDED",
+     "experiments/R252/F01.md"
+    ],
+    "CFL": [
+     "NEEDED",
+     "experiments/R252/F01.md"
+    ],
+    "ONZ": [
+     "NEEDED",
+     "experiments/R252/F01.md"
+    ],
+    "NBO": [
+     "NEEDED",
+     "experiments/R252/F01.md"
+    ],
+    "MCP": [
+     "NEEDED",
+     "experiments/R252/F01.md"
+    ],
+    "PRS": [
+     "NEEDED",
+     "experiments/R252/F02.md"
+    ]
+   }
+  },
+  "FR32": {
+   "title": "Quantized Hall conductance (torus, averaged over fluxes)",
+   "answer": "A unique lowest state for every flux, zero temperature and charges in equal steps give a whole number times q²/h. Several lowest states allow fractions. Clean systems give density over field.",
+   "status": "reviewed",
+   "page": "reconstruction/FR32.md",
+   "run": "experiments/R253/RUN-001.md",
+   "review": "experiments/R253/review.md",
+   "verdicts": {
+    "UGS": [
+     "NEEDED",
+     "experiments/R253/F03.md"
+    ],
+    "CHS": [
+     "NEEDED",
+     "experiments/R253/F03.md"
+    ],
+    "TZE": [
+     "NEEDED",
+     "experiments/R253/F03.md"
+    ],
+    "DCL": [
+     "NEEDED",
+     "experiments/R253/F03.md"
+    ],
+    "FAV": [
+     "NEEDED",
+     "experiments/R253/F02.md"
+    ],
+    "MCP": [
+     "UNRESOLVED",
+     "experiments/R253/F03.md"
+    ]
+   }
+  },
+  "FR34": {
+   "title": "Largest mass of a white dwarf (value)",
+   "answer": "Relativistic electrons, exclusion, three dimensions and an inverse-square attraction by rest mass give the limit and its value for cold stars of fixed composition. A largest mass alone does not need exclusion in the one-species model.",
+   "status": "reviewed",
+   "page": "reconstruction/FR34.md",
+   "run": "experiments/R254/RUN-001.md",
+   "review": "experiments/R254/review.md",
+   "verdicts": {
+    "KRE": [
+     "NEEDED",
+     "experiments/R254/F03.md"
+    ],
+    "QKE": [
+     "NEEDED",
+     "experiments/R254/F03.md"
+    ],
+    "XCL": [
+     "NEEDED",
+     "experiments/R254/F03.md"
+    ],
+    "DIM": [
+     "NEEDED",
+     "experiments/R254/F03.md"
+    ],
+    "ATT": [
+     "NEEDED",
+     "experiments/R254/F03.md"
+    ],
+    "NOF": [
+     "NEEDED",
+     "experiments/R254/F03.md"
+    ],
+    "FLX": [
+     "NEEDED",
+     "experiments/R254/F03.md"
+    ],
+    "SRM": [
+     "NEEDED",
+     "experiments/R254/F04.md"
+    ],
+    "CLD": [
+     "NEEDED",
+     "experiments/R254/F04.md"
+    ],
+    "NMG": [
+     "NEEDED",
+     "experiments/R254/F04.md"
+    ],
+    "FXC": [
+     "NEEDED",
+     "experiments/R254/F04.md"
+    ],
+    "NOR": [
+     "UNRESOLVED",
+     "experiments/R254/F04.md"
+    ],
+    "LFG": [
+     "UNRESOLVED",
+     "experiments/R254/F01.md"
+    ]
+   }
+  },
+  "FR36": {
+   "title": "Critical exponents (mean-field route)",
+   "answer": "A smooth free energy with one minimum, a simple zero and a positive fourth-order term gives fixed exponents. Other systems share exponents when they share the leading singular free energy, and no general proof covers real materials.",
+   "status": "reviewed",
+   "page": "reconstruction/FR36.md",
+   "run": "experiments/R255/RUN-001.md",
+   "review": "experiments/R255/review.md",
+   "verdicts": {
+    "LFE": [
+     "NEEDED",
+     "experiments/R255/F01.md"
+    ],
+    "UMN": [
+     "NEEDED",
+     "experiments/R255/F01.md"
+    ],
+    "TLN": [
+     "NEEDED",
+     "experiments/R255/F01.md"
+    ],
+    "QRT": [
+     "NEEDED",
+     "experiments/R255/F01.md"
+    ],
+    "NLT": [
+     "NEEDED",
+     "experiments/R255/F01.md"
+    ],
+    "EVN": [
+     "REDUNDANT",
+     "experiments/R255/F01.md"
+    ]
+   }
+  },
+  "FR35": {
+   "title": "Hooke’s law (strain at a point)",
+   "answer": "A stress that depends smoothly on the present strain near an unloaded state gives the linear law. Two constants need a material without a preferred direction, first gradients and no extra field. A stored energy is not needed there.",
+   "status": "reviewed",
+   "page": "reconstruction/FR35.md",
+   "run": "experiments/R256/RUN-001.md",
+   "review": "experiments/R256/review.md",
+   "verdicts": {
+    "NMM": [
+     "NEEDED",
+     "experiments/R256/F03.md"
+    ],
+    "DFS": [
+     "NEEDED",
+     "experiments/R256/F03.md"
+    ],
+    "ISO": [
+     "NEEDED",
+     "experiments/R256/F03.md"
+    ],
+    "SFR": [
+     "NEEDED",
+     "experiments/R256/F03.md"
+    ],
+    "SMG": [
+     "NEEDED",
+     "experiments/R256/F03.md"
+    ],
+    "FGR": [
+     "NEEDED",
+     "experiments/R256/F03.md"
+    ],
+    "NXF": [
+     "NEEDED",
+     "experiments/R256/F03.md"
+    ],
+    "MIS": [
+     "NEEDED",
+     "experiments/R256/F02.md"
+    ],
+    "ENE": [
+     "REDUNDANT",
+     "experiments/R256/F03.md"
     ]
    }
   }
