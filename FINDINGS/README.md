@@ -6,6 +6,8 @@
 
 [**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
 
+[Session 30 · Heat radiation, Dirac, expansion and horizons](session-30.md) · [P132](../papers/P132/paper.pdf)–[P135](../papers/P135/paper.pdf)
+
 [Session 29 · Forces, Bell bounds, exclusion and heat engines](session-29.md) · [P128](../papers/P128/paper.pdf)–[P131](../papers/P131/paper.pdf)
 
 [Session 28 · Probability, dimensions, one metric, and heat](session-28.md) · [P124](../papers/P124/paper.pdf)–[P127](../papers/P127/paper.pdf)

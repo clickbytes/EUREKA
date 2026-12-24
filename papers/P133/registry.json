@@ -1,0 +1,70 @@
+{
+  "paper": "P133",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Complex-linear equations with finitely many components, finitely many derivatives and constant coefficients.",
+    "A02": "Every plane wave has E^2=c^2(k^2+kappa^2), and for every k there is one with E=+omega.",
+    "A03": "i d_t psi = G psi with every initial value allowed.",
+    "A04": "A constant positive matrix M exists with the integral of psi† M psi conserved for every solution.",
+    "A05": "A representation of SU(2) on the components maps solutions at k to solutions at Rk.",
+    "A06": "Each frequency sign that occurs carries one spin-1/2 doublet at each momentum.",
+    "A07": "A field enters only through i hbar d_t - q phi and p - qA."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "First-order equation and Clifford algebra",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A03", "A04", "P123/F01"],
+      "expression": "i d_t psi=c(-i alpha.grad+beta kappa)psi with anticommuting involutions; least n is 4 for D=3 with mass",
+      "domain": "free, constant coefficients, D=1,2,3; massless least n is 1,2,2",
+      "check": "R244"
+    },
+    {
+      "id": "F02",
+      "model": "At least four components",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "A04", "A05", "F01"],
+      "expression": "n>=4 for D=3, kappa≠0, given no constraint (A03) or rotation covariance (A05)",
+      "domain": "without both, a three-component constrained model exists; the A05 branch allows any order in time",
+      "check": "R244"
+    },
+    {
+      "id": "F03",
+      "model": "Both signs of the frequency",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "A02", "P123/F03"],
+      "expression": "a solution with E=+omega(k) for every k implies one with E=-omega(k)",
+      "domain": "any finite local complex-linear system; kappa≠0, or E=c|k|",
+      "check": "R244"
+    },
+    {
+      "id": "F04",
+      "model": "Magnetic factor with minimal coupling",
+      "status": "CONDITIONAL",
+      "parents": ["A06", "A07", "F01"],
+      "expression": "g=2; a Pauli term gives g=2(1+a)",
+      "domain": "K>0, D=3, tree level, weak slowly varying fields",
+      "check": "R244"
+    },
+    {
+      "id": "D01",
+      "model": "Galilean first-order systems",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A07", "F04", "P123/F02"],
+      "expression": "the sigma.p system gives g=2 and the vector system p_i gives g=0",
+      "domain": "K=0; refutes that relativity is necessary for g=2 and that first order with minimal coupling forces it",
+      "check": "R244"
+    },
+    {
+      "id": "F05",
+      "model": "Premise matrix and measured electron moment",
+      "status": "CONDITIONAL",
+      "parents": ["F02", "F04", "D01"],
+      "expression": "g/2=1.00115965218059(13) measured (cited) differs from the tree value 1",
+      "domain": "quantum corrections are outside the premises; no data fitted",
+      "check": "R244"
+    }
+  ]
+}

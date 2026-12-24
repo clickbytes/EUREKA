@@ -1,0 +1,189 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P134 / REVISION 1}
+\input{../style.tex}
+\providecommand{\dd}{{\rm d}}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{What forces the Friedmann equations?}
+\textit{A conditional separation of symmetry, Newtonian dynamics and field equations}
+
+\heading{Abstract}
+We separate the parts of the expansion law. Isotropy about every observer who moves with the matter gives the flow $\mathbf v=H(t)\mathbf r$ and the Friedmann--Robertson--Walker metric, but no law for the scale factor. Newtonian gravity then gives the pressureless law with a free constant and with no condition at infinity. Relativity and the field equations supply the role of pressure and the reading of that constant as spatial curvature. A pressureless ball joined smoothly to Einstein's vacuum solution, with the Newtonian mass of the ball, also gives the pressureless law. Symmetry and conservation alone allow any $H^2=F(\rho)$. All results are conditional and the ingredients are known physics.
+
+\heading{Question, prior knowledge and scope}
+The law is usually derived from general relativity. Which part follows from symmetry, which from Newtonian dynamics and which from the field equations? Friedmann (1922, 1924) and Lema\^itre (1927) used Einstein's equation; Robertson and Walker fixed the metric; Milne and McCrea (1934) obtained the dust law from Newtonian mechanics; Oppenheimer and Snyder, and Einstein and Straus, joined dust to vacuum. This history is recalled from memory and the originals were not opened. We claim no novelty. The expected outcomes were visible before the run. The search for prior work was short.
+
+\heading{Definitions}
+$t$ is cosmic time, $a(t)$ the dimensionless scale factor, $H=\dot a/a$ [s$^{-1}$]. $\rho$ is energy density divided by $c^2$ [kg/m$^3$], $p$ pressure [Pa], $K$ the spatial curvature [m$^{-2}$], $\kappa$ an integration constant [s$^{-2}$], $G$ the constant of the Newtonian force law, $\Lambda$ [m$^{-2}$]. $D$ is the number of \emph{space} dimensions. Signature $(-,+,+,+)$. A comoving observer moves with the matter.
+
+\heading{Assumptions}
+\textbf{A01} (symmetry): the matter flow is isotropic about every comoving observer, under all of $O(D)$.\\
+\textbf{A02} (Newtonian): absolute time, flat space; $\nabla\cdot\mathbf g=-4\pi G\rho$; every particle accelerates by $\mathbf g$ alone, apart from a uniform frame term, so no pressure or other force acts; mass is conserved.\\
+\textbf{A03} (matter with pressure): $\dot\rho=-3H(\rho+p/c^2)$; the source of $\ddot a$ is $\rho+3p/c^2$ (imported from general relativity); $\Lambda=0$.\\
+\textbf{A04} (field equations): Lovelock's premises, P117: metric only, no fixed background, local, at most second derivatives, identically divergence-free left side, $E=\kappa_{\rm E}T$, $D=3$, a non-zero curvature coefficient.\\
+\textbf{A05} (matching): vacuum exterior; same induced metric and extrinsic curvature on the surface; inside, the metric of F01; the exterior mass parameter of a small ball is $\frac{4\pi}{3}\rho R^3$.
+
+No premise names the Friedmann equations. General relativity is not used in F01 or F02.
+
+\newpage\banner{F01 / SYMMETRY}
+\titleline{What symmetry fixes}
+\heading{Flow}
+Let $\mathbf v(\mathbf x,t)$ be the matter velocity. A01 says $\mathbf v(x_0+R\mathbf r)-\mathbf v(x_0)=R[\mathbf v(x_0+\mathbf r)-\mathbf v(x_0)]$. Take $D\ge2$ and $R$ fixing $\mathbf r$. The only vectors fixed by all such $R$ are multiples of $\mathbf r$, so $\mathbf v(y)-\mathbf v(x)=s_{xy}(y-x)$, and $s_{xy}=s_{yx}$. For three points not on a line, with $u=y-x$ and $w=z-y$, the differences add to zero:
+\[s_{xy}u+s_{yz}w-s_{zx}(u+w)=0\quad\Rightarrow\quad s_{xy}=s_{yz}=s_{zx}.\]
+Chains of triangles join any two pairs. Hence
+\[\boxed{\mathbf v=H(t)\,\mathbf x+\mathbf b(t)}.\]
+No continuity is used. Homogeneity follows. In $D=1$ reflection gives only Jensen's equation and regularity is needed.
+
+If instead isotropy holds about one observer only, homogeneity must be added, and then the same result follows. Homogeneity with continuity alone gives $\mathbf v=A(t)\mathbf x$ with any matrix $A$: a shear $\mathrm{diag}(1,1,-2)\,\mathbf x$ is allowed. Isotropy about one point alone allows $\mathbf v=k|\mathbf x|^2\mathbf x$.
+
+\heading{Metric}
+Assume a $C^3$ Lorentzian metric and a smooth unit matter field $u$, and at every event local isometries that fix the event, preserve the field $u$ and rotate its rest space arbitrarily. Then no spatial vector or traceless symmetric tensor built from $u$ can differ from zero: acceleration, vorticity, shear and the gradient of the expansion vanish. So $u$ is normal to slices of constant $t$, the spatial metric obeys $\partial_th_{ij}=2H(t)h_{ij}$, and $h=a^2\gamma$. The metric $\gamma$ is isotropic at every point, so its curvature is constant (Schur's lemma, imported):
+\[\boxed{\dd s^2=-c^2\dd t^2+a(t)^2\Big[\frac{\dd r^2}{1-Kr^2}+r^2\dd\Omega^2\Big]}.\]
+
+\heading{What is not fixed}
+Every smooth positive $a(t)$ satisfies these premises. So do all values of $K$. The topology is not fixed: $S^3$ and $RP^3$ are both globally isotropic with the same local metric, and a flat torus is isotropic locally.
+
+\newpage\banner{F02 / NEWTONIAN DUST}
+\titleline{The law without a condition at infinity}
+\heading{The problem}
+A field $\mathbf g$ invariant under all translations is constant, so $\nabla\cdot\mathbf g=0\ne-4\pi G\rho$. The sum of pair forces over infinite matter depends on the order of summation: a large ball about $C$ gives $\mathbf g=-\frac{4\pi}{3}G\rho(\mathbf x-C)$ with arbitrary $C$.
+
+\heading{Derivation}
+F01 gives $\mathbf v=H(\mathbf x-\mathbf X)+\dot{\mathbf X}$. The material acceleration is $(\dot H+H^2)(\mathbf x-\mathbf X)+\ddot{\mathbf X}$ and equals $\mathbf g$ up to a uniform term. Its divergence gives
+\[3(\dot H+H^2)=-4\pi G\rho .\]
+The left side depends on $t$ only, so $\rho$ is uniform; this need not be assumed. Mass conservation gives $\rho\propto a^{-3}$. Then $\frac{\dd}{\dd t}\big(\dot a^2-\tfrac{8\pi G}{3}\rho a^2\big)=0$ identically, through turning points:
+\[\boxed{\frac{\ddot a}{a}=-\frac{4\pi G}{3}\rho,\qquad H^2=\frac{8\pi G}{3}\rho-\frac{\kappa}{a^2}} .\]
+Only $\partial_ig_j$ entered. Isotropy of the motion sets its traceless part to zero and Gauss's law fixes its trace. Here $\kappa$ is an energy per unit mass of a comoving particle; space is flat by premise.
+
+\heading{Which premises matter}
+\begin{center}\small
+\begin{tabular}{p{0.24\linewidth}p{0.68\linewidth}}
+dropped & model keeping the others\\ \hline
+isotropy & scale factors $(1,1,b)$, $\rho=\rho_0/b$, $b=1+ht-2\pi G\rho_0t^2$; the volume radius $b^{1/3}$ does not obey the law\\
+Gauss law & $\nabla^2\Phi-\mu^2\Phi=4\pi G\rho$: for uniform $\rho$ the gradient gives $\mu^2(\ddot a/a)=0$, so $a$ is linear in $t$ with $\rho\ne0$\\
+no other force & uniformly charged dust: $4\pi G\rho\to4\pi G\rho-(q/m)^2\rho/\varepsilon_0$\\
+mass conservation & created matter with constant $\rho$: $H^2=-\frac{4\pi G}{3}\rho+C/a^2$ (the acceleration law is unchanged)
+\end{tabular}
+\end{center}
+Zero pressure adds nothing once every particle accelerates by $\mathbf g$ alone. If pressure gradients were allowed it would be needed: a static Plummer sphere, $\rho\propto(r^2+b^2)^{-5/2}$, $p\propto(r^2+b^2)^{-3}$, has Gauss's law, mass conservation and an isotropic (vanishing) flow, with $\ddot a=0$ and $\rho\ne0$.
+
+\heading{Other dimensions}
+$\ddot a/a=-\Omega_{D-1}G_D\rho/D$ is linear in $\rho$ for every $D$. For $D\ne2$, $H^2=\dfrac{2\Omega_{D-1}G_D}{D(D-2)}\rho-\kappa/a^2$; for $D=2$ the first integral contains $\ln a$. For $D\ge3$ this matches Einstein's dust law after a choice of $G_D$. In $D=2$ Einstein gravity gives no dust acceleration, so the two theories disagree there.
+
+\newpage\banner{F03 / PRESSURE AND CONSTANTS}
+\titleline{What pressure, $\Lambda$ and curvature require}
+Under A03,
+\[\boxed{\frac{\ddot a}{a}=-\frac{4\pi G}{3}\Big(\rho+\frac{3p}{c^2}\Big),\qquad H^2=\frac{8\pi G}{3}\rho-\frac{\kappa}{a^2}} .\]
+Put $I=\dot a^2-\frac{8\pi G}{3}\rho a^2-\frac{\Lambda c^2}{3}a^2$. With the energy balance, identically,
+\[\dot I=2\dot a\Big[\ddot a+\frac{4\pi G}{3}(\rho+3p/c^2)a-\frac{\Lambda c^2}{3}a\Big].\]
+So the acceleration law gives the constraint, with one free constant $I=-\kappa$. The constraint gives the acceleration law only where $\dot a\ne0$, and at isolated zeros by continuity. \textbf{Counterexample} to the unrestricted converse: $a=1$, constant $\rho$, $p=0$, $\kappa=8\pi G\rho/3$. A closed dust history may also wait at maximum size and then fall; $a$ is then only $C^1$.
+
+\heading{The pressure source is an input}
+Keep the symmetry and energy balance, and use $\ddot a/a=-4\pi G\rho/3$ for radiation. Then $H^2=\frac{4\pi G}{3}\rho+C/a^2$, which is consistent. Without energy balance, radiation held at constant $\rho$ gives $H^2=-\frac{8\pi G}{3}\rho+C/a^2$. A uniform Newtonian pressure exerts no force and cannot produce the term $3p$. On expanding intervals, ``the active density is $\rho+3p/c^2$'' is equivalent to ``the energy equation has the same form for every equation of state''. The second is a restatement, not a derivation.
+
+\heading{The constant term}
+P117 allows $\Lambda g_{\mu\nu}$, which adds $\Lambda c^2/3$ to $H^2$ and to $\ddot a/a$. In Newtonian form it is a uniform source and breaks the vacuum flux conservation of P116.
+
+\heading{The constant $\kappa$}
+F01 has a geometric $K$, the dynamics a constant $\kappa$. Flat slices with $\kappa\ne0$ satisfy the symmetry, energy balance, source law and $\Lambda=0$. So $\kappa=Kc^2$ is a further statement. Einstein's equations give it, $G^0{}_0=-3(H^2+Kc^2/a^2)/c^2$. They do not give its value, which is initial data. Flat spacetime sliced by Milne observers gives it for empty space: $a=ct/R_0$, $K=-1/R_0^2$. Without field equations or the matching of F04 the general case is unresolved.
+
+With Einstein's equations in $D$ space dimensions and $\kappa_D=8\pi G_D/c^4$,
+\[H^2=\frac{16\pi G_D\rho}{D(D-1)}-\frac{Kc^2}{a^2},\qquad\frac{\ddot a}{a}=-\frac{8\pi G_D}{D(D-1)}\big[(D-2)\rho+Dp/c^2\big].\]
+
+\newpage\banner{F04 / OTHER LAWS}
+\titleline{Symmetry and conservation do not select the law}
+For any differentiable $F>0$ set $H^2=F(\rho)$ with energy balance. On expanding solutions
+\[\boxed{\frac{\ddot a}{a}=F(\rho)-\tfrac32F'(\rho)\,(\rho+p/c^2)},\]
+and nothing is inconsistent. The same law is Friedmann's with an extra conserved component $\rho_x=3F/8\pi G-\rho$. An expansion history alone cannot tell new dynamics from new matter.
+
+\heading{Which premise of A04 each example drops ($c=1$)}
+\textbf{$D=4$, Gauss--Bonnet}: $H^2+2\alpha H^4\propto\rho$.\\
+\textbf{Brans--Dicke} (second field; identity on the scalar equation): one exact flat dust solution is $a\propto t^{2(\omega+1)/(3\omega+4)}$, $\phi\propto t^{2/(3\omega+4)}$, with $H^2\propto\rho^{(3\omega+4)/(3\omega+3)}$.\\
+\textbf{$R+\alpha R^2$} (higher order): $3H^2+18\alpha(6H^2\dot H-\dot H^2+2H\ddot H)=\kappa_{\rm E}\rho$. At $\rho=0$ it can be solved for $\ddot H$ at any $H\ne0$, so $H^2$ is no function of $\rho$.\\
+\textbf{Palatini $R+\alpha R^2$} (field equations imported), dust, $f'=1+2\alpha\kappa_{\rm E}\rho>0$, $\alpha\kappa_{\rm E}\rho<1$:
+\[H^2=\frac{\kappa_{\rm E}\rho\,(2+\alpha\kappa_{\rm E}\rho)(1+2\alpha\kappa_{\rm E}\rho)}{6(1-\alpha\kappa_{\rm E}\rho)^2}.\]
+\heading{Two readings of $E=\kappa_{\rm E}T$}
+The independent connection can be eliminated. The metric then obeys $G[g]=\kappa_{\rm E}\tau[T,g]$, with $\tau$ a nonlinear function of $T$ and its derivatives. For constant $T$,
+\[G=\frac{\kappa_{\rm E}T}{f'}-g\,\frac{\alpha\kappa_{\rm E}^2T^2}{2f'},\qquad f'=1-2\alpha\kappa_{\rm E}T.\]
+(A) If A04 speaks of the equation in $g$, this model keeps the other premises and breaks only $E=\kappa_{\rm E}T$: \textbf{needed}. (B) If A04 speaks of the variables of the theory, the model also drops the metric connection: $E=\kappa_{\rm E}T$ stays \textbf{unresolved}, as in P117. Second order holds for the left side only.
+
+\heading{Named examples, not derived here}
+DGP brane [6], $H^2\mp H/r_c=8\pi G\rho/3$ (drops $D=3$); Cardassian [7], $H^2=A\rho+B\rho^n$; loop bounce [8], $H^2=\frac{8\pi G}{3}\rho(1-\rho/\rho_c)$. Formulas are recalled or imported; only abstracts were opened. Which premise the last two drop depends on a completion and is unresolved.
+
+\heading{Verdicts for linearity}
+\begin{center}\small
+\begin{tabular}{p{0.62\linewidth}l}
+premise & verdict\\ \hline
+$D=3$; metric only; second order; non-zero curvature coefficient & needed\\
+$E=\kappa_{\rm E}T$, reading (A) / reading (B) & needed / unresolved\\
+energy-momentum conservation, given $E=\kappa_{\rm E}T$ and the identity & redundant (P117)\\
+identical divergence identity; locality; no background & unresolved (P117)\\
+torsion-free metric connection; minimal coupling & unresolved (P117)\\
+isotropy (the mean then obeys no law in $\rho$ alone; F05) & needed
+\end{tabular}
+\end{center}
+With $a_{\rm G}=0$, the equation $bg=\kappa_{\rm E}T$ admits only $p=-\rho c^2$ fluids and leaves $H$ free.
+
+\newpage\banner{F04 / MATCHING}
+\titleline{The dust law from a ball joined to vacuum}
+Assume A05 with $c=1$. Outside is Schwarzschild (Birkhoff, imported), $f=1-2GM/R$. The sphere $r=$ const has area radius $R=ar$. Its curvature is $K_{\theta\theta}=R\sqrt{1-Kr^2}$ inside and $R\sqrt{f+\dot R^2}$ outside, and the time component makes the surface a geodesic, $\dot R^2=E^2-f$. Hence $E^2=1-Kr^2$ and
+\[H^2+\frac{K}{a^2}=\frac{2GM(r)}{a^3r^3}.\]
+The left side does not depend on $r$, so $M\propto r^3$, and the small ball fixes the factor:
+\[\boxed{H^2=\frac{8\pi G}{3}\rho-\frac{Kc^2}{a^2}}.\]
+\heading{How independent this is}
+No interior field equation is assumed, and $\kappa=Kc^2$ comes out. One is implied. By the Gauss--Codazzi relations $G_{nn}$ on a surface depends only on its induced metric and extrinsic curvature, so the junction with vacuum forces the interior $G^r{}_r=0$ there. For the metric of F01,
+\[G^r{}_r=-\frac{1}{a^2\dot a}\frac{\dd}{\dd t}\big[a(\dot a^2+K)\big],\]
+whose first integral is the dust law. The argument is not circular, since the constant still needs the mass rule. A surface with pressure cannot join vacuum, so the route gives no radiation law.
+
+\heading{Removal tests}
+\textbf{Vacuum exterior, needed.} A static exterior with $f=1-R^2F(3M/4\pi R^3)$ gives $H^2=F(\rho)-K/a^2$. To keep the Newtonian weak field, $F\to8\pi G\rho/3$ at small $\rho$; a bounce does. It is not a vacuum solution. A quantum-corrected case is studied in [9].\\
+\textbf{Smooth junction, needed.} Keep the vacuum exterior, $K=0$ inside and $M=\frac{4\pi}{3}\rho a^3r^3$. Take $a=t/t_0$ at times with $ar>2GM$ on the surface, and let a surface layer carry the jump in extrinsic curvature. Then $\rho\propto t^{-3}$ while $H^2=t^{-2}$, so $H^2\ne8\pi G\rho/3$. No energy condition is imposed on the layer.\\
+\textbf{Mass rule, needed for the coefficient.} $M=\lambda\frac{4\pi}{3}\rho R^3$ turns $G$ into $\lambda G$.
+
+\newpage\banner{F05 / FRAMES AND AVERAGES}
+\titleline{Growing masses}
+In P118 a static metric with all masses, the Planck mass included, proportional to $a(\eta)$ is the same theory ($c=\hbar=1$). The atomic clock counts $\dd t=a\,\dd\eta$ and $\dd\ln m/\dd t=H$. For $K=0$, $\Lambda=0$ the law is a relation between frame-independent ratios,
+\[\boxed{\Big(\frac Hm\Big)^2=\frac{8\pi}{3}\frac{\rho}{m^4}\Big(\frac{m}{M_{\rm Pl}}\Big)^2},\qquad M_{\rm Pl}^2=1/G .\]
+STO [1] states the unit change (E1), the metric reading of a universal mass variation (E2) and the redshift as a ratio of matter scales (E11). It supplies no premise that selects the law; its L16 assumes Einstein gravity.
+
+\heading{Averaging}
+For two regions with volume fractions $f_i$ and rates $H_i$, define $a_{\cal D}=(V_1+V_2)^{1/3}$. Identically,
+\[\frac{\ddot a_{\cal D}}{a_{\cal D}}=\sum f_i\frac{\ddot a_i}{a_i}+2f_1f_2(H_1-H_2)^2 .\]
+For Newtonian dust this is $-\frac{4\pi G}{3}\rho_{\cal D}+Q/3$, $Q=6f_1f_2(H_1-H_2)^2$, Buchert's form [2,3].
+
+\textbf{Exact witness} ($4\pi G=1$, one instant, $f_i=\frac12$): a flat expanding ball, $H_1=2/3$, $4\pi G\rho_1/3=2/9$, and a closed ball at its turning point, $H_2=0$, $4\pi G\rho_2/3=1/9$. Then
+\[\boxed{\frac{\ddot a_{\cal D}}{a_{\cal D}}=+\frac1{18}},\qquad\sum f_i\frac{\ddot a_i}{a_i}=-\frac16 .\]
+The combined volume scale factor accelerates although both balls decelerate. The volume mean of the local acceleration does not. A homogeneous ball with the same density $\rho_{\cal D}$ (and dust) has $\ddot a/a=-\frac{4\pi G}{3}\rho_{\cal D}=-\frac16$, against $+\frac1{18}$ here. So the mean obeys no law in $\rho_{\cal D}$ alone. The domain is a chosen pair of separate balls; nothing follows about the observed universe. An accelerating average need not be an observed acceleration [4].
+
+\heading{Where the term vanishes}
+For a periodic peculiar velocity $\mathbf u$ over the whole space, $Q$ is the mean of $(\nabla\cdot\mathbf u)^2-\partial_iu_j\partial_ju_i=\nabla\cdot[\mathbf u(\nabla\cdot\mathbf u)-(\mathbf u\cdot\nabla)\mathbf u]$, a total divergence, so $Q=0$. This agrees with [3].
+
+\newpage\banner{EXPERIMENT AND CHECKS}
+\titleline{Light elements test the normalization}
+In the radiation era $H^2=8\pi G\rho/3$ with $\rho$ fixed by temperature and particle content and $G$ measured in the laboratory. Write $S=H_{\rm true}/H_{\rm std}$; at freeze-out $S^2=1+\frac7{43}(N_\nu-3)$. The fit with BBN, helium and deuterium only gives $N_\nu=2.889\pm0.229$ (68\%) [5, Table 2], hence
+\[\boxed{S^2=0.982\pm0.037}.\]
+No fit was done here. This tests the product $G\rho$ at one epoch. It does not determine $F(\rho)$: a law that departs only at higher density passes. A larger $G$ with fewer species gives the same $S$; the count of light neutrinos from the $Z$ [10] restricts only neutrinos that couple to it. The mapping to one constant $S$ is approximate.
+
+No calculation here compares another law of F04 with the abundances. The test separates only laws whose normalization differs by a constant factor at this epoch.
+\heading{What is not shown}
+The law without the pressure source would give $S^2=1/2$ if its free constant $C$ were negligible \emph{and} $\rho a^4$ constant. Neither is automatic. No present measurement fixes $C$ within this argument, and $e^\pm$ annihilation changes $\rho a^4$ inside the window, so $S$ is not one constant. No abundance calculation for that law was made. Its exclusion, and with it a test that pressure gravitates, is unresolved here.
+
+\heading{A test of the symmetry}
+With $D_{\rm M}$ the transverse comoving distance, F01 gives $(HD_{\rm M}'/c)^2=1-KD_{\rm M}^2$. So $K$ from $H(z)$ and $D_{\rm M}(z)$ must be the same at all redshifts for every $F$ [11].
+
+\heading{Verification}
+Exact symbolic checks only: \texttt{python experiments/R245/check.py}. They do not prove Schur's lemma, Birkhoff's theorem, the junction conditions or the Palatini field equations. No new measurement.
+
+\heading{Corrections after internal review}
+An internal review by a separate worker (not peer review) changed several claims. The run record lists each change.
+
+\heading{Comparison and open questions}
+The Newtonian route reaches dust only; pressure and curvature need more. Open: the pressure source and $\kappa=Kc^2$ from something weaker than field equations; the Newtonian derivation in curved space; the premises left unresolved in P117; when an inhomogeneous universe follows its background's law in general relativity; an abundance calculation for the law without pressure source.
+
+\heading{References}
+\footnotesize
+{\sloppy [1] STO \texttt{27f8d86}, E1, E2, E11, L16. [2] Buchert, arXiv:gr-qc/9906015, abstract. [3] Buchert, Ehlers, arXiv:astro-ph/9510056, abstract. [4] Ishibashi, Wald, arXiv:gr-qc/0509108, abstract. [5] Yeh, Shelton, Olive, Fields, arXiv:2207.13133, parts of text and Table 2. [6] Deffayet, arXiv:hep-th/0010186, abstract. [7] Freese, Lewis, arXiv:astro-ph/0201229, abstract. [8] Ashtekar, Pawlowski, Singh, arXiv:gr-qc/0607039, abstract. [9] Lewandowski, Ma, Yang, Zhang, arXiv:2210.02253, abstract. [10] Janot, Jadach, arXiv:1912.02067, abstract. [11] Clarkson, Bassett, Lu, arXiv:0712.3457, abstract; the formula is derived here.\par}
+
+Also used: P116, P117, P118, R245.
+\finalpage
+\end{document}

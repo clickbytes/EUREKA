@@ -1509,6 +1509,68 @@ graph TD
     P131_F03 --> P131_F05
     P119_F03 --> P131_F05
     P127_F02 --> P131_F05
+    P132_A01 --> P132_F01
+    P131_F02 --> P132_F01
+    P132_A02 --> P132_F02
+    P132_A03 --> P132_F02
+    P132_F01 --> P132_F02
+    P131_F02 --> P132_F02
+    P132_A04 --> P132_F03
+    P132_A05 --> P132_F03
+    P112_F04 --> P132_F03
+    P127_F01 --> P132_F03
+    P132_A04 --> P132_F04
+    P132_F03 --> P132_F04
+    P132_A04 --> P132_F05
+    P132_F02 --> P132_F05
+    P133_A01 --> P133_F01
+    P133_A02 --> P133_F01
+    P133_A03 --> P133_F01
+    P133_A04 --> P133_F01
+    P123_F01 --> P133_F01
+    P133_A01 --> P133_F02
+    P133_A02 --> P133_F02
+    P133_A04 --> P133_F02
+    P133_A05 --> P133_F02
+    P133_F01 --> P133_F02
+    P133_A01 --> P133_F03
+    P133_A02 --> P133_F03
+    P123_F03 --> P133_F03
+    P133_A06 --> P133_F04
+    P133_A07 --> P133_F04
+    P133_F01 --> P133_F04
+    P133_A07 --> P133_D01
+    P133_F04 --> P133_D01
+    P123_F02 --> P133_D01
+    P133_F02 --> P133_F05
+    P133_F04 --> P133_F05
+    P133_D01 --> P133_F05
+    P134_A01 --> P134_F01
+    P134_A02 --> P134_F02
+    P134_F01 --> P134_F02
+    P116_F01 --> P134_F02
+    P134_A03 --> P134_F03
+    P134_F01 --> P134_F03
+    P134_A04 --> P134_F04
+    P134_A05 --> P134_F04
+    P134_F01 --> P134_F04
+    P117_F02 --> P134_F04
+    P134_F02 --> P134_F05
+    P118_F01 --> P134_F05
+    P135_A01 --> P135_F01
+    P112_F04 --> P135_F01
+    P135_A02 --> P135_F02
+    P135_A03 --> P135_F02
+    P135_F01 --> P135_F02
+    P135_A02 --> P135_F03
+    P135_F01 --> P135_F03
+    P117_F02 --> P135_F03
+    P135_A04 --> P135_F04
+    P135_F01 --> P135_F04
+    P117_F02 --> P135_F04
+    P135_F02 --> P135_F05
+    P127_F01 --> P135_F05
+    P119_F03 --> P135_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -3287,3 +3349,69 @@ graph TD
 | F03 | Correlated start | CONDITIONAL | β_h Q_h+β_c Q_c=ΔS_S+C_0−C_1+Σ(D_i^0−D_i^1) | any joint start; bath reference states canonical | R242 |
 | F04 | Exits | CONDITIONAL | squeezed hot mode: W≤η_C Q_h+(T_c/T_h)ħω(2n̄+1)sinh²ξ | returning engine, product start; negative β and coupling left on are treated separately | R242 |
 | F05 | Status of the independent start | CONDITIONAL | A04 is needed and has the form of the factorization premise; it does not follow from a cell-uniform start with free cells | relative to the premises of P119 and P127 | R242 |
+
+## [P132](../papers/P132/paper.pdf) · revision 1
+
+- **A01** Large empty cavities whose walls exchange energy at every frequency; fixed linear lossless narrow-band two-ports that join channels; no sole heat transfer from colder to hotter; mean action per mode continuous in T.
+- **A02** A slow change of frequency keeps the action of a mode; second law Σ Q_i/T_i≤0; one filtered port brings all modes of its band to the bath value. For u=ω^D f also: waves with ω=c|k|.
+- **A03** For the total law: u_tot a function of T alone; isotropic radiation with pressure u_tot/D; u_tot finite and differentiable; second law.
+- **A04** Independent linear modes with E=Jω; canonical weight exp(−E/kT); one measure on J for all frequencies.
+- **A05** Quantum premise, not derived: J takes the values nλ, n=0,1,2,..., one λ>0 for all frequencies, each value one state.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Universality | CONDITIONAL | J(channel,ω,T)=J(ω,T), nondecreasing in T; u=g S_{D−1} ω^D J/(2πc)^D | linear two-ports give equal transmission and isotropy; universality across materials needs no linearity; almost every ω | R243 |
+| F02 | Scaling and total energy | CONDITIONAL | J=J(ω/T); u=ω^D f(ω/T); u_tot=σ T^(D+1) | J(ω/T) holds for any dispersion on reachable frequencies; u=ω^D f needs ω=c&#124;k&#124;; the total law needs A03 and not the Wien form | R243 |
+| F03 | Equal steps with canonical weight | CONDITIONAL | J=λ/(exp(λω/kT)−1); D=3: u=λω^3/(π^2 c^3 (exp(λω/kT)−1)) | large cavity, two polarisations at D=3; λ is not fixed; continuous dJ gives kT/ω and an infinite total | R243 |
+| F04 | Fluctuation law | CONDITIONAL | Var J=−dJ/dx, x=ω/kT; Var J=J^2+λJ with J→∞ at x→0 gives J=λ/(exp(λx)−1) | λ>0; equivalent to equal steps with one state each; adds no explanation of the steps | R243 |
+| F05 | State measures with finite energy | CONDITIONAL | ∫_1^∞ x^D J dx finite iff μ({0})>0 and ∫_(0,1] J^(−D) dμ finite; Z=1+24/(x(x+1)(x+2)(x+3)(x+4)) has finite total at D=3, no steps | lowest action 0; D≥1; high-frequency condition; with xJ→1 at x→0 it is also sufficient for a finite total | R243 |
+
+## [P133](../papers/P133/paper.pdf) · revision 1
+
+- **A01** Complex-linear equations with finitely many components, finitely many derivatives and constant coefficients.
+- **A02** Every plane wave has E^2=c^2(k^2+kappa^2), and for every k there is one with E=+omega.
+- **A03** i d_t psi = G psi with every initial value allowed.
+- **A04** A constant positive matrix M exists with the integral of psi† M psi conserved for every solution.
+- **A05** A representation of SU(2) on the components maps solutions at k to solutions at Rk.
+- **A06** Each frequency sign that occurs carries one spin-1/2 doublet at each momentum.
+- **A07** A field enters only through i hbar d_t - q phi and p - qA.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | First-order equation and Clifford algebra | CONDITIONAL | i d_t psi=c(-i alpha.grad+beta kappa)psi with anticommuting involutions; least n is 4 for D=3 with mass | free, constant coefficients, D=1,2,3; massless least n is 1,2,2 | R244 |
+| F02 | At least four components | CONDITIONAL | n>=4 for D=3, kappa≠0, given no constraint (A03) or rotation covariance (A05) | without both, a three-component constrained model exists; the A05 branch allows any order in time | R244 |
+| F03 | Both signs of the frequency | CONDITIONAL | a solution with E=+omega(k) for every k implies one with E=-omega(k) | any finite local complex-linear system; kappa≠0, or E=c&#124;k&#124; | R244 |
+| F04 | Magnetic factor with minimal coupling | CONDITIONAL | g=2; a Pauli term gives g=2(1+a) | K>0, D=3, tree level, weak slowly varying fields | R244 |
+| D01 | Galilean first-order systems | COUNTEREXAMPLE | the sigma.p system gives g=2 and the vector system p_i gives g=0 | K=0; refutes that relativity is necessary for g=2 and that first order with minimal coupling forces it | R244 |
+| F05 | Premise matrix and measured electron moment | CONDITIONAL | g/2=1.00115965218059(13) measured (cited) differs from the tree value 1 | quantum corrections are outside the premises; no data fitted | R244 |
+
+## [P134](../papers/P134/paper.pdf) · revision 1
+
+- **A01** The matter flow is isotropic about every comoving observer (all of O(D)); for the metric, local isometries preserve the matter velocity field.
+- **A02** Absolute time, flat space, local Gauss law, every particle accelerates by g alone up to a uniform frame term, mass conservation.
+- **A03** Energy balance of an expanding volume; active density rho+3p/c^2 imported from general relativity; Lambda=0.
+- **A04** Lovelock premises as in P117, with D=3 space dimensions.
+- **A05** Vacuum exterior, smooth junction, interior metric of F01, exterior mass of a small ball equal to rho times its volume.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Flow and metric from isotropy | CONDITIONAL | v=H(t)x+b(t); FLRW metric with a(t) and K free | D>=2 for the flow; D=3 for the metric; topology not fixed | R245 |
+| F02 | Newtonian dust | CONDITIONAL | a''/a=-4 pi G rho/3; H^2=8 pi G rho/3-kappa/a^2 | D=3; flat space; density uniformity follows; kappa free | R245 |
+| F03 | Pressure and constant term | CONDITIONAL | a''/a=-4 pi G (rho+3p/c^2)/3; H^2=8 pi G rho/3-kappa/a^2 | constraint implies acceleration only where adot!=0; kappa=Kc^2 not implied | R245 |
+| F04 | Other laws and matching to vacuum | CONDITIONAL | H^2=F(rho) consistent with a''/a=F-(3/2)F'(rho+p/c^2); matching gives H^2=8 pi G rho/3-K c^2/a^2 | matching: pressureless matter only; E=kappa T needed only if premises are read on the equation in g | R245 |
+| F05 | Growing masses, averaging and light elements | COUNTEREXAMPLE | a_D''/a_D=sum f_i a_i''/a_i+2 f1 f2 (H1-H2)^2 | two separate dust balls at one instant; BBN reading tests G rho at one epoch and not the pressure source | R245 |
+
+## [P135](../papers/P135/paper.pdf) · revision 1
+
+- **A01** Static metric with a simple zero of f; clock normalized where f→1; a quantum field on the one metric shared by all fields; a stationary thermal state regular on the past and future horizon, assumed to exist.
+- **A02** The metric solves the named gravity theory; E=Mc² with the G of orbits around the hole, equal to the laboratory G; dS=dE/T is the horizon's entropy, counted with that of matter outside.
+- **A03** S=0 without a horizon.
+- **A04** Lorentzian metric with Levi-Civita connection, D≥3; at every point and null direction a shear-free horizon patch with the Unruh temperature, matter heat, entropy ηA with constant η and δQ=TδS without further production; matter stress is conserved.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Temperature of a static horizon | CONDITIONAL | T=ħ c f'(r_h)/(4πk) | static, non-extremal, linear test field; that thermality follows from the other premises is unresolved | R246 |
+| F02 | Entropy from the first law | CONDITIONAL | S=c³A/(4Għ)+S0 in units of k | vacuum Schwarzschild; S0=0 only with A03 | R246 |
+| F03 | Function of the area in other theories | CONDITIONAL | 4D: S=πr²+4πα ln r+const; 5D: S=(A/4G)(1+12α/r²)+S0; 2D: S=X_h/4G+S0 | ħ=c=k=1; static vacuum horizons; 4D case G=1 and r_h²>α>0; masses and reduced 4D equations imported | R246 |
+| F04 | Field equations from local horizons | CONDITIONAL | A04 holds with constant η iff G+Λg=8πG T with G=1/(4ħη) and Λ constant | D≥3, leading order in a small patch; A04's temperature and heat are assumed | R246 |
+| F05 | Horizon as a bath | CONDITIONAL | Ω(M−ε)/Ω(M)=exp(−8πGMε+4πGε²) if Ω=e^S | Ω and equal weight are assumed; which states are counted is unresolved | R246 |
