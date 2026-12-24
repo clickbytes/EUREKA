@@ -53,7 +53,58 @@ pp = sp.Matrix([[h * (X**2 - Y**2), -1, 0, 0], [-1, 0, 0, 0], [0, 0, 1, 0], [0, 
 zero = sp.zeros(4, 4)
 assert ricci(pp, coords) == zero
 assert ricci(pp / u**2, coords) == zero
-# Negative control: a timelike-type factor does not keep it vacuum.
+# Negative control: a factor with spacelike gradient does not keep it vacuum.
 assert ricci(pp / X**2, coords) != zero
+
+# 6. Spreading light (ray model: six light rays, traceless): N = sqrt(I/I_min - 1) is linear in t.
+tau, b, En = sp.symbols("tau b E", positive=True)
+I = 0
+for i in range(3):
+    for s in (1, -1):
+        n_ = sp.Matrix([s if k == i else 0 for k in range(3)])
+        off = sp.Matrix([b if k == (i + 1) % 3 else 0 for k in range(3)])   # offset at t = 0
+        pos = off + n_ * tau
+        I += En / 6 * pos.dot(pos)
+I = sp.expand(I)
+Imin = I.subs(tau, 0)
+assert sp.diff(I, tau, 2) == 2 * En
+assert sp.simplify(sp.sqrt(I / Imin - 1) - tau / b) == 0      # L = b = sqrt(I_min/E)
+assert sp.simplify(Imin / En - b**2) == 0
+
+# 7. Schwarzschild: Riemann components, no annihilated vector, and |C^2|^(1/2) g under Omega(r)^2.
+tt, r, th, ph, M = sp.symbols("t r theta phi M", positive=True)
+xs = [tt, r, th, ph]
+Om = sp.Function("Omega", positive=True)(r)
+def weyl_sq_and_riemann(G):
+    Gi = G.inv()
+    Ch = [[[sp.together(Gi[a, a] * (sp.diff(G[a, b], xs[c]) + sp.diff(G[a, c], xs[b]) - sp.diff(G[b, c], xs[a])) / 2)
+            for c in range(4)] for b in range(4)] for a in range(4)]
+    Rm = {(a, b, c, d): sp.simplify(G[a, a] * (sp.diff(Ch[a][b][d], xs[c]) - sp.diff(Ch[a][b][c], xs[d])
+          + sum(Ch[a][c][e] * Ch[e][b][d] - Ch[a][d][e] * Ch[e][b][c] for e in range(4))))
+          for a in range(4) for b in range(4) for c in range(4) for d in range(4)}
+    Ric = sp.Matrix(4, 4, lambda b, d: sum(Gi[a, a] * Rm[a, b, a, d] for a in range(4)))
+    Rs = sum(Gi[a, a] * Ric[a, a] for a in range(4))
+    def W(a, b, c, d):
+        g_ = G
+        return (Rm[a, b, c, d]
+                - (g_[a, c] * Ric[d, b] - g_[a, d] * Ric[c, b] - g_[b, c] * Ric[d, a] + g_[b, d] * Ric[c, a]) / 2
+                + Rs * (g_[a, c] * g_[d, b] - g_[a, d] * g_[c, b]) / 6)
+    C2 = sum(W(*k)**2 * Gi[k[0], k[0]] * Gi[k[1], k[1]] * Gi[k[2], k[2]] * Gi[k[3], k[3]] for k in Rm)
+    return sp.factor(sp.simplify(C2)), Rm
+f = 1 - 2 * M / r
+gS = sp.diag(-f, 1 / f, r**2, r**2 * sp.sin(th)**2)
+C2, Rm = weyl_sq_and_riemann(gS)
+assert sp.simplify(C2 - 48 * M**2 / r**6) == 0
+for (a, b_, c, d), val in Rm.items():
+    if a != b_ and {a, b_} == {c, d}:
+        assert val != 0
+    else:
+        assert val == 0
+Vv = sp.symbols("v0:4")
+eqs = [sum(Rm[a, b_, c, d] * Vv[d] for d in range(4)) for a in range(4) for b_ in range(4) for c in range(4)]
+assert sp.solve([e for e in eqs if e != 0], Vv, dict=True) == [{x_: 0 for x_ in Vv}]
+C2om, _ = weyl_sq_and_riemann(gS * Om**2)
+assert sp.simplify(C2om * Om**4 - C2) == 0                     # so sqrt(C^2) g is unchanged
+assert sp.simplify(C2om - C2) != 0                             # negative control: C^2 itself is not
 
 print("PASS R327")

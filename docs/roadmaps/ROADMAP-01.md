@@ -1,6 +1,28 @@
 # Roadmap 1 · Order and duration
 
-2026-12-24 · State: running · [All roadmaps](README.md)
+2026-12-24 · State: **finished, stopped at K1** · [All roadmaps](README.md)
+
+## How it ended
+
+Added on 2026-12-24 after the run. The rest of this page is the original plan.
+
+```mermaid
+flowchart LR
+    A["A · words, earlier authors,<br/>failure conditions ✓"]:::done --> B["B · four hard cases ✓"]:::done
+    B --> K1{"K1<br/>strong claim fails"}:::gate
+    K1 --> N["one narrower claim ✓"]:::done
+    N --> T{"retest:<br/>fails as written"}:::gate
+    T --> X["STOP"]:::stop
+    X --> R["Author chooses roadmap 2"]:::author
+    C["C to G<br/>not started"]:::skip
+    classDef done fill:#d5e8d4,stroke:#4d7c4a,color:#111
+    classDef gate fill:#fff,stroke:#333,color:#111
+    classDef stop fill:#bbb,stroke:#555,color:#111
+    classDef author fill:#cfe2ff,stroke:#2f5fa8,color:#111
+    classDef skip fill:#f5f5f5,stroke:#999,color:#777,stroke-dasharray:4 3
+```
+
+If duration means proper time where Newton's constant is constant, empty space around a black hole has durations without matter. The narrower claim compared clocks of matter with clocks of gravity. As frozen, it broke on constant masses with a changing α. One reviewer says it only lacked a premise. [Session 47](../../FINDINGS/session-47.md) has the results, [T01](../STO-T01-DURATION.md) the note to the author of STO.
 
 ## Question
 

@@ -2,7 +2,7 @@
 
 2026-12-24, after [session 46](../FINDINGS/session-46.md). It orders the next work on STO. It replaces no protocol: each box still needs a frozen plan before it runs. The author of STO decides at the blue boxes.
 
-**Current plan:** [Roadmap 1 · Order and duration](roadmaps/ROADMAP-01.md). The work below waits for the author of STO.
+**Plans:** [roadmaps](roadmaps/README.md). Roadmap 1 is finished. The work below waits for the author of STO.
 
 ## Where it stands
 

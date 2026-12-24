@@ -28,7 +28,9 @@ A pass counts after review by a separate worker. The bar measures coverage, not 
 
 [**Fundamental reconstruction**](reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](reconstruction/CANDIDATES.md)
 
-**[Roadmap 1 · Order and duration](docs/roadmaps/ROADMAP-01.md)** · current plan · [All roadmaps](docs/roadmaps/README.md)
+**[Roadmaps](docs/roadmaps/README.md)** · [Roadmap 1 · Order and duration](docs/roadmaps/ROADMAP-01.md), finished · roadmap 2 waits for a choice
+
+[Session 47 · Roadmap 1 ends at its first gate](FINDINGS/session-47.md) · [Note T01 to the author of STO](docs/STO-T01-DURATION.md)
 
 [Session 46 · Three gates for STO](FINDINGS/session-46.md) · [Work graph](docs/WORK-GRAPH.md)
 
