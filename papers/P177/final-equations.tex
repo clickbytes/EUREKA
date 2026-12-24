@@ -1,0 +1,38 @@
+\titleline{Why does scattering straight ahead know the total loss?}
+\small
+All results are conditional on the premises named; the physics is known. $k$ wave number, $f(0)$ forward amplitude (m), $\tot$ removed rate over incident intensity (m$^2$), $c$ speed of light, $d$ dimension.
+\heading{F01 \quad Theorem (SRF, PLW, NIW; total defined as scattered plus inflow; BAL for the uptake)}
+\[
+ \boxed{\tot=\sigma_{\rm sc}+\sigma_{\rm abs}=\frac{4\pi}k\IM f(0).}
+\]
+\heading{F02 \quad Light (same premises, energy flux, beam polarisation $e$)}
+\[
+ \boxed{\tot=\frac{4\pi}k\IM\big[e^*\!\cdot F(0)\big].}
+\]
+\heading{F03 \quad Other dimensions}
+\[
+ \boxed{\tot=-2\Big(\frac{2\pi}k\Big)^{(d-1)/2}\RE\big[e^{i\pi(d-1)/4}f(0)\big].}
+\]
+\heading{F04 \quad Causality (FSA, DEC, LRS, TIM, REA, RAX, GRB; massless waves, finite target, real polarisation)}
+\[
+ \boxed{\RE f_\omega(0)=\RE f_0(0)+\frac{\omega^2}{2\pi^2c}P\!\!\int_0^\infty\frac{\tot(x)}{x^2-\omega^2}dx.}
+\]
+\heading{F05 \quad Thin medium of $N$ small scatterers per volume (dilute; multiple scattering neglected)}
+\[
+ \boxed{n-1=\frac{2\pi N}{k^2}f(0),\qquad2k\,\IM n=N\tot.}
+\]
+\heading{Comparison by model}
+\begin{center}
+\begin{tabular}{lll}
+model & what holds & what is missing\\ \hline
+absorbing target & identity with inflow & norm (not needed)\\
+shell outside the target & identity for the whole & uptake of target alone\\
+two coherent beams & a sum over beam pairs & single beam\\
+converging wave & $\sigma_{\rm sc}=-4\pi\IM f(\pi)/k$ (elastic) & outgoing wave only\\
+Coulomb force & no finite sides & (unresolved)\\
+one dimension & $\tot=-2\RE f$ & three dimensions\\
+charge with radiation reaction & optical theorem & causal relation\\
+$f+a\omega^2$ & same $\tot$ & growth bound (needed in this list)\\
+\end{tabular}
+\end{center}
+$f(0)$ at zero frequency is not supplied. Unresolved: the far form, regularity at real frequencies, a target changing in time, a nonlinear surrounding medium.

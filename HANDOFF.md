@@ -1467,3 +1467,18 @@ for n in 282 283 284 285 286; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: R287, R288, then the fourth synthesis R289.
+
+## 2026-12-24 · Session 41 · R287–R289
+
+[Summary](FINDINGS/session-41.md). Plan 603cc89. Evidence E-242–244, papers P176–P178. The premise list used by R289 is the one of commit a276b31.
+
+For the author to decide (none made): restate FR34 with Einstein gravity; merge CWT into CSB; merge ADC into ADE; file MVL as a definition; restate FR41 with MVL and Newton's law. All five: 127 to 124.
+
+Unresolved: whether the ray premise EIK follows from registered entries (FR63), a model without the outgoing form of the wave (FR64), how many of the 127 can hold together.
+
+~~~sh
+for n in 287 288 289; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: finish R290–R293.

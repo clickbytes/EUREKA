@@ -1,0 +1,58 @@
+{
+  "paper": "P177",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Far from a localized target the wave is one plane beam plus a spherical wave with smooth amplitudes and remainder, and no other wave comes in.",
+    "A02": "For the uptake: outside the target the quadratic flux is conserved, the state steady, without sink or source. For the outgoing rates: the norm of the incoming state is preserved.",
+    "A03": "Nothing arrives before the direct wave forward; the response dies away, is linear, constant in time and real in one linear polarisation; the forward amplitude is regular at real frequencies and grows more slowly than the square of the frequency above the real axis.",
+    "A04": "Linear acoustics in a fluid at rest, or Maxwell fields in vacuum, far from the target."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Optical theorem",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "sigma_sc+sigma_abs=4 pi Im f(0)/k",
+      "domain": "d=3, one frequency; the total is scattered rate plus net inflow; A02 (in F05) turns it into uptake or outgoing rates",
+      "check": "R288"
+    },
+    {
+      "id": "F02",
+      "model": "Sound and light",
+      "status": "CONDITIONAL",
+      "parents": ["A04", "F01"],
+      "expression": "sigma_tot=4 pi Im[e* . F(0)]/k",
+      "domain": "outer medium linear and constant in time; other frequencies count as removed",
+      "check": "R288"
+    },
+    {
+      "id": "F03",
+      "model": "Dimension",
+      "status": "CONDITIONAL",
+      "parents": ["A01", "F01"],
+      "expression": "sigma_tot=-2 (2 pi/k)^((d-1)/2) Re[exp(i pi (d-1)/4) f(0)]",
+      "domain": "stationary phase imported for general d",
+      "check": "R288"
+    },
+    {
+      "id": "F04",
+      "model": "Forward dispersion relation",
+      "status": "CONDITIONAL",
+      "parents": ["A03", "F01", "F02", "P147/F02"],
+      "expression": "Re F(w)=F(0)+w^2/(2 pi^2 c) P int_0^oo sigma(x)/(x^2-w^2) dx",
+      "domain": "massless waves, finite target, real polarisation",
+      "check": "R288"
+    },
+    {
+      "id": "F05",
+      "model": "Thin medium and premise matrix",
+      "status": "CONDITIONAL",
+      "parents": ["A02", "F01", "F04", "P147/F02"],
+      "expression": "n-1=2 pi N f(0)/k^2; 2k Im n=N sigma_tot",
+      "domain": "dilute medium of small scatterers, multiple scattering neglected",
+      "check": "R288"
+    }
+  ]
+}

@@ -2047,6 +2047,53 @@ graph TD
     P151_F01 --> P175_F04
     P175_A05 --> P175_F05
     P141_F01 --> P175_F05
+    P176_A01 --> P176_F01
+    P176_A02 --> P176_F01
+    P176_A01 --> P176_F02
+    P176_A02 --> P176_F02
+    P176_A03 --> P176_F02
+    P176_A04 --> P176_F02
+    P176_F01 --> P176_F02
+    P176_A01 --> P176_F03
+    P176_A05 --> P176_F03
+    P176_F01 --> P176_F03
+    P118_F02 --> P176_F03
+    P176_F01 --> P176_F04
+    P176_F02 --> P176_F04
+    P118_F05 --> P176_F04
+    P134_F02 --> P176_F04
+    P157_F02 --> P176_F04
+    P176_F01 --> P176_F05
+    P176_F02 --> P176_F05
+    P176_A04 --> P176_F05
+    P177_A01 --> P177_F01
+    P177_A04 --> P177_F02
+    P177_F01 --> P177_F02
+    P177_A01 --> P177_F03
+    P177_F01 --> P177_F03
+    P177_A03 --> P177_F04
+    P177_F01 --> P177_F04
+    P177_F02 --> P177_F04
+    P147_F02 --> P177_F04
+    P177_A02 --> P177_F05
+    P177_F01 --> P177_F05
+    P177_F04 --> P177_F05
+    P147_F02 --> P177_F05
+    P178_A01 --> P178_F01
+    P178_A02 --> P178_F01
+    P178_A03 --> P178_F01
+    P161_F01 --> P178_F01
+    P178_A01 --> P178_F02
+    P178_A02 --> P178_F02
+    P178_F01 --> P178_F02
+    P178_A04 --> P178_F03
+    P178_A02 --> P178_F04
+    P178_A03 --> P178_F04
+    P178_F01 --> P178_F04
+    P178_F01 --> P178_F05
+    P178_F03 --> P178_F05
+    P178_F04 --> P178_F05
+    P171_F04 --> P178_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4530,3 +4577,49 @@ graph TD
 | F03 | Relativity | CONDITIONAL | loop integral of H u_mu dx^mu (branch A), or of w u_mu dx^mu with dln w=dp/(eps+p) (branch B), is constant | perfect fluid; H is the enthalpy per particle, w is not | R286 |
 | F04 | Coefficient one | PROVEN | c=1 in du/dt+c(u.grad)u; splits ADV and does not remove it | verdicts on the four-fifths law carry FR41's condition on the force | R286 |
 | F05 | Condensate and experiment | CONDITIONAL | loop integral of (v+qA/m).dx=2 pi n hbar/m | independent of F01; the ring experiment separates friction only qualitatively | R286 |
+
+## [P176](../papers/P176/paper.pdf) · revision 1
+
+- **A01** Light travels along rays that are the curves of one wave phase with a null cone given by a Lorentzian metric h (all colours alike); a frequency is the rate of that phase on a local clock.
+- **A02** At the source and at the observer the cone of h is the cone of the metric g read by local clocks and rulers.
+- **A03** A quantum's energy is one constant times the phase rate; quanta travel on the rays and their number is conserved; on the way no quantum passes from one ray or frequency to another; light spreads in three space dimensions.
+- **A04** Source power toward the observer and source size are known in the source's local units.
+- **A05** A non-dispersive medium, isotropic in its rest frame, with source and observer at rest in it.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Reciprocity | CONDITIONAL | D_o(lambda_s)=-D_s(lambda_o)^T; d_s=(1+z)d_o; with other end cones d_s=(1+z)(c_o/c_s)d_o | geometric optics, any curvature and dimension; central ray a metric geodesic; image by image | R287 |
+| F02 | Brightness | CONDITIONAL | D_L=(1+z)^2 d_o; m screen dimensions: D_L=(1+z)^(1+2/m) d_o | conserved quanta; a conserved energy tensor of the light gives the same without quanta | R287 |
+| F03 | No gravity equation, media and a second metric | CONDITIONAL | d_s=(1+z)(n_s/n_o)d_o; static dispersive medium d_s/d_o=k_s/k_o; no field equation or symmetry used | moving or time-dependent dispersive media and the source power under a coupled scalar unresolved | R287 |
+| F04 | Coherence and price | CONDITIONAL | union of premises 309 at b12abec; two new entries give 311 | bookkeeping; one new entry probably follows from registered entries and is counted out of caution | R287 |
+| F05 | Answer and experiment | CONDITIONAL | theory eta=D_L/((1+z)^2 d_o)=1; quoted fit eta=1+eta0 z with eta0=-0.052+-0.066 | cited value, not fitted here; constant offsets untestable; other analyses disagree | R287 |
+
+## [P177](../papers/P177/paper.pdf) · revision 1
+
+- **A01** Far from a localized target the wave is one plane beam plus a spherical wave with smooth amplitudes and remainder, and no other wave comes in.
+- **A02** For the uptake: outside the target the quadratic flux is conserved, the state steady, without sink or source. For the outgoing rates: the norm of the incoming state is preserved.
+- **A03** Nothing arrives before the direct wave forward; the response dies away, is linear, constant in time and real in one linear polarisation; the forward amplitude is regular at real frequencies and grows more slowly than the square of the frequency above the real axis.
+- **A04** Linear acoustics in a fluid at rest, or Maxwell fields in vacuum, far from the target.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Optical theorem | CONDITIONAL | sigma_sc+sigma_abs=4 pi Im f(0)/k | d=3, one frequency; the total is scattered rate plus net inflow; A02 (in F05) turns it into uptake or outgoing rates | R288 |
+| F02 | Sound and light | CONDITIONAL | sigma_tot=4 pi Im[e* . F(0)]/k | outer medium linear and constant in time; other frequencies count as removed | R288 |
+| F03 | Dimension | CONDITIONAL | sigma_tot=-2 (2 pi/k)^((d-1)/2) Re[exp(i pi (d-1)/4) f(0)] | stationary phase imported for general d | R288 |
+| F04 | Forward dispersion relation | CONDITIONAL | Re F(w)=F(0)+w^2/(2 pi^2 c) P int_0^oo sigma(x)/(x^2-w^2) dx | massless waves, finite target, real polarisation | R288 |
+| F05 | Thin medium and premise matrix | CONDITIONAL | n-1=2 pi N f(0)/k^2; 2k Im n=N sigma_tot | dilute medium of small scatterers, multiple scattering neglected | R288 |
+
+## [P178](../papers/P178/paper.pdf) · revision 1
+
+- **A01** The premise list with the 62 reviewed cases FR01 to FR62 at commit a276b31: entries, classes and verdicts.
+- **A02** An entry is used if some case marks it needed or unresolved; it is derived only if it follows from entries that stay, the derivation covers each case using it and no loop arises, derivations made inside cases included; joining sentences removes nothing.
+- **A03** The classes of the list and the chosen readings; experiments and ratings in the ranking are judgement and memory.
+- **A04** Sentences in one fixed language with its models.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Count | CONDITIONAL | 327 used entries become 289; 127 laws and symmetries = 103+27-3; readings give 86 to 154 | the 62 cases as worded; not a number of laws of nature; independence and common models not redone | R289 |
+| F02 | Exchanges | CONDITIONAL | of 13 cases that aimed at an entry, two lower the list today: FR58 by 2 and FR62 by 1 | entries read by hand from the case pages; clauses counted where a page or run names them | R289 |
+| F03 | Logic of minimal lists | PROVEN | R with N consistent gives Q iff N implies (R implies Q); all-needed lists have no shorter sublist; their union can | one fixed language; the application to the cases is conditional | R289 |
+| F04 | Choices | CONDITIONAL | five choices together give 124 laws and symmetries and 284 entries | none made; each gives up a claim, changes a class or a wording | R289 |
+| F05 | Smallest number | UNRESOLVED | the smallest number of independent laws is not determined by these counts | ranking of candidates by judgement | R289 |

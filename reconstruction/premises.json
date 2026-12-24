@@ -1723,6 +1723,51 @@
    "text": "The motion is smooth and the loop stays a closed smooth loop",
    "origin": "new",
    "class": "domain"
+  },
+  "EIK": {
+   "text": "Light rays are the curves of one wave phase that obeys the cone equation of a metric, the same for all colours",
+   "origin": "imported",
+   "class": "law"
+  },
+  "FRE": {
+   "text": "On the way no light quantum passes from one ray or frequency to another; the common change of frequency along a wave does not count",
+   "origin": "imported",
+   "class": "domain"
+  },
+  "PLW": {
+   "text": "The beam is one wide plane wave, or a mix of such waves with unrelated phases",
+   "origin": "new",
+   "class": "domain"
+  },
+  "SRF": {
+   "text": "Far from the target the wave is the unchanged beam plus a spherical wave with a smooth amplitude, falling as one over the distance, with smaller terms that fall faster, also in their slopes",
+   "origin": "new",
+   "class": "domain"
+  },
+  "BAL": {
+   "text": "Outside the target the flux of the beam’s wave is conserved: the state is steady and there is no sink or source there",
+   "origin": "new",
+   "class": "law"
+  },
+  "FSA": {
+   "text": "In the forward direction nothing arrives before the direct wave",
+   "origin": "new",
+   "class": "law"
+  },
+  "REA": {
+   "text": "A real input gives a real response; for light the beam and the read-out share one linear polarisation",
+   "origin": "new",
+   "class": "domain"
+  },
+  "GRB": {
+   "text": "The forward amplitude grows more slowly than the square of the frequency, also at large complex frequencies above the real axis",
+   "origin": "new",
+   "class": "domain"
+  },
+  "RAX": {
+   "text": "At real frequencies the forward amplitude is continuous and smooth, with a finite value, slope and curvature at zero",
+   "origin": "new",
+   "class": "domain"
   }
  },
  "laws": {
@@ -4687,6 +4732,110 @@
     "DIM": [
      "REDUNDANT",
      "experiments/R286/F01.md"
+    ]
+   }
+  },
+  "FR63": {
+   "title": "Two distances of a far source",
+   "answer": "If light rays follow one phase that obeys the cone equation of one metric, and clocks and rulers at both ends use the same cone, then the distance from the size at the source is (1+z) times the distance from the size at the observer. The equation of gravity and the symmetries of space are not used. The brightness law with (1+z) squared also needs quanta that are conserved and stay on their ray, with energy proportional to frequency and three dimensions of space.",
+   "status": "reviewed",
+   "page": "reconstruction/FR63.md",
+   "run": "experiments/R287/RUN-001.md",
+   "review": "experiments/R287/review.md",
+   "verdicts": {
+    "EIK": [
+     "NEEDED",
+     "experiments/R287/F01.md"
+    ],
+    "LGT": [
+     "NEEDED",
+     "experiments/R287/F01.md"
+    ],
+    "EGN": [
+     "NEEDED",
+     "experiments/R287/F02.md"
+    ],
+    "PHN": [
+     "NEEDED",
+     "experiments/R287/F02.md"
+    ],
+    "DIM": [
+     "NEEDED",
+     "experiments/R287/F02.md"
+    ],
+    "FRE": [
+     "NEEDED",
+     "experiments/R287/F02.md"
+    ],
+    "RAY": [
+     "UNRESOLVED",
+     "experiments/R287/F01.md"
+    ],
+    "PHA": [
+     "UNRESOLVED",
+     "experiments/R287/F01.md"
+    ]
+   }
+  },
+  "FR64": {
+   "title": "Scattering straight ahead",
+   "answer": "What an obstacle removes from a wide plane beam in total is fixed by the wave it sends straight ahead. This needs no quantum theory, no linear target and no symmetry of the target. A link between that forward wave and the total at all frequencies needs more: no effect before the direct wave, and a response that is linear, real, dies away and does not grow too fast with frequency.",
+   "status": "reviewed",
+   "page": "reconstruction/FR64.md",
+   "run": "experiments/R288/RUN-001.md",
+   "review": "experiments/R288/review.md",
+   "verdicts": {
+    "PLW": [
+     "NEEDED",
+     "experiments/R288/F03.md"
+    ],
+    "NIW": [
+     "NEEDED",
+     "experiments/R288/F03.md"
+    ],
+    "SRF": [
+     "UNRESOLVED",
+     "experiments/R288/F03.md"
+    ],
+    "BAL": [
+     "NEEDED",
+     "experiments/R288/F03.md"
+    ],
+    "DIM": [
+     "NEEDED",
+     "experiments/R288/F03.md"
+    ],
+    "LIN": [
+     "REDUNDANT",
+     "experiments/R288/F01.md"
+    ],
+    "FSA": [
+     "NEEDED",
+     "experiments/R288/F04.md"
+    ],
+    "DEC": [
+     "NEEDED",
+     "experiments/R288/F04.md"
+    ],
+    "LRS": [
+     "NEEDED",
+     "experiments/R288/F04.md"
+    ],
+    "REA": [
+     "NEEDED",
+     "experiments/R288/F04.md"
+    ],
+    "GRB": [
+     "NEEDED",
+     "experiments/R288/F04.md"
+    ],
+    "RAX": [
+     "UNRESOLVED",
+     "experiments/R288/F04.md"
+    ],
+    "TIM": [
+     "UNRESOLVED",
+     "experiments/R288/F04.md"
     ]
    }
   }
