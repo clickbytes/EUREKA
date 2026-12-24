@@ -1,0 +1,21 @@
+{
+ "commit": "a276b31",
+ "premises": {
+  "SCL": "The theory of light contains no fixed scale",
+  "ALP": "Dimensionless couplings do not vary",
+  "REG": "Quantum cut-off scales follow the same factor as the masses",
+  "PSN": "States have positive norm",
+  "BND": "The energy is bounded below",
+  "BOO": "Boosts with one constant K in all directions",
+  "GAU": "Gauge symmetry of light"
+ },
+ "scl_users": {
+  "FR06": "NEEDED",
+  "FR24": "NEEDED",
+  "FR20": "NEEDED"
+ },
+ "fr10": {
+  "ALP": "NEEDED",
+  "REG": "NEEDED"
+ }
+}

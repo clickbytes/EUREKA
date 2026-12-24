@@ -1499,3 +1499,16 @@ for n in 290 291 292 293; do .venv/bin/python experiments/R$n/check.py; done
 ~~~
 
 Next action: decide the five choices, or freeze a protocol for "why closed systems become thermal" (level 3).
+
+## 2026-12-24 · Session 43 · R294, R295
+
+[Summary](FINDINGS/session-43.md). Plan 97fb252. Evidence E-249, E-250, papers P183, P184.
+
+Unresolved: the near zone in the force on a body in slow light (order argument only, FR69); the direction of the change for charged carriers (imported, FR70); domain statements for FR06, FR20 and FR24.
+
+~~~sh
+for n in 294 295; do .venv/bin/python experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Next action: the author decides the five choices in SYNTHESIS-4; then freeze a protocol for "why closed systems become thermal" (level 3) with a full session of its own.

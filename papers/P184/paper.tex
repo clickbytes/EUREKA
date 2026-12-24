@@ -1,0 +1,180 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P184 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array}
+\newcommand{\aeff}{\alpha_{\rm eff}}
+\begin{document}
+\banner{WORKING PAPER / 24 DEC 2026}
+\titleline{Why does the strength of a force change with the scale?}
+\textit{Flow between scales and the sign of screening: a conditional reconstruction}
+
+\heading{Abstract}
+We ask which premises force the strength of a force to depend on momentum, and which fix the direction. Consistency between scales gives a flow equation but allows a zero rate. A logarithm follows from a rate that starts with the square of the strength with a nonzero coefficient. For one neutral carrier and point-like test charges, relativity, a positive spectral form without subtraction and no other force give growth of the effective charge with momentum, strict if light creates massive states, without computing a loop. For charged carriers the sign is imported. All results are conditional. The ingredients are known physics, and no novelty is claimed.
+
+\heading{Question and scope}
+Screening and the running coupling came from loop calculations and the renormalization group; the fall of the strong coupling was computed in 1973. This is recalled from memory; no historical source was opened. The change of strength with energy is not used as an input. We use units $\hbar=c=1$ and Euclidean momentum transfer $Q^2>0$. STO was not searched in this run and no STO premise is used.
+
+\heading{Premises}
+\textbf{SCD} (definition) a strength is defined at every scale; for two test charges, $\aeff=Q^2V(Q)$ up to a constant. \textbf{ONG} the strength at one scale fixes it at all others. \textbf{NOM} no other dimensional constant matters in the window studied. \textbf{DRS} differentiable dependence. \textbf{WCS} the rate is $bg^2+O(g^3)$, $b\ne0$. \textbf{PSN} positive norm. \textbf{BND} energy bounded below. \textbf{BOO} boosts with one constant, for theory and vacuum. \textbf{FIN} a finite invariant speed. \textbf{PNT} point-like test charges. \textbf{NOF} nothing but the light field and its response acts between the test charges. \textbf{GAU} gauge symmetry of light, with its conserved current. \textbf{NEU} neutral carrier. \textbf{FAL} no subtraction and no added polynomial in the spectral form. \textbf{VPL} the field creates massive states. \textbf{QM}, \textbf{HOM}: quantum theory, homogeneity.
+
+A premise is called needed when a model breaks it, keeps every other premise listed for that result, and breaks the result. It is called redundant only with a proof. Otherwise it is unresolved.
+
+NOM is not the registered premise SCL, ``the theory of light contains no fixed scale''. SCL concerns light alone at all scales. NOM concerns everything coupled, inside a window, and allows a scale hidden in the value of the strength.
+
+\newpage\banner{F01 / FLOW}
+\titleline{What consistency between scales gives}
+Put $s=\ln(\mu/\mu_0)$ and let $g$ be dimensionless. By ONG and NOM there is one map $\Phi_t$ with $g(s+t)=\Phi_t(g(s))$ and $\Phi_0(g)=g$.
+
+\textbf{Proposition 1.} $\Phi_{s+t}=\Phi_t\circ\Phi_s$, and with DRS
+\[
+ \boxed{\frac{dg}{d\ln\mu}=\beta(g),\qquad\beta(g)=\partial_t\Phi_t(g)\big|_{t=0}.}
+\]
+\textit{Proof.} Reach $g(s+t)$ from $s=0$ in one step, $\Phi_{s+t}(g_0)$, and in two, $\Phi_t(\Phi_s(g_0))$; every value in the domain may serve as $g_0$. Differentiate in $t$ at zero. $\square$
+
+Composition is therefore not a further premise. Together ONG and NOM say that the flow is autonomous. The choice $\beta=0$ satisfies ONG, NOM and DRS, so no change is forced.
+
+\heading{The logarithm}
+With WCS, $d(1/g)/ds=-b-cg+\dots$, hence
+\[
+ \frac1{g(s)}=\frac1{g_0}-bs+\frac cb\ln(1-bg_0s)+\dots,
+\]
+and at lowest order $g=g_0/(1-bg_0s)$ for $bg_0s<1$. The sign of $b$ is free. A change at a given strength needs $\beta(g)\ne0$ there. WCS gives this for small $g\ne0$ only: $\beta=g^2(1-g)$ has $b=1$ and is constant at $g=1$.
+
+\heading{Countermodels}
+\textit{ONG.} Two strengths with $dg/ds=h$, $dh/ds=-g$: $g(0)$ does not fix $g(s)$.\\
+\textit{NOM.} $1/g=1/g_0-\frac b2\ln\frac{\mu^2+m^2}{\mu_0^2+m^2}$. The number at one scale still fixes all others, but not through the ratio of scales, and there is no pure logarithm.\\
+\textit{DRS.} $g=h^{-1}(h(g_0)+s)$ with $h=-1/g$ for $g\le1$ and $h=1-2/g$ for $g\ge1$. It composes. Below 1 the rate is $g^2$, so WCS holds; above it is $g^2/2$; at $g=1$ there is no rate.\\
+\textit{WCS.} $\beta=ag$ gives a power; $\beta=0$ gives no change; $\beta=cg^3$ makes $1/g^2$ linear in $\ln\mu$.
+
+SCD is a definition. Without it the other premises have no content, and no claim that it is needed is made.
+
+\newpage\banner{F02 / DIRECTION}
+\titleline{Screening from a positive weight}
+PNT, NOF, BOO with FIN, and the conserved current of GAU give $V=e_t^2D(Q^2)$, with $D$ the transverse propagator, so $\aeff\propto F=Q^2D$. With QM, HOM and an invariant vacuum, NEU, PSN, BND and FAL, the standard spectral theorem of K\"all\'en and Lehmann (source not opened) gives
+\[
+ D=\frac{c_0}{Q^2}+\int_{0^+}^\infty\frac{\rho(s)\,ds}{Q^2+s},\quad c_0\ge0,\ \rho\ge0,\ \int\frac{\rho\,ds}{1+s}<\infty .
+\]
+The finiteness is part of FAL; positivity alone does not give it.
+
+\textbf{Proposition 2.}
+\[
+ \boxed{\frac{dF}{dQ^2}=\int_{0^+}^\infty\frac{s\,\rho(s)}{(Q^2+s)^2}\,ds\ge0,}
+\]
+strictly under VPL. \textit{Proof.} $F=c_0+\int\rho\,Q^2/(Q^2+s)\,ds$; differentiate under the integral. $\square$
+
+The effective charge grows with momentum: screening. Since $s/(Q^2+s)\le1$,
+\[
+ 0\le\frac{dF}{d\ln Q^2}\le F-c_0 .
+\]
+So a model with this representation at all $Q^2$ has finite $F$ at every finite $Q^2$, with no Landau pole. This says nothing on whether quantum electrodynamics exists to all scales, which is not established.
+
+If $\rho\to a/s$ far above threshold then $dF/d\ln Q^2\to a$, a logarithm; for one Dirac charge $a=\alpha/3\pi$ (standard result, source not opened).
+
+\heading{Charged carriers}
+The gluon field strength is not gauge invariant, and in a covariant gauge the metric is indefinite, so $\rho\ge0$ is not available. The sign is imported [1]:
+\[
+ \mu^2\frac{d\alpha_s}{d\mu^2}=-\frac{\beta_0}{4\pi}\alpha_s^2,\qquad\beta_0=11-\tfrac23n_f .
+\]
+At weak coupling and leading order the strength falls for $n_f\le16$ quark kinds lighter than $\mu$.
+
+\newpage\banner{F02 / COUNTERMODELS}
+\titleline{How the strength can fall}
+\begin{center}
+\begin{tabular}{llp{4.1cm}}\toprule
+dropped & $Q^2V$ & model\\ \midrule
+PSN & $1+\frac14\frac{Q^2}{Q^2+m^2}-\frac12\frac{Q^2}{Q^2+M^2}$ & Gaussian theory with a ghost, $M\ge m$; falls at large $Q$\\
+BOO, FIN & $1-\frac{cQ^2}{Q^2+M^2}$ & polarizable medium, $0<c<1$\\
+NOF & $1+\frac{aQ^2}{Q^2+m^2}-\frac{cQ^2}{Q^2+M^2}$ & second, scalar exchange, $cM^2>am^2$, $c<1$\\
+PNT & $f^2\,Q^2D$ & finite-size charges, $f=M^2/(Q^2+M^2)$; falls at large $Q$\\
+FAL & $1+\frac{aQ^2}{Q^2+m^2}-\kappa Q^2$ & contact term, $\kappa>a/m^2$\\
+VPL & $1$ & free light: no strict growth\\ \bottomrule
+\end{tabular}
+\end{center}
+\textit{The medium.} A longitudinal polarization $P$ coupled to the Coulomb field, with energy $\frac12|D_L-P|^2+|P|^2/2\chi$ plus a positive kinetic term and
+\[
+ \chi=\frac{ck^2}{(1-c)k^2+M^2}\ge0,
+\]
+gives $V=1/(k^2(1+\chi))$. Norm and energy are positive and no second force acts. The medium has a rest frame, so it drops both BOO and FIN. The pair is needed; neither alone has a verdict.
+
+\textit{Finite size.} With $V=e_t^2f^2D$ the theory and $D$ are unchanged, yet $Q^2V$ falls. So $V=e_t^2D$ needs PNT.
+
+\textit{The second exchange} is relativistic with positive norm and energy. It shows that growth is a statement about the light field, not about every force between two bodies.
+
+\textit{The contact term} does not change the force at separated points. Growth is a momentum-space statement and needs FAL.
+
+\heading{What is unresolved}
+\textbf{BND.} A positive weight at $s=-M^2$ gives $Q^2D$ that falls for $Q^2>M^2$, but with a tachyon and a pole. It is not shown to keep a stable invariant vacuum or a Euclidean theory.\\
+\textbf{NEU.} The falling strong coupling is a weak-coupling computation. For gluons the propagator is gauge dependent and the other premises are not checked against it.\\
+\textbf{BOO alone, FIN alone, GAU, QM, HOM.} No model was built that drops only one of them.
+
+\newpage\banner{F03 AND F04 / NO CHANGE AND COHERENCE}
+\titleline{Constant strength, and what the ledger says}
+\heading{F03 \quad Models without change}
+\begin{center}
+\begin{tabular}{ll}\toprule
+model & excluded by\\ \midrule
+free Maxwell field & VPL\\
+zero rate everywhere (N=4 Yang--Mills, imported) & WCS\\
+theory at a zero $g_*$ of $\beta$ & $\beta(g)\ne0$ at the actual $g$\\
+strength defined only at zero momentum & SCD (definition)\\ \bottomrule
+\end{tabular}
+\end{center}
+For a neutral carrier, Proposition 2 forbids a constant $\aeff$ once VPL holds. A value fixed in the low-momentum limit is compatible with a varying $\aeff(Q^2)$.
+
+\heading{F04 \quad Light without a scale}
+Read SCL as a statement about the measured strength: no constant with a dimension enters $\aeff(Q^2)$. A dimensionless function of one dimensional variable and no constant is constant. Hence
+\[
+ \boxed{\text{SCL (so read)}\wedge\text{premises of Proposition 2 with VPL}\Rightarrow\text{contradiction}.}
+\]
+No earlier case is contradicted: the cases on Maxwell's theory, gauge interactions and heat radiation use SCL without charged quantum matter. A domain statement is missing: classical or free light. Below the lightest charged mass $m$ scale freedom is approximate, with a correction of order $(\alpha/15\pi)Q^2/m^2$ (standard, not opened).
+
+\heading{Constants}
+The constant is the strength at a stated scale, or for the strong force a scale $\Lambda$. An earlier premise that dimensionless couplings do not vary must mean no variation from place or time at fixed $\mu/m$; a cut-off that follows the masses keeps this. Monotonic growth with $Q$ orders descriptions by scale, not states by time.
+
+\heading{Price}
+Keys added: SCD, ONG, DRS, FAL, VPL (new), NOM, WCS, NEU (imported). Reused: PNT, PSN, BOO, FIN, NOF, BND, GAU, QM, HOM. Nothing is removed from the ledger.
+
+\newpage\banner{F05 / ANSWER AND TEST}
+\titleline{Premise matrix and experiments}
+\begin{center}
+\begin{tabular}{lll}\toprule
+result & premise & verdict\\ \midrule
+flow & composition, given ONG and NOM & redundant\\
+flow & ONG, NOM, DRS & each needed\\
+logarithm & WCS & needed\\
+direction & PNT, PSN, NOF, FAL & each needed\\
+direction & BOO with FIN, as a pair & needed\\
+strict growth & VPL & needed\\
+direction & BOO, FIN alone; BND, NEU, GAU, QM, HOM & unresolved\\
+all & SCD & definition\\ \bottomrule
+\end{tabular}
+\end{center}
+\heading{Electric force}
+OPAL [2] measured small-angle scattering at spacelike momenta. With $\alpha(q^2)=\alpha/(1-\Delta\alpha(q^2))$, $q^2=-Q^2$,
+\[
+ \boxed{\Delta\alpha(-6.07\,{\rm GeV}^2)-\Delta\alpha(-1.81\,{\rm GeV}^2)=(440\pm58\pm43\pm30)\times10^{-5},}
+\]
+errors statistical, systematic and theoretical; $78\times10^{-5}$ in quadrature. The abstract reports that a constant coupling is excluded by more than $5\sigma$. L3 [3] gives $\alpha^{-1}(-2.1)-\alpha^{-1}(-6.25)=0.78\pm0.26$ (${\rm GeV}^2$).
+
+\heading{Strong force}
+$\alpha_s(m_\tau^2)=0.328\pm0.013$ from $\tau$ decays [4] and $\alpha_s(m_Z)=0.1203\pm0.0028$ from $Z$ decays [5]. The strength falls. Both are extracted from rates with perturbative theory of the strong force.
+
+These results separate change from no change and growth from fall. They do not test PSN, relativity, PNT or NOF one by one. The values were read from abstracts through a summarizing fetch, not from the articles. No fit was made here.
+
+\newpage\banner{ROUTES, CHECKS AND REFERENCES}
+\titleline{Failed attempts and open questions}
+\heading{Verification}
+Exact symbolic and rational checks: \texttt{python experiments/R295/check.py}. They cover the flow identities, the countermodels as hand-coded formulas and the arithmetic. They do not prove the spectral theorem or the existence of the models. No simulation and no new measurement was made. A separate worker derived the targets from the plan and reviewed the notes.
+
+\heading{Corrections and failed attempts}
+The first version read the hint as ``composition forces a logarithm''; $\beta=0$ composes. Its non-differentiable model also broke WCS. Its non-relativistic model was in fact a boost-invariant second exchange and did not break BOO; that exchange now serves as the countermodel for NOF, a premise the first list lacked. It counted a definition and two imported or unchecked models as showing need. It split $b\ne0$ from the rate premise and said that it forced a change. A first statement said that $b\ne0$ excludes every fixed point. A second round found that point-like test charges were missing and that the medium model tests BOO and FIN only as a pair. All were corrected.
+
+\heading{Open questions}
+The sign for charged carriers from positivity alone. Why one strength suffices. Whether boosts and a finite speed are each needed, and whether a lowest energy, neutrality, gauge symmetry, quantum theory and homogeneity are needed. Several coupled strengths, and gravity. Next step: a gauge-invariant definition for non-abelian carriers in which positivity can be tested.
+
+\heading{References}
+\small
+{\sloppy [1] Gross and Wilczek; Politzer, 1973 (standard result, source not opened). [2] OPAL, arXiv:hep-ex/0505072. [3] L3, arXiv:hep-ex/0002035. [4] Pich and Rodr\'iguez-S\'anchez, arXiv:1605.06830. [5] d'Enterria and Jacobsen, arXiv:2005.04545.\par}
+Run R295, case FR70.
+\finalpage
+\end{document}

@@ -1,0 +1,57 @@
+{
+  "paper": "P183",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Vector light obeying Maxwell's equations; energy and momentum conserved; light carries the momentum of Maxwell's theory; the whole body has momentum M v; no other force; nothing enters or leaves; bounded electric and magnetic inner answer; no other incoming wave.",
+    "A02": "Relativity, conserved current, quantum theory, analytic amplitude apart from a separated one-particle pole, parity and time reversal, lowest order in the coupling.",
+    "A03": "Gauge-invariant local effective couplings to the field strength added to a charged field or body."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Zero-frequency limit",
+      "status": "CONDITIONAL",
+      "parents": ["A01"],
+      "expression": "f(0)=-q^2/(4 pi eps0 M c^2) eps'*.eps",
+      "domain": "body at rest, weak wave, wavelength much larger than the body; near-zone step by order argument",
+      "check": "R294"
+    },
+    {
+      "id": "F02",
+      "model": "Linear term",
+      "status": "CONDITIONAL",
+      "parents": ["A02"],
+      "expression": "f=-(alpha/m) eps'*.eps - i alpha kappa^2 omega/(2 m^2) sigma.(eps'* x eps)+O(omega^2)",
+      "domain": "hbar=c=1; spin 1/2, forward, tree level; general dependence imported",
+      "check": "R294"
+    },
+    {
+      "id": "F03",
+      "model": "Field-strength couplings",
+      "status": "COUNTEREXAMPLE",
+      "parents": ["A03", "F01", "F02"],
+      "expression": "V(omega,theta)=omega^2 V(1,theta): the two limits do not imply minimal coupling",
+      "domain": "spin-0 F^2 and (u F)^2 terms; Pauli term keeps the zeroth order only",
+      "check": "R294"
+    },
+    {
+      "id": "F04",
+      "model": "Coherence and price",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F02", "F03"],
+      "expression": "no ledger premise removed; MCP stays in FR22, FR32, FR33, FR50, FR60",
+      "domain": "ledger at commit a276b31",
+      "check": "R294"
+    },
+    {
+      "id": "F05",
+      "model": "Proton Compton scattering",
+      "status": "CONDITIONAL",
+      "parents": ["F01", "F03"],
+      "expression": "sigma_p=sigma_T (m_e/m_p)^2 = 1.97e-35 m^2 (computed)",
+      "domain": "composite body; the experiment decides no verdict row",
+      "check": "R294"
+    }
+  ]
+}
