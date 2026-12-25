@@ -26,6 +26,7 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | 20 | How does matter change the quadratic field, and what does STO fix about the common scale? | [R463](../../experiments/R463/PLAN.md) to [R467](../../experiments/R467/PLAN.md) | finished: the answer turns on one number STO leaves open |
 | 21 | Does free fall toward the Sun bound N4, and what does annihilation do to the quadratic field? | [R468](../../experiments/R468/PLAN.md) to [R472](../../experiments/R472/PLAN.md) | finished: the linear scenario is excluded by about 10⁵; the quadratic one loses some agreement at nucleosynthesis |
 | 22 | Can STO's own text rescue the linear scenario, and what can be cited? | [R473](../../experiments/R473/PLAN.md) to [R477](../../experiments/R477/PLAN.md) | finished: no rescue; one published bound found; notes prepared for the owner |
+| 23 | Do the last two unreviewed notes hold? | [R478](../../experiments/R478/PLAN.md), [R479](../../experiments/R479/PLAN.md) | finished: one holds; one claim withdrawn |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 

@@ -12,3 +12,7 @@
 | Rescue from STO's own text | residual doubt: environment-dependent mass | none works; screening not decidable because STO states none | — | finding not narrowed |
 
 **Caveats kept.** R473 and R474 are single workers, not reviewed. The translation of the ephemeris fit to our quantity is ours; its authors state no such limit. The factor √2 between the two field normalisations was checked by R474 against the original definitions and R468 used it consistently.
+
+## Correction (coordinator, 2026-12-25)
+
+**Withdrawn (2026-12-25, after [R479](../R479/review.md)):** the statement that the published planetary-ephemeris fit excludes N4's coupling by 11 to 13 is wrong. The paper's intervals are marginals of a three-parameter fit and cannot be converted into a limit for the two-parameter case: the planetary signal depends on products of the couplings and vanishes when the Sun's total coupling is zero. A test point with the coupling 0.02 gives essentially no ephemeris signal. No printed combined limit for this case was found. The row "Published…" of the table above is withdrawn; the other rows stand ([R478](../R478/review.md) reproduced the fit).

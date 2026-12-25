@@ -456,8 +456,10 @@ The following statements are narrower than their evidence entries. These specifi
 | E-425 | CONDITIONAL | [R470](../experiments/R470/review.md) · [plan](../experiments/R470/PLAN.md) · [check](../experiments/R470/check.py) | It is itself the review of [R468](../experiments/R468/NOTES.md) |
 | E-426 | CONDITIONAL | [R471](../experiments/R471/review.md) · [plan](../experiments/R471/PLAN.md) · [check](../experiments/R471/check.py) | It is itself the review of [R469](../experiments/R469/NOTES.md) |
 | E-427 | CONDITIONAL | [R472](../experiments/R472/NOTES.md) · [plan](../experiments/R472/PLAN.md) · [check](../experiments/R472/check.py) | None; a summary |
-| E-428 | NEEDS_REVIEW | [R473](../experiments/R473/NOTES.md) · [plan](../experiments/R473/PLAN.md) · [check](../experiments/R473/check.py) | Coordinator's cross-reading only ([R476](../experiments/R476/NOTES.md)) |
-| E-429 | NEEDS_REVIEW | [R474](../experiments/R474/NOTES.md) · [plan](../experiments/R474/PLAN.md) · [check](../experiments/R474/check.py) | Coordinator's cross-reading only ([R476](../experiments/R476/NOTES.md)); sources read in part |
+| E-428 | CONDITIONAL | [R473](../experiments/R473/NOTES.md) · [plan](../experiments/R473/PLAN.md) · [check](../experiments/R473/check.py) | [Independent review](../experiments/R478/review.md) with its own fit; one row downgraded |
+| E-429 | REFUTED | [R474](../experiments/R474/NOTES.md) · [plan](../experiments/R474/PLAN.md) · [check](../experiments/R474/check.py) | Central claim refuted by [R479](../experiments/R479/review.md); see E-434. The source reading itself holds |
 | E-430 | CONDITIONAL | [R475](../experiments/R475/NOTES.md) · [plan](../experiments/R475/PLAN.md) | None; built from reviewed notes |
 | E-431 | CONDITIONAL | [R476](../experiments/R476/NOTES.md) · [plan](../experiments/R476/PLAN.md) · [check](../experiments/R476/check.py) | None; not independent |
 | E-432 | CONDITIONAL | [R477](../experiments/R477/NOTES.md) · [plan](../experiments/R477/PLAN.md) | None; a status note |
+| E-433 | CONDITIONAL | [R478](../experiments/R478/review.md) · [plan](../experiments/R478/PLAN.md) · [check](../experiments/R478/check.py) | It is itself the review of [R473](../experiments/R473/NOTES.md) |
+| E-434 | CONDITIONAL | [R479](../experiments/R479/review.md) · [plan](../experiments/R479/PLAN.md) · [check](../experiments/R479/check.py) | It is itself the review of [R474](../experiments/R474/NOTES.md); corrects E-429 |

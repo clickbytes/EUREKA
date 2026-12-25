@@ -286,6 +286,14 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 
 **Chosen:** argue the other side for STO's linear scenario; look for a published bound; prepare text.
 **Why:** the finding of session 65 is the strongest statement of the day about STO. It deserved a defence and a citation before it reached the owner.
-**Outcome:** [Session 66](../../FINDINGS/session-66.md). No rescue; a weaker bound is in print.
+**Outcome:** [Session 66](../../FINDINGS/session-66.md). No rescue. ("A weaker bound is in print" was wrong and is withdrawn: [session 67](../../FINDINGS/session-67.md).)
 **Lesson:** give the strongest claim of a day a defence counsel as well as a prosecutor.
 **Next:** the owner's answers. Then a review of R473 and R474, and a separate STO proposal from R475 if the owner agrees.
+
+## 23 · 2026-12-25 · Review before the owner reads
+
+**Chosen:** review R473 and R474 the same day.
+**Why:** the owner's summary already quoted both.
+**Outcome:** [Session 67](../../FINDINGS/session-67.md). One claim ("a published fit excludes N4 by 11 to 13") was wrong and is withdrawn.
+**Lesson:** never put an unreviewed translation of someone else's result into a summary. It stood in the owner's summary for half an hour.
+**Next:** the owner's answers.
