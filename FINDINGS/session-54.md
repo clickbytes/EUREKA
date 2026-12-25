@@ -14,6 +14,12 @@ Some points on the decision list waited for the author of STO because we had not
 | Can two or more postulates together fix a number? | No joint equation or inequality was found, in one way of writing the postulates and under listed premises. | argument under stated premises, not a theorem about STO | E-306 · [R351](../experiments/R351/NOTES.md) |
 | Which measurement could test the mass model first? | Not thorium alone. Its sensitivity is not known well enough, not even its sign. Two optical clocks give the simplest test: if alpha is fixed, their ratio must not drift. This was already measured with two transitions of one ytterbium ion, and no drift was seen. | reading of published work and a derivation | E-307 · [R352](../experiments/R352/NOTES.md) |
 
+## Added the same day · Roadmap 10
+
+Does the global closure need a real end of time? **Yes, in the uniform models we checked.** With closed space and a size that never reaches zero, a history without a beginning or without an end has infinite 4-volume, and the global rule is then not defined. The one exception found is time closed into a circle, where everything repeats exactly. That a finite history is needed was already said by Kaloper and Padilla. This run adds explicit premises, some counterexamples and the case of a circle. E-308 · [R353](../experiments/R353/NOTES.md)
+
+For the author: "core" commits STO to a beginning and an end of the universe. "Addition" does not, but then STO does not predict the energy of empty space.
+
 ## What it means for STO
 
 - **One new error (A26).** STO says that a thorium clock is about ten thousand times more sensitive than an atomic clock. It quoted its source correctly, but an input of that source has been revised since. The size and sign are not established.
@@ -35,7 +41,7 @@ Some points on the decision list waited for the author of STO because we had not
 Reviews were done by separate workers inside this project, not by peers. The last corrections in R349, R350, R351 and R352 were not read again by a second worker. The bounce of STO has no covariant action here. The search for thorium papers was short.
 
 ~~~sh
-for n in 349 350 351 352; do .venv/bin/python -B experiments/R$n/check.py; done
+for n in 349 350 351 352 353; do .venv/bin/python -B experiments/R$n/check.py; done
 .venv/bin/python tools/check.py --analytical --pins
 ~~~
 

@@ -700,3 +700,7 @@ If you refuse: STO keeps a waiting time and a limit that rest on an outdated num
 ### Order of the patches
 
 `common.patch`, then `global.patch` or `local.patch`, then [c5.patch](../R350/c5.patch), [choices.patch](../R350/choices.patch) and [a26.patch](../R352/a26.patch) (after `global.patch`: [a26-global.patch](../R352/a26-global.patch); after `common.patch` alone: [a26-common.patch](../R352/a26-common.patch)). None of them is applied to STO.
+
+### The price of "global" (decision on the closure)
+
+The global form needs a history of finite 4-volume. In the simple uniform models we checked this means a beginning and an end. A bounce that replaces every end makes the history repeat, and the rule is then not defined. The one exception found is time closed into a circle. Kaloper and Padilla already required a finite history. The local form does not need this, but it has a free constant and so does not predict Lambda. Evidence: E-308, [R353](../R353/NOTES.md).

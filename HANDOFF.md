@@ -1683,3 +1683,5 @@ Unresolved: a covariant action for the bounce, a finite history with a bounce, t
 Warning: never extract the full STO tree. A worker did so again and filled /tmp.
 
 Next action: the author of STO answers [the list](experiments/R347/LIST-PL.md).
+
+**Added:** R353 (roadmap 10), E-308, plan 242b473. The global closure needs a history with a beginning and an end in the uniform models checked. Unresolved: a closed-space bounce equation from a source, inhomogeneous histories.

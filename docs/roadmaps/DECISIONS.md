@@ -147,3 +147,8 @@ The owner asked for one more hour of work while the decisions wait.
 **Recommended: the first.** The second is the best next calculation if the author wants work to go on meanwhile.
 
 **Started the same day:** a smaller version of the second option, [R353](../../experiments/R353/PLAN.md). Before building a finite history with a bounce, ask whether one can exist. The answer bears on decision 3 of the list.
+
+**Outcome of 10:** yes, with one exception. In the uniform models checked, the global closure needs a beginning and an end, unless time is a circle. Most of this was already said by the authors of the source theory. The price of "core" is now stated in the [list](../../experiments/R347/LIST-PL.md). [Session 54](../../FINDINGS/session-54.md)
+**Lesson:** name the exact paper. We credited the oscillating example to the wrong one, and both reviewers caught it.
+
+**Next:** the author's answers. More work here would no longer make decision 3 easier.
