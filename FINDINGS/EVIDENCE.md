@@ -379,3 +379,13 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-308 · [R353](../experiments/R353/RUN-001.md), plan 242b473. In closed uniform models with a scale factor bounded below, a history without a beginning or without an end has infinite 4-volume, so the global closure is not defined there. Time closed into a circle is an exception. The need for a finite history is known (Kaloper and Padilla 2014). [Notes](../experiments/R353/NOTES.md) · [Review](../experiments/R353/review.md).
 
 - E-309 · [R354 fixed momentum and recoil](../experiments/R354/RUN-001.md) · conditional endpoint balance only. Temperature and constitutive response remain open.
+- E-310 · [R355](../experiments/R355/NOTES.md), plan f7a3c3e. A homogeneous simultaneous census gives ΓR = ⟨1/g⟩₀. Detector crossings change the mean. [Replay](../experiments/ET/RUN-001.md).
+- E-311 · [R356](../experiments/R356/NOTES.md), plan f7a3c3e. A cold beam and an isotropic shell can share a clock mean and lab energy. [Replay](../experiments/ET/RUN-001.md).
+- E-312 · [R357](../experiments/R357/NOTES.md), plan f7a3c3e. Two isotropic populations share energy, trace and pressure but differ above 3mc². [Replay](../experiments/ET/RUN-001.md).
+- E-313 · [R358](../experiments/R358/NOTES.md), plan f7a3c3e. Number flow removes the boost ambiguity. Temperature inversion assumes a Jüttner state. [Replay](../experiments/ET/RUN-001.md).
+- E-314 · [R359](../experiments/R359/NOTES.md), plan f7a3c3e. Integrated support stresses restore the box momentum. Support energy is still required. [Replay](../experiments/ET/RUN-001.md).
+- E-315 · [R360](../experiments/R360/NOTES.md), plan f7a3c3e. Matched endpoints give equal total transfers. Entropy production and arrival times can depend on the protocol. [Replay](../experiments/ET/RUN-001.md).
+- E-316 · [R361](../experiments/R361/NOTES.md), plan f7a3c3e. An entire scalar clock law can miss a bit of pair information. [Replay](../experiments/ET/RUN-001.md).
+- E-317 · [R362](../experiments/R362/NOTES.md), plan f7a3c3e. Opposite Planck colors fix the proper temperature under isotropy. Radiation trace alone fails. [Replay](../experiments/ET/RUN-001.md).
+- E-318 · [R363](../experiments/R363/NOTES.md), plan f7a3c3e. An observer boost preserves spherical trapping. Heating needs geometry and matter evolution. [Replay](../experiments/ET/RUN-001.md).
+- E-319 · [R364](../experiments/R364/NOTES.md), plan f7a3c3e. The audited STO premises specify no additional thermal clock shift. Equal lab weights bias the test. [Replay](../experiments/ET/RUN-001.md).

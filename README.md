@@ -1,5 +1,7 @@
 # EUREKA
 
+[Extreme relativistic thermodynamics · E-309–319](experiments/ET/README.md) · [Research report](experiments/ET/report.pdf)
+
 ## Progress
 
 <!-- translation:start -->

@@ -1,5 +1,7 @@
 # Research findings
 
+[Extreme relativistic thermodynamics · E-309–319](../experiments/ET/README.md) · [Research report](../experiments/ET/report.pdf)
+
 [Download v0.6.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.6.0) · [STO findings report](sto-v0.6.0/findings.pdf) · [Release guide](sto-v0.6.0/README.md)
 
 [Findings review index](REVIEW.md)
