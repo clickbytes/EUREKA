@@ -96,3 +96,5 @@ Prośby nr 125 i 126 **scalone**. Liczba c **zostaje otwarta**, wpisane do STO. 
 |---|---|---|
 | Nowe obliczenie deuteru | Przy jego środkowych wartościach zmiana o 1 % **nie pasuje** (przy ustalonej gęstości materii). Zależy od ekstrapolacji. | Wpis do STO: **Twoje „tak” lub „nie”.** |
 | Praca z 2024 o reakcji odwrotnej | Jej wykresy odtwarzają się tylko przy niezmienionej reakcji odwrotnej. Wniosek z wykresów, kodu autorów nie widzieliśmy. | Czy napisać do autorów: **Twoja decyzja**; nic nie wysłano. |
+
+Wpis o nowym obliczeniu czeka jako [prośba nr 127](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/127) (niescalona).
