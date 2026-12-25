@@ -7,7 +7,7 @@ E-375 · Conditional · [plan](PLAN.md) · [checks](check.py) · [journal](../OR
 Read at STO commit 27f8d868ed16cc121bd908dd641cb5859611d6a4, without executing upstream code.
 
 - The [postulate table](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#the-postulates) describes O2 as duration accumulated through scale breaking and gives a point-matter scope for the theorem. O6 addresses differential observability within its two-origin model. O1 distinguishes causal structure and matter scale. The present trial imports a conformal class and a particular field equation. O3 and O4 involve mass generation and running absent from this classical model. O5 requires a history and gravitational premises that the fixed patch lacks.
-- [P1–P3](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/proofs/duration.py) use point stress with a metric-independent mass parameter. P3 sends m to zero at fixed energy, so the trajectory approaches a null ray. The source also marks bound-clock and quantum questions as open.
+- [P1–P3](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/proofs/duration.py) use point stress with a metric-independent mass parameter. P3 sends m to zero at fixed energy, so the trajectory approaches a null ray. That proof file alone leaves bound clocks open. The [wider source](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#what-is-proved-in-this-repository) covers stationary isolated systems (E6), nonrelativistic hydrogen energy eigenstates (E6b) and a Dirac–Coulomb example (E6d). E6c flags a periodic medium with nonvanishing integrated pressure. General quantum states remain outside this audit.
 - [Correspondence](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/correspondence.md) extends the discussion to conformal matter. [The sector table](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/physical-sector-separation.md) specifies how Maxwell radiation responds to a conformal factor. A restriction to Maxwell radiation is narrower than a statement about every trace-free interacting theory. No replacement definition is attributed to the author.
 
 ## F02 · Constant mass
@@ -25,6 +25,8 @@ Consider the **additional** unrestricted implication that vanishing total Hilber
 Use the smooth timelike aligned branch in [R416](../R416/NOTES.md). Its internal equation, clock contribution to the field equation and trajectory are all satisfied. Write M=f+E for the constant effective dimensionless line weight. At fixed trajectory, δ ds/ds=u_a u_b δg^ab/2 while δH/H=−n_a n_b δg^ab/2. With the line variation −Mδ(H ds) the induced stress is proportional to u⊗u−n⊗n and has zero trace, even away from alignment. For smooth density the coefficient in physical units is ℏc ρ M H. For u=n the entire line stress vanishes. The field stress ℏc C H⁴(4n⊗n+g) is traceless and has positive energy for C,H>0 in the aligned frame. See [R417](../R417/NOTES.md) for a separate variation.
 
 At φ=At, ρ=A³, C=f=ω=B=1, Q=cos(At), H=A, the total trace vanishes throughout the patch. During Δφ=4π the oscillator makes two positive-direction turns of (Q,−Q′). A second solution Q=0 has the same total stress there, no phase-plane orbit, and a different conserved scalar current. Hence total stress alone cannot decide which internal motion occurred. This comparison does not fix that current or compare identical initial states. No energy is extracted from a vacuum and no null limit has been taken.
+
+The homogeneous torus has nondecaying pressure and does not obey the isolated-body surface condition of E6. The [independent review](review.md) strengthens the control using equal-density labels at f=ω=1. Amplitudes (√2,0) and (1,1) give the same summed internal energy and the same total shift current. Only the latter makes the second oscillator turn. A tagged readout is essential. The two initial states differ. At fixed shift charge changing total internal energy generally requires adjusting A, as R417 shows.
 
 ## F04 · What can be compared?
 
@@ -44,3 +46,6 @@ A timelike gradient supplies a state scale even though the full action has Weyl 
 The decision that remains is scientific. Does the intended domain exclude this interaction, define duration by the trace, or include operational cycle counts? Each choice changes the statement one would test. None is added as an earlier STO postulate.
 
 **Obstruction.** With g(u,u)=g(n,n)=−1, H>0 and u=n, the trial permits T=0, Δθ=ω∫H ds>0 and the same Δθ under arbitrary positive Weyl changes. An implication from trace to all physical clock readings requires a justified restriction on matter or on the meaning of a reading.
+
+
+03:09 UTC review amendment. Narrowed the open bound-clock remark after comparing the source table to duration.py. Added the fixed-total-current control and the isolation exception.
