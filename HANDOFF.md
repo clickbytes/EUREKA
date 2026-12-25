@@ -1668,3 +1668,18 @@ Unresolved: the light-quark part of the alpha shift; tuning in the gluon case.
 Next action: the author of STO answers [the list](experiments/R347/LIST.md).
 
 **Added later the same day.** A short Polish version of the list, [LIST-PL.md](experiments/R347/LIST-PL.md), was checked by one worker against the full list and by one worker as a lay reader. The corrected text was not read again.
+
+## 2026-12-25 · Session 54 · R349 to R352, roadmap 9 finished
+
+[Summary](FINDINGS/session-54.md). Evidence E-304 to E-307. Plans: 93432cd. LIST.md and LIST-PL.md updated. Patches are not applied to STO.
+
+~~~sh
+for n in 347 349 350 351 352; do .venv/bin/python -B experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: a covariant action for the bounce, a finite history with a bounce, the sign of the thorium sensitivity, which N4 reading was meant. The last corrections were not read again.
+
+Warning: never extract the full STO tree. A worker did so again and filled /tmp.
+
+Next action: the author of STO answers [the list](experiments/R347/LIST-PL.md).

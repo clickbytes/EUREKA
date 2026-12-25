@@ -1,0 +1,81 @@
+diff --git a/docs/bridges.md b/docs/bridges.md
+index 0fcaa3e..57fc722 100644
+--- a/docs/bridges.md
++++ b/docs/bridges.md
+@@ -35,3 +35,3 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](../proofs/core_numbers.py). Gr
+ - **N3 (computed).** Between the Earth's surface and infinity v/Λ differs by less than 1.7 × 10⁻²¹; in the Sun's field at 1 au by less than 2.4 × 10⁻²⁰.
+-- **N4 (computed, conditional).** If ln(v/Λ) moved by 0.02 since recombination (the size C-0011 of mass-confusion quotes) while the field moved by Δφ = 1 (reduced Planck units), the universal coupling must satisfy |d_g*| < 1.2 × 10⁻¹⁰: d_g must cancel −0.093 (d_h − d_g) to 7 × 10⁻⁸. For Δφ = 0.1, to 7 × 10⁻¹⁰.
++- **N4 (computed, conditional).** If ln(v/Λ) moved by 0.02 since recombination (the size C-0011 of mass-confusion quotes) while the field moved by Δφ = 1 (reduced Planck units), the universal coupling must satisfy |d_g*| < 8.7 × 10⁻¹¹: d_g must cancel −0.093 (d_h − d_g) to 3.3 × 10⁻⁸. For Δφ = 0.1, to 3.3 × 10⁻¹⁰. (Damour and Donoghue's dimensionless field is the canonical field divided by √2 reduced Planck masses; their couplings here are d_q = √2 Δ/Δφ.)
+ - **N5 (computed).** One table of what each kind of measurement allows for ln(v/Λ), using d ln(m_e/m_p) = 0.952 d ln(v/Λ) (the proton's quark-mass fraction 0.048, DD eq. 64; this counts only the u and d quarks, and with the strange quark, FLAG 2024 fractions 0.093 to 0.109, the factor is about 0.91 to 0.89 and the bounds from clocks and quasars weaken by 5 to 7 %, not included below):
+@@ -46,3 +46,3 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](../proofs/core_numbers.py). Gr
+ 
+-**What bridge 2 decides.** The free-fall bound is five to six orders stronger than the clocks on the same coupling, as DD foresaw for α. A shift of v/Λ of a few percent at recombination is not excluded by the CMB with BAO at 2σ, but it must fall by a factor of more than 3,000 by z ≈ 4 (quasars), and the field that carries it must have a universal coupling tuned to zero to about one part in 10⁷ or better (N4). The core of the theory (O6) is thus bounded: **any non-universal breaking of scale today is below 2.5 × 10⁻¹² per unit potential; a cosmological one needs a switch-off and a tuning, both stated as numbers.** Novelty: *known* mechanism (DD; Uzan); the table and the tuning number for the recombination electron are this repository's arithmetic, not searched for as prior art.
++**What bridge 2 decides.** The free-fall bound is five to six orders stronger than the clocks on the same coupling, as DD foresaw for α. A shift of v/Λ of a few percent at recombination is not excluded by the CMB with BAO at 2σ, but it must fall by a factor of more than 3,000 by z ≈ 4 (quasars), and the field that carries it must have a universal coupling tuned to zero to about 3 parts in 10⁸ or better (N4). The core of the theory (O6) is thus bounded: **any non-universal breaking of scale today is below 2.5 × 10⁻¹² per unit potential; a cosmological one needs a switch-off and a tuning, both stated as numbers.** Novelty: *known* mechanism (DD; Uzan); the table and the tuning number for the recombination electron are this repository's arithmetic, not searched for as prior art.
+ 
+diff --git a/docs/summary.md b/docs/summary.md
+index cc8c3c8..8e2258a 100644
+--- a/docs/summary.md
++++ b/docs/summary.md
+@@ -12,3 +12,3 @@ A statement about the world is **objective** exactly when it stays the same unde
+ - **Einstein is recovered.** General relativity is this theory with the mass ratios v/M_Pl and Λ_QCD/M_Pl frozen and Λ taken as measured (E1 to E7). Every test of general relativity is passed wherever the bounds N2 and N5 hold.
+-- **One new observable (O6).** If v/Λ_QCD varies, kinds of matter keep different time and fall differently. Today the drift is below 1.04 × 10⁻¹⁶ per year (N5). The ²²⁹Th nuclear clock is about 10⁴ times more sensitive (N6). A free field cannot have shifted v/Λ_QCD by more than about 2 to 3 × 10⁻⁶ since recombination (N7). The Damour–Nordtvedt attractor allows about 3 × 10⁻⁴, as an estimate for one coupling (N8). A shift at the percent level needs a field that loses its energy: a decaying field with a lifetime between about 0.37 Myr and 0.8 Gyr would do, and its products are allowed if its coupling is d > 0.026, at the price of a universal coupling tuned to about 4 × 10⁻⁸ (N9, N10). Decay through gravity is about 100 orders of magnitude too slow (N11), so such a field would need a hidden sector.
++- **One new observable (O6).** If v/Λ_QCD varies, kinds of matter keep different time and fall differently. Today the drift is below 1.04 × 10⁻¹⁶ per year (N5). The ²²⁹Th nuclear clock is about 10⁴ times more sensitive (N6). A free field cannot have shifted v/Λ_QCD by more than about 2 to 3 × 10⁻⁶ since recombination (N7). The Damour–Nordtvedt attractor allows about 3 × 10⁻⁴, as an estimate for one coupling (N8). A shift at the percent level needs a field that loses its energy: a decaying field with a lifetime between about 0.37 Myr and 0.8 Gyr would do, and its products are allowed if its coupling per reduced Planck mass is d > 0.026, at the price of a universal coupling tuned to about 2 × 10⁻⁸ (N9, N10). Decay through gravity is about 100 orders of magnitude too slow (N11), so such a field would need a hidden sector.
+ - **The closure (O5): local form, global form optional.** Under vacuum-energy sequestering, Λ = κ⟨T⟩/4 + ΔΛ (C5). With ΔΛ = 0, the global form, Λ is fixed by the history of matter. Space must then be closed (H5, H6), and the present acceleration must be transient. If that transient has decayed by the turnaround (H8's assumption), the constant part of Λ is below 0.42 % of the observed value. With ΔΛ free, the theory is exactly general relativity for cosmology. The theory takes the local form as its base and keeps ΔΛ = 0 as a named optional hypothesis; both are laid out in [decision-o5.md](decision-o5.md).
+diff --git a/docs/theory.md b/docs/theory.md
+index 6498941..39aa4c1 100644
+--- a/docs/theory.md
++++ b/docs/theory.md
+@@ -152,3 +152,3 @@ O6 speaks of differences between kinds of matter. A change common to all masses,
+ | N3 | The same bound as a shift: ln(v/Λ) differs from its value far away by less than 1.7 × 10⁻²¹ at the Earth's surface and 2.4 × 10⁻²⁰ in the Sun's potential at 1 au. | numerical |
+-| N4 | A 2 % shift of v/Λ since recombination with a field excursion of one reduced Planck mass needs its universal coupling below 1.2 × 10⁻¹⁰, a cancellation to 7 × 10⁻⁸. | numerical, conditional |
++| N4 | A 2 % shift of v/Λ since recombination with a field excursion of one reduced Planck mass needs its universal coupling (Damour and Donoghue's d_g*) below 8.7 × 10⁻¹¹, a cancellation to 3.3 × 10⁻⁸. | numerical, conditional |
+ | N5 | Bounds on ln(v/Λ) epoch by epoch: clocks today < 1.04 × 10⁻¹⁶ per year (from the Yb⁺/Cs frequency ratio at fixed α and Yukawa couplings), quasars (z 2 to 4) < 5.3 × 10⁻⁶, CMB + BAO (z 1100) < 1.9 × 10⁻². | arithmetic on published bounds |
+@@ -158,3 +158,3 @@ O6 speaks of differences between kinds of matter. A change common to all masses,
+ | N9 | **Ours, an estimate.** A field that also decays can carry a shift of 10⁻² since recombination past today's drift bound if its lifetime lies between about 3.7 × 10⁵ and 8.2 × 10⁸ years (m = H_rec). The quasar epoch then sees at most 1.4 × 10⁻⁶, below its bound. The decay products are not checked: their energy depends on the field's coupling, which N2 bounds only in combination (N4). | numerical |
+-| N10 | **Ours, an estimate.** N9's field decays like a fraction of dark matter. Planck allows at most 3.8 % of the dark matter to decay between recombination and today (Poulin, Serpico and Lesgourgues 2016, read). For a shift of 10⁻² this needs the field's coupling d > 0.026 (m/H_rec). With N4, its universal coupling must then cancel to about 4 × 10⁻⁸. That is the full price of a percent-level shift since recombination. | numerical |
++| N10 | **Ours, an estimate.** N9's field decays like a fraction of dark matter. Planck allows at most 3.8 % of the dark matter to decay between recombination and today (Poulin, Serpico and Lesgourgues 2016, read). For a shift of 10⁻² this needs the field's coupling per reduced Planck mass d > 0.026 (m/H_rec) (0.037 in Damour and Donoghue's unit). With N4, its universal coupling must then cancel to about 2 × 10⁻⁸. That is the full price of a percent-level shift since recombination. | numerical |
+ | N11 | **Ours, an order-of-magnitude estimate.** A field that decays through gravity (Γ ≈ m³/64πM_Pl², the standard estimate for a modulus) decays 97 to 111 orders of magnitude too slowly for N9, across N9's range of masses. So the field of N9 and N10 cannot be a dilaton or a modulus. It needs an invisible decay into a hidden sector with a coupling not suppressed by M_Pl. | numerical |
+@@ -166,3 +166,3 @@ O6 speaks of differences between kinds of matter. A change common to all masses,
+ - **Einstein is recovered, and the edges are named (E1 to E6, H11).** General relativity is this theory with the scale ratios frozen and Λ measured. Every test of GR is passed wherever N2 and N5 hold. The theory departs from GR in one observable (O6) and, in its global form, one equation for Λ. At singularities the principle allows only a bound, not a value (H11).
+-- **O6 has measured bounds (N2, N5).** Non-universal scale breaking today is below 2.5 × 10⁻¹² per unit potential (free fall), 1.04 × 10⁻¹⁶ per year (clocks). The sharpest coming test is the ²²⁹Th nuclear clock: its frequency responds to v/Λ_QCD with K_q = −1.19 × 10⁴ (Fadeev, Berengut and Flambaum 2021, read), so at equal precision it is about 10⁴ times more sensitive than an atomic clock, mixed with α through K_α = −0.82 × 10⁴. A larger shift in the early universe is allowed only if it switches off by z ≈ 4 and its field has a universal coupling tuned to about 10⁻⁷ (N4). A measurement above these numbers would not by itself end O6: it would be the effect O6 describes, and would replace the bound.
++- **O6 has measured bounds (N2, N5).** Non-universal scale breaking today is below 2.5 × 10⁻¹² per unit potential (free fall), 1.04 × 10⁻¹⁶ per year (clocks). The sharpest coming test is the ²²⁹Th nuclear clock: its frequency responds to v/Λ_QCD with K_q = −1.19 × 10⁴ (Fadeev, Berengut and Flambaum 2021, read), so at equal precision it is about 10⁴ times more sensitive than an atomic clock, mixed with α through K_α = −0.82 × 10⁴. A larger shift in the early universe is allowed only if it switches off by z ≈ 4 and its field has a universal coupling tuned to about 3 × 10⁻⁸ (N4). A measurement above these numbers would not by itself end O6: it would be the effect O6 describes, and would replace the bound.
+ 
+@@ -178,3 +178,3 @@ O6 speaks of differences between kinds of matter. A change common to all masses,
+   | any free field | shift since recombination | about 2 to 3 × 10⁻⁶ | N7 |
+-  | a decaying field | shift of 10⁻² since recombination | allowed for lifetimes 0.37 Myr to 0.8 Gyr, coupling d > 0.026, universal coupling cancelled to about 4 × 10⁻⁸; decay through gravity is ~100 orders of magnitude too slow, so a hidden sector is needed | N9, N10, N4, N11 |
++  | a decaying field | shift of 10⁻² since recombination | allowed for lifetimes 0.37 Myr to 0.8 Gyr, coupling d > 0.026 per reduced Planck mass, universal coupling cancelled to about 2 × 10⁻⁸; decay through gravity is ~100 orders of magnitude too slow, so a hidden sector is needed | N9, N10, N4, N11 |
+ 
+diff --git a/proofs/core_numbers.py b/proofs/core_numbers.py
+index 8cf5402..cd73795 100644
+--- a/proofs/core_numbers.py
++++ b/proofs/core_numbers.py
+@@ -36,4 +36,5 @@ N3  At the Earth's surface (U = 7.0e-10) and in the Sun's field at 1 au (U = 9.9
+ N4  A cosmological shift. If ln(v/Lambda) changed by Delta between recombination and today because phi
+-    moved by Delta_phi (in units of the reduced Planck mass, DD's normalisation), then d_q = Delta/Delta_phi
+-    and N2 requires |d_g*| < bound * Delta_phi / Delta. For the few-percent electron of C-0011
++    moved by Delta_phi (in units of the reduced Planck mass M), then, DD's field being
++    phi_DD = chi / (sqrt2 M) with chi the canonical field, d_q = sqrt2 Delta/Delta_phi
++    and N2 requires |d_g*| < bound * Delta_phi / (sqrt2 Delta). For the few-percent electron of C-0011
+     (mass-confusion), the universal coupling must be tuned to zero; that tuning is the price, stated as a number.
+@@ -133,3 +134,3 @@ def n4_tuning(delta=0.02, delta_phi=1.0):
+     D, _ = n2_bound_on_Dq()
+-    d_q = delta / delta_phi
++    d_q = math.sqrt(2) * delta / delta_phi          # delta_phi in reduced Planck masses; DD's unit is sqrt2 of them
+     g_star_max = D / d_q
+@@ -328,5 +329,5 @@ def n9_amplitude_at(z, delta=1e-2):
+ #     f = (m/H_rec)^2 Delta^2 / (6 d^2 * 0.64) < 0.038   =>   d > 0.026 (m/H_rec) for Delta = 1e-2.
+-# Then N4 (with d_q = Delta/Delta_phi = d) requires the universal coupling to cancel to 3.9e-8 or better.
++# Then N4 (with DD's d_q = sqrt2 Delta/Delta_phi = sqrt2 d) requires the universal coupling to cancel to 2.0e-8 or better.
+ # So the full price of a percent-level shift since recombination is: a field with lifetime 0.37 Myr to
+-# 0.8 Gyr (N9), coupled with d > 0.026 (N10), whose universal coupling cancels to about 4e-8 (N4).
++# 0.8 Gyr (N9), coupled with d > 0.026 (N10), whose universal coupling cancels to about 2e-8 (N4).
+ # No expected outcome was written beforehand.
+diff --git a/tests/test_proofs.py b/tests/test_proofs.py
+index c07e20c..960d637 100644
+--- a/tests/test_proofs.py
++++ b/tests/test_proofs.py
+@@ -239,3 +239,3 @@ def test_decay_products_set_a_minimum_coupling():
+     _, cancellation = cn.n4_tuning(1e-2, 1e-2 / d)
+-    assert 3.5e-8 < cancellation < 4.2e-8                              # the universal coupling must cancel to ~4e-8
++    assert 1.7e-8 < cancellation < 2.2e-8                              # the universal coupling must cancel to ~2e-8
+ 

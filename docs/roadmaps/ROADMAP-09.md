@@ -1,6 +1,8 @@
 # Roadmap 9 · Answer what we had left to the author
 
-2026-12-25. State: planned. The four protocols are frozen (commit 93432cd). The first attempt was cut off when the session ended and left no results, so all four runs start from the beginning.
+2026-12-25. State: finished. The four protocols were frozen in commit 93432cd. The first attempt was cut off when the session ended and left no results; the second one finished. [Session 54](../../FINDINGS/session-54.md)
+
+**Gates.** K1: yes, under an assumed premise. K2: yes, after corrections. K3: no relation found, under stated premises. K4: yes in principle, but not with thorium alone.
 
 **Question.** Some points of the [decision list](../../experiments/R347/LIST.md) wait for the author because we had not tried to answer them. Which can we answer by derivation, from the record, or from published measurements?
 

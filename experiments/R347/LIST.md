@@ -4,13 +4,15 @@ This is a list of proposed changes to the text of the Special Theory of Objectiv
 
 STO at commit `27f8d868ed16cc121bd908dd641cb5859611d6a4`. Line numbers are lines of that commit. "Old" and "New" are exact text, written as JSON strings. Evidence IDs are EUREKA IDs.
 
+**Added 2026-12-25 (roadmap 9).** One new error, A26, with its own patch. The choices now have ready text, so nothing has to be written after a yes. C5 and Q1 now have a proposal. See [the additions](#added-on-2026-12-25).
+
 ## How to read and answer
 
 Error: the printed sentence or number is wrong; refusing leaves a false statement. Clarification: the sentence is not wrong for an expert but claims or hides something; refusing keeps the risk of being misread. Choice: both answers are defensible. "Closure" is the rule of STO that fixes the energy of empty space from all matter over the whole history of the universe. "Clock limit" is how fast one ratio of mass scales may be changing, as far as atomic clocks can tell. N5, O6 and the like are row labels in STO's own tables.
 
 You can answer in a few words:
 
-1. "Yes to all errors" accepts A1, A3 to A8, A21 and A23 to A25 at once.
+1. "Yes to all errors" accepts A1, A3 to A8, A21 and A23 to A26 at once.
 2. A20 is an error too, but it adds a new argument, so answer it separately.
 3. Clarifications: A2, A9 to A19 and A22, one by one or all together.
 4. Closure: "global", "local" or "leave open".
@@ -634,18 +636,18 @@ Global form: the energy of empty space is fully fixed by history. It explains th
   - Old: "So the principle does not decide, and the choice is recorded as open."
   - New: "So the principle does not decide; the theory takes the local form as its base and the global one as an optional hypothesis (status of 2026-12-24)."
 
-## Choices not in any patch
+## Choices, not in the common patch
 
-Nothing changes if you leave a choice unanswered.
+Nothing changes if you leave a choice unanswered. Exact text for each recommended answer is in [choices.patch](../R350/choices.patch), explained in [R350](../R350/NOTES.md). Where that text differs from the table, the patch wins, because it was reviewed later.
 
 | ID | Place in STO | The question in plain words | What changes with your answer | Evidence |
 |---|---|---|---|---|
 | C1 | `docs/theory.md:6` | How should STO describe itself? | Recommended: "a way of putting known physics together, plus one extra hypothesis you can leave out". It sounds smaller than "a theory". | E-298, E-299 (decision 1) |
 | C2 | `docs/theory.md:54` (O3) | Where does the size of things come from? | Recommended: "from the masses written into the equations, and from the way force strengths change with energy, which includes the strong nuclear force". Keeping "two sources" is a simplification. | E-298, E-299 (decision 5) |
-| C3 | `docs/theory.md:46` | One constant (the strength of electricity) is kept fixed although STO's own rule dislikes fixed things. Say so? | Recommended: say that the rule is applied only to ratios of masses and that this is an open point. The other way is to let it vary. | E-299 (decision 6) |
+| C3 | `docs/theory.md:46` | One constant (the strength of electricity) is kept fixed although STO's own rule dislikes fixed things. Say so? | Recommended: say that this is an open point. (Corrected 2026-12-25: "applied only to ratios of masses" was too wide. The rule is applied only to two ratios of mass scales, v/M_Pl and Lambda_QCD/M_Pl; the Yukawa couplings are ratios of masses too and are held fixed.) The other way is to let it vary. | E-299 (decision 6) |
 | C4 | `docs/theory.md:81` | Does matter that fell into a black hole still count in the closure? | Recommended: write "not decided". "No" fits STO's way of counting time best. | E-293, E-299 (decision 7) |
-| C5 | `docs/theory.md:151` (N4), `docs/bridges.md:36` | Two parts of STO use unit sizes that differ by about 1.41. Which was meant? | Either fix the words (numbers stay), or keep the words and print 8.7 x 10^-11 and 3.3 x 10^-8 (N10: about 2 x 10^-8). One of the two is needed; only the author knows which. | E-253, E-271 |
-| C6 | `docs/bridges.md:37` | Add three more measurements to the table of limits? | Methanol in a distant galaxy, a natural nuclear reactor (Oklo), and the helium made after the Big Bang (conditional, at least 3 standard deviations on stated assumptions). | E-264, E-270 |
+| C5 | `docs/theory.md:151` (N4), `docs/bridges.md:36` | Two parts of STO use unit sizes that differ by about 1.41. Which was meant? | Recommended since 2026-12-25: keep the words and print 8.7 x 10^-11 and 3.3 x 10^-8. N10 becomes about 2 x 10^-8 in any case: its own two formulas use different units, so this is a slip in a number and not a matter of memory. Patch: [c5.patch](../R350/c5.patch). | E-253, E-271, E-305 |
+| C6 | `docs/bridges.md:37` | Add three more measurements to the table of limits? | Methanol in a distant galaxy, a natural nuclear reactor (Oklo), and the helium made after the Big Bang (conditional; it allows changes between about -0.35 % and +0.7 % at about 2 standard deviations). | E-264, E-270 |
 | C7 | `docs/theory.md:55` (O4) | A condition on the Higgs particle: must both halves hold exactly at the highest energy, only near it, or only the first half? | The exact reading disagrees with today's data; the others are about 2 standard deviations off. | E-300 |
 | C8 | `docs/theory.md:58` | Print the number from tracking the Moon, (-2.5 +- 4.8) x 10^-15 per year, with its assumptions? | Readers see how well the shared change of A1 is limited. It restates a known limit. | E-297 |
 | C9 | postulates | Add an extra assumption that data could prove wrong? | Recommended: add none. | E-300 |
@@ -656,7 +658,7 @@ Nothing changes if you leave a choice unanswered.
 
 | ID | Place | Question | Evidence |
 |---|---|---|---|
-| Q1 | `docs/theory.md:137` (H12) | In a model where the universe bounces, two forms of the closure rule stop being the same. Which is meant: zero average curvature, or Lambda = kappa<T>/4? Not tested, so no sentence is patched. | E-295 |
+| Q1 | `docs/theory.md:137` (H12) | In a model where the universe bounces, two forms of the closure rule stop being the same. Which is meant: zero average curvature, or Lambda = kappa<T>/4? Proposed since 2026-12-25: Lambda = kappa<T>/4, if the bounce belongs to gravity and depends on neither of the two global quantities of the source theory, and if matter loops give a small part of the Planck mass. That premise is assumed. Text in [R349](../R349/NOTES.md), F05. | E-295, E-304 |
 
 ## Where notes conflict, and which wording wins
 
@@ -681,3 +683,20 @@ Nothing changes if you leave a choice unanswered.
 - Note T00: that the limit of H8 does not apply to a straight-line potential. H8 already states its assumption.
 - Note T01: whether matter clocks and gravity clocks keep the same time. A research question, not a correction.
 - `docs/plan.md` (lines 259, 275, 342) keeps the old mass window, and SIRA notes M180 and M182 keep drifts computed from the old limit. They are dated records.
+
+## Added on 2026-12-25
+
+### A26 . error (superseded input) . The thorium clock
+
+STO says that a thorium clock is about ten thousand times more sensitive to its one drift than an atomic clock, and gives times and limits based on that. It quoted its source correctly. One input of that source has since been revised, even in sign, and a study of November 2026 could not determine it reliably in its model. The size and the sign of the sensitivity are therefore not established today.
+
+If you refuse: STO keeps a waiting time and a limit that rest on an outdated number. Evidence: E-307. Old and new sentences: [R352](../R352/NOTES.md). Patch: [a26.patch](../R352/a26.patch), applied last.
+
+### What the author no longer has to remember
+
+- C5: answered for N10, proposed for N4.
+- Q1: proposed, under a named premise.
+
+### Order of the patches
+
+`common.patch`, then `global.patch` or `local.patch`, then [c5.patch](../R350/c5.patch), [choices.patch](../R350/choices.patch) and [a26.patch](../R352/a26.patch) (after `global.patch`: [a26-global.patch](../R352/a26-global.patch); after `common.patch` alone: [a26-common.patch](../R352/a26-common.patch)). None of them is applied to STO.
