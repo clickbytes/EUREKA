@@ -58,3 +58,8 @@ Gotowe teksty dopisków po recenzji: [R475, recenzja](../R475/review.md). O sufi
 - **Pole kwadratowe (N12)** to jedyny opisany w STO wariant dużej zmiany, którego pomiary nie wykluczyły. STO zakładało, że takie pole może stanowić 3 % materii. Nowsze dane pozwalają na około 0,85 %, więc musi ono mocniej działać na materię.
 - Przy zmianie o 1 % testy spadania i zegarów przechodzi od 11 do 79 % możliwych przypadków (c = 0) albo od 7 do 38 % (c = 2/7). To miara naszej niewiedzy, nie prawdopodobieństwo.
 - Najwięcej powie teraz wczesny Wszechświat: ile wtedy powstało helu. Zależnie od tego, którym danym zaufać, zmiana o 1 % jest tam niepożądana albo dozwolona.
+
+## Dopisane po sesji 71
+
+- Policzyliśmy, ile helu i deuteru powstałoby we wczesnym Wszechświecie z polem kwadratowym. Zmiana o 1 % pasuje do pomiarów tylko przy szczególnym doborze danych o jądrach atomów. Zmiana o 0,5 % pasuje znacznie łatwiej.
+- Wyroku nie ma, bo fizycy nie wiedzą, czy jądro deuteru wiąże się mocniej czy słabiej, gdy rosną masy kwarków. Publikacje podają przeciwne znaki.

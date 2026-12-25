@@ -481,3 +481,7 @@ The following statements are narrower than their evidence entries. These specifi
 | E-450 | CONDITIONAL | [R495](../experiments/R495/review.md) · [plan](../experiments/R495/PLAN.md) | It is itself a review; no physicist |
 | E-451 | CONDITIONAL | [R496](../experiments/R496/review.md) · [plan](../experiments/R496/PLAN.md) | It is itself a review; no physicist |
 | E-452 | CONDITIONAL | [R497](../experiments/R497/review.md) · [plan](../experiments/R497/PLAN.md) | It contains the review of the chapter and of STO-CORR-05; no physicist |
+| E-453 | CONDITIONAL | [R498](../experiments/R498/NOTES.md) · [plan](../experiments/R498/PLAN.md) | [R500](../experiments/R500/review-calculation.md), [R501](../experiments/R501/review.md): reproduced by a separate network, ten marginal cases agree; no physicist |
+| E-454 | CONDITIONAL | [R499](../experiments/R499/NOTES.md) · [plan](../experiments/R499/PLAN.md) | [R500](../experiments/R500/review-data.md): five entries checked at source; two statements qualified; no physicist |
+| E-455 | CONDITIONAL | [R500](../experiments/R500/review-calculation.md) · [plan](../experiments/R500/PLAN.md) | It is itself a review; no physicist |
+| E-456 | CONDITIONAL | [R501](../experiments/R501/review.md) · [plan](../experiments/R501/PLAN.md) | It contains the review; three required changes made; no physicist |

@@ -1941,3 +1941,11 @@ Replay: `.venv/bin/python -B experiments/R492/joint.py` (about 105 s) and the `c
 Open: the owner's choice of c; the public STO document is still of 16 December. **Next action:** a nucleosynthesis calculation with the quadratic field.
 
 **Later the same day.** The owner approved merging STO pull requests 124, 15 and 11; all are in STO `main` d318f4bd. Flow graph for the owner: [STO-FLOW-PL](docs/STO-FLOW-PL.md). Next: R498 to R500, helium and deuterium.
+
+## 2026-12-25 · Session 71 · R498 to R501
+
+[Summary](FINDINGS/session-71.md). Evidence E-453 to E-456. Plans b770716, dcaa2c2. STO pull request 125 open at 0634f40fc376ae4085393530855c2b46540c8c14, not merged. Nothing sent to anyone.
+
+Replay: `check.py` of R498, R499, R500. The network itself needs PRyMordial at the commit named in R498 and `R498_WORK`; about 15 minutes on 12 cores for the 1 % cases.
+
+Open: the owner's choice of c; the public STO document is of 16 December; the deuteron response. **Next action:** the owner's decision on pull request 125 and on c.

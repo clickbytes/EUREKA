@@ -36,3 +36,5 @@ To możemy załatwić sami czytaniem albo liczeniem.
 * Skład Ziemi i Słońca, inne gotowe zestawienia granic, nowe pomiary ciemnej energii: czytanie źródeł. Robią to programy AI.
 * Dwie możliwe usterki w pracach o torze: sprawdzone w najnowszych wersjach na arXiv, nadal tam są. Wersji w czasopismach nie udało się otworzyć.
 * Dodatkowe przypadki pola o kwadratowym działaniu: liczenie. Robią to programy AI.
+
+**Dopisane 25 grudnia, sesja 71 (najważniejsze z listy; na kiedyś, nic nie wysłano).** Jak energia wiązania deuteru zmienia się z masą lekkich kwarków w pobliżu ich prawdziwych mas: jaki jest znak i jaki błąd? Od tego zależy, czy hel wyklucza zmianę v/Λ o 1 %.
