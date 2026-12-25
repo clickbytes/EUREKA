@@ -59,7 +59,7 @@ Po sesji 66: teksty dopisków do punktów 7–10 są w [R475](../R475/proposal.m
 |---|---|---|
 | 1 | **Zrobione.** Prośba nr 122 jest w głównej wersji STO od 25 grudnia (2fd8b9e). Testy po scaleniu przechodzą (220). | nic |
 | 7 | Warianty liczby c opisane po polsku: [WARIANTY-PL](../R482/WARIANTY-PL.md). | **Twój wybór.** Zalecenie: na teraz „zostaw otwarte”. |
-| 8, 9, 10 | Przygotowane jako druga, osobna prośba w STO (@@PR@@). **Nie scalona.** | **Twoje „tak” lub „nie”.** Zalecenie: tak. |
+| 8, 9, 10 | Przygotowane jako druga, osobna prośba w STO ([prośba nr 123](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/123)). **Nie scalona.** | **Twoje „tak” lub „nie”.** Zalecenie: tak. |
 | 2, 3 | Bez zmian: publiczna strona pokazuje wersję z 16 grudnia, płatność zablokowana. | odblokować płatność |
 | 4, 6 | Bez zmian. | bez pośpiechu |
 | 5 | Nic nie wysłano. Pytania na kiedyś: [lista po polsku](../../correspondence/PYTANIA-NA-POZNIEJ.md). | nic teraz |

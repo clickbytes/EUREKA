@@ -55,3 +55,7 @@ The single-limit 5.3×10⁻⁵ differs from the 5.4×10⁻⁵ of R473 and R478 (
 - `docs/figures/o6-bounds` and `tools/figures.py` not changed; the figure still carries its old line.
 - `docs/bridges.md` N4 (still says −0.093) and `docs/plan.md` passages have no note.
 - The R470 check without binding energy is not repeated in STO. No paper reopened.
+
+## After review (coordinator, 2026-12-25)
+
+The [review](../R483/review.md) found places in STO that still showed the old picture. Notes were added in `docs/bridges.md` (N4 and the summary of bounds), `docs/correspondence.md`, `docs/plan.md` and at N9. The composition premise is now named at N4. Final head afe2c769dcda9e49a99046c3cad1c5e8c7ab669f, [pull request 123](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/123), not merged. Still open: the numbers in the N12 notes are not computed in STO, and the `o6-bounds` figure was not redrawn.

@@ -36,7 +36,7 @@ Błędy wykryto przy ponownym sprawdzaniu, w większości przez niezależnych re
 Pełna lista z numerami: [LIST-PL](../R447/LIST-PL.md). Najważniejsze (numery jak na liście):
 
 - **Punkt 1 jest zrobiony:** prośba nr 122 jest scalona, testy po scaleniu przechodzą (220).
-- **Punkt 9. Dopisać w STO, że scenariusz N4/N10 dla pola liniowego jest wykluczony?** Polecam: tak. To najważniejsza poprawka merytoryczna dnia. Jest gotowa jako osobna prośba (@@PR@@), razem z punktami 8 i 10; czeka na Twoją decyzję.
+- **Punkt 9. Dopisać w STO, że scenariusz N4/N10 dla pola liniowego jest wykluczony?** Polecam: tak. To najważniejsza poprawka merytoryczna dnia. Jest gotowa jako osobna prośba ([prośba nr 123](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/123)), razem z punktami 8 i 10; czeka na Twoją decyzję.
 - **Punkt 7. Ustalić w STO liczbę z ustalenia 2.** To decyzja o treści teorii. Warianty z konsekwencjami: [WARIANTY-PL](../R482/WARIANTY-PL.md). Na teraz polecam zostawić tę liczbę otwartą i napisać to wprost.
 - **Punkty 2 i 3. Publikacja dokumentu i płatność na GitHubie.** Polecam: publikować po decyzji w punkcie 9; najlepiej po odblokowaniu płatności, a jeśli to potrwa, z lokalnego CI.
 
