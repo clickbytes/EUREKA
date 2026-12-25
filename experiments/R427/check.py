@@ -1,6 +1,7 @@
 """R427: arithmetic of the changed STO numbers from stated inputs (no STO tree needed)."""
 import json
 import math
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -56,7 +57,8 @@ for name in ("sto-edits.json", "p186-edits.json"):
     edits = json.loads((HERE / name).read_text())
     assert edits and all(set(e) == {"file", "old", "new"} and e["old"] != e["new"] for e in edits)
     assert len({(e["file"], e["old"]) for e in edits}) == len(edits)
-tex = (ROOT / "papers" / "P186" / "paper.tex").read_text()
+# P186 as committed in this round; later revisions may change the wording again
+tex = subprocess.run(["git", "show", "9ee28a62ed9663f458a2bbb9dc10258d6dd3c076:papers/P186/paper.tex"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
 p = json.loads((HERE / "p186-edits.json").read_text())
 # second-round edits (review-edits.json, round2.py) rewrote parts of the first-round text
 second = [e for e in json.loads((HERE / "review-edits.json").read_text()) if e["file"].startswith("papers/")]

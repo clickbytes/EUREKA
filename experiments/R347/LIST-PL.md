@@ -1,6 +1,6 @@
 # Decyzje w sprawie STO, po polsku
 
-2026-12-24, zmienione 2026-12-25. To krótsza wersja [pełnej listy](LIST.md) dla autora STO (Szczególnej Teorii Obiektywności). Jeśli coś się nie zgadza, ważniejsza jest pełna lista. **Aktualizacja z 2026-12-25:** na prośbę autora odpowiedzi wybrał koordynator AI: „1 tak, 2 tak, 3 dodatek, 4 tak, 5 jak polecasz, 6 tak”. Poprawki są na osobnej gałęzi STO (commit `0d916c3`), nie w wersji głównej. Każdą można cofnąć. Zobacz [decyzję 12](../../docs/roadmaps/DECISIONS.md).
+2026-12-24, zmienione 2026-12-25. To krótsza wersja [pełnej listy](LIST.md) dla autora STO (Szczególnej Teorii Obiektywności). Jeśli coś się nie zgadza, ważniejsza jest pełna lista. **Aktualizacja z 2026-12-25:** na prośbę autora odpowiedzi wybrał koordynator AI: „1 tak, 2 tak, 3 dodatek, 4 tak, 5 jak polecasz, 6 tak”. Poprawki są już w głównej wersji STO (commit `1e99ddb`). Każdą można cofnąć. Zobacz [decyzję 12](../../docs/roadmaps/DECISIONS.md).
 
 **Jak odpowiedzieć:** wystarczy na przykład „1 tak, 2 tak, 3 dodatek, 4 tak, 5 jak polecasz, 6 tak”. To przykład z samymi polecanymi odpowiedziami; inne są równie dobre. Można też odrzucić pojedynczy punkt, na przykład „5 jak polecasz oprócz C9”. Gdzie nie odpowiesz, w STO nic się nie zmieni. [Co będzie dalej, krok po kroku](../R422/PLAN-PL.md).
 

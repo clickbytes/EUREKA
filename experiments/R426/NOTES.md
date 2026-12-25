@@ -82,3 +82,4 @@ Two web searches and five page fetches. Nothing found that states this case (slo
 - F03 uses free-particle and order-of-magnitude expressions near the transitions; T_c, g* and the QCD scale are rounded inputs.
 - Not checked: operators from gravity that break Z_N, direct Higgs portals between copies, the cosmological constant, inflationary fluctuations of θ, relics in the dark copies.
 - The free-fall bound is a conversion from STO N2, not a new fit.
+- Added by R432 (confirmed by the coordinator's [check](../R432/check.py)): the slow Z_N-breaking potential may not be needed. With δ about 9 × 10⁻⁶ and N = 10 the leftover harmonic alone can move θ at up to about 0.5 H₀.

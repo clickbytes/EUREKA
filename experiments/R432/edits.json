@@ -1,0 +1,104 @@
+[
+ {
+  "file": "experiments/R431/package.md",
+  "old": "**Status.** The Special Theory of Objectivity (STO) is an unpublished proposal, not peer reviewed. It arranges known physics.",
+  "new": "**Status.** The Special Theory of Objectivity (STO) is an unpublished proposal, not peer reviewed. It arranges known physics. This page is our reading of a version that AI workers corrected at the repository owner's request; STO's author has not accepted this reading.",
+  "why": "Who endorses the text was missing; P186 says it."
+ },
+ {
+  "file": "experiments/R431/package.md",
+  "old": "STO applies this to two ratios: the Higgs value v and the strong-interaction scale Λ, each over the Planck mass, should be able to vary.",
+  "new": "STO applies this to two ratios: the Higgs value v and the strong-interaction scale Λ_QCD, each over the Planck mass, should be able to vary.",
+  "why": "Lambda is also used for the cosmological constant."
+ },
+ {
+  "file": "experiments/R431/package.md",
+  "old": "as m = pΛ + qv, with p and q constant and the other couplings fixed. Then only v/Λ can make",
+  "new": "as m = pΛ_QCD + qv, with p and q constant and the other couplings fixed. Then only v/Λ_QCD can make",
+  "why": "Same."
+ },
+ {
+  "file": "experiments/R431/package.md",
+  "old": "STO's one new observable is a drift of v/Λ. The questions ask whether a simple model can give one naturally. The model is **not part of STO**.",
+  "new": "STO's one new observable is a composition-dependent change of v/Λ_QCD. The questions ask whether a simple model can give a drift of it naturally. The model is **not part of STO**. With a single Standard Model, a light scalar φ that moves v would need its vacuum potential tuned to about one part in 10⁴⁹; N copies remove that.",
+  "why": "A reader cannot see why N copies exist."
+ },
+ {
+  "file": "experiments/R431/package.md",
+  "old": "with f the reduced Planck mass, m_H = m_h/√2 ≈ 88 GeV and ε² ≈ 3×10⁻⁶ m_H². We are copy 0.",
+  "new": "with θ = φ/f, f the reduced Planck mass, m_H = m_h/√2 ≈ 88 GeV and ε² ≈ 3×10⁻⁶ m_H². We are copy 0, and we assume sin θ ≈ 1 today and negligible Higgs portals between copies.",
+  "why": "Hidden premises of the numbers."
+ },
+ {
+  "file": "experiments/R431/package.md",
+  "old": "If θ = φ/f changes today at a rate of order the expansion rate H₀, then v/Λ drifts by a few times 10⁻¹⁷ to 10⁻¹⁶ per year, near the atomic-clock limit. We make two assumptions by hand.",
+  "new": "If θ changes today at a rate of order the expansion rate H₀, then v/Λ_QCD drifts by a few times 10⁻¹⁷ to 10⁻¹⁶ per year, near the atomic-clock limit (1.04×10⁻¹⁶). The same coupling gives a fifth force only 1.2 to 1.6 times below our converted free-fall limit, so the model is marginal there.",
+  "why": "The marginal free-fall limit (R426) was not disclosed."
+ },
+ {
+  "file": "experiments/R431/package.md",
+  "old": "Their Higgs masses differ from ours by only parts in 10⁶, so reheating that prefers the lightest Higgs does not obviously work.",
+  "new": "Their Higgs mass terms differ from ours by only parts in 10⁶, so Hook's proposal (reheat the sector with the lightest Higgs) does not obviously work.",
+  "why": "Says whose mechanism is meant."
+ },
+ {
+  "file": "experiments/R431/package.md",
+  "old": "(Dvali et al., arXiv:1911.13281; Di Luzio et al., arXiv:2102.01082, which does not commit to a mechanism).",
+  "new": "(Dvali et al., arXiv:1911.13281; Brzeminski et al., arXiv:2012.02787, footnote 2, for N copies; Di Luzio et al., arXiv:2102.01082, which does not commit to a mechanism). Whatever heats only copy 0 must leave no lasting difference between the copies' Higgs mass terms: we estimate it must stay below about 10⁻⁵⁰ of m_H².",
+  "why": "The N-copy answer in print was omitted; the strongest constraint was not stated."
+ },
+ {
+  "file": "experiments/R431/package.md",
+  "old": "**Do you know an obstacle to doing this with about 10 copies and T′ < 0.27 T? (yes/no, and a reference if there is one)**",
+  "new": "**Do you know an obstacle to doing this with at least 10 copies, T′ < 0.27 T and no such leftover difference? (yes/no, and a reference if there is one)**",
+  "why": "Narrows to what print does not settle. N = 9 fails in R426."
+ },
+ {
+  "file": "experiments/R431/package.md",
+  "old": "### Question 2. Where does the slow slope come from?",
+  "new": "### Question 2. Can the leftover potential itself drive the drift?",
+  "why": "The old question rests on a wrong estimate."
+ },
+ {
+  "file": "experiments/R431/package.md",
+  "old": "The Z_N-symmetric potential left over has period 2πf/N. Our estimate: if we tune it to the size needed, its curvature is about 20 H₀², so φ rolls too fast unless placed very precisely. So we add by hand a second potential U(φ/f), of the size of the dark-energy density, that breaks Z_N. In effective field theory this small breaking seems stable under loops. We do not know whether it has an acceptable high-energy origin, especially if gravity allows only gauged discrete symmetries.\n\n**Do you know a construction that keeps the Z_N cancellation in the Higgs sectors and also gives such a slow slope with f near the Planck scale? (yes and a reference, or no)**\n\n*Why it matters:* if yes, the second assumption can be replaced by a known mechanism; if no, the drift stays something put in by hand, and we will say so.",
+  "new": "The Z_N-symmetric potential left over is A cos Nθ, with A proportional to (ε²/m_H²)^N. At the numbers above with N = 10 it is negligible (curvature about 5×10⁻⁴ H₀²). If ε² is raised to about 9×10⁻⁶ m_H², then N A is about the dark-energy density and the curvature about 20 H₀² (negative at the maxima, positive at the minima). Our rough integration suggests that φ then still moves slowly, θ′ at most about 0.5 H₀ today, for a wide range of starting points and with no term that breaks Z_N. A constant dark energy is still needed, and the free-fall limit then caps the drift near 7×10⁻¹⁷ per year. The price is that ε² must be chosen to within some tens of per cent.\n\n**Is this known, or do you see why it fails? (a reference, or the reason)**\n\n*Why it matters:* if it holds, no second potential breaking Z_N is needed; if it fails, the drift stays something put in by hand, and we will say so.",
+  "why": "'About 20 H0^2' is not true of the stated numbers, and 'too fast unless placed very precisely' is false: the harmonic's height bounds the speed. New text is one reader's unreviewed estimate; check it before use."
+ },
+ {
+  "file": "experiments/R431/package.md",
+  "old": "- **Question 2:** particle model building for light scalars: axion-like fields, discrete symmetries, dark energy; ideally with a view on quantum-gravity limits on them.",
+  "new": "- **Question 2:** particle model building for light scalars: axion-like fields, discrete symmetries, dark energy.",
+  "why": "The gravity premise left the question."
+ },
+ {
+  "file": "experiments/R431/cover.md",
+  "old": "can only our copy be reheated, and where could its slow potential come from?",
+  "new": "can only our copy be reheated, and can the potential left by the symmetry between the copies move the scalar slowly enough?",
+  "why": "Follows new Question 2."
+ },
+ {
+  "file": "experiments/R431/cover.md",
+  "old": "czy może ogrzać się tylko nasza kopia i skąd mógłby się wziąć jego łagodny potencjał?",
+  "new": "czy może ogrzać się tylko nasza kopia i czy potencjał pozostały po symetrii między kopiami porusza pole dostatecznie powoli?",
+  "why": "Same, Polish."
+ },
+ {
+  "file": "experiments/R431/NOTES.md",
+  "old": "Hand estimate, not reviewed.",
+  "new": "Hand estimate, not reviewed. **Corrected by [R432](../R432/review.md):** this holds only if N V_N = ρ_DE, which needs δ about 2.9 times the R426 value; and it does not imply fast rolling.",
+  "why": "Keeps the record and marks the error."
+ },
+ {
+  "file": "experiments/R426/NOTES.md",
+  "old": "- The free-fall bound is a conversion from STO N2, not a new fit.",
+  "new": "- The free-fall bound is a conversion from STO N2, not a new fit.\n- Added by R432 (unreviewed): the slow Z_N-breaking potential may not be needed. With δ about 9 × 10⁻⁶ and N = 10 the leftover harmonic alone can move θ at up to about 0.5 H₀.",
+  "why": "R426's verdict calls the extra potential necessary."
+ },
+ {
+  "file": "experiments/R425/NOTES.md",
+  "old": "### Who said it before\n",
+  "new": "### Who said it before\n\n- Cao, Chen, Li, [arXiv:0805.4250](https://arxiv.org/abs/0805.4250) (2008), section V, after eq. (36): Lloyd's trace form gives zero operations for radiation with p = ρ/3, so it says radiation never reaches an orthogonal state; they reject it as the covariant form. So the failure for traceless matter was in print before. Introduction and section V read.\n",
+  "why": "R425 credits no one for the failure for traceless radiation."
+ }
+]

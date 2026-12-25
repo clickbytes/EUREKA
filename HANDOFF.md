@@ -1769,3 +1769,17 @@ for n in 423 424 425 426 427; do .venv/bin/python -B experiments/R$n/check.py; d
 Unresolved: GitHub Actions are blocked by billing. The device of R421 with a line pressure and a wall is unsolved. R426 needs a reason why only our copy is hot.
 
 Next action: the owner decides on merging the STO branch. [Letter 3](experiments/R422/letter-3.md) is not to be sent.
+
+## 2026-12-25 · Session 57 · R428 to R432
+
+[Summary](FINDINGS/session-57.md). Evidence E-383 to E-387. Plan f93465f. STO pull request 121 merged as `1e99ddb4889c7d97223ec4f6ae617697d73b9d93`. P186 updated.
+
+~~~sh
+.venv/bin/python -B experiments/R432/check.py
+.venv/bin/python -B experiments/R344/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: GitHub billing lock; STO pull requests 11 and 15 need changes listed in [R430](experiments/R430/NOTES.md); no reason known for the 2 × 10⁻⁵⁰ equality of the copies in R432.
+
+Next action: the owner decides whether to send [the page](experiments/R431/package.md). Do not send it without that decision.

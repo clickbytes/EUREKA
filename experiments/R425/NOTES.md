@@ -88,6 +88,8 @@ For an isolated confined quantum device, "successive changes to an orthogonal st
 
 ### Who said it before
 
+- Cao, Chen, Li, [arXiv:0805.4250](https://arxiv.org/abs/0805.4250) (2008), section V, after eq. (36): Lloyd's trace form gives zero operations for radiation with p = ρ/3, so it says radiation never reaches an orthogonal state; they reject it as the covariant form. So the failure for traceless matter was in print before. Introduction and section V read.
+
 - Margolus and Levitin (1998), section 3: in the rest frame a system of total relativistic energy E_r passes through no more than 2E_r t_r/h orthogonal states (the long-run rate, half of the two-state rate).
 - Lloyd, quant-ph/0505064v1 (2005), eq. (2): number of ticks = 2Et/πħ = −(2/πħ)∫T^a_a dV for an inertial clock, then stated for any spacetime volume. The paper was withdrawn in 2012 as superseded by arXiv:1206.6559, "in corrected form". 1206.6559v4 has no trace formula, and it counts average phase π/2 whether or not the state becomes orthogonal. The volume statement fails for counterexample 1.
 
