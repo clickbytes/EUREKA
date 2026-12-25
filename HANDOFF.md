@@ -1929,3 +1929,5 @@ Open: the owner's choice of c ([variants](experiments/R482/WARIANTY-PL.md)); the
 Replay: `.venv/bin/python -B experiments/R486/check.py`, the same for R487, R488, R489 (R489 takes about a minute). STO: `workstation/sto-ci.sh research/n4-solar-free-fall` in RESEARCH-INFRA.
 
 Open: the owner's choice of c; the `o6-bounds` figure in STO is not redrawn; the program of R486 is not in STO; journal texts of the two thorium papers. **Next action:** the owner decides on pull request 123.
+
+**Repair the same day.** The checks of R483 and R489 read STO from a temporary clone, so the local CI failed on a4c5619 (session 68). They now take the clone from `STO_REPO` and, without one, say SKIP and run only their own recomputation. With the clone both pass in full.

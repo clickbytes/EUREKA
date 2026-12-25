@@ -1,7 +1,8 @@
 """R483: hostile checks of STO a068aa92. Files are read with `git show` into memory only; nothing is written."""
 import ast, math, re, subprocess, sys, types
 
-REPO = "/tmp/claude-1000/s/026766386837/scratchpad/stob"
+import os
+REPO = os.environ.get("STO_REPO", "/tmp/claude-1000/s/026766386837/scratchpad/stob")  # a clone of STO, read only
 H = "a068aa9284a2e64c0892f690c45ae596cff9c03a"
 def show(p): return subprocess.run(["git", "-C", REPO, "show", f"{H}:{p}"], capture_output=True, text=True, check=True).stdout
 
@@ -52,6 +53,9 @@ for vol, ls in ((0.045, 2.0), (0.0225, 1.7), (0.0225, 2.0)):
     print("volume %.4f surface x%.1f: Q_Sun - Q_E = %+.5f" % (vol, ls, s_-e_))
 
 # ---------- the branch's code ----------
+if subprocess.run(["git", "-C", REPO, "cat-file", "-e", H], capture_output=True).returncode:
+    print("SKIP: no STO clone with", H[:8], "(set STO_REPO); STO's code, tests and tables were not compared in this run")
+    print("PASS R483 (own recomputation only)"); raise SystemExit(0)
 def load(src=None):
     m = types.ModuleType("cn"); exec(compile(src or show("proofs/core_numbers.py"), "core_numbers", "exec"), m.__dict__); return m
 cn = load()
