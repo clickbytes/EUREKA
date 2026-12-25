@@ -15,7 +15,8 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | [9](ROADMAP-09.md) | Can we answer the questions left to the author ourselves? | finished: Q1 and C5 have proposals, one new error (A26), no joint relation found |
 | 10 | Does the global closure need a real end of time? One run, [R353](../../experiments/R353/NOTES.md) | finished: yes in the uniform models checked, unless time is a circle |
 | 11 | Is everything ready to change STO, and can a finite clock work? [R421](../../experiments/R421/NOTES.md), [R422](../../experiments/R422/NOTES.md) | finished: patches repaired and tested; yes, but its wall carries the trace |
-| 12 | What should STO say after the audit? [R423](../../experiments/R423/NOTES.md) to [R427](../../experiments/R427/NOTES.md) | finished: corrected on a branch of STO, waiting for the merge decision |
+| 12 | What should STO say after the audit? [R423](../../experiments/R423/NOTES.md) to [R427](../../experiments/R427/NOTES.md) | finished: corrected |
+| 13 | Are the corrections fit for STO `main`, and what should a physicist be asked? [R428](../../experiments/R428/NOTES.md) to [R432](../../experiments/R432/review.md) | finished: merged; one question ready, not sent |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 

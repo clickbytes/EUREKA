@@ -1,0 +1,86 @@
+[
+ {
+  "file": "docs/theory.md",
+  "old": "Under sequestering the cosmological constant is minus the Compton phase",
+  "new": "Under global sequestering (ΔΛ = 0, the optional hypothesis) the cosmological constant is minus the Compton phase",
+  "why": "MUST: false in the local form the theory takes as base, where ΔΛ is free."
+ },
+ {
+  "file": "docs/bridges.md",
+  "old": "**What it decides.** O5 stops being a postulate inside sequestering. P1, P2 and O5 together",
+  "new": "**What it decides.** For the optional hypothesis ΔΛ = 0 (global sequestering), O5 stops being a postulate. There P1, P2 and O5 together",
+  "why": "MUST: lost condition; in the base (local) form Lambda is not set by the ticking of matter."
+ },
+ {
+  "file": "docs/bridges.md",
+  "old": "so in this theory the present acceleration is not the residual Λ.",
+  "new": "so with ΔΛ = 0 the present acceleration is not the residual Λ.",
+  "why": "MUST: same; in the local form the acceleration may be Delta-Lambda."
+ },
+ {
+  "file": "docs/bridges.md",
+  "old": "a cosmological one needs a switch-off and a tuning, both stated as numbers.",
+  "new": "with a coupling linear in the field a cosmological one needs a switch-off and a tuning, both stated as numbers (for a quadratic coupling see N12).",
+  "why": "MUST: N12 passes clocks and quasars without the linear-coupling tuning of N4."
+ },
+ {
+  "file": "README.md",
+  "old": "at its head, where F1 can be reached and F2 cannot (L7).",
+  "new": "at its head, where no single resident studied meets F2 although F1 can be met (L7); two together meet both (L11).",
+  "why": "MUST: contradicts L11 and README conclusion 5."
+ },
+ {
+  "file": "docs/theory-space.md",
+  "old": "on the desert edge it splits into a half that can be met and a half that cannot (L7, L10, L11).",
+  "new": "on the desert edge it splits: F1 can be met by one resident, F2 by none of the single residents studied, and both by two residents together (L7, L10, L11).",
+  "why": "MUST: contradicts L11."
+ },
+ {
+  "file": "FINDINGS.md",
+  "old": "(3) O2 is limited to isolated bodies of bounded size, because a model device with zero trace inside can keep a count while its wall carries the trace (EUREKA R421);",
+  "new": "(3) O2 is limited to whole isolated bodies of bounded size, and its clause that there is no duration where T = 0 is withdrawn, because a model device with zero trace inside can keep a count while its wall carries the trace (EUREKA R421);",
+  "why": "MUST (record): the withdrawn clause is not stated and the reason given is not the reason for 'bounded size'."
+ },
+ {
+  "file": "FINDINGS.md",
+  "old": "and a test of the two-origin model is stated. Assumptions and domain",
+  "new": "and a test of the two-origin model is stated; (6) the unit of the field in N4 is corrected (a factor √2), so the tuned couplings are about 3.3 × 10⁻⁸ (N4) and 2 × 10⁻⁸ (N10); (7) O4 now asks λ and β_λ to be close to zero at M_Pl, not exactly zero; (8) statements about a free field and about tuning are limited to a coupling linear in the field (a quadratic one: N12); (9) a change of scale common to all masses is noted to be visible to orbits timed by atomic clocks. Assumptions and domain",
+  "why": "MUST (record): 'main changes' omits a changed postulate and a numerical correction that does not follow from (1)."
+ },
+ {
+  "file": "docs/correspondence.md",
+  "old": "is therefore also a test that the theory of objectivity passes, provided the bounds of N2 and N5 hold.",
+  "new": "is therefore also a test that the theory of objectivity passes, provided the bounds of N2 and N5 hold and any universal scale field is within E8b.",
+  "why": "SHOULD: condition present in summary and theory, missing here."
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "and in either case below 0.42 % of the observed Λ (H8).",
+  "new": "and in either case below 0.42 % of the observed Λ if the transient dark energy has decayed before the turnaround (H8).",
+  "why": "SHOULD: H8's assumption is missing."
+ },
+ {
+  "file": "docs/bridges.md",
+  "old": "(this is the only place where \"time carried by matter\" is observable)",
+  "new": "(among matter clocks and free fall, this is the only place where \"time carried by matter\" is observable)",
+  "why": "SHOULD: theory.md now says a common change is visible to orbits."
+ },
+ {
+  "file": "docs/bridges.md",
+  "old": "the claim is that *no scale is fixed* (O1, O2), not merely",
+  "new": "the claim is that *no scale is fixed* (the selection rule), not merely",
+  "why": "SHOULD: the narrowed O2 does not say this."
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "and the extension of the unit convention to quantum fields** (time-matters",
+  "new": "and the extension of the unit convention to quantum fields (time-matters",
+  "why": "SHOULD: stray bold marker (older than this branch)."
+ },
+ {
+  "file": "tools/figures.py",
+  "old": "F2 missed by\\nevery resident studied",
+  "new": "F2 missed by\\nevery single resident studied",
+  "why": "SHOULD: two residents meet both (L11). Redraw theory-space-shape."
+ }
+]

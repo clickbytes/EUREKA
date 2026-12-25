@@ -178,3 +178,12 @@ The owner has no training in this field and asked the coordinator to decide. Eac
 **Lesson:** a second reader found necessary changes in every one of the five notes. Shortening a statement can remove the condition that makes it true.
 
 **Next:** merge the STO branch if the owner agrees. Then an outside physicist is worth more than another internal round.
+
+## 13 · Merge and one question · 2026-12-25
+
+The owner agreed to the merge and to the plan of five workers.
+
+**Outcome of 13:** STO `main` is corrected (`1e99ddb`). The package for a physicist is cut to [one question](../../experiments/R431/package.md). [Session 57](../../FINDINGS/session-57.md)
+**Lesson:** build the document before a release. Every test passed while a table row was missing from the page.
+
+**Next:** outside opinion, if the owner sends the page. Inside, the only calculation worth doing first is a careful version of R432.

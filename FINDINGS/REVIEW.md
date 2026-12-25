@@ -411,3 +411,8 @@ The following statements are narrower than their evidence entries. These specifi
 | E-380 | CONDITIONAL | [R425](../experiments/R425/NOTES.md) · [plan](../experiments/R425/PLAN.md) · [check](../experiments/R425/check.py) | [Independent review](../experiments/R425/review.md), corrections applied, not read again |
 | E-381 | CONDITIONAL | [R426](../experiments/R426/NOTES.md) · [plan](../experiments/R426/PLAN.md) · [check](../experiments/R426/check.py) | [Independent review](../experiments/R426/review.md), corrections applied, not read again |
 | E-382 | CONDITIONAL | [R427](../experiments/R427/NOTES.md) · [plan](../experiments/R427/PLAN.md) · [check](../experiments/R427/check.py) | [Independent review](../experiments/R427/review.md), corrections applied, not read again |
+| E-383 | CONDITIONAL | [R428](../experiments/R428/NOTES.md) · [plan](../experiments/R428/PLAN.md) | [Coordinator](../experiments/R428/RUN-001.md) accepted each edit; not read again |
+| E-384 | CONDITIONAL | [R429](../experiments/R429/NOTES.md) · [plan](../experiments/R429/PLAN.md) | [Coordinator](../experiments/R429/RUN-001.md) repeated tests and build after the repair |
+| E-385 | CONDITIONAL | [R430](../experiments/R430/NOTES.md) · [plan](../experiments/R430/PLAN.md) | None |
+| E-386 | CONDITIONAL | [R431](../experiments/R431/NOTES.md) · [plan](../experiments/R431/PLAN.md) | [Independent review](../experiments/R432/review.md); rewritten, not read again |
+| E-387 | CONDITIONAL | [R432](../experiments/R432/review.md) · [plan](../experiments/R432/PLAN.md) · [check](../experiments/R432/check.py) | [Coordinator's check](../experiments/R432/check.py) |
