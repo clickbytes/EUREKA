@@ -85,3 +85,7 @@ Później tego dnia: prośby nr 124, 15 i 11 **scalone** za Twoją zgodą. Co da
 | Hel i deuter z polem kwadratowym | Policzone i sprawdzone drugim programem. Zmiana o 1 % **słabo pasuje do pomiarów, ale nie jest wykluczona**. Wpis czeka jako [prośba nr 125](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/125). | **Twoje „tak” lub „nie”.** |
 | Liczba c (punkt 7) | Hel nie rozstrzyga między c = 0 a c = 2/7. | Twój wybór; można też zostawić otwarte. |
 | Publikacja (punkty 2, 3) | Bez zmian: strona publiczna jest z 16 grudnia. | Twoja decyzja. |
+
+## Stan 25 grudnia, po publikacji
+
+Prośby nr 125 i 126 **scalone**. Liczba c **zostaje otwarta**, wpisane do STO. Nowy dokument i strona publiczna są **opublikowane** z wersji 7933ea2. Strona jest teraz brana z gałęzi `gh-pages`; po odblokowaniu płatności trzeba w ustawieniach stron przywrócić źródło „GitHub Actions”. Co dalej: [następna godzina](../../docs/NEXT-HOUR-PL.md).
