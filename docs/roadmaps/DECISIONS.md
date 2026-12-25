@@ -305,3 +305,11 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Outcome:** [Session 68](../../FINDINGS/session-68.md). STO pull request 123 is open.
 **Lesson:** a correction in one row is not enough. The reviewer found several other places that still told the old story.
 **Next:** the owner's yes or no on pull request 123 and on c.
+
+## 25 · 2026-12-25 · Read before asking
+
+**Chosen:** settle by reading and calculation whatever the list of questions said could be settled that way.
+**Why:** a physicist's time should not go to things we can look up; and pull request 123 quoted numbers that no single program had reproduced.
+**Outcome:** [Session 69](../../FINDINGS/session-69.md). A newer measurement strengthened the exclusion. The N12 numbers needed the strange quark.
+**Lesson:** when a formula defines a quantity for all quarks, check that the number beside it includes them all.
+**Next:** the owner's yes or no on pull request 123 and on c.

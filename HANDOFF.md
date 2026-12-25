@@ -1921,3 +1921,11 @@ Last change of the day: [R475's proposal](experiments/R475/proposal.md) was revi
 Replay: `.venv/bin/python -B experiments/R481/check.py`, the same for R482, R483, R484, and `experiments/R482/review_check.py`. STO: `workstation/sto-ci.sh research/n4-solar-free-fall` in RESEARCH-INFRA.
 
 Open: the owner's choice of c ([variants](experiments/R482/WARIANTY-PL.md)); the N12 numbers are not computed in STO; the `o6-bounds` figure is not redrawn. **Next action:** the owner decides on pull request 123.
+
+## 2026-12-25 · Session 69 · R485 to R489
+
+[Summary](FINDINGS/session-69.md). Evidence E-440 to E-444 (E-441 corrects E-414, E-418, E-421). Plan 6dbd646. STO pull request 123 at f8a654a3e8e320b1c282dcf8aaa01ef213d12dce, open, not merged; it cites EUREKA 53c00a3488bc6f4d72c4b3551ab1b99b9364fd9d. Nothing sent to anyone.
+
+Replay: `.venv/bin/python -B experiments/R486/check.py`, the same for R487, R488, R489 (R489 takes about a minute). STO: `workstation/sto-ci.sh research/n4-solar-free-fall` in RESEARCH-INFRA.
+
+Open: the owner's choice of c; the `o6-bounds` figure in STO is not redrawn; the program of R486 is not in STO; journal texts of the two thorium papers. **Next action:** the owner decides on pull request 123.
