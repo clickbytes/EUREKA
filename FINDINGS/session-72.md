@@ -12,3 +12,5 @@
 | Can the corrected bounds of arXiv:2403.09325 be reproduced? | Not from our inputs. | E-457 · [R502](../experiments/R502/NOTES.md) |
 
 **Limits.** No physicist has read this. The lattice result uses one lattice spacing for its new ensembles and extrapolates from 200 MeV; the two methods of extrapolation do not bracket the uncertainty. Nothing was sent to any author; that is the owner's decision.
+
+**Added the same night (E-464, [R509](../experiments/R509/NOTES.md), not reviewed).** Letting the baryon density follow the electron mass changes no case for the newest helium value. With the PDG value one frozen-1 % case becomes marginal or passes.

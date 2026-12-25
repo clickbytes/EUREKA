@@ -1957,3 +1957,5 @@ Open: the owner's choice of c; the public STO document is of 16 December; the de
 [Summary](FINDINGS/session-72.md). Evidence E-457 to E-463 (E-459 not performed). Nothing merged to STO, nothing sent. Replay: `check.py` of R503, R505, R506, R507, R508.
 
 Open: erratum of arXiv:2403.09325 not opened; code of arXiv:2402.08626 not seen. **Next action:** the owner's decision on the STO note and on writing to the authors.
+
+Added after session 72: E-464 (R509, not reviewed). A draft question to the authors of arXiv:2402.08626 is in correspondence/, not sent.
