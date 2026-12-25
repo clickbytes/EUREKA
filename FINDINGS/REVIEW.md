@@ -448,7 +448,7 @@ The following statements are narrower than their evidence entries. These specifi
 | E-417 | CONDITIONAL | [R462](../experiments/R462/NOTES.md) · [plan](../experiments/R462/PLAN.md) · [check](../experiments/R462/check.py) | None |
 | E-418 | CONDITIONAL | [R463](../experiments/R463/NOTES.md) · [plan](../experiments/R463/PLAN.md) · [check](../experiments/R463/check.py) | [Independent review](../experiments/R466/review.md) with [its own integration](../experiments/R466/check.py) |
 | E-419 | CONDITIONAL | [R464](../experiments/R464/review.md) · [plan](../experiments/R464/PLAN.md) · [check](../experiments/R464/check.py) | It is itself the review of [R458](../experiments/R458/NOTES.md) |
-| E-420 | CONDITIONAL | [R465](../experiments/R465/NOTES.md) · [plan](../experiments/R465/PLAN.md) | Quotes verified in [R466](../experiments/R466/review.md); the N4 consequence is an open question |
+| E-420 | CONDITIONAL | [R465](../experiments/R465/NOTES.md) · [plan](../experiments/R465/PLAN.md) | Quotes verified in [R466](../experiments/R466/review.md); the N4 question was answered in [R468](../experiments/R468/NOTES.md) |
 | E-421 | CONDITIONAL | [R466](../experiments/R466/review.md) · [plan](../experiments/R466/PLAN.md) · [check](../experiments/R466/check.py) | It is itself the review of [R463](../experiments/R463/NOTES.md) |
 | E-422 | CONDITIONAL | [R467](../experiments/R467/SUMMARY-PL.md) · [plan](../experiments/R467/PLAN.md) · [check](../experiments/R467/check.py) | None; a summary |
 | E-423 | CONDITIONAL | [R468](../experiments/R468/NOTES.md) · [plan](../experiments/R468/PLAN.md) · [check](../experiments/R468/check.py) | [Hostile review](../experiments/R470/review.md) with [its own recomputation](../experiments/R470/check.py); confidence high; no physicist has read it |
@@ -458,8 +458,8 @@ The following statements are narrower than their evidence entries. These specifi
 | E-427 | CONDITIONAL | [R472](../experiments/R472/NOTES.md) · [plan](../experiments/R472/PLAN.md) · [check](../experiments/R472/check.py) | None; a summary |
 | E-428 | CONDITIONAL | [R473](../experiments/R473/NOTES.md) · [plan](../experiments/R473/PLAN.md) · [check](../experiments/R473/check.py) | [Independent review](../experiments/R478/review.md) with its own fit; one row downgraded |
 | E-429 | REFUTED | [R474](../experiments/R474/NOTES.md) · [plan](../experiments/R474/PLAN.md) · [check](../experiments/R474/check.py) | Central claim refuted by [R479](../experiments/R479/review.md); see E-434. The source reading itself holds |
-| E-430 | CONDITIONAL | [R475](../experiments/R475/NOTES.md) · [plan](../experiments/R475/PLAN.md) | None; built from reviewed notes |
-| E-431 | CONDITIONAL | [R476](../experiments/R476/NOTES.md) · [plan](../experiments/R476/PLAN.md) · [check](../experiments/R476/check.py) | None; not independent |
+| E-430 | CONDITIONAL | [R475](../experiments/R475/NOTES.md) · [plan](../experiments/R475/PLAN.md) | Not independently reviewed; its ephemeris sentence was removed after [R479](../experiments/R479/review.md) |
+| E-431 | CONDITIONAL | [R476](../experiments/R476/NOTES.md) · [plan](../experiments/R476/PLAN.md) · [check](../experiments/R476/check.py) | None; not independent; carries the correction of [R479](../experiments/R479/review.md) |
 | E-432 | CONDITIONAL | [R477](../experiments/R477/NOTES.md) · [plan](../experiments/R477/PLAN.md) | None; a status note |
 | E-433 | CONDITIONAL | [R478](../experiments/R478/review.md) · [plan](../experiments/R478/PLAN.md) · [check](../experiments/R478/check.py) | It is itself the review of [R473](../experiments/R473/NOTES.md) |
 | E-434 | CONDITIONAL | [R479](../experiments/R479/review.md) · [plan](../experiments/R479/PLAN.md) · [check](../experiments/R479/check.py) | It is itself the review of [R474](../experiments/R474/NOTES.md); corrects E-429 |

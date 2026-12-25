@@ -140,3 +140,5 @@ The [review](review.md) confirmed the algebra and the portal numbers ([its check
 3. **STO's "3 to 6 times above N2".** Not a like-for-like comparison: STO's reviewer used a charge of 0.083 and spoke of the coupling. Fair wording: STO marks the equivalence-principle bound "not computed, and not shown to pass". Our estimate, for the portal: the coupling is up to 6 times over the limit at the lower edge (du/dΦ up to 39 times N2), falling to about 1 at the upper edge; with Λ/M_Pl fixed the factors are 2.4 and 0.38. Phases near a zero of the field pass.
 4. **H₀.** This note uses 67.4 and R448 uses 70; the numbers differ by about 4 %. The Earth-charge correction of R448 (0.081 with binding) was not propagated here.
 5. "For any u(φ)" needs V ≥ 0 and a stated c.
+
+*Note from the second ledger (2026-12-25, [LEDGER-2](../R453/LEDGER-2.md)):* [R454](../R454/NOTES.md) replaces 0.77 by 0.62 and "about 93 %" by 76 % (84 % with the induced mass, [R459](../R459/review.md)).

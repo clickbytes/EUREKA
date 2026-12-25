@@ -29,3 +29,5 @@ Today `proofs/quadratic_field.py` implies c = 0 and N4 implies a tuned negative 
 ## Not in this proposal
 
 The vacuum-energy premise (any light field coupled to the Higgs needs its induced mass cancelled; standard tuning) and the passage on the ceiling ([R461](../R461/proposal.md), part A).
+
+*Note (2026-12-25):* "about 6 × 10⁻⁵" is the single-test value for a long range. The joint two-parameter fit gives 3.1 × 10⁻⁵, hard limits 5.4 × 10⁻⁵ ([R473](../R473/NOTES.md), [R478](../R478/review.md)). This file is not independently reviewed.

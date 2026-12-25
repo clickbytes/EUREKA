@@ -95,3 +95,5 @@ The [review](../R471/review.md) rederived the source term and reproduced every n
 3. I_e = 0.186 assumes neutrinos decoupled; it is 0.131 if they stayed at the photon temperature.
 4. **Vacuum energy.** If v depends on the field, the Higgs potential and loops give the field a mass of order 10⁻⁶ eV at C = 0.25, against the 10⁻²⁹ eV the row needs. This is the standard tuning problem of any light field coupled to the Higgs. It is an unstated premise, not a refutation. Whether the model STO imports cancels the tree term was recalled from memory and not opened.
 5. The value 2/7 for the portal holds only below the charm mass; the rough thresholds row is affected, nothing else.
+
+*Note from the second ledger (2026-12-25, [LEDGER-2](../R453/LEDGER-2.md)):* the proposed premise in the body says "about 1.3 times"; in force is the range 1.1 to 1.3.

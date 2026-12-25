@@ -130,3 +130,5 @@ The [review](../R466/review.md) rederived the induced mass and reproduced every 
 2. **"For c = 0 N12 stands" holds at the smallest C the row allows.** C has no upper bound in STO; at C = 3 the envelope is 0.80 to 0.88 of the free value.
 3. **Electron-positron annihilation is not small**, and c = 0 does not remove it (electrons follow v fully). The reviewer's first-order estimate is a shift of the frozen value by −28 % (c = 0) to −36 % (portal) at C = 0.25. The tables here start after annihilation and are not affected, but STO's "same shift at nucleosynthesis" does not hold: the shift at nucleosynthesis is about 1.3 to 1.4 times the later frozen value. Estimate only; not integrated.
 4. Neutrino masses add at most 0.2 % at C = 0.25.
+
+*Note from the second ledger (2026-12-25, [LEDGER-2](../R453/LEDGER-2.md)):* item 3 of "After review" quotes first-order values (−28 %, −36 %, 1.3 to 1.4); the integration of [R469](../R469/NOTES.md) gives −25 %, −31 % and 1.1 to 1.3.

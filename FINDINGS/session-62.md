@@ -7,7 +7,7 @@ Three workers, one reviewer, one coordinator.
 | Question | Answer | Evidence |
 |---|---|---|
 | Do the notes of sessions 58 to 61 agree on their shared numbers? | The physics holds. Five conflicts and fourteen stale sentences were found; each affected note now ends with a reader's note. | E-408 · [R453](../experiments/R453/NOTES.md) |
-| Which masses in STO's N12 window pass free fall? | No definite set: the field's phase today cannot be predicted. A fraction passes (portal: 10 % at the lower edge, 76 % at the upper). | E-409 · [R454](../experiments/R454/NOTES.md) |
+| Which masses in STO's N12 window pass free fall? | No definite set: the field's phase today cannot be predicted. A fraction passes (portal: 10 % at the lower edge, 76 % at the upper; free field, see session 63). | E-409 · [R454](../experiments/R454/NOTES.md) |
 | Can STO compute its methanol and Oklo rows? | Yes; done with tests on the proposed branch. | E-410 · [R455](../experiments/R455/NOTES.md) |
 | Do R450 and R452 hold? | R450 yes. R452 overstated three passages; rewritten. | E-411 · [R456](../experiments/R456/review.md) |
 | What next? | A ranked list in Polish. | E-412 · [R457](../experiments/R457/NOTES-PL.md) |
