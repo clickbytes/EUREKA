@@ -187,3 +187,18 @@ The owner agreed to the merge and to the plan of five workers.
 **Lesson:** build the document before a release. Every test passed while a table row was missing from the page.
 
 **Next:** outside opinion, if the owner sends the page. Inside, the only calculation worth doing first is a careful version of R432.
+
+## 14 · Test the leftover-potential lead ourselves · 2026-12-25
+
+The owner decided not to ask a physicist for now and asked for three more hours of work. The page is kept in [correspondence](../../correspondence/README.md), on hold.
+
+| Option | Judgement |
+|---|---|
+| Careful version of the R432 estimate (R433 to R437) | Can fail in three separate ways. If it stands, STO's drift has a worked model with a number near the clock limit. |
+| Repair STO pull requests 11 and 15 | Ready, but changes nothing else. Later. |
+| A finite closed history with a bounce | Not needed for the local closure chosen in decision 12. Later. |
+
+**Chosen: the first**, with a reading of the published limits beside it, and local checks for this repository first.
+
+**Outcome of 14:** the lead is narrowed. The potential and the motion are confirmed, but the Oklo reactor limit, which our own R317 already had and R426 and R432 forgot, puts the drift 25 to 50 times below the clock limit unless a start is finely tuned. The equality of the copies is not a tuning; gravity is the weak point. [Session 58](../../FINDINGS/session-58.md)
+**Lesson:** before a new estimate, run it against every limit already in the repository, not only the one it was built to meet.
