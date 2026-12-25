@@ -265,3 +265,11 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Outcome:** [Session 63](../../FINDINGS/session-63.md). The share in the proton mass is known. The effect on Oklo is not, and cannot be settled by reading.
 **Lesson:** a field with a quadratic coupling is never free in a universe with matter. Check the induced mass first.
 **Next:** the baryon-induced mass in STO's N12, for both couplings, as one bounded question.
+
+## 20 · 2026-12-25 · The induced mass and the number c
+
+**Chosen:** compute the mass that cosmic matter gives STO's quadratic field; read what STO fixes about the common mass scale; review both and the strange-quark note.
+**Why:** a reviewer found the induced mass, and three results of the day depended on a number we had been choosing ourselves.
+**Outcome:** [Session 64](../../FINDINGS/session-64.md). STO does not fix the number. This is now the first open question about STO's content, ahead of any further calculation.
+**Lesson:** before computing a consequence of a text, check that the text fixes the inputs.
+**Next:** two bounded questions, both waiting behind the owner's choice of c: free-fall limits with the Sun as source (opened, not from memory) against N4; the electron-positron shift integrated.

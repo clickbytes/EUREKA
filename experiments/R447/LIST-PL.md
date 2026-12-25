@@ -34,3 +34,12 @@ Prośba nr 122 w STO zawiera teraz także obliczenie dwóch wierszy (metanol i O
 - Prośba nr 122 w STO przeszła drugą, wrogą recenzję (R460): żadna liczba nie była błędna, dwie drobne usterki poprawiono. Rekomendacja recenzenta i moja: scalić.
 - Zdanie o „suficie” (punkt 6) jest gotowe jako tekst: [propozycja](../R461/proposal.md), część A.
 - Kwark dziwny (R458): jego udział w masie protonu jest znany i dodatni; granica z zegarów to wtedy 1,09–1,11 × 10⁻¹⁶ na rok zamiast 1,04. Natomiast jego wpływu na wynik z Oklo nikt nie umie policzyć, nawet co do znaku.
+
+## Dopisane po sesji 64
+
+| Nr | Decyzja | Co się zmieni | Rekomendacja | Gdzie |
+|---|---|---|---|---|
+| 7 | Ustalić w STO, jak skala Λ zmienia się względem masy Plancka | Dziś różne wiersze STO zakładają po cichu różne wartości tej liczby (0 w jednym, −0,093 w innym). Od niej zależy „sufit” i okno N12. | **Tak: to decyzja o treści teorii, którą może podjąć tylko właściciel.** Przygotujemy warianty z konsekwencjami. | [R465](../R465/NOTES.md) |
+| 8 | Dopisać w N12, że pole traktuje się jako swobodne | Czytelnik dowie się, że pominięto masę, którą polu nadaje materia, i kiedy to wolno. | **Tak.** Jedno zdanie, gotowe. | [R463](../R463/NOTES.md) |
+
+Podsumowanie całego dnia po polsku: [R467](../R467/SUMMARY-PL.md).

@@ -441,8 +441,13 @@ The following statements are narrower than their evidence entries. These specifi
 | E-410 | CONDITIONAL | [R455](../experiments/R455/NOTES.md) · [plan](../experiments/R455/PLAN.md) | Coordinator read the diff; STO's own tests |
 | E-411 | CONDITIONAL | [R456](../experiments/R456/review.md) · [plan](../experiments/R456/PLAN.md) · [check](../experiments/R456/check.py) | It is itself the review of [R450](../experiments/R450/NOTES.md) and [R452](../experiments/R452/NOTES.md) |
 | E-412 | CONDITIONAL | [R457](../experiments/R457/NOTES-PL.md) · [plan](../experiments/R457/PLAN.md) | None; a list |
-| E-413 | NEEDS_REVIEW | [R458](../experiments/R458/NOTES.md) · [plan](../experiments/R458/PLAN.md) · [check](../experiments/R458/check.py) | None. Reading task, sources read in part |
+| E-413 | CONDITIONAL | [R458](../experiments/R458/NOTES.md) · [plan](../experiments/R458/PLAN.md) · [check](../experiments/R458/check.py) | [Independent review](../experiments/R464/review.md), corrections applied, not read again |
 | E-414 | CONDITIONAL | [R459](../experiments/R459/review.md) · [plan](../experiments/R459/PLAN.md) · [check](../experiments/R459/check.py) | It is itself the review of [R454](../experiments/R454/NOTES.md) |
 | E-415 | CONDITIONAL | [R460](../experiments/R460/review.md) · [plan](../experiments/R460/PLAN.md) · [check](../experiments/R460/check.py) | It is itself the review of the STO proposal |
 | E-416 | CONDITIONAL | [R461](../experiments/R461/NOTES.md) · [plan](../experiments/R461/PLAN.md) | Passage B is affected by [R459](../experiments/R459/review.md) |
 | E-417 | CONDITIONAL | [R462](../experiments/R462/NOTES.md) · [plan](../experiments/R462/PLAN.md) · [check](../experiments/R462/check.py) | None |
+| E-418 | CONDITIONAL | [R463](../experiments/R463/NOTES.md) · [plan](../experiments/R463/PLAN.md) · [check](../experiments/R463/check.py) | [Independent review](../experiments/R466/review.md) with [its own integration](../experiments/R466/check.py) |
+| E-419 | CONDITIONAL | [R464](../experiments/R464/review.md) · [plan](../experiments/R464/PLAN.md) · [check](../experiments/R464/check.py) | It is itself the review of [R458](../experiments/R458/NOTES.md) |
+| E-420 | CONDITIONAL | [R465](../experiments/R465/NOTES.md) · [plan](../experiments/R465/PLAN.md) | Quotes verified in [R466](../experiments/R466/review.md); the N4 consequence is an open question |
+| E-421 | CONDITIONAL | [R466](../experiments/R466/review.md) · [plan](../experiments/R466/PLAN.md) · [check](../experiments/R466/check.py) | It is itself the review of [R463](../experiments/R463/NOTES.md) |
+| E-422 | CONDITIONAL | [R467](../experiments/R467/SUMMARY-PL.md) · [plan](../experiments/R467/PLAN.md) · [check](../experiments/R467/check.py) | None; a summary |
