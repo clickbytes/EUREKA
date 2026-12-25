@@ -232,3 +232,15 @@ Session 58 ended on a limit we had forgotten. The second round asks what that li
 **Lesson:** "the text does not say X" is a claim like any other. Search the whole repository, and have it checked, before it is written down.
 
 **Next:** the owner's [list](../../experiments/R447/LIST-PL.md).
+
+## 17 · A ceiling on the drift · 2026-12-25
+
+R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √(1 + w₀) per year. The two inputs are the free-fall bound and the field's kinetic energy. Neither depends on the copy model.
+
+| Option | Judgement |
+|---|---|
+| Ask whether that ceiling holds for any single light field with a linear coupling, then for a quadratic one, and whether it is in print (R448 to R452) | Uses STO's own numbers N2 and N5. Can fail. If it holds, it says how much room the clocks still have. |
+| Put the methanol and Oklo rows into STO's proofs | Useful, small, waits for the owner's answer on pull request 122. |
+| The reconstruction queue (P098, P071) | A different programme; not mixed into this session. |
+
+**Chosen: the first.**

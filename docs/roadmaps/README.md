@@ -17,6 +17,10 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | 11 | Is everything ready to change STO, and can a finite clock work? [R421](../../experiments/R421/NOTES.md), [R422](../../experiments/R422/NOTES.md) | finished: patches repaired and tested; yes, but its wall carries the trace |
 | 12 | What should STO say after the audit? [R423](../../experiments/R423/NOTES.md) to [R427](../../experiments/R427/NOTES.md) | finished: corrected |
 | 13 | Are the corrections fit for STO `main`, and what should a physicist be asked? [R428](../../experiments/R428/NOTES.md) to [R432](../../experiments/R432/review.md) | finished: merged; one question ready, not sent |
+| 14 | Does the leftover-potential lead of R432 stand? [R433](../../experiments/R433/NOTES.md) to [R437](../../experiments/R437/NOTES.md) | finished: narrowed; no drift near the clock limit without tuning |
+| 15 | What is the Oklo limit worth, and what could test below it? [R438](../../experiments/R438/NOTES.md) to [R442](../../experiments/R442/review.md) | finished: a range of two orders; the thorium clock, if its sensitivity holds |
+| 16 | What is established about the thorium number, and are STO's bounds right? [R443](../../experiments/R443/NOTES.md) to [R447](../../experiments/R447/NOTES.md) | finished: not established; bounds right, six plan figures stale; our Oklo claim corrected |
+| 17 | Is there a ceiling on the drift from free fall and the expansion alone? [R448](../../experiments/R448/PLAN.md) to [R452](../../experiments/R452/PLAN.md) | open |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 
