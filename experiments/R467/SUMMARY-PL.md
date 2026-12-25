@@ -1,6 +1,6 @@
 # R467 · Podsumowanie dnia 25 grudnia 2026 (dla właściciela)
 
-[Plan](PLAN.md) · koordynator · sesje 58–67 · nikt z zewnątrz tego nie czytał · wersja po kontroli spójności ([druga księga](../R453/LEDGER-2.md))
+[Plan](PLAN.md) · koordynator · sesje 58–67, stan decyzji po sesji 68 · nikt z zewnątrz tego nie czytał · wersja po kontroli spójności ([druga księga](../R453/LEDGER-2.md))
 
 Słowniczek: **dryf** to powolna zmiana w czasie stosunku dwóch skal masy (v i Λ), którą STO dopuszcza i którą mierzą zegary atomowe. **Oklo** to naturalny reaktor jądrowy sprzed 1,8 mld lat; jego ślady mówią, jak bardzo ten stosunek mógł się zmienić od tamtej pory. **Swobodny spadek** to pomiar, czy różne materiały spadają jednakowo. **Pole** to hipotetyczny nośnik zmiany; **liniowe** albo **kwadratowe** mówi, jak zmiana zależy od wartości pola.
 
@@ -35,13 +35,13 @@ Błędy wykryto przy ponownym sprawdzaniu, w większości przez niezależnych re
 
 Pełna lista z numerami: [LIST-PL](../R447/LIST-PL.md). Najważniejsze (numery jak na liście):
 
-- **Punkt 1. Scalić poprawki do STO (prośba nr 122)?** Polecam: tak. Dwie recenzje gałęzi (R451, R460), testy przechodzą (220), dokument się buduje w lokalnym CI.
-- **Punkt 9. Dopisać w STO, że scenariusz N4/N10 dla pola liniowego jest wykluczony?** Polecam: tak. To najważniejsza poprawka merytoryczna dnia. Przygotujemy ją jako osobną prośbę.
-- **Punkt 7. Ustalić w STO liczbę z ustalenia 2.** To decyzja o treści teorii; możemy przygotować warianty z konsekwencjami.
-- **Punkty 2 i 3. Publikacja dokumentu i płatność na GitHubie.** Polecam: publikować po punkcie 1; najlepiej po odblokowaniu płatności, a jeśli to potrwa, z lokalnego CI.
+- **Punkt 1 jest zrobiony:** prośba nr 122 jest scalona, testy po scaleniu przechodzą (220).
+- **Punkt 9. Dopisać w STO, że scenariusz N4/N10 dla pola liniowego jest wykluczony?** Polecam: tak. To najważniejsza poprawka merytoryczna dnia. Jest gotowa jako osobna prośba (@@PR@@), razem z punktami 8 i 10; czeka na Twoją decyzję.
+- **Punkt 7. Ustalić w STO liczbę z ustalenia 2.** To decyzja o treści teorii. Warianty z konsekwencjami: [WARIANTY-PL](../R482/WARIANTY-PL.md). Na teraz polecam zostawić tę liczbę otwartą i napisać to wprost.
+- **Punkty 2 i 3. Publikacja dokumentu i płatność na GitHubie.** Polecam: publikować po decyzji w punkcie 9; najlepiej po odblokowaniu płatności, a jeśli to potrwa, z lokalnego CI.
 
 Gotowe teksty dopisków po recenzji: [R475, recenzja](../R475/review.md). O suficie gotowa jest tylko część A [propozycji R461](../R461/proposal.md); część B nie jest gotowa.
 
 ## Czego nie zrobiono
 
-Żaden fizyk tego nie czytał. Strona z pytaniem do fizyka leży w `correspondence/` i nie została wysłana. Prace źródłowe czytano w części, nie w całości. W STO nic nie zmieniono poza gałęzią z propozycją.
+Żaden fizyk tego nie czytał. Strona z pytaniem do fizyka leży w `correspondence/` i nie została wysłana. Prace źródłowe czytano w części, nie w całości. W głównej wersji STO jest prośba nr 122 (scalona za zgodą właściciela); druga prośba czeka.
