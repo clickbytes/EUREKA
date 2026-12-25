@@ -1,0 +1,9 @@
+# R365 · Independent check of what the ratios preserve
+
+E-320 · 2026-12-25 UTC. The R369 worker read [the note](NOTES.md) and [plan](PLAN.md) at 02:38:35. At 02:38:43 the worker ran `.venv/bin/python -B experiments/R365/check.py` and independently checked the rational normalization below. Both passed.
+
+**Second derivation.** Use the sum S=a+b+d as the common unit and record the triple x/S. The components sum to one. Equal triples imply x′=(S′/S)x. With s=b/a and t=d/a the normalized triple is (1,s,t)/(1+s+t). Its first component is positive, so dividing the second and third components by the first recovers (s,t). For example (2,6,10) and (3,9,15) both give (1/9,1/3,5/9). This proves the equivalence in both directions. The positive scaling action is free even when the three components are equal. The zero triple has full stabilizer and must be separated on the extended domain.
+
+**Controls and corrections to tempting extensions.** The two-ratio proof requires physical tags. Removing tags identifies (1,2,4) and (2,1,4) by permutation even though their ordered reports differ. With tags but without collinearity, send the first ray along +x and the second along −x. A detector moving at 3c/5 along +x multiplies those frequencies by 1/2 and 2, respectively. Their ratio changes by a factor of four. Only a change of receiver at a fixed event is used here. If the detector itself is part of the tensor description, simultaneous transformation of both arguments of the frequency contraction always preserves the reading. Finally, two real ratios are a convenient complete report. No claim of minimal cardinality among arbitrary encodings follows from losing one specified channel.
+
+**Verdict.** Conditional pass for F01–F05. No equation correction required. The domain, calibration and direction assumptions determine which report is complete.

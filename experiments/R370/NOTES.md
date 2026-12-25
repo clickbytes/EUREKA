@@ -22,7 +22,7 @@ The inferred raw a includes any gain κ of B relative to A. Writing a=κ f(b), t
 
 ## F03 · Exactly which equality selects a clock law?
 
-Use a reading corrected for the fixed gain, so a now denotes f. Direct substitution yields
+Use a reading corrected for the fixed gain, so a now denotes f and X,Y now denote X_raw/κ and κY_raw. Direct substitution yields
 
     d² = a²/(1−b²).
     X=Y   ⇔   d=1   ⇔   a=√(1−b²).
@@ -33,7 +33,7 @@ A single equality at b₀ does not impose a continuum of laws. Multiplying the m
 
 ## F04 · Reconstruct the chart and vary its labels
 
-Translate to the intersection event L=h₀=0, allowing extrapolated inertial lines. For an event (t,x) to B's right, the B readings of emission and reception obey
+Translate the origin to the event on B at t=0. In this paragraph use x for x_original−L and h for h_original−h₀, leaving A at −L. This also covers b=0 when distinct parallel tracks never intersect. For an event (t,x) to B's right, the B readings of emission and reception obey
 
     h₋ = a(t−x/s)/(1−b),   h₊ = a(t+x/s)/(1+b).
 
@@ -51,3 +51,5 @@ For b=tanh η, L_b=d(η)B(η), where B is the unit-scale matrix. Direct matrix m
 A second field could still propagate at speed s/2 in A's diagram. Even with d=1, a B chart assigns its forward ray speed s(1/2−b)/(1−b/2). At b=3/5 the signed speed is −s/7. If this field has a fixed background rest direction, identical local laws under an active boost of the apparatus alone have not followed. A material medium is a separate possibility. A velocity observation in a medium alone cannot demonstrate a preferred fundamental law.
 
 **Open edge.** Which multi-clock signal combinations cancel unknown individual gains, and which scale laws can they never distinguish? Compare echo products, ratios along loops, and an independent physical calibration.
+
+**Review correction.** The original translation to an intersection fails for b=0, L>0. The local translation above and gain-corrected X,Y address both review points.
