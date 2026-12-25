@@ -152,3 +152,12 @@ The owner asked for one more hour of work while the decisions wait.
 **Lesson:** name the exact paper. We credited the oscillating example to the wrong one, and both reviewers caught it.
 
 **Next:** the author's answers. More work here would no longer make decision 3 easier.
+
+## 11 · Check that everything is ready · 2026-12-25
+
+The owner asked for a full analysis of the four next steps before any change. Two of them needed no answer from the owner: the finite clock (R421) and a rehearsal of the patches (R422).
+
+**Outcome of 11:** the finite clock works in a model, and its wall carries the trace. The patches had gaps and are repaired. The letter has a new question. [Session 55](../../FINDINGS/session-55.md)
+**Lesson:** rehearse a change for every answer the author may give, not only for the one we recommend.
+
+**Next:** the author's answers, now with one more question, on O2. Then STO, then P186, then the letter.
