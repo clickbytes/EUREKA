@@ -32,7 +32,7 @@ footer span{float:right}
 <section><header>EUREKA &nbsp; / &nbsp; OBJECTIVE RECONSTRUCTION &nbsp; / &nbsp; 25 DEC 2026 &nbsp; / &nbsp; REVISION 1</header>
 <h1>What can an objective record establish?</h1>
 <p class="lead">Two observers can agree on the physical events that occurred, describe them in different coordinates and still disagree about what would have happened in a different experiment. Which equations connect those three statements?</p>
-<div class="eq"><strong>Central result</strong><br>Transporting a law on all candidate histories gives a physical symmetry when the transformation preserves every fixed input. Transporting the accepted readings alone leaves the rejected histories undetermined.</div>
+<div class="eq"><strong>Central result</strong><br>If a transformation preserves the law’s verdict on all candidates and fixes every input, it preserves the solution set. Symmetry of observed readings alone need not imply this.</div>
 <h2>A small experiment</h2>
 <p>Imagine two particles of equal mass, one blue and one gold. They meet and leave with opposite momenta. A detector summing the momenta cannot tell whether the blue particle went straight through or returned. A second detector identifying the colour can tell. The first detector could agree with every prediction it was designed to check and still miss a change in the collision law.</p>
 <h2>How far the construction goes</h2>
@@ -66,9 +66,9 @@ footer span{float:right}
 
 <section><header>03 &nbsp; / &nbsp; PHYSICAL SYMMETRY &nbsp; / &nbsp; R384, R393, R395, R402, R403</header>
 <h1>What a boost must preserve</h1>
-<p>Let B contain the fixed inputs, including any boundary data being held fixed. H ranges over candidate histories, even those a law rejects. Let Φ(B,H) take the values zero and one. Write S(B) for the accepted set. Assume invertible transport g and the following condition over the entire domain.</p>
+<p>Let B contain the fixed inputs, including any boundary data being held fixed. H ranges over candidate histories, even those a law rejects. Let Φ(B,H) take the values zero and one. Write S(B) for the accepted set. Let a group act invertibly on inputs and histories. For each element g impose the following condition over the entire domain.</p>
 <div class="eq">Φ(gB,gH) = Φ(B,H) &nbsp; ⇒ &nbsp; S(gB) = gS(B).<br>If gB=B then gS(B)=S(B).</div>
-<p>Apply the equality to every accepted H to get one inclusion. Apply it with g⁻¹ to get the other. Conversely, an invariant solution set at B extends over its orbit by S(gB)=gS(B), since two maps to the same input differ by a symmetry fixing B. Extending an already specified law requires checking that it agrees with this construction.</p>
+<p>Apply the equality to every accepted H to get one inclusion. Apply it with g⁻¹ to get the other. Conversely, an invariant solution set at B extends over its orbit by S(gB)=gS(B), since two maps to the same input differ by a symmetry fixing B. An existing law must agree with this extension. A symmetry can still act trivially on physical states if it only changes their description.</p>
 <h2>Can measurements supply the missing implication?</h2>
 <p>Suppose the joint observation O obeys O(gH)=ρ(g)O(H). Symmetry of O(S) guarantees symmetry of O⁻¹(O(S)). To equate this larger set with S, one needs separation of accepted and rejected candidates. Complete access to the relevant range also matters.</p>
 <p>Let S contain (L,0) and (R,1). Exchange L and R, keeping the bit fixed. A detector reporting only the letter separates both accepted histories. It misses the rejected (R,0), the image of (L,0). The complete letter range is symmetric.</p>
@@ -244,12 +244,13 @@ footer span{float:right}
 <h1>What was checked</h1>
 <p>R365–R420 contain hand derivations, failed branches, exact witnesses, limited symbolic checks and internal reviews by a worker other than the author. The checks test selected expressions. They do not prove every statement of the manuscript. No simulation, raw experimental fit or external peer review was performed.</p>
 <h2>Source and reproducibility</h2>
-<p class="ref">EUREKA base cdbc600. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4, docs/theory.md, docs/correspondence.md, docs/physical-sector-separation.md, proofs/duration.py. The time-matters pin 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 enters as inherited context. All local derivations and the exact protocol commits are indexed in experiments/ORR/registry.md. RUN-001.md gives software versions, checks, corrections and logs. Run .venv/bin/python -u tools/check.py --analytical --pins from the project root.</p>
+<p class="ref">EUREKA base cdbc600. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4, docs/theory.md, docs/bridges.md §2, docs/correspondence.md, docs/physical-sector-separation.md, proofs/duration.py. The time-matters pin 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 enters as inherited context. All local derivations and the exact protocol commits are indexed in experiments/ORR/registry.md. RUN-001.md gives software versions, checks, corrections and logs. Run .venv/bin/python -u tools/check.py --analytical --pins from the project root.</p>
 <h2>Selected literature and review boundaries</h2>
 <p class="ref"><strong>Background structure.</strong> D. Giulini, <a href="https://arxiv.org/abs/gr-qc/0603087">Some remarks on the notions of general covariance and background independence</a>. Conceptual comparison. The predicate argument on page 4 uses its own explicit hypotheses.</p>
 <p class="ref"><strong>Geometry.</strong> J. Ehlers, F. Pirani and A. Schild, <a href="https://doi.org/10.1007/s10714-012-1353-4">The geometry of free fall and light propagation</a>, historical attribution. V. Matveev and A. Trautman, <a href="https://arxiv.org/abs/1302.2329">compatibility of conformal and projective structures</a>, and V. Matveev and E. Scholz, <a href="https://arxiv.org/abs/2001.01494">light-cone and Weyl compatibility</a>, abstract-level comparison. R391 assumes Levi-Civita representatives.</p>
 <p class="ref"><strong>Clocks.</strong> C. Dolby and S. Gull, <a href="https://arxiv.org/abs/gr-qc/0104077">radar time</a>. H. E. Swanson and S. Schlamminger, <a href="https://arxiv.org/pdf/1009.1894#page=3">drift cancellation</a>. G. Gibbons, J. Gomis and C. Pope, <a href="https://arxiv.org/pdf/0707.2174#page=3">directional interval, Eqs. 17–18</a>. B. Botermann et al., <a href="https://arxiv.org/pdf/1409.7951#page=4">lithium data and Eq. 4</a>. Only the last supplies measurement values here.</p>
 <p class="ref"><strong>Fields.</strong> A. Chamseddine and V. Mukhanov, <a href="https://arxiv.org/pdf/1308.5410#page=1">Mimetic Dark Matter, Eq. 1</a>. A gradient-built metric is precedent. Their gravitational dynamics differ. C. Herzog and A. Yarom, <a href="https://arxiv.org/pdf/0906.4810#page=4">conformal sound, Eqs. 2.3–2.10</a>. A. Nicolis, <a href="https://arxiv.org/pdf/1108.2513#page=3">two-component action, Eqs. 9–22</a>. The companion prior.md shows the specialization and its limits.</p>
+<p class="ref"><strong>Scale and phase.</strong> M. Hobson and A. Lasenby, <a href="https://arxiv.org/pdf/2112.09967#page=4">compensator and cycle count, pp. 4–5</a>. C. Wetterich, <a href="https://arxiv.org/pdf/2408.01524#page=4">mass-weighted time, Eqs. 13–16</a>. These are precedents for invariant counting. Their time parameters and field dynamics differ from the oscillator trial.</p>
 <p class="note">The search was targeted. It does not certify priority. The evidence supports conditional calculations and a proposed interpretation only.</p>
 <footer>ORR &nbsp; / &nbsp; SOURCES AND REPLAY <span>17</span></footer></section>
 
@@ -258,7 +259,7 @@ footer span{float:right}
 <p>An objective account of a particular measurement can specify the state, detector and relation between them without a preferred observer. Three logically different tests remain. Each has an explicit mathematical stopping condition.</p>
 <h2>1 &nbsp; Law symmetry</h2>
 <div class="eq">Φ(gB,gH)=Φ(B,H), &nbsp; gB=B &nbsp; ⇒ &nbsp; gS(B)=S(B).</div>
-<p>B includes every fixed input. H ranges over candidate histories. S is the accepted subset. The transformation g is invertible. Report symmetry alone fixes at most the set of histories compatible with those reports. Rejected candidates and probability weights require additional control.</p>
+<p>B includes every fixed input. H ranges over candidate histories. S is the accepted subset. The transformations g form a group. Report symmetry alone fixes at most the set of histories compatible with those reports. Rejected candidates and probability weights require additional control.</p>
 <h2>2 &nbsp; Recovering a duration</h2>
 <div class="eq">X=−g⁻¹(dφ,dφ)&gt;0, &nbsp; h=Xg, &nbsp; dσ=√X ds.<br>Δσ≤Δφ. &nbsp; On U=−h⁻¹dφ, &nbsp; Δθ=ωΔσ=ωΔφ.</div>
 <p>Here g denotes a metric, ds a timelike proper length, φ an oriented dimensionless scalar, θ an unwrapped oscillator phase and ω a postulated positive constant. The bound assumes a future path inside the patch. The phase relation additionally requires the aligned oscillator action. It cannot select its own frequency standard.</p>
@@ -266,6 +267,6 @@ footer span{float:right}
 <table><tr><th>Class</th><th>Statement in that class</th></tr>
 <tr><td>Constant point masses</td><td>∫(−𝒯)d⁴x/(ℏc) = Σmᵢc²Δτᵢ/ℏ.</td></tr>
 <tr><td>Aligned derivative coupling</td><td>𝒯=0 can coexist with Δθ&gt;0 and a calibrated, bounded reversible count.</td></tr>
-<tr><td>External scale</td><td>H ds is invariant under g→Ω²g and H→H/Ω. The common conformal scale remains inaccessible.</td></tr></table>
+<tr><td>Shared field scale</td><td>H ds is invariant under g→Ω²g and H→H/Ω. The common conformal scale remains inaccessible.</td></tr></table>
 <p class="note"><strong>Open obstruction.</strong> Can an isolated, spatially localized, stable instrument retain that record once the full support stress and reading process are included? The periodic medium fails the isolation premise. Neither a universal trace criterion nor a violation for a physical clock follows without that missing step.</p>
 <footer>ORR &nbsp; / &nbsp; END OF DERIVATION <span>18</span></footer></section></html>

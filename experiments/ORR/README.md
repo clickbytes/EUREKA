@@ -1,10 +1,10 @@
 # What can an objective record establish?
 
-[Read the 18-page paper](report.pdf) · [HTML source](report.html) · [All 56 studies](registry.md) · [Journal](JOURNAL.md) · [Execution record](RUN-001.md) · [Prior work on sound](prior.md)
+[Read the 18-page paper](report.pdf) · [HTML source](report.html) · [All 56 studies](registry.md) · [Journal](JOURNAL.md) · [Execution record](RUN-001.md) · [Prior work on sound and clocks](prior.md)
 
 **One question.** Can we describe a physical event independently of the observer and deduce the relativity principle from that requirement alone?
 
-A calibrated energy reading is a relation between a momentum and an instrument. The relation can be independent of coordinates even though replacing the instrument changes the value. To infer a symmetry of laws we need an additional statement about every candidate history, including those a theory excludes. A law can have this symmetry while a particular state selects its own rest frame.
+A calibrated energy reading is a relation between a momentum and an instrument. The relation can be independent of coordinates even though replacing the instrument changes the value. To infer a symmetry of laws we need an additional statement about every candidate history, including those a theory excludes. A symmetry of the solution set can act trivially on physical states. A particular state can also select its own rest frame while the law admits boosts.
 
 ## Start with three deductions
 
