@@ -1,6 +1,6 @@
 # R444: STO's N2, N5 and N6 against the published numbers
 
-2026-12-25. One worker (auditor). STO `origin/main` = 1e99ddb4889c7d97223ec4f6ae617697d73b9d93, read with `git show` and `git grep` only. Recomputation in [check.py](check.py) (passes). Nothing written to STO. Not reviewed.
+2026-12-25. One worker (auditor). STO `origin/main` = 1e99ddb4889c7d97223ec4f6ae617697d73b9d93, read with `git show` and `git grep` only. Recomputation in [check.py](check.py) (passes). Nothing written to STO. Reviewed once ([R451](../R451/review.md)); corrections at the end.
 
 ## Verdict
 
@@ -86,3 +86,12 @@ Conventions: 2σ is |central| + 2 × error. The two-point thorium formula equals
 ## Not checked
 
 SIRA notes behind the 13 months, the fit by eye and arXiv:2602.16804. The CMB values, the mass-ratio potential coefficient and the source cited for κ_q(Cs) (C:149 cites Dinh et al.; R436 found the value in Guena et al.). The Nature version of Ooi et al. `docs/material-time`, `theory-space.md` beyond grep hits, figures and built documents. STO's test suite was not run. N7–N12 were not recomputed except as used above. No web search.
+
+## Corrections after review (coordinator, 2026-12-25)
+
+The [review](../R451/review.md) recomputed the table. It holds, with two changes:
+
+1. **`docs/plan.md` line 346, lower end.** 1.4 × 10⁻¹³ does not come from the old clock bound. It is the sudden-switch value (ξ = 1); the free field (ξ = 3/2) gives 2.2 × 10⁻¹³ with either bound. The same holds for 27 against 18. Only the upper end and the 3.9 were stale from the clock bound. Line 11 is stale from a unit correction of N4, not from the clock bound.
+2. **The switch-off row is withdrawn.** "Small by z ≈ 4" is the stronger condition; the later methanol and Oklo points do not strengthen it.
+
+The STO branch built from this note was corrected in the same way (commit `302334223a22f8c9f9096bb441add2af68c0b226`).

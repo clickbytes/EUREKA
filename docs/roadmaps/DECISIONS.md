@@ -244,3 +244,8 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 | The reconstruction queue (P098, P071) | A different programme; not mixed into this session. |
 
 **Chosen: the first.**
+
+**Outcome of 17:** the ceiling exists and is known physics (2001 to 2008). For the usual coupling today's clocks have not reached it; Oklo lies far below both. A clock detection near today's limit would therefore rule out the simple one-field models, not confirm them. [Session 61](../../FINDINGS/session-61.md)
+**Lesson:** ask "is this in print?" in the same round as the derivation, not after. It was, and the reading task cost less than the derivation.
+
+**Next:** the owner's [list](../../experiments/R447/LIST-PL.md), now with six items.

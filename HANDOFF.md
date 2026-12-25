@@ -1824,3 +1824,17 @@ for n in 443 444 445; do .venv/bin/python -B experiments/R$n/check.py; done
 Unresolved: K_q of the thorium clock; R443 and R444 are not reviewed; two unconfirmed remarks on printed formulas (R443).
 
 Next action: the owner answers [the list](experiments/R447/LIST-PL.md). Do not merge STO pull request 122 without that answer.
+
+## 2026-12-25 · Session 61 · R448 to R452
+
+[Summary](FINDINGS/session-61.md). Evidence E-403 to E-407. Plan 98afa16. STO pull request 122 is now at `302334223a22f8c9f9096bb441add2af68c0b226`, open and not merged.
+
+~~~sh
+for n in 448 449 451 452; do .venv/bin/python -B experiments/R$n/check.py; done
+.venv/bin/python -B experiments/R448/review_check.py; .venv/bin/python -B experiments/R449/review_check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: the Earth-charge correction (0.081) is not propagated into R449; R450 and R452 are not reviewed; no published limit on 1 + w₀ for a thawing field from the newest data was found.
+
+Next action: the owner answers [the list](experiments/R447/LIST-PL.md). Do not merge STO pull request 122 without that answer.
