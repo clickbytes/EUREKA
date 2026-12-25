@@ -1742,3 +1742,16 @@ git diff --check cdbc600..HEAD
 5. Which invariant record distinguishes competing models after common calibration, reset and the reading interaction? If a boundary identity prohibits the premise, stop and record that obstruction.
 
 **One next action.** Freeze a protocol for the first surface-term identity against the E6c periodic control. Do not assign the periodic result to an isolated instrument.
+
+## 2026-12-25 · Session 55 · R421 and R422
+
+[Summary](FINDINGS/session-55.md). [Steps in Polish](experiments/R422/PLAN-PL.md). Evidence E-376 and E-377. Plan 96bec74. STO `27f8d868` was read only and nothing was applied to it.
+
+~~~sh
+for n in 421 422; do .venv/bin/python -B experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: the wording of O2 where T = 0; a principle that fixes the number of swings per trace; moving disturbances of the membrane device; the fixes made after review were not read again.
+
+Next action: the author answers [the list](experiments/R347/LIST-PL.md). Then apply the matching `experiments/R422/all-*.patch` on a new STO branch and follow the to-do list in [R422](experiments/R422/NOTES.md). Revise P186 before sending [letter 3](experiments/R422/letter-3.md).

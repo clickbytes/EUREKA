@@ -699,6 +699,8 @@ If you refuse: STO keeps a waiting time and a limit that rest on an outdated num
 
 ### Order of the patches
 
+**Superseded on 2026-12-25 (E-377).** The order below works only for the local closure. Use one of the single patches in [R422](../R422/NOTES.md).
+
 `common.patch`, then `global.patch` or `local.patch`, then [c5.patch](../R350/c5.patch), [choices.patch](../R350/choices.patch) and [a26.patch](../R352/a26.patch) (after `global.patch`: [a26-global.patch](../R352/a26-global.patch); after `common.patch` alone: [a26-common.patch](../R352/a26-common.patch)). None of them is applied to STO.
 
 ### The price of "global" (decision on the closure)

@@ -2,7 +2,7 @@
 
 2026-12-24, zmienione 2026-12-25. To krótsza wersja [pełnej listy](LIST.md) dla autora STO (Szczególnej Teorii Obiektywności). Jeśli coś się nie zgadza, ważniejsza jest pełna lista. W repozytorium STO niczego nie zmieniono.
 
-**Jak odpowiedzieć:** wystarczy na przykład „1 tak, 2 tak, 3 dodatek, 4 tak, 5 jak polecasz, 6 tak”. To przykład z samymi polecanymi odpowiedziami; inne są równie dobre. Można też odrzucić pojedynczy punkt, na przykład „5 jak polecasz oprócz C9”. Gdzie nie odpowiesz, w STO nic się nie zmieni.
+**Jak odpowiedzieć:** wystarczy na przykład „1 tak, 2 tak, 3 dodatek, 4 tak, 5 jak polecasz, 6 tak”. To przykład z samymi polecanymi odpowiedziami; inne są równie dobre. Można też odrzucić pojedynczy punkt, na przykład „5 jak polecasz oprócz C9”. Gdzie nie odpowiesz, w STO nic się nie zmieni. [Co będzie dalej, krok po kroku](../R422/PLAN-PL.md).
 
 **Dryf** to bardzo powolna zmiana czegoś, co zwykle uważa się za stałe.
 

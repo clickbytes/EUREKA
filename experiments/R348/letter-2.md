@@ -2,6 +2,8 @@
 
 2026-12-24. Text of [review 2](review-2.md) with rechecked numbers. Not reviewed again.
 
+**Replaced by [letter 3](../R422/letter-3.md): its question has a partial answer in print.**
+
 ## English
 
 Dear [name],
