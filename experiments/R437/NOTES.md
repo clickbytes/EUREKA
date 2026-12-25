@@ -1,0 +1,39 @@
+# R437: joint verdict on the leftover-potential lead
+
+[Plan](PLAN.md), [check](check.py). 2026-12-25. Written by the coordinator from [R433](../R433/NOTES.md), [R434](../R434/NOTES.md), [R435](../R435/NOTES.md) and [R436](../R436/NOTES.md) and their reviews. Not reviewed as a whole. No novelty claim.
+
+## Verdict
+
+**The lead of [R432](../R432/review.md) is narrowed, not confirmed.** The mechanism works on paper. It does not give a drift near today's clock limit unless a starting value is finely tuned, and it rests on conditions about gravity that nobody has shown to hold.
+
+| Question | Answer | From |
+|---|---|---|
+| Is the leftover potential right? | Yes. Sign, power and coefficient confirmed by two independent routes. | R433 |
+| Does the field move as R432 said? | Yes, also with its own energy counted. Exactly, θ′ = H₀ √(3 Ω_DE (1 + w₀)). | R434 |
+| How large can the drift be? | Without a turn of the field: at most about 2 to 4 × 10⁻¹⁸ per year (up to 10⁻¹⁷ on the second Oklo solution). With a finely tuned turn: up to about 8 × 10⁻¹⁷. | R434 and review |
+| Why so small? | The Oklo reactor limits the change of v/Λ_QCD over 1.8 billion years. R426 and R432 left it out. | R434, [R317](../R317/NOTES.md) |
+| Is the equality of the copies a tuning? | No, if Z_N is exact. Then it is exact, and a hot copy is a state, not a parameter. | R435 |
+| What is the real weak point? | Gravity. The model's own coupling needs a coefficient of 10⁻³⁸ in Planck units, and a direct cos Nθ term must be below e^(−277). | R435 review |
+| Is it in print? | This exact case was not found. A 2026 paper on dark copies says the bare cos Nθ acts like a constant; that agrees with the small drift found here. | R436 |
+| Do the limits we use hold? | The clock limit 1.04 × 10⁻¹⁶ per year was recomputed from the published numbers. The thorium coefficient is still not established. | R436 |
+
+## What this means
+
+1. **For a clock test.** The drift from this model sits 25 to 50 times below the present clock limit. A thorium nuclear clock could reach it only if its sensitivity (about 10⁴, not established) is confirmed: it would then need a fractional frequency drift of about 5 × 10⁻¹⁴ per year.
+2. **For the dark energy hint.** A drift of 10⁻¹⁷ per year needs only 1 + w₀ ≥ 0.0025. The cases with 1 + w₀ near 0.1, the size of the reported hint, break the Oklo limit unless tuned.
+3. **For STO.** Nothing changes in STO: the model is outside it. One point carries over to any steady drift of v/Λ_QCD: Oklo is stricter than clocks by a factor of about 45, with a nuclear model that covers the u and d quarks only. STO's text does not mention Oklo. [R309](../R309/NOTES.md) judged that this makes no STO statement false.
+
+## Conditions under which the lead stands
+
+1. Z_N is exact, also for gravity.
+2. The coupling ε² is small for a reason that gravity respects (e^(−S), S ≈ 87), and no separate cos Nθ term appears above e^(−277).
+3. All lasting choices (vacuum, inflaton minimum) are the same in every copy; the other copies stay cold.
+4. Either the drift is at most a few 10⁻¹⁸ per year, or the starting phase is tuned to about 0.01 rad, or the strange quark weakens the Oklo limit (unknown, either way).
+
+## What would end it
+
+A proof that gravity must generate the charge-1 term at a size above 10⁻³⁸. A nuclear calculation showing that the strange quark strengthens Oklo. A treatment in print that we missed.
+
+## Not checked
+
+The published papers were read in part only. No fit to dark energy data. No explicit model in which Z_N is a gauge symmetry. The origin of ε². Inflation with ten inflatons. The corrections made after the reviews were not read again.

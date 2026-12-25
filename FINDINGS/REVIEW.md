@@ -416,3 +416,8 @@ The following statements are narrower than their evidence entries. These specifi
 | E-385 | CONDITIONAL | [R430](../experiments/R430/NOTES.md) · [plan](../experiments/R430/PLAN.md) | None |
 | E-386 | CONDITIONAL | [R431](../experiments/R431/NOTES.md) · [plan](../experiments/R431/PLAN.md) | [Independent review](../experiments/R432/review.md); rewritten, not read again |
 | E-387 | CONDITIONAL | [R432](../experiments/R432/review.md) · [plan](../experiments/R432/PLAN.md) · [check](../experiments/R432/check.py) | [Coordinator's check](../experiments/R432/check.py) |
+| E-388 | CONDITIONAL | [R433](../experiments/R433/NOTES.md) · [plan](../experiments/R433/PLAN.md) · [check](../experiments/R433/check.py) | [Independent review](../experiments/R433/review.md) with [its own computation](../experiments/R433/review_check.py); no change required |
+| E-389 | CONDITIONAL | [R434](../experiments/R434/NOTES.md) · [plan](../experiments/R434/PLAN.md) · [check](../experiments/R434/check.py) | [Independent review](../experiments/R434/review.md) with [its own integration](../experiments/R434/review_check.py); corrections applied, not read again |
+| E-390 | CONDITIONAL | [R435](../experiments/R435/NOTES.md) · [plan](../experiments/R435/PLAN.md) · [check](../experiments/R435/check.py) | [Independent review](../experiments/R435/review.md), corrections applied, not read again |
+| E-391 | CONDITIONAL | [R436](../experiments/R436/NOTES.md) · [plan](../experiments/R436/PLAN.md) | None. Reading task, papers read in part |
+| E-392 | CONDITIONAL | [R437](../experiments/R437/NOTES.md) · [plan](../experiments/R437/PLAN.md) · [check](../experiments/R437/check.py) | None as a whole; its inputs were reviewed |

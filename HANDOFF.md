@@ -1783,3 +1783,17 @@ Next action: the owner decides on merging the STO branch. [Letter 3](experiments
 Unresolved: GitHub billing lock; STO pull requests 11 and 15 need changes listed in [R430](experiments/R430/NOTES.md); no reason known for the 2 × 10⁻⁵⁰ equality of the copies in R432.
 
 Next action: the owner decides whether to send [the page](experiments/R431/package.md). Do not send it without that decision.
+
+## 2026-12-25 · Session 58 · R433 to R437
+
+[Summary](FINDINGS/session-58.md). Evidence E-388 to E-392. Plan 797b7ad. STO read only. The page for a physicist is held in [correspondence](correspondence/README.md) by the owner's decision.
+
+~~~sh
+for n in 433 434 435 437; do .venv/bin/python -B experiments/R$n/check.py; done
+.venv/bin/python -B experiments/R433/review_check.py; .venv/bin/python -B experiments/R434/review_check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Local CI on the workstation checks `main` of this repository and of STO every 15 minutes: `~/git/labs/physics/RESEARCH-INFRA/workstation/eureka-ci.sh status`.
+
+Unresolved: whether gravity allows the small coupling of the copy model (R435); the strange quark in the Oklo limit; GitHub billing lock; STO pull requests 11 and 15.

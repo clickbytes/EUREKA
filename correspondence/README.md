@@ -4,7 +4,7 @@ Drafts of messages to people outside the project, and their state. **Nothing her
 
 | Date | Draft | For | State |
 |---|---|---|---|
-| 2026-12-25 | [One question on a Z_N leftover potential](2026-12-25-question-zn-drift.md) · [cover note](2026-12-25-question-zn-drift-cover.md) | a particle cosmologist, not chosen | **On hold.** The owner decided on 2026-12-25 not to ask a physicist for now. |
+| 2026-12-25 | [One question on a Z_N leftover potential](2026-12-25-question-zn-drift.md) · [cover note](2026-12-25-question-zn-drift-cover.md) | a particle cosmologist, not chosen | **On hold.** The owner decided on 2026-12-25 not to ask a physicist for now. Revised the same day after [R437](../experiments/R437/NOTES.md); the revision was not reviewed. |
 | 2026-12-25 | [Letter 3](../experiments/R422/letter-3.md) | the author of STO | Not to be sent (owner, 2026-12-25). Superseded by the delegated choices in [decision 12](../docs/roadmaps/DECISIONS.md). |
 
 Rules: one file per message, named by date and subject. Record here who it was for, whether it was sent, and any answer. A held draft is revised when the result behind it changes.

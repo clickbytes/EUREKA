@@ -199,3 +199,6 @@ The owner decided not to ask a physicist for now and asked for three more hours 
 | A finite closed history with a bounce | Not needed for the local closure chosen in decision 12. Later. |
 
 **Chosen: the first**, with a reading of the published limits beside it, and local checks for this repository first.
+
+**Outcome of 14:** the lead is narrowed. The potential and the motion are confirmed, but the Oklo reactor limit, which our own R317 already had and R426 and R432 forgot, puts the drift 25 to 50 times below the clock limit unless a start is finely tuned. The equality of the copies is not a tuning; gravity is the weak point. [Session 58](../../FINDINGS/session-58.md)
+**Lesson:** before a new estimate, run it against every limit already in the repository, not only the one it was built to meet.
