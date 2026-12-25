@@ -35,7 +35,7 @@ Według tej zasady energię pustej przestrzeni ustala cała historia materii we 
 
 | Odpowiedź | Zysk | Cena |
 |---|---|---|
-| **rdzeń** | STO mówi, skąd bierze się energia pustej przestrzeni | wszechświat musi być zamknięty i kiedyś się zapaść. Jeśli przestrzeń okaże się otwarta, STO w tej postaci upada |
+| **rdzeń** | STO mówi, skąd bierze się energia pustej przestrzeni | wszechświat musi być zamknięty, mieć początek i kiedyś się zapaść. Jeśli przestrzeń okaże się otwarta albo przyspieszanie nigdy się nie skończy, upada całe STO w tej postaci, a nie tylko dodatek |
 | **dodatek** | kształt przestrzeni nie może obalić całego STO | STO bez tego dodatku nie wyjaśnia tej energii |
 | **zostaw otwarte** | nie trzeba dziś wybierać | czytelnik nie wie, co STO naprawdę twierdzi |
 
