@@ -1,0 +1,15 @@
+# R401 · Independent normalization and source check
+
+2026-12-25 UTC, 02:59. Independently reviewed [clock geometry](NOTES.md), the [source audit](../R405/NOTES.md) and [conformal test](../R373/NOTES.md). Use a nondegenerate four-dimensional patch, positive Weyl representative, timelike gradient, and a continuous future choice that makes U=−h⁻¹dφ future. Time orientability is required for the comparison.
+
+In a local basis where g is orthonormal, h=Xg multiplies each normalized vector by X⁻¹ᐟ² and the volume density by X². The raised gradient under h is g⁻¹dφ/X. Therefore Uφ=1, h(U,U)=−1, and for a unit future observer V, dφ(V)=−h(U,V)=cosh η≥1. Here η is the relative rapidity computed in the same h at the event. Integrating gives the bound on each future observer's own dimensionless arc in the patch. A change in the scalar boundary slope by a constant multiplier rescales h as a genuine choice of state. A Weyl replacement of g alone carrying the same zero-weight field leaves h unchanged. The two operations should be kept separate.
+
+In the radial solution of F03, use three orthogonal spatial lengths in h proportional to ρ^(2/3), ρ^(−1/3), ρ^(−1/3). Their product is constant, giving vanishing expansion even though the shear is nonzero. On the central track x=0, t increasing, integrating B t^(−1/3) gives 3B(t₂^(2/3)−t₁^(2/3))/2. This equals the explicit field difference. The affine profile and radial profile are inequivalent in the [R373](../R373/NOTES.md) causal-class test. The singular boundary and vanishing X are excluded. F04's field redefinition law is also an independent consequence of the volume expression. With ψ=F(φ), the current density gains F′³ and its derivative contraction adds −3F′²F″X² to the g-divergence. The equation imposes affine increasing F on the attained connected interval. Unit-gradient geodesicity itself uses only the normalized exact one-form.
+
+**Joint reading of R401 and R405.** Write D=div_g(X grad_g φ). R401 gives div_h U=−D/X², while [R405 F02](../R405/NOTES.md) gives 4C D+Σ f_i div_g(ρ_i n)=0 with n=√X U. Thus on a smooth coupled patch
+
+    div_h U = Σ f_i div_g(ρ_i n)/(4C X²).
+
+The right side is dimensionless in h units. It vanishes on the bare branch and on an aligned interior stream with conserved number. The moving inhomogeneous example of R405 has a nonzero right side at the original trial profile, so one must solve the sourced equation before calling that profile the coupled clock geometry. A prescribed detector function in F05 of R401 supplies an ideal test record. R405 adds an action under which such matter can backreact. The explicit hypotheses distinguish those calculations. The time bound and geodesic identity remain kinematic for any smooth X>0. Divergence zero requires the additional equation. No necessary material period follows from these two arguments.
+
+02:59 UTC. The local geometry and the sourced challenge agree under their separate hypotheses. A future inverse must control actual field gradients and both detector couplings alongside any laboratory comparison.
