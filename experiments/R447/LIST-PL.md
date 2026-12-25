@@ -28,3 +28,9 @@
 ## Dopisane po sesji 62
 
 Prośba nr 122 w STO zawiera teraz także obliczenie dwóch wierszy (metanol i Oklo) z testami. Kolejne tematy z uzasadnieniem są w [R457](../R457/NOTES-PL.md).
+
+## Dopisane po sesji 63
+
+- Prośba nr 122 w STO przeszła drugą, wrogą recenzję (R460): żadna liczba nie była błędna, dwie drobne usterki poprawiono. Rekomendacja recenzenta i moja: scalić.
+- Zdanie o „suficie” (punkt 6) jest gotowe jako tekst: [propozycja](../R461/proposal.md), część A.
+- Kwark dziwny (R458): jego udział w masie protonu jest znany i dodatni; granica z zegarów to wtedy 1,09–1,11 × 10⁻¹⁶ na rok zamiast 1,04. Natomiast jego wpływu na wynik z Oklo nikt nie umie policzyć, nawet co do znaku.

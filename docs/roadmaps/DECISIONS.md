@@ -257,3 +257,11 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Outcome:** [Session 62](../../FINDINGS/session-62.md). The physics held; the wording did not always.
 **Lesson:** when a correction is appended at the end of a note, mark the stale sentence at the top as well.
 **Next:** [the ranked list](../../experiments/R457/NOTES-PL.md); the first item waits for the owner.
+
+## 19 · 2026-12-25 · The strange quark and the last reviews
+
+**Chosen:** read what is in print on the strange quark; review R454 and the whole STO proposal; prepare text.
+**Why:** one number decides how strong Oklo is against clocks, and two results had no second reader.
+**Outcome:** [Session 63](../../FINDINGS/session-63.md). The share in the proton mass is known. The effect on Oklo is not, and cannot be settled by reading.
+**Lesson:** a field with a quadratic coupling is never free in a universe with matter. Check the induced mass first.
+**Next:** the baryon-induced mass in STO's N12, for both couplings, as one bounded question.

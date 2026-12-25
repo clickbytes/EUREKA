@@ -19,8 +19,8 @@ We live in copy 0. With one copy, the vacuum energy of φ would need tuning to a
 For N = 10 and ε² ≈ 9 × 10⁻⁶ m_H², N·A equals the dark energy density. Starting at rest with Nθ between 0.1 and 1.5 from the maximum, θ moves today at 0.08 to 0.5 H₀. The bound from the height of V is 0.92 H₀. A constant dark energy is still needed. Then
 
 - without a turn of the field, v/Λ_QCD drifts by at most about 2 to 4 × 10⁻¹⁸ per year. The limit comes from the Oklo reactor (|Δ ln(v/Λ_QCD)| < 4 × 10⁻⁹ over 1.8 billion years, u and d quarks only), which our first version left out. The present clock limit is 1.04 × 10⁻¹⁶;
-- with this ε² nothing turns. A larger ε² (N·A up to ten times the dark energy) with a starting Nθ tuned inside a window about 0.002 to 0.014 wide lets the field turn; then about 3 to 8 × 10⁻¹⁷ is possible. The largest case has w₀ near −0.75 and was not compared with data;
-- the coupling is at the free-fall limit; the drift is at most 2.0 × 10⁻¹⁶ √(1 + w₀) per year. Without a turn Oklo stops it well before any value of 1 + w₀ that data could see;
+- with this ε² nothing turns. A larger ε² (N·A up to ten times the dark energy) with a starting Nθ tuned inside a window about 0.002 to 0.014 wide lets the field turn; then about 1 to 8 × 10⁻¹⁷ is possible (1 at twice the dark energy, 3 to 8 at five to ten times). The largest case has w₀ near −0.75 and was not compared with data;
+- the coupling is at the free-fall limit; the drift is at most 1.9 × 10⁻¹⁶ √(1 + w₀) per year (the known relation of free fall with the field's velocity, as in Dent, Stern and Wetterich 2008; Earth's charge with nuclear binding). Without a turn Oklo stops it well before any value of 1 + w₀ that data could see;
 - the tuning left is in ε²: because A grows as its tenth power, it must be right to about 10 per cent;
 - it would not explain the size of dark energy: the constant part and ε² are still chosen by hand. It would only supply the slow motion.
 

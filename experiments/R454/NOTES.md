@@ -1,6 +1,6 @@
 # R454: STO's N12 window under free fall, computed
 
-[Plan](PLAN.md), [check](check.py). Units ħ = c = 1, M = reduced Planck mass, u = ln(v/Λ_QCD). Worker notes, not reviewed. Not blind. No new physics claim and no novelty claim. STO read at 1e99ddb4889c7d97223ec4f6ae617697d73b9d93.
+[Plan](PLAN.md), [check](check.py). Units ħ = c = 1, M = reduced Planck mass, u = ln(v/Λ_QCD). Worker notes, not reviewed. Not blind. No new physics claim and no novelty claim. STO read at 1e99ddb4889c7d97223ec4f6ae617697d73b9d93. **Reviewed once ([R459](../R459/review.md)): the free-field numbers at C = 0.25 hold; the scaling with C does not. See the correction at the end.**
 
 ## Verdict
 
@@ -113,3 +113,22 @@ STO's sentence "The lower edge saturates the clock drift bound" holds for the en
 - The quadratic coupling's effect on m² from cosmic matter (R449: about 2 % at recombination for C = 0.25).
 - Oklo and quasar limits with the actual phases.
 - No literature search.
+
+## Correction after review (coordinator, 2026-12-25)
+
+The [review](../R459/review.md) reproduced every free-field number at C = 0.25 with its own integration ([check](../R459/check.py)) and confirmed the phase argument. It found one thing that must change:
+
+**The field is not free.** The coupling u = Cφ²/(2M²) that lets the Earth source the field also gives the field a mass from the cosmic baryons, m_x² = 3qCH₀²Ω_b/a³ with q = c + 0.048. This note left it out.
+
+| Case | Effect |
+|---|---|
+| C = 0.25, portal | u today is 0.88 to 0.93 of the free value. The envelope of the drift at the lower edge is 0.89 of the clock bound, not 1.02. Phases passing free fall: 10 % and 84 % (free: 10 % and 76 %). |
+| C = 0.25, c = 0 | changes of about 2 % |
+| C = 1, portal | envelope 0.59 of the clock bound at the lower edge; fractions 6 % and 37 % |
+| C = 10, portal | the field's value at recombination is 4 % of the frozen one, so the 1 % premise fails as stated |
+
+**In force.** For a free field the drift envelope does not depend on C. With the baryon term this fails for the portal at C = 1 and above, and the larger-C table of this note must not be used. Dark matter is not included; if the same coupling applies to it the effect is several times larger.
+
+**Other accepted points.** STO's "the lower edge saturates the clock drift bound" is a statement about the envelope and is not an error. "Fraction" means the share of mass values that pass in any interval much wider than 4.75 × 10⁻³³ eV at fixed cosmology. "Clocks remove nothing that free fall allows" needs |c + f_E| above 0.031. R454 replaces two numbers of [R449](../R449/NOTES.md): 93 % becomes 76 % and 0.77 becomes 0.62.
+
+**Consequence for STO's N12.** STO's own script treats the field as free. Whether the baryon term matters for STO depends on c, which STO does not fix: for c = 0 it is a 2 % effect at C = 0.25, for the portal it is 12 %. This is a point for the owner's list, not yet a proposal.
