@@ -99,3 +99,5 @@ Another limit behaves differently. Hold z=1, C=1 and f=4 fixed, so the limiting 
 **Disposition.** A positive quadratic pressure term can remove the dust derivative defect near an aligned state under a specified density and coupling range. The same polynomial family can instead give a superluminal, algebraically constrained or unstable branch. These are trial constitutive choices. Nothing here supplies a matter law or experimental conclusion.
 
 **Next constraint.** Before allowing extra relative-motion interactions, identify which microscopic equation of state would justify a finite operating density interval and a measured response for both channels. Then relax co-motion while retaining the same preparation and audit the new principal terms separately.
+
+2026-12-25 UTC, 03:04:49. The exact coefficient checks, positive wave, singular endpoints, growing solution and two dust limits passed. The uniform family estimates and the high-frequency challenge use hand inequalities. For z=1, C=f=1, λ=1/8, the matched energy coefficient of the field projection in [R412](../R412/NOTES.md) is d=h/(4K)=5/18.

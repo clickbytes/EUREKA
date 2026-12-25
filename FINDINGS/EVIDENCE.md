@@ -389,3 +389,54 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-317 · [R362](../experiments/R362/NOTES.md), plan f7a3c3e. Opposite Planck colors fix the proper temperature under isotropy. Radiation trace alone fails. [Replay](../experiments/ET/RUN-001.md).
 - E-318 · [R363](../experiments/R363/NOTES.md), plan f7a3c3e. An observer boost preserves spherical trapping. Heating needs geometry and matter evolution. [Replay](../experiments/ET/RUN-001.md).
 - E-319 · [R364](../experiments/R364/NOTES.md), plan f7a3c3e. The audited STO premises specify no additional thermal clock shift. Equal lab weights bias the test. [Replay](../experiments/ET/RUN-001.md).
+- E-320 · [R365](../experiments/R365/NOTES.md), plan 822a372. Two independent ratios separate positive labelled triples modulo common scaling. One ratio can miss a change. [Replay](../experiments/ORR/RUN-001.md).
+- E-321 · [R366](../experiments/R366/NOTES.md), plan 822a372. Known energy and flux along the six axis rays can leave two stress contrasts undetermined. [Replay](../experiments/ORR/RUN-001.md).
+- E-322 · [R367](../experiments/R367/NOTES.md), plan 822a372. Full planar distances permit time-dependent rotations unless further dynamics is imposed. [Replay](../experiments/ORR/RUN-001.md).
+- E-323 · [R368](../experiments/R368/NOTES.md), plan 822a372. Ordered marks, additive intervals and matched endpoint slopes still allow nonlinear clocks. [Replay](../experiments/ORR/RUN-001.md).
+- E-324 · [R369](../experiments/R369/NOTES.md), plan 822a372. The opening invariance criterion permits a fixed ray. The stronger STO selection rule excludes it. [Replay](../experiments/ORR/RUN-001.md).
+- E-325 · [R370](../experiments/R370/NOTES.md), plan 0e0d573. Two calibrated pulse slopes separate speed from clock rate in a specified radar chart. [Replay](../experiments/ORR/RUN-001.md).
+- E-326 · [R371](../experiments/R371/NOTES.md), plan 554d671. Two distinct positive beam directions suffice for a unique energy frame. A single direction fails. [Replay](../experiments/ORR/RUN-001.md).
+- E-327 · [R372](../experiments/R372/NOTES.md), plan 554d671. A changing free triangle can fix normalized affine time. Shape-preserving films can fail. [Replay](../experiments/ORR/RUN-001.md).
+- E-328 · [R373](../experiments/R373/NOTES.md), plan 554d671. A dynamical scalar can select a local direction even when the law specifies no fixed ray. [Replay](../experiments/ORR/RUN-001.md).
+- E-329 · [R374](../experiments/R374/NOTES.md), plan 554d671. Stationary clock ratios cancel around loops, including the rate effect under test. [Replay](../experiments/ORR/RUN-001.md).
+- E-330 · [R375](../experiments/R375/NOTES.md), plan 554d671. Three suitable velocities exclude a restricted strictly monotone ray response if all readings agree. [Replay](../experiments/ORR/RUN-001.md).
+- E-331 · [R376](../experiments/R376/NOTES.md), plan a476a54. Nine suitable energy readings recover arbitrary radiation stress. Fewer can miss a physical difference. [Replay](../experiments/ORR/RUN-001.md).
+- E-332 · [R377](../experiments/R377/NOTES.md), plan a476a54. Bracketing log-gain comparisons have a sharp curvature allowance in the calibrated time variable. [Replay](../experiments/ORR/RUN-001.md).
+- E-333 · [R378](../experiments/R378/NOTES.md), plan a476a54. Complete straight tracks with dense induced translations fix a null grid up to affine freedom. [Replay](../experiments/ORR/RUN-001.md).
+- E-334 · [R379](../experiments/R379/NOTES.md), plan a476a54. A local scalar disturbance can change the selected ray within a subluminal sound cone. [Replay](../experiments/ORR/RUN-001.md).
+- E-335 · [R380](../experiments/R380/NOTES.md), plan a476a54. The specified saturating ray response needs four suitable probes with known gain or five without it. [Replay](../experiments/ORR/RUN-001.md).
+- E-336 · [R381](../experiments/R381/NOTES.md), plan bb16254. Four ordered images suffice in the independent Gram case. A hidden crossing can defeat finite sampling. [Replay](../experiments/ORR/RUN-001.md).
+- E-337 · [R382](../experiments/R382/NOTES.md), plan bb16254. Nonmatching gate widths can produce a false log contrast even under affine log gain. [Replay](../experiments/ORR/RUN-001.md).
+- E-338 · [R383](../experiments/R383/NOTES.md), plan bb16254. Calibrated diamond area fixes a dilation. Unknown event density can mask the scale. [Replay](../experiments/ORR/RUN-001.md).
+- E-339 · [R384](../experiments/R384/NOTES.md), plan bb16254. Joint transport of the entire admissibility rule implies symmetry for transformations fixing all inputs. [Replay](../experiments/ORR/RUN-001.md).
+- E-340 · [R385](../experiments/R385/NOTES.md), plan bb16254. Reciprocal changes of metric scale and instrument rate can preserve all specified records. [Replay](../experiments/ORR/RUN-001.md).
+- E-341 · [R386](../experiments/R386/NOTES.md), plan 0a79154. The published lithium product constrains a mean logarithmic residual and misses reciprocal factors. [Replay](../experiments/ORR/RUN-001.md).
+- E-342 · [R387](../experiments/R387/NOTES.md), plan 0a79154. Two overlapping continuous shift tests constrain nonlinearity. A finite list omits the gaps. [Replay](../experiments/ORR/RUN-001.md).
+- E-343 · [R388](../experiments/R388/NOTES.md), plan 0a79154. A weak returning beam can leave the inferred energy rest rapidity poorly determined. [Replay](../experiments/ORR/RUN-001.md).
+- E-344 · [R389](../experiments/R389/NOTES.md), plan 0a79154. A directional free action permits a scale factor unless additional symmetry is imposed. [Replay](../experiments/ORR/RUN-001.md).
+- E-345 · [R390](../experiments/R390/NOTES.md), plan 0a79154. A curvature bound in instrument time need not be the same bound in radar time. [Replay](../experiments/ORR/RUN-001.md).
+- E-346 · [R391](../experiments/R391/NOTES.md), plan 53c1976. Two independent geodesic directions per event can remove a local conformal gradient. [Replay](../experiments/ORR/RUN-001.md).
+- E-347 · [R392](../experiments/R392/NOTES.md), plan 53c1976. Allowing compensating position-dependent masses restores an ambiguity in path and phase records. [Replay](../experiments/ORR/RUN-001.md).
+- E-348 · [R393](../experiments/R393/NOTES.md), plan 53c1976. Lifting report symmetry to histories requires adequate separation, coverage and transport. [Replay](../experiments/ORR/RUN-001.md).
+- E-349 · [R394](../experiments/R394/NOTES.md), plan 53c1976. Odd product cycles recover independent log rates. Bipartite graphs retain an alternating ambiguity. [Replay](../experiments/ORR/RUN-001.md).
+- E-350 · [R395](../experiments/R395/NOTES.md), plan 53c1976. Straight free segments and total momentum conservation permit a tagged vertex rule with less symmetry. [Replay](../experiments/ORR/RUN-001.md).
+- E-351 · [R396](../experiments/R396/NOTES.md), plan 5873d5f. Unwrapped separated gates identify affine drift in the counter variable. A missed count can spoil the result. [Replay](../experiments/ORR/RUN-001.md).
+- E-352 · [R397](../experiments/R397/NOTES.md), plan 5873d5f. A prescribed anisotropic clock can retain a finite turnaround contrast on closed mirrored trips. [Replay](../experiments/ORR/RUN-001.md).
+- E-353 · [R398](../experiments/R398/NOTES.md), plan 5873d5f. Uncertain track offsets admit rational alternatives. Bounded coverage still limits clock error. [Replay](../experiments/ORR/RUN-001.md).
+- E-354 · [R399](../experiments/R399/NOTES.md), plan 5873d5f. Signed probes tie at fixed total beam density. A calibration error breaks that equivalence. [Replay](../experiments/ORR/RUN-001.md).
+- E-355 · [R400](../experiments/R400/NOTES.md), plan 5873d5f. Reversing the velocity and reversing a laser distinguish different hypotheses about clock rates. [Replay](../experiments/ORR/RUN-001.md).
+- E-356 · [R401](../experiments/R401/NOTES.md), plan 28c67df. A timelike gradient defines an interval and an upper time bound without specifying an oscillator. [Replay](../experiments/ORR/RUN-001.md).
+- E-357 · [R402](../experiments/R402/NOTES.md), plan 28c67df. With a state-selected direction the tagged collision can change when the state alone changes. [Replay](../experiments/ORR/RUN-001.md).
+- E-358 · [R403](../experiments/R403/NOTES.md), plan 28c67df. Invariant sets of possible outcomes need not carry transported probabilities. [Replay](../experiments/ORR/RUN-001.md).
+- E-359 · [R404](../experiments/R404/NOTES.md), plan 28c67df. Two admissible scalar standards can agree on one rate and later disagree even on an aligned track. [Replay](../experiments/ORR/RUN-001.md).
+- E-360 · [R405](../experiments/R405/NOTES.md), plan 28c67df. A prescribed matter phase adds a scalar source. A conserved moving stream need not leave the vacuum intact. [Replay](../experiments/ORR/RUN-001.md).
+- E-361 · [R406](../experiments/R406/NOTES.md), plan 35538a3. The linearized dust system has an acoustic sector and a stationary relative velocity. [Replay](../experiments/ORR/RUN-001.md).
+- E-362 · [R407](../experiments/R407/NOTES.md), plan 35538a3. The density map loses a derivative except at a tuned coupling in the one-stream linear model. [Replay](../experiments/ORR/RUN-001.md).
+- E-363 · [R408](../experiments/R408/NOTES.md), plan 35538a3. Dilution controls the wave variables while density contrast needs a divergence bound. [Replay](../experiments/ORR/RUN-001.md).
+- E-364 · [R409](../experiments/R409/NOTES.md), plan 35538a3. Two independent dust species retain a relative density defect even at tuned total loading. [Replay](../experiments/ORR/RUN-001.md).
+- E-365 · [R410](../experiments/R410/NOTES.md), plan 35538a3. Finite phase and density windows select different linear perturbations. [Replay](../experiments/ORR/RUN-001.md).
+- E-366 · [R411](../experiments/R411/NOTES.md), plan 11fe308. A consistent trial pressure term changes both currents and the characteristic conditions. [Replay](../experiments/ORR/RUN-001.md).
+- E-367 · [R412](../experiments/R412/NOTES.md), plan 11fe308. A travelling relative mode can vanish from every first-order total stress component. [Replay](../experiments/ORR/RUN-001.md).
+- E-368 · [R413](../experiments/R413/NOTES.md), plan 11fe308. A positive conserved energy controls the linear density for strict coefficients. Causality requires another test. [Replay](../experiments/ORR/RUN-001.md).
+- E-369 · [R414](../experiments/R414/NOTES.md), plan 11fe308. An explicit local pressure law can regularize density in a restricted parameter range. [Replay](../experiments/ORR/RUN-001.md).
+- E-370 · [R415](../experiments/R415/NOTES.md), plan 11fe308. Equal total stress and two wave speeds leave a free coefficient. A calibrated amplitude resolves it locally. [Replay](../experiments/ORR/RUN-001.md).
