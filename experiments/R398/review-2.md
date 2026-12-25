@@ -1,0 +1,13 @@
+# R398 · Independent audit of uncertain gaps
+
+E-353 · 2026-12-25 UTC. The R369 worker first requested an early replay at 02:55:02 while the author had only the frozen plan. No executable existed at that point. At 02:56:41 the worker read [the draft](NOTES.md), and at 02:56:48 independently checked the numerical allowances by rational arithmetic.
+
+**Compatibility.** A second proof integrates the residual increment over the unit circle. The map θ↦{θ+α} preserves uniform measure by splitting at 1−α. A possible endpoint jump in the periodically extended F_y does not affect its integral. The left side integrates to zero, giving |δ|≤ε. This does not impose irrationality when the target errors permit a rational rotation. The interval for (A+B)/L describes a comparison slope m. If interpreted as an exact constraint on the actual mean slope for ε>0 it would fail: take a=b=A=B=1 in matching seconds, exact input gaps, h(x)=(1+ε)x in those numerical units. The two comparisons pass although the actual slope exceeds one. Flagged this wording to the author.
+
+**Coverage.** From any point on the circle a q-grid position is within 1/(2q), and its associated orbit point is within a further (q−1)η. The midpoint of a largest vacant arc then gives the stated D. This uses circular distance and remains valid when the order of the perturbed residues changes. Unwrapping at the observed origin and including the far endpoint permits monotone interpolation. Starting at the remainder r and adding j pairs +a,+b stays inside [0,x]. Thus the stronger tail estimate needs no extrapolation of an unseen orbit.
+
+**Independent numeric control.** The integers 987,1597 and 6765,10946 each give p²+pq−q²=−1. For the positive root α of α²+α=1, subtraction gives |p/q−α|=1/[q²(1+p/q+α)]<1/(2q²). The rational upper allowance in F04 sums to 0.0029001633527873… seconds, below 2.91 ms. With π<22/7 the ripple displacement for q=10946 exceeds 7 μs. Four times the stated 0.00291 second bound times K=1 per second is below 0.108². The triangular pulse area in F05 is d/2 so its constant baseline gives period integral d. Its derivative remains continuous and can have unbounded peak over the sequence. A uniform second derivative bound excludes that sequence.
+
+**Verdict.** Conditional pass for the displacement and regularity implications. The experiment requires continuous comparison over actual fixed gaps. No measured instrument performance follows.
+
+02:57:18 UTC. Confirmed F03 now specifies the nominal comparison slope. `.venv/bin/python -B experiments/R398/check.py` passed after the author completed the script. The earlier wording concern is resolved.

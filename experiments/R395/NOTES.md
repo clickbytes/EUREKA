@@ -69,3 +69,5 @@ The straight-track condition in F01 holds for complete differently placed prepar
 2026-12-25 UTC, 02:53. The failed inference from free-segment covariance is retained at the collision. The two branches share incident geometry and differ only through the extra vertex input. An inaccessible or unmarked output could hide that rejection even in a deterministic law.
 
 **Open branch.** Can a dynamical bath satisfying its own conformal evolution supply the local direction and a calibration without importing a fixed external interval? At two controlled background states, compare labelled outgoing records to distinguish a material interaction from a pure description change. Then impose a finite laboratory aperture and identify the subgroup that preserves accessibility.
+
+2026-12-25 UTC, 02:54. The first exact run failed to simplify the null eigenvector residual using a whole-matrix hyperbolic rewrite. Replaced that equality by entrywise expansion of the same expression into exponentials. The unchanged target, boost group and two marked collision preparations passed the next execution at 02:54:19 UTC.

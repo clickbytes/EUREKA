@@ -1,0 +1,9 @@
+# R396 · Independent unwrapped-gate audit
+
+2026-12-25 UTC, 02:54:36 · E-351. Reviewed [derivation](NOTES.md) and ran `.venv/bin/python -B experiments/R396/check.py` from root. PASS R396 finite primitive, zero slope, affine scale, one cycle alias.
+
+F01–F02. For k≠0 the transformed display variable exp(−kh) has constant slope −k√(1−b²)exp(a+F) through the gate. Its endpoint line keeps positive values on the entire gate. This supplies a second route to the integral formula, with the linear h case regained by taking k=0. The ordered outer intervals imply every late sample exceeds every early sample by at least l₃−u₁>0, independent of the positive tilt. Thus ln(I₃/I₁) decreases uniformly and crosses the given positive-duration log ratio exactly once. Sensitivity can deteriorate when the asserted lower spacing shrinks.
+
+F03–F04. An origin displacement d of the age shifts the inferred intercept by the same amount in all log gates, with a fixed factor exp(−kd/λ) in the rescaled integral. At zero slope the middle spans of 1 and 2 s with T₂=4/5 s give contrasts differing by ln 2. Subsequent outer gates shift the origin by a full period, preserving the displayed phases and the known gap increments. This uses unobserved behavior inside the speed transitions and the missing count. If the phase is continuously unwrapped by an independent counter the two histories are distinguishable.
+
+F05. The slope inverse sensitivity equals the reciprocal separation of the two tilted time centroids. It is bounded by the reciprocal nearest gate-edge separation used here. The contrast derivative combines one early and one middle mean, bounded using the furthest early-to-middle separation. Error propagation is conditional on known endpoints, gate assignment and positive reference readings. The displayed conservative bound does not address uncertainty in the winding integer. Conditional pass.
