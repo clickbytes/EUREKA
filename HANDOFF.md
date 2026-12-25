@@ -1810,3 +1810,17 @@ for n in 438 440 441 442; do .venv/bin/python -B experiments/R$n/check.py; done
 Unresolved: the strange quark's part in the Oklo limit; the sensitivity K_q of the thorium clock; a reason for the small coupling that gravity respects; R439 and R441 are not reviewed.
 
 Next action: the owner decides on [the proposed addition to STO](experiments/R439/proposal.md). Without that decision, read the primary papers on K_q in full and state what is established.
+
+## 2026-12-25 · Session 60 · R443 to R447
+
+[Summary](FINDINGS/session-60.md). Evidence E-398 to E-402. Plan fec1927. P186 revision 3. STO pull request 122 (`867415b818779cd888e232e5220be46123feafc9`) is open and not merged.
+
+~~~sh
+for n in 443 444 445; do .venv/bin/python -B experiments/R$n/check.py; done
+.venv/bin/python -B experiments/R344/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: K_q of the thorium clock; R443 and R444 are not reviewed; two unconfirmed remarks on printed formulas (R443).
+
+Next action: the owner answers [the list](experiments/R447/LIST-PL.md). Do not merge STO pull request 122 without that answer.

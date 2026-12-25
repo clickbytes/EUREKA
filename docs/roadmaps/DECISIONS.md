@@ -218,3 +218,17 @@ Session 58 ended on a limit we had forgotten. The second round asks what that li
 **Lesson:** a hostile reading of our own summary found six sentences that were kinder to the result than the notes behind them. Summaries drift toward good news; have them read against their sources.
 
 **Next:** the owner decides on the two-line addition to STO. Inside, the best next question is the one number everything now hangs on: what is in print on the thorium clock's sensitivity to quark masses, K_q, read in full this time.
+
+## 16 · The number everything hangs on, and an audit · 2026-12-25
+
+| Option | Judgement |
+|---|---|
+| Read the thorium papers in full; audit STO's own bound numbers; review the two unreviewed notes; check P186; write the owner's list (R443 to R447) | Closes what session 59 left open and tests our own claims about STO against STO's text. |
+| Start a new physics topic | Not before the open claims are checked. |
+
+**Chosen: the first.**
+
+**Outcome of 16:** the thorium sensitivity is not established even in sign. STO's bounds are right; six figures in its plan are stale. **Our own claim that STO lacks the Oklo limit was false** (it is in `docs/bridges.md`); outcome 15 above said the same and is corrected by this entry. STO pull request 122 is prepared and waits for the owner. [Session 60](../../FINDINGS/session-60.md)
+**Lesson:** "the text does not say X" is a claim like any other. Search the whole repository, and have it checked, before it is written down.
+
+**Next:** the owner's [list](../../experiments/R447/LIST-PL.md).
