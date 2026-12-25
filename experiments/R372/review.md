@@ -1,0 +1,11 @@
+# R372 · Independent check of spin and the unknown time label
+
+E-327 · 2026-12-25 UTC. The R369 worker read [the note](NOTES.md) and [plan](PLAN.md) at 02:42:22. The first run of `.venv/bin/python -B experiments/R372/check.py` failed at line 32 on a structural equality. The author corrected the check. It passed at 02:42:43. An independent coefficient comparison also failed on unevaluated expression shape at 02:42:43. Subtracting both sides and simplifying passed at 02:42:51.
+
+**Spin and shape.** Take L=[[2,−2],[4,3]]. Then S=[[2,1],[1,3]], C=[[20,8],[8,13]], M=[[2,1],[1,−2]]. The projection on M gives ω=3. A sign reversal changes M's coefficient while the trace stays fixed. The same-sign and opposite-sign realizations with scalar S in F04 remain different after initial alignment because both columns are labelled. The sign of a standalone axial coordinate is conventional. A sign relative to the initial labelled triangle distinguishes the preparations.
+
+**Time inversion.** On the independent branch choose dual functionals on the coefficient span extracting t and t² from H−I. In any second parameter u they are each quadratic polynomials with zero constant. A nonzero quadratic term in t forces a fourth-degree term in its square. Thus t=u after endpoint normalization. On the dependent nonscalar branch the two unequal eigenvalues force the skew part to vanish by the off-diagonal entry. An interior zero of the affine stretch requires a sign change because a nonzero affine slope cannot reverse. The scalar counterexample keeps both full initial columns fixed and has positive determinant throughout. It refutes general uniqueness. The proof assumes at least one free realization and makes no stability claim.
+
+**Development only for a later sampling protocol.** For the four ordered samples 0, a, b, 1 with 0<a<b<1, write t=Au+Bu² on the samples. If B≠0 and t² matches a quadratic, their difference equals B²u(u−a)(u−b)(u−1). The cubic term gives 2A=−B(1+a+b). With s=1+a+b, endpoint normalization implies t=(su−2u²)/(s−2), excluding s=2. Then t(a)=a(1−a+b)/(s−2) and 1−t(b)=(1−b)(a−b−1)/(s−2) have opposite signs, violating order. This prospective observation is outside E-327.
+
+**Verdict.** Conditional pass for the continuous film with stated premises. No equation correction required after the check repair.
