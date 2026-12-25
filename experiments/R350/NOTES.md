@@ -121,7 +121,7 @@ C9 (recommendation: add no assumption; LIST-PL and full list) needs no text.
 `docs/theory.md`
 
 - Before: "- **O6 is a theorem, in a stated model.**"
-- Add: "- **What would count against the two-origin model.** A set of measured clock drifts and limits, at least one of them a detected drift, that no single drift of ln(v/Λ_QCD) explains with the log-slopes of E7 and each clock's calculated nuclear sensitivities, or a set of free-fall differences that no single gradient of ln(v/Λ_QCD) explains with the differences of S2 and S3. A drift of α larger than the small induced one of N1 would count against the premise that α is fixed. One drift by itself tests nothing, since one value of the drift of ln(v/Λ_QCD) can always fit it. This tests the known assumption that only v/Λ_QCD moves, not anything particular to this theory."
+- Add: "- **What would count against the two-origin model.** A set of measured clock drifts and limits, at least one of them a detected drift, that no single drift of ln(v/Λ_QCD) explains with the log-slopes of E7 and each clock's calculated nuclear sensitivities, or a set of free-fall differences that no single gradient of ln(v/Λ_QCD) explains with the differences of S2 and S3. A drift of α larger than the small induced one of N1 would count against the premise that α is fixed. One drift of a ratio that depends on v/Λ_QCD tests nothing by itself, since one value of the drift of ln(v/Λ_QCD) can fit it; a drift between two optical clocks would be a drift of α. This tests the known assumption that only v/Λ_QCD moves, not anything particular to this theory."
 
 ### C11 (recommendation: full list, wording adapted)
 
