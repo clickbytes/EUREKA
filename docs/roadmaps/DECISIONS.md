@@ -313,3 +313,11 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Outcome:** [Session 69](../../FINDINGS/session-69.md). A newer measurement strengthened the exclusion. The N12 numbers needed the strange quark.
 **Lesson:** when a formula defines a quantity for all quarks, check that the number beside it includes them all.
 **Next:** the owner's yes or no on pull request 123 and on c.
+
+## 26 · 2026-12-25 · The last open case
+
+**Chosen:** put every test on the quadratic field together; renew its inputs; write down what would refute STO.
+**Why:** it is the only case in STO where a percent-level shift is not excluded.
+**Outcome:** [Session 70](../../FINDINGS/session-70.md). Not excluded; under pressure.
+**Lesson:** check imported limits for age. The 3 % had been replaced by a tighter one two years earlier.
+**Next:** a nucleosynthesis calculation with this field, using published codes, for c = 0 and c = 2/7.

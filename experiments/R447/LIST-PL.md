@@ -65,3 +65,13 @@ Po sesji 66: teksty dopisków do punktów 7–10 są w [R475](../R475/proposal.m
 | 5 | Nic nie wysłano. Pytania na kiedyś: [lista po polsku](../../correspondence/PYTANIA-NA-POZNIEJ.md). | nic teraz |
 
 Po sesji 69: prośba nr 123 ma już nowszy pomiar z 2026 roku i poprawione liczby dla N12. Ostatnia recenzja: brak zastrzeżeń, zalecenie „scalić” ([R489](../R489/review.md)).
+
+## Stan po sesji 70
+
+| Sprawa | Stan | Co zostało |
+|---|---|---|
+| Prośba nr 123 (punkty 8, 9, 10) | **Scalona** 25 grudnia za Twoją zgodą. | nic |
+| Pole kwadratowe, N12 | Policzone wszystkie testy naraz. **Nie jest wykluczone, ale jest pod presją.** Wynik, poprawiony wykres i strona „co obaliłoby STO” czekają jako [prośba nr 124](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/124). | **Twoje „tak” lub „nie”.** |
+| Propozycje nr 11 i 15 (punkt 4) | Poprawione i po recenzji, testy przechodzą. | **Twoje „tak” lub „nie”.** Nr 15 to notatka badawcza; nr 11 to propozycja wyboru, niczego nie przyjmuje. |
+| Liczba c (punkt 7) | Bez zmian. | Twój wybór; na teraz polecam „zostaw otwarte”. |
+| Publikacja (punkty 2, 3) | Dokument buduje się lokalnie. Strona publiczna jest z 16 grudnia. | Twoja decyzja. |

@@ -473,3 +473,11 @@ The following statements are narrower than their evidence entries. These specifi
 | E-442 | CONDITIONAL | [R487](../experiments/R487/NOTES.md) · [plan](../experiments/R487/PLAN.md) · [check](../experiments/R487/check.py) | [R489](../experiments/R489/review.md): algebra redone from the arXiv texts; journal texts unread |
 | E-443 | CONDITIONAL | [R488](../experiments/R488/NOTES.md) · [plan](../experiments/R488/PLAN.md) · [check](../experiments/R488/check.py) | [R489](../experiments/R489/review.md): two key claims checked, the rest not |
 | E-444 | CONDITIONAL | [R489](../experiments/R489/review.md) · [plan](../experiments/R489/PLAN.md) · [check](../experiments/R489/check.py) | It is itself the review of R485 to R488 |
+| E-445 | CONDITIONAL | [R490](../experiments/R490/NOTES.md) · [plan](../experiments/R490/PLAN.md) | [R495](../experiments/R495/review.md): confirmed at source; range of the least C reworded; no physicist |
+| E-446 | CONDITIONAL | [R491](../experiments/R491/NOTES.md) · [plan](../experiments/R491/PLAN.md) | [R495](../experiments/R495/review.md): two numbers and the helium arithmetic checked; no physicist |
+| E-447 | CONDITIONAL | [R492](../experiments/R492/NOTES.md) · [plan](../experiments/R492/PLAN.md) | [R496](../experiments/R496/review.md): reproduced by a separate program; three wordings corrected; no physicist |
+| E-448 | CONDITIONAL | [R493](../experiments/R493/NOTES.md) · [plan](../experiments/R493/PLAN.md) | [R497](../experiments/R497/review.md); no physicist |
+| E-449 | CONDITIONAL | [R494](../experiments/R494/NOTES.md) · [plan](../experiments/R494/PLAN.md) | [R495](../experiments/R495/review.md): no required change; no physicist |
+| E-450 | CONDITIONAL | [R495](../experiments/R495/review.md) · [plan](../experiments/R495/PLAN.md) | It is itself a review; no physicist |
+| E-451 | CONDITIONAL | [R496](../experiments/R496/review.md) · [plan](../experiments/R496/PLAN.md) | It is itself a review; no physicist |
+| E-452 | CONDITIONAL | [R497](../experiments/R497/review.md) · [plan](../experiments/R497/PLAN.md) | It contains the review of the chapter and of STO-CORR-05; no physicist |

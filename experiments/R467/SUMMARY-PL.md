@@ -52,3 +52,9 @@ Gotowe teksty dopisków po recenzji: [R475, recenzja](../R475/review.md). O sufi
 - **Do punktu 3.** Liczby pomijały kwark dziwny. Z nim efekt wynosi do około 4 % (zamiast 2 %), od 8 do 14 % (zamiast 7–12 %) i od 30 do 47 % (zamiast 27–42 %).
 - **Do punktu 4.** 1,4–1,7σ obowiązuje, gdy 1 % to wartość „zamrożona”, czyli tak, jak liczy STO. Przy innym odczytaniu, dla najcięższych pól, wychodzi 2,0–2,4σ.
 - Wszystkie te poprawki są już w prośbie nr 123.
+
+## Dopisane po sesji 70
+
+- **Pole kwadratowe (N12)** to jedyny opisany w STO wariant dużej zmiany, którego pomiary nie wykluczyły. STO zakładało, że takie pole może stanowić 3 % materii. Nowsze dane pozwalają na około 0,85 %, więc musi ono mocniej działać na materię.
+- Przy zmianie o 1 % testy spadania i zegarów przechodzi od 11 do 79 % możliwych przypadków (c = 0) albo od 7 do 38 % (c = 2/7). To miara naszej niewiedzy, nie prawdopodobieństwo.
+- Najwięcej powie teraz wczesny Wszechświat: ile wtedy powstało helu. Zależnie od tego, którym danym zaufać, zmiana o 1 % jest tam niepożądana albo dozwolona.

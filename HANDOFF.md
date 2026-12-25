@@ -1931,3 +1931,11 @@ Replay: `.venv/bin/python -B experiments/R486/check.py`, the same for R487, R488
 Open: the owner's choice of c; the `o6-bounds` figure in STO is not redrawn; the program of R486 is not in STO; journal texts of the two thorium papers. **Next action:** the owner decides on pull request 123.
 
 **Repair the same day.** The checks of R483 and R489 read STO from a temporary clone, so the local CI failed on a4c5619 (session 68). They now take the clone from `STO_REPO` and, without one, say SKIP and run only their own recomputation. With the clone both pass in full.
+
+## 2026-12-25 · Session 70 · R490 to R497
+
+[Summary](FINDINGS/session-70.md). Evidence E-445 to E-452. Plans 3b9454a, 71eea86. STO pull request 123 merged (aecfff17). STO pull request 124 open at 658232de323b31863e512aa739ba9b58a200ac74, not merged. STO proposals 11 (f5b88a3b) and 15 (a090ad91) revised, not merged. Nothing sent to anyone.
+
+Replay: `.venv/bin/python -B experiments/R492/joint.py` (about 105 s) and the `check.py` files of R490, R491, R492, R495, R496, R497. STO: `workstation/sto-ci.sh research/n12-computed` in RESEARCH-INFRA.
+
+Open: the owner's choice of c; the public STO document is still of 16 December. **Next action:** a nucleosynthesis calculation with the quadratic field.
