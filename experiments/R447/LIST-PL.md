@@ -89,3 +89,10 @@ Później tego dnia: prośby nr 124, 15 i 11 **scalone** za Twoją zgodą. Co da
 ## Stan 25 grudnia, po publikacji
 
 Prośby nr 125 i 126 **scalone**. Liczba c **zostaje otwarta**, wpisane do STO. Nowy dokument i strona publiczna są **opublikowane** z wersji 7933ea2. Strona jest teraz brana z gałęzi `gh-pages`; po odblokowaniu płatności trzeba w ustawieniach stron przywrócić źródło „GitHub Actions”. Co dalej: [następna godzina](../../docs/NEXT-HOUR-PL.md).
+
+## Stan po sesji 72
+
+| Sprawa | Stan | Co zostało |
+|---|---|---|
+| Nowe obliczenie deuteru | Przy jego środkowych wartościach zmiana o 1 % **nie pasuje** (przy ustalonej gęstości materii). Zależy od ekstrapolacji. | Wpis do STO: **Twoje „tak” lub „nie”.** |
+| Praca z 2024 o reakcji odwrotnej | Jej wykresy odtwarzają się tylko przy niezmienionej reakcji odwrotnej. Wniosek z wykresów, kodu autorów nie widzieliśmy. | Czy napisać do autorów: **Twoja decyzja**; nic nie wysłano. |

@@ -329,3 +329,11 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Outcome:** [Session 71](../../FINDINGS/session-71.md). Disfavoured, not excluded; nuclear inputs limit the answer.
 **Lesson:** a scan needs points where no paper stands; the gap between two published values held the only fitting cases.
 **Next:** what the field couples to (the number c) is now the owner's choice. The measurements do not make it for them.
+
+## 28 · 2026-12-26 · The new lattice response
+
+**Chosen:** apply the late-2026 lattice deuteron result, and check a suspected reverse-rate problem in a published paper.
+**Why:** it was the missing number of session 71.
+**Outcome:** [Session 72](../../FINDINGS/session-72.md).
+**Lesson:** a new input can flip a sign assumed everywhere; recompute every response that depends on it, not only the headline one.
+**Next:** the owner decides on the STO note and on whether to tell the authors.

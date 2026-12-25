@@ -1951,3 +1951,9 @@ Replay: `check.py` of R498, R499, R500. The network itself needs PRyMordial at t
 Open: the owner's choice of c; the public STO document is of 16 December; the deuteron response. **Next action:** the owner's decision on pull request 125 and on c.
 
 **After session 71.** With the owner's approval: STO pull requests 125 (STO-CORR-06) and 126 (STO-DEC-01, c stays open) merged; STO `main` 7933ea2d3689ed4ea2311544d3cbfa8a55bedb9b, local CI 234 passed. Release `document-latest` replaced with that build (old files kept in `~/.local/share/research-ci/sto/published-backup/0606205`). The site is served from branch `gh-pages` (5763b544); the Pages source was changed from the workflow to that branch. To undo when Actions works again: `gh api -X PUT repos/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pages -f build_type=workflow`. Plans R502 to R508 are committed, nothing run. **Next action:** [the next hour](docs/NEXT-HOUR-PL.md), R506 first.
+
+## 2026-12-26 · Session 72 · R502 to R508
+
+[Summary](FINDINGS/session-72.md). Evidence E-457 to E-463 (E-459 not performed). Nothing merged to STO, nothing sent. Replay: `check.py` of R503, R505, R506, R507, R508.
+
+Open: erratum of arXiv:2403.09325 not opened; code of arXiv:2402.08626 not seen. **Next action:** the owner's decision on the STO note and on writing to the authors.

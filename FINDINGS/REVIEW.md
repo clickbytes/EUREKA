@@ -485,3 +485,10 @@ The following statements are narrower than their evidence entries. These specifi
 | E-454 | CONDITIONAL | [R499](../experiments/R499/NOTES.md) · [plan](../experiments/R499/PLAN.md) | [R500](../experiments/R500/review-data.md): five entries checked at source; two statements qualified; no physicist |
 | E-455 | CONDITIONAL | [R500](../experiments/R500/review-calculation.md) · [plan](../experiments/R500/PLAN.md) | It is itself a review; no physicist |
 | E-456 | CONDITIONAL | [R501](../experiments/R501/review.md) · [plan](../experiments/R501/PLAN.md) | It contains the review; three required changes made; no physicist |
+| E-457 | NEEDS_REVIEW | [R502](../experiments/R502/NOTES.md) · [plan](../experiments/R502/PLAN.md) | Inconclusive; no physicist |
+| E-458 | CONDITIONAL | [R503](../experiments/R503/NOTES.md) · [plan](../experiments/R503/PLAN.md) | [R505](../experiments/R505/NOTES.md): survives an adversarial check, two codes; no physicist |
+| E-459 | NEEDS_REVIEW | [R504](../experiments/R504/NOT-RUN.md) · [plan](../experiments/R504/PLAN.md) | Not performed; no physicist |
+| E-460 | CONDITIONAL | [R505](../experiments/R505/NOTES.md) · [plan](../experiments/R505/PLAN.md) | It is itself a review; no physicist |
+| E-461 | CONDITIONAL | [R506](../experiments/R506/NOTES.md) · [plan](../experiments/R506/PLAN.md) | [R508](../experiments/R508/review-sign.md): sign and arithmetic confirmed; no physicist |
+| E-462 | CONDITIONAL | [R507](../experiments/R507/NOTES.md) · [plan](../experiments/R507/PLAN.md) | [R508](../experiments/R508/review-network.md): second network agrees at c = 0; no physicist |
+| E-463 | CONDITIONAL | [R508](../experiments/R508/search.md) · [plan](../experiments/R508/PLAN.md) | It is itself a review; no physicist |
