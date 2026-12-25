@@ -50,3 +50,5 @@ Podsumowanie całego dnia po polsku: [R467](../R467/SUMMARY-PL.md).
 |---|---|---|---|---|
 | 9 | Dopisać w STO, że scenariusz N4/N10 (pole liniowe) jest wykluczony przez spadek ciał w stronę Słońca | STO przestanie przedstawiać ten scenariusz jako możliwy za cenę dostrojenia. Zostaje pole kwadratowe (N12). | **Tak.** Najważniejsza poprawka merytoryczna dnia; sprawdzona wrogą recenzją. Jako osobna prośba, po Twoim „tak”. | [R468](../R468/NOTES.md), [R470](../R470/review.md) |
 | 10 | Poprawić w N12 zdanie o nukleosyntezie | Przesunięcie przy nukleosyntezie jest 1,1–1,3 razy większe niż przy rekombinacji; zgodność słabnie z 1,2σ do 1,4–1,7σ. | **Tak**, razem z punktem 8. | [R469](../R469/NOTES.md) |
+
+Po sesji 66: gotowe teksty dopisków do punktów 7–10 są w [R475](../R475/proposal.md). Nic nie zostało zmienione w STO.

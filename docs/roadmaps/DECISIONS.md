@@ -281,3 +281,11 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Outcome:** [Session 65](../../FINDINGS/session-65.md). It was right.
 **Lesson:** a reviewer's aside can be worth more than the note under review. Follow each one to a source before closing the day.
 **Next:** the owner's decision on a note for N4, N10 and N12 in STO; as a separate proposal from pull request 122.
+
+## 22 · 2026-12-25 · A second check before closing
+
+**Chosen:** argue the other side for STO's linear scenario; look for a published bound; prepare text.
+**Why:** the finding of session 65 is the strongest statement of the day about STO. It deserved a defence and a citation before it reached the owner.
+**Outcome:** [Session 66](../../FINDINGS/session-66.md). No rescue; a weaker bound is in print.
+**Lesson:** give the strongest claim of a day a defence counsel as well as a prosecutor.
+**Next:** the owner's answers. Then a review of R473 and R474, and a separate STO proposal from R475 if the owner agrees.
