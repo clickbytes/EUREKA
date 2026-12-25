@@ -1,0 +1,127 @@
+[
+ {
+  "file": "docs/theory.md",
+  "old": "| O2 | Time is broken scale: objective duration is the scale breaking accumulated along a history; where T = 0 there is order but no duration carried by matter. | **a theorem for classical point matter** (P1 to P3: ∫(−T) d⁴x = Σ mᵢτᵢ, for any motion). Corrected by A3: above the electroweak transition rest masses vanish but T does not, so the early universe has the quantum clock, not the classical one. Open for fields in a quantum state. If \"objective duration\" is meant for all duration, gravity's included, it is a definition, or else doubtful, and not a result |",
+  "new": "| O2 | Time is broken scale: the duration carried by an isolated body is the scale breaking accumulated by the whole body, ∫(−T) d⁴x / Mc², up to a term at the two ends of the history. A place where T = 0 adds nothing to this sum, but that alone does not rule out counting there. | **a theorem for classical stresses, for the proper time of the body's centre of energy** (flat spacetime, conserved symmetric stress, M > 0, nothing entering at infinity, size bounded; the finite-time form of E6, [moving-calorimeter.md](moving-calorimeter.md); known physics; that note is not in the proof register). Particle by particle for point matter: P1 to P3, ∫(−T) d⁴x = Σ mᵢτᵢ, for any motion. Self-gravitating bodies (E10), open systems and the universe as a whole are outside it. Open for fields in a quantum state. If \"objective duration\" is meant for all duration, gravity's included, it is a definition, or else doubtful, and not a result |"
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "O2 does not supply it, since a vacuum hole has zero trace outside the singularity.",
+  "new": "O2 does not supply it, since O2 does not cover self-gravitating bodies."
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "The trace integral, what keeps time by O2, is then Mc² − 6∫PN dV.",
+  "new": "The trace integral is then Mc² − 6∫PN dV; O2 does not cover this case."
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "the redshift is the ratio of the scale of matter at observation and at emission, which is O2 read on the largest scale.",
+  "new": "the redshift is the ratio of the scale of matter at observation and at emission. This compares mass scales; O2, which covers isolated bodies, does not cover it."
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "A self-gravitating clock reads Mc² − 6∫PN dV, not Mc² (E10).",
+  "new": "The trace integral of a self-gravitating body is Mc² − 6∫PN dV, not Mc² (E10)."
+ },
+ {
+  "file": "docs/correspondence.md",
+  "old": "Matter with T = 0 carries no duration (O2). Light orders events (causal class) but does not tick.",
+  "new": "A massless particle has T = 0 and adds nothing to the trace (P3). A null ray orders events (causal class) but has no proper time of its own."
+ },
+ {
+  "file": "docs/correspondence.md",
+  "old": "no classical duration; the quantum clock is the running (A3)",
+  "new": "a massless particle has no proper time; a plasma keeps a trace by the running (A3); O2 says nothing about a part with T = 0"
+ },
+ {
+  "file": "docs/correspondence.md",
+  "old": "T = 0 classically, so there is no duration carried by this matter (P3). GR agrees: null curves have no proper time.",
+  "new": "T = 0 classically, so this matter adds nothing to the trace. For massless particles GR agrees: null curves have no proper time (P3). O2 does not decide what can be counted inside such matter."
+ },
+ {
+  "file": "docs/correspondence.md",
+  "old": "a star reads Mc² − 6∫PN dV (E10)",
+  "new": "the trace integral of a star is Mc² − 6∫PN dV (E10)"
+ },
+ {
+  "file": "docs/correspondence.md",
+  "old": "Its radiation is massless and carries no duration (O2).",
+  "new": "Its radiation is massless and adds nothing to the trace (P3)."
+ },
+ {
+  "file": "docs/correspondence.md",
+  "old": "| what keeps time, the trace |",
+  "new": "| the trace integral |"
+ },
+ {
+  "file": "docs/summary.md",
+  "old": "Light has T = 0 and carries no duration (P3).",
+  "new": "A massless particle has T = 0 and no proper time (P3). For a whole isolated body whose size stays bounded, the accumulated trace divided by Mc² is the proper time of its centre of energy, up to an endpoint term (O2); this says nothing about its parts."
+ },
+ {
+  "file": "docs/summary.md",
+  "old": "A self-gravitating one reads Mc² − 6∫PN dV (E10).",
+  "new": "For a self-gravitating one the trace integral is Mc² − 6∫PN dV (E10)."
+ },
+ {
+  "file": "docs/summary.md",
+  "old": "With self-gravity it reads Mc² − 6∫PN dV,",
+  "new": "With self-gravity the trace integral is Mc² − 6∫PN dV,"
+ },
+ {
+  "file": "README.md",
+  "old": "matter with T = 0 carries no duration",
+  "new": "a massless particle adds nothing to the trace"
+ },
+ {
+  "file": "README.md",
+  "old": "then it reads Mc² − 6∫PN dV, E10",
+  "new": "then the trace integral is Mc² − 6∫PN dV, E10"
+ },
+ {
+  "file": "docs/theory-space.md",
+  "old": "| O2 time is broken scale | O1, classical point matter | a theorem there (P1 to P3); light carries none (P3) |",
+  "new": "| O2 time is broken scale | O1, flat space, whole isolated classical bodies | a theorem there (finite-time E6); particle by particle P1 to P3 |"
+ },
+ {
+  "file": "docs/theory-space.md",
+  "old": "| O2; global or local sequestering (C1, C5) |",
+  "new": "| P1, P2 (not O2: the universe is not an isolated body); global or local sequestering (C1, C5) |"
+ },
+ {
+  "file": "docs/bridges.md",
+  "old": "O2 and O5 together give a statement",
+  "new": "P1, P2 and O5 together give a statement"
+ },
+ {
+  "file": "proofs/duration.py",
+  "old": "So O2 holds as a theorem for classical point matter: objective duration, read as accumulated scale\nbreaking, is Compton phase.",
+  "new": "So for classical point matter each particle's accumulated scale breaking is its Compton phase. O2 itself\nis worded for whole isolated bodies (finite-time E6, docs/moving-calorimeter.md)."
+ },
+ {
+  "file": "proofs/correspondence.py",
+  "old": "The radiation has T = 0 and carries no\n    duration (O2);",
+  "new": "The radiation has T = 0 and adds nothing\n    to the trace (P3);"
+ },
+ {
+  "file": "proofs/correspondence.py",
+  "old": "as P3 says light carries no duration.",
+  "new": "as P3 says a massless particle adds nothing to the trace."
+ },
+ {
+  "file": "proofs/correspondence.py",
+  "old": "integral, what keeps time by O2, is then M - 6 integral P N dV: a self-gravitating clock reads less than\n    its mass.",
+  "new": "integral is then M - 6 integral P N dV, less than the mass of the self-gravitating body; O2 does not\n    cover this case."
+ },
+ {
+  "file": "proofs/closure.py",
+  "old": "is what sequestering plus O2 predicts",
+  "new": "is what sequestering plus P1 and P2 predict"
+ },
+ {
+  "file": "proofs/selfconsistency.py",
+  "old": "and the reading through O2.",
+  "new": "and the reading through P2."
+ }
+]

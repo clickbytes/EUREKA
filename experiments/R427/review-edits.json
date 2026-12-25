@@ -1,0 +1,67 @@
+[
+ {
+  "file": "stob/docs/bridges.md",
+  "old": "and it is unproved beyond dust.",
+  "new": "and it is shown only for classical stresses and point matter (theory.md, O2)."
+ },
+ {
+  "file": "stob/docs/theory.md",
+  "old": "for any matter. This follows from an identity",
+  "new": "for any matter, as long as Einstein's equation holds, so that the closure means ⟨R⟩ = 0. This follows from an identity"
+ },
+ {
+  "file": "stob/docs/theory.md",
+  "old": "So, among the residents studied, **F1",
+  "new": "So, among the residents studied one at a time (L11 meets both with two), **F1"
+ },
+ {
+  "file": "stob/docs/theory.md",
+  "old": "Every test of GR is passed wherever N2 and N5 hold.",
+  "new": "Every test of GR is passed wherever N2 and N5 hold and any universal scale field is within E8b."
+ },
+ {
+  "file": "stob/docs/summary.md",
+  "old": "Every test of general relativity is passed wherever the bounds N2 and N5 hold.",
+  "new": "Every test of general relativity is passed wherever the bounds N2 and N5 hold and any universal scale field is within E8b."
+ },
+ {
+  "file": "stob/docs/summary.md",
+  "old": "With ΔΛ free, the theory is exactly general relativity for cosmology.",
+  "new": "With ΔΛ free, the closure adds nothing to general relativity's cosmology."
+ },
+ {
+  "file": "stob/tools/figures.py",
+  "old": "free field, linear coupling: the shift since recombination is below %.1f × 10⁻⁶ (N7)",
+  "new": "free field, linear coupling, oscillating since recombination: the shift is below %.1f × 10⁻⁶ (N7)"
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "This is the content behind STO's postulate on duration, which adds that",
+  "new": "This is the content behind STO's postulate on duration, which before the corrections added that"
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "STO's second postulate says that \\stoq{53}",
+  "new": "Before the corrections, STO's second postulate said that \\stoq{53}"
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "and that where $T=0$ there is no duration",
+  "new": "and that where $T=0$ there was no duration"
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "the corrected STO now says so.",
+  "new": "the corrected STO now says so. Its postulate now speaks of isolated bodies: the scale breaking accumulated by the whole body gives the proper time of its centre of energy, up to a term at the two ends; a place with $T=0$ adds nothing to that sum, which does not rule out counting there."
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "corrections to STO were made on a separate branch of its repository (``the corrected STO'' below); they have not been checked from outside the project.",
+  "new": "the project's AI workers wrote corrections to STO on a separate branch of its repository (``the corrected STO'' below), under authority delegated by the repository's owner. They are not part of STO's main line and have not been checked from outside the project."
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "\\textbf{Other.} STO also postulates",
+  "new": "\\textbf{Other.} The corrected STO also postulates"
+ }
+]

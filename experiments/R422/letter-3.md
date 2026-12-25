@@ -1,6 +1,6 @@
 # R422 F05 · Third letter to go with P186 (draft, not sent)
 
-2026-12-25. Replaces [letter 2](../R348/letter-2.md), whose question has a partial answer in print. Send only after P186 is revised.
+2026-12-25. Replaces [letter 2](../R348/letter-2.md), whose question has a partial answer in print. Send only after P186 is revised. **Update, same day: the owner decided not to send it.** The internal check [R426](../R426/NOTES.md) found no obstacle, with limits; an outside answer is still missing.
 
 ## English
 
