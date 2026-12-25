@@ -138,3 +138,14 @@ apply.
 ## Coordinator's note (2026-12-25)
 
 Not reviewed. The two remarks on printed formulas (a sign in arXiv:0807.4943 and a sum in arXiv:2508.07266) are this worker's observations from the arXiv versions. They are not established errors and must not be quoted as such before a second reader and the journal versions confirm them.
+
+## Corrections after review (coordinator, 2026-12-25)
+
+The [review](../R451/review.md) opened the papers and confirmed the central points: K_q = 1.45 (K_α − 1) is eqs. 2 to 5 of arXiv:2112.13195, the Beeks K_α is positive, and the timing range is right. Accepted changes:
+
+1. **arXiv:2508.07266 does include the strange quark** (it sets dm_s/m_s = dm_q/m_q). So 0.89 × 10⁴ is not a u, d number. The printed range reads: for u and d only, 1.19 × 10⁴ to 1.5 × 10⁵; with the strange quark included in one paper, 0.9 × 10⁴.
+2. **The sum in arXiv:2508.07266.** Confirmed as a real inconsistency of that method (it keeps only the nucleon and pion derivatives). Wording to use: "this hadron-mass method does not give a consistent Λ dependence; we would not use its −7 K_α". The explanation by the strange quark is withdrawn.
+3. **The sign in arXiv:0807.4943.** Confirmed in the arXiv text (v1 and v2): the printed inputs give −1.28 MeV, the paper prints +1.2 MeV. Wording to use: "we read this as a dropped sign; the size is unaffected; journal version and errata not checked".
+4. "No published lower bound" means: none found in the papers read. "The newer K_α flips the sign" means: it would, under the same assumption. The relation also assumes that the Coulomb energy does not depend on quark masses.
+
+This replaces the coordinator's note above: the two remarks are now confirmed by a second reader against the arXiv versions, not against the journals.

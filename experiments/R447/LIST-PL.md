@@ -4,7 +4,7 @@
 
 | Nr | Decyzja | Co się zmieni | Rekomendacja | Gdzie |
 |---|---|---|---|---|
-| 1 | Scalić poprawkę STO-CORR-02 do głównej wersji STO | Główna tabela STO wymieni dwie granice, które STO ma już w innym pliku (metanol i reaktor Oklo). Cztery przestarzałe liczby w planie dostaną datowane dopiski. Żadna granica się nie zmienia. | **Tak.** To uzupełnienie i sprzątanie po poprawce z rana. Testy przechodzą (218), dokument się buduje. | [prośba o scalenie nr 122 w STO](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/122) · [audyt R444](../R444/NOTES.md) |
+| 1 | Scalić poprawkę STO-CORR-02 do głównej wersji STO | Główna tabela STO wymieni dwie granice, które STO ma już w innym pliku (metanol i reaktor Oklo). Cztery przestarzałe liczby w planie dostaną datowane dopiski. Żadna granica się nie zmienia. | **Tak.** To uzupełnienie i sprzątanie po poprawce z rana. Testy przechodzą (218), dokument się buduje. Gałąź przeszła też niezależną recenzję (R451); trzy usterki poprawiono. | [prośba o scalenie nr 122 w STO](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/122) · [audyt R444](../R444/NOTES.md) |
 | 2 | Opublikować zbudowany dokument STO w wydaniu „document-latest” | Publiczne pliki PDF i HTML przestaną pokazywać wersję z 16 grudnia. | **Tak**, najlepiej po punkcie 1. | lokalne CI, [opis](https://github.com/clickbytes/RESEARCH-INFRA/blob/main/docs/WORKSTATION-CI.md) |
 | 3 | Odblokować płatności na GitHubie | Wróci automatyczne sprawdzanie i publiczna strona STO. | Tylko Ty możesz to zrobić. Lokalne CI działa w zastępstwie. | — |
 | 4 | Propozycje nr 11 i 15 w STO | Obie wymagają zmian, które mamy rozpisane. | Bez pośpiechu. Na „tak” naniesiemy zmiany na ich gałęziach. | [R430](../R430/NOTES.md) |
@@ -16,3 +16,11 @@
 - **Reaktor Oklo.** Naturalny reaktor jądrowy sprzed 1,8 miliarda lat ogranicza powolną zmianę badaną w STO około 47 razy mocniej niż zegary atomowe. Ta granica ma jednak dużą niepewność, bo nikt nie umie policzyć wkładu kwarka dziwnego.
 - **Zegar torowy.** Jest jedynym znanym przyrządem, który mógłby zejść poniżej Oklo. Jego czułość na tę zmianę nie jest ustalona: nie wiadomo nawet, jaki ma znak. Przy typowej wartości z literatury potrzeba około 12 lat pomiarów; w całym zakresie opublikowanych wartości od roku do 16 lat.
 - **STO** nie zawiera przez to żadnego fałszywego zdania. Granica z Oklo już w nim była, tylko poza główną tabelą.
+
+## Dopisane po sesji 61
+
+| Nr | Decyzja | Co się zmieni | Rekomendacja | Gdzie |
+|---|---|---|---|---|
+| 6 | Dopisać do STO jedno zdanie o „suficie” dryfu | STO powie wprost, że swobodny spadek razem z rozszerzaniem Wszechświata ogranicza dryf niesiony przez jedno lekkie pole, z odwołaniem do pracy z 2008 r. To znana fizyka. | **Tak, ale bez pośpiechu.** To uzupełnienie, nie poprawka. Tekst przygotujemy na „tak”. | [R452](../R452/NOTES.md) |
+
+- **Sufit.** Jeśli zmianę niesie jedno lekkie pole, to dwa znane pomiary razem (swobodny spadek i tempo rozszerzania Wszechświata) ograniczają ją niezależnie od szczegółów. Dzisiejsze zegary jeszcze do tej granicy nie doszły. To znany wynik z lat 2001–2008, nie nasze odkrycie.
