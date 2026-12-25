@@ -1,6 +1,6 @@
 # R443: what is established about K_q of the 229Th clock transition?
 
-2026-12-25. One literature worker, not yet reviewed. [Plan](PLAN.md), [check](check.py). No simulation, no novelty claim.
+2026-12-25. One literature worker, not yet reviewed. [Plan](PLAN.md), [check](check.py). No simulation, no novelty claim. **Some sentences in the body are superseded: see the reader's note at the end.**
 Texts are arXiv PDFs converted with pdftotext; journal versions were not compared. Convention: df/f = K_q dX_q/X_q,
 X_q = m_q/Lambda_QCD, m_q = (m_u+m_d)/2.
 
@@ -149,3 +149,7 @@ The [review](../R451/review.md) opened the papers and confirmed the central poin
 4. "No published lower bound" means: none found in the papers read. "The newer K_α flips the sign" means: it would, under the same assumption. The relation also assumes that the Coulomb energy does not depend on quark masses.
 
 This replaces the coordinator's note above: the two remarks are now confirmed by a second reader against the arXiv versions, not against the journals.
+
+## Reader's note from the ledger (coordinator, 2026-12-25)
+
+The body gives the printed u, d range as 0.9 × 10⁴ to 1.5 × 10⁵. The u, d range is 1.19 × 10⁴ to 1.5 × 10⁵; 0.9 × 10⁴ includes the strange quark (corrections above). See [the ledger](../R453/NOTES.md) for the values in force.

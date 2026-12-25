@@ -24,3 +24,7 @@
 | 6 | Dopisać do STO jedno zdanie o „suficie” dryfu | STO powie wprost, że swobodny spadek razem z rozszerzaniem Wszechświata ogranicza dryf niesiony przez jedno lekkie pole, z odwołaniem do pracy z 2008 r. To znana fizyka. | **Tak, ale bez pośpiechu.** To uzupełnienie, nie poprawka. Tekst przygotujemy na „tak”. | [R452](../R452/NOTES.md) |
 
 - **Sufit.** Jeśli zmianę niesie jedno lekkie pole, to dwa znane pomiary razem (swobodny spadek i tempo rozszerzania Wszechświata) ograniczają ją niezależnie od szczegółów. Dzisiejsze zegary jeszcze do tej granicy nie doszły. To znany wynik z lat 2001–2008, nie nasze odkrycie.
+
+## Dopisane po sesji 62
+
+Prośba nr 122 w STO zawiera teraz także obliczenie dwóch wierszy (metanol i Oklo) z testami. Kolejne tematy z uzasadnieniem są w [R457](../R457/NOTES-PL.md).

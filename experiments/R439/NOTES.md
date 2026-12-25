@@ -1,6 +1,6 @@
 # R439: should STO name the Oklo limit?
 
-[Plan](PLAN.md). 2026-12-25. Coordinator's reading of STO `main` 1e99ddb4889c7d97223ec4f6ae617697d73b9d93, `docs/theory.md`, `README.md`, `docs/plan.md`. Not reviewed. Nothing was written to STO.
+[Plan](PLAN.md). 2026-12-25. Coordinator's reading of STO `main` 1e99ddb4889c7d97223ec4f6ae617697d73b9d93, `docs/theory.md`, `README.md`, `docs/plan.md`. Not reviewed. Nothing was written to STO. **Some sentences in the body are superseded: see the reader's note at the end.**
 
 ## Verdict
 
@@ -38,3 +38,7 @@ So the proposal shrinks: carry the two rows that `docs/bridges.md` already has i
 R444 found more for the owner's list: six stale numbers in `docs/plan.md` that still rest on the old clock bound, and the clock bound's proton share, which leaves out the strange quark.
 
 The [review](../R445/review.md) found the same error independently and three more points, all accepted: the limit is on the net change since then, so a later start is still bound, only more weakly; the proposal must keep the caveat that there is no rigorous upper limit; "2.2 × 10⁻¹⁸ per year" is an average rate, not today's rate. The comment on "switches off by z ≈ 4" in the table above is withdrawn: R444 and the review disagree on it, and it is not needed.
+
+## Reader's note from the ledger (coordinator, 2026-12-25)
+
+The body sentence that two published points are missing from STO is wrong: they are in STO's docs/bridges.md. The correction is recorded further up in this note; this line repeats it so that the first paragraph is not read alone. See [the ledger](../R453/NOTES.md) for the values in force.

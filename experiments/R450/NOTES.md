@@ -77,3 +77,7 @@ Measured clock drift (R436): 2.4(2.7)x10^-19 per year. It is far below both, so 
 - Citations of 0809.4628 were not walked forward, so a MICROSCOPE redo of Scenario 3 may exist.
 - Figures were not inspected. Uzan's reviews were not read beyond the sections found by keyword.
 - Downloaded texts are in the session scratchpad only.
+
+## After review (coordinator, 2026-12-25)
+
+The [review](../R456/review.md) opened the five key sources and found no fault that must be fixed. The 2008 bound is a limit derived from free fall times cosmology, as said, and it is exactly the portal case (c = 2/7). The repository's own numbers quoted above are out of date: use 1.9 × 10⁻¹⁶ √(1 + w₀) and 6.1 × 10⁻¹⁷ at 1 + w₀ = 0.1. "No later redo with MICROSCOPE found" rests on a few searches and is weak.

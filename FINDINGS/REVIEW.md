@@ -433,6 +433,11 @@ The following statements are narrower than their evidence entries. These specifi
 | E-402 | CONDITIONAL | [R447](../experiments/R447/NOTES.md) · [plan](../experiments/R447/PLAN.md) | None |
 | E-403 | CONDITIONAL | [R448](../experiments/R448/NOTES.md) · [plan](../experiments/R448/PLAN.md) · [check](../experiments/R448/check.py) | [Independent review](../experiments/R448/review.md) with [its own derivation](../experiments/R448/review_check.py); corrections applied, not read again |
 | E-404 | CONDITIONAL | [R449](../experiments/R449/NOTES.md) · [plan](../experiments/R449/PLAN.md) · [check](../experiments/R449/check.py) | [Independent review](../experiments/R449/review.md) with [its own integration](../experiments/R449/review_check.py); corrections applied, not read again |
-| E-405 | CONDITIONAL | [R450](../experiments/R450/NOTES.md) · [plan](../experiments/R450/PLAN.md) | None. Reading task, papers read in part |
+| E-405 | CONDITIONAL | [R450](../experiments/R450/NOTES.md) · [plan](../experiments/R450/PLAN.md) | [Independent review](../experiments/R456/review.md), corrections applied, not read again |
 | E-406 | CONDITIONAL | [R451](../experiments/R451/review.md) · [plan](../experiments/R451/PLAN.md) · [check](../experiments/R451/check.py) | It is itself the review of [R443](../experiments/R443/NOTES.md) and [R444](../experiments/R444/NOTES.md) |
-| E-407 | CONDITIONAL | [R452](../experiments/R452/NOTES.md) · [plan](../experiments/R452/PLAN.md) · [check](../experiments/R452/check.py) | None as a whole; its inputs were reviewed |
+| E-407 | CONDITIONAL | [R452](../experiments/R452/NOTES.md) · [plan](../experiments/R452/PLAN.md) · [check](../experiments/R452/check.py) | [Independent review](../experiments/R456/review.md), corrections applied, not read again |
+| E-408 | CONDITIONAL | [R453](../experiments/R453/NOTES.md) · [plan](../experiments/R453/PLAN.md) · [check](../experiments/R453/check.py) | None; it is itself a cross-check |
+| E-409 | NEEDS_REVIEW | [R454](../experiments/R454/NOTES.md) · [plan](../experiments/R454/PLAN.md) · [check](../experiments/R454/check.py) | None |
+| E-410 | CONDITIONAL | [R455](../experiments/R455/NOTES.md) · [plan](../experiments/R455/PLAN.md) | Coordinator read the diff; STO's own tests |
+| E-411 | CONDITIONAL | [R456](../experiments/R456/review.md) · [plan](../experiments/R456/PLAN.md) · [check](../experiments/R456/check.py) | It is itself the review of [R450](../experiments/R450/NOTES.md) and [R452](../experiments/R452/NOTES.md) |
+| E-412 | CONDITIONAL | [R457](../experiments/R457/NOTES-PL.md) · [plan](../experiments/R457/PLAN.md) | None; a list |

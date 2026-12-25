@@ -1,6 +1,6 @@
 # R434: motion of θ with its own energy counted
 
-[Plan](PLAN.md), [check](check.py). Units ħ = c = 1. Reviewed once ([review](review.md), [its check](review_check.py)); corrections are listed at the end and were not read again. No novelty claim.
+[Plan](PLAN.md), [check](check.py). Units ħ = c = 1. Reviewed once ([review](review.md), [its check](review_check.py)); corrections are listed at the end and were not read again. No novelty claim. **Some sentences in the body are superseded: see the reader's note at the end.**
 
 ## Verdict
 
@@ -148,3 +148,7 @@ The [review](review.md) reproduced the table, the exact relation and the drift c
 4. **The drift column is a ceiling.** The ten vacua allow only discrete sin θ. The best allowed values are about 0.6 of the column (for example 3.7×10⁻¹⁷ instead of 6.0×10⁻¹⁷ at r = 1, ψ_i = 0.5).
 5. **Proton strange share.** With fp = 0.09 to 0.11 the methanol limit is 4.5×10⁻⁷ and the clock limit 1.10×10⁻¹⁶.
 6. **Dark energy hint.** The cases r ≈ 1 to 3 that give 1 + w₀ near 0.1 break the u, d Oklo limit unless the turn is tuned.
+
+## Reader's note from the ledger (coordinator, 2026-12-25)
+
+Three body values are superseded. (1) The free-fall limit 4.93 × 10⁻⁶ and the coefficient 1.99 × 10⁻¹⁶ use the Earth's charge without nuclear binding (0.048); with 0.081 ([R448](../R448/NOTES.md), correction 1) they are 4.70 × 10⁻⁶ and 1.91 × 10⁻¹⁶. (2) "1 + w₀ ≥ 0.0025 is enough" for a drift above 10⁻¹⁷ per year is wrong: it needs about 0.007, and such a drift is above the cap for a field that has not turned ([R442](../R442/review.md)). (3) δ(r) = 8.8 × 10⁻⁶ r^(1/10) used a rounded slope; [R433](../R433/NOTES.md) gives 8.94 × 10⁻⁶ (2 %). The methanol limit used here, 4.2 × 10⁻⁷, is the paper's robust 2σ result; the 1.1 × 10⁻⁷ quoted in [R436](../R436/NOTES.md) is the same paper's statistical 2σ figure from another line pair, which the paper itself says is likely limited by systematics (abstract of arXiv:1412.7757 read again on 2026-12-25). See [the ledger](../R453/NOTES.md) for the values in force.

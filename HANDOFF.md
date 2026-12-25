@@ -1838,3 +1838,15 @@ for n in 448 449 451 452; do .venv/bin/python -B experiments/R$n/check.py; done
 Unresolved: the Earth-charge correction (0.081) is not propagated into R449; R450 and R452 are not reviewed; no published limit on 1 + w₀ for a thawing field from the newest data was found.
 
 Next action: the owner answers [the list](experiments/R447/LIST-PL.md). Do not merge STO pull request 122 without that answer.
+
+## 2026-12-25 · Session 62 · R453 to R457
+
+[Summary](FINDINGS/session-62.md). Evidence E-408 to E-412. Plan b043b9a. STO pull request 122 is now at `7769ac93337df7f760710567a1872e1894dc2073`, open and not merged.
+
+~~~sh
+for n in 453 454 456; do .venv/bin/python -B experiments/R$n/check.py; done
+~~~
+
+Unresolved: R454 is not reviewed; the strange-quark share decides how strong Oklo is.
+
+Next action: the owner answers [the list](experiments/R447/LIST-PL.md); then topic 2 of [R457](experiments/R457/NOTES-PL.md). Do not merge STO pull request 122 without that answer.

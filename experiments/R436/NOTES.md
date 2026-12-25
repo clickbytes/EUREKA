@@ -1,6 +1,6 @@
 # R436: what has been published
 
-2026-12-25. One literature worker, not yet reviewed. Primary texts were arXiv PDFs converted with pdftotext.
+2026-12-25. One literature worker, not yet reviewed. Primary texts were arXiv PDFs converted with pdftotext. **Some sentences in the body are superseded: see the reader's note at the end.**
 "Part" = the abstract and the quoted section or table were read. "Summary" = search summary only, not to be quoted.
 No paper was read in full. Page numbers and journal versions were not checked unless stated.
 
@@ -128,3 +128,7 @@ drift of v".
 - Citations of 1802.10093, 1807.11508 and 2607.06774 were not walked forward.
 - CMB limits on m_e and v, and BBN limits from before 2026, were not opened.
 - Downloaded texts are in the session scratchpad only, not in the repository.
+
+## Reader's note from the ledger (coordinator, 2026-12-25)
+
+The methanol limit 1.1 × 10⁻⁷ quoted here is the paper's statistical 2σ figure from one line pair. Its robust 2σ result is about 4 × 10⁻⁷, which is what [R434](../R434/NOTES.md) and STO use. See [the ledger](../R453/NOTES.md) for the values in force.

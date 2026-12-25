@@ -21,6 +21,7 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | 15 | What is the Oklo limit worth, and what could test below it? [R438](../../experiments/R438/NOTES.md) to [R442](../../experiments/R442/review.md) | finished: a range of two orders; the thorium clock, if its sensitivity holds |
 | 16 | What is established about the thorium number, and are STO's bounds right? [R443](../../experiments/R443/NOTES.md) to [R447](../../experiments/R447/NOTES.md) | finished: not established; bounds right, six plan figures stale; our Oklo claim corrected |
 | 17 | Is there a ceiling on the drift from free fall and the expansion alone? [R448](../../experiments/R448/PLAN.md) to [R452](../../experiments/R452/PLAN.md) | finished: yes, and it is known physics; clocks have not reached it for the usual coupling |
+| 18 | Do the notes of sessions 58 to 61 agree, and what is left to tidy? | [R453](../../experiments/R453/PLAN.md) to [R457](../../experiments/R457/PLAN.md) | finished: the physics held, wording corrected; STO rows computed on the proposed branch |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 
