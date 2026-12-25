@@ -6,6 +6,8 @@
 
 [**Fundamental reconstruction**](../reconstruction/README.md) · Which premises force the basic laws of physics? · [Program](../docs/FUNDAMENTAL-RECONSTRUCTION.md) · [Next candidates](../reconstruction/CANDIDATES.md)
 
+[Session 54 · Answers to questions left to the author](session-54.md) · [Decisions in Polish](../experiments/R347/LIST-PL.md)
+
 [Session 53 · A known field theory behind the model](session-53.md) · [New letter](../experiments/R348/letter-2.md)
 
 [Session 52 · All corrections for STO in one list](session-52.md) · [List](../experiments/R347/LIST.md)

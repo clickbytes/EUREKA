@@ -118,3 +118,32 @@ Why each direction was chosen. New entries are added at the end. Old ones are no
 
 **Outcome of 8:** two known theories realise the model closely. The first letter would have asked about something known. [Session 53](../../FINDINGS/session-53.md)
 **Lesson:** answer a question ourselves before we ask someone else.
+
+## 9 · Answer what we had left to the author · 2026-12-24
+
+The owner asked for one more hour of work while the decisions wait.
+
+| Option | What it could give | Problem |
+|---|---|---|
+| Q1: the closure in a bounce (R349) | an answer by derivation to a question the author may not remember | may end as a real choice |
+| Text for C1 to C11, and C5 from the record (R350) | a "yes" could be applied at once | no new physics |
+| All subsets of postulates by a structural argument (R351) | replaces "four pairs, not a proof" by an argument | the expected answer is no |
+| The first useful measurement (R352) | says which experiment tests the one number of STO | the test belongs to the known mass model |
+
+**Chosen: all four, side by side.** They do not depend on each other. Each removes something from the list that a person without training in physics cannot decide.
+**Risk:** a proposal may look like a decision. STO is not edited, and every proposal is marked.
+
+**Outcome of 9:** Q1 and C5 have proposals, every choice has ready text, and one new error was found (A26, the thorium clock). No set of postulates gave a joint relation. [Session 54](../../FINDINGS/session-54.md)
+**Lesson:** a check that cannot fail proves nothing. Before trusting a program that says no, change its input so that it must say yes.
+
+## 10 · What next · 2026-12-25
+
+| Option | Judgement |
+|---|---|
+| The author answers the list, then the patches go to a branch of STO | Everything needed is ready. It is the only step that changes the theory. |
+| Build one finite closed history that contains a bounce | A real gap: without it the global closure has no example in the bounce model. It matters most if the author chooses "global". |
+| Send P186 to an outside physicist | Still useful, best after the list is answered. |
+
+**Recommended: the first.** The second is the best next calculation if the author wants work to go on meanwhile.
+
+**Started the same day:** a smaller version of the second option, [R353](../../experiments/R353/PLAN.md). Before building a finite history with a bounce, ask whether one can exist. The answer bears on decision 3 of the list.

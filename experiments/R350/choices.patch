@@ -1,0 +1,100 @@
+diff --git a/README.md b/README.md
+index f850264..8e2adac 100644
+--- a/README.md
++++ b/README.md
+@@ -12,3 +12,3 @@ The bar counts the leaves of the [plan tree](docs/plan.md): done, partly done, c
+ 
+-**Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. Every ingredient is known physics. What is proposed is how the pieces fit together. This repository states the proposal, proves what can be proved, and says of everything else whether it is imported, postulated or open.
++**Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. Every ingredient is known physics. What is proposed is how the pieces fit together, plus one optional hypothesis that can be left out: ΔΛ = 0, which needs a closed universe. This repository states the proposal, proves what can be proved, and says of everything else whether it is imported, postulated or open.
+ 
+@@ -74,3 +74,3 @@ What of relativity, and of the physics around it, has no proved counterpart here
+ | Black-hole interiors | stops | nothing beyond the horizon; the lifetime outside is proved (E5 to E5c) |
+-| The Planck regime | stops | a postulate about its boundary (O4: λ = β_λ = 0 at M_Pl), not a description |
++| The Planck regime | stops | a postulate about its boundary (O4: λ and β_λ close to zero at M_Pl), not a description |
+ | Quantum fields in a general state | open | whether ⟨T⟩ counts ticks is not shown; energy eigenstates of closed systems follow E6's argument; frame equivalence (E2) may fail quantum mechanically |
+diff --git a/docs/bridges.md b/docs/bridges.md
+index 0fcaa3e..3c607b3 100644
+--- a/docs/bridges.md
++++ b/docs/bridges.md
+@@ -44,2 +44,5 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](../proofs/core_numbers.py). Gr
+ | H₂ absorption in quasars, z = 2.0 to 4.2 | < 5.3 × 10⁻⁶ in total (3σ) | Ubachs et al. 2016, arXiv:1511.04476, Rev. Mod. Phys. 88, 021003 |
++| methanol absorption in one galaxy, z = 0.89 | < 4.2 × 10⁻⁷ in total (2σ; one sight line) | Kanekar et al., arXiv:1412.7757 |
++| ¹⁴⁹Sm resonance in the Oklo reactor, 1.8 billion years ago | < 4 × 10⁻⁹ in total (2σ), if the shift does not oscillate, counting u and d quarks only (no strange-quark term) and taking the solution with no shift (another allows about 1 × 10⁻⁸) | Flambaum and Wiringa 2008, arXiv:0807.4943 (passages read in EUREKA R309, outside this repository) |
++| primordial helium, nucleosynthesis | between −3.5 × 10⁻³ and +7 × 10⁻³ (about 2σ), if the deuteron binding in units of Λ falls as the quark mass rises (d ln(B_D/Λ)/d ln(m_q/Λ) ≤ −0.41), with α, the Yukawa couplings, G_N Λ², the baryon-to-photon ratio and three neutrino species held fixed and the strange quark and the errors of the matrix left out; one 2024 calculation still allows 1 %. N12 quotes other windows, on δv/v with other premises | EUREKA R315 (E-270), outside this repository, from the matrix of Dent, Stern and Wetterich 2007, arXiv:0705.0696, and deuteron calculations (passages read there) |
+ | CMB with BAO, z ≈ 1100 | < 1.9 × 10⁻² in total (m_e alone varied, central +0.0039 ± 0.0074) | Hart and Chluba 2018, arXiv:1705.03925, MNRAS |
+@@ -48,3 +51,3 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](../proofs/core_numbers.py). Gr
+ 
+-**Caveats.** (i) In DD's framework a change of v with a fixed high-scale QCD coupling also changes Λ through the heavy-quark thresholds; the model here treats v and Λ as independent and so bounds the combination that moves relative to Λ. (ii) The CMB row varies m_e alone; in the two-origin model the proton moves by 4.8 % of the shift as well, which is neglected there. (iii) All bounds except DD are from abstracts.
++**Caveats.** (i) In DD's framework a change of v with a fixed high-scale QCD coupling also changes Λ through the heavy-quark thresholds; the model here treats v and Λ as independent and so bounds the combination that moves relative to Λ. (ii) The CMB row varies m_e alone; in the two-origin model the proton moves by 4.8 % of the shift as well, which is neglected there. (iii) All bounds except DD and the Oklo and helium rows are from abstracts.
+ 
+diff --git a/docs/correspondence.md b/docs/correspondence.md
+index 14ad519..22dbcd0 100644
+--- a/docs/correspondence.md
++++ b/docs/correspondence.md
+@@ -58,3 +58,3 @@ These are the places where one might expect the correspondence to break. Some tu
+ | **Singularities** (bang, crunch, black-hole interiors) | T and ⟨T⟩ are integrated up to a cutoff. For matter stiffer than radiation near the singularity the integral grows like ln(1/a) (H7, H9). The sign of the residual Λ then depends on the cutoff (H10). By change 5, a result that moves with a regulator is not objective, so H10's value is a demand on physics beyond the cutoff, not a prediction. What survives every cutoff is a bound (H11): the residual rises with ln(cutoff) but stays below the largest Λ at which the history still recollapses. Checked for three potentials (quadratic, quartic and exponential). The bang end is generically kinetic, even with most of the turnaround density in the potential, so assuming that the history begins with inflation does not remove the bang's logarithm (H13). In one physical model of the end, an effective bounce at density ρ_c, the cutoff is no longer a choice: the bounce acts exactly as a cutoff at 4ρ_c (H12). A repeating bounce, however, conflicts with the global form's finite 4-volume. GR itself is incomplete there (singularity theorems). | **open**: the theory is silent until the singular ends are described by physics |
+-| **The Planck regime** (ρ ≳ ρ_Pl) | Both the metric description and the unit M_Pl lose their meaning. O4 (λ = β_λ = 0 at M_Pl) is a postulate about this boundary, not a description of it. | **postulate** (O4), otherwise open |
++| **The Planck regime** (ρ ≳ ρ_Pl) | Both the metric description and the unit M_Pl lose their meaning. O4 (λ and β_λ close to zero at M_Pl) is a postulate about this boundary, not a description of it. | **postulate** (O4), otherwise open |
+ | **Conformal matter** (radiation, massless fields, a theory at a fixed point) | T = 0 classically, so there is no duration carried by this matter (P3). GR agrees: null curves have no proper time. With interactions the anomaly restores T ∝ β (A3). | **proved** (classical, one loop) |
+diff --git a/docs/summary.md b/docs/summary.md
+index cc8c3c8..7d3607c 100644
+--- a/docs/summary.md
++++ b/docs/summary.md
+@@ -2,3 +2,3 @@
+ 
+-**Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. Every number below comes from a proof in this repository, and the proofs run before every release of this document.
++**Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. It is a way of putting known physics together, plus one optional hypothesis that can be left out: ΔΛ = 0, which needs a closed universe. Every number below comes from a proof in this repository, and the proofs run before every release of this document.
+ 
+diff --git a/docs/theory-space.md b/docs/theory-space.md
+index 3bf19fb..8388148 100644
+--- a/docs/theory-space.md
++++ b/docs/theory-space.md
+@@ -32,3 +32,3 @@ How the new axis depends on the others is not fixed by the picture. It depends o
+ 
+-Each model above treats a corner as one theory. A quantum corner is not one theory. Its couplings run with the renormalisation scale μ, change 5 of the principle, so it is a line of theories. The edge from quantum field theory to quantum gravity is that line, from the electroweak scale to M_Pl = √(ħc/G). It is 16.7 decades long, and it is the desert. Its length diverges as G → 0 and collapses as ħ → 0, so the foundation O4 (λ = β_λ = 0 at M_Pl) can stand only where ħ, G and 1/c are all non-zero: on the edge into the quantum-gravity corner (L6).
++Each model above treats a corner as one theory. A quantum corner is not one theory. Its couplings run with the renormalisation scale μ, change 5 of the principle, so it is a line of theories. The edge from quantum field theory to quantum gravity is that line, from the electroweak scale to M_Pl = √(ħc/G). It is 16.7 decades long, and it is the desert. Its length diverges as G → 0 and collapses as ħ → 0, so the foundation O4 (λ and β_λ close to zero at M_Pl) can stand only where ħ, G and 1/c are all non-zero: on the edge into the quantum-gravity corner (L6).
+ 
+diff --git a/docs/theory.md b/docs/theory.md
+index 6498941..55ca6ad 100644
+--- a/docs/theory.md
++++ b/docs/theory.md
+@@ -5,3 +5,3 @@
+ 
+-**Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. Every ingredient is known physics; what is proposed is how the pieces are put together. This repository states the proposal, proves what can be proved, and says of everything else whether it is imported, postulated or open.
++**Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. Every ingredient is known physics; what is proposed is how the pieces are put together, plus one optional hypothesis that can be left out: ΔΛ = 0, which needs a closed universe. This repository states the proposal, proves what can be proved, and says of everything else whether it is imported, postulated or open.
+ 
+@@ -45,3 +45,3 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**,
+ 
+-Read with the notion of absolute structure (a field that is not dynamical, or whose solutions are all locally equivalent): **an objective theory contains no absolute structure except the causal class.** F1 shows that one scale is always locally absolute, so the rule can only concern ratios of scales; F3 counts the ratios that the Standard Model with gravity holds fixed: v/M_Pl and Λ_QCD/M_Pl. The rule asks that they be fields. Its observable consequence is O6, bounded by N2 to N5. Under sequestering half of the rule is met: the overall ratio m/M_Pl becomes a quantity fixed by the whole history, universally, so without any composition-dependent signal (G1 to G3). The ratio left absolute is v/Λ_QCD, the one O6 bounds.
++Read with the notion of absolute structure (a field that is not dynamical, or whose solutions are all locally equivalent): **an objective theory contains no absolute structure except the causal class.** F1 shows that one scale is always locally absolute, so the rule can only concern ratios of scales; F3 counts the ratios that the Standard Model with gravity holds fixed: v/M_Pl and Λ_QCD/M_Pl. The rule asks that they be fields. Its observable consequence is O6, bounded by N2 to N5. Under sequestering half of the rule is met: the overall ratio m/M_Pl becomes a quantity fixed by the whole history, universally, so without any composition-dependent signal (G1 to G3). Of the two ratios of F3, the one left absolute is v/Λ_QCD, the one O6 bounds. Here the rule is applied only to those two ratios of mass scales. The model also holds fixed pure numbers, among them the fine-structure constant α and the Yukawa couplings (N1); whether the rule should make them fields too is open.
+ 
+@@ -53,4 +53,4 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
+ | O2 | Time is broken scale: objective duration is the scale breaking accumulated along a history; where T = 0 there is order but no duration carried by matter. | **a theorem for classical point matter** (P1 to P3: ∫(−T) d⁴x = Σ mᵢτᵢ, for any motion). Corrected by A3: above the electroweak transition rest masses vanish but T does not, so the early universe has the quantum clock, not the classical one. Open for fields in a quantum state. If "objective duration" is meant for all duration, gravity's included, it is a definition, or else doubtful, and not a result |
+-| O3 | Scale is broken from two sources: classically by masses (from the Higgs value v and the strong scale Λ_QCD), and by quantum running (β-functions). | **proved in a one-scale model** (A1, A2): the strong-scale mass is entirely the anomaly term; the Higgs-made mass is the classical term |
+-| O4 | Foundation: the Higgs self-coupling and its β-function vanish at the Planck scale (F1, F2). | **postulate.** Known from Shaposhnikov and Wetterich 2009. D3 and D4 below say what it gives |
++| O3 | Scale is broken by the masses written into the equations (made from the Higgs value v), and by the way coupling strengths change with energy (β-functions), which is where the strong scale Λ_QCD comes from. | **proved in a one-scale model** (A1, A2): the strong-scale mass is entirely the anomaly term; the Higgs-made mass is the classical term |
++| O4 | Foundation: the Higgs self-coupling and its β-function are both close to zero at the Planck scale, not necessarily exactly zero (F1, F2). | **postulate.** The exact form is known from Shaposhnikov and Wetterich 2009; with no unknown particles it disagrees with today's data (D3). Weaker forms, λ = 0 alone or both conditions at a scale below M_Pl, are about 2 standard deviations off (EUREKA R345, outside this repository). With new particles the exact form can be met in principle (D4, L11) |
+ | O5 | Closure (local form): Λ = κ⟨T⟩/4 + ΔΛ with ΔΛ a free constant. Optional hypothesis: ΔΛ = 0, the vacuum curvature fixed by the history of matter. | For the optional hypothesis: **derived under global sequestering** (C1: ⟨R⟩ = 0 follows); in the local version (C5) it holds only if a free flux constant ΔΛ vanishes, which that version leaves to observation; with O2 it becomes C3: Λ counts the Compton phase of all matter per unit 4-volume, with a minus sign. Sequestering itself (a finite history, a future collapse) is imported, not derived |
+@@ -58,3 +58,3 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
+ 
+-O6 speaks of differences between kinds of matter. A change common to all masses, measured against the Planck mass, is not a change of units: comparisons between matter clocks cannot see it, but an orbit timed by atomic clocks can.
++O6 speaks of differences between kinds of matter. A change common to all masses, measured against the Planck mass, is not a change of units: comparisons between matter clocks cannot see it, but an orbit timed by atomic clocks can. Lunar laser ranging gives Ġ/G = (−5.0 ± 9.6) × 10⁻¹⁵ per year (one standard error; Biskupek, Müller and Torre 2021, arXiv:2012.12032). In this model, with Einstein gravity, a constant Planck mass, uniform linear drifts, fixed Yukawa couplings and the Sun, Earth and Moon changing mass like the nucleon, and the atomic-clock limits on the other two drifts, that is d ln(m_N/M_Pl)/dt = (−2.5 ± 4.8) × 10⁻¹⁵ per year (EUREKA R342, outside this repository). It is the known limit on G in other words; no change is detected.
+ 
+@@ -82,3 +82,3 @@ O6 speaks of differences between kinds of matter. A change common to all masses,
+ | C2 | A constant vacuum energy drops out of the sequestered source exactly. | symbolic |
+-| C3 | **Ours (the reading).** With P1: Λ_res = −(κħ/4) Φ/V₄, Φ the total Compton phase of all matter in the history and V₄ its 4-volume. For a homogeneous average of fluids, ordinary matter and radiation can only make Λ_res ≤ 0 (known: Avelino 2014); a light scalar rolling into the singularities can make it positive (H10); averaging over collapsing cells instead can give a positive value (Lombriser 2019). | symbolic |
++| C3 | **Ours (the reading).** With P1: Λ_res = −(κħ/4) Φ/V₄, Φ the total Compton phase of all matter in the history and V₄ its 4-volume. Whether matter that has fallen into a black hole still counts in Φ after it reaches the singularity is not decided. For a homogeneous average of fluids, ordinary matter and radiation can only make Λ_res ≤ 0 (known: Avelino 2014); a light scalar rolling into the singularities can make it positive (H10); averaging over collapsing cells instead can give a positive value (Lombriser 2019). | symbolic |
+ | C4 | **Known (Lombriser 2019, arXiv:1901.08588, read in full; reproduced as a gate: his 81 % with factor ½ is twice ours).** Averaged over the history so far (flat ΛCDM), \|Λ_res\|/Λ_obs = (Ω_m/4Ω_Λ)·t₀/∫a³dt = 0.41. | numerical |
+@@ -163,2 +163,4 @@ O6 speaks of differences between kinds of matter. A change common to all masses,
+ 
++**Example for N1, not part of this theory.** A light scalar coupled to the Higgs mass term (Piazza and Pospelov 2010, arXiv:1003.2313) gives the two-origin model up to a shift of α of about 0.24 % of that of v/Λ_QCD (derived in EUREKA R348, outside this repository, from the relations of Dent, Stern and Wetterich 2008, arXiv:0808.0702; this agrees with N1's estimate of about 0.19 % of the change of v). A scalar coupled to gluons gives a shift of similar size and opposite sign. For the Higgs-coupled case an order-of-magnitude naturalness estimate in the same work says that a drift visible to present clocks needs fine-tuning.
++
+ ### What the proofs change
+@@ -182,2 +184,3 @@ O6 speaks of differences between kinds of matter. A change common to all masses,
+ 
++- **What would count against the two-origin model.** A set of measured clock drifts and limits, at least one of them a detected drift, that no single drift of ln(v/Λ_QCD) explains with the log-slopes of E7 and each clock's calculated nuclear sensitivities, or a set of free-fall differences that no single gradient of ln(v/Λ_QCD) explains with the differences of S2 and S3. A drift of α larger than the small induced one of N1 would count against the premise that α is fixed. One drift by itself tests nothing, since one value of the drift of ln(v/Λ_QCD) can always fit it. This tests the known assumption that only v/Λ_QCD moves, not anything particular to this theory.
+ - **O6 is a theorem, in a stated model.** If mass has two origins, everything observable about "time carried by matter" is one field, ln(v/Λ_QCD), multiplied by one difference, f_A − f_B. This is the refutable core: a bound on free fall (MICROSCOPE) and a bound on clock ratios are bounds on the same quantity (S2, S3).
+@@ -211,2 +214,2 @@ O6 speaks of differences between kinds of matter. A change common to all masses,
+ 
+-Assumed and derived are kept apart. A negative result is kept. Nothing is called new without a literature search that is described. No parameter is introduced only to fit an expected result. A number in these chapters comes from a proposition in `proofs/`; the suite checks the ones quoted in prose.
++Assumed and derived are kept apart. A negative result is kept. Nothing is called new without a literature search that is described. No parameter is introduced only to fit an expected result. A number in these chapters comes from a proposition in `proofs/`, or is quoted with its source when it comes from outside this repository; the suite checks the ones from `proofs/` that are quoted in prose.
