@@ -59,7 +59,7 @@ The ψ unit ray is (t,x,0,0)/ρ. At x=y=z=0, t>0, it coincides with the φ ray a
 
 The intervals are dimensionless, and the coordinate time of the comparison in this representative is 7L/c seconds. Both ideal rates per g proper second are positive, cA/(2π) and cA(L/t)^(1/3)/(2π) on the axis. Common gain changes cancel from R. Unknown but stable species-specific gains cancel from the normalized ratio R(8L)/R(L), if each detector retains its own gain between the two events. Independent time-dependent changes would invalidate the inference. The ratio is a conditional prediction of two assigned trial readouts. It measures **no** reported anomaly of real clocks.
 
-The alignment condition in F02 fails in every open neighborhood of that axis. In Milne coordinates n_ψ=∂_ρ while n_φ is a uniform flat time ray in the original coordinates. The spatial change of the longitudinal expansion of n_ψ supplies exactly the current divergence compensation. The shared differential record on one worldline cannot impose the transverse derivatives of a four-dimensional solution. This is the obstruction to applying the open-domain uniqueness argument to a single clock track.
+The alignment condition in F02 fails in every open neighborhood of that axis. In Milne coordinates n_ψ=∂_ρ while n_φ is a uniform flat time ray in the original coordinates. On the axis ∂ₓ n_ψˣ=1/t offsets ∂ₜ(Y^(3/2))=−Y^(3/2)/t in the current divergence. The spatial derivative is essential to this cancellation. The shared differential record on one worldline cannot impose the transverse derivatives of a four-dimensional solution. This is the obstruction to applying the open-domain uniqueness argument to a single clock track.
 
 ## F05 · What could select a universal law?
 

@@ -1,0 +1,9 @@
+# R407 · Independent zero-mode and constraint check
+
+2026-12-25 UTC, 03:02:23 · E-362. Read [derivation](NOTES.md), [R406](../R406/NOTES.md), and replayed `.venv/bin/python -B experiments/R407/check.py`. R407 PASS longitudinal similarity, multiplicities, ranks, gradient and secular solution.
+
+F01–F02. Direct differentiation of the constituent action gives current −4CH³n+fρn. Its perturbation has time coefficient −3p+αr and spatial coefficient (1−α)q. Substitution of r_t=div(q−w) gives 3p_t=div(q−αw) and (r−3p)_t=(α−1)div w. The stationary velocity is w=v+q. At every nonzero spatial k one can make w exactly longitudinal with q=αw initially from a periodic scalar gradient. The first-order compatibility restrictions therefore leave the problematic direction available.
+
+F03–F04. The zero block exponential is I+it|k|N with N²=0 and N₁₂=α−1. It is an exact shear of data for α≠1. Applying it to a pure second coordinate gives norm squared 1+t²|k|²(α−1)². One can shrink all amplitudes together but the gain ratio remains unbounded in wave number. At α=1 the shear disappears and the transformed Hˢ norm includes the independent, now constant density and velocity coordinates. The zero **temporal** frequency of w does not impose zero **spatial** derivative. The mean q condition removes a harmonic ambiguity on the torus.
+
+F05. The signed density relation follows directly by integrating ∂ₜ(r−3p). The resulting estimate costs one longitudinal derivative of w. For physically matched vacuum initial conditions [R408](../R408/NOTES.md) obtains δr=3δp+αt div w, with a different prefactor because the passive tracer itself develops −t div w. The two comparisons are consistent. Conditional pass for the linear system and fixed finite observation times. This review does not certify uniform nonlinear timelike existence or an observed clock instability.
