@@ -81,12 +81,17 @@ for old, new in (("SIGMA_UD_MEV = 45.0", "SIGMA_UD_MEV = 60.0"), ("2.0 / 27.0", 
     print("  mutation %-28s %s" % (new, trial(old, new)))
 
 # ---- part 2 -----------------------------------------------------------------------------------------
-import subprocess
+import os, subprocess
+REPO = os.environ.get("STO_REPO", "/tmp/claude-1000/s/026766386837/scratchpad/stob")  # a clone of STO, read only
+HAVE = subprocess.run(["git", "-C", REPO, "cat-file", "-e", "b7ded877"], capture_output=True).returncode == 0
 def show(rev, path):
-    return subprocess.run(["git", "-C", "/tmp/claude-1000/s/026766386837/scratchpad/stob", "show", rev+":"+path],
+    return subprocess.run(["git", "-C", REPO, "show", rev+":"+path],
                           capture_output=True, text=True, check=True).stdout
-cn = types.ModuleType("cn"); src = show("b7ded877", "proofs/core_numbers.py"); exec(compile(src, "cn", "exec"), cn.__dict__)
-r = cn.n4_solar_source()
+if HAVE:
+    cn = types.ModuleType("cn"); src = show("b7ded877", "proofs/core_numbers.py"); exec(compile(src, "cn", "exec"), cn.__dict__)
+    r = cn.n4_solar_source()
+else:
+    print("SKIP: no STO clone with b7ded877 (set STO_REPO); the comparison with STO's code was not made in this run")
 def Q(A, Z):
     return 0.093-0.036*A**(-1/3)-0.020*((A-2*Z)/A)**2-1.4e-4*Z*(Z-1)/A**(4/3)+0.0017*(A-2*Z)/A+5.5e-4*Z/A
 sil = (28.09*Q(28.09, 14)+32*Q(16, 8))/60.09
@@ -109,7 +114,7 @@ def fit(beal):
         m = (lo+hi)/2
         lo, hi = (m, hi) if chi(m) < target else (lo, m)
     return ratios, hard, math.sqrt(lo/2)
-k = cn.n10_min_coupling()/1e-2
+k = (cn.n10_min_coupling() if HAVE else 0.026)/1e-2  # 0.026 is the value printed in STO, N10
 ivw = lambda a, b: ((a[0]/a[1]**2+b[0]/b[1]**2)/(a[1]**-2+b[1]**-2), (a[1]**-2+b[1]**-2)**-0.5)
 print("Ross eta %.3g +- %.3g; printed 2.1e-13 equals 2 sigma alone %.3g; |c|+2s %.3g" % (ross+(2*ross[1], ross[0]+2*ross[1])))
 for name, val in (("2012", (-5.2e-13, 4.0e-13)), ("Ross", ross), ("Ross, sign flipped", (-ross[0], ross[1])),
@@ -118,7 +123,7 @@ for name, val in (("2012", (-5.2e-13, 4.0e-13)), ("Ross", ross), ("Ross, sign fl
     print("Be-Al %-20s ratios %s hard %.3g joint %.3g floor x%.0f decay %.3g" % (name,
           ["%.3g" % x for x in ratios], hard, joint, k*1e-2/hard, hard/k))
 ratios, hard, joint = fit(ross)
-assert abs(hard/r["beta_hard"]-1) < .01 and abs(joint/r["beta_joint"]-1) < .01
+if HAVE: assert abs(hard/r["beta_hard"]-1) < .01 and abs(joint/r["beta_joint"]-1) < .01
 assert abs(k*1e-2/hard-800) < 50 and 1e-5 < hard/k < 1.5e-5
 
 # R487: algebra of the two remarks, from the printed numbers
