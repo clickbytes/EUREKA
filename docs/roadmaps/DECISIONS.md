@@ -145,3 +145,5 @@ The owner asked for one more hour of work while the decisions wait.
 | Send P186 to an outside physicist | Still useful, best after the list is answered. |
 
 **Recommended: the first.** The second is the best next calculation if the author wants work to go on meanwhile.
+
+**Started the same day:** a smaller version of the second option, [R353](../../experiments/R353/PLAN.md). Before building a finite history with a bounce, ask whether one can exist. The answer bears on decision 3 of the list.

@@ -13,6 +13,7 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | 7 | Can the author accept or reject every correction in one place? One run, [R347](../../experiments/R347/LIST.md) | finished: 25 corrections, 10 choices |
 | 8 | Is there a known field theory behind STO's two-origin model? One run, [R348](../../experiments/R348/NOTES.md) | finished: yes, two, with a small drift of alpha |
 | [9](ROADMAP-09.md) | Can we answer the questions left to the author ourselves? | finished: Q1 and C5 have proposals, one new error (A26), no joint relation found |
+| 10 | Does the global closure need a real end of time? One run, [R353](../../experiments/R353/PLAN.md) | running |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 
