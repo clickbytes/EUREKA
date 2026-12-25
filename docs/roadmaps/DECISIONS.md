@@ -321,3 +321,11 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Outcome:** [Session 70](../../FINDINGS/session-70.md). Not excluded; under pressure.
 **Lesson:** check imported limits for age. The 3 % had been replaced by a tighter one two years earlier.
 **Next:** a nucleosynthesis calculation with this field, using published codes, for c = 0 and c = 2/7.
+
+## 27 · 2026-12-25 · Nucleosynthesis
+
+**Chosen:** run a published nucleosynthesis code with the quadratic field.
+**Why:** unlike clocks and free fall, helium does not depend on the unknown phase.
+**Outcome:** [Session 71](../../FINDINGS/session-71.md). Disfavoured, not excluded; nuclear inputs limit the answer.
+**Lesson:** a scan needs points where no paper stands; the gap between two published values held the only fitting cases.
+**Next:** what the field couples to (the number c) is now the owner's choice. The measurements do not make it for them.

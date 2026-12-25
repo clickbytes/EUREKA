@@ -74,3 +74,5 @@ Reading or calculation settles these.
 | Newest limits on the dark energy equation of state | literature search | AI workers, reading |
 | Sign and coefficient remarks on two thorium papers | [confirmed](../experiments/R487/NOTES.md) in the latest arXiv versions; the journal pages did not open | AI workers, reading |
 | Free fall for the quadratic coupling beyond the cases computed | extend the calculation | AI workers, calculation |
+
+**Added 25 December, session 71 (the most important one; for later, nothing sent).** How does the binding energy of the deuteron change with the light quark mass near the physical point: what is the sign and the error? Whether helium excludes a 1 % change of v/Λ depends on it.

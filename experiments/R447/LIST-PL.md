@@ -77,3 +77,11 @@ Po sesji 69: prośba nr 123 ma już nowszy pomiar z 2026 roku i poprawione liczb
 | Publikacja (punkty 2, 3) | Dokument buduje się lokalnie. Strona publiczna jest z 16 grudnia. | Twoja decyzja. |
 
 Później tego dnia: prośby nr 124, 15 i 11 **scalone** za Twoją zgodą. Co dalej, na grafie: [STO-FLOW-PL](../../docs/STO-FLOW-PL.md).
+
+## Stan po sesji 71
+
+| Sprawa | Stan | Co zostało |
+|---|---|---|
+| Hel i deuter z polem kwadratowym | Policzone i sprawdzone drugim programem. Zmiana o 1 % **słabo pasuje do pomiarów, ale nie jest wykluczona**. Wpis czeka jako [prośba nr 125](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/125). | **Twoje „tak” lub „nie”.** |
+| Liczba c (punkt 7) | Hel nie rozstrzyga między c = 0 a c = 2/7. | Twój wybór; można też zostawić otwarte. |
+| Publikacja (punkty 2, 3) | Bez zmian: strona publiczna jest z 16 grudnia. | Twoja decyzja. |
