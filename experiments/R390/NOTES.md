@@ -78,3 +78,5 @@ This has zero instrument-time curvature and unbounded radar curvature as t appro
 2026-12-25 UTC, 02:50. Corrected the initial inference that every unknown intrinsic-time model is unconstrained. When the measured counter is the age itself, its event readings supply extra information. Preserved the failed radar-weighted cancellation and the positive-rate obstruction with an unobserved auxiliary age.
 
 **Next branch.** For σ=h and affine intrinsic log gain, integrate exp(−G(h)) dh=K(t)dt over each recorded gate and eliminate the gain slope from two outer windows expressed in actual h endpoints. Test if a third coasting interval recovers Δ without an external rate calibration. Then let the age counter wrap by one unknown integer cycle and revisit uniqueness.
+
+2026-12-25 UTC, 02:50:53. The exact pullback, two age preparations, calibration units and self-driven singular readout passed. The finite-width bound uses the hand estimate of the normalized weighted variance.
