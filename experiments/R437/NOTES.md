@@ -1,6 +1,6 @@
 # R437: joint verdict on the leftover-potential lead
 
-[Plan](PLAN.md), [check](check.py). 2026-12-25. Written by the coordinator from [R433](../R433/NOTES.md), [R434](../R434/NOTES.md), [R435](../R435/NOTES.md) and [R436](../R436/NOTES.md) and their reviews. Reviewed once as a whole ([R442](../R442/review.md)); six corrections applied on 2026-12-25 and listed at the end, not read again. No novelty claim.
+[Plan](PLAN.md), [check](check.py). 2026-12-25. Written by the coordinator from [R433](../R433/NOTES.md), [R434](../R434/NOTES.md), [R435](../R435/NOTES.md) and [R436](../R436/NOTES.md) and their reviews. Reviewed once as a whole ([R442](../R442/review.md)); six corrections applied on 2026-12-25 and listed at the end, not read again. No novelty claim. **Some sentences in the body are superseded: see the reader's note at the end.**
 
 ## Verdict
 
@@ -44,3 +44,7 @@ The published papers were read in part only. No fit to dark energy data. No expl
 [R442](../R442/review.md) recomputed the numbers ([its check](../R442/check.py)); the arithmetic held. Six statements were corrected above: the tuned turn does not belong to the amplitude of R432 and its window is narrower than "0.01 rad"; "10⁻¹⁷ needs only 1 + w₀ = 0.0025" was wrong; "25 to 50 times" contradicted the table; the 2026 paper was quoted out of its setting; the text did not say what stays unexplained. Also from that reading: known estimates of gravity effects point against the model rather than leaving it open, and one newer Oklo analysis (2 × 10⁻⁹) would halve the caps.
 
 Later notes of the same day: [R438](../R438/NOTES.md) (the Oklo limit with every quark, a range of 10⁻¹⁰ to 10⁻⁸), [R440](../R440/NOTES.md) (thorium clock), [R441](../R441/NOTES.md) (where the small coupling could come from).
+
+## Reader's note from the ledger (coordinator, 2026-12-25)
+
+Three body values are superseded. (1) The coefficient 2.0 × 10⁻¹⁶ uses the Earth's charge 0.048; with 0.081 it is 1.91 × 10⁻¹⁶. (2) The ratio of the clock bound to the Oklo rate is 47, not about 45. (3) The tuned-turn range 3 to 8 × 10⁻¹⁷ does not cover the whole stated range of N·A: at twice ρ_DE the [R434 review](../R434/review.md) gives 1.2 × 10⁻¹⁷. See [the ledger](../R453/NOTES.md) for the values in force.

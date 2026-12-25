@@ -10,7 +10,7 @@ Three workers, three reviewers, one coordinator.
 | Also for a quadratic coupling or an oscillating field? | Yes. In STO's N12 window free fall leaves less room than the clock bound at the lower edge. | E-404 · [R449](../experiments/R449/NOTES.md) |
 | Is it in print? | Yes, since 2001 to 2002; for the Higgs value with a number since 2008. | E-405 · [R450](../experiments/R450/NOTES.md) |
 | Do R443 and R444 hold? | Yes, with corrections. The STO branch had three faults, now fixed. | E-406 · [R451](../experiments/R451/review.md) |
-| What can clocks still find? | A drift between the Oklo rate and the ceiling, or a drift above the ceiling, which would rule out the simple field models. | E-407 · [R452](../experiments/R452/NOTES.md) |
+| What can clocks still find? | A drift between the Oklo rate and the ceiling, or a drift above the ceiling, which would show that a stated premise fails (wording corrected in session 62). | E-407 · [R452](../experiments/R452/NOTES.md) |
 
 **No novelty.** The ceiling is known physics. What is ours is the arithmetic with today's numbers and the comparison with STO's rows.
 

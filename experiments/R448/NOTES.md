@@ -1,6 +1,6 @@
 # R448: a ceiling on the drift from free fall and the expansion
 
-[Plan](PLAN.md), [check](check.py). Units ħ = c = 1, M = reduced Planck mass, u = ln(v/Λ_QCD). Not blind, reviewed once ([review](review.md)); corrections at the end, not read again. No simulation, no literature search, no novelty claim.
+[Plan](PLAN.md), [check](check.py). Units ħ = c = 1, M = reduced Planck mass, u = ln(v/Λ_QCD). Not blind, reviewed once ([review](review.md)); corrections at the end, not read again. No simulation, no literature search, no novelty claim. **Some sentences in the body are superseded: see the reader's note at the end.**
 
 ## Verdict
 
@@ -132,3 +132,7 @@ The [review](review.md) rederived the formula ([its check](review_check.py)): du
 4. **Scope of the headline.** The ceiling holds for any potential that gives the field no mass above about 3 × 10⁻¹⁴ eV and no screening. Other components need only ρ + p ≥ 0.
 5. **The loophole c ≈ −f_E** can be closed in part with the Sun as source; the ceiling is then 6 to 20 times weaker (from memory, not opened).
 6. **Prior art** ([R450](../R450/NOTES.md)): the relation is in print since 2001 to 2002, and the Higgs case with a number since 2008. No novelty.
+
+## Reader's note from the ledger (coordinator, 2026-12-25)
+
+The verdict paragraph still shows the constants before review (2.40 × 10⁻¹⁶, 2.0 × 10⁻¹⁶ √(1 + w₀), threshold 0.27). In force: 2.29 × 10⁻¹⁶, 1.91 × 10⁻¹⁶ √(1 + w₀), 0.30. See [the ledger](../R453/NOTES.md) for the values in force.

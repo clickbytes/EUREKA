@@ -1,6 +1,6 @@
 # R435: what breaks the equality of the copies?
 
-[Plan](PLAN.md), [check](check.py). Natural units, eV. No simulation. Reviewed once ([review](review.md)); corrections are listed at the end and were not read again. No novelty claim.
+[Plan](PLAN.md), [check](check.py). Natural units, eV. No simulation. Reviewed once ([review](review.md)); corrections are listed at the end and were not read again. No novelty claim. **Some sentences in the body are superseded: see the reader's note at the end.**
 
 ## Verdict
 
@@ -111,3 +111,7 @@ The [review](review.md) agrees with the central claim: with an exact Z_N the par
 3. **ε.** δ = 8.9×10⁻⁶ gives ε = 264 MeV, not 156 MeV (that was δ = 3.1×10⁻⁶). The limit on a constant mismatch is then about 1.3×10⁻⁵⁰, not 2×10⁻⁵⁰.
 4. **"Kills if Z_N is not gauged" is too strong.** A suppression e^(−S) with S ≳ 43 would save that row.
 5. **Origin of ε².** If ε² came from a confining sector, its higher harmonics would fall too slowly (from memory, not checked). A perturbative source is safe.
+
+## Reader's note from the ledger (coordinator, 2026-12-25)
+
+The body calls the direct cos Nθ gravity term (S above 277) the most serious problem. The charge-1 Higgs term found in review is worse: it needs a coefficient below about 1.2 × 10⁻³⁸ (S about 87). See [the ledger](../R453/NOTES.md) for the values in force.

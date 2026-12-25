@@ -245,7 +245,15 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 
 **Chosen: the first.**
 
-**Outcome of 17:** the ceiling exists and is known physics (2001 to 2008). For the usual coupling today's clocks have not reached it; Oklo lies far below both. A clock detection near today's limit would therefore rule out the simple one-field models, not confirm them. [Session 61](../../FINDINGS/session-61.md)
+**Outcome of 17:** the ceiling exists and is known physics (2001 to 2008). For the usual coupling today's clocks have not reached it; Oklo lies far below both. A clock detection near today's limit would need 1 + w₀ above 0.30 for the portal coupling, or else a premise fails (first wording, "would rule out the simple one-field models", was overstated; corrected after R456). [Session 61](../../FINDINGS/session-61.md)
 **Lesson:** ask "is this in print?" in the same round as the derivation, not after. It was, and the reading task cost less than the derivation.
 
 **Next:** the owner's [list](../../experiments/R447/LIST-PL.md), now with six items.
+
+## 18 · 2026-12-25 · Tidy before going further
+
+**Chosen:** a ledger of the shared numbers, the N12 window computed, the two STO rows computed, and a review of the unreviewed notes of session 61.
+**Why:** four sessions in one day produced corrections on corrections. A reader could no longer tell which number was in force.
+**Outcome:** [Session 62](../../FINDINGS/session-62.md). The physics held; the wording did not always.
+**Lesson:** when a correction is appended at the end of a note, mark the stale sentence at the top as well.
+**Next:** [the ranked list](../../experiments/R457/NOTES-PL.md); the first item waits for the owner.
