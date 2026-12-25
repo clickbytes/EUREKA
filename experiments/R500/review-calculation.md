@@ -113,3 +113,5 @@ Corrected wording for verdict 1:
 ## Not checked
 
 c = 2/7; the lower (negative shift) edges; Aver and EMPRESS edges; lithium; the FW rate slopes against their source; the response of g_A, nucleon mass and matrix elements.
+
+**Added 2026-12-25, after a literature survey.** Meyer and Meissner corrected their paper: erratum JHEP01(2025)033. Their review arXiv:2503.15162 (section III, eq. 1) says the effect concerns d + γ → n + p and its dependence on the deuteron binding. So the cause inferred in R500 agrees with the authors' own correction, which came first. The erratum itself could not be opened; the printed totals −1.20 and −11.17 used here are from before it. No erratum of Burns et al. (arXiv:2402.08626) was found; their text does not mention the reverse rate. R502 to R505 plan the comparison.

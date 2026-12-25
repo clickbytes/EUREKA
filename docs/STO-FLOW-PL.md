@@ -1,6 +1,6 @@
 # STO: co wiemy i co dalej
 
-2026-12-25 · stan po sesji 71 (STO `main` d318f4bd; wynik o helu czeka jako prośba nr 125) · żaden fizyk tego nie czytał
+2026-12-25 · stan po publikacji (STO `main` 7933ea2) · [plan na następną godzinę](NEXT-HOUR-PL.md) · żaden fizyk tego nie czytał
 
 Kolory: zielony = zrobione, czerwony = wykluczone, żółty = otwarte, niebieski = Twoja decyzja, szary = jeszcze nie zaczęte.
 
@@ -32,24 +32,24 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    S["Zrobione: prośby 122, 123, 124, 15 i 11 w STO"] --> H["Zrobione: hel i deuter z polem kwadratowym"]
+    S["Zrobione: prośby 122 do 126, 15 i 11 w STO"] --> H["Zrobione: hel i deuter z polem kwadratowym"]
     H --> Q["Wynik: 1 % słabo pasuje, 0,5 % pasuje łatwiej"]
-    Q --> W["Twoja decyzja: scalić prośbę 125 z tym wynikiem"]
-    Q --> C["Twoja decyzja: liczba c i z czym łączy się pole"]
-    Q --> F["Pytanie do fizyka, na kiedyś: jak deuter reaguje na masy kwarków"]
-    C --> K["Dopisać wybór do STO: osobna prośba i recenzja"]
-    P["Twoja decyzja: płatność na GitHubie albo zgoda na publikację stąd"] --> R["Publiczna strona STO; dziś pokazuje wersję z 16 grudnia"]
-    W --> R
+    Q --> W["Zrobione: wynik wpisany do STO"]
+    Q --> C["Zdecydowane: liczba c zostaje otwarta"]
+    Q --> F["Następna godzina: nowe obliczenie deuteru z listopada 2026"]
+    P["Twoja decyzja: odblokować płatność na GitHubie"] --> G["Automatyczna publikacja wróci"]
+    W --> R["Zrobione: publiczna strona STO aktualna"]
+    C --> R
     classDef ok fill:#cfe8cf,stroke:#373,color:#000
     classDef otw fill:#fbeeb8,stroke:#a80,color:#000
     classDef ty fill:#cfe0f8,stroke:#36a,color:#000
     classDef nic fill:#e6e6e6,stroke:#777,color:#000
-    class S,H ok
-    class Q otw
-    class W,C,P ty
-    class F,K,R nic
+    class S,H,W,C,R ok
+    class Q,F otw
+    class P ty
+    class G nic
 ```
 
-**Hel nie wydał wyroku.** Zależy on od tego, jak jądro deuteru reaguje na masy kwarków, a publikacje podają przeciwne znaki. Dlatego wybór liczby c należy do Ciebie; pomiary go nie narzucają.
+**Hel nie wydał wyroku.** Zależy on od tego, jak jądro deuteru reaguje na masy kwarków, a publikacje podają przeciwne znaki. Pomiary nie wybierają liczby c, więc zostaje otwarta.
 
 Skąd te wnioski: [sesja 71](../FINDINGS/session-71.md), [sesja 70](../FINDINGS/session-70.md), [warianty liczby c](../experiments/R482/WARIANTY-PL.md), [lista decyzji](../experiments/R447/LIST-PL.md).

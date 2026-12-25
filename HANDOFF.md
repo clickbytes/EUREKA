@@ -1949,3 +1949,5 @@ Open: the owner's choice of c; the public STO document is still of 16 December. 
 Replay: `check.py` of R498, R499, R500. The network itself needs PRyMordial at the commit named in R498 and `R498_WORK`; about 15 minutes on 12 cores for the 1 % cases.
 
 Open: the owner's choice of c; the public STO document is of 16 December; the deuteron response. **Next action:** the owner's decision on pull request 125 and on c.
+
+**After session 71.** With the owner's approval: STO pull requests 125 (STO-CORR-06) and 126 (STO-DEC-01, c stays open) merged; STO `main` 7933ea2d3689ed4ea2311544d3cbfa8a55bedb9b, local CI 234 passed. Release `document-latest` replaced with that build (old files kept in `~/.local/share/research-ci/sto/published-backup/0606205`). The site is served from branch `gh-pages` (5763b544); the Pages source was changed from the workflow to that branch. To undo when Actions works again: `gh api -X PUT repos/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pages -f build_type=workflow`. Plans R502 to R508 are committed, nothing run. **Next action:** [the next hour](docs/NEXT-HOUR-PL.md), R506 first.
