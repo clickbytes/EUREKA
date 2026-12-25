@@ -1862,3 +1862,15 @@ for n in 458 459 460 462; do .venv/bin/python -B experiments/R$n/check.py; done
 Unresolved: the strange term of the Oklo resonance; the baryon-induced mass in STO's N12; R458 is not reviewed.
 
 Next action: the owner answers [the list](experiments/R447/LIST-PL.md). Then: N12 with the induced mass for c = 0 and c = 2/7. Do not merge STO pull request 122 without the owner's answer.
+
+## 2026-12-25 · Session 64 · R463 to R467
+
+[Summary](FINDINGS/session-64.md). Evidence E-418 to E-422. Plan cf9ae09. STO pull request 122 at `da621a65e7d13cc874a9441a5937da988349d592`, open and not merged.
+
+~~~sh
+for n in 463 464 466 467; do .venv/bin/python -B experiments/R$n/check.py; done
+~~~
+
+Unresolved: STO does not fix c; N4 against free fall with the Sun as source (limits not opened); the electron-positron shift (estimate only); the strange term of the Oklo resonance.
+
+Next action: the owner reads [the summary](experiments/R467/SUMMARY-PL.md) and answers [the list](experiments/R447/LIST-PL.md). Do not merge STO pull request 122 without that answer.

@@ -1,6 +1,6 @@
 # R458 notes: the strange quark's share
 
-E-413 · 2026-12-25 · [Plan](PLAN.md) · [check](check.py). Published numbers only. No new physics or novelty claim. Not reviewed.
+E-413 · 2026-12-25 · [Plan](PLAN.md) · [check](check.py). Published numbers only. No new physics or novelty claim. Not reviewed. **Reviewed once ([R464](../R464/review.md)); corrections at the end.**
 
 ## Verdict
 
@@ -79,3 +79,14 @@ No coefficient for binding or for the resonance is printed in Berengut et al., a
 - arXiv:1008.3957: not read. 2508.07266: not re-read (R438: no strange term in Oklo). FLAG 2021: not opened.
 - Journal versions; page images (the ±0.01 conflict was seen in extracted text here, and on page images in R438's review).
 - One web search for a newer strange-term calculation found none. This is not a claim that none exists.
+
+## Corrections after review (coordinator, 2026-12-25)
+
+The [review](../R464/review.md) opened the sources and confirmed the two conclusions: the clock bound with the strange quark is 1.09 to 1.11 × 10⁻¹⁶ per year, and neither the sign nor the size of the strange term in the Oklo resonance can be fixed from print. Accepted changes:
+
+1. **The row "BMW 20" in table A mixed two sources.** BMW's own values give f_p = 0.098 and a clock bound of 1.095 × 10⁻¹⁶.
+2. **Single results for the strange share** run from about 0.02 to 0.11, not to 0.058; the large values carry large errors, and the more precise ones lie between 0.03 and 0.06.
+3. **The range 0.093 to 0.109 for f_p** is mostly the unresolved disagreement about the u, d sigma term (the two averages differ by 2.7σ), not a statistical spread.
+4. **The Oklo range 10⁻¹⁰ to 10⁻⁸** is a range for typical totals. Its upper end is not a limit: if the strange term cancels the u, d term, Oklo gives no bound. The clock-to-Oklo ratio of 47 is for u and d only; over the printed coefficients it runs from about 1900 down to 19, and Oklo falls below the clocks if the total coefficient is under about 0.1 MeV.
+5. Berengut et al. do print light-quark binding coefficients; only the strange one and the resonance one are absent. The −10 MeV of astro-ph/0209409 comes from the nucleon mass alone.
+6. The clock-bound formula is 9.9 × 10⁻¹⁷/(1 − f_p + 0.002).

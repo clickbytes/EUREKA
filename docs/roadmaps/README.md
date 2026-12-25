@@ -23,6 +23,7 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | 17 | Is there a ceiling on the drift from free fall and the expansion alone? [R448](../../experiments/R448/PLAN.md) to [R452](../../experiments/R452/PLAN.md) | finished: yes, and it is known physics; clocks have not reached it for the usual coupling |
 | 18 | Do the notes of sessions 58 to 61 agree, and what is left to tidy? | [R453](../../experiments/R453/PLAN.md) to [R457](../../experiments/R457/PLAN.md) | finished: the physics held, wording corrected; STO rows computed on the proposed branch |
 | 19 | What is known about the strange quark, and do the last unreviewed notes hold? | [R458](../../experiments/R458/PLAN.md) to [R462](../../experiments/R462/PLAN.md) | finished: share in the proton known, effect on Oklo not; N12 needs a term STO leaves out |
+| 20 | How does matter change the quadratic field, and what does STO fix about the common scale? | [R463](../../experiments/R463/PLAN.md) to [R467](../../experiments/R467/PLAN.md) | finished: the answer turns on one number STO leaves open |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 
