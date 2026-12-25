@@ -34,7 +34,7 @@ A pass counts after review by a separate worker. The bar measures coverage, not 
 
 **[Roadmaps](docs/roadmaps/README.md)** · [Roadmap 1 · Order and duration](docs/roadmaps/ROADMAP-01.md), finished · [Roadmap 2 · The closure](docs/roadmaps/ROADMAP-02.md), finished · [Roadmap 3 · Three clocks](docs/roadmaps/ROADMAP-03.md), finished · [Roadmap 4 · One short text](docs/roadmaps/ROADMAP-04.md), finished · [Roadmap 5 · Does STO fix a number?](docs/roadmaps/ROADMAP-05.md), finished · **[Decisions for the author](experiments/R344/decisions.md)**, next · [Decision log](docs/roadmaps/DECISIONS.md)
 
-[Session 55 · Ready to change STO](FINDINGS/session-55.md) · [Work plan in Polish](experiments/R422/PLAN-PL.md)
+[Session 56 · STO corrected on a branch](FINDINGS/session-56.md) · [Session 55 · Ready to change STO](FINDINGS/session-55.md) · [Work plan in Polish](experiments/R422/PLAN-PL.md)
 
 [Session 54 · Answers to questions left to the author](FINDINGS/session-54.md) · [Decisions in Polish](experiments/R347/LIST-PL.md)
 

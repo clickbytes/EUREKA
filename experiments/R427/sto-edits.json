@@ -1,0 +1,107 @@
+[
+ {
+  "file": "docs/summary.md",
+  "old": "A free field cannot have shifted",
+  "new": "A free field with a linear coupling cannot have shifted"
+ },
+ {
+  "file": "docs/summary.md",
+  "old": "A shift at the percent level needs a field that loses its energy:",
+  "new": "With a linear coupling, a shift at the percent level needs a field that loses its energy:"
+ },
+ {
+  "file": "docs/summary.md",
+  "old": "so such a field would need a hidden sector.",
+  "new": "so such a field would need a hidden sector. A quadratic coupling needs no decay (N12), but not every bound on it has been checked."
+ },
+ {
+  "file": "docs/correspondence.md",
+  "old": "A free field cannot carry it across cosmic time above about 2 to 3 × 10⁻⁶ (N7); a decaying one can, within a window of lifetimes (N9)",
+  "new": "With a linear coupling a free field cannot carry it across cosmic time above about 2 to 3 × 10⁻⁶ (N7) and a decaying one can, within a window of lifetimes (N9); a quadratically coupled free field may carry more (N12)"
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "| any free field | shift since recombination |",
+  "new": "| a free field, linear coupling (quadratic: N12) | shift since recombination |"
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "A larger shift in the early universe is allowed only if",
+  "new": "For a field coupled linearly, a larger shift in the early universe is allowed only if"
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "A free field cannot shift v/Λ_QCD since recombination by more than N7 allows; a percent-level shift needs a field that decays invisibly.",
+  "new": "A linearly coupled free field cannot shift v/Λ_QCD since recombination by more than N7 allows; with that coupling a percent-level shift needs a field that decays invisibly."
+ },
+ {
+  "file": "tools/figures.py",
+  "old": "\"any free field: the shift since recombination is below",
+  "new": "\"free field, linear coupling: the shift since recombination is below"
+ },
+ {
+  "file": "tools/figures.py",
+  "old": "\"a percent-level shift needs a field that decays invisibly (N9 to N11)\"",
+  "new": "\"linear coupling: a percent-level shift needs a field that decays invisibly (N9 to N11)\""
+ },
+ {
+  "file": "tools/figures.py",
+  "old": "\"a percent shift since\\nrecombination:\\nruled out (N7, N8)\"",
+  "new": "\"percent shift since\\nrecombination, linear\\nfree field: ruled out\\n(N7, N8; see N12)\""
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "everything observable about \"time carried by matter\" is one field",
+  "new": "everything that matter clocks and free fall can compare about \"time carried by matter\" is one field"
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "this time and the span for a trend fit given next scale as 1/|K_q| and are not established.",
+  "new": "this time scales as 1/|K_q|, the span for a trend fit given next roughly as |K_q|^(−2/3) at fixed cadence, and neither is established."
+ },
+ {
+  "file": "docs/decision-o5.md",
+  "old": "Vacuum-energy sequestering gives it in two forms, which are one equation",
+  "new": "Vacuum-energy sequestering comes in two forms, which are one equation"
+ },
+ {
+  "file": "docs/decision-o5.md",
+  "old": "If the global form is chosen, its test now has",
+  "new": "For the optional global form, the test now has"
+ },
+ {
+  "file": "docs/decision-o5.md",
+  "old": "for the author's decision, not a decision)",
+  "new": "written before the decision)"
+ },
+ {
+  "file": "docs/bridges.md",
+  "old": "The theory now has a fork it must settle:",
+  "new": "This is a fork:"
+ },
+ {
+  "file": "docs/progress.json",
+  "old": "\"IV2 O5 decision\": \"owner\"",
+  "new": "\"IV2 O5 decision\": \"done\""
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "the atomic-clock limits on the other two drifts",
+  "new": "the atomic-clock limits on the drifts of α and of v/Λ_QCD"
+ },
+ {
+  "file": "docs/summary.md",
+  "old": "is expected to be much more sensitive, by a factor",
+  "new": "is expected to be much more sensitive than an atomic clock, by a factor"
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "(with a corrected gravity equation ΔΛ",
+  "new": "(with a modified gravity equation, as at the bounce of H12, ΔΛ"
+ },
+ {
+  "file": "docs/theory.md",
+  "old": "an order-of-magnitude naturalness estimate in the same work says",
+  "new": "an order-of-magnitude naturalness estimate in EUREKA R348 says"
+ }
+]

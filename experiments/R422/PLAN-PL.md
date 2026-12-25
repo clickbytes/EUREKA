@@ -1,6 +1,6 @@
 # Co dokładnie trzeba zrobić, po kolei
 
-2026-12-25. W STO niczego jeszcze nie zmieniono.
+2026-12-25. **Aktualizacja, ten sam dzień:** kroki aż do gałęzi STO i poprawionego P186 są zrobione ([sesja 56](../../FINDINGS/session-56.md)). Listu nie wysyłamy. Zostaje decyzja o włączeniu gałęzi do wersji głównej STO. Tabela niżej pokazuje stan sprzed zmian.
 
 | Krok | Co | Kto | Stan |
 |---|---|---|---|

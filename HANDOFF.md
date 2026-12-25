@@ -1755,3 +1755,17 @@ for n in 421 422; do .venv/bin/python -B experiments/R$n/check.py; done
 Unresolved: the wording of O2 where T = 0; a principle that fixes the number of swings per trace; moving disturbances of the membrane device; the fixes made after review were not read again.
 
 Next action: the author answers [the list](experiments/R347/LIST-PL.md). Then apply the matching `experiments/R422/all-*.patch` on a new STO branch and follow the to-do list in [R422](experiments/R422/NOTES.md). Revise P186 before sending [letter 3](experiments/R422/letter-3.md).
+
+## 2026-12-25 · Session 56 · R423 to R427
+
+[Summary](FINDINGS/session-56.md). Evidence E-378 to E-382. Plan fe7d18c. STO corrections are on `research/eureka-corrections-2026-12-25`, commit `0d916c3ca3f66aac8c720b1e1f987b78e4ff3c77`, base `27f8d868`; STO `main` is unchanged. Choices were delegated by the owner, see [decision 12](docs/roadmaps/DECISIONS.md).
+
+~~~sh
+for n in 423 424 425 426 427; do .venv/bin/python -B experiments/R$n/check.py; done
+.venv/bin/python -B experiments/R344/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: GitHub Actions are blocked by billing. The device of R421 with a line pressure and a wall is unsolved. R426 needs a reason why only our copy is hot.
+
+Next action: the owner decides on merging the STO branch. [Letter 3](experiments/R422/letter-3.md) is not to be sent.

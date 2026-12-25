@@ -161,3 +161,20 @@ The owner asked for a full analysis of the four next steps before any change. Tw
 **Lesson:** rehearse a change for every answer the author may give, not only for the one we recommend.
 
 **Next:** the author's answers, now with one more question, on O2. Then STO, then P186, then the letter.
+
+## 12 · Choices made for the owner · 2026-12-25
+
+The owner has no training in this field and asked the coordinator to decide. Each choice can be reversed.
+
+| Item | Choice | Reason |
+|---|---|---|
+| Items 1, 2, 4 and 6 of the [list](../../experiments/R347/LIST-PL.md) | yes | corrections of numbers and claims, supported by checks |
+| Item 3, the closure | local form; ΔΛ = 0 is an option | the global form needs a history with a beginning and an end |
+| Item 5 | as recommended in the list | same |
+| O2 | isolated bodies of bounded size | R421 and R423 |
+| Letter | not sent | the owner's instruction |
+
+**Outcome of 12:** STO is corrected on a branch (`0d916c3`), not on `main`. [Session 56](../../FINDINGS/session-56.md)
+**Lesson:** a second reader found necessary changes in every one of the five notes. Shortening a statement can remove the condition that makes it true.
+
+**Next:** merge the STO branch if the owner agrees. Then an outside physicist is worth more than another internal round.

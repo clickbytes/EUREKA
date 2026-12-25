@@ -1,0 +1,82 @@
+[
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "\\newcommand{\\paperid}{P186 / REVISION 1}",
+  "new": "\\newcommand{\\paperid}{P186 / REVISION 2}"
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "\\banner{WORKING PAPER / 24 DEC 2026}",
+  "new": "\\banner{WORKING PAPER / 25 DEC 2026}"
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "It names one added observable, a composition-dependent variation of scale, and, in one of its forms, one added equation.",
+  "new": "After an audit by this project, corrections to STO were made on a separate branch of its repository (``the corrected STO'' below); they have not been checked from outside the project. There the sentence just quoted reads: ``\\ldots are put together, plus one optional hypothesis that can be left out: $\\Delta\\Lambda=0$, which needs a closed universe.'' STO names one added observable, a composition-dependent variation of scale, and, in one of its forms, one added equation."
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "``STO, line $n$'' means line $n$ of STO's main text;",
+  "new": "``STO, line $n$'' means line $n$ of STO's main text before these corrections (commit \\texttt{27f8d868});"
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "Its postulate on the Higgs coupling is also borrowed; STO reports that it can be met by adding new fields, and that the solution it gives predicts no observable.",
+  "new": "Its postulate on the Higgs coupling is also borrowed; the corrected STO asks only that the coupling and its running be close to zero, and reports that the exact form can be met in principle by adding new fields, with a solution that predicts no observable."
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "Neither is part of STO. In a rough estimate",
+  "new": "Neither is part of STO; the corrected STO mentions them as examples outside it. In a rough estimate"
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "STO's sentence, \\stoq{57}{time carried by matter can be seen only where scale is broken differently for different kinds of matter}, is worded too widely for this. The corrected sentence is:",
+  "new": "STO's earlier sentence, \\stoq{57}{time carried by matter can be seen only where scale is broken differently for different kinds of matter}, was worded too widely for this. The corrected STO now reads:"
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "\\textbf{Sources of scale.} STO's third postulate says that scale is broken from two sources, classical masses (from $v$ and $\\LQ$) and quantum running. More exactly: the classical part is the mass terms (from $v$ and any other mass parameter); quantum running includes the whole strong scale. A massless scalar field with a non-conformal coupling (one that spoils its scale invariance) also has $T\\neq0$, as STO itself shows.",
+  "new": "\\textbf{Sources of scale.} The corrected STO's third postulate says that scale is broken by the masses written into the equations (made from $v$), and by the change of coupling strengths with energy, which is where $\\LQ$ comes from. It no longer counts $\\LQ$ among the classical masses. A massless scalar field with a non-conformal coupling (one that spoils its scale invariance) also has $T\\neq0$, as STO itself shows."
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "If it is meant for all duration, it is a definition, or else doubtful.",
+  "new": "If it is meant for all duration, it is a definition, or else doubtful; the corrected STO now says so."
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "STO's fifth postulate reads \\stoq{56}",
+  "new": "Before the corrections, STO's fifth postulate read \\stoq{56}"
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "The author of STO has not chosen; an AI recommendation in STO's note on the choice (marked there as not the author's) favours the global form. EUREKA proposes the local form as the base and the global form as a separately named optional hypothesis.",
+  "new": "At that commit no form had been chosen. The corrected STO takes the local form as its base and keeps the global form as a separately named optional hypothesis, as EUREKA had proposed; an AI recommendation in STO's note on the choice (marked there as not the author's) favoured the global form and was not followed."
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "{\\small [a] STO prints $8.4\\times10^{-17}$. EUREKA's recomputation gives $1.04\\times10^{-16}$, using the measured frequency ratio itself: the published mass-ratio limit had an $\\alpha$ part and a quark-mass part of the caesium nucleus removed, which the model's own premises do not allow (two reviewers inside the project agree; not accepted by the author of STO).",
+  "new": "{\\small [a] Before the corrections STO printed $8.4\\times10^{-17}$; the corrected STO prints $1.04\\times10^{-16}$, as recomputed by EUREKA using the measured frequency ratio itself: the published mass-ratio limit had an $\\alpha$ part and a quark-mass part of the caesium nucleus removed, which the model's own premises do not allow (two reviewers inside the project agree; not checked outside it)."
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "STO applies the rule only to ratios of scales. Why fixed pure numbers are acceptable is not derived.",
+  "new": "STO applies the rule only to two ratios of mass scales. The corrected STO says that whether the rule should make these fixed numbers fields too is open."
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "STO does not settle whether matter that fell into a black hole keeps counting in $\\langle T\\rangle$; EUREKA's reading of STO's text leans to ``no''.",
+  "new": "The corrected STO says it is not decided whether matter that fell into a black hole keeps counting in $\\langle T\\rangle$ after it reaches the singularity; EUREKA's reading of STO's text leans to ``no''."
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "STO also postulates that the Higgs self-coupling and its running vanish at the Planck scale; nothing above uses this, and STO reports that the Standard Model alone does not meet both conditions.",
+  "new": "STO also postulates that the Higgs self-coupling and its running are close to zero at the Planck scale, not necessarily exactly zero; nothing above uses this, and STO reports that the Standard Model alone does not meet both exact conditions."
+ },
+ {
+  "file": "papers/P186/paper.tex",
+  "old": "at commit \\texttt{27f8d868}. Other codes",
+  "new": "at commit \\texttt{27f8d868}; the corrected STO is on a separate branch based on that commit, and its line numbers differ in places. Other codes"
+ }
+]

@@ -5,3 +5,5 @@
 A reading of STO by the EUREKA project, not accepted by the author of STO. EUREKA is a research repository in which AI workers draft and review texts under the direction of a person. STO at present arranges known physics, with one optional hypothesis (the global closure, which implies closed space). As far as this project found, it forbids nothing that the frameworks it uses allow. No novelty is claimed.
 
 Reviews: [physics](../../experiments/R344/review.md), [outsider](../../experiments/R344/review-2.md); applied, not re-reviewed. Replay from the root with `.venv/bin/python -B experiments/R344/check.py` (F01, F02, F03, F05, F07 arithmetic; F04 and F06 point to R339). Rebuild with `sh tools/render.sh P186`. [Render log](render.txt).
+
+Revised after the STO corrections of 2026-12-25 (STO branch commit `0d916c3`, not in STO's main line): [R427](../../experiments/R427/NOTES.md), reviewed once, corrections applied, not read again.
