@@ -1,6 +1,6 @@
 # R475: prepared notes for STO on N4, N10 and N12
 
-2026-12-25. **A proposal only. Nothing here is applied to STO. The owner decides.** Written by the coordinator from sessions 64 to 66. No physicist has read it.
+2026-12-25. **Reviewed once ([review](review.md)): the numbers hold, the wording was not ready. Use the corrected texts in the review, not the ones below.** **A proposal only. Nothing here is applied to STO. The owner decides.** Written by the coordinator from sessions 64 to 66. No physicist has read it.
 
 ## Note 1 · N4, N10 and the table row "allowed for lifetimes 0.37 Myr to 0.8 Gyr"
 

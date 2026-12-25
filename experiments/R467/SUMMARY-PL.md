@@ -8,7 +8,7 @@ Słowniczek: **dryf** to powolna zmiana w czasie stosunku dwóch skal masy (v i 
 
 | Nr | Ustalenie | Dowód |
 |---|---|---|
-| 1 | **Scenariusz z wierszy N4 i N10 w STO (pole liniowe, zmiana rzędu procenta) jest wykluczony przez znane pomiary.** N4 mówi: żeby takie pole mogło zmienić v/Λ o 2 %, jego oddziaływanie z Ziemią musi się znosić z dokładnością 3 × 10⁻⁸. Tego nie da się zrobić dla Ziemi i Słońca naraz, bo Słońce to wodór i hel, a Ziemia to żelazo i skały. Granice z pomiarów spadku ciał w stronę Słońca byłyby przekroczone około 100 000 razy, o ile stała struktury subtelnej i sprzężenia Yukawy są niezmienne, pole działa na odległość co najmniej Ziemia–Słońce i nic go nie ekranuje. Samo zdanie N4 (warunek konieczny) pozostaje prawdziwe; nieprawdziwe są miejsca, które traktują tę cenę jako możliwą do zapłacenia. | E-423, E-425, E-428, E-433 |
+| 1 | **Scenariusz z wierszy N4 i N10 w STO (pole liniowe, zmiana rzędu procenta) jest wykluczony przez znane pomiary.** N4 mówi: żeby takie pole mogło zmienić v/Λ o 2 %, jego oddziaływanie z Ziemią musi się znosić z dokładnością 3 × 10⁻⁸. Tego nie da się zrobić dla Ziemi i Słońca naraz, bo Słońce to wodór i hel, a Ziemia to żelazo i skały. Granice z pomiarów spadku ciał w stronę Słońca byłyby przekroczone około 100 000 razy, przy założeniach samego N4 (pole zmienia się o około jedną masę Plancka) i o ile stała struktury subtelnej i sprzężenia Yukawy są niezmienne, pole działa na odległość co najmniej Ziemia–Słońce i nic go nie ekranuje. Samo zdanie N4 (warunek konieczny) pozostaje prawdziwe; nieprawdziwe są miejsca, które traktują tę cenę jako możliwą do zapłacenia. | E-423, E-425, E-428, E-433 |
 | 2 | STO nie ustala, jak skala Λ zmienia się względem masy Plancka. Różne wiersze STO zakładają po cichu różne wartości tej liczby. Zależą od niej trzy nasze wyniki. | E-420 |
 | 3 | W wierszu N12 STO traktuje pole kwadratowe jako swobodne. Tymczasem materia Wszechświata nadaje mu dodatkową masę. Przy jednym odczytaniu STO efekt wynosi około 2 % (przy najmniejszym sprzężeniu), przy drugim od 7 do 12 %, a przy silniejszym sprzężeniu od 27 do 42 %. | E-414, E-418, E-421 |
 | 4 | Przy najmniejszym dopuszczonym sprzężeniu (i gdy zmienia się tylko v) anihilacja elektronów i pozytonów we wczesnym Wszechświecie obniża pole kwadratowe o około 25 %; przesunięcie przy nukleosyntezie jest wtedy 1,1–1,3 razy większe niż przy rekombinacji. Zdanie STO „to samo przesunięcie” nie jest więc ścisłe. To osłabia zgodność (z 1,2σ do 1,4–1,7σ), ale niczego nie wyklucza. | E-424, E-426 |
@@ -40,7 +40,7 @@ Pełna lista z numerami: [LIST-PL](../R447/LIST-PL.md). Najważniejsze (numery j
 - **Punkt 7. Ustalić w STO liczbę z ustalenia 2.** To decyzja o treści teorii; możemy przygotować warianty z konsekwencjami.
 - **Punkty 2 i 3. Publikacja dokumentu i płatność na GitHubie.** Polecam: publikować po punkcie 1; najlepiej po odblokowaniu płatności, a jeśli to potrwa, z lokalnego CI.
 
-Gotowe teksty dopisków: [R475](../R475/proposal.md). O suficie gotowa jest tylko część A [propozycji R461](../R461/proposal.md); część B nie jest gotowa.
+Gotowe teksty dopisków po recenzji: [R475, recenzja](../R475/review.md). O suficie gotowa jest tylko część A [propozycji R461](../R461/proposal.md); część B nie jest gotowa.
 
 ## Czego nie zrobiono
 

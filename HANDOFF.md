@@ -1911,3 +1911,5 @@ for n in 476 478 479; do .venv/bin/python -B experiments/R$n/check.py; done
 Next action: the owner reads [the summary](experiments/R467/SUMMARY-PL.md) and answers [the list](experiments/R447/LIST-PL.md), items 1 and 9 first. Do not change STO without that answer.
 
 Later the same day: a second ledger over sessions 62 to 67 ([LEDGER-2](experiments/R453/LEDGER-2.md)) found 15 stale sentences and 15 inaccuracies in the two Polish files for the owner. The [summary](experiments/R467/SUMMARY-PL.md) was rewritten and the [list](experiments/R447/LIST-PL.md) corrected; the stale sentences carry dated notes. No new evidence IDs.
+
+Last change of the day: [R475's proposal](experiments/R475/proposal.md) was reviewed ([review](experiments/R475/review.md)). Scope in force for the linear scenario: excluded for a field excursion up to about one reduced Planck mass, and for N10's decaying field at any excursion. Use the corrected texts in the review.
