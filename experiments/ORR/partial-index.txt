@@ -1,0 +1,137 @@
+2026-12-25 03:11:36.008619+00:00 Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41 3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ] 1.14.0
+git rev-parse HEAD
+5a739166445a263d0a5d4012214489915d08592d
+.venv/bin/python -B experiments/B02/check.py
+PASS declared ancestry and premise differences
+PASS dimensions, guarded equivalence, limits, numerical checks and witnesses
+PASS scoring, validation and generated board
+PASS five frozen advisory packets
+P001/D01 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 9
+P001/F03 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 13
+P022/F04 anchor found 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 proofs/D1-068.md 13
+P018/F03 anchor found 27f8d868ed16cc121bd908dd641cb5859611d6a4 docs/moving-calorimeter.md 11
+.venv/bin/python -B experiments/R201/check.py
+R201/F01 compact image controls and failure of exactness PASS
+R201/F01 scalar contact and vector obstruction in sup norm PASS
+PASS F02 rank 3 vs 6, scalar and vector inversion, unknown E0 ambiguity, zero speed
+PASS F03 speed derivative, repeated magnitude, dwell alias, plateau including contact
+R201 F04: stationary cancellation, rest anchor and free-baseline witness PASS
+R201 F05: duration contacts, continuous moment correction and bias limits PASS
+PASS findings review index: 370 unique evidence IDs and local links
+.venv/bin/python -B experiments/R365/check.py
+R365 common scale, Doppler, reconstruction, ties and discarded channel PASS
+.venv/bin/python -B experiments/R366/check.py
+R366 kernel, dropped pressure, positive witness, inverse and boundary PASS
+.venv/bin/python -B experiments/R367/check.py
+PASS R367 F01-F05: Gram, invalid triangle, hidden spin, dilation, parity, rank loss
+.venv/bin/python -B experiments/R368/check.py
+PASS R368 F01-F05: order control, transported tick, additivity, calibration, hidden drift
+.venv/bin/python -B experiments/R369/check.py
+PASS R369 passive shear and units, common boost, differential clocks, FR02 map
+.venv/bin/python -B experiments/R370/check.py
+PASS R370 intersections, inversion, gain, two charts, resynchronization, second cone
+.venv/bin/python -B experiments/R371/check.py
+R371 timelike frame, opposed and right-angle beams, null failure, spatial ties PASS
+.venv/bin/python -B experiments/R372/check.py
+PASS R372 F01-F05: reference, Gram, rejected films, spin, crossing, nonlinear rival
+.venv/bin/python -B experiments/R373/check.py
+PASS R373 current, degenerate branches, shear, rescaling, detector boosts, matched norm
+.venv/bin/python -B experiments/R374/check.py
+PASS R374 slopes, arbitrary gains, closed path failure control, cubic distortion
+.venv/bin/python -B experiments/R375/check.py
+R375 bisectors, opposed velocities, precision bound, interpolation and echo PASS
+.venv/bin/python -B experiments/R376/check.py
+R376 exact design determinant 32*h**13
+R376 physical span, zero speed, dropped stress and two rest directions PASS
+.venv/bin/python -B experiments/R377/check.py
+PASS R377 interval slopes, irregular interpolation, both sharp endpoints, free drift
+.venv/bin/python -B experiments/R378/check.py
+PASS R378 F01-F05: signal grid, periodic gap, affine generators, scale, crossing, bounded window
+.venv/bin/python -B experiments/R379/check.py
+PASS R379 principal rest form, characteristics, simple wave, smooth bounds and stability
+.venv/bin/python -B experiments/R380/check.py
+R380 fixed gain, signed reconstruction, derivative, convexity and coplanar ambiguity PASS
+.venv/bin/python -B experiments/R381/check.py
+PASS R381 F01-F05: order, two three-frame rivals, hidden crossing, parity, collinearity, scalar bounds
+.venv/bin/python -B experiments/R382/check.py
+PASS R382 finite slopes, affine cancellation, width bias, log curvature, point limit
+.venv/bin/python -B experiments/R383/check.py
+R383 diamond, orientation, normalized slopes, finite windows and density controls PASS
+.venv/bin/python -B experiments/R384/check.py
+PASS R384 orbit extension, graph obstruction, conformal boost and boundary failure
+.venv/bin/python -B experiments/R385/check.py
+R385 null transport, matched phase, varying scale, fixed calibrations and rank PASS
+.venv/bin/python -B experiments/R386/check.py
+epsilon x 1e9 1.47448495653
+diagonal standard uncertainty x 1e9 2.30031319591
+PASS R386 product, ratio, reciprocal alias and published rounding
+.venv/bin/python -B experiments/R387/check.py
+PASS R387 F01-F05: wrapped residual, exact gap and tolerance, gain ripple, finite return
+.venv/bin/python -B experiments/R388/check.py
+R388 zero flux, eigenvalues, null boundary, rapidity derivatives and resolution controls PASS
+.venv/bin/python -B experiments/R389/check.py
+PASS R389 dilation weights, energy, inertia, shell, rest shift and mirrored trips
+.venv/bin/python -B experiments/R390/check.py
+R390 chain rule, units, affine intrinsic drift, two clocks, feedback obstruction PASS
+.venv/bin/python -B experiments/R391/check.py
+PASS R391 F01-F05: null control, twisting congruence, bisector, sharp bounds, force compensation
+.venv/bin/python -B experiments/R392/check.py
+PASS R392 mass action, projected force, two velocities, composition and vacuum obstruction
+.venv/bin/python -B experiments/R393/check.py
+R393 finite fibers, hidden marks, inaccessible runs, calibration and sharp error PASS
+.venv/bin/python -B experiments/R394/check.py
+PASS R394 bipartite alias, odd cycle, rest calibration, positive gap constraint
+.venv/bin/python -B experiments/R395/check.py
+R395 calibrated chart, boost group, massive states, labels and fixed vertex obstruction PASS
+.venv/bin/python -B experiments/R396/check.py
+PASS R396 finite primitive, zero slope, affine scale, one cycle alias
+.venv/bin/python -B experiments/R397/check.py
+PASS R397 ramps, closure, exact difference, curvature and tangent weights
+.venv/bin/python -B experiments/R398/check.py
+PASS R398 F01-F05: input uncertainty, rational alias, wrapped drift, finite envelope, rate controls
+.venv/bin/python -B experiments/R399/check.py
+R399 signed probe slope, optimum, missing total, paired inverse and rapidity witness PASS
+.venv/bin/python -B experiments/R400/check.py
+Illustrative single-direction b and propagated uncertainty -4.26339e-9 6.53720e-9
+PASS R400 reversal, degenerate gains, drift removal and zero-speed rank
+.venv/bin/python -B experiments/R401/check.py
+R401 PASS scale, norm, radial volume flux, relabelling and competing instrument phases
+.venv/bin/python -B experiments/R402/check.py
+PASS R402 F01-F05: scalar ratio, local shells, marked swap, transported law, state energies
+.venv/bin/python -B experiments/R403/check.py
+R403 shared supports, shifted weights, calibrated channels and finite controls PASS
+.venv/bin/python -B experiments/R404/check.py
+R404 affine and radial fields, aligned data, tilt, calibrated counts and mixed scales PASS
+.venv/bin/python -B experiments/R405/check.py
+PASS R405 functional derivatives, transverse term, stream current and composition
+.venv/bin/python -B experiments/R406/check.py
+PASS R406 source sign, normalized velocities, acoustic, stationary and uniform controls
+.venv/bin/python -B experiments/R407/check.py
+R407 PASS longitudinal similarity, multiplicities, ranks, gradient and secular solution
+.venv/bin/python -B experiments/R408/check.py
+PASS R408 F01-F05: forcing sign, shifted energy, modal bounds, density witness, dilute controls
+.venv/bin/python -B experiments/R409/check.py
+R409 source signs, gradient reduction, spectrum, generic and tuned flows PASS
+.venv/bin/python -B experiments/R410/check.py
+R410 PASS phase, normalized density, aperture, acoustic and silent gates
+.venv/bin/python -B experiments/R411/check.py
+PASS R411 weights, current, action derivatives, scalar row, dust and pressure branches
+.venv/bin/python -B experiments/R412/check.py
+R412 PASS trace, projection, conservation, coincident speeds and stress-silent relative mode
+.venv/bin/python -B experiments/R413/check.py
+PASS R413 F01-F05: Hessian, flux, principal pencil, cone, singular cases, resonance, dust
+.venv/bin/python -B experiments/R414/check.py
+R414 pressure coefficients, regular speeds, singular branches, growing mode and dust limits PASS
+.venv/bin/python -B experiments/R415/check.py
+R415 PASS inverse, matched stresses and speeds, unequal readouts, precision and coincidence
+.venv/bin/python -B experiments/R416/check.py
+R416 PASS lapse weight, oscillator, comoving period, zero amplitude and current
+.venv/bin/python -B experiments/R417/check.py
+PASS R417 F01-F05: lapse, energy, diagonal trace, rest stress, charge response
+.venv/bin/python -B experiments/R418/check.py
+R418 phase law, lapse derivative, repeated states, opposite crossings and rational recurrence PASS
+.venv/bin/python -B experiments/R419/check.py
+PASS R419 F01-F05: positive coupling, source weights, finite gate, branch ambiguity, reversibility
+.venv/bin/python -B experiments/R420/check.py
+R420 PASS point limit, stress cancellation, aligned witness and invariant phase scale
+Exit 0 for each command.

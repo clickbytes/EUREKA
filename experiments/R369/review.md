@@ -1,0 +1,11 @@
+# R369 · Independent premise audit
+
+2026-12-25 UTC, 02:39. Compared [the plan](PLAN.md), [the local counter](NOTES.md) and [its checks](check.py) against the pinned STO source.
+
+**Scope correction requested.** The opening [definition](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#the-principle) tests invariance under admissible changes. The same source separately names a [selection rule](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#the-principle-as-a-selection-rule) excluding absolute structures beyond the causal class. A universal prescribed timelike ray n has no dynamics and supplies information beyond the causal cones. It fails that stronger restriction. The initial phrase “selection rule alone” in the negative conclusion would have conflated these premises. [Bridges §2(b)](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/bridges.md) explicitly conditions physical content on fixed and dynamical structures. The witness challenges the implication from the opening invariance definition alone. It leaves the implications of the full STO theory open.
+
+For an independent check let the two rays have collinear rapidities η and ξ. Then X=cosh(η−ξ) and R=1+a tanh²(η−ξ). A common rapidity translation cancels. Holding ξ=0 while changing η from 0 to ln 2 gives tanh η=3/5 and R=59/50 at a=1/2. Counter rates stay positive and dimensionless in their ratio. Changing the common time calibration cannot remove the 9/50 shift. If n instead labels initial conditions, boosting the whole state preserves the ratio. This separates a preferred law variable from an environmental direction.
+
+The positive control requires a local natural scalar of one normalized future timelike vector with metric, orientations and transported scalars. No extra direction, position-dependent background, nonlocal memory or derivatives enter. The stabilizer of the metric acts transitively on that shell by the tetrad construction. A second fixed vector changes the available invariant contractions. This checks a bounded class of detector responses and leaves global evolution and boundary data undetermined.
+
+02:39 UTC. Confirmed F05 now records the correction and explicitly excludes the prescribed ray under the stronger rule.

@@ -1,0 +1,15 @@
+# R369 · Independent premise check
+
+2026-12-25 02:38:46 UTC. E-324. Reviewed [plan](PLAN.md), [notes](NOTES.md), [controls](check.py), and local STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Separate worker from the author. No data or simulation. Replay from the root with `.venv/bin/python -B experiments/R369/check.py`. PASS R369 passive shear and units, common boost, differential clocks, FR02 map.
+
+## F01–F03 · Which implication was broken?
+
+Distinguish two source claims. The [opening definition](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#the-principle) asks for constancy under the five admissible changes. [The stronger selection rule](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#the-principle-as-a-selection-rule) explicitly excludes absolute structure except the causal class. An imposed timelike direction with no independent dynamics is additional fixed structure, even when its normalization cancels. The witness therefore defeats the implication from description invariance alone. It would fail the literal broader ban. [Bridges §5](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/bridges.md) restricts the source's operational application to scalar ratios and mentions problems classifying vector fields. Extending that restricted implementation to every vector field needs an argument. Reported to the coordinator because the initial opening and disposition both used “selection rule” for the weaker premise.
+
+Independent detector check. In n's frame the unit vector u=(5/4,3/4,0,0) obeys −25/16+9/16=−1. Project onto its spatial component relative to n. The squared speed ratio is (3/5)². With differential response one half, the count increment in 50 reference cycles is 50×9/50=9 extra cycles. The same parameter change for both channels cannot generate this difference. The response is local. Parallel transport in a fixed metric representative and a constant oscillator scale across Weyl descriptions have no independent proof from the dimensionless ratio. This example tests ratios at corresponding events.
+
+## F04–F05 · Restoring the conclusion
+
+The proper orthochronous isometry group acts transitively on the unit future shell. A scalar of one unit tangent and a metric has a single value at fixed scalar parameters. A scalar of the tangent and a second prescribed direction may vary by their hyperbolic angle. This verifies the metric-only control, without deriving a field equation, a specific universal clock or a relativity principle for arbitrary dynamics. A change of inertial chart acts on the law structure too. An active boost holding a prescribed direction fixed acts on fewer arguments. The FR02 comparison preserves the finite-speed sign convention when x⁰=ct.
+
+**Scope.** Conditional support for F01–05 restricted to description invariance. No inference against the full STO proposal. The source imposes a separate restriction on absolute structures. A test of that stronger premise must specify which nondynamical inputs and boundary data are admitted.

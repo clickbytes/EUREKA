@@ -1,0 +1,11 @@
+# R366 · Independent check with strictly positive populations
+
+E-321 · 2026-12-25 UTC. The R369 worker read [the note](NOTES.md) and [plan](PLAN.md) at 02:38:35. At 02:38:43 the worker ran `.venv/bin/python -B experiments/R366/check.py` and checked the following rational examples independently. Both passed.
+
+**A second route to the boundary.** Subtract |jᵢ| on each axis. Exactly one residual variable remains there, twice the smaller beam density. The three nonnegative residuals sum to D. This is a simplex with three vertices for D>0, a singleton for D=0 and empty for D<0. At an exposed edge of the inverse problem even one added scalar may suffice for particular data. The claim that two more independent linear channels are needed is a global statement. Their restrictions to the kernel must be independent.
+
+**Moving receiver test.** In J/m³ take X=(3,1,1,2,3,2) and Y=(3,1,2,3,2,1). Both have e=12 and j=(2,−1,1), and both give P₁=4. Their stress diagonals are (4,3,5) and (4,5,3). Thus D=8 and the ambiguity occurs with all six densities strictly positive. A second receiver moving at 3c/5 along axis 2 measures e′=γ²(e−2βj₂+β²P₂). The difference e′(Y)−e′(X) is (25/16)(9/25)·2=9/8 J/m³. This separates the states without a direct pressure probe. The same formula shows why e and j alone cannot be transformed to an arbitrary new receiver. Its inverse for P₂ fails at β=0. The transformed beams generally leave the original six-direction support in the new tetrad.
+
+**Interpretation.** The pressure sum requires incident beams sampled with calibrated opposite absorbers. A net force on one two-sided plate would cancel equal counterflows. An ideal local test uses simultaneous independent channels or reproducible preparations with negligible depletion before sampling. The full rank result holds for the stated apparatus. General radiation spectra share identical bolometric moments. A single photon direction with flux magnitude ce cannot have a rest observer, which matters for the proposed next question.
+
+**Verdict.** Conditional pass for F01–F05. No equation correction required. Reconstructed tensor components refer to the marked apparatus, and a privileged vacuum frame is unnecessary.

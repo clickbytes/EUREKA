@@ -1,0 +1,65 @@
+digraph ORR {
+  graph [rankdir=TB, bgcolor="white", margin=0.1, nodesep=0.24, ranksep=0.36, fontname="DejaVu Sans", splines=polyline]
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, color="#a6c2c3", fillcolor="#eef6f5", fontcolor="#153b4b", margin="0.13,0.10"]
+  edge [arrowsize=0.55, color="#568181", fontname="DejaVu Sans", fontsize=9, fontcolor="#174655"]
+  start [label="What survives a change of description?",fillcolor="#153b4b",fontcolor="white"]
+  records [label="Records and hidden states\nR365–366"]
+  free [label="Distances and ordered marks\nR367–368"]
+  clock [label="Two pulse directions\nR370"]
+  symmetry [label="Physical replacement\nR369"]
+  start -> {records free clock symmetry}
+  {rank=same; records; free; clock; symmetry}
+  stress [label="Unmarked rest direction\nR371, R376, R388, R399"]
+  probe [label="Velocity measurements\nR375, R380"]
+  film [label="A free triangle as a clock\nR372, R381"]
+  grid [label="Ordered signal grids\nR378, R383, R387, R398"]
+  scale [label="Common scale and free fall\nR385, R391–392"]
+  gain [label="Stable and drifting gains\nR374, R377, R382, R390, R396"]
+  spectra [label="Measured frequency products\nR386, R394"]
+  field [label="A state can pick a direction\nR373, R379"]
+  action [label="Directional clock action\nR389, R397"]
+  history [label="Which histories are possible?\nR384, R393"]
+  geometry [label="What fixes a metric?",fillcolor="#f9eddb",color="#dcbd87"]
+  test [label="Which reversal is observable?\nR400",fillcolor="#f9eddb",color="#dcbd87"]
+  law [label="When do laws share a boost?\nR395",fillcolor="#f9eddb",color="#dcbd87"]
+  records -> stress
+  stress -> probe
+  free -> film
+  free -> grid
+  clock -> {grid gain spectra}
+  symmetry -> {field history}
+  grid -> {scale action}
+  film -> geometry
+  scale -> geometry
+  probe -> history
+  field -> history
+  gain -> test
+  action -> test
+  spectra -> test
+  geometry -> law
+  history -> law
+  follow [label="A field-defined interval and its rivals\nR401, R404"]
+  vertex [label="State, collision and probability\nR402–403"]
+  source [label="Does matter change the field?\nR405"]
+  dust [label="Phase, density and dilution\nR406–410"]
+  press [label="Pressure, energy and sound\nR411, R413–414"]
+  inverse [label="A hidden wave and a conditional readout\nR412, R415",fillcolor="#f9eddb",color="#dcbd87"]
+  geometry -> follow
+  field -> follow
+  law -> vertex
+  follow -> source
+  vertex -> source
+  osc [label="Dynamical oscillator and stress\nR416–417"]
+  memory [label="Count and reversible register\nR418–419"]
+  scope [label="What does O2 exclude?\nR420",fillcolor="#f9eddb",color="#dcbd87"]
+  source -> osc
+  osc -> memory
+  memory -> scope
+  scope -> finish
+  source -> dust
+  dust -> press
+  press -> inverse
+  finish [label="State, law and readout require separate controls",fillcolor="#153b4b",fontcolor="white"]
+  test -> inverse [label="calibration"]
+  inverse -> finish
+}

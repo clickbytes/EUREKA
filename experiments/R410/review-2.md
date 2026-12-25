@@ -1,0 +1,9 @@
+# R410 · Independent volume and readout audit
+
+2026-12-25 UTC, 03:02:23 · E-365. Read [derivation](NOTES.md) and replayed `.venv/bin/python -B experiments/R410/check.py`. R410 PASS phase, normalized density, aperture, acoustic and silent gates.
+
+F01–F02. On the baseline at rest the first variation of the Lorentz denominator is zero. Evaluating p along a perturbed path changes its value at order ε only for a fixed smooth mode, hence the original reading at order ε². The gate coefficient is the temporal derivative integral of the potential. On a shared simultaneity slice the volume multiplier H³ has relative perturbation 3p. Dividing the proper density by that multiplier recovers r−3p. A slice-to-rest tilt of order ε changes the number Lorentz factor only quadratically. The ratio is conditional on a separate volume measurement and number measurement.
+
+F03–F04. For the stationary witness, integrating cos kx over a centered interval produces 2sin(kℓ/2)/(kℓ), canceling one spatial derivative in the gate drift. A response integrating an integer number of wavelengths returns zero. An aperture separated from that cancellation still has a uniform 2/ℓ bound for bounded velocity amplitude. With a smooth kernel the derivative can instead be transferred to the detector response. For the wave witness the phase gate integral is the same sine factor in temporal frequency with no density contrast. The peak quarter-period gate gives 2P/π. A full-period gate hides that input. Concurrent null readings can therefore result from actual preparation, cancellation by the gate, or a reference law insensitive to the contrast.
+
+F05. The divergent density mode of [R407](../R407/NOTES.md) need not produce a divergent measured ratio at a fixed aperture. Narrowing a gate or taking a spatial derivative reintroduces sensitivity to unbounded frequencies. Conditional pass with the stated instrument and reference assumptions. No physical detector performance inferred.

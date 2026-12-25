@@ -1,0 +1,9 @@
+# R407 · Independent check in the unshifted field variables
+
+E-362 · 2026-12-25 UTC. The R406 worker read [the note](NOTES.md) and ran `.venv/bin/python -B experiments/R407/check.py` at 03:00:02. Passed. At 03:00:26 a separate characteristic matrix check passed. The reviewer derived the parent linear equations. This audit tests the reduction and norm claim independently of the block argument.
+
+**Matrix check.** For the direction of a nonzero Fourier wavevector, retain (p,q_L,w_L,r). The rows multiplying a longitudinal derivative are (0,1/3,−α/3,0), (1,0,0,0), (0,0,0,0), (0,1,−1,0). The characteristic polynomial is λ²(λ²−1/3). Applied to (0,α,1,0) the matrix returns (0,0,0,α−1), which maps to zero on the next application. This is a genuine length-two chain at α≠1. At α=1 the kernel includes both that first vector and the pure density vector. The transverse w components are constant and q remains longitudinal, so the defect cannot be removed by ignoring a nonphysical curl mode.
+
+**Norm test.** At j≥1 the ratio of final density norm to the initial amplitude of w for the indicated Fourier pair is exactly |α−1|jt/L when identical Sobolev weights are used for sine and cosine. The input also includes q and v with fixed coefficients α and 1−α, so the same linear divergence survives in the full norm. Requiring div w to lie in the same H^s space as density, hence one extra derivative on the longitudinal velocity, controls this term. Equivalently one can estimate density one derivative lower. At α=1 the weighted quadratic form is positive after the bounded linear changes on the constrained sector, with coefficients independent of direction and frequency. Neither conclusion controls nonlinear dust crossing or a physical ultraviolet cutoff.
+
+**Verdict.** Conditional pass. The exceptional parameter concerns the full equal-regularity system. The acoustic variable by itself remains controlled at every fixed α.

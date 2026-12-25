@@ -1,0 +1,9 @@
+# R367 · Independent range challenge
+
+2026-12-25 UTC, 02:39. Read the [protocol](PLAN.md), [derivation](NOTES.md) and [symbolic controls](check.py). Conditional on simultaneous Euclidean slices, exact labeled ranges, a common rate calibration and nonzero area throughout the inversion.
+
+A second route uses the tangent ambiguity directly. Let X and X+δX agree in squared ranges to first order. Then XᵀδX+δXᵀX=0. Multiplying on the left by X⁻ᵀ and on the right by X⁻¹ shows δX X⁻¹ is skew, leaving one generator in the plane. For diag(3,4) m a unit angular rate gives velocities (0,3) and (−4,0) in m/s. The difference dotted with the relative position (3,−4) is 12−12=0 in m²/s. The image reduction loses these velocities. A constant change of axes sends a zero velocity to zero and therefore cannot undo the second preparation.
+
+The initial sign in F05 matters even for paths compared modulo a constant reflection. Hold a=(cos t,sin t) and let b=±Ja in units m with phase t in units s at 1 rad/s. Any constant orthogonal map preserving a at 0 and 1 s fixes two independent vectors and is identity. It cannot exchange the two choices of b. A parity convention tied to the triangle resolves this issue. At a collinear crossing b=(2,t³) versus b=(2,|t|³) with a=(1,0) on a shifted interval straddling zero yields the same ranges and incoming side for t<0. The outgoing sides can differ with continuous velocities. The noncollinearity restriction is needed.
+
+[STO's opening invariance definition](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#the-principle) does not reconstruct the table axis. The table is a stated physical reference in this test. The derivation makes no claim that a universal preferred table is admissible under the separate [selection rule](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/docs/theory.md#the-principle-as-a-selection-rule).

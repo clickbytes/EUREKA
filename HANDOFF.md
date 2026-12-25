@@ -1,4 +1,4 @@
-# Current checkpoint · 2026-12-24
+# Current checkpoint · 2026-12-25
 
 [Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Results](reconstruction/README.md) · [Session 28](FINDINGS/session-28.md) · [Session 27](FINDINGS/session-27.md) · [Session 26](FINDINGS/session-26.md) · [Session 25](FINDINGS/session-25.md) · [Session 24](FINDINGS/session-24.md)
 
@@ -1709,3 +1709,36 @@ done
 Open questions include independently known acceptance, correlations with bath calibration, and the absence of a temperature response for the O6 scale ratio. No actual hot-cohort data were fitted. Next graph, if a joint measurement is pursued, is detector support → cohort losses → number current → independent stress → residual covariance. Next action is to freeze a protocol testing whether a finite gate with measured inflow and outflow bounds identifies the initial decay rate. Prior author decisions in R347 remain open.
 
 Both full analytical runs passed, including gitlinks. [Baseline](experiments/ET/baseline.txt) · [Expanded run](experiments/ET/full.txt) · [Targeted replay at 5f2626b](experiments/ET/verification.txt). PR #84 combines the two research branches with the original opening commit preserved.
+
+## 2026-12-25 · ORR · Objective records and physical symmetry
+
+[Reading guide](experiments/ORR/README.md) · [Paper](experiments/ORR/report.pdf) · [Formula registry](experiments/ORR/registry.md) · [Live journal](experiments/ORR/JOURNAL.md) · [Verification and interruptions](experiments/ORR/RUN-001.md) · [PR 85](https://github.com/clickbytes/EUREKA/pull/85).
+
+The author requested an hour of recursive, analytical reasoning. The bounded question was whether invariance of descriptions suffices to infer the relativity principle. R365–R420, E-320–375. EUREKA cdbc600, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4, time-matters 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1. Source labs remained read-only. No change of P001 or the original postulates. The five assignments rotated among three concurrent workers and a coordinator. The source ledger, review index, research priorities, ranked board and analytical driver were updated.
+
+**Read first.** R384 and R393 separate law symmetry from report symmetry. The fixed-ray control R369 fails the stronger STO selection rule. R402 replaces that ray by state data in a test-limit example. R412 demonstrates a stress-silent linear wave within a known two-component framework. R415 requires a pure relative mode and a calibrated signed amplitude ratio. R416–420 distinguish periodic motion, stored count and trace in a derivative-coupled homogeneous medium. The source mass identity and the E6 isolation caveat survive. No operational universal clock or new empirical signal was established. Adjudicate the meaning of duration and the permitted matter class separately.
+
+**Throughput.** Twelve protocol commits from 822a372 through 7af5e35 cover 56 groups of five targets. First protocol to 5a73916 with the last reviews took 2,131 s by Git timestamps. The complete evidence ledger at 88310aa took 2,235 s from first protocol, 7.52 target slots per minute before full regression and publication. Over the requested hour, 280 slots give 4.67 per minute including review and checks. Slots include assumptions, rejected implications and controls. There were 70 internal review files. No matched serial baseline, separate CPU-time measurement or external scientific acceptance exists, so no 10× claim is supported.
+
+~~~bash
+.venv/bin/python tools/research.py board > /tmp/orr-board.md
+diff -u docs/NEXT-FIVE.md /tmp/orr-board.md
+for study in B02 R201 R{365..420}
+do
+    .venv/bin/python -B experiments/$study/check.py || exit 1
+done
+.venv/bin/python -u tools/check.py --analytical --pins
+git diff --check cdbc600..HEAD
+~~~
+
+**Checks.** B02 and R201 passed, the latter with 375 unique ledger IDs. [Targeted study output](experiments/ORR/verification.txt) at 88310aa. [Complete analytical replay](experiments/ORR/full.txt) launched at c77d207 passed through R420 and gitlinks in about 742 s. An earlier intermediate run exited 143 after R330. Its [log](experiments/ORR/interrupted.txt) and the successful [R331–420 recovery](experiments/ORR/recovery.txt) are retained. The final replay had no analytical code changes during execution. Check the execution record for review scope and the corrected incomplete index.
+
+**Next graph, untested.** Start from R417 and R420 together with the pinned E6 and E6c proofs. The five connected questions below are candidates, without evidence numbers.
+
+1. Can an isolated, finite-energy apparatus have the same integrated trace as the periodic control? Write the surface term for a bounded spatial region and keep the walls in the stress.
+2. Which endpoint term survives for finite observation or periodic motion? Separate stationarity from time averaging and state the falloff assumptions.
+3. At fixed shift charge and energy, can the local field profile be prepared and retained without an external supply? Check the X=0 interface before assigning a mass.
+4. Would a complete supported device still distinguish the tagged amplitudes in R420? Include the mark reader, its energy, finite range and storage channel.
+5. Which invariant record distinguishes competing models after common calibration, reset and the reading interaction? If a boundary identity prohibits the premise, stop and record that obstruction.
+
+**One next action.** Freeze a protocol for the first surface-term identity against the E6c periodic control. Do not assign the periodic result to an isolated instrument.

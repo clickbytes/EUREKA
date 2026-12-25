@@ -1,0 +1,9 @@
+# R375 · Independent check of the three-probe minimum
+
+E-330 · 2026-12-25 UTC. The R369 worker read [the note](NOTES.md) and [plan](PLAN.md) at 02:41:32. At 02:41:45 `.venv/bin/python -B experiments/R375/check.py` passed. A separate review calculation failed a strict equality because Python evaluated 1/L² as a float at integer L=2. At 02:41:53 the same test using SymPy Rational(2) passed exactly. The correction concerns the review calculation only.
+
+**Null case.** Use u₀=(1,0,0,0), u±=(3/2,1/2,±1,0). All three square to −1. The sum of the two differences is (1,1,0,0), a nonzero null vector. There is no timelike common normal, although every individual difference is spacelike. This tests the semidefinite obstruction in F02. By contrast any two future unit velocities admit their normalized sum as a common projection axis, since their difference is orthogonal to the sum. This proves the lower bound for equality-only tests with unknown injective response. A known absolute response value or restricted ray set would change the design question.
+
+**Precision.** Set a=1/2, β=3/5, n=(2,0,√3,0). For opposed probes along x the moving projections both equal 5/2. Their excess reading above rest is (1/2)[1/4−4/25]=9/200, exactly the lower bound with L=2. At error 9/400 each a common midpoint is admissible, so the strict threshold matters. The interpolation witness in F04 is positive and has no real denominator zero. If analytic regularity and weak monotonicity are required together, matching equal values at distinct arguments forces constancy on the interval and analyticity propagates it. The two respective counterexamples in F04 are separate relaxations.
+
+**Verdict.** Conditional pass. This is a test of a common response with jointly calibrated inputs. It cannot infer whether a fitted n is supplied by a state or stipulated in a law. No formula correction required.
