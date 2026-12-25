@@ -1,0 +1,81 @@
+Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41 3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]
+sympy 1.14.0
+numpy 2.5.5
+matplotlib 3.11.2
+mpmath 1.3.0
+git rev-parse HEAD
+5f2626b5f0851d77e0edf5a151e69c5e4cf4cbac
+chromium --version
+Chromium 155.0.8059.79 built on Debian GNU/Linux 13 (trixie)
+pdftoppm -v
+pdftoppm version 25.03.0
+Copyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
+.venv/bin/python -B experiments/B02/check.py
+PASS declared ancestry and premise differences
+PASS dimensions, guarded equivalence, limits, numerical checks and witnesses
+PASS scoring, validation and generated board
+PASS five frozen advisory packets
+P001/D01 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 9
+P001/F03 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 13
+P022/F04 anchor found 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 proofs/D1-068.md 13
+P018/F03 anchor found 27f8d868ed16cc121bd908dd641cb5859611d6a4 docs/moving-calorimeter.md 11
+.venv/bin/python -B experiments/R201/check.py
+R201/F01 compact image controls and failure of exactness PASS
+R201/F01 scalar contact and vector obstruction in sup norm PASS
+PASS F02 rank 3 vs 6, scalar and vector inversion, unknown E0 ambiguity, zero speed
+PASS F03 speed derivative, repeated magnitude, dwell alias, plateau including contact
+R201 F04: stationary cancellation, rest anchor and free-baseline witness PASS
+R201 F05: duration contacts, continuous moment correction and bias limits PASS
+PASS findings review index: 319 unique evidence IDs and local links
+.venv/bin/python -B experiments/R354/check.py
+0 0 0.0 0.0 0.0
+0 1 1.0 1.0 0.0
+0.9 0 0.0 0.0 0.9000000000000001
+0.9 1 2.294157338705618 0.5804135674883558 0.7182781960208601
+0.99 0 0.0 0.0 0.99
+0.99 1 7.088812050083356 0.20853378805580902 0.9617091042751106
+0.999 0 0.0 0.0 0.9990000000000001
+0.999 1 22.36627204212921 0.06696501948387192 0.9960179045368864
+0.99999 0 0.0 0.0 0.9999899999999999
+0.99999 1 223.6073567695785 0.006708086542667535 0.9999600017999042
+.venv/bin/python -B experiments/R355/check.py
+R355 mass shell, limits, clock weighting, trace and flux OK
+.venv/bin/python -B experiments/R356/check.py
+R356 equal readings, density, pressure, pair energy and cold limit OK
+.venv/bin/python -B experiments/R357/check.py
+R357 isotropic inversion, cold limit, stress and missing tail OK
+.venv/bin/python -B experiments/R358/check.py
+R358 relative speed, current, Bessel recurrence ratio and selection OK
+.venv/bin/python -B experiments/R359/check.py
+PASS R359 F01-F05: kinetic identity, stresses, mass, work, store
+.venv/bin/python -B experiments/R360/check.py
+PASS R360 F01-F05: paths, impulse, cycle, entropy, propagation
+.venv/bin/python -B experiments/R361/check.py
+PASS R361 F01-F05: radial map, count, angular modes, cell entropy, slope
+.venv/bin/python -B experiments/R362/check.py
+PASS R362 leading limit, radiation trace, opposite beams, dipole, angular integral and transfer
+.venv/bin/python -B experiments/R363/check.py
+PASS R363 stress trace, uniform sphere, TOV gradient, surface, center, weak limit and boost
+.venv/bin/python -B experiments/R364/check.py
+PASS R364 scale elimination, census, rejected weights, sensitivity and initial losses
+.venv/bin/python -B experiments/ET/check.py
+Transfer branches PASS 0
+Transfer branches PASS .9
+Transfer branches PASS .99
+Transfer branches PASS .999
+Transfer branches PASS .99999
+Spectrum .01 0 0 relative error 6.8877e-41
+Spectrum .01 0 -1 relative error 5.7397e-41
+Spectrum .01 0 1 relative error 6.8877e-41
+Spectrum 1 .999 0 relative error 0.0
+Spectrum 1 .999 -1 relative error 0.0
+Spectrum 1 .999 1 relative error 0.0
+Spectrum 100 .99999 0 relative error 1.1479e-41
+Spectrum 100 .99999 -1 relative error 1.1479e-41
+Spectrum 100 .99999 1 relative error 0.0
+Spectrum 1 -.9 0 relative error 0.0
+Spectrum 1 -.9 -1 relative error 2.2959e-41
+Spectrum 1 -.9 1 relative error 2.2959e-41
+PASS invalid endpoints
+All listed commands returned zero.

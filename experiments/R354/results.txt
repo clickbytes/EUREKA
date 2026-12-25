@@ -1,0 +1,222 @@
+python -V
+Python 3.13.5
+0
+git rev-parse HEAD
+c8fc271e029e428a76f9c044e42afdcc090bfaf1
+0
+python experiments/R354/check.py
+0 0 0.0 0.0 0.0
+0 1 1.0 1.0 0.0
+0.9 0 0.0 0.0 0.9000000000000001
+0.9 1 2.294157338705618 0.5804135674883558 0.7182781960208601
+0.99 0 0.0 0.0 0.99
+0.99 1 7.088812050083356 0.20853378805580902 0.9617091042751106
+0.999 0 0.0 0.0 0.9990000000000001
+0.999 1 22.36627204212921 0.06696501948387192 0.9960179045368864
+0.99999 0 0.0 0.0 0.9999899999999999
+0.99999 1 223.6073567695785 0.006708086542667535 0.9999600017999042
+0
+python experiments/B02/check.py
+PASS declared ancestry and premise differences
+PASS dimensions, guarded equivalence, limits, numerical checks and witnesses
+PASS scoring, validation and generated board
+PASS five frozen advisory packets
+P001/D01 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 9
+P001/F03 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 13
+P022/F04 anchor found 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 proofs/D1-068.md 13
+P018/F03 anchor found 27f8d868ed16cc121bd908dd641cb5859611d6a4 docs/moving-calorimeter.md 11
+0
+python tools/check.py --analytical --pins
+PASS atlas coverage
+PASS premise ledger
+PASS translation cards
+B05 sources: 8 exact anchors; statuses={'available': 8}; bounded untrusted discovery PASS
+PASS A01-A12 queue order, first-pass registry links, exact pinned labs and separate lab identities
+PASS OP01-OP16, L0-L10 and eleven role mappings
+PASS independent P018 receiver identity, SI dimensions, P022 zero-share root and limit/invalid branch
+PASS check_trace_contract
+PASS check_homogeneous_differentials
+PASS check_conditional_inverse_and_source_match
+PASS check_distinct_p022_p071_norm
+PASS check_branch_diagnostics_and_loss
+PASS B05 clock trace: source conditions retained, exact identities, distinct P022/P071 model, branches, negative control, and conditioning
+PASS exact inverse, omission, sensitivities, scaling witnesses, inconsistent equations and status
+PASS policy, dimensions, parameter atlas, factor search, replay, premise inheritance and review gate
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/R217/tidal.py", line 50, in <module>
+    assert (P*sp.diff(force, x) - expected_at_release).applyfunc(sp.simplify) == sp.zeros(2, 1)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/matrices/matrixbase.py", line 2110, in applyfunc
+    return self._eval_applyfunc(f)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3/dist-packages/sympy/matrices/matrixbase.py", line 2042, in _eval_applyfunc
+    valmap = {v: f(v) for v in dok.values()}
+                 ~^^^
+  File "/usr/lib/python3/dist-packages/sympy/simplify/simplify.py", line 699, in simplify
+    expr = trigsimp(expr, deep=True)
+  File "/usr/lib/python3/dist-packages/sympy/simplify/trigsimp.py", line 565, in trigsimp
+    expr_simplified = trigsimpfunc(expr)
+  File "/usr/lib/python3/dist-packages/sympy/simplify/trigsimp.py", line 558, in <lambda>
+    'matching': (lambda x: futrig(x)),
+                           ~~~~~~^^^
+  File "/usr/lib/python3/dist-packages/sympy/simplify/trigsimp.py", line 1163, in futrig
+    e = f(bottom_up(e, _futrig))
+          ~~~~~~~~~^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/core/traversal.py", line 230, in bottom_up
+    args = tuple([bottom_up(a, F, atoms, nonbasic) for a in args])
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/core/traversal.py", line 233, in bottom_up
+    rv = F(rv)
+  File "/usr/lib/python3/dist-packages/sympy/simplify/trigsimp.py", line 1226, in _futrig
+    e = greedy(tree, objective=Lops)(e)
+  File "/usr/lib/python3/dist-packages/sympy/strategies/core.py", line 150, in minrule
+    return min([rule(expr) for rule in rules], key=objective)
+                ~~~~^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/strategies/core.py", line 64, in chain_rl
+    expr = rule(expr)
+  File "/usr/lib/python3/dist-packages/sympy/simplify/trigsimp.py", line 1194, in <lambda>
+    lambda x: _eapply(factor, x, trigs),
+              ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/simplify/trigsimp.py", line 1250, in _eapply
+    return func(e)
+  File "/usr/lib/python3/dist-packages/sympy/polys/polytools.py", line 6577, in factor
+    return _generic_factor(f, gens, args, method='factor')
+  File "/usr/lib/python3/dist-packages/sympy/polys/polytools.py", line 6258, in _generic_factor
+    return _symbolic_factor(sympify(expr), opt, method)
+  File "/usr/lib/python3/dist-packages/sympy/polys/polytools.py", line 6198, in _symbolic_factor
+    coeff, factors = _symbolic_factor_list(together(expr, fraction=opt['fraction']), opt, method)
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/polytools.py", line 6163, in _symbolic_factor_list
+    _coeff, _factors = func()
+                       ~~~~^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/polytools.py", line 3378, in factor_list
+    coeff, factors = f.rep.factor_list()
+                     ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/polyclasses.py", line 1637, in factor_list
+    coeff, factors = dmp_factor_list(f._rep, f.lev, f.dom)
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/factortools.py", line 1549, in dmp_factor_list
+    coeff, factors = dmp_zz_i_factor(f, u, K0)
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/factortools.py", line 1249, in dmp_zz_i_factor
+    coeff, factors = dmp_qq_i_factor(f, u, K1)
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/factortools.py", line 1238, in dmp_qq_i_factor
+    coeff, factors = dmp_factor_list(f, u, K1)
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/factortools.py", line 1547, in dmp_factor_list
+    coeff, factors = dmp_ext_factor(f, u, K0)
+                     ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/factortools.py", line 1430, in dmp_ext_factor
+    h, _, g = dmp_inner_gcd(h, g, u, K)
+              ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/euclidtools.py", line 1598, in dmp_inner_gcd
+    h, cff, cfg = _dmp_inner_gcd(f, g, u, K)
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/euclidtools.py", line 1563, in _dmp_inner_gcd
+    return dmp_ff_prs_gcd(f, g, u, K)
+  File "/usr/lib/python3/dist-packages/sympy/polys/euclidtools.py", line 1108, in dmp_ff_prs_gcd
+    result = _dmp_ff_trivial_gcd(f, g, u, K)
+  File "/usr/lib/python3/dist-packages/sympy/polys/euclidtools.py", line 933, in _dmp_ff_trivial_gcd
+    return _dmp_simplify_gcd(f, g, u, K)
+  File "/usr/lib/python3/dist-packages/sympy/polys/euclidtools.py", line 952, in _dmp_simplify_gcd
+    G = dmp_content(g, u, K)
+  File "/usr/lib/python3/dist-packages/sympy/polys/euclidtools.py", line 1812, in dmp_content
+    cont = dmp_gcd(cont, c, v, K)
+  File "/usr/lib/python3/dist-packages/sympy/polys/euclidtools.py", line 1639, in dmp_gcd
+    return dmp_inner_gcd(f, g, u, K)[0]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/euclidtools.py", line 1598, in dmp_inner_gcd
+    h, cff, cfg = _dmp_inner_gcd(f, g, u, K)
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/euclidtools.py", line 1563, in _dmp_inner_gcd
+    return dmp_ff_prs_gcd(f, g, u, K)
+  File "/usr/lib/python3/dist-packages/sympy/polys/euclidtools.py", line 1113, in dmp_ff_prs_gcd
+    fc, F = dmp_primitive(f, u, K)
+            ~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/euclidtools.py", line 1842, in dmp_primitive
+    return cont, [ dmp_quo(c, cont, v, K) for c in f ]
+                   ~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/densearith.py", line 1671, in dmp_quo
+    return dmp_div(f, g, u, K)[0]
+           ~~~~~~~^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/densearith.py", line 1627, in dmp_div
+    return dmp_ff_div(f, g, u, K)
+  File "/usr/lib/python3/dist-packages/sympy/polys/densearith.py", line 1494, in dmp_ff_div
+    c, R = dmp_ff_div(lc_r, lc_g, v, K)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/densearith.py", line 1494, in dmp_ff_div
+    c, R = dmp_ff_div(lc_r, lc_g, v, K)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/densearith.py", line 1494, in dmp_ff_div
+    c, R = dmp_ff_div(lc_r, lc_g, v, K)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/sympy/polys/densearith.py", line 1510, in dmp_ff_div
+    raise PolynomialDivisionFailed(f, g, K)
+sympy.polys.polyerrors.PolynomialDivisionFailed: couldn't reduce degree in a polynomial division algorithm when dividing [[], [], [], []] by [[ANP([MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ)], [ANP([MPQ(-3,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ)], [ANP([MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ), ANP([], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ), ANP([MPQ(-4,1)], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ)], [ANP([MPQ(-1,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ), ANP([], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ), ANP([MPQ(2,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ)]]. This can happen when it's not possible to detect zero in the coefficient domain. The domain of computation is QQ<I>. Zero detection is guaranteed in this coefficient domain. This may indicate a bug in SymPy or the domain is user defined and doesn't implement zero detection properly.
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/EUREKA/experiments/R217/check.py", line 8, in <module>
+    subprocess.run([sys.executable, ROOT / filename], check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python', PosixPath('/home/ppotepa/git/labs/physics/EUREKA/experiments/R217/tidal.py')]' returned non-zero exit status 1.
+PASS newton
+PASS root
+PASS norm
+PASS offset
+PASS log
+PASS series
+PASS analytical workflow (legacy scripts skipped)
+PASS R127
+PASS R131
+PASS R128
+PASS R129
+PASS R130
+PASS R135
+PASS R136
+PASS R132
+PASS R133
+PASS R134
+PASS R137
+PASS R138
+PASS R139
+PASS R140
+PASS R141
+PASS R146
+PASS R147
+PASS R148
+PASS R149
+PASS R150
+PASS R151
+PASS R160
+PASS R161
+PASS R162
+PASS R164
+PASS R165
+PASS R166
+PASS R167
+PASS R190
+PASS R191
+PASS R192
+PASS R193
+PASS R194
+PASS R195
+PASS R196
+PASS R197
+PASS R198
+PASS R199
+PASS R200
+PASS R212
+PASS R213
+PASS R214
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/EUREKA/tools/check.py", line 258, in <module>
+    subprocess.run([sys.executable, script], check=True, stdout=subprocess.DEVNULL)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python', PosixPath('/home/ppotepa/git/labs/physics/EUREKA/experiments/R217/check.py')]' returned non-zero exit status 1.
+1

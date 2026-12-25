@@ -1,5 +1,7 @@
 # Research findings
 
+[Extreme relativistic thermodynamics · E-309–319](../experiments/ET/README.md) · [Research report](../experiments/ET/report.pdf)
+
 [Download v0.6.0](https://github.com/clickbytes/EUREKA/releases/tag/v0.6.0) · [STO findings report](sto-v0.6.0/findings.pdf) · [Release guide](sto-v0.6.0/README.md)
 
 [Findings review index](REVIEW.md)
@@ -269,3 +271,5 @@ Can a transition respond differently to the two equal-energy, equal-momentum sta
 - [E-044 · Emission reachability and common-worldline phase](recoil-history.md#e-044--reachability-and-phase-comparison)
 - [E-045/E-046 · Smooth probe design and sharp angular stability exponent](scan-transport.md)
 - [E-047–E-050 · Calibration, phase, speed limits and density bounds](session-03.md#study-index)
+
+- E-309 · [R354 fixed momentum and recoil](../experiments/R354/RUN-001.md) · conditional endpoint balance only. Temperature and constitutive response remain open.

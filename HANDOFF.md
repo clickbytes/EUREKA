@@ -1685,3 +1685,27 @@ Warning: never extract the full STO tree. A worker did so again and filled /tmp.
 Next action: the author of STO answers [the list](experiments/R347/LIST-PL.md).
 
 **Added:** R353 (roadmap 10), E-308, plan 242b473. The global closure needs a history with a beginning and an end in the uniform models checked. Unresolved: a closed-space bounce equation from a source, inhomogeneous histories.
+
+2026-12-25 R354 E-309. One comparison, five linked identities in one pass. Commands and full outputs in experiments/R354/RUN-001.md. Next derive gas moments → pressure → wall energy → mass → speed for a specified confinement law. Is the wall response identifiable?
+
+## 2026-12-25 · ET · Extreme relativistic thermodynamics
+
+[R354–364 overview](experiments/ET/README.md) · [PDF](experiments/ET/report.pdf) · [Registry](experiments/ET/registry.md) · [Reproduction and failures](experiments/ET/RUN-001.md). E-309 review row repaired and rounding corrected. E-310–319 conditional. Frozen f7a3c3e after R354 (5f2ba69, 3350df9), priorities 84520e2, execution 5f2626b. STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. No upstream change.
+
+R355–364 covered 50 linked targets in ten batches. Plan to execution commit took 674 s by Git timestamps, about 4.45 targets/minute before final regression and publication. Targets differ in difficulty and reuse earlier evidence. No matched baseline for a 10× claim. Three workers exchanged reviews. The surviving law ΓR=⟨1/g⟩₀ uses a simultaneous census. A detector crossing sample can invalidate it. Proper-time projection loses correlations. No E3–E5 claim.
+
+~~~sh
+.venv/bin/python tools/research.py board > docs/NEXT-FIVE.md
+.venv/bin/python -B experiments/B02/check.py
+.venv/bin/python -B experiments/R201/check.py
+for study in R354 R355 R356 R357 R358 R359 R360 R361 R362 R363 R364 ET
+do
+    .venv/bin/python -B experiments/$study/check.py
+done
+.venv/bin/python -B experiments/ET/figures.py
+.venv/bin/python -u tools/check.py --analytical --pins
+~~~
+
+Open questions include independently known acceptance, correlations with bath calibration, and the absence of a temperature response for the O6 scale ratio. No actual hot-cohort data were fitted. Next graph, if a joint measurement is pursued, is detector support → cohort losses → number current → independent stress → residual covariance. Next action is to freeze a protocol testing whether a finite gate with measured inflow and outflow bounds identifies the initial decay rate. Prior author decisions in R347 remain open.
+
+Both full analytical runs passed, including gitlinks. [Baseline](experiments/ET/baseline.txt) · [Expanded run](experiments/ET/full.txt) · [Targeted replay at 5f2626b](experiments/ET/verification.txt). PR #84 combines the two research branches with the original opening commit preserved.
