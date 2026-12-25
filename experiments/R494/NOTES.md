@@ -41,3 +41,7 @@ Table cell counts consistent; all relative links exist on STO `origin/main`. Not
 - #11: needs the owner's choice. The text is consistent with the theory and adopts nothing; whether to keep an open proposal in the repository is the author's call, and AVED has not looked at the corrected argument.
 - #15: ready for merge, as a research note.
 - Both: STO's instructions ask for a FINDINGS entry with significant findings. None was added (only the two files were in scope); decide at merge whether one is wanted.
+
+## After review (coordinator, 2026-12-25)
+
+[R495](../R495/review.md): no required change; its suggested wordings were applied. Proposal 15 now uses the labels K01 to K15. Pushed to the two pull request branches: 11 at f5b88a3b, 15 at a090ad91. Local CI: both pass. Neither is merged.

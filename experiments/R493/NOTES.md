@@ -37,3 +37,7 @@ Cause of the two misses: R489's table already had 14.5 % (f = 0.109, Ω_b = 0.04
 ## Not done
 
 No commit or push. Full test suite, document build and local CI not run. The SVG was not rendered separately (same drawing as the PDF). The figure's alternative text in `theory.md` keeps the old sentence, with dated notes under it. No independent review.
+
+## After the joint result (coordinator, 2026-12-25)
+
+The two printed numbers that were not reproduced (14 % and 47 %) are corrected to 15 % and 48 % in the dated reference, so the expected failures became ordinary tests. The module also computes the least coupling, the passing phases, the safe shifts and the least shift during nucleosynthesis (third note of N12).

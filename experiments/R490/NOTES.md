@@ -69,3 +69,9 @@ arXiv 2102.11257, 2104.07802, 2301.08361, 2405.10358, 2511.14532, 2511.18917, 26
 - α is fixed here; the quark-mass and Λ_QCD changes of this field are in none of the fits.
 - "1 %" means the frozen value. If it is meant at z = 1100, the field at the upper mass must start higher and the least C rises further.
 - Planck PR4 and ACT DR6 or SPT-3G D1 combined with a coupled scalar at these masses: not found.
+
+## After review (coordinator, 2026-12-25)
+
+[R495](../R495/review.md) confirmed the readings and the conversion. One correction, replacing the headline and the sentence "No paper uses this field's exact model":
+
+The 95 % limit is about 0.85 % of all matter with Planck and SDSS, 1.3 % with Planck alone, and about 1 to 2 % of cold dark matter in the authors' own summary (arXiv:2502.04432, a quadratic coupling to the electron or photon alone; no paper moves all masses). A frozen 1 % needs C of at least about 1.0 with Planck and SDSS and at least 0.5 to 0.7 on the loosest reading. C = 0.25 is excluded in every case. If 1 % is meant at z = 1100, the least C at the upper mass is about 1.7.
