@@ -24,6 +24,7 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | 18 | Do the notes of sessions 58 to 61 agree, and what is left to tidy? | [R453](../../experiments/R453/PLAN.md) to [R457](../../experiments/R457/PLAN.md) | finished: the physics held, wording corrected; STO rows computed on the proposed branch |
 | 19 | What is known about the strange quark, and do the last unreviewed notes hold? | [R458](../../experiments/R458/PLAN.md) to [R462](../../experiments/R462/PLAN.md) | finished: share in the proton known, effect on Oklo not; N12 needs a term STO leaves out |
 | 20 | How does matter change the quadratic field, and what does STO fix about the common scale? | [R463](../../experiments/R463/PLAN.md) to [R467](../../experiments/R467/PLAN.md) | finished: the answer turns on one number STO leaves open |
+| 21 | Does free fall toward the Sun bound N4, and what does annihilation do to the quadratic field? | [R468](../../experiments/R468/PLAN.md) to [R472](../../experiments/R472/PLAN.md) | finished: the linear scenario is excluded by about 10⁵; the quadratic one loses some agreement at nucleosynthesis |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 

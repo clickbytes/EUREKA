@@ -1874,3 +1874,15 @@ for n in 463 464 466 467; do .venv/bin/python -B experiments/R$n/check.py; done
 Unresolved: STO does not fix c; N4 against free fall with the Sun as source (limits not opened); the electron-positron shift (estimate only); the strange term of the Oklo resonance.
 
 Next action: the owner reads [the summary](experiments/R467/SUMMARY-PL.md) and answers [the list](experiments/R447/LIST-PL.md). Do not merge STO pull request 122 without that answer.
+
+## 2026-12-25 · Session 65 · R468 to R472
+
+[Summary](FINDINGS/session-65.md). Evidence E-423 to E-427. Plan 5ff0984. STO pull request 122 unchanged at `da621a65e7d13cc874a9441a5937da988349d592`, open and not merged.
+
+~~~sh
+for n in 468 469 470 471 472; do .venv/bin/python -B experiments/R$n/check.py; done
+~~~
+
+Unresolved: whether an environment-dependent mass rescues the linear scenario; the vacuum-energy premise for any light field coupled to the Higgs; a nucleosynthesis code with a time-dependent v.
+
+Next action: the owner reads [the summary](experiments/R467/SUMMARY-PL.md) and answers [the list](experiments/R447/LIST-PL.md), items 1 and 9 first. Do not change STO without that answer.
