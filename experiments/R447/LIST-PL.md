@@ -75,3 +75,5 @@ Po sesji 69: prośba nr 123 ma już nowszy pomiar z 2026 roku i poprawione liczb
 | Propozycje nr 11 i 15 (punkt 4) | Poprawione i po recenzji, testy przechodzą. | **Twoje „tak” lub „nie”.** Nr 15 to notatka badawcza; nr 11 to propozycja wyboru, niczego nie przyjmuje. |
 | Liczba c (punkt 7) | Bez zmian. | Twój wybór; na teraz polecam „zostaw otwarte”. |
 | Publikacja (punkty 2, 3) | Dokument buduje się lokalnie. Strona publiczna jest z 16 grudnia. | Twoja decyzja. |
+
+Później tego dnia: prośby nr 124, 15 i 11 **scalone** za Twoją zgodą. Co dalej, na grafie: [STO-FLOW-PL](../../docs/STO-FLOW-PL.md).

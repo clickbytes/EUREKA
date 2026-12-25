@@ -1939,3 +1939,5 @@ Open: the owner's choice of c; the `o6-bounds` figure in STO is not redrawn; the
 Replay: `.venv/bin/python -B experiments/R492/joint.py` (about 105 s) and the `check.py` files of R490, R491, R492, R495, R496, R497. STO: `workstation/sto-ci.sh research/n12-computed` in RESEARCH-INFRA.
 
 Open: the owner's choice of c; the public STO document is still of 16 December. **Next action:** a nucleosynthesis calculation with the quadratic field.
+
+**Later the same day.** The owner approved merging STO pull requests 124, 15 and 11; all are in STO `main` d318f4bd. Flow graph for the owner: [STO-FLOW-PL](docs/STO-FLOW-PL.md). Next: R498 to R500, helium and deuterium.
