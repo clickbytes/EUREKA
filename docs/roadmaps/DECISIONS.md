@@ -187,3 +187,15 @@ The owner agreed to the merge and to the plan of five workers.
 **Lesson:** build the document before a release. Every test passed while a table row was missing from the page.
 
 **Next:** outside opinion, if the owner sends the page. Inside, the only calculation worth doing first is a careful version of R432.
+
+## 14 · Test the leftover-potential lead ourselves · 2026-12-25
+
+The owner decided not to ask a physicist for now and asked for three more hours of work. The page is kept in [correspondence](../../correspondence/README.md), on hold.
+
+| Option | Judgement |
+|---|---|
+| Careful version of the R432 estimate (R433 to R437) | Can fail in three separate ways. If it stands, STO's drift has a worked model with a number near the clock limit. |
+| Repair STO pull requests 11 and 15 | Ready, but changes nothing else. Later. |
+| A finite closed history with a bounce | Not needed for the local closure chosen in decision 12. Later. |
+
+**Chosen: the first**, with a reading of the published limits beside it, and local checks for this repository first.
