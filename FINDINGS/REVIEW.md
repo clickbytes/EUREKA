@@ -337,3 +337,5 @@ The following statements are narrower than their evidence entries. These specifi
 | E-306 | CONDITIONAL | [R351](../experiments/R351/RUN-001.md) · [plan](../experiments/R351/PLAN.md) · [check](../experiments/R351/check.py) | [Independent review](../experiments/R351/review.md) · [second](../experiments/R351/review-2.md) |
 | E-307 | CONDITIONAL | [R352](../experiments/R352/RUN-001.md) · [plan](../experiments/R352/PLAN.md) · [check](../experiments/R352/check.py) | [Independent review](../experiments/R352/review.md) · [second](../experiments/R352/review-2.md) |
 | E-308 | CONDITIONAL | [R353](../experiments/R353/RUN-001.md) · [plan](../experiments/R353/PLAN.md) · [check](../experiments/R353/check.py) | [Independent derivation](../experiments/R353/review.md) · [second](../experiments/R353/review-2.md) |
+
+| E-309 | CONDITIONAL | [R354 fixed momentum and recoil](../experiments/R354/RUN-001.md) · conditional endpoint balance only. Temperature and constitutive response remain open. |

@@ -1685,3 +1685,5 @@ Warning: never extract the full STO tree. A worker did so again and filled /tmp.
 Next action: the author of STO answers [the list](experiments/R347/LIST-PL.md).
 
 **Added:** R353 (roadmap 10), E-308, plan 242b473. The global closure needs a history with a beginning and an end in the uniform models checked. Unresolved: a closed-space bounce equation from a source, inhomogeneous histories.
+
+2026-12-25 R354 E-309. One comparison, five linked identities in one pass. Commands and full outputs in experiments/R354/RUN-001.md. Next derive gas moments → pressure → wall energy → mass → speed for a specified confinement law. Is the wall response identifiable?
