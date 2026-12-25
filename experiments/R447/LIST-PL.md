@@ -1,0 +1,18 @@
+# Lista dla właściciela po sesjach 58–60
+
+2026-12-25. Każdy punkt ma naszą rekomendację. Nic z tej listy nie zostało zrobione bez Twojej zgody.
+
+| Nr | Decyzja | Co się zmieni | Rekomendacja | Gdzie |
+|---|---|---|---|---|
+| 1 | Scalić poprawkę STO-CORR-02 do głównej wersji STO | Główna tabela STO wymieni dwie granice, które STO ma już w innym pliku (metanol i reaktor Oklo). Cztery przestarzałe liczby w planie dostaną datowane dopiski. Żadna granica się nie zmienia. | **Tak.** To uzupełnienie i sprzątanie po poprawce z rana. Testy przechodzą (218), dokument się buduje. | [prośba o scalenie nr 122 w STO](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/122) · [audyt R444](../R444/NOTES.md) |
+| 2 | Opublikować zbudowany dokument STO w wydaniu „document-latest” | Publiczne pliki PDF i HTML przestaną pokazywać wersję z 16 grudnia. | **Tak**, najlepiej po punkcie 1. | lokalne CI, [opis](https://github.com/clickbytes/RESEARCH-INFRA/blob/main/docs/WORKSTATION-CI.md) |
+| 3 | Odblokować płatności na GitHubie | Wróci automatyczne sprawdzanie i publiczna strona STO. | Tylko Ty możesz to zrobić. Lokalne CI działa w zastępstwie. | — |
+| 4 | Propozycje nr 11 i 15 w STO | Obie wymagają zmian, które mamy rozpisane. | Bez pośpiechu. Na „tak” naniesiemy zmiany na ich gałęziach. | [R430](../R430/NOTES.md) |
+| 5 | Pytanie do fizyka | Strona jest wstrzymana i poprawiona. | **Nie wysyłać w tej formie.** Model, którego dotyczy, okazał się ćwiczeniem, nie przewidywaniem. | [korespondencja](../../correspondence/README.md) |
+
+## Co ustaliliśmy, prostymi słowami
+
+- **Model z kopiami** (spoza STO) działa na papierze, ale bez precyzyjnego dostrojenia daje zmianę stałych co najmniej 25 razy mniejszą, niż widzą dzisiejsze zegary. Nie tłumaczy też własnego, bardzo małego sprzężenia.
+- **Reaktor Oklo.** Naturalny reaktor jądrowy sprzed 1,8 miliarda lat ogranicza powolną zmianę badaną w STO około 47 razy mocniej niż zegary atomowe. Ta granica ma jednak dużą niepewność, bo nikt nie umie policzyć wkładu kwarka dziwnego.
+- **Zegar torowy.** Jest jedynym znanym przyrządem, który mógłby zejść poniżej Oklo. Jego czułość na tę zmianę nie jest ustalona: nie wiadomo nawet, jaki ma znak. Przy typowej wartości z literatury potrzeba około 12 lat pomiarów; w całym zakresie opublikowanych wartości od roku do 16 lat.
+- **STO** nie zawiera przez to żadnego fałszywego zdania. Granica z Oklo już w nim była, tylko poza główną tabelą.

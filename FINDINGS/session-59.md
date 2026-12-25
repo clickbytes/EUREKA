@@ -7,7 +7,7 @@ Four workers, one reviewer for two notes, one hostile reader, one coordinator.
 | Question | Answer | Evidence |
 |---|---|---|
 | What does the Oklo reactor limit if every quark follows v? | 4 × 10⁻⁹ over 1.8 billion years for the u and d quarks. With the strange quark, unknown in sign and size, about 10⁻¹⁰ to 10⁻⁸. | E-393 · [R438](../experiments/R438/NOTES.md) |
-| Is anything in STO false because of it? | No. Its list of bounds is incomplete. A two-line addition is proposed, not applied. | E-394 · [R439](../experiments/R439/NOTES.md) |
+| Is anything in STO false because of it? | No. STO already lists Oklo in `docs/bridges.md`; its main table does not (corrected in [session 60](session-60.md): this row first said the list lacked it). | E-394 · [R439](../experiments/R439/NOTES.md) |
 | When would a thorium clock pass Oklo? | In about a decade if its sensitivity is near 10⁴ and its stability 10⁻¹³. Unknown if the sensitivity is much smaller. | E-395 · [R440](../experiments/R440/NOTES.md) |
 | Where could the coupling of 10⁻³⁸ come from? | Estimates give ways. None is in print for this case, and none protects it against gravity. | E-396 · [R441](../experiments/R441/NOTES.md) |
 | Does the joint verdict of session 58 survive a hostile reading? | The numbers, yes. Six sentences were too favourable and are corrected. | E-397 · [R442](../experiments/R442/review.md) |

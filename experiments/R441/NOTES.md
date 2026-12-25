@@ -1,6 +1,6 @@
 # R441: where could a coupling of 10⁻³⁸ come from?
 
-[Plan](PLAN.md), [check](check.py). 2026-12-25. Natural units. Order-of-magnitude estimates. No simulation, no novelty claim, not reviewed. M = f = 2.4 × 10¹⁸ GeV, N = 10, ε = 264 MeV, ρ_DE = 2.8 × 10⁻¹¹ eV⁴.
+[Plan](PLAN.md), [check](check.py). 2026-12-25. Natural units. Order-of-magnitude estimates. No simulation, no novelty claim, reviewed once ([R445](../R445/review.md)); see the end. M = f = 2.4 × 10¹⁸ GeV, N = 10, ε = 264 MeV, ρ_DE = 2.8 × 10⁻¹¹ eV⁴.
 
 ## Verdict
 
@@ -93,3 +93,7 @@ Condition 1 is assumed, not derived. So R437 condition 2 has a candidate field-t
 - Whether a symmetry can enforce the spurion rule against gravity (for example a second gauged discrete symmetry).
 - Supersymmetric or extra-dimensional origins; string instantons with fermion zero modes.
 - f below M.
+
+## After review (coordinator, 2026-12-25)
+
+The [review](../R445/review.md) recomputed every row; the arithmetic holds and no change was required. To be read with it: constructions A and B put the small number in by hand, and only C explains part of it; the threshold in B (about 375 GeV) is uncertain by a factor of about 3; the suppression in B is already summed over the copies, so the label "per copy" is wrong.

@@ -28,3 +28,13 @@ Add one sentence to N5 and one row to the O6 table. Text in [proposal.md](propos
 ## Not checked
 
 `docs/material-time` and the proofs were not searched for other uses of N5. The proposal was not tested against STO's test suite. The choice to change STO is the owner's.
+
+## Correction (coordinator, 2026-12-25, after [R444](../R444/NOTES.md))
+
+**The verdict above was wrong in one point.** STO does list Oklo, methanol and helium: in `docs/bridges.md`, lines 45 to 47, with the u, d restriction and the second Oklo solution stated. The coordinator had searched only `docs/theory.md`, `docs/plan.md` and `README.md`. What is true: the N5 row and the O6 table of `docs/theory.md`, and `proofs/core_numbers.py`, do not carry these rows.
+
+So the proposal shrinks: carry the two rows that `docs/bridges.md` already has into the N5 row and the O6 table of `docs/theory.md`, and add there the caveat that `docs/bridges.md` states. [proposal.md](proposal.md) is rewritten accordingly. Also wrong above: a thorium clock passes the clock limit in about 0.25 years at the 1.1 × 10⁻¹³ stability reported so far; 2.3 years is the figure at 10⁻¹² ([R440](../R440/NOTES.md)).
+
+R444 found more for the owner's list: six stale numbers in `docs/plan.md` that still rest on the old clock bound, and the clock bound's proton share, which leaves out the strange quark.
+
+The [review](../R445/review.md) found the same error independently and three more points, all accepted: the limit is on the net change since then, so a later start is still bound, only more weakly; the proposal must keep the caveat that there is no rigorous upper limit; "2.2 × 10⁻¹⁸ per year" is an average rate, not today's rate. The comment on "switches off by z ≈ 4" in the table above is withdrawn: R444 and the review disagree on it, and it is not needed.
