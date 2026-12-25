@@ -8,7 +8,7 @@ Słowniczek. **Pole** to hipotetyczny, bardzo lekki czynnik obecny w całej prze
 
 ## 1. Czy nasze wykluczenie prostego pola jest poprawne i czy ktoś je już opisał?
 
-Zapytalibyśmy, czy można tak dobrać pole, żeby nie działało na Ziemię, i czy wtedy zdradzi je Słońce. Słońce to wodór i hel, a Ziemia to żelazo i skały, więc jednego ustawienia nie da się dobrać dla obu. Nasza odpowiedź: scenariusz jest wykluczony, przekracza pomiary około 100 000 razy. Dotyczy to pola działającego liniowo, o dużym zasięgu, bez ekranowania (czyli bez osłaniania jego działania), przy stałych α i sprzężeniach Yukawy (liczbach ustalających siłę elektryczną i masy cząstek) i przy zmianie, o jakiej mówi wiersz N4 w STO. To ważne, bo na tym opiera się największa proponowana poprawka do STO. Jeśli fizyk potwierdzi, poprawka idzie dalej. Jeśli zna taką pracę w druku, zacytujemy ją. Jeśli znajdzie błąd, wycofamy poprawkę.
+Zapytalibyśmy, czy można tak dobrać pole, żeby nie działało na Ziemię, i czy wtedy zdradzi je Słońce. Słońce to wodór i hel, a Ziemia to żelazo i skały, więc jednego ustawienia nie da się dobrać dla obu. Nasza odpowiedź: scenariusz jest wykluczony, przekracza pomiary od 100 000 do 400 000 razy. Dotyczy to pola działającego liniowo, o dużym zasięgu, bez ekranowania (czyli bez osłaniania jego działania), przy stałych α i sprzężeniach Yukawy (liczbach ustalających siłę elektryczną i masy cząstek) i przy zmianie, o jakiej mówi wiersz N4 w STO. To ważne, bo na tym opiera się największa proponowana poprawka do STO. Jeśli fizyk potwierdzi, poprawka idzie dalej. Jeśli zna taką pracę w druku, zacytujemy ją. Jeśli znajdzie błąd, wycofamy poprawkę.
 
 ## 2. Czy ukryty sektor może osłonić działanie pola?
 
@@ -24,7 +24,7 @@ Zegar jądrowy z torem 229 odmierza czas drganiem jądra atomu. Zapytalibyśmy, 
 
 ## 5. Czy grawitacja pozwala na tak małą liczbę w modelu z kopiami?
 
-Model z kopiami to nasz pomysł spoza teorii: dziesięć równoległych zestawów znanych cząstek i jedno wspólne pole. Żeby działał, pewna liczba musi być ogromnie mała, około 10 do potęgi minus 38 naturalnej wielkości. Zapytalibyśmy, czy istnieje sposób, który to wymusza. Nie znamy takiego. Jeśli istnieje, model zostaje jako możliwe źródło powolnej zmiany. Jeśli nie, odkładamy go, a wstrzymanego pytania o ten model nie wysyłamy.
+Model z kopiami to nasz pomysł spoza teorii: dziesięć równoległych zestawów znanych cząstek i jedno wspólne pole. Żeby działał, pewna liczba musi być ogromnie mała, około 10 do potęgi minus 38 naturalnej wielkości. Zapytalibyśmy, czy istnieje sposób, który to wymusza. W druku są ogólne mechanizmy, które mogłyby dać tak małą liczbę, ale każdy wymaga dodatkowego założenia i żaden nie został zbudowany dla tego modelu. Jeśli istnieje, model zostaje jako możliwe źródło powolnej zmiany. Jeśli nie, odkładamy go, a wstrzymanego pytania o ten model nie wysyłamy.
 
 ## To nie są pytania do fizyka
 
@@ -34,5 +34,5 @@ To możemy załatwić sami czytaniem albo liczeniem.
 * Energia próżni, czyli pustej przestrzeni, która mogłaby zepsuć bardzo lekkie pole: to znany kłopot. Trzeba go wpisać jako założenie i doczytać źródło. Robią to programy AI.
 * Jak jedna ze skal zmienia się względem skali grawitacji: to wybór w samej teorii. Decyduje właściciel, autor teorii.
 * Skład Ziemi i Słońca, inne gotowe zestawienia granic, nowe pomiary ciemnej energii: czytanie źródeł. Robią to programy AI.
-* Dwie możliwe usterki w pracach o torze: sprawdzić wersje w czasopismach. Robią to programy AI.
+* Dwie możliwe usterki w pracach o torze: sprawdzone w najnowszych wersjach na arXiv, nadal tam są. Wersji w czasopismach nie udało się otworzyć.
 * Dodatkowe przypadki pola o kwadratowym działaniu: liczenie. Robią to programy AI.

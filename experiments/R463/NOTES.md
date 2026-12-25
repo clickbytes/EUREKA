@@ -132,3 +132,5 @@ The [review](../R466/review.md) rederived the induced mass and reproduced every 
 4. Neutrino masses add at most 0.2 % at C = 0.25.
 
 *Note from the second ledger (2026-12-25, [LEDGER-2](../R453/LEDGER-2.md)):* item 3 of "After review" quotes first-order values (−28 %, −36 %, 1.3 to 1.4); the integration of [R469](../R469/NOTES.md) gives −25 %, −31 % and 1.1 to 1.3.
+
+**Correction (2026-12-25, session 69).** The baryon weight 0.048 used here leaves out the strange quark. With it the weight is 0.093 to 0.109 and the lowering is 2.1 to 4.2 % (c = 0, C = 0.25), 8 to 14 % (c = 2/7, C = 0.25) and 30 to 47 % (c = 2/7, C = 1). Checked in [R489](../R489/review.md).

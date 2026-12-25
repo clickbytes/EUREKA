@@ -18,7 +18,7 @@ Słowniczek: **dryf** to powolna zmiana w czasie stosunku dwóch skal masy (v i 
 | 8 | Czułość zegara torowego na tę zmianę nie jest znana co do znaku ani wielkości. W zakresie opublikowanych wartości dogonienie Oklo zajęłoby od roku do 16 lat; przy mniejszej czułości dłużej. | E-398, E-406 |
 | 9 | Model kopii (poza STO) może dać powolny dryf, ale nie tłumaczy ciemnej energii (jej wielkość trzeba wpisać ręcznie) i wymaga od grawitacji współczynnika mniejszego niż 10⁻³⁸. | E-388, E-392 |
 
-Do punktu 1: próbowaliśmy też obronić STO jego własnym tekstem. Z jedenastu możliwych „ratunków” dziewięć nie działa, a dwóch nie da się rozstrzygnąć, bo STO nie opisuje ukrytego sektora (w tym produktów rozpadu pola). Bardzo mała zmiana (do około 2 × 10⁻⁵) nie jest przez te pomiary wykluczona; nie pokazaliśmy modelu, który by ją dawał. Pole kwadratowe (N12) nie jest tym wynikiem objęte. To nie jest nowa fizyka: autorzy wzorów, z których korzysta STO, zaznaczyli tę różnicę między Ziemią a Słońcem w przypisie. Gotowego zestawienia takich granic w druku nie znaleźliśmy; liczba 100 000 to nasze własne zestawienie opublikowanych pomiarów.
+Do punktu 1: próbowaliśmy też obronić STO jego własnym tekstem. Z jedenastu możliwych „ratunków” dziewięć nie działa, a dwóch nie da się rozstrzygnąć, bo STO nie opisuje ukrytego sektora (w tym produktów rozpadu pola). Bardzo mała zmiana (do około 1 × 10⁻⁵) nie jest przez te pomiary wykluczona; nie pokazaliśmy modelu, który by ją dawał. Pole kwadratowe (N12) nie jest tym wynikiem objęte. To nie jest nowa fizyka: autorzy wzorów, z których korzysta STO, zaznaczyli tę różnicę między Ziemią a Słońcem w przypisie. Gotowego zestawienia takich granic w druku nie znaleźliśmy; liczba 100 000 to nasze własne zestawienie opublikowanych pomiarów.
 
 ## Nasze własne błędy, znalezione i poprawione
 
@@ -45,3 +45,10 @@ Gotowe teksty dopisków po recenzji: [R475, recenzja](../R475/review.md). O sufi
 ## Czego nie zrobiono
 
 Żaden fizyk tego nie czytał. Strona z pytaniem do fizyka leży w `correspondence/` i nie została wysłana. Prace źródłowe czytano w części, nie w całości. W głównej wersji STO jest prośba nr 122 (scalona za zgodą właściciela); druga prośba czeka.
+
+## Dopisane po sesji 69 (ten sam dzień, wieczór)
+
+- **Do punktu 1.** Znaleźliśmy nowszy pomiar spadku w stronę Słońca (Ross i in. 2026). Wzmacnia wykluczenie: granice są przekroczone od 100 000 do 400 000 razy. Gotowego zestawienia w druku nadal nie znaleźliśmy; to nie dowód, że go nie ma.
+- **Do punktu 3.** Liczby pomijały kwark dziwny. Z nim efekt wynosi do około 4 % (zamiast 2 %), od 8 do 14 % (zamiast 7–12 %) i od 30 do 47 % (zamiast 27–42 %).
+- **Do punktu 4.** 1,4–1,7σ obowiązuje, gdy 1 % to wartość „zamrożona”, czyli tak, jak liczy STO. Przy innym odczytaniu, dla najcięższych pól, wychodzi 2,0–2,4σ.
+- Wszystkie te poprawki są już w prośbie nr 123.

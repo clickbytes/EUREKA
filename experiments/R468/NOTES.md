@@ -147,3 +147,5 @@ The [hostile review](../R470/review.md) tried to break the claim and could not: 
 **Not new physics.** Damour and Donoghue's footnote 16 already says the charges of the Earth and the Sun differ.
 
 **Residual doubt.** An environment-dependent effective mass from the unspecified hidden sector of N9 to N11. The binding coefficients are a model; the compositions of the Sun and the Earth were assumed.
+
+**Correction (2026-12-25, session 69).** A newer Be–Al limit toward the Sun (Ross et al. 2026, arXiv:2602.02815) tightens the largest shift per unit excursion to 3.3 × 10⁻⁵ (single limit) and 3.1 × 10⁻⁵ (joint fit). The exclusion is stronger; see [R485](../R485/NOTES.md). Checked in [R489](../R489/review.md).

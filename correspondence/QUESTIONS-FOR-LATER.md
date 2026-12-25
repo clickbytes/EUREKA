@@ -12,9 +12,9 @@ Common terms: v is the Higgs vacuum value, Λ the energy scale of the strong int
 
 - **Specialist:** someone who works on equivalence-principle tests of light scalars (dilaton phenomenology).
 - **What we did:** combined the published nuclear charge formulae with four free-fall limits (one Earth-sourced satellite test, two torsion-balance tests toward the Sun, lunar laser ranging). An internal hostile review reproduced the result.
-- **Current answer:** excluded by about 10^5 in the differential acceleration. The change of ln(v/Λ) per M of field must be below about 5 × 10^-5 (joint fit 3 × 10^-5). This assumes a range well above the Earth-Sun distance, no screening and fixed Yukawa couplings. Confidence: high for the physics under these premises; low that it is absent from print, because the search was not exhaustive.
+- **Current answer:** excluded by about 10^5 in the differential acceleration. The change of ln(v/Λ) per M of field must be below about 3 × 10^-5 (with the 2026 solar torsion-balance result, arXiv:2602.02815). This assumes a range well above the Earth-Sun distance, no screening and fixed Yukawa couplings. Confidence: high for the physics under these premises; low that it is absent from print, because the search was not exhaustive.
 - **What the answer changes:** if correct, a proposed correction to the theory text that uses this scenario (public, not journal-published) can go ahead. If it is already in print, we cite it and drop our own combination. If wrong, the correction is withdrawn.
-- **Prepare first:** one page with the premises, the charges and the four limits; check the assumed Earth and Sun compositions against a source; finish one search for a combined dilaton fit.
+- **Prepare first:** one page with the premises, the charges and the four limits; check the assumed Earth and Sun compositions against a source; (a [search](../experiments/R485/NOTES.md) for a combined dilaton fit is done: none found, which does not prove there is none).
 - **Source note:** [two-source bound](../experiments/R468/NOTES.md), [review](../experiments/R470/review.md), [fit](../experiments/R473/NOTES.md)
 
 ## 2. Can a hidden sector, or the field's own decay products, screen the force?
@@ -50,16 +50,16 @@ Common terms: v is the Higgs vacuum value, Λ the energy scale of the strong int
 - **Prepare first:** the table of published values and the short argument why the measured sensitivity to the fine-structure constant does not bound K.
 - **Source note:** [literature on the sensitivity](../experiments/R443/NOTES.md), [review](../experiments/R451/review.md)
 
-## 5. Can quantum gravity allow a coupling as small as 10^-38 in a model with N copies of the Standard Model?
+## 5. Is there a controlled, gravity-safe origin for a coupling of 10^-38 between a light scalar and N copies of the Higgs?
 
-**Question.** Ten copies of the Standard Model, permuted by a discrete symmetry that also shifts a scalar φ, have in copy k a Higgs mass term containing ε² cos(φ/M + 2πk/10) with ε about 260 MeV. Even if the discrete symmetry is gauged, gravity allows this operator with a Planck-size coefficient, about 10^38 times too large. Is there a known construction that makes the small value natural?
+**Question.** Ten copies of the Standard Model are permuted by a discrete symmetry Z_10 that also shifts a scalar φ; copy k has ε² cos(φ/M + 2πk/10)|H_k|² with ε about 260 MeV and M the reduced Planck mass. Gauging Z_10 allows this operator with any coefficient. Einstein-gravity wormholes with a fixed radial mode, extrapolated to decay constant M, give a suppression of only e^-0.7 to e^-1.9 where e^-87 is needed. A large Gauss-Bonnet term or an extra dimension could give it. Does either work in a controlled setting with decay constant M, without new instantons that the term does not suppress?
 
 - **Specialist:** a model builder who works on axion quality, discrete gauge symmetries or wormhole effects.
-- **What we did:** listed the operators that the symmetry allows and estimated the required suppression.
-- **Current answer:** we know no argument. The coefficient needs a suppression of about e^-87 where a naive wormhole estimate gives a factor of order e^-1. Confidence that the model as written is unprotected: moderate; the gravity estimates were recalled from memory.
-- **What the answer changes:** a construction would keep the copy model alive as a source of a slow drift. Otherwise the drift stays put in by hand and the held question about that model should not be sent. The copy model is not part of the unpublished theory.
-- **Prepare first:** read the primary papers on wormhole actions and discrete gauge symmetries; decide whether the model is still of interest. A related [one-page question](2026-12-25-question-zn-drift.md) is on hold.
-- **Source note:** [what breaks the equality of the copies](../experiments/R435/NOTES.md)
+- **What we did:** read the main papers in passages and redid the arithmetic; an internal reviewer checked two key claims.
+- **Current answer:** not established. Mechanisms that can reach the number exist in print as inputs; none is built for this operator. The axion weak gravity conjecture, if true, expects an instanton with action below about 1.9; whether it generates this operator is not known.
+- **What the answer changes:** a construction would keep the copy model alive as a source of a slow drift. Otherwise the drift stays put in by hand and the held question about that model should not be sent. The copy model is not part of the theory.
+- **Prepare first:** decide whether the model is still of interest. A related [one-page question](2026-12-25-question-zn-drift.md) is on hold.
+- **Source note:** [primary sources](../experiments/R488/NOTES.md), [what breaks the equality of the copies](../experiments/R435/NOTES.md)
 
 ## Not for a physicist
 
@@ -71,6 +71,6 @@ Reading or calculation settles these.
 | Vacuum energy of a light field coupled to the Higgs | a known tuning problem; state it as a premise, and read whether the imported model cancels the tree-level term | AI workers, reading |
 | How Λ moves against the Planck mass in the theory | a choice of the theory, not a fact to look up | owner and the theory's author |
 | Earth and Sun compositions, and strange terms in nuclear binding charges | read the sources; vary the inputs | AI workers, reading and calculation |
-| Combined dilaton fits and newest limits on the dark energy equation of state | literature search | AI workers, reading |
-| Sign and coefficient remarks on two thorium papers | open the journal versions and errata | AI workers, reading |
+| Newest limits on the dark energy equation of state | literature search | AI workers, reading |
+| Sign and coefficient remarks on two thorium papers | [confirmed](../experiments/R487/NOTES.md) in the latest arXiv versions; the journal pages did not open | AI workers, reading |
 | Free fall for the quadratic coupling beyond the cases computed | extend the calculation | AI workers, calculation |

@@ -63,3 +63,5 @@ Po sesji 66: teksty dopisków do punktów 7–10 są w [R475](../R475/proposal.m
 | 2, 3 | Bez zmian: publiczna strona pokazuje wersję z 16 grudnia, płatność zablokowana. | odblokować płatność |
 | 4, 6 | Bez zmian. | bez pośpiechu |
 | 5 | Nic nie wysłano. Pytania na kiedyś: [lista po polsku](../../correspondence/PYTANIA-NA-POZNIEJ.md). | nic teraz |
+
+Po sesji 69: prośba nr 123 ma już nowszy pomiar z 2026 roku i poprawione liczby dla N12. Ostatnia recenzja: brak zastrzeżeń, zalecenie „scalić” ([R489](../R489/review.md)).
