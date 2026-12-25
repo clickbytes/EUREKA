@@ -38,7 +38,7 @@ For the author: "core" commits STO to a beginning and an end of the universe. "A
 
 ## Limits
 
-Reviews were done by separate workers inside this project, not by peers. The last corrections in R349, R350, R351 and R352 were not read again by a second worker. The bounce of STO has no covariant action here. The search for thorium papers was short.
+Reviews were done by separate workers inside this project, not by peers. The corrected texts of R349, R350, R352 and R353 were read once more, which led to three small fixes. The last corrections in R351 were not read again. The bounce of STO has no covariant action here. The search for thorium papers was short.
 
 ~~~sh
 for n in 349 350 351 352 353; do .venv/bin/python -B experiments/R$n/check.py; done
