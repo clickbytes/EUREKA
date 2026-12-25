@@ -458,7 +458,7 @@ The following statements are narrower than their evidence entries. These specifi
 | E-427 | CONDITIONAL | [R472](../experiments/R472/NOTES.md) · [plan](../experiments/R472/PLAN.md) · [check](../experiments/R472/check.py) | None; a summary |
 | E-428 | CONDITIONAL | [R473](../experiments/R473/NOTES.md) · [plan](../experiments/R473/PLAN.md) · [check](../experiments/R473/check.py) | [Independent review](../experiments/R478/review.md) with its own fit; one row downgraded |
 | E-429 | REFUTED | [R474](../experiments/R474/NOTES.md) · [plan](../experiments/R474/PLAN.md) · [check](../experiments/R474/check.py) | Central claim refuted by [R479](../experiments/R479/review.md); see E-434. The source reading itself holds |
-| E-430 | CONDITIONAL | [R475](../experiments/R475/NOTES.md) · [plan](../experiments/R475/PLAN.md) | Not independently reviewed; its ephemeris sentence was removed after [R479](../experiments/R479/review.md) |
+| E-430 | CONDITIONAL | [R475](../experiments/R475/NOTES.md) · [plan](../experiments/R475/PLAN.md) | [Independent review](../experiments/R475/review.md): numbers hold, ten wording changes; corrected texts are in the review |
 | E-431 | CONDITIONAL | [R476](../experiments/R476/NOTES.md) · [plan](../experiments/R476/PLAN.md) · [check](../experiments/R476/check.py) | None; not independent; carries the correction of [R479](../experiments/R479/review.md) |
 | E-432 | CONDITIONAL | [R477](../experiments/R477/NOTES.md) · [plan](../experiments/R477/PLAN.md) | None; a status note |
 | E-433 | CONDITIONAL | [R478](../experiments/R478/review.md) · [plan](../experiments/R478/PLAN.md) · [check](../experiments/R478/check.py) | It is itself the review of [R473](../experiments/R473/NOTES.md) |
