@@ -1,6 +1,6 @@
-# Lista dla właściciela (sesje 58–67)
+# Lista dla właściciela (sesje 58–68)
 
-2026-12-25. Każdy punkt ma naszą rekomendację. Nic z tej listy nie zostało zrobione bez Twojej zgody.
+2026-12-25. Każdy punkt ma naszą rekomendację. Nic z tej listy nie zostało zrobione bez Twojej zgody. **Aktualny stan punktów jest na końcu, w części „Stan po sesji 68”.**
 
 | Nr | Decyzja | Co się zmieni | Rekomendacja | Gdzie |
 |---|---|---|---|---|
@@ -52,3 +52,14 @@ Podsumowanie całego dnia po polsku: [R467](../R467/SUMMARY-PL.md).
 | 10 | Poprawić w N12 zdanie o nukleosyntezie | Przy najmniejszym sprzężeniu przesunięcie przy nukleosyntezie jest 1,1–1,3 razy większe niż przy rekombinacji (przy silniejszym więcej); zgodność słabnie z 1,2σ do 1,4–1,7σ. | **Tak**, razem z punktem 8. | [R469](../R469/NOTES.md) |
 
 Po sesji 66: teksty dopisków do punktów 7–10 są w [R475](../R475/proposal.md); wersje poprawione po recenzji w [recenzji R475](../R475/review.md). Nic nie zostało zmienione w STO.
+
+## Stan po sesji 68
+
+| Nr | Stan | Co zostało |
+|---|---|---|
+| 1 | **Zrobione.** Prośba nr 122 jest w głównej wersji STO od 25 grudnia (2fd8b9e). Testy po scaleniu przechodzą (220). | nic |
+| 7 | Warianty liczby c opisane po polsku: [WARIANTY-PL](../R482/WARIANTY-PL.md). | **Twój wybór.** Zalecenie: na teraz „zostaw otwarte”. |
+| 8, 9, 10 | Przygotowane jako druga, osobna prośba w STO ([prośba nr 123](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/123)). **Nie scalona.** | **Twoje „tak” lub „nie”.** Zalecenie: tak. |
+| 2, 3 | Bez zmian: publiczna strona pokazuje wersję z 16 grudnia, płatność zablokowana. | odblokować płatność |
+| 4, 6 | Bez zmian. | bez pośpiechu |
+| 5 | Nic nie wysłano. Pytania na kiedyś: [lista po polsku](../../correspondence/PYTANIA-NA-POZNIEJ.md). | nic teraz |

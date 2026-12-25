@@ -297,3 +297,11 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Outcome:** [Session 67](../../FINDINGS/session-67.md). One claim ("a published fit excludes N4 by 11 to 13") was wrong and is withdrawn.
 **Lesson:** never put an unreviewed translation of someone else's result into a summary. It stood in the owner's summary for half an hour.
 **Next:** the owner's answers.
+
+## 24 · 2026-12-25 · From notes to a proposal
+
+**Chosen:** put the reviewed notes into STO as a pull request, with the number computed there; test the compositions; describe the choices of c; keep the physicist's questions for later.
+**Why:** a finding that lives only in the audit lab does not correct the theory. The compositions were the last assumed input.
+**Outcome:** [Session 68](../../FINDINGS/session-68.md). STO pull request 123 is open.
+**Lesson:** a correction in one row is not enough. The reviewer found several other places that still told the old story.
+**Next:** the owner's yes or no on pull request 123 and on c.

@@ -10,3 +10,7 @@ Drafts of messages to people outside the project, and their state. **Nothing her
 Rules: one file per message, named by date and subject. Record here who it was for, whether it was sent, and any answer. A held draft is revised when the result behind it changes.
 
 2026-12-25, later: the page was compared with [the ledger](../experiments/R453/NOTES.md) and two numbers were brought up to date ([R462](../experiments/R462/NOTES.md)). It is still not sent.
+
+## Questions kept for some day
+
+2026-12-25: [a ranked list of five questions](QUESTIONS-FOR-LATER.md) for a physicist, and [the same list in plain Polish](PYTANIA-NA-POZNIEJ.md). Nothing is sent. Sending is the owner's decision. How the list was made: [R484](../experiments/R484/NOTES.md).

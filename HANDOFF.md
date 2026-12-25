@@ -1913,3 +1913,11 @@ Next action: the owner reads [the summary](experiments/R467/SUMMARY-PL.md) and a
 Later the same day: a second ledger over sessions 62 to 67 ([LEDGER-2](experiments/R453/LEDGER-2.md)) found 15 stale sentences and 15 inaccuracies in the two Polish files for the owner. The [summary](experiments/R467/SUMMARY-PL.md) was rewritten and the [list](experiments/R447/LIST-PL.md) corrected; the stale sentences carry dated notes. No new evidence IDs.
 
 Last change of the day: [R475's proposal](experiments/R475/proposal.md) was reviewed ([review](experiments/R475/review.md)). Scope in force for the linear scenario: excluded for a field excursion up to about one reduced Planck mass, and for N10's decaying field at any excursion. Use the corrected texts in the review.
+
+## 2026-12-25 · Session 68 · R480 to R484
+
+[Summary](FINDINGS/session-68.md). Evidence E-435 to E-439. Plan 012c0d0. STO pull request 122 merged (2fd8b9e). STO pull request 123 open at afe2c769, not merged. Nothing sent to anyone.
+
+Replay: `.venv/bin/python -B experiments/R481/check.py`, the same for R482, R483, R484, and `experiments/R482/review_check.py`. STO: `workstation/sto-ci.sh research/n4-solar-free-fall` in RESEARCH-INFRA.
+
+Open: the owner's choice of c ([variants](experiments/R482/WARIANTY-PL.md)); the N12 numbers are not computed in STO; the `o6-bounds` figure is not redrawn. **Next action:** the owner decides on pull request 123.
