@@ -36,3 +36,5 @@ STO's N4 and N12 already work with these fields. What STO does not state is the 
 ## Not checked
 
 The Earth-charge correction was not propagated into R449. The solar-source closure of the loophole c ≈ −f_E is from memory. No published limit on 1 + w₀ for a thawing field from the newest data was found. The corrections after the reviews were not read again.
+
+*Note from the second ledger (2026-12-25, [LEDGER-2](../R453/LEDGER-2.md)):* the fourth table row is for a free field; the mass induced by matter is neglected there ([R463](../R463/NOTES.md)).

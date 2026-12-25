@@ -4,6 +4,8 @@
 
 ## Verdict
 
+**The central claim below is withdrawn (R479); see the correction at the end.**
+
 **Yes, partly.** One published analysis keeps the Sun's and the Earth's charges separate and leaves the common coupling free: Bernus, Minazzoli, Fienga, Hees et al., planetary ephemerides INPOP19a, Phys. Rev. D 105, 044057 (2022), arXiv:2301.01186. Translated (by us, not by the authors) it gives |d_h − d_g| ≲ 2×10⁻³, **β ≲ 1.5×10⁻³** (99.5 %, massless, linear). That excludes β = 0.02 by a factor of about 13. It is about 25 times weaker than R468's 6×10⁻⁵.
 
 **No** published analysis found that does this with torsion balances, MICROSCOPE or lunar ranging. So the plan's "fails if no such combined limit is in print" is not triggered for excluding N4; the tighter 6×10⁻⁵ remains our own combination of published ingredients. This corrects the R468 "Not checked" item on a combined fit.

@@ -54,7 +54,7 @@ Not in the passage: the gluon case (c = −1: 1.45 × 10⁻¹⁶, threshold 0.74
 - **The field is an assumption added to STO.** O6 is stated in a two-origin model, not for a canonical scalar with no screening. The free fields of N7 and N12 are examples, not a commitment.
 - **The numbers are not from `proofs/`.** The Earth's charge and the nuclear model behind N2 were not re-sourced (R453 row 11). The 2008 paper supports the method and the portal case, not our coefficient: it uses older data, another confidence level and w ≤ −0.9. Symbols also clash: c is elsewhere the speed of light.
 
-## B. N12, the free-fall sentence
+## B. (NOT READY: see the coordinator's note at the end.) N12, the free-fall sentence
 
 **Pending review R459.** All new numbers here are from unreviewed worker notes.
 
