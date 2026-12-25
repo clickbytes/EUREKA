@@ -492,4 +492,4 @@ The following statements are narrower than their evidence entries. These specifi
 | E-461 | CONDITIONAL | [R506](../experiments/R506/NOTES.md) · [plan](../experiments/R506/PLAN.md) | [R508](../experiments/R508/review-sign.md): sign and arithmetic confirmed; no physicist |
 | E-462 | CONDITIONAL | [R507](../experiments/R507/NOTES.md) · [plan](../experiments/R507/PLAN.md) | [R508](../experiments/R508/review-network.md): second network agrees at c = 0; no physicist |
 | E-463 | CONDITIONAL | [R508](../experiments/R508/search.md) · [plan](../experiments/R508/PLAN.md) | It is itself a review; no physicist |
-| E-464 | NEEDS_REVIEW | [R509](../experiments/R509/NOTES.md) · [plan](../experiments/R509/PLAN.md) | Not reviewed; no physicist |
+| E-464 | CONDITIONAL | [R509](../experiments/R509/NOTES.md) · [plan](../experiments/R509/PLAN.md) | [review](../experiments/R509/review.md): no required change; no physicist |
