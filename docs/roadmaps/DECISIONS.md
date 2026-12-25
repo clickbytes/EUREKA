@@ -202,3 +202,19 @@ The owner decided not to ask a physicist for now and asked for three more hours 
 
 **Outcome of 14:** the lead is narrowed. The potential and the motion are confirmed, but the Oklo reactor limit, which our own R317 already had and R426 and R432 forgot, puts the drift 25 to 50 times below the clock limit unless a start is finely tuned. The equality of the copies is not a tuning; gravity is the weak point. [Session 58](../../FINDINGS/session-58.md)
 **Lesson:** before a new estimate, run it against every limit already in the repository, not only the one it was built to meet.
+
+## 15 · Follow the Oklo limit · 2026-12-25
+
+Session 58 ended on a limit we had forgotten. The second round asks what that limit is worth and what could test below it.
+
+| Option | Judgement |
+|---|---|
+| Oklo with every quark, the thorium clock's reach, the origin of the small coupling, a hostile reading of the verdict (R438 to R442) | Each answers a question the verdict left open. Two bear on STO itself, not only on the outside model. |
+| More work on the tuned-turn cases | They need fine tuning and a larger amplitude. Not worth it. |
+
+**Chosen: the first.**
+
+**Outcome of 15:** Oklo's number is a range of two orders of magnitude, because nobody knows the strange quark's part. No STO sentence is false, but STO's list of bounds lacks Oklo and methanol; a [two-line addition](../../experiments/R439/proposal.md) waits for the owner. The copy model is now filed as a consistent exercise. [Session 59](../../FINDINGS/session-59.md)
+**Lesson:** a hostile reading of our own summary found six sentences that were kinder to the result than the notes behind them. Summaries drift toward good news; have them read against their sources.
+
+**Next:** the owner decides on the two-line addition to STO. Inside, the best next question is the one number everything now hangs on: what is in print on the thorium clock's sensitivity to quark masses, K_q, read in full this time.

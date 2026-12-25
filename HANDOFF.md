@@ -1797,3 +1797,16 @@ for n in 433 434 435 437; do .venv/bin/python -B experiments/R$n/check.py; done
 Local CI on the workstation checks `main` of this repository and of STO every 15 minutes: `~/git/labs/physics/RESEARCH-INFRA/workstation/eureka-ci.sh status`.
 
 Unresolved: whether gravity allows the small coupling of the copy model (R435); the strange quark in the Oklo limit; GitHub billing lock; STO pull requests 11 and 15.
+
+## 2026-12-25 · Session 59 · R438 to R442
+
+[Summary](FINDINGS/session-59.md). Evidence E-393 to E-397. Plan cab6d85. STO read only.
+
+~~~sh
+for n in 438 440 441 442; do .venv/bin/python -B experiments/R$n/check.py; done
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Unresolved: the strange quark's part in the Oklo limit; the sensitivity K_q of the thorium clock; a reason for the small coupling that gravity respects; R439 and R441 are not reviewed.
+
+Next action: the owner decides on [the proposed addition to STO](experiments/R439/proposal.md). Without that decision, read the primary papers on K_q in full and state what is established.
