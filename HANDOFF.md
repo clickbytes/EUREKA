@@ -1899,3 +1899,13 @@ python tools/check.py --analytical --pins
 Unresolved: R473 and R474 not reviewed; STO does not fix c; the strange term of the Oklo resonance; a nucleosynthesis code with a time-dependent v; the vacuum-energy premise.
 
 Next action: the owner reads [the summary](experiments/R467/SUMMARY-PL.md) and answers [the list](experiments/R447/LIST-PL.md), items 1 and 9 first. Do not change STO without that answer.
+
+## 2026-12-25 · Session 67 · R478, R479 · final state of the day
+
+[Summary](FINDINGS/session-67.md). Evidence E-433, E-434 (E-434 corrects E-429). Plan 4b917c3. STO pull request 122 unchanged, open, not merged. Nothing sent to anyone.
+
+~~~sh
+for n in 476 478 479; do .venv/bin/python -B experiments/R$n/check.py; done
+~~~
+
+Next action: the owner reads [the summary](experiments/R467/SUMMARY-PL.md) and answers [the list](experiments/R447/LIST-PL.md), items 1 and 9 first. Do not change STO without that answer.

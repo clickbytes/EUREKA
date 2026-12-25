@@ -1,6 +1,6 @@
 # R467 · Podsumowanie dnia 25 grudnia 2026 (dla właściciela)
 
-[Plan](PLAN.md) · koordynator · sesje 58–66 · nikt z zewnątrz tego nie czytał
+[Plan](PLAN.md) · koordynator · sesje 58–67 · nikt z zewnątrz tego nie czytał
 
 Słowniczek: **dryf** to powolna zmiana w czasie stosunku dwóch skal masy (v i Λ), którą STO dopuszcza i którą mierzą zegary atomowe. **Oklo** to naturalny reaktor jądrowy sprzed 1,8 mld lat; jego ślady mówią, jak bardzo ten stosunek mógł się zmienić od tamtej pory. **Swobodny spadek** to pomiar, czy różne materiały spadają jednakowo.
 
@@ -23,7 +23,7 @@ Słowniczek: **dryf** to powolna zmiana w czasie stosunku dwóch skal masy (v i 
 | 8 | **Scenariusz z wiersza N4 w STO jest wykluczony przez znane pomiary.** N4 mówi: żeby pole liniowe mogło zmienić v/Λ o 2 %, jego sprzężenie z Ziemią musi się znosić z dokładnością 3 × 10⁻⁸. Tego nie da się zrobić dla Ziemi i Słońca naraz, bo Słońce to wodór i hel, a Ziemia to żelazo i skały. Pomiary spadku ciał w stronę Słońca (waga skręceń, laserowe pomiary odległości Księżyca) byłyby przekroczone około 100 000 razy. Dotyczy to pola liniowego, bez ekranowania; nie dotyczy pola kwadratowego (N12). Recenzent próbował to obalić i nie zdołał; pewność wysoka. To nie nowa fizyka: autorzy wzorów, z których korzysta STO, sami to zaznaczyli w przypisie. | E-423, E-425 |
 | 9 | Anihilacja elektronów i pozytonów we wczesnym Wszechświecie obniża wartość pola kwadratowego o około 25 %. Zdanie STO „to samo przesunięcie przy nukleosyntezie co przy rekombinacji” nie jest więc ścisłe: przy nukleosyntezie przesunięcie jest 1,1–1,3 razy większe. To osłabia zgodność (z 1,2σ do 1,4–1,7σ), ale niczego nie wyklucza. | E-424, E-426 |
 
-Po sesji 66: próbowaliśmy też obronić STO jego własnym tekstem (jedenaście możliwych „ratunków”) i żaden nie działa (E-428). W literaturze jest niezależna analiza ruchu planet z 2022 r., która wyklucza ten scenariusz 11–13 razy; nasz rachunek jest ostrzejszy, ale nie jest opublikowany (E-429). Wykluczona jest zmiana rzędu procenta; bardzo mała zmiana (do około 2 × 10⁻⁵) pozostaje możliwa.
+Po sesji 66: próbowaliśmy też obronić STO jego własnym tekstem (jedenaście możliwych „ratunków”) i żaden nie działa (E-428). Uwaga: przez krótki czas twierdziliśmy, że wyklucza go też opublikowana analiza ruchu planet z 2022 r. Recenzja pokazała, że to przeliczenie było nieuprawnione, i zdanie wycofaliśmy (E-434). Wniosek opiera się więc na naszym własnym zestawieniu opublikowanych pomiarów; w druku takiego zestawienia nie znaleźliśmy. Wykluczona jest zmiana rzędu procenta; bardzo mała zmiana (do około 2 × 10⁻⁵) pozostaje możliwa.
 
 Konsekwencja punktu 8: zdania STO, które traktują tę cenę jako możliwą do zapłacenia (`docs/theory.md`, wiersz N10 i wiersz tabeli „allowed for lifetimes…”), wymagają dopisku. To zmiana treści teorii, więc decyzja należy do właściciela; gotowe teksty dopisków są w [R475](../R475/proposal.md).
 
@@ -33,7 +33,8 @@ Konsekwencja punktu 8: zdania STO, które traktują tę cenę jako możliwą do 
 2. Pierwsze liczby sufitu użyły ładunku Ziemi bez energii wiązania jąder (0,048 zamiast 0,081). Różnica 5 %.
 3. Notatka zbiorcza twierdziła, że wykrycie dryfu blisko dzisiejszej granicy „wykluczyłoby proste modele pola”. Za mocno. Poprawnie: wymagałoby określonych warunków albo jedno z założeń zawodzi.
 4. Rachunek okna N12 pominął masę nadawaną polu przez materię (punkt 5 wyżej). Znalazł to recenzent.
-5. W gałęzi z poprawkami dla STO były trzy nieścisłe zdania i jedno pole brakujące w rejestrze. Znalazły to dwie recenzje; poprawione.
+5. Notatka R474 przeliczyła wynik cudzej pracy (ruch planet, 2022) na „wykluczenie N4 11–13 razy”. To było błędne; wycofane po recenzji.
+6. W gałęzi z poprawkami dla STO były trzy nieścisłe zdania i jedno pole brakujące w rejestrze. Znalazły to dwie recenzje; poprawione.
 
 Wszystkie te błędy wykryli niezależni recenzenci, zanim cokolwiek trafiło do STO.
 

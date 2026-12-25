@@ -14,4 +14,6 @@ Two workers, one coordinator.
 
 **Scope in force.** A percent-level shift of v/Λ from a field with a linear coupling is excluded. A shift up to about 2 × 10⁻⁵ survives. The quadratic case is not affected by this.
 
+**Correction in session 67.** The answer in the second row is withdrawn: the published ephemeris fit does not exclude N4 and states no limit for this case ([R479](../experiments/R479/review.md)). The exclusion rests on our own combination of published limits.
+
 **Limits.** R473 and R474 are single workers and not reviewed. The translation of the published fit to our quantity is ours. No physicist has read any of this.

@@ -1,6 +1,6 @@
 # R474: published combined limits on the two couplings
 
-2026-12-25. One literature worker, not yet reviewed. [Plan](PLAN.md), [check](check.py). No new physics claim, no novelty claim.
+2026-12-25. One literature worker, not yet reviewed. [Plan](PLAN.md), [check](check.py). No new physics claim, no novelty claim. **Reviewed once ([R479](../R479/review.md)): the source is read correctly, the translation is not sound. See the end.**
 
 ## Verdict
 
@@ -96,3 +96,11 @@ PDFs from arxiv.org (one from hal.science), text by `pdftotext`, figures rendere
 - Hees and Minazzoli 1512.05233 and Minazzoli and Hees 2016: not read (1512.05233 keyword search only).
 - Journal versions (arXiv or HAL text used); later ephemeris dilaton fits (for example with INPOP22a or newer) were not searched systematically.
 - Papers citing Bernus et al. were not checked for a d_h-type reanalysis. The search was not exhaustive.
+
+## Correction after review (coordinator, 2026-12-25)
+
+**Withdrawn (2026-12-25, after [R479](../R479/review.md)):** the statement that the published planetary-ephemeris fit excludes N4's coupling by 11 to 13 is wrong. The paper's intervals are marginals of a three-parameter fit and cannot be converted into a limit for the two-parameter case: the planetary signal depends on products of the couplings and vanishes when the Sun's total coupling is zero. A test point with the coupling 0.02 gives essentially no ephemeris signal. No printed combined limit for this case was found.
+
+What stays: the paper exists as cited (arXiv:2301.01186, Table V read correctly), the factor √2 between the field normalisations is right, and the other sources are read as stated. The plan's "fails if" is triggered: the two-source argument of [R468](../R468/NOTES.md) is our own combination of published limits, and that is how it must be cited.
+
+**Citation wording in force.** Bernus et al. (Phys. Rev. D 105, 044057, 2022; arXiv:2301.01186) fitted a massless, linearly coupled dilaton to a planetary ephemeris, treating rocky and gaseous bodies (the Sun included) separately and leaving the universal coupling free. They state no limit for the two-parameter case considered here, and their marginal intervals should not be converted into one.

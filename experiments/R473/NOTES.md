@@ -1,6 +1,6 @@
 # R473: an attempt to rescue STO's linear scenario
 
-2026-12-25. One worker (defence side), not reviewed. [Plan](PLAN.md), [check](check.py). STO read only, by `git show`/`grep` at `1e99ddb4889c7d97223ec4f6ae617697d73b9d93`. No new physics claim, no novelty claim.
+2026-12-25. One worker (defence side), not reviewed. [Plan](PLAN.md), [check](check.py). STO read only, by `git show`/`grep` at `1e99ddb4889c7d97223ec4f6ae617697d73b9d93`. No new physics claim, no novelty claim. **Reviewed once ([R478](../R478/review.md)): the fit and the headline hold; one row downgraded. See the end.**
 
 ## Verdict
 
@@ -53,3 +53,11 @@ At the edge of the joint region d_g ≈ −3.6×10⁻⁶ and d_h ≈ 4.1×10⁻�
 - The quadratic case N12 is not covered. STO says its equivalence-principle bound is not shown to pass.
 - Charges, compositions and binding coefficients are as in R468.
 - "Not stated" rests on keyword searches of docs/ (without material-time), proofs/, README.md and FINDINGS.md, and on reading the passages found. SIRA and EUREKA notes cited by STO were not opened.
+
+## After review (coordinator, 2026-12-25)
+
+The [review](../R478/review.md) found every checked quote in place and reproduced the fit ([check](../R478/check.py)): 3.15 × 10⁻⁵ (joint) and 5.39 × 10⁻⁵ (hard limits). One change:
+
+**Rescue R1c is "not decidable", not "fails".** The vacuum loop of an assumed coupling to decay products is negligible, but the effect of the decay products as a medium was not computed, and perturbation theory does not apply at the needed amplitude. It joins R3: a hidden sector that STO does not specify, including the field's own decay products, is not covered.
+
+Also: "a shift up to about 2 × 10⁻⁵ survives" should read "these limits do not exclude a shift up to about 2 × 10⁻⁵"; no consistent model of it is shown. The headline is unchanged.
