@@ -1850,3 +1850,15 @@ for n in 453 454 456; do .venv/bin/python -B experiments/R$n/check.py; done
 Unresolved: R454 is not reviewed; the strange-quark share decides how strong Oklo is.
 
 Next action: the owner answers [the list](experiments/R447/LIST-PL.md); then topic 2 of [R457](experiments/R457/NOTES-PL.md). Do not merge STO pull request 122 without that answer.
+
+## 2026-12-25 · Session 63 · R458 to R462
+
+[Summary](FINDINGS/session-63.md). Evidence E-413 to E-417. Plan 3d81581. STO pull request 122 is now at `da621a65e7d13cc874a9441a5937da988349d592`, open and not merged.
+
+~~~sh
+for n in 458 459 460 462; do .venv/bin/python -B experiments/R$n/check.py; done
+~~~
+
+Unresolved: the strange term of the Oklo resonance; the baryon-induced mass in STO's N12; R458 is not reviewed.
+
+Next action: the owner answers [the list](experiments/R447/LIST-PL.md). Then: N12 with the induced mass for c = 0 and c = 2/7. Do not merge STO pull request 122 without the owner's answer.

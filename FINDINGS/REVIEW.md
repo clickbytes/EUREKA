@@ -437,7 +437,12 @@ The following statements are narrower than their evidence entries. These specifi
 | E-406 | CONDITIONAL | [R451](../experiments/R451/review.md) · [plan](../experiments/R451/PLAN.md) · [check](../experiments/R451/check.py) | It is itself the review of [R443](../experiments/R443/NOTES.md) and [R444](../experiments/R444/NOTES.md) |
 | E-407 | CONDITIONAL | [R452](../experiments/R452/NOTES.md) · [plan](../experiments/R452/PLAN.md) · [check](../experiments/R452/check.py) | [Independent review](../experiments/R456/review.md), corrections applied, not read again |
 | E-408 | CONDITIONAL | [R453](../experiments/R453/NOTES.md) · [plan](../experiments/R453/PLAN.md) · [check](../experiments/R453/check.py) | None; it is itself a cross-check |
-| E-409 | NEEDS_REVIEW | [R454](../experiments/R454/NOTES.md) · [plan](../experiments/R454/PLAN.md) · [check](../experiments/R454/check.py) | None |
+| E-409 | CONDITIONAL | [R454](../experiments/R454/NOTES.md) · [plan](../experiments/R454/PLAN.md) · [check](../experiments/R454/check.py) | [Independent review](../experiments/R459/review.md) with its own integration; holds for a free field at C = 0.25, corrected for larger C |
 | E-410 | CONDITIONAL | [R455](../experiments/R455/NOTES.md) · [plan](../experiments/R455/PLAN.md) | Coordinator read the diff; STO's own tests |
 | E-411 | CONDITIONAL | [R456](../experiments/R456/review.md) · [plan](../experiments/R456/PLAN.md) · [check](../experiments/R456/check.py) | It is itself the review of [R450](../experiments/R450/NOTES.md) and [R452](../experiments/R452/NOTES.md) |
 | E-412 | CONDITIONAL | [R457](../experiments/R457/NOTES-PL.md) · [plan](../experiments/R457/PLAN.md) | None; a list |
+| E-413 | NEEDS_REVIEW | [R458](../experiments/R458/NOTES.md) · [plan](../experiments/R458/PLAN.md) · [check](../experiments/R458/check.py) | None. Reading task, sources read in part |
+| E-414 | CONDITIONAL | [R459](../experiments/R459/review.md) · [plan](../experiments/R459/PLAN.md) · [check](../experiments/R459/check.py) | It is itself the review of [R454](../experiments/R454/NOTES.md) |
+| E-415 | CONDITIONAL | [R460](../experiments/R460/review.md) · [plan](../experiments/R460/PLAN.md) · [check](../experiments/R460/check.py) | It is itself the review of the STO proposal |
+| E-416 | CONDITIONAL | [R461](../experiments/R461/NOTES.md) · [plan](../experiments/R461/PLAN.md) | Passage B is affected by [R459](../experiments/R459/review.md) |
+| E-417 | CONDITIONAL | [R462](../experiments/R462/NOTES.md) · [plan](../experiments/R462/PLAN.md) · [check](../experiments/R462/check.py) | None |

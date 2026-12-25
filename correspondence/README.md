@@ -8,3 +8,5 @@ Drafts of messages to people outside the project, and their state. **Nothing her
 | 2026-12-25 | [Letter 3](../experiments/R422/letter-3.md) | the author of STO | Not to be sent (owner, 2026-12-25). Superseded by the delegated choices in [decision 12](../docs/roadmaps/DECISIONS.md). |
 
 Rules: one file per message, named by date and subject. Record here who it was for, whether it was sent, and any answer. A held draft is revised when the result behind it changes.
+
+2026-12-25, later: the page was compared with [the ledger](../experiments/R453/NOTES.md) and two numbers were brought up to date ([R462](../experiments/R462/NOTES.md)). It is still not sent.
