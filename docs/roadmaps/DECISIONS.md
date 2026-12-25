@@ -273,3 +273,11 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Outcome:** [Session 64](../../FINDINGS/session-64.md). STO does not fix the number. This is now the first open question about STO's content, ahead of any further calculation.
 **Lesson:** before computing a consequence of a text, check that the text fixes the inputs.
 **Next:** two bounded questions, both waiting behind the owner's choice of c: free-fall limits with the Sun as source (opened, not from memory) against N4; the electron-positron shift integrated.
+
+## 21 · 2026-12-25 · Two questions left by reviewers
+
+**Chosen:** open the solar-source free-fall limits and set them against N4; integrate the annihilation shift.
+**Why:** both were reviewers' side remarks resting on memory or a first-order estimate. One of them, if right, was the most important statement of the day about STO.
+**Outcome:** [Session 65](../../FINDINGS/session-65.md). It was right.
+**Lesson:** a reviewer's aside can be worth more than the note under review. Follow each one to a source before closing the day.
+**Next:** the owner's decision on a note for N4, N10 and N12 in STO; as a separate proposal from pull request 122.

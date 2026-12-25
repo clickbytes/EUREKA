@@ -1,6 +1,6 @@
 # R467 · Podsumowanie dnia 25 grudnia 2026 (dla właściciela)
 
-[Plan](PLAN.md) · koordynator · sesje 58–64 · nikt z zewnątrz tego nie czytał
+[Plan](PLAN.md) · koordynator · sesje 58–65 · nikt z zewnątrz tego nie czytał
 
 Słowniczek: **dryf** to powolna zmiana w czasie stosunku dwóch skal masy (v i Λ), którą STO dopuszcza i którą mierzą zegary atomowe. **Oklo** to naturalny reaktor jądrowy sprzed 1,8 mld lat; jego ślady mówią, jak bardzo ten stosunek mógł się zmienić od tamtej pory. **Swobodny spadek** to pomiar, czy różne materiały spadają jednakowo.
 
@@ -15,6 +15,15 @@ Słowniczek: **dryf** to powolna zmiana w czasie stosunku dwóch skal masy (v i 
 | 5 | W wierszu N12 STO traktuje pole jako swobodne. Tymczasem sama materia Wszechświata nadaje temu polu dodatkową masę. Przy jednym odczytaniu STO efekt wynosi 2 %, przy drugim kilkanaście procent lub więcej. | E-414, E-418 |
 | 6 | Czułość zegara torowego na tę zmianę nie jest znana co do znaku ani wielkości. Dlatego nie da się powiedzieć, czy dogoni Oklo za rok, czy za szesnaście lat. | E-398, E-406 |
 | 7 | Model kopii (poza STO) daje ciemną energię i dryf naraz, ale wymaga od grawitacji współczynnika mniejszego niż 10⁻³⁸. Nie znamy powodu tak małej liczby. | E-388…E-392 |
+
+## Dopisane po sesji 65 (najważniejsze ustalenie dnia)
+
+| Nr | Ustalenie | Dowód |
+|---|---|---|
+| 8 | **Scenariusz z wiersza N4 w STO jest wykluczony przez znane pomiary.** N4 mówi: żeby pole liniowe mogło zmienić v/Λ o 2 %, jego sprzężenie z Ziemią musi się znosić z dokładnością 3 × 10⁻⁸. Tego nie da się zrobić dla Ziemi i Słońca naraz, bo Słońce to wodór i hel, a Ziemia to żelazo i skały. Pomiary spadku ciał w stronę Słońca (waga skręceń, laserowe pomiary odległości Księżyca) byłyby przekroczone około 100 000 razy. Dotyczy to pola liniowego, bez ekranowania; nie dotyczy pola kwadratowego (N12). Recenzent próbował to obalić i nie zdołał; pewność wysoka. To nie nowa fizyka: autorzy wzorów, z których korzysta STO, sami to zaznaczyli w przypisie. | E-423, E-425 |
+| 9 | Anihilacja elektronów i pozytonów we wczesnym Wszechświecie obniża wartość pola kwadratowego o około 25 %. Zdanie STO „to samo przesunięcie przy nukleosyntezie co przy rekombinacji” nie jest więc ścisłe: przy nukleosyntezie przesunięcie jest 1,1–1,3 razy większe. To osłabia zgodność (z 1,2σ do 1,4–1,7σ), ale niczego nie wyklucza. | E-424, E-426 |
+
+Konsekwencja punktu 8: zdania STO, które traktują tę cenę jako możliwą do zapłacenia (`docs/theory.md`, wiersz N10 i wiersz tabeli „allowed for lifetimes…”), wymagają dopisku. To zmiana treści teorii, więc decyzja należy do właściciela; tekst dopisku jest w [R468](../R468/NOTES.md).
 
 ## Nasze własne błędy, znalezione i poprawione
 
@@ -32,7 +41,8 @@ Pełna lista: [LIST-PL](../R447/LIST-PL.md). Najważniejsze:
 
 1. **Scalić poprawki do STO (prośba nr 122)?** Polecam: tak. Trzy recenzje, testy przechodzą (220), dokument się buduje.
 2. **Opublikować zbudowany dokument STO**, skoro automatyczna publikacja na GitHubie jest zablokowana płatnością? Polecam: najpierw odblokować płatność; wtedy publikacja ruszy sama.
-3. **Dopisać do STO zdanie o suficie i ustalić liczbę z punktu 4?** To decyzja o treści teorii. Tekst jest gotowy: [propozycja](../R461/proposal.md).
+3. **Dopisać w STO, że scenariusz N4/N10 dla pola liniowego jest wykluczony przez spadek w stronę Słońca?** Polecam: tak, to najważniejsza poprawka merytoryczna dnia. Przygotujemy ją jako osobną prośbę, nie w nr 122.
+4. **Dopisać do STO zdanie o suficie i ustalić liczbę z punktu 4?** To decyzja o treści teorii. Tekst jest gotowy: [propozycja](../R461/proposal.md).
 
 ## Czego nie zrobiono
 

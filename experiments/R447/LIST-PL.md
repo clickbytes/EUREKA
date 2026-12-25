@@ -43,3 +43,10 @@ Prośba nr 122 w STO zawiera teraz także obliczenie dwóch wierszy (metanol i O
 | 8 | Dopisać w N12, że pole traktuje się jako swobodne | Czytelnik dowie się, że pominięto masę, którą polu nadaje materia, i kiedy to wolno. | **Tak.** Jedno zdanie, gotowe. | [R463](../R463/NOTES.md) |
 
 Podsumowanie całego dnia po polsku: [R467](../R467/SUMMARY-PL.md).
+
+## Dopisane po sesji 65
+
+| Nr | Decyzja | Co się zmieni | Rekomendacja | Gdzie |
+|---|---|---|---|---|
+| 9 | Dopisać w STO, że scenariusz N4/N10 (pole liniowe) jest wykluczony przez spadek ciał w stronę Słońca | STO przestanie przedstawiać ten scenariusz jako możliwy za cenę dostrojenia. Zostaje pole kwadratowe (N12). | **Tak.** Najważniejsza poprawka merytoryczna dnia; sprawdzona wrogą recenzją. Jako osobna prośba, po Twoim „tak”. | [R468](../R468/NOTES.md), [R470](../R470/review.md) |
+| 10 | Poprawić w N12 zdanie o nukleosyntezie | Przesunięcie przy nukleosyntezie jest 1,1–1,3 razy większe niż przy rekombinacji; zgodność słabnie z 1,2σ do 1,4–1,7σ. | **Tak**, razem z punktem 8. | [R469](../R469/NOTES.md) |
