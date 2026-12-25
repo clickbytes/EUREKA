@@ -1959,3 +1959,5 @@ Open: the owner's choice of c; the public STO document is of 16 December; the de
 Open: erratum of arXiv:2403.09325 not opened; code of arXiv:2402.08626 not seen. **Next action:** the owner's decision on the STO note and on writing to the authors.
 
 Added after session 72: E-464 (R509, not reviewed). A draft question to the authors of arXiv:2402.08626 is in correspondence/, not sent.
+
+STO pull request 127 (STO-CORR-07, head eddc4b41) is open and not merged.

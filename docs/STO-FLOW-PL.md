@@ -36,7 +36,9 @@ flowchart TD
     H --> Q["Wynik: 1 % słabo pasuje, 0,5 % pasuje łatwiej"]
     Q --> W["Zrobione: wynik wpisany do STO"]
     Q --> C["Zdecydowane: liczba c zostaje otwarta"]
-    Q --> F["Następna godzina: nowe obliczenie deuteru z listopada 2026"]
+    Q --> F["Zrobione: nowe obliczenie deuteru; 1 % nie pasuje przy wartościach środkowych"]
+    F --> M["Twoja decyzja: scalić prośbę 127"]
+    F --> A["Twoja decyzja: czy napisać do autorów o reakcji odwrotnej"]
     P["Twoja decyzja: odblokować płatność na GitHubie"] --> G["Automatyczna publikacja wróci"]
     W --> R["Zrobione: publiczna strona STO aktualna"]
     C --> R
@@ -46,7 +48,7 @@ flowchart TD
     classDef nic fill:#e6e6e6,stroke:#777,color:#000
     class S,H,W,C,R ok
     class Q,F otw
-    class P ty
+    class P,M,A ty
     class G nic
 ```
 

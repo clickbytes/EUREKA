@@ -44,3 +44,5 @@ flowchart TD
 
 - Nowe obliczenie deuteru zrobiono przy jednej gęstości siatki i dla cięższych pionów, a wynik przedłużono do prawdziwej masy. Autorzy sami to zaznaczają.
 - Ktoś mógł zrobić to samo w ostatnich tygodniach. Wtedy zapiszemy, że to powtórzenie.
+
+**Wynik (26 grudnia):** godzina wykonana, [sesja 72](../FINDINGS/session-72.md). Nowa liczba: deuter wiąże się słabiej; 1 % nie pasuje przy wartościach środkowych; wykresy pracy z 2024 odtwarzają się tylko z niezmienioną reakcją odwrotną.
