@@ -1886,3 +1886,16 @@ for n in 468 469 470 471 472; do .venv/bin/python -B experiments/R$n/check.py; d
 Unresolved: whether an environment-dependent mass rescues the linear scenario; the vacuum-energy premise for any light field coupled to the Higgs; a nucleosynthesis code with a time-dependent v.
 
 Next action: the owner reads [the summary](experiments/R467/SUMMARY-PL.md) and answers [the list](experiments/R447/LIST-PL.md), items 1 and 9 first. Do not change STO without that answer.
+
+## 2026-12-25 · Session 66 · R473 to R477 · close of the day
+
+[Summary](FINDINGS/session-66.md). Evidence E-428 to E-432. Plan 1aed732. STO pull request 122 unchanged at `da621a65e7d13cc874a9441a5937da988349d592`, open and not merged. Nothing was sent to anyone; the held page stays in `correspondence/`.
+
+~~~sh
+for n in 473 474 476; do .venv/bin/python -B experiments/R$n/check.py; done
+python tools/check.py --analytical --pins
+~~~
+
+Unresolved: R473 and R474 not reviewed; STO does not fix c; the strange term of the Oklo resonance; a nucleosynthesis code with a time-dependent v; the vacuum-energy premise.
+
+Next action: the owner reads [the summary](experiments/R467/SUMMARY-PL.md) and answers [the list](experiments/R447/LIST-PL.md), items 1 and 9 first. Do not change STO without that answer.
