@@ -2196,6 +2196,15 @@ graph TD
     P187_A05 --> P187_F04
     P187_F01 --> P187_F05
     P187_A06 --> P187_F05
+    P188_A01 --> P188_F01
+    P188_F01 --> P188_F02
+    P188_A02 --> P188_F02
+    P188_F01 --> P188_F03
+    P188_A03 --> P188_F03
+    P188_F01 --> P188_F04
+    P188_A04 --> P188_F04
+    P188_A01 --> P188_F05
+    P188_A04 --> P188_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4868,3 +4877,18 @@ graph TD
 | F03 | Global inverse | DERIVED | u=a norm(Pi(x-p))^2/4-b/a | P=au+b, a nonzero, orthogonal projector of any rank | R534 |
 | F04 | Near-zero obstruction | COUNTEREXAMPLE | sup abs((w')^2-4w)<=2 eps^2, sup abs(w-q)>=1/32-eps^2/2 | w=(x+sqrt(x^2+eps^2))^2/4, eps>0, any quadratic q | R534 |
 | F05 | Potential derivative | CONDITIONAL | W_u=-B/P+D^2 P_u/(2P^2) | P>0, D=du/dt, B=dD/dt+3HD, W=V/M^2, one regular branch | R534 |
+
+## [P188](../papers/P188/paper.pdf) · revision 1
+
+- **A01** Positive dimensionless squared matter response, unit calibrated gain, free offset and drift in proper time.
+- **A02** Four ordered positive gates, regular origin, late broad band, short hull, weak positive mixture and translated profiles for log after scale averaging.
+- **A03** Common dimensionless strength cap n, calibrated terminal phase and very short ordered supports.
+- **A04** Five strictly ordered proper-time gates, shared affine image, late short phase bound and known error supports.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Finite N12 coordinates | CONDITIONAL | f(S)=S or ln(1+S) | S>=0, same finite convention within each comparison | R579 |
+| F02 | Four-level interpolation | CONDITIONAL | a_fit <= 9 n / 8 | n/m_min^2<=0.001, W t_c >= w_min t_c + 2 pi, w_min t_c >= 3000, abs(v)<=0.005 | R579 |
+| F03 | Hard-cap exception | CONDITIONAL | X < 0.001 or Y < 0.99978 | one mode, 0<n<=1e-7, 3000<=w t_c<=1200 pi+3 pi/4, abs(v)<=1e-5 | R579 |
+| F04 | Five-level rejection | CONDITIONAL | m=max_sign min_ijk M_ijk > 0 excludes one mode | alternating triples, w t>=4, W span+ln(t_b/t_a)<=pi/2 | R579 |
+| F05 | Affine reference | CONDITIONAL | T_i[L]=L(t_i)+ln mean_i exp(s(t-t_i)) | unit log after averaging ratio, finite slope s, centroid t_i | R579 |
