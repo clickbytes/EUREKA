@@ -1,0 +1,12 @@
+R547 supplemental transfer result
+
+For the conditional readout Y=Y0+k ln(1+C x^2/2), C>0 and k!=0, set B=exp(Y0/k)>0 and q=exp(Y/k)>0. Then q=B(1+C x^2/2) exactly, and x^2=(2/C)(q/B-1). A candidate change B->B' acts as z_B'=(B/B')z_B+(2/C)(B/B'-1); the baseline and additive shift are linked.
+
+If a physical positive sum S of same-background modes has the R543 free-offset representation S+c*=u^2, its scale record is also represented by a one-field scale record with B'=B(1-Cc*/2), provided B'>0, and x_1^2=(B/B')(S+c*). For physical sums, a representation can be selected with c*<=0 in the oscillatory, zero-frequency, and exponential branches, so B'>0. The explicit two-mode witness x_a=2cos(wt), x_b=sin(wt) has S=1+3cos^2(wt); c*=-1, B'=3B/2 and x_1^2=2cos^2(wt) give exact equality.
+
+The extension does not cover every solution of the induced linear equation. With H=0,Q=-T^-2, z=-exp(2t/T)/10 is not a real square plus any constant. On 0<=t<=T, C=1 and B=10 produce positive q=10(1-exp(2t/T)/20), but its negative growing-mode coefficient cannot arise from B'>0 times a real field square.
+
+For point readings with |Y-y|<=epsilon, q bounds are the ordered endpoints exp((y±epsilon)/k), and z bounds are (2/C)(q±/B-1). The positive baseline appears once. Y=Y0 is exactly the zero-field branch. Bounds are pointwise and do not give derivative or gate-average error bounds.
+
+Check: .venv/bin/python -B experiments/R547/check.py
+PASS all five AR controls (full output in RUN-001.md).

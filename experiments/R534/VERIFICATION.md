@@ -48,3 +48,23 @@ python experiments/B02/check.py
 - R539 at 1ede6f1 misidentified the central-zero pattern as alternating. The [corrected branch](../R539/RUN-001.md) sums the increments to a palindrome. R542 replaces an undecided integer predicate with an exact minimal-polynomial check.
 - The first coordinator batch finished through R543, then hit [AO1 during R544 development](early-R544.txt). That check asserted a relation on unconstrained symbols. [R544](../R544/RUN-001.md) now substitutes the relation into the equation. At aab75cd all 31 scripts through R545 passed in a fresh loop. The R545 checker was subsequently extended to both signs of the cross-term interval. The local link check first ran before the R544 record existed and was repeated after assembly.
 - R528 is a scoped reading of prior literature with [source versions and commands](../R528/RUN-001.md). No symbolic proof or claim of originality comes from that comparison. Other drafts and unsuccessful control constructions are recorded in the individual run logs.
+
+## Final targeted replay
+
+Run at 804023ad670fcc226eb10e654d63e39baf9b51ce. [Full output](targeted.txt) with SHA-256 5fbf5a636500cddbd42c308c0eb72cfcfcaaab608e630e5c8b6c9394d0d8d788. All 34 executable studies returned 0, including the amended interval control, followed by atlas coverage, an unchanged board and B02. R528 remains a source comparison. The script below gives the control sequence. The saved log additionally prints the commit, versions and a label for each command.
+
+~~~sh
+set -eu
+. .venv/bin/activate
+for n in $(seq 514 548); do
+    [ "$n" = 528 ] && continue
+    python -B experiments/R$n/check.py
+done
+python tools/atlas_coverage.py
+python tools/research.py board > /tmp/r534-board
+cmp /tmp/r534-board docs/NEXT-FIVE.md
+python experiments/B02/check.py
+git diff --check 1e06094
+~~~
+
+The R546 source lookup first tried the root, then found docs/theory.md at the pinned commit. The R547 draft divided by the clock baseline twice and mis-signed a negative example. Both were corrected before this replay. R548 records the stalled symbolic simplification and the closed-form substitution. The local link check initially parsed the matrix evaluation in R538 as a relative link. The text was disambiguated. A preliminary evidence scan ran before the R547 run record was ready. The complete scan uses the final 35 records.

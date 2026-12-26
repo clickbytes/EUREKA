@@ -573,3 +573,6 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-500 · [R543](../experiments/R543/NOTES.md). A free clock zero conceals every positive sum of same-law squared modes exactly when Q a⁶ is constant on the interval. [Run](../experiments/R543/RUN-001.md).
 - E-501 · [R544](../experiments/R544/NOTES.md). A damped two-component trace can approach a single-field trace after adjusting the offset. [Run](../experiments/R544/RUN-001.md).
 - E-502 · [R545](../experiments/R545/NOTES.md). A propagated error budget on four independent measurements can exclude every rank-one coefficient matrix. [Run](../experiments/R545/RUN-001.md).
+- E-503 · [R546](../experiments/R546/NOTES.md). A fractional quadratic law produces a curved log-clock relation. Three distinct levels can recover C with two unknown zeros under calibrated gains. [Run](../experiments/R546/RUN-001.md).
+- E-504 · [R547](../experiments/R547/NOTES.md). Exponentiating a point log reading converts the clock zero into a positive baseline and gain for the fractional law. [Run](../experiments/R547/RUN-001.md).
+- E-505 · [R548](../experiments/R548/NOTES.md). Exponentiating an averaged log can miss the mean scale by up to about 1.244 × 10⁻⁵ over a calibrated 1 to 1.01 range. [Run](../experiments/R548/RUN-001.md).

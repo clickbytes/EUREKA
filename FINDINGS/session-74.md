@@ -1,6 +1,6 @@
 # What can clocks and free fall identify?
 
-Session 74 · 26 December 2026 · Five-hour research campaign, block 1 · E-471–502
+Session 74 · 26 December 2026 · Five-hour research campaign, block 1 · E-471–505
 
 [Working paper P187](../papers/P187/paper.pdf) · [Formula sheet](../papers/P187/final-equations.png) · [Evidence](EVIDENCE.md) · [Review](REVIEW.md) · [Verification](../experiments/R534/VERIFICATION.md)
 
@@ -60,7 +60,22 @@ $$J\simeq R-0.022013L-0.042695O=0.$$
 
 [R541](../experiments/R541/NOTES.md) compares the R513 endpoint masses of $7.4\times10^{-30}$ and $5.08\times10^{-29}$ eV in the undamped model. At ten-year spacing and the illustrative true amplitude, the all-phase error threshold for five readings against the other free-amplitude oscillator is about $5.54\times10^{-31}$ per dimensionless reading. The previous three-reading threshold against a constant was $9.54\times10^{-22}$. The span also changes from 20 to 40 years. Neither number is a measured sensitivity.
 
-## 5 · Decision for the next block
+## 5 · A transfer decision for STO N12
+
+The pinned [N12 text](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L159) uses a quadratic shift. The finite variable matters. Denote the scale ratio relative to a reference by $1+s$ and its logarithm by $u$. In the calibrated one-field setting there are two possible completions.
+
+| Exact law | Predicted normalized force contrast | Reading to test as a square plus a constant |
+|---|---|---|
+| $u=Cx^2/2$ | $P=2Cu$ | $Y=Y_0+ku$ after calibration |
+| $s=Cx^2/2$ | $P=2C(e^{-u}-e^{-2u})$ | $e^{Y/k}$ with a positive baseline |
+
+At $s=0.01$ the local slope of the second law would be interpreted as $0.970493C$ under the first. [R546](../experiments/R546/NOTES.md) shows that the second law gives a quadratic in $t=e^{-Y/k}$ even when the clock and force zeros are unknown. Fit $Z=P_0+\alpha t+\beta t^2$ to three distinct levels. The recovered coupling is $C=-\alpha^2/(2\beta)$ after sign and branch checks. Three levels interpolate the polynomial. A fourth can challenge it. This requires calibrated gains and signed, simultaneous source information.
+
+[R547](../experiments/R547/NOTES.md) treats the positive baseline and transformed noise. [R548](../experiments/R548/NOTES.md) shows why the transformation belongs before averaging. Over the normalized range 1 to 1.01 the largest possible discrepancy between the mean scale and the exponential of its mean log is about $1.244\times10^{-5}$. That is a range bound. It does not describe the variation during any actual exposure.
+
+**Proposal to the author.** Define the finite response and specify which quantity the instrument averages. Use P187 directly only for the log quadratic. Keep both alternatives conditional until the response and its order of accuracy are stated.
+
+## 6 · Decision for the next block
 
 The most useful next calculation is a joint test with **uncertain** frequency and bounded errors. The four-reading rank exclusion currently fixes the dynamics, while the frequency comparison allows unknown amplitude but fixes two candidate frequencies. Can one certificate exclude a single field over an entire specified frequency interval while retaining exposure averaging and the clock zero?
 

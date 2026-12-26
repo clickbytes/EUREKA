@@ -1,0 +1,271 @@
+804023ad670fcc226eb10e654d63e39baf9b51ce
+Python 3.12.16
+SymPy 1.14.0 mpmath 1.3.0
+python -B experiments/R514/check.py
+PASS L1-L5: projection, branches, harmonic witness, limits, direction bound
+R514 exit 0
+python -B experiments/R515/check.py
+PASS M1-M5 exact gate, threshold branches, projection, mismatch and matched-kernel controls
+PASS R515 signed projection and cubic mismatch
+R515 exit 0
+python -B experiments/R516/check.py
+PASS R516 N1 orientation and cycle
+PASS R516 N2 nuisance projection and zero-signal branch
+PASS R516 N3 corrected Cs normalization, general alpha sensitivity and bound arithmetic
+PASS R516 N4 common Cs nuisance cancellation erases optical-pair r response
+PASS R516 N5 exact common-mode rank criterion; det=(AO1 - AO2)*(KS - 1)
+PASS R516 N5 singular and full-rank conditional witnesses
+R516 exit 0
+python -B experiments/R517/check.py
+PASS O1-O2 normalization, biases, coupling and common charge
+PASS O3 zero branches, determinant, common-bias and gain witnesses
+PASS O4 exact signed intervals
+O5 node du, signed solar contrast factor 3.816545650524901e-21 -0.005241028369764533
+c, Earth delta eta, Sun delta eta, limit/absolute change 0 3.499467037879292e-24 -4.240556294127317e-24 2021736431.124527 49521804554.46986
+c, Earth delta eta, Sun delta eta, limit/absolute change 0.2857142857142857 1.584326611329126e-23 -2.7100698041444395e-23 446561961.9975094 7748877895.279761
+normalized source difference change 1.0686327821469722e-22
+PASS R517
+R517 exit 0
+python -B experiments/R518/check.py
+PASS P1–P2 signs and rounded optical input checks
+K, fixed-alpha absolute two-error benchmark 0.954 103.77358490566037
+2021 maximum additive envelope per |A| 3.3542976939203353
+2023 maximum additive envelope per |A| 0.7127882599580713
+K, fixed-alpha absolute two-error benchmark 0.909 108.91089108910892
+2021 maximum additive envelope per |A| 3.5203520352035205
+2023 maximum additive envelope per |A| 0.7480748074807481
+K, fixed-alpha absolute two-error benchmark 0.893 110.86226203807391
+2021 maximum additive envelope per |A| 3.5834266517357225
+2023 maximum additive envelope per |A| 0.761478163493841
+P4 difference of illustrative secants, optical minus Cs 59081 4598/1461
+P4 difference of illustrative secants, optical minus Cs 59900 6236/1461
+PASS R518
+R518 exit 0
+python -B experiments/R519/check.py
+Q1–Q2 A, E3/E2 (Godun), E3/E2 (Lange) -8.78 -6.83 -6.95
+All rates in 1e-18/yr. K, case, estimate, sd min, sd max, |estimate|+2 sd_max
+0.954 fixed 32.494759 35.639413 35.639413 103.773585
+0.954 2021 23.291405 25.515723 45.763103 114.81761
+0.954 2023 30.838155 33.338574 37.940252 106.718658
+0.909 fixed 34.10341 37.40374 37.40374 108.910891
+0.909 2021 24.444444 26.778878 48.028603 120.50165
+0.909 2023 32.364796 34.988999 39.818482 112.00176
+0.893 fixed 34.714446 38.073908 38.073908 110.862262
+0.893 2021 24.882419 27.258679 48.889138 122.660694
+0.893 2023 32.944681 35.615901 40.531915 114.008511
+PASS R519
+R519 exit 0
+python -B experiments/R520/check.py
+PASS R1–R3 signed intervals and zero branches
+PASS R4–R5 exact witness, false witness and asymptotic squeeze
+R520 exit 0
+python -B experiments/R521/check.py
+PASS S1-S2 signed normalization, common-vector cancellation, zero branches
+PASS S3 kinetic bound, equality and transverse zero-rate witness
+PASS S4 beta=q/sqrt(2) convention
+aligned c, beta_max, illustrative rate 0.0 3.928371006591931e-06 3.432122067225482e-17
+aligned c, beta_max, illustrative rate 0.2857142857142857 1.846252482057349e-06 1.613025825388155e-17
+X_E, X_S, g2_max, g_max, q=sqrt(2)g, rate 1.25e-12 2.003434459072696e-11 7.601551639545343e-10 2.7570911554653654e-05 3.899115704758027e-05 2.408803389533783e-16
+PASS S5 conditional envelope arithmetic
+R521 exit 0
+python -B experiments/R522/check.py
+PASS T1 shared-vector algebra
+PASS T2 exact fixed-g cancellation criterion and non-collinear branch
+PASS T3 common-h positive-diagonal zero-record witness
+PASS T4 proportional coercive bound identity
+PASS T5 operator-norm quadratic bound root and E=0 branch
+R522 exit 0
+python -B experiments/R523/check.py
+PASS R523 U1 exact common-gate cancellation and source contrast
+PASS R523 U2 weighted Cauchy finite exact witness
+PASS R523 U3 normalized kernels, optimal uniform factor 3/2, equality location, and support-hole witness
+PASS R523 U4 exact invisible witness for distinct source gates
+PASS R523 U5 secant and continuous OLS kernels; cubic witness secant=1/T, OLS=9/(10T)
+R523 exit 0
+python -B experiments/R524/check.py
+PASS V1-V2 common source elimination, signed reversal and Gram identity
+PASS V3-V4 reconstruction, two missing-span witnesses, sparse diagonal ambiguity
+PASS V5 saturation, zero and cancellation
+R524 exit 0
+python -B experiments/R525/check.py
+PASS W1–W3, both slope signs, zero-gradient, line and plateau branches
+PASS W4 radial and nonquadratic tube, trajectory ambiguity
+PASS W5 finite values and derivatives do not select a quadratic
+R525 exit 0
+python -B experiments/R526/check.py
+PASS X1 projection ranks 0 through 3, either sign
+PASS X2-X3 unit transformation, characteristic and support algebra
+PASS X4-X5 affine control and incompatible one-sided curvatures
+R526 exit 0
+python -B experiments/R527/check.py
+PASS Y1-Y3 chain, rationalized bound and near-vertex branch
+PASS Y4 small residual and unbounded curvature
+PASS Y5 lower bound against all quadratics in the limit 1/32
+R527 exit 0
+R528 literature comparison. See RUN-001.md.
+python -B experiments/R529/check.py
+PASS AA1–AA2 null and reference-drift response
+K case p q predicted_R residual sd_min sd_max min_abs_z max_abs_z
+0.954 2021 0.0220126 0.0426949 -0.9727153 -135.0272847 89.9313606 92.0686394 1.4665937 1.5014483
+0.954 2023 0.0220126 0.0426949 -0.7336238 -135.2663762 90.1747215 91.8252785 1.4730843 1.5000476
+0.909 2021 0.0231023 0.0413182 -0.9971356 -135.0028644 89.9046347 92.0953653 1.4659029 1.501623
+0.909 2023 0.0231023 0.0413182 -0.7657535 -135.2342465 90.1401486 91.8598514 1.4721801 1.5002665
+0.893 2021 0.0235162 0.0407953 -1.0064115 -134.9935885 89.8944831 92.1055169 1.4656406 1.5016894
+0.893 2023 0.0235162 0.0407953 -0.7779577 -135.2220423 90.1270164 91.8729836 1.4718368 1.5003497
+PASS AA3–AA5 covariance extrema and optical input needed
+R529 exit 0
+python -B experiments/R530/check.py
+PASS AB1 positive discrete regression kernel and normalization identities
+PASS AB2 Lipschitz dual bound and exact extremizing derivative construction
+PASS AB3 same-interval secant/OLS W1=T/16 and translated-kernel distance
+PASS AB4 finite-support curvature bound and unbounded-gap qualification
+PASS AB5 R518 secant W1 values 2299/2 and 1559 days; support diameters 3602 and 4421 days
+R530 exit 0
+python -B experiments/R531/check.py
+PASS AC1 exact derivative-curvature ellipse and sharp scales
+PASS AC2 first/second moments and symmetric top-hat transfer
+PASS AC3 exact equal-window phase-free difference
+PASS AC5 exact smooth alpha-curvature mimic
+N [yr^-2], N5 [yr^-1], N*10yr/N5 7.6330913010498e-23 1.04e-16 7.339510866394e-6
+m, omega, U, center bias, center/N5, pair bias, pair/N5
+7.4e-30 3.54788814684931e-7 3.03200995176192e-10 2.25677951256634e-28 2.16998030054e-12 7.63309130101777e-22 7.33951086636e-6
+m, omega, U, center bias, center/N5, pair bias, pair/N5
+5.08e-29 2.43557726837764e-6 6.43378638471399e-12 1.54924863831138e-27 1.48966215222e-11 7.63309129954048e-22 7.33951086494e-6
+PASS AC4 high-precision decade bias scales
+R531 exit 0
+python -B experiments/R532/check.py
+R532 exact checks: PASS
+AD1 positive P: signed square-root branches are exhaustive
+AD2 chain rule: d chi(u(x))/dx = s
+AD3 branch identity: p=1/2, 1, 3/2 PASS; convergence threshold p<2 from power integral
+AD4 waiting witness: p=3/2, C=4, C2 joins PASS; p=1 turn PASS
+AD5 finite-node perturbation: exact agreement and strict width inequality premise PASS
+Scope: symbolic identities only; no physical premise or empirical inference checked
+R532 exit 0
+python -B experiments/R533/check.py
+PASS AE1–AE2 kinetic, inferred potential derivative, source and energy balance
+PASS AE3 conflicting visits with identical state and velocity
+PASS AE4–AE5 hidden velocity, offset, node and constant-mass control
+R533 exit 0
+python -B experiments/R534/check.py
+PASS P187 display IDs and statuses
+PASS F01-F02 opposite test signs, negative slope and vertex
+PASS F03 mixed rank-one projector
+PASS F04 third-difference normalization
+PASS F05 cubic potential, x != 2, negative signed control
+PASS R517 child
+PASS R525 child
+PASS R526 child
+PASS R527 child
+PASS R533 child
+R534 exit 0
+python -B experiments/R535/check.py
+PASS AF1-AF2 symmetric square and adjoint boundary terms
+PASS AF3 offset weights [2/35, 3/35]
+PASS AF4-AF5 residuals 3/9800 8/3675 hidden t**2 - 64*t/9
+PASS offset-free combined weight nonzero
+R535 exit 0
+python -B experiments/R536/check.py
+PASS AG1-AG2 scale-factor sign and lifted response
+PASS AG3-AG4 determinant -98304/pi**11 solution (1, 0, 7, 0)
+PASS AG5 full rank mixture, determinant -41856/pi**11 state determinant 1/(2 t^4)
+PASS AG5 static degeneracy
+R536 exit 0
+python -B experiments/R537/check.py
+PASS AH1 normalized exposure units and offset mass condition
+PASS AH2 exact span criterion coefficient normalization control
+PASS AH3 compact polynomial weak weight, signs, zero mass and boundary terms
+PASS AH4 cell-average gate replacement preserves offsets
+PASS AH5 exact missing-support invisible-average witness
+R537 exit 0
+python -B experiments/R538/check.py
+PASS AI1-AI2 symmetric-square third-order equation
+PASS AI2 determinant transport Delta_dot=-6H Delta
+PASS AI3 PSD rank-one conditions including x=0 branches
+PASS AI4 constant-oscillator rank-two false positive
+PASS AI5 offset shift condition and only trivial constant-witness root
+Scope: exact identities and algebraic witnesses; no time integration or simulation
+R538 exit 0
+python -B experiments/R539/check.py
+R539 exact checks: PASS
+AJ1 integrated top-hat average: signed sinc and unknown phase PASS
+AJ2/AJ3 first-difference recurrence and five-reading control PASS
+AJ2/AJ3 central-zero and constant branches PASS
+AJ4 gate-transfer zeros and cadence aliases PASS
+AJ5 bounded-error coefficient radii and exact outer-set control PASS
+Scope: exact algebra only; no physical premise or experimental availability checked
+R539 exit 0
+python -B experiments/R540/check.py
+PASS AK1 differences and full row rank
+PASS AK2 strict gap at d=-1/2
+PASS AK3 shared error radius 4 versus rowwise 1, plus equality
+PASS AK4-AK5 repeated-root false positives at both endpoints
+R540 exit 0
+python -B experiments/R541/check.py
+PASS AL1-AL2 even and odd residuals
+PASS AL3-AL4 all 32 cube corners, positive-cosine sharp case
+PASS AL3 general control c=0, d=-1/2, squared inverse-image radius 4
+true mass eV, alternative eV, R513 constant, ratio, point threshold, ten-year gate threshold
+7.4e-30 5.08e-29 9.5413641262722e-22 5.8061615294841e-10 5.5398701328762e-31 5.5398701328645e-31
+5.08e-29 7.4e-30 9.5413641244256e-22 5.806161526113e-10 5.5398701285874e-31 5.5398701280397e-31
+PASS AL5
+R541 exit 0
+python -B experiments/R542/check.py
+PASS AM1-AM2 two opposite signs and a separating third cadence
+PASS AM3 two phase branches of the alternating cadence
+PASS AM4 nonzero gate and common calibration per candidate
+PASS AM5 common tick and width equal to one tick
+R542 exit 0
+python -B experiments/R543/check.py
+PASS AN1-AN2 constant shift and transformed proper-time equations
+PASS AN3 phase-independent reconstruction matrix
+PASS AN4 free and unstable controls including forbidden coefficients
+PASS AN5 density-law specialization
+R543 exit 0
+python -B experiments/R544/check.py
+PASS AO1 underdamped frequency and damping equation
+PASS AO2 positive two-component Gram decomposition
+PASS AO3 matched single-field competitor and exact offset sup bound
+PASS AO4 normalized nonnegative gate and closed-error interpretation
+PASS AO5 exact controls, zero branches and small-H limit
+R544 exit 0
+python -B experiments/R545/check.py
+R545 exact checks: PASS
+AP1 expanding oscillator basis and normalized-gate response form PASS
+AP2 exact inverse and deterministic coefficient error radii PASS
+AP3 interval determinant rejection inequality PASS
+AP4 rank-two expanding witness with epsilon=3/(64 pi^2) PASS
+AP5 duplicated-gate singular control PASS
+Scope: algebraic controls only; no data, fit, or experimental claim
+R545 exit 0
+python -B experiments/R546/check.py
+PASS AQ1-AQ2 fractional force, inverse transformation and curvature
+AQ3 log shift, secant C_app/C, local C_app/C 0.00995033085316808 0.985189401109014 0.970493088912852
+PASS AQ4 simultaneous offsets, C=3 b=2 bias=7
+PASS AQ5 turning slope, inflection and three-point affine coincidence
+R546 exit 0
+python -B experiments/R547/check.py
+PASS AR1 exact transformed square and first-order scope
+PASS AR2 linked positive baseline, scale and offset
+PASS AR3 transfer of physical free-offset concealment
+PASS AR4 exact point-error propagation and field-zero branch
+PASS AR5 positive physical and negative algebraic witnesses
+R547 exit 0
+python -B experiments/R548/check.py
+R548 exact checks: PASS
+AS1 exp(Y/k) strict convexity for nonzero signed calibration PASS
+AS2 endpoint chord and mean-dependent bounds PASS
+AS3 optimized mean formula and concavity PASS
+AS4 continuous same-mean counterexample PASS
+AS5 one-percent gap p* = 0.5004145967768085 gap = 1.243789646279732e-5
+Scope: analytical transfer controls only; no empirical convention inferred
+R548 exit 0
+PASS atlas coverage
+PASS declared ancestry and premise differences
+PASS dimensions, guarded equivalence, limits, numerical checks and witnesses
+PASS scoring, validation and generated board
+PASS five frozen advisory packets
+P001/D01 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 9
+P001/F03 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 13
+P022/F04 anchor found 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 proofs/D1-068.md 13
+P018/F03 anchor found 27f8d868ed16cc121bd908dd641cb5859611d6a4 docs/moving-calorimeter.md 11

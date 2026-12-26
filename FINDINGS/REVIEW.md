@@ -531,3 +531,6 @@ The following statements are narrower than their evidence entries. These specifi
 | E-500 | CONDITIONAL | [R543](../experiments/R543/NOTES.md) · [plan](../experiments/R543/PLAN.md) | [Offset symmetry](../experiments/R543/review.md) · continuous record and free calibration |
 | E-501 | CONDITIONAL | [R544](../experiments/R544/NOTES.md) · [plan](../experiments/R544/PLAN.md) | [Hidden mixture](../experiments/R544/review.md) · constant underdamped model and matched gates |
 | E-502 | CONDITIONAL | [R545](../experiments/R545/NOTES.md) · [plan](../experiments/R545/PLAN.md) | [Robust exclusion](../experiments/R545/review.md) · specified dynamics, sufficient rejection only |
+| E-503 | CONDITIONAL | [R546](../experiments/R546/NOTES.md) · [plan](../experiments/R546/PLAN.md) | [Two finite conventions](../experiments/R546/review.md) · signs, origins and calibrated gains |
+| E-504 | CONDITIONAL | [R547](../experiments/R547/NOTES.md) · [plan](../experiments/R547/PLAN.md) | [Positive baseline](../experiments/R547/review.md) · point records and known scale sensitivity |
+| E-505 | CONDITIONAL | [R548](../experiments/R548/NOTES.md) · [plan](../experiments/R548/PLAN.md) | [Averaging gap](../experiments/R548/review.md) · bounded range and normalized nonnegative gates |

@@ -49,6 +49,16 @@ def main():
     require(sp.simplify(sp.exp((Y + shift) / k) - sp.exp(Y / k) * sp.exp(shift / k)) == 0,
             "AS5 additive log offset scaling")
 
+    signed = sp.symbols("signed", real=True, nonzero=True)
+    require(sp.simplify(sp.sinh(-signed)/(-signed) - sp.sinh(signed)/signed) == 0,
+            "AS4 ramp excess is even")
+    for value in (q1, -q1):
+        # The optimizer for the reversed endpoints has complementary weight.
+        opt = sp.log((sp.exp(value)-1)/value)/value
+        require(0 < sp.N(opt, 30) < 1, "AS3 signed one-percent range")
+    relative = sp.N(g1*q1*100, 30)
+    require(abs(relative-sp.Rational("0.000012376118492")) < sp.Rational(1,10**15),
+            "AS5 relative gap at the absolute optimizer")
     print("R548 exact checks: PASS")
     print("AS1 exp(Y/k) strict convexity for nonzero signed calibration PASS")
     print("AS2 endpoint chord and mean-dependent bounds PASS")

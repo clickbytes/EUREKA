@@ -44,14 +44,14 @@ def main():
     require(sp.trigsimp(sp.expand_trig(qosc - Bosc * (1 + xone**2 / 2))) == 0,
             "AR5 exact positive-baseline scale-record match")
 
-    # Negative algebraic witness: positive q but a negative e^(2t) coefficient.
+    # Negative algebraic witness: positive q but a negative e^(2 tau) coefficient.
     tau = sp.symbols("tau", real=True)
     zbad = -sp.exp(2 * tau) / 10
     qbad = 10 * (1 + zbad / 2)
     require(sp.simplify(sp.diff(qbad, tau, 2) - 4 * (qbad - 10)) == 0,
             "AR5 negative exponential mode is an induced-equation solution")
-    # Any candidate real field square for Q=-1 is A+P e^(2t)+R e^(-2t), P,R>=0;
-    # qbad's e^(2t) coefficient is strictly negative, unchanged in sign by B'>0.
+    # Any candidate real field square for Q T^2=-1 is A+P e^(2 tau)+R e^(-2 tau), P,R>=0;
+    # qbad's e^(2 tau) coefficient is strictly negative, unchanged in sign by B'>0.
     coeff_bad = sp.expand(qbad).coeff(sp.exp(2 * tau))
     require(coeff_bad == -sp.Rational(1, 2), "AR5 obstruction has negative growing-mode coefficient")
     require(1 - sp.exp(2) / 20 > 0, "AR5 scale remains positive on [0,1]")
