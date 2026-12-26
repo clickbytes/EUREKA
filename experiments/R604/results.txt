@@ -1,0 +1,7 @@
+PASS P188 ordered projective determinant and maximizing polynomial
+PASS D5-03 electromagnetic tangent escape
+PASS D5-01 reciprocal recoil orientations
+PASS D6-01 reduced-mass Hessian
+PASS D2-02 oriented path support
+P188 equal spacing, discrepancy, prospective fraction, D5-03 center-held alias 2.0000000E-2 1.401968274E-15 4.381150857E-17 1.088139078E-7
+P188 equal spacing, discrepancy, prospective fraction, D5-03 center-held alias 1.7200000E-21 1.036895735E-53 3.240299173E-55 8.047875744E-46

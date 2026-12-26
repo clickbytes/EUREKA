@@ -1,0 +1,47 @@
+# R604 · Independent challenge to the signed fall path
+
+[Question 5](PLAN.md) · [D2-02](D2-02.md). EUREKA 7fb6334, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4 S2–S3. Internal analytical challenge by stars77. I challenged the endpoint substitution, constructed a finite-step transfer correction and retained both charged channels during electric-field removal. No simulation, raw mission reconstruction or force calibration against a predicted chord.
+
+## Rest release and finite transport
+
+The [pinned S3 proof](../../related/SPECIAL-THEORY-OF-OBJECTIVITY/proofs/scale.py#L1) uses a mass-dependent rest action. With h outward, differentiating momentum for $L=m(h)v^2/2-m(h)c^2$ gives $\ddot h=-(c^2+v^2/2)\partial_h\ln m$ in this one-dimensional stationary model. On release the inward acceleration is $c^2\partial_h\ln m$. A moving release therefore needs its own correction, as do detector fields and coordinate transport. Relativistic corrections to the action are outside that expression. A $10^{-15}\ {\rm m\,s^{-2}}$ difference divided by $c^2$ gives about $1.11265\times10^{-32}\ {\rm m^{-1}}$. Integration with a signed distance in metres gives the log of a positive dimensionless ratio. This orientation and the subtraction order agree with the path card.
+
+For any smooth positive ratio y with endpoints $y_i,y_j$, let $U=\int_i^j G_{Hp}\,dh$. At stationary common supports the exact finite result is
+$$\Delta y=y_i(\exp U-1),\qquad \int_i^j yG_{Hp}\,dh=y_i(\exp U-1).$$
+The unweighted integral times the first level omits $y_i(\exp U-1-U)$, nonnegative for either signed U and bounded by $y_i U^2 e^{|U|}/2$. For the x reader a separate correction uses $V=\int G_{ep}\,dh$. Thus raw $U/V$ generally differs from the native level slope even under exact affinity. If only one anchor per channel is used, propagate the same anchored exponential to all downstream supports. If both endpoints were used to set U, its reuse gives no independent acquisition. A closed contour requires a corrected **vector** derivative dotted into the path element or one consistent one-dimensional height chart. A height projection alone misses horizontal work on a path with transverse variation.
+
+For independent verification write point binding $b=L-L/(1+x)$. Subtracting its two endpoint values gives
+$$\Delta b=L\Delta x/[(1+x_i)(1+x_j)].$$
+The resulting mass slope is $1-L/[(1+x_i)(1+x_j)]$. Adjacent slopes differ by $L(x_3-x_1)/\prod_i(1+x_i)>0$ on ascending x. The orientation reverses when the order of the sections reverses. For middle minus endpoint mean of **binding** the signed excess equals the chord minus middle **mass**. The weight of an in-between reading in height need not equal its interpolation weight in x. A site with reversal in the interior is allowed, but an endpoint pair with equal x cannot price a slope. On the symmetric returning excursion the two segment slopes repeat. For a common nonzero external x shift but constant neutral ratio, the second weighted force integral vanishes. The chord test requires two incompatible slopes, not a single live drive.
+
+## Sharp interpolation and supports
+
+For exact $x_1<x_2<x_3$ let $h=x_2-x_1$, $j=x_3-x_2$ in reader units and $D=[j y_1+h y_3]/(h+j)-y_2$. The full interpolation polynomial is the endpoint chord plus
+$$\frac{D}{h j}(x-x_1)(x-x_3).$$
+Its second derivative is exactly $2D/(h j)$. Every competing twice differentiable fit has the same second derivative somewhere by two applications of Rolle to the difference. A direct positivity test for $D>0$ is to check the vertex at $(x_1+x_3)/2-(y_3-y_1)hj/[2D(h+j)]$ if inside the hull, plus both endpoints. When $D\le0$ the endpoints suffice. For the point law the derivative perturbation at the worst endpoint is $L(x_3-x_1)/\prod_i(1+x_i)$, less than $L(x_3-x_1)$. The positive-slope and positive-level argument passes on the declared narrow branch. For uncertain levels a box estimate for the reduced curvature remains a lower bound if the minimizing corners violate positivity. Exact attainment requires a live interpolation at the selected corners.
+
+At held x the signed support of D has radius $(jE_1+hE_3)/(h+j)+E_2$ for an independent rectangle. A common shift of all three levels cancels. Tilting the common level by a term linear in the **registered x** also cancels. The price for oriented path boxes follows by projecting an error rectangle onto $(1,-B)$, giving $e_n+|B| e_w$. In particular when $\hat w=0=e_w$ and $|\hat n|>e_n$, every finite B is rejected. With $\hat w=0,e_w>0$ sufficiently large absolute B can remove an individual residual. Two independent sections can require incompatible B signs. A vertical print is a distinct chart only if the underlying material premises permit the x branch to become constant. At a shared second endpoint a single y shift affects the first section positively and the second negatively. Giving each segment its own unlinked endpoint may hide failure. For example $x=(1,2,3)$, $y=(2,3,5)$ with exact outer y and a live common middle y allowed to vary only between 3 and 3.4, permit the first slope between 1 and 1.4 and the second between 1.6 and 2, already disjoint. At a common range 3 to 3.5 both touch at 1.5. More generally shared endpoint cancellation imposes the outer slope directly. The printed chord and native level pricing are consistent with this requirement.
+
+With a normalized signed reduction, the total derivative budget of a dark denominator and a nonzero numerator can indeed coexist. At distinct x but the same positive derivative q, the difference of the two x rows vanishes. The derivative of the y response $1-L/(1+x)^2$ increases strictly with x, so its matched contrast remains live. This construction needs distinct live epochs or supports. A stationary point probed twice in the same held frame cannot realize two different x values at identical position. The path sign and time alias in L5–L6 both pass. On a moving trajectory $d\ln y=G_{Hp}dh+\partial_t\ln y\,dt$ only after removing any other local state coordinates. Spatially smeared measurements also require the unaveraged product or a separately held covariance allowance.
+
+## Charge-correlated hostile control
+
+Let $\Phi$ be the electric potential in volts, $E=\partial_h\Phi$ so that E is the inward electric force per positive elementary charge. Divide the electrostatic acceleration by $c^2$ as for gravity. In the ideal neutral hydrogen, electron and proton comparison the observed gradients have the single-field addition
+$$
+\binom{\tilde G_{ep}}{\tilde G_{Hp}}
+=\binom{G_{ep}}{G_{Hp}}
+-\frac{eE}{m_p c^2}\binom{1+1/x}{1}.
+$$
+The ion charge sign enters twice through opposite electron and proton charges in the upper row. For separately held x the combination
+$$\tilde G_{Hp}-\frac{x}{1+x}\tilde G_{ep}=G_{Hp}-\frac{x}{1+x}G_{ep}=\partial_h\ln\frac{y}{1+x}$$
+removes this one electrostatic direction exactly at a matched node. It preserves a derivative of **fractional** binding, not the two individual free force rows. In the point chart the surviving derivative is
+$$-\frac{L(1-x)}{(1+x)^2y}\partial_h x.$$
+It vanishes at x one despite nonzero binding. In the affine rival $y=A+Bx$ it is $(B-A)\partial_h x/[(1+x)y]$, also generally nonzero. A live control alone cannot establish curvature. The two independent histories can be forged by a free electric field plus a free neutral-specific projected force in Newtons. Choose E from the upper equation first, then choose the extra H force as $m_H c^2$ times the remaining lower residual. If a truly common E is the only free nuisance, the lower row cannot be assigned independently.
+
+For finite gates with separate masks $W_1,W_2$ and $\lambda=x/(1+x)$, applying $W_2$ to the lower reading and $W_1$ to the instantaneously scaled upper reading leaves
+$$-\frac{e}{c^2}(W_2-W_1)(E/m_p).$$
+For a held field-to-mass amplitude bound H this exact absolute price is $eH\|W_2-W_1\|_{\rm TV}/c^2$ in the unconstrained history box, with the full variation norm. The signs of the mask difference give the adverse field history up to a global reversal. Multiplication by lambda must precede signed filtering. Ordinary electric polarity alone, mixed velocity masks, forces on induced moments and unbounded magnetic response leave the two-row cancellation open. A held corrected charge comparison remains a genuine acquisition demand.
+
+[Zheng et al., p. 4, Fig. 1](https://arxiv.org/pdf/2207.07145#page=4) describe a vertical $^{87}\mathrm{Sr}$ ensemble geometry with five groups and 2.5 mm adjacent spacing. [MICROSCOPE, pp. 2 and 5, Table I and Eq. 5](https://arxiv.org/pdf/2209.15487#page=5) describe the relative acceleration of electrostatically controlled metallic test masses with Pt/Rh and Ti alloy composition. Neither record supplies the signed electron, proton and neutral release rows over the same source supports. The review uses those papers for instrument scope.
+
+**Decision.** The finite identities, curvature lower support, denominator obstruction and common charged-force warning pass under their stated conditions. This challenge adds a one-field projection left after relaxing an independently measured electric potential. It requires the absolute x and aligned masks and loses the complete two-channel reconstruction. Price preparation-dependent forces and hold the reference excursion independently before invoking the chord. The matched rest-response scalar survives. No phase histories, empirical contradiction or author acceptance are claimed.
