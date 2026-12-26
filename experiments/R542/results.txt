@@ -1,0 +1,4 @@
+PASS AM1-AM2 two opposite signs and a separating third cadence
+PASS AM3 two phase branches of the alternating cadence
+PASS AM4 nonzero gate and common calibration per candidate
+PASS AM5 common tick and width equal to one tick
