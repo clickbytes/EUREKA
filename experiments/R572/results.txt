@@ -1,0 +1,9 @@
+Python: 3.12.16
+SymPy: 1.14.0
+Commit: 5000de56eb5b03b0ced3fca8dc872dec37c2e99f
+Command: .venv/bin/python -B experiments/R572/check.py
+Full result:
+PASS Newton determinant / divided-difference identities (k=2,3)
+PASS affine annihilation and strictly ordered positive Vandermonde
+Exit status: 0
+Failures: none. A draft control's invalid arithmetic-mean derivative comparison was removed before replay; it was not run as a failed check.

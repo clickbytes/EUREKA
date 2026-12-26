@@ -1,0 +1,5 @@
+PASS BR1 affine gate image and finite-aperture correction
+PASS BR2 translation equivariance and noncommutation witness; order/Lipschitz proof recorded in notes
+PASS BR3 affine-annihilating invariant uses gate-image comparator
+PASS BR4 unmatched-support timing counterexample
+PASS BR5 constant-k nonlinear transfer cumulant and exact symmetric witness
