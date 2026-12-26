@@ -1,0 +1,5 @@
+PASS signed shape, four- and five-radius identities, cubic false pass and inverse limb
+PASS divided curvature, range imitator, central sign and optical weights
+PASS Schwarz four table rows, two covariance channels, BIPM eight transfers and one signed contrast
+PASS digitized force ratio, inverse-distance transfer cost and bounded corner
+PASS five eleven-level records and local destinations
