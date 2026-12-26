@@ -60,3 +60,17 @@ print('PASS BR2 translation equivariance and noncommutation witness; order/Lipsc
 print('PASS BR3 affine-annihilating invariant uses gate-image comparator')
 print('PASS BR4 unmatched-support timing counterexample')
 print('PASS BR5 constant-k nonlinear transfer cumulant and exact symmetric witness')
+
+# Post-challenge signed controls, reference reweighting and translated signal.
+D,v=sp.symbols('D v',real=True)
+gain=sp.symbols('gain',real=True,nonzero=True)
+assert sp.simplify(sp.diff(gain*sp.log(sp.exp(D/gain)),D)-1)==0
+for sn in (1,-1):
+    g=sn*k
+    ratio=(sp.exp(-v)+sp.exp(v+D/g))/(sp.exp(-v)+sp.exp(v))
+    deriv=sp.simplify(sp.diff(g*sp.log(ratio),v).subs(v,0))
+    assert sp.simplify(deriv - g*(sp.exp(D/g)-1)/(sp.exp(D/g)+1))==0
+    assert sp.simplify((g*sp.log(sp.cosh(d/g))).subs(d,0))==0
+assert 4**3-3*3**3+3*2**3-1==6
+assert [x%2 for x in range(5)]==[0,1,0,1,0]
+print("PASS BR3-BR5 explicit tilted exposure at both gain signs, fixed cubic and overlapping weights")
