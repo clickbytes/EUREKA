@@ -68,3 +68,5 @@ git diff --check 1e06094
 ~~~
 
 The R546 source lookup first tried the root, then found docs/theory.md at the pinned commit. The R547 draft divided by the clock baseline twice and mis-signed a negative example. Both were corrected before this replay. R548 records the stalled symbolic simplification and the closed-form substitution. The local link check initially parsed the matrix evaluation in R538 as a relative link. The text was disambiguated. A preliminary evidence scan ran before the R547 run record was ready. The complete scan uses the final 35 records.
+
+Final post-review repetition at d616cd17525fc4d94c883e5df000bf308e32556c on 26 December 2026, 02:20:08–02:20:33 UTC. All 34 scripts, atlas coverage, comparison board and B02 passed again after R547's unit annotations and R548's additional controls. The full log matches targeted.txt byte for byte except the first line containing the checked commit. The final index and link pass checked one plan, note, run and review per ID, unique evidence and review rows, study links from the report and 471 added local Markdown destinations. The links check covers paths, excluding remote URLs and section anchors.
