@@ -1,0 +1,11 @@
+# R589 · B · Which material parameters survive elimination?
+
+2026-12-26. Session 76. E-545. EUREKA f9d03136368e7aef82a269f75a121dedfbb97a58, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4 S2 and R304, R302, R303, R306, R307, R314. R588, the finite watermarks of session 75, owner example with D5-01 and D7-01, existing reported data and calibrations are known. Compare with campaign A in its proper late reference. Preserve R587 for N12. No simulation.
+
+- D6-01. Remove the proton-share estimate from the two-scale mass and seek a degeneracy at fixed measured mass. A separately calibrated nonconforming slope would reject fixed shares.
+- D5-01. Derive line ratio, held nuclear mass convention and zero branches. A matched isotope record outside declared recoil and size uncertainties rejects the model. Never enter an isotope fit as an independent proton mass.
+- D5-02. Compare atomic length with the reciprocal transition at the same time and species. An independent length mismatch challenges Coulomb dynamics. Reject a tabulated constant generated from the same energies as an extra reader.
+- D9-01. Use lattice occupancy and cell size to challenge a density closure. Test correlated sphere data, leaving defects and shape variable. Independent mass outside the corrected count rejects the composition assumption.
+- D9-02. Compare an actual transit and geometry with a specified directional restoring modulus under small strain. Seek a closure-free relation. Unknown stiffness and thermal sign changes must be retained. Remove stiffness, ion spacing and gravity separately. Acoustic speed inferred from this modulus cannot validate that same modulus.
+
+Local proper SI ratios or hbar=c=1, fixed couplings and reference velocity stated per comparison. Use at most four new primary material sources, validated URL and precise location. Prior card numbers are context. Published central arithmetic only. Freeze before selecting new inputs. Reject a prior-free identity when two allowed models differ. Try eliminating using hydrogen, lattice and D7. Preserve shared instrument errors, exact singularities and a rival with identical sensitivity. Execute .venv/bin/python -B experiments/R589/check.py and challenge independently. Stop with the five decisions, no new constitutive law by fiat. Record drawbacks in RUN-001.md.
