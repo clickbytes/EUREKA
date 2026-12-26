@@ -1,0 +1,13 @@
+PASS P1–P2 signs and rounded optical input checks
+K, fixed-alpha absolute two-error benchmark 0.954 103.77358490566037
+2021 maximum additive envelope per |A| 3.3542976939203353
+2023 maximum additive envelope per |A| 0.7127882599580713
+K, fixed-alpha absolute two-error benchmark 0.909 108.91089108910892
+2021 maximum additive envelope per |A| 3.5203520352035205
+2023 maximum additive envelope per |A| 0.7480748074807481
+K, fixed-alpha absolute two-error benchmark 0.893 110.86226203807391
+2021 maximum additive envelope per |A| 3.5834266517357225
+2023 maximum additive envelope per |A| 0.761478163493841
+P4 difference of illustrative secants, optical minus Cs 59081 4598/1461
+P4 difference of illustrative secants, optical minus Cs 59900 6236/1461
+PASS R518
