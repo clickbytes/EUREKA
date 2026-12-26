@@ -1,0 +1,58 @@
+PASS E five transfers, review inputs and evidence versions
+PASS F five transfers, review inputs and evidence versions
+PASS G five transfers, review inputs and evidence versions
+PASS H five transfers, review inputs and evidence versions
+PASS I five transfers, review inputs and evidence versions
+PASS J five transfers, review inputs and evidence versions
+PASS K five transfers, review inputs and evidence versions
+PASS upstream gain, isolated changes, reordered keys, wrong sign, duplicates and missing scope
+PASS K shared decision, isolated optical input and common challenge
+# Pinned intake
+
+4b0c3eb8189919d17ad906390b91bd4c73599a72
+
+27f8d868ed16cc121bd908dd641cb5859611d6a4
+
+45 aliases, 118 reviewed fields, 42 nonempty silent_on values.
+{'IDENTICAL': 4, 'RESPONDS': 23, 'REWRITTEN': 5, 'SILENT': 13}
+[45, 45, 28, 0]
+Annex row differences after transcription correction: 0.
+All note and reviewed paths resolve at the input commit. Unknown keys stay absent. Two extractions agree.
+No physical claim is promoted by this check.
+REJECT dangling parent
+REJECT bad physical dimension
+REJECT cycle
+REJECT mixed units
+REJECT formula call
+REJECT QCD vs cosmic
+REJECT unregistered log branch
+REJECT duplicated keys
+REJECT alias collision
+REJECT batch mismatch
+REJECT missing equation
+REJECT orphan dimension fragment
+PASS transitive freshness, reordered serialization, historical retention
+PASS 20 targets, 11 levels, 22 typed equations, 40 provisional fields, 1435 budget
+PASS physical challenge 0.002973387044922227 2.0775340744678905
+REJECT log sensitivity
+REJECT isotope ratio
+REJECT isotope gates
+REJECT wrong target
+REJECT gravitational parameter units
+REJECT missing hold
+REJECT incompatible epochs
+REJECT different kernels
+REJECT sensitivity mismatch
+PASS local Markdown destinations in all generated views
+# What changed relative to Annex A?
+
+Input 4b0c3eb8189919d17ad906390b91bd4c73599a72
+
+Comparison 251dc6dd9db20afed5e04c5f841c20843d1a44aa
+
+Changed aliases including linked evidence 0
+
+Raw D files changed []
+
+New study dossiers are overlays. Retain the old reviews at their old pin.
+PASS view equality, closed aliases, source traces, dossier dependency freshness and local Markdown links

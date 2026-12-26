@@ -1,6 +1,8 @@
 # EUREKA
 
-[STO-Atlas](https://github.com/clickbytes/STO-Atlas) · [Reader decisions](https://github.com/clickbytes/STO-Atlas/blob/41c166a/generated/decisions.md) · [Scientific evidence](FINDINGS/session-76.md)
+[Session 77 · A unique range and the terrestrial sensitivity limit](FINDINGS/session-77.md)
+
+[STO-Atlas](https://github.com/clickbytes/STO-Atlas) · [55 reader questions](https://github.com/clickbytes/STO-Atlas/blob/542fd306ce64fb00f13c92e71190e4ee8c5cacc4/generated/history.md) · [Terrestrial decision](experiments/R598/TRANSFER.md)
 
 For a local catalogue use a full EUREKA history and run these two commands from the repository root.
 

@@ -1,5 +1,7 @@
 # Research findings
 
+[Session 77 · A unique range and the terrestrial sensitivity limit](session-77.md)
+
 [Session 76 · STO-Atlas, twenty measurement paths and the matched scalar rival](session-76.md)
 
 [Session 75 · Four readings fit, the fifth excludes one field](session-75.md) · [P188](../papers/P188/paper.pdf) · [Two finite N12 laws](../experiments/R586/NOTES.md) · [Measured margin](../experiments/R577/NOTES.md)
