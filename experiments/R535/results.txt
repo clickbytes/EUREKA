@@ -1,0 +1,4 @@
+PASS AF1-AF2 symmetric square and adjoint boundary terms
+PASS AF3 offset weights [2/35, 3/35]
+PASS AF4-AF5 residuals 3/9800 8/3675 hidden t**2 - 64*t/9
+PASS offset-free combined weight nonzero
