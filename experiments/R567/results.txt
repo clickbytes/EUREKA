@@ -1,0 +1,6 @@
+PASS exact b and positive regular branch controls
+cubic coefficient q3 = -4*(336*beta**3*d**2 - 24*beta**3 - 108*beta**2*d**2 - 7*beta + 3)/(3*(-4*beta + 27*d**2 - 6))
+tc_years = 9671612265.08 N_per_year2 = 7.63309130105e-23
+omega endpoints per year = 3.54788814685e-7 2.43557726838e-6
+conditional A = N/[2 omega^2(1+9b)]
+support radius in x = d/40; per-side budget = A*d^3/8
