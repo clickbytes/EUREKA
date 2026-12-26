@@ -1,0 +1,5 @@
+PASS 100 linked inequalities per profile, feasible gain, five centers and masked-marker endpoints
+PASS shift monotonicity, log gradient and two shared-origin brackets
+PASS sphere response, axial witness and support with known first moment
+PASS signed filter, curvature cost, subtraction null and three-marker projection
+PASS five dossiers, eleven scopes and local references
