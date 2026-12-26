@@ -1,0 +1,3 @@
+PASS X1 projection ranks 0 through 3, either sign
+PASS X2-X3 unit transformation, characteristic and support algebra
+PASS X4-X5 affine control and incompatible one-sided curvatures
