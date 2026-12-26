@@ -10,7 +10,7 @@ Use one dimensionless log ratio y in co-located proper time t. In the undamped c
 y(t)=y_*+U\cos^2(\omega t+\psi),\qquad U>0,\quad \omega>0.
 \]
 
-Here U and y are dimensionless, ω has units of inverse time, the phase ψ is arbitrary, and the kinetic/curvature benchmark is N=2ω²U with units of inverse time squared. No exposure or clock response is built into U. A rate kernel w(t) is nonnegative, normalized by ∫w(t)dt=1, and has units of inverse time.
+Here U and y are dimensionless, ω has units of inverse time, the phase ψ is arbitrary, and the kinetic/curvature benchmark is N=2ω²U with units of inverse time squared. No exposure or clock response is built into U. A rate kernel w(t) is nonnegative, normalized by ∫w(t)dt=1, and has units of inverse time. The exact transfer identity needs only normalization; the moment bounds below additionally assume finite m₁ and m₂.
 
 ## AC1 · Sharp instantaneous derivative and curvature
 
@@ -99,6 +99,6 @@ A small absolute bias need not give a finite relative error. Take one top-hat of
 
 which is nonzero for generic Δ. The absolute bias can be arbitrarily small as Δ→0; the relative error is undefined at D₀=0 and diverges along phases with D₀→0 while the fixed-window bias remains nonzero.
 
-An uncalibrated alpha response is a separate obstruction. If the measured log ratio is Y=ku+Aαℓ(t), where ℓ=ln α and Aα is an unknown or unbounded response, the slope includes Aαℓ̇. For the smooth witness ℓ(t)=ℓ₀+qαt²/2, two symmetric equal windows centered at c₁,c₂ have alpha-slope difference Aαqα(c₂−c₁). With no bound or independent measurement for Aαqα, that difference can mimic any oscillator window bias. The harmonic transfer calculation constrains only the specified component ku; it cannot assign a measured bias to u while alpha curvature is unrestricted.
+An uncalibrated alpha response is a separate obstruction. If the measured log ratio is Y=ku+Aαℓ(t), where ℓ=ln α is dimensionless and Aα is a dimensionless unknown or unbounded response, the slope includes Aαℓ̇. For the smooth witness ℓ(t)=ℓ₀+qαt²/2, qα has units time⁻². Two symmetric equal windows centered at c₁,c₂ have alpha-slope difference Aαqα(c₂−c₁), which has units time⁻¹. With no bound or independent measurement for Aαqα, that difference can mimic any oscillator window bias. The harmonic transfer calculation constrains only the specified component ku; it cannot assign a measured bias to u while alpha curvature is unrestricted.
 
 Reproduce with `.venv/bin/python -B experiments/R531/check.py`. The checker verifies the exact transfer identities and evaluates the small biases stably; it performs no fit, phase scan, or simulation.

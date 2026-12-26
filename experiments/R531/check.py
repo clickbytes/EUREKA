@@ -70,7 +70,7 @@ def one_minus_sinc(z):
         k += 1
     return total
 
-print('N, N5, N/N5', mp.nstr(N, 14), mp.nstr(N5, 14), mp.nstr(N/N5, 14))
+print('N [yr^-2], N5 [yr^-1], N*10yr/N5', mp.nstr(N, 14), mp.nstr(N5, 14), mp.nstr(N*10/N5, 14))
 for mass_text in ('7.4e-30', '5.08e-29'):
     mass = mp.mpf(mass_text)
     omega = mass*SEC_PER_YEAR/HBAR
