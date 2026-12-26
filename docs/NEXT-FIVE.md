@@ -60,7 +60,7 @@ Extend cell calibration to uncertain networks.
 
 Which time weight minimizes worst-case pressure error?
 
-Compare clamped weights at fixed duration. Keep lab time distinct from mass-weighted proper time (R178) and specify whether energy is fixed on each segment (R179). R515 and R523 distinguish a reading gate from a fitted slope kernel. Track support and the dual norm of the actual pressure functional before transferring any error budget. R572 allows arbitrary ordered positive supports for arithmetic levels. R578 exhibits a finite-width false rejection for a log after averaging a ratio. R583 requires the common translated relative profile for the nonlinear fit. Keep each instrument transfer in the weight design.
+Compare clamped weights at fixed duration. Keep lab time distinct from mass-weighted proper time (R178) and specify whether energy is fixed on each segment (R179). R515 and R523 distinguish a reading gate from a fitted slope kernel. Track support and the dual norm of the actual pressure functional before transferring any error budget. R572 allows arbitrary ordered positive supports for arithmetic levels. R578 exhibits a finite-width false rejection for a log after averaging a ratio. R583 requires the common translated relative profile for the nonlinear fit. Keep each instrument transfer in the weight design. R590 C1–C5 retain a moving surface, the material stress and the thermal path. A mass rate supplies no force variance without the directional second moment. Use separate positive response and signed reduction stages as in R591.
 
 ### [P095/F05](../papers/P095/registry.json) · 0.810
 
@@ -72,4 +72,4 @@ Test rank across velocities. Separate frame changes, path sampling (R175), movin
 
 Which correlated drift patterns collapse the R156 separation margin?
 
-Project one shared error vector through all readings. R514 and R520 separate free per-epoch drift from one shared fitted slope. Rebuild the raw offset and drift constraints for R156 before projecting channels. A sufficient projection test need not be sharp. R577 gives a dual five-level margin for a witness fixed before the perturbation. R586 requires a shared affine line image. Recompute the support with the actual joint clock, drift and gate-error order.
+Project one shared error vector through all readings. R514 and R520 separate free per-epoch drift from one shared fitted slope. Rebuild the raw offset and drift constraints for R156 before projecting channels. A sufficient projection test need not be sharp. R577 gives a dual five-level margin for a witness fixed before the perturbation. R586 requires a shared affine line image. Recompute the support with the actual joint clock, drift and gate-error order. R588 separates calibration of a point mass from a maximum. R589 removes a duplicated material direction. R591 requires the covariance on a common signed timing and potential kernel. Check support mismatch before pricing a clock residual.

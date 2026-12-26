@@ -1,0 +1,6 @@
+PASS historical scope fixed, L0 to L10 in all five notes
+PASS D7-01 binary mass, ideal ceiling and composition-dependent fraction 1.0177733416323351 1.4352927233407018 0.7091050662219108
+PASS D7-02 instantaneous power and constant-history illustration 3.826969391606628e+26
+PASS D7-03 finite phase integral, initial rate error and template scale
+PASS D7-04 conditional power, two input cost and opacity-conditioned proxy 3.72500537897907e+38 0.1075917917549912 1.4900975440161617
+PASS D7-05 range in microseconds, orbital function and central mass, support alias 1.2461492097532407 0.002973387044922227 2.0775340744678905
