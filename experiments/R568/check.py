@@ -43,3 +43,20 @@ weights = [s.Rational(-1,12), s.Rational(1,6), s.Rational(-1,6), s.Rational(1,12
 assert s.simplify(sum(a*v for a,v in zip(weights, vals))) == 1
 print("PASS BM4 exact control: symmetric four-reading contrast survives floating baseline and linear drift")
 print("R568 complete: 5 frozen targets covered; symbolic controls only")
+
+# Post-review exact global optimization and equal-spacing control.
+r=s.symbols('r',positive=True)
+outer=8-6*r**2+2*r**3
+middle=4*r**3
+assert s.expand(outer-middle-2*(1-r)*(r+2)**2)==0
+assert s.expand(outer.diff(r)-6*r*(r-2))==0
+assert outer.subs(r,1)==middle.subs(r,1)==4
+for centers,lin,gap in [([-2,-1,1,2],-3,4),
+      ([-2,-s.Rational(2,3),s.Rational(2,3),2],-s.Rational(28,9),s.Rational(32,9))]:
+    v=[s.expand(u**3+lin*u) for u in centers]
+    assert [v[j+1]-v[j] for j in range(3)]==[gap,-gap,gap]
+assert s.Rational(4)/(s.Rational(32,9))==s.Rational(9,8)
+g=lambda u:u**3-3*u
+assert g(s.Rational(39,20))>s.Rational(3,2)
+assert max(g(s.Rational(19,20)),g(s.Rational(21,20)))<-s.Rational(3,2)
+print("PASS corrected maximum gap 4 and equal-spacing optimum 32/9, edge controls")

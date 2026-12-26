@@ -1,6 +1,6 @@
 # R567 · Local mass witness under the conditional energy normalization
 
-E-524 · Session 75 · execution at `fa5de0413608d4588228b06740c3a5d8e4b70ccc`. The committed plan was read. Execution follows the user's more specific local_mass witness and four gate centers; this is recorded as a scope deviation because PLAN.md names a broader R565 transfer. Conditional algebra only; no empirical identification.
+E-524 · 2026-12-26 · [Plan](PLAN.md) at fa5de04 · [Controls](check.py) · [Run record](RUN-001.md) · [Complete output](results.txt) · [Review](review.md). Conditional local-scale comparison for the regular R565 pair.
 
 ## Model, units and signed parameter domain
 
@@ -18,16 +18,43 @@ On \(0<\beta\le10^{-3}\), \(16\beta^2\le d\le10^{-2}\), both numerator and denom
 
 The factor 9 is the squared frequency ratio. This fixes a conditional amplitude; it does not supply an observation or a lower bound for real fields.
 
-## Five frozen targets
+## BL1 · Frequency and envelope bookkeeping
 
-**BL1, parameter map.** R513's illustrative mass labels convert by \(\omega=m/\hbar\). With its Julian year and \(\hbar\), \(\omega=3.54788814685\times10^{-7}\) to \(2.43557726838\times10^{-6}\ {\rm yr}^{-1}\). For R513's illustrative matter clock \(H_0=67.4/(977.8\times10^9)\ {\rm yr}^{-1}\), \(t_c=2/(3H_0)=9.67161226508\times10^9\) yr. The phase condition is an integer-cycle-plus-quarter-cycle condition. These are unit conversions and a declared model epoch, not measured frequencies or an age determination.
+Use the [R565](../R565/NOTES.md) positive pair at 6d6221a and the illustrative constants of [R511](../R511/NOTES.md) and [R513](../R513/check.py) at EUREKA 6507683. Write $H_*=67.4/(977.8\times10^9)$ per Julian year. The putative matter clock gives $t_c=2/(3H_*)$ near 9.67 billion years. For each preselected total central span $2L$ use
 
-**BL2, exact gate geometry.** Centers are \(t_c+(-L,-L/2,L/2,L)\), with normalized nonnegative exposure supported within radius \(L/40\) about each center. Consequently the phase support radius is \(\omega L/40=d/40\); the gate centers themselves are at dimensionless offsets \((-d,-d/2,d/2,d)\). A constant \(y_0\) cancels from every difference. The supplied \(b(\beta,d)\) and the phase choice are the development witness for R565's alternating cubic contrast, whose center-only distance target is \(A d^3/2\). The exposure uncertainty is handled below rather than treating centers as point readings.
+$$\omega=\frac{1200\pi+\pi/4}{t_c},\quad
+\beta=\frac{1}{2\omega t_c},\qquad d=\omega L,\qquad
+N=6H_*^2(0.315)(0.0085).$$
 
-**BL3, normalization and required per-reading error.** If the two closed hypothesis sets each have deterministic per-reading error \(\epsilon\), a sufficient exclusion condition from a model distance \(D\) is \(D>2\epsilon\). Charging each side \(A d^3/8\) for exposure support leaves center-distance margin \(A d^3/2-2(A d^3/8)=A d^3/4\). Thus sufficient is \(2\epsilon<A d^3/4\), or \(\epsilon<A d^3/8\), provided the R565 center-distance bound applies to the signed parameter choice above. Equivalently \(\epsilon < N d^3/[16\omega^2(1+9b)]\). This is a sufficient margin, not an upper obstruction and not a measured capability. At 10- and 40-year full gate spans set \(L=5,20\) yr respectively, so \(d=\omega L\); for the endpoint masses the values are \(d=1.77394\times10^{-6},1.21779\times10^{-5}\) (10 yr span) and four times these (40 yr span). The resulting tolerance depends on \(b\) through the declared \(\beta,d\), and scales as \(d^3/\omega^2\). No drift-per-year limit is substituted for a point error.
+All angular frequencies use radians per year. The conversion $m=\hbar\omega$ in the stated natural-unit convention gives approximately $8.13\times10^{-30}$ and $2.44\times10^{-29}$ eV for the pair. Both lie inside the conditional R513 labels. This relies on a freely oscillating homogeneous field and fixed expansion. $N\simeq7.63\times10^{-23}$ yr$^{-2}$ is an assumed combined response budget. Using it for two fields needs the explicit gain relation in the plan. The initial weights would have squared ratio $9b$ in calibrated field units when extrapolating the two regular branches. One cannot read b directly as an initial amplitude ratio.
 
-**BL4, slope and gain fragility.** Let \(r(x)\) be the dimensionless local residual after removing the fitted constant, with \(x=2\omega(t-t_c)\); write its residual linear coefficient as \(s_x\), so locally \(r(x)=r(0)+s_xx+\cdots\). At the outer gates \(|x|=2d\), a sufficient small-error condition to keep the slope contribution below the per-side exposure budget is \(2d|s_x|\le A d^3/8\), i.e. \(|s_x|\le A d^2/16\). A fractional calibrated gain error \(g\) on a response of scale at most \(A\) is similarly safe under \(|g|\le d^3/8\). For a timing offset \(\delta t\), the exact first-order condition is \(2\omega|\delta t|\,\sup|r'(x)|\le A d^3/8\); hence \(|\delta t|\le A d^3/[16\omega\sup|r'|]\) on the stated support. These are conservative local sufficient bounds. The derivative supremum must be bounded over the actual calibration interval; no unprovided timing precision is inferred. A shared unknown constant clock zero is absorbed by \(y_0\), but a timing error changes phase and envelope and is not.
+## BL2 · Exposure centers and widths
 
-**BL5, physical feasibility boundary.** R513's 7.4e−30 to 5.08e−29 eV masses are illustrative conditional labels only. The tiny phase spans and cubic tolerances above do not establish that the real clock has the assumed square response, common-sign sensitivity, coherent frequencies, matter-era proper-time law, calibrated gain, or matched exposure kernels. No empirical comparison is made because no stored record here is shown to have the same dimensionless log-response units, time support, and covariance. The feasibility obstruction is the missing transfer from this conditional oscillator normalization to an actual co-sited, calibrated local clock record.
+The proper centers are at $t_c+(-L,-L/2,L/2,L)$. Each support radius is at most $L/40$ and the largest full width is $L/20$. With $x=2\omega(t-t_c)$ the radius in x is $d/20$. In the half-phase $\omega(t-t_c)$ it is $d/40$. The [original draft](https://github.com/clickbytes/EUREKA/blob/9cae43a/experiments/R567/NOTES.md) interchanged these two phase coordinates. All readings here are bounded on the full supports including their outer edges. No second aperture error is charged once those intervals are used.
 
-Reproduce only with `.venv/bin/python -B experiments/R567/check.py` (Python 3.12.16, SymPy 1.14.0). The script checks exact parameter positivity at the development-domain corner, the exact expression, phase convention and normalization inputs. It does not check the R565 global gate-distance theorem; that remains a stated conditional dependency.
+## BL3 · Proper-time calculation in calibrated units
+
+The table uses $\omega\simeq3.899\times10^{-7}$ per Julian year and $\beta\simeq1.3260\times10^{-4}$. It follows that $16\beta^2<2.82\times10^{-7}$, below both chosen d. At the positive normalization above, $A=N/[2\omega^2(1+9b)]$. The two durations are different coefficient designs. The small change in b matters.
+
+| Center span | Full exposure width allowed | d | b | A | Sufficient closed error per side $A d^3/8$ |
+|---|---:|---:|---:|---:|---:|
+| 10 yr | 0.25 yr | $1.94936\times10^{-6}$ | 0.33321547576 | $6.279\times10^{-11}$ | $5.81\times10^{-29}$ |
+| 40 yr | 1 yr | $7.79745\times10^{-6}$ | 0.33321547584 | $6.279\times10^{-11}$ | $3.72\times10^{-27}$ |
+
+For a conservative reported tolerance round downward, for example $5.0\times10^{-29}$ and $3.0\times10^{-27}$. The normalized log square response assumes unit sensitivity. Multiply each absolute error by the magnitude of the signed log sensitivity for a calibrated frequency ratio. The supplied table gives sufficient separation on the specified pair. The [R566](../R566/NOTES.md) uniform Taylor estimate gives a sufficient budget for **overlap** in the composite fit. The intervening accuracy range is unresolved. The 40-year tolerance grows by nearly 64 at fixed calibration. The coefficient ratio was retuned on purpose.
+
+## BL4 · How accurately must the two-mode witness be tuned?
+
+For the same reference A and proper-time phase, replace b by $b+\delta b$ and re-center the level at x zero. The change in the normalized square after subtraction is
+
+$$
+\frac{A\delta b}{2}\frac{-\sin(3x)-2\beta x-\beta^2 x^2}{(1+\beta x)^2}.
+$$
+
+Its magnitude is at most $(16/5)A d|\delta b|$ on all supports, using $|x|\le41d/20$ and the frozen timing ranges. If $|\delta b|\le d^2/64$, the change is below $A d^3/16$. This permits absolute ratio deviations of roughly $5.94\times10^{-14}$ and $9.50\times10^{-13}$ in the two designs. In the exact log-quadratic law the common offset absorbs the moved center, and the known gain multiplies the remaining budget. If the total envelope is fixed and A is recalculated, the entire signal rescales by the positive ratio $(1+9b)/(1+9b+9\delta b)$ and the tolerances should use the revised A. For the fractional shift compare levels to the revised central point before taking log. A common response magnitude below $2A$ retains the R565 slope factor.
+
+With core margin $A d^3/2$, the coefficient deviation above, the fractional transfer factor at least $9/10$ and both measurement boxes $A d^3/8$, the surviving margin above a common reference is at least $(9/10)(1/2-1/16)-2/8>1/8$ in units of $A d^3$. Allocate any extra drift or timing uncertainty jointly within this slack. An added time-linear calibrated drift with derivative D contributes at most $41L|D|/40$ over the complete interval relative to its center. For example $|D|\le A d^3/(10L)$ uses less than this remaining per-level slack by itself. A clock timestamp error can be charged by requiring the actual support, including the shift, to fit the allowed radius. A constant gain error common to all point records merely rescales the separation. Arbitrary per-row gain drift acting on an absolute carrier needs an independent error bound.
+
+## BL5 · What is missing from an apparatus?
+
+The nominal signed drift scale in [R511](../R511/NOTES.md) is in inverse years. The [archived slopes](../R529/NOTES.md) come from other exposure histories. Neither specifies the closed dimensionless reading errors and common transfer required here. The matter-era angular frequency, coherent phase alignment with the specified epoch, positive composition weights and conditional gain budget are model choices. A local comparison would require the raw clock levels or their calibrated joint inequalities, proper transfer of both sensitivities and the readout law over each timing window. The square signal can be reduced arbitrarily by lowering A. No positive guaranteed separation follows without strength information.
