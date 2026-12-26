@@ -59,3 +59,24 @@ G4. High endpoint only, PDG. LBT has empty sets throughout.
 G5. Bounds below are rounded. Among A0 and B0 the square picks A0 alone for p in [0.85548, 0.91090). The disk picks B0 alone for [0.93911, 0.95789). **These intervals do not intersect.** Opposite rankings survive, but the apparent exclusive swap requires unequal coverage for this pair.
 
 No test here establishes a preferred gravity response, a density law, or exclusion of the STO extension. A physical comparison needs a justified joint error model including shared theory and density uncertainties without double counting. The Gaussian exercise has fixed inputs and no correction for selecting a history. No novelty claim. Reproduce with `python -B experiments/R510/coverage.py` from the repository root.
+
+## E-467 · Can the archived errors supply the correlation?
+
+[Third plan](PLAN-3.md) · [source of the error budget](../R498/report.py) · [check](bounds.py) · [full intervals](bounds.txt). Reproduce with `python -B experiments/R510/bounds.py`.
+
+H1. R498 combines eight rate responses, neutron lifetime and density by quadrature and includes an additional helium uncertainty of 0.0002. Reconstructing the PRIMAT helium theory standard deviation gives **0.0002350005**, in agreement with R509's input. The older 0.00029 in [R498 prose](../R498/NOTES.md) differs. We preserve the stored convention including PRIMAT helium errors for NACRE II predictions.
+
+H2–H3. Suppose observations are independent of one another and of theory. Keep the standard response errors fixed at the shifted point. Let a,b be helium and deuterium theory standard deviations, S,T the corresponding total errors, h,d the signed responses to one common density uncertainty of 0.00015 in baryon density parameter Ω_b h² (the h in that conventional symbol is the reduced Hubble constant). Here d denotes a response, distinct from the earlier shift. Let F be the helium error component independent of deuterium, orthogonal to the other helium components. Cauchy gives $|\rho|\le ab/(ST)$. Removing the common density direction yields the stronger interval
+
+$$\rho\in\frac{hd\ \pm\ \sqrt{(a^2-h^2-F^2)(b^2-d^2)}}{ST}$$
+
+where ± denotes the closed interval between the endpoints. Indeed the remaining covariance is a dot product of vectors with the two residual norms. Aligned or opposite vectors attain the extremes, and rotation fills the interval. A zero norm fixes the covariance at hd. This is sharp with unrestricted residual directions. It is an outer bound for the actual rates. PRIMAT records more signed components than we use. NACRE II provides a density slope, recovered as a signed yield difference by multiplying by the standard yield and 0.00015/0.02230. The density uncertainty is counted once around a specified endpoint.
+
+H4–H5. Intersect each interval with F5. At x = 0.96, under the fixed Gaussian 95% test, the counts across all 256 pairs are
+
+| Independent F | PDG NACRE II correlation range | All correlations | Some only | None |
+|---|---|---|---|---:|
+| 0.0002 | [−0.03791, +0.02701] | B0, B1 | — | 254 |
+| 0 | [−0.07549, +0.06459] | B0, B1 | A0, A1 | 252 |
+
+F = 0 lets the floor share uncertainty while retaining its variance. Both B cases survive even the larger range. The independent floor prevents the negative correlation A requires. This is a sensitivity result for the specified error decomposition. No physical source for a shared floor has been established. The rates, c and C cannot be inferred separately from the table. No one-percent history passes with LBT in either envelope at this endpoint.
