@@ -1,0 +1,8 @@
+PASS O1-O2 normalization, biases, coupling and common charge
+PASS O3 zero branches, determinant, common-bias and gain witnesses
+PASS O4 exact signed intervals
+O5 node du, signed solar contrast factor 3.816545650524901e-21 -0.005241028369764533
+c, Earth delta eta, Sun delta eta, limit/absolute change 0 3.499467037879292e-24 -4.240556294127317e-24 2021736431.124527 49521804554.46986
+c, Earth delta eta, Sun delta eta, limit/absolute change 0.2857142857142857 1.584326611329126e-23 -2.7100698041444395e-23 446561961.9975094 7748877895.279761
+normalized source difference change 1.0686327821469722e-22
+PASS R517
