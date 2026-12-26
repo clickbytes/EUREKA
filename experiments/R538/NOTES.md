@@ -55,7 +55,7 @@ Thus rank-one or rank-two status is transported; the third-order law alone does 
 
 ## AI3 · Necessary and sufficient one-epoch test, including zeros
 
-Assume H,Q are continuously differentiable and z is a C³ solution of the boxed equation on an interval. At any epoch t₀, a real single-field square representation z=x² by a solution x exists if and only if M[z](t₀) is positive semidefinite and has rank at most one. For a symmetric 2×2 matrix this is equivalent to
+Assume H,Q are continuously differentiable and z is a C³ solution of the boxed equation on an interval. At any epoch t₀, a real single-field square representation z=x² by a solution x exists if and only if M[z] at t₀ is positive semidefinite and has rank at most one. For a symmetric 2×2 matrix this is equivalent to
 
 \[
 z(t_0)\ge0,\qquad
