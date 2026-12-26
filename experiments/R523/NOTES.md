@@ -37,12 +37,12 @@ The right side has inverse-time units. It is a bound on that matched signed mean
 
 ## U3 · Different clock and kinetic kernels
 
-Let \(v\ge0\), \(\int vdt=1\), be a clock-slope kernel, \(w\) the source gate, and \(h\ge0\) a kinetic-budget gate. Given \(\int wg^2dt\le G\) and \(\int h\dot\phi^2dt\le K\), the exact transfer bound is
+Let \(v\ge0\), \(\int vdt=1\), be a clock-slope kernel, \(w\) the source gate, and \(h\ge0\) a kinetic-budget gate. For positive budgets, given \(\int wg^2dt\le G\) and \(\int h\dot\phi^2dt\le K\), the exact transfer bound is
 \[
 \left|\int v\dot Ydt\right|\le \frac{|k|}{M}\,C(v,w,h)\sqrt{GK},\qquad
 C(v,w,h)=\mathop{\rm ess\,sup}_{t:wh>0}\frac{v(t)}{\sqrt{w(t)h(t)}}.
 \]
-This follows by writing the integrand as \((\sqrt w g)[v/\sqrt{wh}](\sqrt h\dot\phi)\). The factor is optimal for the function class constrained only by these two weighted budgets, without a field equation or extra restrictions linking response and trajectory. It is finite only if \(v=0\) almost everywhere where \(wh=0\), and the ratio is essentially bounded on the remaining support. If it vanishes on a clock-active set or diverges near a support hole, no finite bound follows from these two budgets alone; one can concentrate admissible functions there. Equality requires the active support to lie where \(v/\sqrt{wh}=C\) and the two weighted factors \(\sqrt wg\) and \(\sqrt h\dot\phi\) to be proportional with aligned sign. If the essential maximum occurs only on a measure-zero set, the constant is sharp as a supremum but no nonzero ordinary square-integrable functions attain equality.
+This follows by writing the integrand as \((\sqrt w g)[v/\sqrt{wh}](\sqrt h\dot\phi)\). The factor is optimal for the function class constrained only by these two weighted budgets, without a field equation or extra restrictions linking response and trajectory. It is finite only if \(v=0\) almost everywhere where \(wh=0\), and the ratio is essentially bounded on the remaining support. If the product of budget weights vanishes on a clock-active set of positive measure or the ratio is essentially unbounded, no finite bound follows from these two budgets alone; one can concentrate admissible functions there. Equality requires the active support to lie where \(v/\sqrt{wh}=C\) and the two weighted factors \(\sqrt wg\) and \(\sqrt h\dot\phi\) to be proportional with aligned sign. If the essential maximum occurs only on a measure-zero set, the constant is sharp as a supremum but no nonzero ordinary square-integrable functions attain equality.
 
 ## U4 · Different source gates fail with unrestricted universal charge
 
@@ -54,14 +54,14 @@ The common charge no longer cancels. Exact invisible witness: on \(I=[0,2]\), se
 
 ## U5 · Endpoint secant and continuous uniform least-squares slope
 
-On one fixed interval \([0,T]\), for differentiable \(Y\), the endpoint secant and the continuous uniform OLS slope are different linear functionals of \(\dot Y\):
+On one fixed interval \([0,T]\), for absolutely continuous \(Y\), the endpoint secant and the continuous uniform OLS slope are different linear functionals of \(\dot Y\):
 \[
 S_{sec}=\frac{Y(T)-Y(0)}T=\int_0^T\frac1T\dot Y(t)dt,
 \qquad
 S_{OLS}=\frac{\int_0^T(t-T/2)Y(t)dt}{T^3/12}
 =\int_0^T\frac{6t(T-t)}{T^3}\dot Y(t)dt.
 \]
-Both kernels are nonnegative and normalized, but their weights differ. If source and kinetic budgets are uniform (\(w=h=1/T\)), the secant transfer factor is 1, whereas the OLS transfer factor is \(\max_t 6t(T-t)/T^2=3/2\). Thus a matched-mean bound does not transfer unchanged to OLS; \(3/2\) is the optimal uniform-gate multiplier. Its maximum occurs at one time point, so it is approached by concentrating weighted response and velocity around \(T/2\), not attained by nonzero ordinary \(L^2\) functions. The smooth witness \(Y=t^3\) gives \(S_{sec}=T^2\) and \(S_{OLS}=0.9T^2\), showing the two estimators are not interchangeable. This is a same-interval mathematical comparison, not a reconstruction of any historical record.
+Both kernels are nonnegative and normalized, but their weights differ. If source and kinetic budgets are uniform (\(w=h=1/T\)), the secant transfer factor is 1, whereas the OLS transfer factor is \(\max_t 6t(T-t)/T^2=3/2\). Thus a matched-mean bound does not transfer unchanged to OLS; \(3/2\) is the optimal uniform-gate multiplier. Its maximum occurs at one time point, so it is approached by concentrating weighted response and velocity around \(T/2\), not attained by nonzero ordinary \(L^2\) functions. The smooth witness \(Y=(t/T)^3\) gives \(S_{sec}=1/T\) and \(S_{OLS}=0.9/T\), showing the two estimators are not interchangeable. This is a same-interval mathematical comparison, not a reconstruction of any historical record.
 
 ## Findings and scope
 

@@ -35,7 +35,13 @@ hole_source_integral = sp.integrate(hole_w, (t, 0, 1))
 hole_kinetic_integral = sp.integrate(hole_h, (t, 0, 1))
 hole_clock_integral = sp.integrate(hole_v, (t, 0, 1))
 require(hole_source_integral == hole_kinetic_integral == hole_clock_integral == 1, "U3 support-hole gates normalized")
-require(hole_w.subs(t, sp.Rational(1, 4)) * hole_h.subs(t, sp.Rational(1, 4)) == 0 and hole_v.subs(t, sp.Rational(1, 4)) != 0, "U3 clock-active support hole witness")
+# In units of one fixed time and velocity scale, concentrate both functions on the hole.
+height = sp.Symbol("height", positive=True)
+response = height*hole_v/2
+speed = hole_v/2
+require(sp.integrate(hole_w*response**2, (t,0,1)) == 0, "blind source")
+require(sp.integrate(hole_h*speed**2, (t,0,1)) == sp.Rational(1,2), "finite kinetic budget")
+require(sp.integrate(hole_v*response*speed, (t,0,1)) == height, "unbounded slope")
 
 # U4: two disjoint normalized source gates hide a nonzero response exactly.
 f1, f2 = sp.symbols("f1 f2", real=True)
@@ -46,16 +52,16 @@ require(avg1 == 0 and avg2 == 0, "U4 invisible different-gate force witness")
 require(sp.integrate(1, (t, 0, 1)) == 1 and sp.integrate(1, (t, 1, 2)) == 1, "U4 gate normalization")
 
 # U5: exact slope kernels and cubic counterexample on a fixed interval.
-Y = t**3
+Y = (t/T)**3
 secant = sp.simplify((Y.subs(t, T) - Y.subs(t, 0)) / T)
 ols = sp.simplify(sp.integrate((t - T / 2) * Y, (t, 0, T)) / (T**3 / 12))
 secant_from_kernel = sp.simplify(sp.integrate((1 / T) * sp.diff(Y, t), (t, 0, T)))
 ols_from_kernel = sp.simplify(sp.integrate(v_ols * sp.diff(Y, t), (t, 0, T)))
-require(secant == T**2 and ols == sp.Rational(9, 10) * T**2, "U5 cubic endpoint/OLS witness")
+require(secant == 1/T and ols == sp.Rational(9, 10) / T, "U5 cubic endpoint/OLS witness")
 require(secant_from_kernel == secant and ols_from_kernel == ols, "U5 derivative-kernel identities")
 
 print("PASS R523 U1 exact common-gate cancellation and source contrast")
 print("PASS R523 U2 weighted Cauchy finite exact witness")
 print("PASS R523 U3 normalized kernels, optimal uniform factor 3/2, equality location, and support-hole witness")
 print("PASS R523 U4 exact invisible witness for distinct source gates")
-print("PASS R523 U5 secant and continuous OLS kernels; cubic witness secant=T^2, OLS=9T^2/10")
+print("PASS R523 U5 secant and continuous OLS kernels; cubic witness secant=1/T, OLS=9/(10T)")
