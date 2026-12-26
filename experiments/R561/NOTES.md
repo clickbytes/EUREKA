@@ -1,6 +1,6 @@
 # R561 · Profile uncertainty around the all-frequency gate conjecture
 
-Executed the committed plan at EUREKA `f8aee60aead5e69567b57982bde467b45ae1ccef`, branch `research/R549-four-gates`. The protocol is `PLAN.md` (E-518). No other repository files were changed. The relevant predecessor definitions are R554@`f8aee60` (contrast definitions and positive regular point model), R555 (common relative gate law), R558 (moment interpretation), and the R559 plan at this same commit. Read-only physical context is STO `27f8d868ed16cc121bd908dd641cb5859611d6a4`, `docs/theory.md` lines 68, 152, 154, 159. R559 has no execution record at this checkout; its target is therefore treated as a conjecture, not a result.
+Executed the committed plan at EUREKA `f8aee60aead5e69567b57982bde467b45ae1ccef`, branch `research/R549-four-gates`. The protocol is `PLAN.md` (E-518). No other repository files were changed. The relevant predecessor definitions are R554@`f8aee60` (contrast definitions and positive regular point model), R555 (common relative gate law), R558 (moment interpretation), and the R559 plan at this same commit. Read-only physical context is STO `27f8d868ed16cc121bd908dd641cb5859611d6a4`, `docs/theory.md` lines 68, 152, 154, 159. The first execution left feedback open. The completion uses R559 at c811aa6 and R560 at 040a117.
 
 ## Premises, symbols and scope
 
@@ -12,32 +12,47 @@ The R554 raw contrasts are `d0=y1−y2`, `d1=3d0/2−9(y1−y3)/16`, and `d2=(y1
 
 The R561 plan’s density `r²/Z dr` is a known positive reference gate. It induces the weighted phase measure above after multiplication by `r⁻²sin⁴(pr)`. Thus its mean depends on p and the interval endpoints; it is not the unweighted mean of `sin²x`. A threshold statement about reaching `z=3/4` needs an explicit map from the gate interval to phase and control of the weighting. The conjecture “reaches `z=3/4` ⇒ mean > 1/2” is not established by the trigonometric identity alone.
 
-## Five planned targets
+## BF1 · Correction after the open attempt
 
-**BF1 — common reference gate and contrasts (completed).** The four linear contrasts annihilate `b`. For the kernel, `sin²(jpr)/(j²r²)=[1−cos(2jpr)]/(2j²r²)` exactly. Applying the contrast coefficients to this identity yields the common-profile moments stated above. No sign or normalization division is used at a dark branch.
+The original record at 5ce0c87 correctly stated the problem with independent profiles and left BF2–BF5 incomplete. It incorrectly discounted the interval lemma because of the gate weighting. [R559](../R559/NOTES.md) at c811aa6 cancels the $r^{-2}$ envelope against the exact reference density. This [prior attempt](https://github.com/clickbytes/EUREKA/blob/5ce0c87/experiments/R561/NOTES.md) is superseded. The proof here works on arithmetic calibrated squares, including signed clock sensitivity after it has been divided out.
 
-**BF2 — independent density perturbations (incomplete).** If gate j has its own normalized density `w_j`, then the four readings contain four separate integrals. The common positive measure in BF1 disappears, so the moments are no longer moments of one variable under one measure. A sufficient local error statement is available: if `w_j=(1+ε_j)w_0` with `∫ε_j dw_0=0` and `|ε_j|≤ρ<1`, then for any bounded gate kernel `g_j`, `|∫g_j dw_j−∫g_j dw_0|≤ρ∫|g_j|dw_0`. The induced contrast perturbations obey `|δd_k|≤ρ Σ_j |c_{kj}| ∫|g_j|dw_0`, with `c_k` the exact contrast row. This is an absolute bound, not a relative bound on `d0`; near nodes `d0` can approach zero and no uniform ratio/mean margin follows. No deterministic R561 allowance for independent profiles was frozen, and no strictly positive universal margin was proved. Target incomplete.
+**A sufficient calibration statement.** Take $h=1/1000$, $dw_0=r^2dr/Z_h$ on $[1-h,1+h]$ with $Z_h=2h(1+h^2/3)$. Let every actual relative weight be $dw_j=(1+u_j)dw_0$ with $|u_j|\le\rho=10^{-9}$ and $\int u_j\,dw_0=0$ separately. Let the competing field have arbitrary $p>0$, any strength $F\ge0$ and a free constant zero. Its reference contrast is
 
-**BF3 — eliminate amplitude and zero (incomplete).** `b` cancels exactly in the contrasts. For common-profile records with `d0>0`, a global positive amplitude also cancels from `d1/d0`. For independent profiles, the contrasts are not a shared moment sequence; amplitude cancellation does not recover the mean interpretation. A lower bound on `d0` or a separately proved contrast gap is needed to turn absolute profile bounds into a stable amplitude-free ratio. Neither is supplied for all p>0. Target incomplete.
+$$d_0^*=F\frac{\langle\sin^4(pr)\rangle_{\rm uniform}}{1+h^2/3}.$$
 
-**BF4 — mismatch robustness or counterexample (incomplete, with a limited obstruction).** The exact control in `check.py` verifies the R554 positive two-node determinant `1/1024` for moments `(1/8,1/16,5/128)`. This confirms that positive multi-phase records can have nonzero variance; it does not challenge the single-response implication. The design interval `[-π/4,π/3]` has exact integral of `f(x)=sin⁴x(sin²x−1/2)` equal to `7π/96−5/48−9√3/128`. This is a useful exact sign control for a *uniform phase-coordinate* integral, but it does not represent the R561 `r²/Z` density after the additional `r⁻²sin⁴(pr)` weighting. Consequently it is not a counterexample to the frozen conjecture. The requested interval-wide proof or valid positive witness remains unresolved. Target incomplete.
+Every one of its four arithmetic readings moves by at most $d_0^*/500$ under those four independent density perturbations. This includes candidate uncertainty at unbounded frequency and amplitude. It is an intentionally conservative sufficient tolerance.
 
-**BF5 — gain, shape uncertainty and varying exposure coordinates (incomplete).** A common exactly constant positive gain rescales all `d_k` and cancels in `d1/d0`; a common additive zero cancels before normalization. Independent gate shapes do not share that cancellation structure. Changing exposure coordinates also changes phase and envelope together. High-frequency aliases make bounds based only on a small phase displacement nonuniform in p unless a frequency domain or derivative budget is declared. The plan declares p>0 without an upper bound and does not specify a perturbation metric/size for the independent profiles. No high-frequency uniform robustness result follows. Target incomplete.
+## BF2 · Below half a cycle
 
-## Derivation and limitations
+For $0<p\le\pi/2$ and $0<h\le1/1000$, $\sin(pr)\ge pr/2$ since $pr<\sqrt3$. For $g_j=\sin^2(jpr)/(jr)^2$ use
 
-For `q_j(r)=sin²(jpr)/(j²r²)`, the trigonometric identity gives the raw gate average directly. The contrast rows are `(1,−1,0,0)`, `(15,−24,9,0)/16`, `(14,−28,18,−4)/16`. Substitution for a single point phase reduces by angle identities to `(Az²,Az³,Az⁴)`. With a shared w, linearity permits each contrast to pass under the same integral, giving `A∫r⁻²(sin⁴(pr),sin⁶(pr),sin⁸(pr))dw`. With four independent `w_j`, each row instead becomes `AΣ_j c_kj∫q_j dw_j`; there is no common integral to factor. This is the precise obstruction to transferring the ideal mean theorem without additional profile bounds.
+$$0\le p^2-g_j\le j^2p^4 r^2/3.$$
 
-The local perturbation inequality in BF2 follows from `dw_j=(1+ε_j)dw_0` and the triangle inequality. It is valid for normalized densities with a bounded relative Radon–Nikodym perturbation. It gives no uniform exclusion because the normalization denominator `d0` can be arbitrarily small at dark phases. No claim is made that the independent-profile perturbation can attain a particular sign or defeat a specified positive margin; that needs a separate exact witness or a uniform lower bound.
+Indeed $1-\operatorname{sinc} x\le x^2/6$ by the cosine integral and $|1+\operatorname{sinc} x|\le2$. Each gate is normalized. Subtract the same constant $p^2$ inside its mismatch integral. The error is then bounded by $F\rho\,16p^4(1+h)^2/3$. Meanwhile $d_0^*\ge F p^4(1-h)^2/16$ by positivity in the original normalized measure. The error is therefore smaller than $100\rho\, d_0^*$ at the specified h, with the factor $p^4$ cancelling **before** the small-frequency limit. F zero makes the inequality trivial.
 
-These are mathematical statements conditional on the regular response, common zero, positive calibration and declared gate laws. They do not establish that a physical clock follows this response, that the matter-era origin is realized, or that a clock has the proposed density. No data, fitting, simulation, external research, physical acceptance, or novelty claim is involved. Exact checks cover only the coded identities and rational control, not arbitrary TeX or the universal conjecture.
+## BF3 · All higher frequencies
 
-## Reproduction
+At $p\ge\pi/2$ use $g_j\le g_1$ and write $z=\sin^2(pr)$. Then
 
-From the repository root, using Python 3.12.16 and SymPy 1.14.0:
+$$|\Delta y_j|\le F\rho\frac{\langle z\rangle_{\rm uniform}}{1+h^2/3}
+\le\frac{\rho}{\langle z\rangle_{\rm uniform}}d_0^*.$$
 
-```sh
-.venv/bin/python -B experiments/R561/check.py
-```
+The second inequality follows from $\langle z^2\rangle\ge\langle z\rangle^2$. The denominator is positive on every gate of positive length. The unweighted phase mean across length $L=2ph$ is bounded below by $(1-|\sin L|/L)/2$. For $L\le1$ this is at least $L^2/16$ by the sine series and hence exceeds $9h^2/16$ since $L\ge\pi h$. For $L\ge1$ it is at least $1/16$ as in [R560](../R560/NOTES.md). Thus the relative bound is at most $16\rho/(9h^2)<1/500$. This removes the unobservable competitor strength. The nonzero gate width regularizes the sampling nulls. The proof supplies no uniform positive density tolerance as h tends to zero with the chosen estimate.
 
-Full output and the execution record are in [RUN-001.md](RUN-001.md); the complete captured result is [results.txt](results.txt).
+## BF4 · A perturbed experiment
+
+Use the positive reference pair and the **arithmetic** square response of R560. Permit different admissible densities under each explanation. The true two-mode record differs from its point control by at most $10^{-6}A$ for the reference shape. Changing the four densities adds at most $\rho (513/512) A/(1-h)^2<10^{-6}A$. With two closed per-hypothesis budgets $A/40000$ in calibrated square units, any competitor's actual ideal record must sit within $52 A/10^6$ of the true point levels up to a common zero. If that occurred, the first two readings would force
+
+$$(1-2/500)d_0^*\le A(3/512+104/10^6),\qquad d_0^*<7A/1000.$$
+
+The competing **reference-profile** record would be within $(52/10^6+7/500000)A<A/10000$ of the point center record. The two signs in [R560 BE3](../R560/NOTES.md) preclude this. A vanishing competing strength gives $d_0^*=0$ and fails the first contrast directly. Additional joint uncertainties in the gain, gate domain or source evolution are outside this certificate.
+
+## BF5 · Why small timing shifts alone can fail
+
+A common constant positive gain rescales all calibrated contrasts, and a common additive bias cancels. Relative density error assumes a shared support in the relative coordinate. A bound on timestamps alone does not imply it, even at arbitrarily small h.
+
+For instance center four intended gates on a node p = π of a single regular field. At any positive h take $0<\ell\le\min(h,1/16)$. The functions $g_j(1+v)$ vanish at v zero and are positive at $\ell$ for $j=1,\ldots,4$. For any finite positive target vector U take $F>\max_j U_j/g_j(1+\ell)$. For every j there is a $v_j\in(0,\ell)$ giving $F g_j(1+v_j)=U_j$ by continuity. Positive-width realizations use two narrow subintervals near each of the low and high values, with the convex fraction making the average $U_j$. A free zero can shift any finite record into this positive orthant. The witness exploits a fit with unknown, independently movable supports and unbounded competing amplitude. It does not imitate an arbitrary record with a known common profile. It demonstrates the danger of timing windows alone.
+
+The boundary at one common fractional duration, the reference density and the signed boxes are mathematical apparatus assumptions. Directly averaging the log of a fractional square adds a further nonlinearity. The R560 BE4 proof uses a common profile in the first two **log** ratios. Extending the density uncertainty to that order of averaging remains a separate question.
+
+[Plan](PLAN.md) · [Initial and final run](RUN-001.md) · [Final symbolic controls](results.txt) · [Review](review.md)

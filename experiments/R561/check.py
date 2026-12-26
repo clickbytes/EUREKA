@@ -29,5 +29,25 @@ print('PASS R554 contrast coefficient identity')
 print('PASS direct trigonometric kernel identity')
 print('PASS exact positive two-node determinant control = 1/1024')
 print('development interval integral F(pi/3)-F(-pi/4) =', integral)
-print('integral sign is not a universal interval theorem')
-print('INCOMPLETE: arbitrary independent profile perturbations and amplitude-free exclusion')
+print("R559 supplies the full interval proof. Initial mismatch branch left open at 5ce0c87.")
+from fractions import Fraction as F
+h0=F(1,1000)
+rho=F(1,10**9)
+assert (1+h0**2/3)*16/(1-h0)**2 * 16*(1+h0)**2/3 < 100
+assert 100*rho < F(1,500)
+assert F(1,12)-F(1,240)>F(1,16)
+assert (1+h0**2/3)*16/9 < 2
+assert 2*rho/h0**2 <= F(1,500)
+assert (F(3,512)+2*F(52,10**6))/(1-F(2,500))<F(7,1000)
+assert F(52,10**6)+F(7,1000)/500 < F(1,10000)
+assert 1/(1-h0)**2*F(513,512)*rho < F(1,10**6)
+print("PASS BF2-BF4 uniform independent relative density envelope, closed signed budget")
+# At p=pi a profile with one slightly later row creates any desired small positive square record.
+tau=s.symbols('tau', nonnegative=True)
+assert s.simplify(s.diff(s.sin(tau)**2,tau,2).subs(tau,0))==2
+for index in range(1,5):
+    response=s.sin(index*s.pi*(1+tau))**2/(index*(1+tau))**2
+    assert response.subs(tau,0)==0
+    assert response.subs(tau,s.Rational(1,16))>0
+    assert s.simplify(response.diff(tau,2).subs(tau,0))==2*s.pi**2
+print("PASS BF5 dark-node quadratic branch. Timing existence uses the continuity proof.")

@@ -24,7 +24,7 @@ Here P and Q are signed contrasts, distinct from the force and frequency coeffic
 
 ## BE2 · Proper widths
 
-Use common proper times about $jT$ with $r=t/(jT)$ and $h=1/1000$. Each normalized exposure has density $r^2/Z_h$ on $[1-h,1+h]$ in the relative coordinate of [R559](../R559/NOTES.md). Its duration is $2hjT$. This means different absolute durations in the four rows. The epochs are disjoint. With $G_j(p,r)=\sin^2(jpr)/(jr)^2$ an arithmetic mean differs from its point control by at most
+Use proper-time windows with support midpoint $jT$, relative timing centroid $(1+h^2)/(1+h^2/3)$ and physical centroid $jT(1+h^2)/(1+h^2/3)$ with $r=t/(jT)$ and $h=1/1000$. Each normalized exposure has density $r^2/Z_h$ on $[1-h,1+h]$ in the relative coordinate of [R559](../R559/NOTES.md). Its duration is $2hjT$. This means different absolute durations in the four rows. The epochs are disjoint. With $G_j(p,r)=\sin^2(jpr)/(jr)^2$ an arithmetic mean differs from its point control by at most
 
 $$
 \left|\langle G_j\rangle-G_j(p,1)\right|\le h^2(1/j^2+p^2)/3.
@@ -74,7 +74,7 @@ If $M\le1/4$ then $8/3-16z/9\ge20/9$. Convexity of $-\ln(1-x)$ through zero woul
 We claim that the **unweighted** phase average of $\sin^4 x$ over the interval $I=[p(1-h),p(1+h)]$ exceeds $1/1024$. Put $\ell=2ph$.
 
 - For $\ell\le1$, at a maximizing point $|\sin x|>1/2$. In at least one direction the phase interval continues for $\ell/2$. On a subinterval of length $\ell/4$ the Lipschitz bound gives $|\sin x|>1/4$. The claimed fourth moment follows.
-- For $\ell\ge1$ the unweighted mean of $\sin^2 x$ is at least $(1-|\sin\ell|/\ell)/2\ge1/16$. Indeed sinc decreases from 1 to π on its positive lobe in the sense that it decreases as its argument runs from 1 to π. Use $\sin 1\le1-1/6+1/120<7/8$ and $1/\ell\le1/\pi$ beyond π. Squaring the mean bounds the fourth moment below by $1/256$.
+- For $\ell\ge1$ the unweighted mean of $\sin^2 x$ is at least $(1-|\sin\ell|/\ell)/2\ge1/16$. Sinc decreases on the argument interval from 1 to π by the derivative argument in R557. Use $\sin 1\le1-1/6+1/120<7/8$ and $1/\ell\le1/\pi$ beyond π. Squaring the mean bounds the fourth moment below by $1/256$.
 
 Write $L_j=B(1+F\langle s_j^2\rangle)$ for the ideal arithmetic record. The first difference of the log ratios is bounded below by the integral of $\gamma z$ because $-\ln(1-x)\ge x$. Therefore
 
@@ -98,6 +98,6 @@ For the second inequality use $|\sin(jx)|\le j|\sin x|$ and $s_1^2-s_2^2=\sin^4(
 
 ## BE5 · What is physically assumed?
 
-At T with $p_{\rm low}=\arcsin(1/4)$, the high-to-low frequency ratio is $\pi/(2\arcsin(1/4))<2\pi<254/37$, fitting inside the [illustrative R513 mass ratio](../R557/NOTES.md). This uses the free oscillator on a putative matter background. Choosing the lower illustrative mass gives a spacing near 0.71 million years and a first-to-last center span near 2.14 million years. The full durations are $2hjT$. See [R562](../R562/NOTES.md) for the short-span obstruction. All numbers scale with the chosen dimensionless A. The amplitude floor is a property of the constructed pair. If both strengths tend to zero the certified absolute tolerance tends to zero too. The threshold $A\le1/1000$ in BE4 is an extra true-signal premise reserved for the log transfer.
+The map $\omega=m/\hbar$ is a separate free-mode premise. The choice of A requires an independent amplitude premise. At T with $p_{\rm low}=\arcsin(1/4)$, the high-to-low frequency ratio is $\pi/(2\arcsin(1/4))<2\pi<254/37$, fitting inside the [illustrative R513 mass ratio](../R557/NOTES.md). This uses the free oscillator on a putative matter background. Choosing the lower illustrative mass gives a spacing near 0.71 million years and a first-to-last center span near 2.14 million years. The full durations are $2hjT$. See [R562](../R562/NOTES.md) for the short-span obstruction. All numbers scale with the chosen dimensionless A. The amplitude floor is a property of the constructed pair. If both strengths tend to zero the certified absolute tolerance tends to zero too. The threshold $A\le1/1000$ in BE4 is an extra true-signal premise reserved for the log transfer.
 
 The two components were selected in the known proper-time regular branch. The hypotheses assume equal sensitivity conventions, positive composition weights, no interacting terms, no additional reference drift and no locally sourced profile. Responses of opposite signs, other potential histories or a freely adjustable phase need separate tests. STO's [pinned N12](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/27f8d868ed16cc121bd908dd641cb5859611d6a4/docs/theory.md#L159) supplies a candidate field history. Its interpretation as an exactly calibrated clock and the independent second mode are additional. No experimental levels are supplied by this construction.
