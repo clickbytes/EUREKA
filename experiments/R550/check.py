@@ -62,3 +62,20 @@ print("weighted squared row norms:", *weighted)
 print("rho:", rho)
 print("weighted radii:", *radii)
 print("rank margin:", margin)
+
+# Post-review AU3, entrywise perturbations with exact zero in the offset column.
+L = Ci[1:, :]
+U = sp.ones(4,3)/(3000*pi**2)
+feedback = sp.simplify(L.applyfunc(abs)*U)
+sums = feedback*sp.ones(3,1)
+require(sums == sp.Matrix([sp.Rational(1,1500),sp.Rational(13,8000),sp.Rational(1,375)]),
+        "AU3 feedback row sums")
+require(all(sp.simplify(t < sp.Rational(3,100)) for t in radii[1:]),"AU3 correlated budget")
+q = max(sums)
+bound = (sp.Rational(3,100)+q)/(1-q)
+require(bound == sp.Rational(49,1496) and bound < sp.Rational(1,24),"AU3 weighted bound")
+inv = (sp.eye(3)-feedback).inv()
+require(all(x>=0 for x in inv), "AU3 nonnegative inverse")
+radius = inv*(sp.ones(3,1)*sp.Rational(3,100)+feedback*sp.Matrix([1,0,sp.Rational(1,2)]))
+require(all(0 <= r <= bound for r in radius), "AU3 exact simultaneous budget control")
+print("PASS AU3 uncertain operator, shared offset and closed reading budget", bound)

@@ -6,7 +6,7 @@ E-506 · Execution of frozen plan fe588473b2f971c7ce58a85d24097c40fbf66efc. Cond
 
 For $s=t/T>0$, $H=2/(3t)$ and $Q=(\lambda/T)^2$, take
 $$f_\lambda(s)=\frac{\sin(\lambda s)}{\lambda s},\qquad g_\lambda(s)=\frac{\cos(\lambda s)}{\lambda s}.$$
-They solve $x''+3Hx'+Qx=0$. Both are dimensionless; the field coefficients $u,v$ and the calibrated log response coefficients are dimensionless. The response row without its offset column is
+They solve $x''+3Hx'+Qx=0$. Both are dimensionless; the field coefficients $u,v$ and the calibrated log response coefficients are dimensionless. The Wronskian with respect to dimensionless $s$ is $f g_s-g f_s=-1/(\lambda s^2)$ (the sign follows from the definition $f g_s-f_s g$). The response row without its offset column is
 $$r(s,\lambda)=(f_\lambda^2,\,2f_\lambda g_\lambda,\,g_\lambda^2).$$
 The field-square constraint remains $(X,Z,W)=(u^2,uv,v^2)$ and $XW-Z^2=0$, with $X,W\ge0$. This is a prescribed homogeneous model and common proper-time coordinate, not an inferred cosmology.
 
@@ -18,8 +18,14 @@ This is the R545 reference, including its signs and column convention. All entri
 
 ## AT3 · Direct normalized bounds for arbitrary profiles
 
-Let gate $i$ be any nonnegative normalized measure/profile $w_i$ on dimensionless $s$, with support $|s-a_i|\le h$, and let the one shared hypothesis frequency obey $|\lambda-1|\le\delta<1$. Define compact rectangles $D_i=[a_i-h,a_i+h]\times[1-\delta,1+\delta]$, restricted to $s>0$. For $j=1,2,3$, define the finite constants
-$$M^{(s)}_{ij}=\sup_{D_i}|\partial_s r_j|,\qquad M^{(\lambda)}_{ij}=\sup_{D_i}|\partial_\lambda r_j|.$$
+Let gate $i$ be any nonnegative normalized measure/profile $w_i$ on dimensionless $s$, with support $|s-a_i|\le h$, and let the one shared hypothesis frequency obey $|\lambda-1|\le\delta<1$. Assume $h<a_i$ for all gates, so the compact rectangles $D_i=[a_i-h,a_i+h]\times[1-\delta,1+\delta]$ have $s>0$. Put $m_i=(a_i-h)(1-\delta)>0$, $S_i=a_i+h$, and $L=1+\delta$. With $q=\lambda s$, the three components are $R_1=(1-\cos 2q)/(2q^2)$, $R_2=\sin(2q)/q^2$, $R_3=(1+\cos 2q)/(2q^2)$. Direct product-rule differentiation gives
+$$R'_1=\frac{\sin 2q}{q^2}-\frac{1-\cos2q}{q^3},\quad R'_2=\frac{2\cos2q}{q^2}-\frac{2\sin2q}{q^3},\quad R'_3=-\frac{\sin2q}{q^2}-\frac{1+\cos2q}{q^3},$$
+$$R''_1=\frac{2\cos2q}{q^2}-\frac{4\sin2q}{q^3}+\frac{3(1-\cos2q)}{q^4},\quad R''_2=-\frac{4\sin2q}{q^2}-\frac{8\cos2q}{q^3}+\frac{6\sin2q}{q^4},\quad R''_3=-\frac{2\cos2q}{q^2}+\frac{4\sin2q}{q^3}+\frac{3(1+\cos2q)}{q^4}.$$
+Since $q\ge m_i$, $|\sin|,|\cos|\le1$, and $|1\pm\cos 2q|\le2$, explicit ceilings on the entire rectangle are
+$$M^{(s)}_{i1},M^{(s)}_{i3}\le L(m_i^{-2}+2m_i^{-3}),\quad M^{(s)}_{i2}\le L(2m_i^{-2}+2m_i^{-3}),$$
+$$M^{(\lambda)}_{i1},M^{(\lambda)}_{i3}\le S_i(m_i^{-2}+2m_i^{-3}),\quad M^{(\lambda)}_{i2}\le S_i(2m_i^{-2}+2m_i^{-3}),$$
+$$M^{(ss)}_{i1},M^{(ss)}_{i3}\le L^2(2m_i^{-2}+4m_i^{-3}+6m_i^{-4}),\quad M^{(ss)}_{i2}\le L^2(4m_i^{-2}+8m_i^{-3}+6m_i^{-4}).$$
+These are conservative but fully explicit; they make each supremum quantitative for any stated $a_i,h,\delta$. Chain-rule factors are $\partial_s r_j=\lambda R'_j(q)$, $\partial_\lambda r_j=sR'_j(q)$, and $\partial_s^2r_j=\lambda^2R''_j(q)$. The exact formulas and Wronskian are checked in `check.py`.
 The actual row is $(1,\int w_i r\,ds)$. By normalization, nonnegativity and the fundamental theorem along the two coordinate segments, componentwise
 $$\left|\int w_i(s)r_j(s,\lambda)\,ds-r_j(a_i,1)\right|\le hM^{(s)}_{ij}+\delta M^{(\lambda)}_{ij}=:b_{ij}.$$
 This is a direct normalized row bound for general profile shape; it uses no symmetry or assumed profile formula. Equivalently, if $B=(b_{ij})$ and $E=C-C_0$, the offset column of $E$ is zero and $|E_{i,j+1}|\le B_{ij}$. Thus for any vector $q\in\mathbb R^4$, $|(Eq)_i|\le\sum_{j=1}^3b_{ij}|q_{j+1}|$. Bounds are valid for closed supports and include equality. They do not alone guarantee invertibility: for example, the sufficient test $\|C_0^{-1}E\|_\infty<1$ implies it, and can be checked using the displayed component bounds.

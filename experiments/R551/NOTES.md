@@ -25,7 +25,7 @@ A rectangular exposure with full duration $\pi T/250$ is one example. Let $\bar 
 
 $$|\bar y_i^{\rm fit}-\bar y_i^{\rm true}|\le A/50.$$
 
-All comparisons use closed deterministic errors. Correlations within these budgets are allowed. A shared additive calibration constant is unconstrained on each side.
+All comparisons use closed deterministic errors. Correlations within these budgets are allowed. A shared additive calibration constant is unconstrained on each side. The proper-time scale, support envelopes and known gain are separate model inputs.
 
 At gate center v and reference frequency 1, use $P_0=p_1(v)p_1(v)^T$. For any positive semidefinite N the difference between the normalized responses is
 
@@ -85,6 +85,6 @@ A one-field control at $\lambda=1$ with $l=(2,-1)$ gives $(X,Z,W)=(4,-2,1)$. It 
 
 ## AV5 · Scale, timing and physical limits
 
-For the unscaled R545 example choose $A=1/\pi^2$ and $\lambda=1$. The budget per hypothesis here is $1/(100\pi^2)$, below the point-design budget $3/(64\pi^2)$ of R545. Smaller A scales the absolute tolerance down proportionally. Exact calibration and known background ordering are essential. [R553](../R553/NOTES.md) examines a different finite clock law.
+For the unscaled R545 example choose $A=1/\pi^2$ and $\lambda=1$. The budget per hypothesis here is $1/(100\pi^2)$, below the point-design budget $3/(64\pi^2)$ of R545. Smaller A scales the absolute tolerance down proportionally. Known sensitivity and a common proper-time scale with the stated timing bounds are essential. [R553](../R553/NOTES.md) examines a different finite clock law.
 
 These centers span $7\pi T/4$. With the [R513 conversion](../R513/check.py) $T=\hbar/m$ at the nominal frequency, the two illustrative masses $7.4\times10^{-30}$ and $5.08\times10^{-29}$ eV require approximately **15.50 million and 2.26 million years**, respectively. The full admissible exposure widths are under 35,420 and 5,160 years. These are separate designs for the two central masses. One design here spans a two-percent frequency band. The full mass range is wider. The epochs start near the onset of oscillation in a prescribed matter background. Comparing local time records separated by decades requires a new conditioning analysis. No matching observed vector or measurement capability is assumed.
