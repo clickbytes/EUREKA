@@ -20,28 +20,52 @@ Let (t_*>0) denote the proper-time epoch assigned to “today” by a specified 
 
 R513 uses (\hbar=6.582119569\times10^{-16}\,\mathrm{eV\,s}), one Julian year (=31557600\,\mathrm{s}), and illustrative masses (7.4\times10^{-30}\) and (5.08\times10^{-29}\,\mathrm{eV}), conditionally converted by (\omega=m/\hbar). The corresponding angular frequencies are approximately (1.124\times10^{-14}\) and (7.717\times10^{-14}\,\mathrm{s}^{-1}); at (T=10\) years, (p=\omega T\) is approximately (3.55\times10^{-6}) and (2.44\times10^{-5}), and at 40 years four times these values. These are conditional scale labels, not measured masses or a measured frequency band. R513’s (N) is a conditional kinetic scenario and does not provide a positive lower bound on (C_i) or (U_i).
 
-## Five linked targets
+## BG1 · What is local?
 
-**BG1 — matter-era solution and units.** Substitution of (x=K\sin(\omega t)/t) into (x''+2x'/t+\omega^2x=0) cancels the (t^{-2}\) and (t^{-3}\) terms, leaving zero. Since (\sin(\omega t)/t\to\omega) as (t\to0^+\), this is the regular branch. Squaring gives the record above; the coefficient (C) must carry time squared. The equation and response remain conditional on R511’s physical premises.
+The four [R557](../R557/NOTES.md) epochs span $3T$ at known ages measured from the matter origin. A local observatory can instead sample around some $t_*>0$ over a span $2L\ll t_*$. Readings use one fixed proper-time convention. The two sequences need different algebra. Conditional on $H=2/(3t)$ with constant positive $\omega$, the regular solution is $K\sin(\omega t)/t$. Its limit $K\omega$ as t approaches zero is finite. Substitution verifies the equation. It can supply a positive log-response
 
-**BG2 — local one-square versus two active modes.** Define (q_\omega(t)=\sin^2(\omega t)/t^2\). The two-mode record differs from a proposed one-mode record by
-\[
-R(t)=(b_2-b_1)+C_1q_{\omega_1}(t)+C_2q_{\omega_2}(t)-Cq_{\Omega}(t).
-\]
-All terms are dimensionless. Distinct positive (\omega_1,\omega_2\) and positive (C_1,C_2\) are “two active modes”; no phase or cross term is introduced because the R557 premise is incoherent addition of squares. A useful exact centered-interval bound follows from Taylor’s theorem: after choosing the free constant to match at (t_*\), and a one-mode coefficient/frequency only if independently allowed, curvature controls the leading symmetric residual. For any twice differentiable residual with (R(t_*)=R'(t_*)=0\),
-\[
-|R(t)|\le \tfrac12\sup_{|s-t_*|\le L}|R''(s)|\,L^2.
-\]
-Here (R'') has units s(^{-2}), so the bound is dimensionless. It is an upper bound, not a guaranteed detectable difference. Crucially, if the two strengths are scaled by any (\lambda>0\), and the one-mode comparison is scaled likewise, (R\mapsto\lambda R\), so the supremum can be made arbitrarily small. The premises provide no positive strength floor; therefore no positive uniform error tolerance separates the two model classes on this interval.
+$$y=b+\sum_{i=1}^2 U_i q_{\omega_i}(t),\qquad q_\omega(t)=(t_*/t)^2\sin^2(\omega t).$$
 
-**BG3 — exact contrast witness and branches.** At (t=T\), choose the R557 positive control (p_1=\pi/6\), (p_2=\pi/3\), (C_2=C_1/9\), (C_1>0\), and compare with a single mode at (p=\pi/6\) with coefficient (C=C_1\), same (b\). Their cadence-scaled contributions are (A/4+A/12=A/3\) and (A/4\), respectively, hence differ by (A/12>0\). This proves the selected one-mode comparator does not reproduce even this reading. It does not prove that every free (\Omega,C,b\) fails on a finite record. At a node (p=n\pi\), a nonzero coefficient can give zero at that cadence; zero-strength and node branches must not be conflated. The exact rational controls and endpoint branches are in `check.py`.
+Here $U_i=C_i/t_*^2$ is the present envelope coefficient, $C_i$ has time-squared units and $U_i\ge0$. The b and the gains normalized into the $U_i$ are dimensionless. At $t=jT$, the coefficient in the integer law is $A_i=U_i(t_*/T)^2$. Replacing $jT$ by the jth local clock tick after commissioning violates this law.
 
-**BG4 — 10- and 40-year local spans.** For either cadence, four centered times remain in the interval (t_*>2T\). R513’s conditional endpoint phases are (p=\omega T\); no positive initial-time baseline is used to infer them. At these small phases, (\sin p\sim p\), but this limit only describes the conditional cadence shape. It does not turn the quoted masses or kinetic normalization into measured inputs. For any finite (t_*>2T\), the response is analytic on the full interval. A finite set of exact readings can reject a specifically fixed comparator, as in BG3, but finite record inequality alone cannot establish empirical resolution; calibration, exposure, correlated errors, and a strength lower bound are absent.
+## BG2–BG3 · An explicit one-mass mimic with a controlled amplitude
 
-**BG5 — prescribed versus uncertain epoch; obstruction.** If (t_*\) is prescribed, exact functions can be compared on the stated positive interval, and the bound in BG2 applies to a residual whose value and slope have been matched. If the epoch or clock zero is uncertain, (b\) remains a nuisance parameter and a shift in epoch changes both phase and (1/t^2\) envelope. No inference can treat a chosen positive start time as a calibrated clock origin. The sharp uniform claim is obstructed: the model classes have arbitrarily close records as (C_1,C_2\to0^+\), while remaining two-active at every positive scale. Thus a claim of guaranteed separation at nonzero measurement precision is false without an independently justified minimum response. This obstruction is stronger than a point-frequency distinction and does not rely on simulation.
+For $0<L<t_*$ set $t_-=t_*-L$. Consider a nonempty pair with $B_i=2\omega_i^2 U_i\ge0$ and $N=B_1+B_2$. The units of N are inverse time squared. Let $f_i=q_{\omega_i}/(2\omega_i^2)$, with units of time squared. We may choose a regular one-mode record at **one of the original masses** and a new constant zero whose central value and first derivative agree exactly. Its coefficient in the f basis is at most N.
 
-## Limitations
+Indeed write $v_i=f_i'(t_*)$ and $D=B_1 v_1+B_2 v_2$. If D vanishes the constant record matching the center suffices. If D and the largest $|v_i|$ share sign choose that i. Otherwise pick an index with the sign of D, which exists by nonnegative strength. For $D\ne0$ take $B=D/v_i>0$ and absorb the center difference by the zero. Since $|D|$ is at most the sum of the same-sign contributions, $B\le N$. For this two-mode choice the sum of absolute residual weights satisfies
 
-The calculation does not establish a scalar field, the matter-era history at the local epoch, a clock coupling, an experimental sensitivity, or the physical applicability of the R513 kinetic scenario. It does not classify all exact four-reading solutions for a freely fitted one-mode frequency. The exact witness separates only the declared selected comparator. No noise model, finite exposure, or empirical mass inference is supplied. No novelty or scientific acceptance claim is made.
+$$|B_i-B|+B_j=B_j(1+|v_j/v_i|)\le N\qquad(j\ne i).$$
 
-Reproduce: `.venv/bin/python -B experiments/R562/check.py`.
+If the ratio is at most one this is immediate. Otherwise the signs must oppose, and the chosen sign of D implies $B_j|v_j|<B_i|v_i|$. At a tie either nonzero matching sign works. Never divide by zero. The same-weight one-component or identical-frequency cases can match fully. The initial comparison to a preselected first mass in 5ce0c87 only disproved a particular choice of offset and amplitude. It did not furnish this uniform approximation.
+
+For the specified model,
+
+$$
+q_\omega''=(t_*/t)^2\left[2\omega^2\cos(2\omega t)-4\omega\sin(2\omega t)/t+6\sin^2(\omega t)/t^2\right].
+$$
+
+Use $\omega_i\ge\omega_->0$, $|\sin|,|\cos|\le1$ and the residual weight bound. Taylor's integral remainder proves that the continuous sup distance to this candidate on the whole proper-time interval is bounded by
+
+$$\boxed{\mathcal E_2=\frac{N L^2}{2}\left(\frac{t_*}{t_-}\right)^2\!
+  \left(1+\frac{2}{\omega_- t_-}+\frac3{(\omega_- t_-)^2}\right).}$$
+
+This also holds for every matched normalized nonnegative exposure supported on the interval. Any number of such readings can share a midpoint vector within closed deterministic errors $\epsilon\ge\mathcal E_2/2$ per hypothesis. The bound is an upper comparison. It gives no guarantee of separation below that tolerance. If both oscillators have zero response, the zero field is compatible. A truly static regular $\omega=0$ branch adds a constant and can be dropped, with the normalization considered separately.
+
+## BG4 · Duration and scale
+
+Use the illustrative proper-time normalization in [R513](../R513/check.py) and [R511](../R511/NOTES.md) at EUREKA 93cf91a. Let $H_*=67.4/(977.8\times10^9)$ per Julian year, with $\omega_-$ corresponding to $7.4\times10^{-30}$ eV and the high end to $5.08\times10^{-29}$ eV via $\hbar$. Choose $t_*=2/(3H_*)$ **within a pure matter thought experiment**. The resulting age near 9.67 billion years is a model scale. It is not a determination of the age of the Universe. For a common illustrative total $N=6H_*^2(0.315)(0.0085)$, the normalized coefficient is comparable to the conditional single-field N in R511. Applying it to the sum is an explicit budget choice. The medium, phase and sensitivity premises are additional.
+
+| Total span | L in years | Maximum distance bound for the constructed competitor | Half of the bound, rounded upward |
+|---|---:|---:|---:|
+| 10 years | 5 | $9.55\times10^{-22}$ | $4.78\times10^{-22}$ |
+| 40 years | 20 | $1.53\times10^{-20}$ | $7.65\times10^{-21}$ |
+
+These are deterministic differences of calibrated dimensionless log responses. A drift limit per year cannot replace a single-reading error. The endpoint assumptions are illustrative. No joint absolute calibration at the given level is asserted. The bound scales with the total kinetic normalization, regardless of how it is divided between the two regular modes. It does not impose a pin on the fitted frequency beyond including the two generating frequencies among its allowed choices.
+
+## BG5 · Unknown origin and constant calibration
+
+The bound is constructive at each true known proper-time epoch. Allowing the competitor to choose that same true epoch within a larger nuisance set can only preserve the obstruction. For a uniform bound when $t_*\ge t_{\rm floor}>L$, substitute the floor into the factors $t_*/(t_*-L)$ and $1/(t_*-L)$, with a uniform N bound. A constant clock zero absorbs the value match, whereas uncertainty in time affects the field phase and envelope. If timing or the ratio calibration is independently supplied, its constraints must be incorporated. A separately imposed clock zero could invalidate the competitor. Unknown active strengths with no positive lower bound give zero uniform separation by scaling both responses down together.
+
+The envelope limit $\omega_-\downarrow0$ is loose. The static branch was handled before that division. The assumed square clock, phase coherence, proper-time origin and expanding background are additional premises of the readout extension, see [R546](../R546/NOTES.md). No local record was fitted here.
+
+[Plan](PLAN.md) · [Check](check.py) · [Run](RUN-001.md) · [Review](review.md)

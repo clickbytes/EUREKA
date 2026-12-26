@@ -47,4 +47,33 @@ for mass in masses:
     p40 = omega * 40 * year
     print(f"CONDITIONAL m={float(mass):.6g} eV omega={float(omega):.9g} s^-1 p10={float(p10):.9g} p40={float(p40):.9g}")
 print("PASS BG4 conditional R513 scales; no age or baseline inferred")
-print("R562 checks complete: 6 PASS; no simulations, scans, or external data")
+print("Initial R562 controls complete: 6 PASS; no simulations, scans, or external data")
+
+# Post-audit explicit box at an illustrative proper-time epoch.
+q=(t0/t)**2*s.sin(w*t)**2
+rhs=(t0/t)**2*(2*w*w*s.cos(2*w*t)-4*w*s.sin(2*w*t)/t+6*s.sin(w*t)**2/t**2)
+assert s.trigsimp(q.diff(t,2)-rhs)==0
+from fractions import Fraction as F
+def fit(c1,c2,v1,v2):
+    target=c1*v1+c2*v2
+    if not target:
+        return 0,0
+    j=max((k for k in (0,1) if (v1,v2)[k]*target>0),key=lambda k:abs((v1,v2)[k]))
+    fitted=target/(v1,v2)[j]
+    residual=[c1,c2]
+    residual[j]-=fitted
+    assert residual[0]*v1+residual[1]*v2==0
+    assert 0<fitted<=c1+c2 and sum(map(abs,residual))<=c1+c2
+    return j,fitted
+for vv in ((0,0),(1,0),(1,-1),(-1,2),(-2,-3),(1,-7),(12,-1)):
+    fit(F(1),F(2),F(vv[0]),F(vv[1]))
+H0=F("67.4")/F("977.8e9")
+age=2/(3*H0)
+N=6*H0**2*F(".315")*F(".0085")
+low=F("7.4e-30")*31557600/F("6.582119569e-16")
+for half,cap in [(5,F("9.55e-22")),(20,F("1.53e-20"))]:
+    lo=age-half
+    bound=N*half**2/2*(age/lo)**2*(1+2/(low*lo)+3/(low*lo)**2)
+    assert 0<bound<cap
+    print("BG4 conditional span, exact-form upper cap and half cap",2*half,float(bound),float(bound/2))
+print("PASS BG2-BG5 proper-time envelope, gain signs and derivative selection")
