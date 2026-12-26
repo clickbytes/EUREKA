@@ -1,0 +1,4 @@
+PASS AQ1-AQ2 fractional force, inverse transformation and curvature
+AQ3 log shift, secant C_app/C, local C_app/C 0.00995033085316808 0.985189401109014 0.970493088912852
+PASS AQ4 simultaneous offsets, C=3 b=2 bias=7
+PASS AQ5 turning slope, inflection and three-point affine coincidence
