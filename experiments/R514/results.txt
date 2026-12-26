@@ -1,0 +1,13 @@
+Command: .venv/bin/python -B experiments/R514/check.py
+Output:
+PASS L1-L5: projection, branches, harmonic witness, limits, direction bound
+Exit status: 0
+
+Exact witness / failure conditions:
+- b != 0 and k = lambda*b: d'(t)=d(t)+lambda*s(t) makes signal and null records identical, even with zero reading error.
+- k=0 or U=0: signal absent.
+- z in (pi/2)*Z: R513 three-reading phase-separation factor is zero.
+- For affine d and three symmetric samples, psi=pi/2 gives Delta^2 s=0; a statistic retaining only Delta^2 cannot guarantee detection. Channel projection retains the linear component.
+- With nonzero direction error and unbounded |d|, scale d until its residual projected nuisance equals the signal; no positive uniform tolerance remains.
+
+No numerical studies or simulations were run. The SymPy script checks exact algebraic identities, branches, witnesses and limiting coefficients only; it does not establish a physical clock response or empirical sensitivity.

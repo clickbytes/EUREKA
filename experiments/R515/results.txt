@@ -1,0 +1,10 @@
+R515 exact analytical checks
+Command: .venv/bin/python -B experiments/R515/check.py
+Result: PASS M1-M5 exact gate, threshold branches, projection, mismatch and matched-kernel controls
+Exit status: 0
+
+Exact controls: centered rectangular complex transfer; direct cosine-square gate average; zero-width and small-width series; gate and sampling zero branches in both R513 thresholds; nuisance cancellation for a common equal gate average; projected signal coefficient; quadratic-nuisance mismatch for unequal centered widths.
+
+No numerical experiment, measurement, simulation, fitted parameter, or external data was used. Threshold expressions are the R513 minimax results with U replaced by U*abs(sinc(omega*delta)).
+
+False starts/corrections: (1) the first symbolic check compared SymPy's Piecewise/complex exponential representation directly to the real sinc form and failed because the simplifier did not rewrite the identity; rewriting the exact difference with expand_complex/trigsimp passed. This was a check implementation issue, not a counterexample. (2) An initial proposed remedy said an additional positive averaging kernel could turn a narrower rectangular response into a wider rectangular response. That is false in general (boxcar convolution is not a boxcar); withdrawn. The valid remedy in NOTES.md requires time-resolved data and applies an identical kernel to both channels, or instead projects a specified finite nuisance basis under the stated rank condition.
