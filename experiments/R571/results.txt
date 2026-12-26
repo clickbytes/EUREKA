@@ -1,0 +1,6 @@
+PASS BP1 raw curvature and normalized third derivative
+PASS BP2–BP3 common direction at bounding nodes and gain <=1.006 N
+PASS BP4 fourth derivative, L^4/24 integral remainder
+BP5 total span yr / upper witness / overlap allowance 10 9.463193597709157e-32 4.7315967988545786e-32
+BP5 total span yr / upper witness / overlap allowance 40 2.4225775685286821e-29 1.2112887842643411e-29
+PASS BP5 matter-era endpoint obstruction at fixed mass
