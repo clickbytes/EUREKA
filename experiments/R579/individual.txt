@@ -1,0 +1,308 @@
+STO 27f8d868ed16cc121bd908dd641cb5859611d6a4
+3.12.16 1.14.0 1.3.0 aa9098d37a9d11a1be32936d97f2e83507dab99e
+
+$ ./.venv/bin/python -B experiments/R549/check.py
+R549 exact controls: PASS
+AT1 basis products, oscillator equation, Wronskian -1/(lambda*s^2): PASS
+AT2 R545 reference matrix, signs, determinant: PASS
+AT3 exact first derivatives and compact-rectangle ceilings: PASS
+AT4 exact second derivatives and centered-profile ceiling: PASS
+AT5 point limit and duplicated-gate singular control: PASS
+Scope: symbolic identities and analytic ceilings; gate bounds remain conditional on support and moment hypotheses
+  status 0
+COMPARE TRANSCRIPT experiments/R549
+$ ./.venv/bin/python -B experiments/R550/check.py
+R550 exact checks: PASS
+R550.1 weighted inverse row bounds and sharp ellipsoid witnesses PASS
+R550.2 normalized common additive bias cancellation PASS
+R550.3 R545 witness weighted radii and rank margin PASS
+R550.4 duplicated-gate singular obstruction PASS
+R550.5 scope: exact algebra only; no data, fit, or experimental claim
+weighted squared row norms: 65/9 73*pi**4/72 749*pi**4/256 80*pi**4/9
+rho: 1/(100*pi**2)
+weighted radii: sqrt(65)/(300*pi**2) sqrt(146)/1200 sqrt(749)/1600 sqrt(5)/75
+rank margin: 5/16
+PASS AU3 uncertain operator, shared offset and closed reading budget 49/1496
+  status 0
+$ ./.venv/bin/python -B experiments/R551/check.py
+PASS AV1-AV2 all four rational row ceilings, both frequency roles
+PASS AV3 contrast rows and amplitude control 9808/5277
+PASS AV4 strict determinant lower margin 1383/10000
+PASS AV5 one-field and offset controls
+AV5 m [eV], center span [yr] lower/upper, full support width [yr] upper 7.4e-30 15495929 15495979 35420
+AV5 m [eV], center span [yr] lower/upper, full support width [yr] upper 5.08e-29 2257281 2257289 5160
+  status 0
+$ ./.venv/bin/python -B experiments/R552/check.py
+PASS AW1 common offset eliminated by three contrasts; determinant=2
+PASS AW2 shared correlated error cancels; residual feasibility remains joint
+PASS AW3 determinant criterion retains X=0, W-axis, and zero branches
+PASS AW4 exact rank-deficient composition aliases rank-two and single-field coefficients
+PASS AW5 three-reading contrast rank<=2; static field gives rank 1
+PASS AW3-AW5 physical rank loss, positive alias, endpoint and zero branches
+PASS AW4 finite expanding lift, three independent rows, one measured duplicate and free-zero sign
+  status 0
+$ ./.venv/bin/python -B experiments/R553/check.py
+PASS ODE reduction: x=y/t gives y"+lambda^2/T^2 y=0
+PASS center signatures at lambda=1: target [1/2,1/2,1,3/4], sine [0,0,1,1/2], cosine [1,1,0,1/2]
+PASS pure-phase center obstruction at a fixed zero
+PASS log map monotone for k>0; signed response must be specified
+PASS AX1-AX4 common positive gate bracket and exact A/50 transfer
+PASS AX5 positive and negative responses, free constant and node control
+  status 0
+$ ./.venv/bin/python -B experiments/R554/check.py
+PASS AY1 dynamics and finite origin
+PASS AY2 four raw square responses and three offset-free moments
+PASS AY3 positive mixture, nodes, endpoints and reconstruction
+PASS AY4 regular expanding pair, coefficient ratio and determinant 1/1024
+PASS AY5 positive phase alias, identical mass and wrong time origin
+  status 0
+$ ./.venv/bin/python -B experiments/R555/check.py
+PASS frozen raw contrasts and exact rational coefficient control
+PASS direct sin^2 double-angle identities for j=1..4
+PASS preserved two-mass point claim: y/A = (1/3, 5/24, 1/9, 5/96) and raw determinant = A**2/1024
+PASS one-mass continuous analytic phase: z'(1) = pi/4 > 0, hence weighted variance and determinant are strictly positive
+PASS two-point exposure r=1±1/3: moments = (117/512, 279/2048, 765/8192) determinant = 729/262144
+PASS unequal-profile exact negative control: determinant = -121*sqrt(2)/5184 - 61/3456 - sqrt(2*sqrt(2) + 4)/288 + 23*sqrt(sqrt(2) + 2)/1296
+  status 0
+$ ./.venv/bin/python -B experiments/R556/check.py
+PASS BA1-BA2 zero cancellation, shared signs and exact center gap
+PASS BA3 continuous profile, no competing amplitude cap, strict slack including mean >1/1000
+PASS BA4 exact closest regular record, optimal phase coordinate 27/32 - sqrt(185)/32 distance -13/128 + sqrt(185)/128
+PASS BA5 signed gain envelope and finite gate allowance
+  status 0
+$ ./.venv/bin/python -B experiments/R557/check.py
+R513 illustrative cadence T_lo years: 1475804.0668877307
+R513 illustrative epochs 1T..4T years: 1475804.0668877307 2951608.1337754615 4427412.200663192 5903216.267550923
+R513 illustrative high phase at T_lo: 3.5944348378910242
+R513 alternative T with omega_hi*T=pi/2 years: 644937.997734402
+max full gate widths 2hT, h=1/1000, years: 2951.6081337754613 1289.8759954688041
+weighted finite-gate point witness at r=3/4: 8*sqrt(2)/9
+PASS BB1 alias and node; BB2 positive coefficient/mass scaling; BB3 regular solution; BB4 moments and distinct cases; BB5 finite-cadence obstruction
+PASS common positive density, free zero and free strength, finite alias separation
+  status 0
+COMPARE TRANSCRIPT experiments/R557
+$ ./.venv/bin/python -B experiments/R558/check.py
+PASS trig identities and d=(m0,m1,m2)
+PASS exact one-atom control: (Fraction(2, 1), Fraction(2, 3), Fraction(2, 9))
+PASS exact two-atom control: (Fraction(3, 1), Fraction(5, 4), Fraction(11, 16))
+PASS closed-support inequalities and endpoint/failure controls
+PASS visible support, missing node, two exact lifts, narrow band, signed witness
+  status 0
+$ ./.venv/bin/python -B experiments/R559/check.py
+PASS BD1 positive exposure normalization and absorption of r^-2
+PASS BD2 primitive of the signed regular-mode contrast
+PASS BD3 reflection, signed period, and full negative lobe plus shoulder -9*sqrt(3)/128 - 5/48 + 7*pi/96
+PASS BD4 zero branch and end signs
+PASS BD5 same-frequency two-lobe gate at unbounded phase violates connected-law implication
+  status 0
+$ ./.venv/bin/python -B experiments/R560/check.py
+PASS BE1 algebraic pair, original-reading signs and absolute budgets [33/512, 15/256, 27/512, 735/16384]
+PASS BE2 shaped average and square-root range at fixed nonzero duration
+PASS BE3 strict signs across all phase lobes with the two error boxes
+PASS BE4 log exposure and bound-free envelope V<8A, final discrepancy <A/10000
+PASS BE5 complete-period mass, disjoint supports, illustrative mass ratio
+  status 0
+$ ./.venv/bin/python -B experiments/R561/check.py
+PASS R554 contrast coefficient identity
+PASS direct trigonometric kernel identity
+PASS exact positive two-node determinant control = 1/1024
+development interval integral F(pi/3)-F(-pi/4) = -9*sqrt(3)/128 - 5/48 + 7*pi/96
+R559 supplies the full interval proof. Initial mismatch branch left open at 5ce0c87.
+PASS BF2-BF4 uniform independent relative density envelope, closed signed budget
+PASS BF5 dark-node quadratic branch. Timing existence uses the continuity proof.
+PASS BF4 complete two-row budget on the original gate vector with strict margins
+  status 0
+$ ./.venv/bin/python -B experiments/R562/check.py
+PASS BG1 regular matter-era mode solves x''+2x'/t+w^2 x=0
+PASS BG3 exact positive two-mode witness at j=1: difference A/12
+PASS BG3 node and positive-response branches
+PASS BG2/BG5 positive centered interval and dimensionless curvature bound
+PASS BG2/BG5 arbitrarily small positive two-active response obstruction
+CONDITIONAL m=7.4e-30 eV omega=1.12425791e-14 s^-1 p10=3.54788815e-06 p40=1.41915526e-05
+CONDITIONAL m=5.08e-29 eV omega=7.71787864e-14 s^-1 p10=2.43557727e-05 p40=9.74230907e-05
+PASS BG4 conditional R513 scales; no age or baseline inferred
+Initial R562 controls complete: 6 PASS; no simulations, scans, or external data
+PASS withdrawn unit residual bound contradicted by 27/20
+BG4 conditional span, exact-form upper cap and half cap 10 1.9093855615271637e-21 9.546927807635819e-22
+BG4 conditional span, exact-form upper cap and half cap 40 3.055016907922463e-20 1.5275084539612315e-20
+PASS BG2-BG5 proper-time envelope, gain signs and derivative selection
+  status 0
+$ ./.venv/bin/python -B experiments/R563/check.py
+PASS exact five-reading contrasts
+d0 row: 1, -1, 0, 0, 0
+d1 row: 15/16, -3/2, 9/16, 0, 0
+d2 row: 7/8, -7/4, 9/8, -1/4, 0
+d3 row: 105/128, -15/8, 405/256, -5/8, 25/256
+PASS strict five-reading point-gate separation witness
+three-atom moments: 13/12, 7/15, 79/300, 521/3000
+one-atom variance numerator: 27/400
+PASS exact three-atom contrast controls
+PASS BH3 identical first four and calibrated fifth difference 96/175
+PASS BH4-BH5 missing zero node, relative exposures and nonzero closed budgets
+  status 0
+$ ./.venv/bin/python -B experiments/R564/check.py
+ENV Python 3.12.16 · SymPy 1.14.0
+PASS phase derivative from x'=Omega*z, z'=-Q*x/Omega-3H*z
+PASS 0<Q<=Omega^2 convex bound and |xz|/r^2<=1/2
+PASS static alternation over 3pi/4, ruling out pi as a safe cut
+PASS normalized matter angle, closed error tie and adjacent support
+  status 0
+$ ./.venv/bin/python -B experiments/R565/check.py
+PASS BJ1 both regular matter modes and the common phase
+PASS BJ2 exact derivative matching, free zero and surviving cubic term
+PASS BJ3 cubic signs on full intervals, both middle edges
+PASS BJ4 interval margins for all supported weights and the competing rotation
+PASS BJ5 fractional response, two closed budgets, nonempty timing interval
+  status 0
+$ ./.venv/bin/python -B experiments/R566/check.py
+PASS BK1 calibrated derivative pair with matter envelope
+PASS BK2 nodes, circle comparison and 1.004 strength ceiling
+PASS BK3 exact third derivative and integral remainder factor
+PASS BK4 total span [yr], conditional error cap 10 1.552544924898559e-26 half 7.762724624492794e-27
+PASS BK4 total span [yr], conditional error cap 40 9.936287550173728e-25 half 4.968143775086864e-25
+PASS BK5 fixed mass derivative obstruction and dark branch
+  status 0
+$ ./.venv/bin/python -B experiments/R567/check.py
+PASS exact b and positive regular branch controls
+cubic coefficient q3 = -4*(42*beta**3*d**2 + 6*beta**3 - 27*beta**2*d**2 - 7*beta + 3)/(3*(-4*beta + 27*d**2 - 6))
+tc_years = 9671612265.08 N_per_year2 = 7.63309130105e-23
+omega endpoints per year = 3.54788814685e-7 2.43557726838e-6
+conditional A = N/[2 omega^2(1+9b)]
+phase support radius d/20 in x, d/40 in omega*(t-tc)
+span yr, omega/yr, beta, d, b, A, mass eV, closed budget, tolerated weight mismatch
+10 3.8987259612e-07 0.00013260149393 1.9493629806e-06 0.33321547576 6.2788517839e-11 8.1317592097e-30 5.8139111091e-29 5.9375250471e-14
+40 3.8987259612e-07 0.00013260149393 7.7974519224e-06 0.33321547584 6.2788517828e-11 8.1317592097e-30 3.7209031092e-27 9.5000400754e-13
+PASS BL1-BL5 signed budget, exact dilution, two masses, spans and mismatch
+  status 0
+$ ./.venv/bin/python -B experiments/R568/check.py
+PASS BM1 normalized cubic; b and c vanish from third derivative
+PASS BM2 signed divided difference: constants/linear terms cancel, cubic contrast is 1
+PASS BM2 symmetric vs evenly spaced contrast norms: 1/2 9/16
+PASS BM2 universal row-amplitude bound; no equioscillation asserted
+PASS BM3/BM5 scale: cubic contrast d^3; calibrated support width d/20 -> 1/20
+PASS BM4 exact control: symmetric four-reading contrast survives floating baseline and linear drift
+R568 complete: 5 frozen targets covered; symbolic controls only
+PASS corrected maximum gap 4 and equal-spacing optimum 32/9, edge controls
+  status 0
+$ ./.venv/bin/python -B experiments/R569/check.py
+PASS BN1 square evolution and logarithmic curvature in matter time
+PASS BN2 log-square evolution before inflection simplification
+PASS BN3 signs of both inflection branches and axis-speed budget
+PASS BN4 pointwise ordered levels and transfer signs. Exposure lift uses the proof.
+PASS BN5 nonconstant log-average bias and zero branch assumptions
+  status 0
+$ ./.venv/bin/python -B experiments/R570/check.py
+PASS BO1 two regular phases and the static proper origin
+PASS BO2 lifted affine zero, fourth-degree cancellation and residual
+PASS BO3 whole-window arithmetic margin > A d^4/20 and phase ceiling
+PASS BO4 fractional convention, exposure mismatch in two boxes, coefficient radius
+BO5 span (yr), d, b, conditional A, per-reading error, ratio displacement 10 1.9489569479112e-6 0.2498958790592 1.2559604724385e-10 1.8121116584902e-35 3.7984331848113e-15
+BO5 span (yr), d, b, conditional A, per-reading error, ratio displacement 40 7.7958277916448e-6 0.24989587907345 1.2559604724027e-10 4.6390058456028e-33 6.0774930956981e-14
+PASS BO5 dimensionless levels, 10 and 40 proper years, fixed calibration
+  status 0
+$ ./.venv/bin/python -B experiments/R571/check.py
+PASS BP1 raw curvature and normalized third derivative
+PASS BP2–BP3 common direction at bounding nodes and gain <=1.006 N
+PASS BP4 fourth derivative, L^4/24 integral remainder
+BP5 total span yr / upper witness / overlap allowance 10 9.463193597709157e-32 4.7315967988545786e-32
+BP5 total span yr / upper witness / overlap allowance 40 2.4225775685286821e-29 1.2112887842643411e-29
+PASS BP5 matter-era endpoint obstruction at fixed mass
+  status 0
+$ ./.venv/bin/python -B experiments/R572/check.py
+PASS BQ1-BQ2 ordered point contrasts and finite uniform boxes with unequal absolute widths
+PASS BQ3-BQ4 continuous-box coordinate ceilings at fixed upper normalization
+PASS BQ5 phase return and loss of rank at a repeated profile
+  status 0
+$ ./.venv/bin/python -B experiments/R573/check.py
+PASS BR1 affine gate image and finite-aperture correction
+PASS BR2 translation equivariance and noncommutation witness; order/Lipschitz proof recorded in notes
+PASS BR3 affine-annihilating invariant uses gate-image comparator
+PASS BR4 unmatched-support timing counterexample
+PASS BR5 constant-k nonlinear transfer cumulant and exact symmetric witness
+PASS BR3-BR5 explicit tilted exposure at both gain signs, fixed cubic and overlapping weights
+  status 0
+$ ./.venv/bin/python -B experiments/R574/check.py
+PASS BS1 one fixed unit of frequency and dimensionless proper displacement
+PASS BS2 sufficient envelope 1,1,2,3 on the carrier and three derivatives
+PASS BS3 normalized square to fractional response cost <1/20 including original box
+PASS BS4 two translated positive inputs and analytic continuation at zero
+PASS BS5 response normalized across signed gain, zero limit and linear branch
+  status 0
+$ ./.venv/bin/python -B experiments/R575/check.py
+PASS BT1 affine kernel and curvature coordinates
+PASS BT2 full two-level tilt is inside the support
+PASS BT3-BT4 undisplaced dark extension and opposite strict rectangle faces
+PASS BT5 distinct centroids and rank loss. Winding is by the proof.
+  status 0
+$ ./.venv/bin/python -B experiments/R576/check.py
+PASS BU1-BU2 sufficient 9/8 budget slack in a common calibrated band
+PASS BU3 envelope at 40 years including the two outer half widths
+PASS BU4 derivative box and exact nonlinear deviation <22 ppm
+PASS BU4 disjoint high band wedge and bounded positive pair
+PASS BU5 exact terminal phases, common scale and switch geometry
+  status 0
+$ ./.venv/bin/python -B experiments/R577/check.py
+PASS BV1–BV4 five dual balances, affine invariance, quartic and closed tie
+PASS BV5 central error and horizontal-reference obstruction
+  status 0
+$ ./.venv/bin/python -B experiments/R578/check.py
+PASS BW1 centered finite arithmetic and positive-scale means
+PASS BW2 strict 5/4 ratio of moment factors at either signed orientation
+PASS BW3 centered curvature, uniform correction and combined comparison costs
+BW4 10 proper years, slope/yr, level, seconds (rounded lower estimates) 6.49032111e-21 1.81211166e-35 8.81095001e-08
+BW4 40 proper years, slope/yr, level, seconds (rounded lower estimates) 6.49032111e-21 4.63900585e-33 2.2556032e-05
+PASS BW4 conditional proper-time comparator budgets with rational enclosures
+PASS BW5 shared shape offset in an affine comparator
+  status 0
+$ ./.venv/bin/python -B experiments/R579/check.py
+PASS BX1 first-order agreement and second-order distinction
+PASS BX2 slack and a joint short window at W L <= 1/1000
+PASS BX3 limiting contrast gap and closed two-sided tie
+PASS BX4 barycentric cancellation, inflection sign and two budgets
+PASS BX5 uniform gate second cumulant
+  status 0
+$ ./.venv/bin/python -B experiments/R580/check.py
+PASS BY1–BY2 full tilt derivatives for two positive atoms at signed r
+PASS BY3–BY4 signed jet envelope, face signs and reserve 4790119/100000000
+PASS BY5 arithmetic counterexample and continuous calibrated limit
+  status 0
+$ ./.venv/bin/python -B experiments/R581/check.py
+PASS BZ1 reference shares and running S2 response
+PASS BZ2 normalized jet, lower envelope and diagonal continuation
+PASS BZ3 signed inverse, finite secant and log amplification
+PASS BZ4 two gate orders, ratio of means, drift tilt and varying-share alias
+PASS BZ5 full-phase scaling, dark controls and uncalibrated-share alias
+  status 0
+$ ./.venv/bin/python -B experiments/R582/check.py
+PASS CA1 finite two-mass gradient and evolving fractions
+PASS CA2 direct second derivative and curvature bracket
+PASS CA3 both inverse-velocity branches, small negative interval
+PASS CA4–CA5 phase derivative, one dark share and equal-share cancellation
+  status 0
+$ ./.venv/bin/python -B experiments/R583/check.py
+PASS CB1 finite varying material derivative and three kernel orders
+PASS CB2–CB3 normalized composition chain, full tilt ceiling 26968081/640000000
+PASS CB4–CB5 angular face, strength face and weak-signal nesting
+  status 0
+$ ./.venv/bin/python -B experiments/R584/check.py
+PASS CC1 two-denominator derivatives and formal limit at equal fractions
+PASS CC2 strict transferred margin with original BO4 premises and BO5 perturbation
+PASS CC3 either orientation, two closed level allowances and one image allowance
+CC4 10 proper years. Raw log bound rounded down 9.06e-36
+CC4 40 proper years. Raw log bound rounded down 2.3195e-33
+PASS CC4 exact full-band phase, fitted-strength and proper-time witness bounds
+PASS CC5 equal shares cancel and a signed denominator can vanish
+  status 0
+$ ./.venv/bin/python -B experiments/R585/check.py
+PASS CD1 raw finite share derivative and dimensionless square conversion
+PASS CD2 second-order gap, running fractions, pure and dark limits
+PASS CD3 regular ODE, first node, strength obstruction and finite contrast cost
+PASS CD4 closed two-sided overlap, exact level scale and shifted gate factor
+PASS CD5 latent reparameterization, swapped shares and negative response
+  status 0
+$ ./.venv/bin/python -B experiments/R586/check.py
+PASS CE1 normalized exact scale derivative and composition flow
+PASS CE2–CE3 exact root remainder and inverse-phase cubic
+PASS CE4–CE5 finite pair tangent and log-driver contrast reserve 6763329971472448483/163784710220566720000
+  status 0
+PASS R549–586 individual analytical replays

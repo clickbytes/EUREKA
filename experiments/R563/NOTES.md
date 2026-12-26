@@ -1,5 +1,7 @@
 # R563 · Five readings and the next phase moment
 
+E-520 · [Execution](RUN-001.md) · [Output](results.txt) · [Corrected review](review-2.md)
+
 Execution of the frozen plan [R563/PLAN.md](PLAN.md), commit `f8aee60aead5e69567b57982bde467b45ae1ccef`. This note is conditional mathematics for the regular point-gate model in R554. STO input is pinned at `27f8d868ed16cc121bd908dd641cb5859611d6a4` (`docs/theory.md`, lines 68, 152, 154, 159). R554 input is in the same execution tree; its three contrasts are cited by local ID in [R554](../R554/NOTES.md), AY2.
 
 ## BH1 · Five-reading contrast rows

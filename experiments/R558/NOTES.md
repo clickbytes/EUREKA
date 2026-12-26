@@ -1,5 +1,7 @@
 # R558 · Four readings and positive square modes
 
+E-515 · [Execution](RUN-001.md) · [Output](results.txt) · [Corrected review](review-2.md)
+
 Plan: `experiments/R558/PLAN.md`, frozen at EUREKA commit `d8c99aa411f282c1d148d13883b245bd46550c8c` (branch `research/R549-four-gates`). Source pins named by the plan: EUREKA development inputs `1993972` (R511–515, R538, R540, R543, R545–553) and read-only STO `27f8d868ed16cc121bd908dd641cb5859611d6a4`, `docs/theory.md` lines 68, 152, 154, 159. This is a conditional mathematical result, not a physical validation of the assumed response.
 
 [Contrasts](../R554/NOTES.md) · [Run and withdrawn draft](RUN-001.md) · [Check](check.py) · [First review](review.md) · [Recheck](review-2.md)

@@ -1,5 +1,7 @@
 # Research findings
 
+[Session 75 · Four readings fit, the fifth excludes one field](session-75.md) · [P188](../papers/P188/paper.pdf) · [Two finite N12 laws](../experiments/R586/NOTES.md) · [Measured margin](../experiments/R577/NOTES.md)
+
 [Session 74 · What can clocks and free fall identify?](session-74.md) · [P187 PDF](../papers/P187/paper.pdf) · [N12 transfer](../experiments/R546/NOTES.md) · [Frequency precision](../experiments/R541/NOTES.md) · [Hidden fields](../experiments/R543/NOTES.md)
 
 [Session 73 · When a clock goes quiet](session-73.md) · E-465–470 · [Clock precision](../experiments/R513/NOTES.md) · [Primordial yields](../experiments/R510/NOTES.md)
