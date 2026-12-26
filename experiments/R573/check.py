@@ -69,7 +69,7 @@ for sn in (1,-1):
     g=sn*k
     ratio=(sp.exp(-v)+sp.exp(v+D/g))/(sp.exp(-v)+sp.exp(v))
     deriv=sp.simplify(sp.diff(g*sp.log(ratio),v).subs(v,0))
-    assert sp.simplify(deriv - g*(sp.exp(D/g)-1)/(sp.exp(D/g)+1))==0
+    assert sp.cancel(deriv.rewrite(sp.exp) - g*(sp.exp(D/g)-1)/(sp.exp(D/g)+1))==0
     assert sp.simplify((g*sp.log(sp.cosh(d/g))).subs(d,0))==0
 assert 4**3-3*3**3+3*2**3-1==6
 assert [x%2 for x in range(5)]==[0,1,0,1,0]

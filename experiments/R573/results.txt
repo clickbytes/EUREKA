@@ -3,3 +3,4 @@ PASS BR2 translation equivariance and noncommutation witness; order/Lipschitz pr
 PASS BR3 affine-annihilating invariant uses gate-image comparator
 PASS BR4 unmatched-support timing counterexample
 PASS BR5 constant-k nonlinear transfer cumulant and exact symmetric witness
+PASS BR3-BR5 explicit tilted exposure at both gain signs, fixed cubic and overlapping weights
