@@ -1,0 +1,4 @@
+PASS BA1-BA2 zero cancellation, shared signs and exact center gap
+PASS BA3 continuous profile, no competing amplitude cap, strict slack including mean >1/1000
+PASS BA4 exact closest regular record, optimal phase coordinate 27/32 - sqrt(185)/32 distance -13/128 + sqrt(185)/128
+PASS BA5 signed gain envelope and finite gate allowance
