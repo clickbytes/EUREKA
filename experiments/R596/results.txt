@@ -1,0 +1,5 @@
+PASS projective cancellation and two 256-vertex exact cost boxes
+PASS signed mass null including the level at zero
+PASS deuterium reduction and printed Sr/Cs ambiguity with a denominator collision
+PASS Schwarz derivative, strict threshold, crossing rule, chain and six-support zero cost
+PASS five dossiers, eleven scopes and local references
