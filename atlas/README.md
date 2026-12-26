@@ -2186,6 +2186,16 @@ graph TD
     P186_A05 --> P186_F06
     P186_F02 --> P186_F07
     P186_A06 --> P186_F07
+    P187_A01 --> P187_F01
+    P187_A02 --> P187_F01
+    P187_F01 --> P187_F02
+    P187_A03 --> P187_F02
+    P187_F01 --> P187_F03
+    P187_A04 --> P187_F03
+    P187_F02 --> P187_F04
+    P187_A05 --> P187_F04
+    P187_F01 --> P187_F05
+    P187_A06 --> P187_F05
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4841,3 +4851,20 @@ graph TD
 | F05 | Uniform history | CONDITIONAL | int a^3 R dt = 6[a^2 adot] + 6 int a(k-adot^2) dt < 0 for k<=0 | isotropy essential | R344 |
 | F06 | Size and life | CONDITIONAL | a_max>=0.5159 Omega_m/&#124;Omega_K&#124;; life>=0.912 Omega_m &#124;Omega_K&#124;^(-3/2)/H0 | lifetime: convergent ends | R339 |
 | F07 | Bounds today | CONDITIONAL | &#124;dln(v/Lambda_QCD)/dt&#124;<1.04e-16 per year; per unit potential <2.5e-12 | about 2 sigma; inputs not reopened | R344 |
+
+## [P187](../papers/P187/paper.pdf) · revision 1
+
+- **A01** Dimensionless canonical field coordinates and calibrated Y=Y0+k u, k nonzero, other drivers fixed.
+- **A02** Matched signed forces from two distinct sources with common long-range transfer and common charge h.
+- **A03** Exact affine P on a connected open one-field interval with nonconstant C2 coupling.
+- **A04** Exact affine P globally on finite-dimensional Euclidean space with C2 coupling.
+- **A05** Test stability of the normalized one-field law on [-1,1] without a positive gradient margin.
+- **A06** One homogeneous source-free canonical field with known H, proper-time derivatives and calibrated absolute P.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Matched force contrast | CONDITIONAL | P=(F1-F2)/(f1-f2)=norm(grad u)^2 | F_i=eta_i/(2d_i), nonzero d_i, distinct f_i at one state | R534 |
+| F02 | One-field inverse | DERIVED | u=a(x-x0)^2/4-b/a | P=au+b, a nonzero, throughout interval | R534 |
+| F03 | Global inverse | DERIVED | u=a norm(Pi(x-p))^2/4-b/a | P=au+b, a nonzero, orthogonal projector of any rank | R534 |
+| F04 | Near-zero obstruction | COUNTEREXAMPLE | sup abs((w')^2-4w)<=2 eps^2, sup abs(w-q)>=1/32-eps^2/2 | w=(x+sqrt(x^2+eps^2))^2/4, eps>0, any quadratic q | R534 |
+| F05 | Potential derivative | CONDITIONAL | W_u=-B/P+D^2 P_u/(2P^2) | P>0, D=du/dt, B=dD/dt+3HD, W=V/M^2, one regular branch | R534 |

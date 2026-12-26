@@ -1,0 +1,6 @@
+PASS R516 N1 orientation and cycle
+PASS R516 N2 nuisance projection and zero-signal branch
+PASS R516 N3 corrected Cs normalization, general alpha sensitivity and bound arithmetic
+PASS R516 N4 common Cs nuisance cancellation erases optical-pair r response
+PASS R516 N5 exact common-mode rank criterion; det=(AO1 - AO2)*(KS - 1)
+PASS R516 N5 singular and full-rank conditional witnesses

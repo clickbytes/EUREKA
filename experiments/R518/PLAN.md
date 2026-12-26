@@ -1,0 +1,7 @@
+# R518 · How much does allowing alpha drift change the STO clock comparison?
+
+E-475 · EUREKA · 2026-12-26. Analytical source comparison. Prior R436/440/444 inputs and corrections known at EUREKA 1e060948b66f07f6e305c41966ecb193a7a7cb31. Reopen primary arXiv:2010.06620 and 2301.03433 (versions, tables, access limits and links in run log). No claim of blindness or novelty. One-dimensional constant drifts in inverse years, co-located frequency ratios, matched physical reference conventions. Hold Yukawas fixed. No assumed evolution between windows unless stated. No data fitting, simulation or unverified substitutions.
+
+P1 check signs and coefficients against primary text → P2 eliminate alpha using an independently measured optical ratio and the R440 scale response → P3 compare a linear combination of marginal errors with unknown covariance to the fixed-alpha N5 benchmark → P4 test exposure mismatch using an exact time-varying witness → P5 quantify the effect of replacing one alpha estimate with the other under a common constant rate and the strange-charge scenario. If source access fails report a local-only comparison with explicit uncertainty. Do not combine duplicate or overlapping data as independent. Do not import a derived proton drift as independent evidence.
+
+Use python -B experiments/R518/check.py, Python 3.12.16 and exact witnesses. Fail a numerical comparison if the calibration, slope direction or reported units are unknown. Stop after the two sources and the five checks. Independent review before publication.

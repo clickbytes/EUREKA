@@ -1,0 +1,4 @@
+PASS AG1-AG2 scale-factor sign and lifted response
+PASS AG3-AG4 determinant -98304/pi**11 solution (1, 0, 7, 0)
+PASS AG5 full rank mixture, determinant -41856/pi**11 state determinant 1/(2 t^4)
+PASS AG5 static degeneracy

@@ -1,0 +1,3 @@
+PASS Y1-Y3 chain, rationalized bound and near-vertex branch
+PASS Y4 small residual and unbounded curvature
+PASS Y5 lower bound against all quadratics in the limit 1/32

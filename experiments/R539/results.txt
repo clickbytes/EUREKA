@@ -1,0 +1,26 @@
+R539 analytical run results
+==========================
+
+Frozen plan: experiments/R539/PLAN.md, parent-supplied commit 8a9276f.
+Plan SHA-256: a6a75bd2211d5315a698eb048915491b04bd48dd5e49ef29824e9f667c5af7db
+Execution checkout: decb1b3a4d66809a20d6246cbf6d57e534b2479d
+Branch: research/R514-clock-channels
+Environment: Python 3.12.16; SymPy 1.14.0
+Command: .venv/bin/python -B experiments/R539/check.py
+
+Final result (exit 0):
+R539 exact checks: PASS
+AJ1 integrated top-hat average: signed sinc and unknown phase PASS
+AJ2/AJ3 first-difference recurrence and five-reading control PASS
+AJ2/AJ3 central-zero and constant branches PASS
+AJ4 gate-transfer zeros and cadence aliases PASS
+AJ5 bounded-error coefficient radii and exact outer-set control PASS
+Scope: exact algebra only; no physical premise or experimental availability checked
+
+Failed checker attempts and amendments:
+1. The first top-hat integration check used real but not positive omega and delta. SymPy retained a piecewise omega=0 branch, while the model stipulates omega>0 and delta>0. The checker now encodes those domain assumptions; no physical formula changed.
+2. Initial trigonometric simplification did not reduce the symbolic recurrence to zero. Rewriting the exact identity in exponentials and simplifying resolved it.
+3. The next first-difference check had the same trigonometric simplification limitation for q_2. It was changed to the same exact exponential identity check.
+The final exact command passed. No failed control was dropped; these were symbolic simplification issues.
+
+No numerical search, simulation, fitted data, or empirical inference was used. Exact example values and rational error bounds are algebraic controls.

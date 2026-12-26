@@ -1,0 +1,23 @@
+R548 analytical run results
+==========================
+
+Frozen plan: experiments/R548/PLAN.md, parent-supplied commit 4abb883.
+Plan SHA-256: f8e5a94c4351ce6a2906cb4a218dbb74c4d14ceb50c276cc1ee2da698d7f03f2
+Execution checkout: fcbedf00c5d610fefc807de390add0ed804a423c
+Branch: research/R514-clock-channels
+Environment: Python 3.12.16; SymPy 1.14.0
+Command: .venv/bin/python -B experiments/R548/check.py
+
+Final result (exit 0):
+R548 exact checks: PASS
+AS1 exp(Y/k) strict convexity for nonzero signed calibration PASS
+AS2 endpoint chord and mean-dependent bounds PASS
+AS3 optimized mean formula and concavity PASS
+AS4 continuous same-mean counterexample PASS
+AS5 one-percent gap p* = 0.5004145967768085 gap = 1.243789646279732e-5
+Scope: analytical transfer controls only; no empirical convention inferred
+
+Checker construction failures/amendments:
+1. The first AS4 exact-integral assertion compared SymPy's exponential form directly with a sinh form. Rewriting the right side as (exp(a)-exp(-a))/(2a) made the exact identity transparent.
+2. The next attempt called generic simplify on the nested-log expression for the one-percent optimum and was interrupted after it stalled. Replaced that step by the exact stationary identity exp(q p*)=(exp(q)-1)/q=0.01/q. The final checker then exited 0.
+These were symbolic simplification issues, not failed analytical claims. No numerical search or simulation was run.

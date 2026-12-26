@@ -1,0 +1,4 @@
+PASS AK1 differences and full row rank
+PASS AK2 strict gap at d=-1/2
+PASS AK3 shared error radius 4 versus rowwise 1, plus equality
+PASS AK4-AK5 repeated-root false positives at both endpoints

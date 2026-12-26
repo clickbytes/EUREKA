@@ -1,0 +1,7 @@
+# R534 · P187 working paper and verification
+
+E-491 · 26 December 2026 · EUREKA session 74, block 1. Synthesis of inspected R517, R525–528 and R533 as of 43accb6. Not an independent observation or novelty claim. Manuscript under templates/PAPER.md with TeX, registry, final sheet, PDF, atlas and verification.
+
+F01 eliminate common charge in the signed two-source law → F02 solve the exact inverse on a connected one-field interval → F03 compare the global finite-dimensional classification and annulus → F04 challenge uniform stability at the zero set → F05 reconstruct a potential derivative under an explicit dynamical premise. Paper should end in these model-specific formulas and their obstructions. Preserve the regularity distinction, additive offsets and calibration conditions. Cite prior geometric literature before the final sheet. No raw limit as detection or spontaneous identification of a field history.
+
+Dimensionless canonical coordinates, local proper time, common calibration and weak-field boundary. Use the existing exact witnesses with a fresh mixed coefficient and potential control, child checks, full analytical replay and visual inspection of every PDF page. Fail any formula that depends on a forbidden calibration, survives only division by zero or omits a necessary domain. Stop after the five named targets and an independent manuscript review. Python 3.12.16 and SymPy 1.14.0, python -B experiments/R534/check.py and sh tools/render.sh P187. No simulations or source-lab edits.

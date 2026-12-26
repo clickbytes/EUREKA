@@ -541,3 +541,38 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-468 · [R511](../experiments/R511/NOTES.md). Clock curvature and drift recover an instantaneous quadratic norm. Aliases can hide a nonzero solution. [Run](../experiments/R511/RUN-001.md).
 - E-469 · [R512](../experiments/R512/NOTES.md). A four-reading consistency test for specified homogeneous dynamics with an unknown offset. [Run](../experiments/R512/RUN-001.md).
 - E-470 · [R513](../experiments/R513/NOTES.md). Sharp bounded-error discrimination thresholds for a harmonic signal against a constant or affine trend. [Run](../experiments/R513/RUN-001.md).
+- E-471 · [R514](../experiments/R514/NOTES.md). A projected gain removes an unrestricted common clock disturbance at each epoch. [Run](../experiments/R514/RUN-001.md).
+- E-472 · [R515](../experiments/R515/NOTES.md). Rectangular exposure multiplies harmonic response by a signed sinc. Unequal gates can leave a time-dependent common disturbance. [Run](../experiments/R515/RUN-001.md).
+- E-473 · [R516](../experiments/R516/NOTES.md). Subtracting two optical clocks against Cs removes their common scale response. A third sensitivity can restore rank. [Run](../experiments/R516/RUN-001.md).
+- E-474 · [R517](../experiments/R517/NOTES.md). Two signed force changes and a calibrated nonzero clock change eliminate amplitude in the quadratic law. [Run](../experiments/R517/RUN-001.md).
+- E-475 · [R518](../experiments/R518/NOTES.md). Published optical and Cs slopes have distinct windows. Constant-rate or common-kernel assumptions matter. [Run](../experiments/R518/RUN-001.md).
+- E-476 · [R519](../experiments/R519/NOTES.md). The signed partial alpha term changes the illustrative 2023 scale envelope at K = 0.954 from 1.038 to 1.067 in units of 10⁻¹⁶ per year. [Run](../experiments/R519/RUN-001.md).
+- E-477 · [R520](../experiments/R520/NOTES.md). A fitted common affine slope can leave usable curvature in the raw data after a projection has lost it. [Run](../experiments/R520/RUN-001.md).
+- E-478 · [R521](../experiments/R521/NOTES.md). Two distinct sources remove a common vector charge and bound the visible gradient under a shared transfer. [Run](../experiments/R521/RUN-001.md).
+- E-479 · [R522](../experiments/R522/NOTES.md). Source-specific transfers can defeat common-charge elimination even when both transfers are positive definite. [Run](../experiments/R522/RUN-001.md).
+- E-480 · [R523](../experiments/R523/NOTES.md). A shared source gate extracts a mean squared response. A support gap can defeat a clock-rate bound. [Run](../experiments/R523/RUN-001.md).
+- E-481 · [R524](../experiments/R524/NOTES.md). A complete grid of differenced responses bounds a clock direction exactly when it lies in both tested spans under the stated unrestricted model. [Run](../experiments/R524/RUN-001.md).
+- E-482 · [R525](../experiments/R525/NOTES.md). An exact nonzero affine slope forces a nonconstant one-field C² coupling to be quadratic on a connected interval. [Run](../experiments/R525/RUN-001.md).
+- E-483 · [R526](../experiments/R526/NOTES.md). The global C² Euclidean law forces squared distance to an affine subspace, up to scale and offset. [Run](../experiments/R526/RUN-001.md).
+- E-484 · [R527](../experiments/R527/NOTES.md). A uniformly small gradient-law residual allows finite distance from all quadratics near zero response. [Run](../experiments/R527/RUN-001.md).
+- E-485 · [R528](../experiments/R528/NOTES.md). Prior transnormal and eikonal results delimit the geometric argument. Priority remains open. [Run](../experiments/R528/RUN-001.md).
+- E-486 · [R529](../experiments/R529/NOTES.md). Three published clock ratios give a conditional two-driver residual of about 1.47–1.51 standard errors across the tested cases. [Run](../experiments/R529/RUN-001.md).
+- E-487 · [R530](../experiments/R530/NOTES.md). A Lipschitz bound on the instantaneous rate yields a sharp kernel-distance error for mismatched slope windows. [Run](../experiments/R530/RUN-001.md).
+- E-488 · [R531](../experiments/R531/NOTES.md). A harmonic rate has a bounded absolute averaging error but can have unbounded relative error near a zero. [Run](../experiments/R531/RUN-001.md).
+- E-489 · [R532](../experiments/R532/NOTES.md). Positive force profiles determine field distance by quadrature. Critical zeros can admit plateaus. [Run](../experiments/R532/RUN-001.md).
+- E-490 · [R533](../experiments/R533/NOTES.md). An absolute force contrast plus clock drift and curvature gives a potential derivative on a regular source-free branch. [Run](../experiments/R533/RUN-001.md).
+- E-491 · [R534](../experiments/R534/NOTES.md). P187 links the two-source law, exact inverse, stability failure and conditional potential derivative. [Run](../experiments/R534/RUN-001.md). [Paper](../papers/P187/paper.pdf).
+- E-492 · [R535](../experiments/R535/NOTES.md). A signed integral test eliminates a clock offset without differentiating observations. Two weights can miss an exact perturbation. [Run](../experiments/R535/RUN-001.md).
+- E-493 · [R536](../experiments/R536/NOTES.md). An expanding example separates constant and density contributions. Even full rank permits a two-component false positive. [Run](../experiments/R536/RUN-001.md).
+- E-494 · [R537](../experiments/R537/NOTES.md). Finite averages recover a signed moment of arbitrary continuous records exactly when their kernels span its weight. [Run](../experiments/R537/RUN-001.md).
+- E-495 · [R538](../experiments/R538/NOTES.md). A positive semidefinite state matrix of rank at most one at one epoch certifies a square given the full induced equation. [Run](../experiments/R538/RUN-001.md).
+- E-496 · [R539](../experiments/R539/NOTES.md). Five nonconstant equal gates recover a sampled cosine including the palindromic branch. Frequency aliases remain. [Run](../experiments/R539/RUN-001.md).
+- E-497 · [R540](../experiments/R540/NOTES.md). Shared reading errors give exact four- and five-gate acceptance tests, sharper than separate intervals. [Run](../experiments/R540/RUN-001.md).
+- E-498 · [R541](../experiments/R541/NOTES.md). The illustrative five-reading mass comparison needs errors below roughly 5.54 × 10⁻³¹ per reading for all phases. [Run](../experiments/R541/RUN-001.md).
+- E-499 · [R542](../experiments/R542/NOTES.md). Three pairwise irrationally related cadences give exact uniqueness with a nonconstant group but admit arbitrarily close finite-record aliases. [Run](../experiments/R542/RUN-001.md).
+- E-500 · [R543](../experiments/R543/NOTES.md). A free clock zero conceals every positive sum of same-law squared modes exactly when Q a⁶ is constant on the interval. [Run](../experiments/R543/RUN-001.md).
+- E-501 · [R544](../experiments/R544/NOTES.md). A damped two-component trace can approach a single-field trace after adjusting the offset. [Run](../experiments/R544/RUN-001.md).
+- E-502 · [R545](../experiments/R545/NOTES.md). A propagated error budget on four independent measurements can exclude every rank-one coefficient matrix. [Run](../experiments/R545/RUN-001.md).
+- E-503 · [R546](../experiments/R546/NOTES.md). A fractional quadratic law produces a curved log-clock relation. Three distinct levels can recover C with two unknown zeros under calibrated gains. [Run](../experiments/R546/RUN-001.md).
+- E-504 · [R547](../experiments/R547/NOTES.md). Exponentiating a point log reading converts the clock zero into a positive baseline and gain for the fractional law. [Run](../experiments/R547/RUN-001.md).
+- E-505 · [R548](../experiments/R548/NOTES.md). Exponentiating an averaged log can miss the mean scale by up to about 1.244 × 10⁻⁵ over a calibrated 1 to 1.01 range. [Run](../experiments/R548/RUN-001.md).

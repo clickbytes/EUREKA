@@ -1,0 +1,7 @@
+# R531 · Can the local oscillator limit window bias?
+
+E-488 · 2026-12-26 · EUREKA session 74, block 1. Analytical protocol. Prior inputs: R511 and R513 at 1e06094, R517–519, R523, R525–527 as present at 0489dc0. Stored primary source pins and access limits in R518/R519. Development information from these studies known beforehand. Conditional, no blindness or novelty claim.
+
+AC1 derive sharp derivative and curvature bounds for R511 undamped constant-frequency motion using fixed U or N → AC2 compare instantaneous slope with arbitrary nonnegative normalized rate kernels via first and second time moments, including a centered symmetric kernel → AC3 compare two idealized windows using an exact phase-free complex transfer difference → AC4 evaluate the bias scale over a decade for R511 reference masses and benchmark N against the archived N5 comparison → AC5 exhibit a case in which a small absolute bias produces unbounded relative error and delimit the role of unknown alpha curvature. No fitting or phase scans.
+
+Use dimensionless log ratios, co-located proper time and explicit epoch and field assumptions. No new observations, simulations, numerical search or promotion of a hypothetical response. State zero branches, units, signs and limitations. Fail any unconditional inversion defeated by an exact witness. Stop after these five linked targets and independent review. Python 3.12.16 with SymPy 1.14.0, python -B experiments/R531/check.py.

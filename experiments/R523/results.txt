@@ -1,0 +1,5 @@
+PASS R523 U1 exact common-gate cancellation and source contrast
+PASS R523 U2 weighted Cauchy finite exact witness
+PASS R523 U3 normalized kernels, optimal uniform factor 3/2, equality location, and support-hole witness
+PASS R523 U4 exact invisible witness for distinct source gates
+PASS R523 U5 secant and continuous OLS kernels; cubic witness secant=1/T, OLS=9/(10T)

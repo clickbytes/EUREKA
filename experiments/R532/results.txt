@@ -1,0 +1,24 @@
+R532 analytical run results
+==========================
+
+Frozen plan: experiments/R532/PLAN.md, parent-supplied commit 8819035.
+Checkout: 9bcb839c12f072dac32a2a9c0ac905f0582994a5
+Branch: research/R514-clock-channels
+Environment: Python 3.12.16; SymPy 1.14.0
+Command: .venv/bin/python -B experiments/R532/check.py
+
+Final result (exit 0):
+R532 exact checks: PASS
+AD1 positive P: signed square-root branches are exhaustive
+AD2 chain rule: d chi(u(x))/dx = s
+AD3 branch identity: p=1/2, 1, 3/2 PASS; convergence threshold p<2 from power integral
+AD4 waiting witness: p=3/2, C=4, C2 joins PASS; p=1 turn PASS
+AD5 finite-node perturbation: exact agreement and strict width inequality premise PASS
+Scope: symbolic identities only; no physical premise or empirical inference checked
+
+False starts retained:
+1. Initial AD1 check compared an unevaluated nested square-root expression directly to a symbol; SymPy did not simplify that form. Recast it as simplify(sqrt(sqrt(P0)^2)-sqrt(P0)) for positive P0.
+2. The first AD3 test multiplied the positive branch by an unconstrained symbol and then raised the signed displacement to a fractional power. SymPy correctly retained ambiguity. The check now tests the positive displacement branch; the sign sigma disappears after squaring, while the two signs are stated in NOTES.md.
+Both failures were checker-construction issues, not counterexamples to the derivation. Final command above passed after corrections.
+
+No observations, simulations, or numerical search were used. The result is conditional on the stated pointwise profile equation.

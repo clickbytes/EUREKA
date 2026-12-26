@@ -1,0 +1,7 @@
+PASS AH1 normalized exposure units and offset mass condition
+PASS AH2 exact span criterion coefficient normalization control
+PASS AH3 compact polynomial weak weight, signs, zero mass and boundary terms
+PASS AH4 cell-average gate replacement preserves offsets
+PASS AH5 exact missing-support invisible-average witness
+
+Exit status: 0. No failed scientific controls. An initial checker attempt failed because the symbolic functions were not assigned normalized integrals; the checker was corrected to encode normalization explicitly. See RUN-001.md.

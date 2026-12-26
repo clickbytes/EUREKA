@@ -1988,3 +1988,47 @@ Throughput was six reviewed analytical groups of five linked targets each in abo
 Open questions include the physical helium error floor, the relation between the density endpoint and a specific field history, and whether a shared clock drift can be removed without also removing the signal. The STO decision and correspondence from session 72 remain with the owner.
 
 **Next action.** Freeze an analytical two-channel test before looking at clock data. The next graph is (1) specify two clock sensitivities and the shared drift direction → (2) eliminate that direction → (3) handle parallel and uncertain response vectors → (4) propagate bounded errors through the projection → (5) compare the projected three-reading threshold with R513's four-reading result, including finite exposures.
+
+## Session 74 · 26 December 2026 · five-hour STO campaign, block 1
+
+[Report](FINDINGS/session-74.md) · [P187](papers/P187/paper.pdf) · [N12 transfer](experiments/R546/NOTES.md) · [Verification and plan commits](experiments/R534/VERIFICATION.md) · [Evidence](FINDINGS/EVIDENCE.md) · [Reviews](FINDINGS/REVIEW.md).
+
+Owner request began at 01:26 UTC and ends at 06:26 UTC (07:26 Warsaw). Four hourly continuations were scheduled in this thread for 02:26, 03:26, 04:26 and 05:26 UTC. No additional scheduling is needed. A scheduled run is not proof of execution. If another block is still publishing, inspect its state and avoid writing to its branch. Do not edit source labs or contact anyone. The last block should summarize the whole series. Preserve the separate plan, checks, review, branch push and merge workflow.
+
+Branch research/R514-clock-channels from 1e060948b66f07f6e305c41966ecb193a7a7cb31. STO input 27f8d868ed16cc121bd908dd641cb5859611d6a4, particularly docs/theory.md lines 68, 152, 154 and 159. P001 unchanged. New R514–548 and E-471–505. P187 revision 1 A01–A06, F01–F05 and atlas. No simulation, no empirical identification, no claim of novelty or scientific acceptance. Five small AI workers rotated under a three-worker concurrency limit. In approximately 54 minutes through the post-review replay at d616cd1, the team produced 35 linked records with five planned targets apiece, including a literature comparison and a manuscript synthesis. These are dependent results. No 10× benchmark was measured.
+
+- R514–520 separate unrestricted shared drift from a fitted slope and revisit the E3 clock calibration. R521–528 identify the common-source, geometry and stability conditions for inferring a coupling. R529–534 cover the three-ratio residual, gate mismatch, profile and potential inversions, and P187.
+- R535–538 give weighted oscillator tests and the rank condition. R539–542 include the corrected palindromic branch, exact shared-error tests, five-reading precision and timing aliases. R543–545 classify universal concealment by a free clock zero and bound its noisy alternatives. R546–548 separate fractional and log quadratic shifts in N12, including the three-level inverse and the noncommuting exposure transform.
+- R534's registry check invokes R517, R525–527 and R533. The project runner now covers the other executable R510–532 records directly. R528 is literature only. Later records were run separately. The complete validation passed after a preliminary atlas-writing process terminated with exit 143. The first R544 control failed while its frequency substitution was missing. The run log preserves the correction. See the verification record for all exceptions and replay scope.
+
+Commands from the repository root. The write command is recorded for provenance and is unnecessary for normal replay.
+
+~~~sh
+. .venv/bin/activate
+git status -sb
+git submodule status
+git -C related/SPECIAL-THEORY-OF-OBJECTIVITY show 27f8d868ed16cc121bd908dd641cb5859611d6a4:docs/theory.md | sed -n '68p;152p;154p;159p'
+python tools/check.py --analytical --pins
+python tools/research.py board > docs/NEXT-FIVE.md
+python experiments/B02/check.py
+export PATH="$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:$PATH"
+sh tools/render.sh P187 >papers/P187/render.txt 2>&1
+pdfinfo papers/P187/paper.pdf
+pdftoppm -scale-to 720 -png papers/P187/paper.pdf /tmp/eureka-p187/revised
+python tools/atlas_coverage.py --write
+python tools/check.py --analytical --write --pins
+python tools/check.py --analytical --pins
+for n in $(seq 514 548); do
+    [ "$n" = 528 ] && continue
+    python -B experiments/R$n/check.py || exit 1
+done
+python tools/atlas_coverage.py
+python tools/research.py board > /tmp/r534-board
+cmp /tmp/r534-board docs/NEXT-FIVE.md
+python experiments/B02/check.py
+git diff --check 1e06094
+~~~
+
+Open issues include the actual calibration and averaging convention for N12, the absence of matched signed source detections, the physical meaning of a quadratic shift outside first order, the role of changing nuclear sensitivities and the conditioning of rank tests with unknown frequency. The owner retains all prior decisions on STO text and correspondence.
+
+**Next action.** Freeze an interval-wide version of R545 before executing it. Next graph, with R540 and R546 as controls, is (1) specify known expansion and a bounded frequency interval with a free clock zero → (2) bound the variation of the four normalized gate rows over that interval → (3) propagate coefficient and reading errors into the rank determinant, including loss of invertibility → (4) exhibit a nonzero interval with uniform exclusion or an exact obstruction → (5) compare the log and fractional conventions, keeping exposure ordering explicit. Avoid a point-frequency scan. If the branch is complete, read the newest handoff before selecting another batch.

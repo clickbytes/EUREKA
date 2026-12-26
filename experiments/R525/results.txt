@@ -1,0 +1,3 @@
+PASS W1–W3, both slope signs, zero-gradient, line and plateau branches
+PASS W4 radial and nonquadratic tube, trajectory ambiguity
+PASS W5 finite values and derivatives do not select a quadratic

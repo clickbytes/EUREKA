@@ -1,0 +1,12 @@
+Command: .venv/bin/python -B experiments/R538/check.py
+Python: 3.12.16
+SymPy: 1.14.0
+
+PASS AI1-AI2 symmetric-square third-order equation
+PASS AI2 determinant transport Delta_dot=-6H Delta
+PASS AI3 PSD rank-one conditions including x=0 branches
+PASS AI4 constant-oscillator rank-two false positive
+PASS AI5 offset shift condition and only trivial constant-witness root
+Scope: exact identities and algebraic witnesses; no time integration or simulation
+
+Initial failed attempt: AI5 constant-Q substitution retained the derivative of the symbolic function Q(t); revised check uses independent H,Q,Q' jets and sets Q'=0 in the constant-Q cases. See RUN-001.md.

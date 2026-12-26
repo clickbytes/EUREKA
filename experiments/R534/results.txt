@@ -1,0 +1,10 @@
+PASS P187 display IDs and statuses
+PASS F01-F02 opposite test signs, negative slope and vertex
+PASS F03 mixed rank-one projector
+PASS F04 third-difference normalization
+PASS F05 cubic potential, x != 2, negative signed control
+PASS R517 child
+PASS R525 child
+PASS R526 child
+PASS R527 child
+PASS R533 child

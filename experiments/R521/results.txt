@@ -1,0 +1,7 @@
+PASS S1-S2 signed normalization, common-vector cancellation, zero branches
+PASS S3 kinetic bound, equality and transverse zero-rate witness
+PASS S4 beta=q/sqrt(2) convention
+aligned c, beta_max, illustrative rate 0.0 3.928371006591931e-06 3.432122067225482e-17
+aligned c, beta_max, illustrative rate 0.2857142857142857 1.846252482057349e-06 1.613025825388155e-17
+X_E, X_S, g2_max, g_max, q=sqrt(2)g, rate 1.25e-12 2.003434459072696e-11 7.601551639545343e-10 2.7570911554653654e-05 3.899115704758027e-05 2.408803389533783e-16
+PASS S5 conditional envelope arithmetic

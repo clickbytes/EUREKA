@@ -1,0 +1,75 @@
+{
+  "paper": "P187",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Dimensionless canonical field coordinates and calibrated Y=Y0+k u, k nonzero, other drivers fixed.",
+    "A02": "Matched signed forces from two distinct sources with common long-range transfer and common charge h.",
+    "A03": "Exact affine P on a connected open one-field interval with nonconstant C2 coupling.",
+    "A04": "Exact affine P globally on finite-dimensional Euclidean space with C2 coupling.",
+    "A05": "Test stability of the normalized one-field law on [-1,1] without a positive gradient margin.",
+    "A06": "One homogeneous source-free canonical field with known H, proper-time derivatives and calibrated absolute P."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Matched force contrast",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A02"
+      ],
+      "expression": "P=(F1-F2)/(f1-f2)=norm(grad u)^2",
+      "domain": "F_i=eta_i/(2d_i), nonzero d_i, distinct f_i at one state",
+      "check": "R534"
+    },
+    {
+      "id": "F02",
+      "model": "One-field inverse",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "A03"
+      ],
+      "expression": "u=a(x-x0)^2/4-b/a",
+      "domain": "P=au+b, a nonzero, throughout interval",
+      "check": "R534"
+    },
+    {
+      "id": "F03",
+      "model": "Global inverse",
+      "status": "DERIVED",
+      "parents": [
+        "F01",
+        "A04"
+      ],
+      "expression": "u=a norm(Pi(x-p))^2/4-b/a",
+      "domain": "P=au+b, a nonzero, orthogonal projector of any rank",
+      "check": "R534"
+    },
+    {
+      "id": "F04",
+      "model": "Near-zero obstruction",
+      "status": "COUNTEREXAMPLE",
+      "parents": [
+        "F02",
+        "A05"
+      ],
+      "expression": "sup abs((w')^2-4w)<=2 eps^2, sup abs(w-q)>=1/32-eps^2/2",
+      "domain": "w=(x+sqrt(x^2+eps^2))^2/4, eps>0, any quadratic q",
+      "check": "R534"
+    },
+    {
+      "id": "F05",
+      "model": "Potential derivative",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A06"
+      ],
+      "expression": "W_u=-B/P+D^2 P_u/(2P^2)",
+      "domain": "P>0, D=du/dt, B=dD/dt+3HD, W=V/M^2, one regular branch",
+      "check": "R534"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+PASS R1–R3 signed intervals and zero branches
+PASS R4–R5 exact witness, false witness and asymptotic squeeze

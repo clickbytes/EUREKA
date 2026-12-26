@@ -1,0 +1,7 @@
+PASS AB1 positive discrete regression kernel and normalization identities
+PASS AB2 Lipschitz dual bound and exact extremizing derivative construction
+PASS AB3 same-interval secant/OLS W1=T/16 and translated-kernel distance
+PASS AB4 finite-support curvature bound and unbounded-gap qualification
+PASS AB5 R518 secant W1 values 2299/2 and 1559 days; support diameters 3602 and 4421 days
+
+Exit status: 0. No failed controls. No simulation or numerical parameter search was used.

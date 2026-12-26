@@ -1,0 +1,7 @@
+# R544 · How close can a damped two-component clock be to a single field?
+
+E-501 · 26 December 2026 · Session 74, block 1. Final analytical batch. Local equations R511–513, R535–538 through EUREKA 94d2dcd. The offset symmetry, ideal rank criterion and R512 four-reading counterexample are known development inputs. STO remains read-only at 27f8d868ed16cc121bd908dd641cb5859611d6a4. No blind claim, new data or simulation.
+
+AO1 take a constant underdamped oscillator with expansion rate H and known angular frequency Q^0.5 → AO2 decompose any positive two-component squared signal into an elliptic part and a damped isotropic contribution → AO3 construct a single-field competitor with free constant offset and bound their sup distance on a finite interval → AO4 propagate to nonnegative normalized gates and closed per-reading errors → AO5 supply an exact nontrivial control and the small-H limit. State clearly whether a bound is sharp for all single-field competitors.
+
+Use common proper time, homogeneous canonical dynamics with specified smooth coefficients and calibrated dimensionless log readings. Keep offset, units, calibration and positive normalization explicit. Exact witnesses and analytical inequalities only. Test degeneracies and reject universal claims on a single exact failure. No experimental inference. Stop after the five named targets and an independent AI review. Run python -B experiments/R544/check.py with Python 3.12.16 and SymPy 1.14.0. Preserve failed controls in the run record.

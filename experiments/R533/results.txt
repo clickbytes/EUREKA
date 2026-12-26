@@ -1,0 +1,3 @@
+PASS AE1–AE2 kinetic, inferred potential derivative, source and energy balance
+PASS AE3 conflicting visits with identical state and velocity
+PASS AE4–AE5 hidden velocity, offset, node and constant-mass control

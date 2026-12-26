@@ -1,0 +1,7 @@
+# R545 · Can bounded errors certify the failure of one field without differentiating data?
+
+E-502 · 26 December 2026 · Session 74, block 1. Final analytical batch. Local equations R511–513, R535–538 through EUREKA 94d2dcd. The offset symmetry, ideal rank criterion and R512 four-reading counterexample are known development inputs. STO remains read-only at 27f8d868ed16cc121bd908dd641cb5859611d6a4. No blind claim, new data or simulation.
+
+AP1 express four arbitrary normalized clock gates using the R512 oscillator basis and an unknown offset → AP2 propagate deterministic reading errors through an invertible linear response → AP3 derive a sufficient positivity or determinant rejection certificate for every admissible coefficient tuple → AP4 construct an exact four-point expanding rank-two witness with nonzero error budget → AP5 state singular cases, shared-gate restrictions and the distinction between exclusion and compatibility.
+
+Use common proper time, homogeneous canonical dynamics with specified smooth coefficients and calibrated dimensionless log readings. Keep offset, units, calibration and positive normalization explicit. Exact witnesses and analytical inequalities only. Test degeneracies and reject universal claims on a single exact failure. No experimental inference. Stop after the five named targets and an independent AI review. Run python -B experiments/R545/check.py with Python 3.12.16 and SymPy 1.14.0. Preserve failed controls in the run record.

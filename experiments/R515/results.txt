@@ -1,0 +1,2 @@
+PASS M1-M5 exact gate, threshold branches, projection, mismatch and matched-kernel controls
+PASS R515 signed projection and cubic mismatch

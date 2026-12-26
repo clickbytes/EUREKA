@@ -499,3 +499,38 @@ The following statements are narrower than their evidence entries. These specifi
 | E-468 | CONDITIONAL | [R511](../experiments/R511/NOTES.md) · [plan](../experiments/R511/PLAN.md) | [Clock norm](../experiments/R511/review.md) · homogeneous field |
 | E-469 | CONDITIONAL | [R512](../experiments/R512/NOTES.md) · [plan](../experiments/R512/PLAN.md) | [Sampling and singularities](../experiments/R512/review.md) · exact readings |
 | E-470 | CONDITIONAL | [R513](../experiments/R513/NOTES.md) · [plan](../experiments/R513/PLAN.md) | [Precision](../experiments/R513/review.md) · harmonic limit, fixed amplitude |
+| E-471 | CONDITIONAL | [R514](../experiments/R514/NOTES.md) · [plan](../experiments/R514/PLAN.md) | [Channel projection](../experiments/R514/review.md) · known direction, restricted affine claim corrected |
+| E-472 | CONDITIONAL | [R515](../experiments/R515/NOTES.md) · [plan](../experiments/R515/PLAN.md) | [Gate cancellation](../experiments/R515/review.md) · same kernel or modeled nuisance |
+| E-473 | CONDITIONAL | [R516](../experiments/R516/NOTES.md) · [plan](../experiments/R516/PLAN.md) | [Reference choice](../experiments/R516/review.md) · fixed response matrix |
+| E-474 | CONDITIONAL | [R517](../experiments/R517/NOTES.md) · [plan](../experiments/R517/PLAN.md) | [Source subtraction](../experiments/R517/review.md) · matched states, no detection |
+| E-475 | CONDITIONAL | [R518](../experiments/R518/NOTES.md) · [plan](../experiments/R518/PLAN.md) | [Source windows](../experiments/R518/review.md) · primary texts, missing regression weights |
+| E-476 | CONDITIONAL | [R519](../experiments/R519/NOTES.md) · [plan](../experiments/R519/PLAN.md) | [Signed sensitivity](../experiments/R519/review.md) · fixed response path, unknown covariance |
+| E-477 | CONDITIONAL | [R520](../experiments/R520/NOTES.md) · [plan](../experiments/R520/PLAN.md) | [Raw-data minimax test](../experiments/R520/review-2.md) · free offsets, second review supersedes first |
+| E-478 | CONDITIONAL | [R521](../experiments/R521/NOTES.md) · [plan](../experiments/R521/PLAN.md) | [Vector bound](../experiments/R521/review.md) · illustrative kinetic ceiling |
+| E-479 | CONDITIONAL | [R522](../experiments/R522/NOTES.md) · [plan](../experiments/R522/PLAN.md) | [Transfer mismatch](../experiments/R522/review.md) · unrestricted compensating charge |
+| E-480 | CONDITIONAL | [R523](../experiments/R523/NOTES.md) · [plan](../experiments/R523/PLAN.md) | [Time averaging](../experiments/R523/review.md) · known kernels and kinetic budget |
+| E-481 | CONDITIONAL | [R524](../experiments/R524/NOTES.md) · [plan](../experiments/R524/PLAN.md) | [Composition grid](../experiments/R524/review.md) · complete product and finite bounds |
+| E-482 | CONDITIONAL | [R525](../experiments/R525/NOTES.md) · [plan](../experiments/R525/PLAN.md) | [One-field inverse](../experiments/R525/review.md) · no finite sampling guarantee |
+| E-483 | CONDITIONAL | [R526](../experiments/R526/NOTES.md) · [plan](../experiments/R526/PLAN.md) | [Global inverse](../experiments/R526/review.md) · entire flat field space |
+| E-484 | CONDITIONAL | [R527](../experiments/R527/NOTES.md) · [plan](../experiments/R527/PLAN.md) | [Stability obstruction](../experiments/R527/review.md) · uniform value norm |
+| E-485 | CONDITIONAL | [R528](../experiments/R528/NOTES.md) · [plan](../experiments/R528/PLAN.md) | [Literature comparison](../experiments/R528/review.md) · specific statements only, no priority decision |
+| E-486 | CONDITIONAL | [R529](../experiments/R529/NOTES.md) · [plan](../experiments/R529/PLAN.md) | [Three-ratio comparison](../experiments/R529/review.md) · constant rates, reference error remains |
+| E-487 | CONDITIONAL | [R530](../experiments/R530/NOTES.md) · [plan](../experiments/R530/PLAN.md) | [Kernel distance](../experiments/R530/review.md) · illustrative secants, year conversions corrected |
+| E-488 | CONDITIONAL | [R531](../experiments/R531/NOTES.md) · [plan](../experiments/R531/PLAN.md) | [Harmonic exposures](../experiments/R531/review.md) · finite moments, calibrated drivers |
+| E-489 | CONDITIONAL | [R532](../experiments/R532/NOTES.md) · [plan](../experiments/R532/PLAN.md) | [Profile inverse](../experiments/R532/review.md) · one canonical coordinate |
+| E-490 | CONDITIONAL | [R533](../experiments/R533/NOTES.md) · [plan](../experiments/R533/PLAN.md) | [Potential derivative](../experiments/R533/review.md) · known expansion and no extra source |
+| E-491 | CONDITIONAL | [R534](../experiments/R534/NOTES.md) · [plan](../experiments/R534/PLAN.md) | [Working paper](../experiments/R534/review.md) · synthesis, citations corrected |
+| E-492 | CONDITIONAL | [R535](../experiments/R535/NOTES.md) · [plan](../experiments/R535/PLAN.md) | [Weak equation](../experiments/R535/review.md) · smooth coefficients and accessible weights |
+| E-493 | CONDITIONAL | [R536](../experiments/R536/NOTES.md) · [plan](../experiments/R536/PLAN.md) | [Coefficient inversion](../experiments/R536/review.md) · prescribed expansion |
+| E-494 | CONDITIONAL | [R537](../experiments/R537/NOTES.md) · [plan](../experiments/R537/PLAN.md) | [Exposure span](../experiments/R537/review.md) · additional restrictions for approximations |
+| E-495 | CONDITIONAL | [R538](../experiments/R538/NOTES.md) · [plan](../experiments/R538/PLAN.md) | [State rank](../experiments/R538/review.md) · specified offset and dynamics |
+| E-496 | CONDITIONAL | [R539](../experiments/R539/NOTES.md) · [plan](../experiments/R539/PLAN.md) | [Cadence inversion](../experiments/R539/review.md) · initial alternating label withdrawn |
+| E-497 | CONDITIONAL | [R540](../experiments/R540/NOTES.md) · [plan](../experiments/R540/PLAN.md) | [Error geometry](../experiments/R540/review.md) · free amplitude and physical endpoint branches |
+| E-498 | CONDITIONAL | [R541](../experiments/R541/NOTES.md) · [plan](../experiments/R541/PLAN.md) | [Frequency separation](../experiments/R541/review.md) · fixed true amplitude, unrestricted competitor |
+| E-499 | CONDITIONAL | [R542](../experiments/R542/NOTES.md) · [plan](../experiments/R542/PLAN.md) | [Cadence design](../experiments/R542/review.md) · ideal timing, unrestricted frequency and amplitude |
+| E-500 | CONDITIONAL | [R543](../experiments/R543/NOTES.md) · [plan](../experiments/R543/PLAN.md) | [Offset symmetry](../experiments/R543/review.md) · continuous record and free calibration |
+| E-501 | CONDITIONAL | [R544](../experiments/R544/NOTES.md) · [plan](../experiments/R544/PLAN.md) | [Hidden mixture](../experiments/R544/review.md) · constant underdamped model and matched gates |
+| E-502 | CONDITIONAL | [R545](../experiments/R545/NOTES.md) · [plan](../experiments/R545/PLAN.md) | [Robust exclusion](../experiments/R545/review.md) · specified dynamics, sufficient rejection only |
+| E-503 | CONDITIONAL | [R546](../experiments/R546/NOTES.md) · [plan](../experiments/R546/PLAN.md) | [Two finite conventions](../experiments/R546/review.md) · signs, origins and calibrated gains |
+| E-504 | CONDITIONAL | [R547](../experiments/R547/NOTES.md) · [plan](../experiments/R547/PLAN.md) | [Positive baseline](../experiments/R547/review.md) · point records and known scale sensitivity |
+| E-505 | CONDITIONAL | [R548](../experiments/R548/NOTES.md) · [plan](../experiments/R548/PLAN.md) | [Averaging gap](../experiments/R548/review.md) · bounded range and normalized nonnegative gates |

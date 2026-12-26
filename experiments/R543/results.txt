@@ -1,0 +1,4 @@
+PASS AN1-AN2 constant shift and transformed proper-time equations
+PASS AN3 phase-independent reconstruction matrix
+PASS AN4 free and unstable controls including forbidden coefficients
+PASS AN5 density-law specialization

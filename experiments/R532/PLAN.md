@@ -1,0 +1,7 @@
+# R532 · Can a profile be inferred from its changing force slope?
+
+E-489 · 2026-12-26 · EUREKA session 74, block 1. Analytical protocol. Prior inputs: R511 and R513 at 1e06094, R517–519, R523, R525–527 as present at 0489dc0. Stored primary source pins and access limits in R518/R519. Development information from these studies known beforehand. Conditional, no blindness or novelty claim.
+
+AD1 generalize R525 to a known positive continuous function P(u) equal to the squared gradient on an interval → AD2 reconstruct canonical field distance by a signed integral and classify translation and reflection → AD3 analyze an isolated zero P proportional to |u−u0|^p for positive p, including convergence, crossing and differentiability → AD4 challenge uniqueness with explicit waiting solutions and determine when C² helps for simple and fractional powers → AD5 derive a counterexample to interpolation from finite samples and distinguish field-space width from elapsed time.
+
+Use dimensionless log ratios, co-located proper time and explicit epoch and field assumptions. No new observations, simulations, numerical search or promotion of a hypothetical response. State zero branches, units, signs and limitations. Fail any unconditional inversion defeated by an exact witness. Stop after these five linked targets and independent review. Python 3.12.16 with SymPy 1.14.0, python -B experiments/R532/check.py.
