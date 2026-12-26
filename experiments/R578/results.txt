@@ -1,0 +1,7 @@
+PASS BW1 centered finite arithmetic and positive-scale means
+PASS BW2 strict 5/4 ratio of moment factors at either signed orientation
+PASS BW3 centered curvature, uniform correction and combined comparison costs
+BW4 10 proper years, slope/yr, level, seconds (rounded lower estimates) 6.49032111e-21 1.81211166e-35 8.81095001e-08
+BW4 40 proper years, slope/yr, level, seconds (rounded lower estimates) 6.49032111e-21 4.63900585e-33 2.2556032e-05
+PASS BW4 conditional proper-time comparator budgets with rational enclosures
+PASS BW5 shared shape offset in an affine comparator

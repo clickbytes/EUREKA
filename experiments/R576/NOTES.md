@@ -81,6 +81,8 @@ $$
 X\ge(\tfrac1{32}-\tfrac1{6\cdot32^3})/10-q>0.003.
 $$
 
+For both pair phases use $9/(2Uu)+6/(Uu^2) < (9/2)l^2$ since both phases exceed 3696. This absorbs the last negative term in the next estimate.
+
 A simultaneous lower bound is
 
 $$Y\ge \frac9{10}(1-9l^2/2)+\frac1{10}
