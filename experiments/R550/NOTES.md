@@ -55,3 +55,5 @@ At the R545 reference take $U_{ij}=1/(3000\pi^2)$ and $w=(1,1,1)^T$. The three r
 $$\frac{3/100+1/375}{1-1/375}=\frac{49}{1496}<\frac1{24}.$$
 
 This permits every error in both sets. Even the looser radius $1/8$ retains the original strict determinant margin. At zero operator budget the first bound becomes the exact row enclosure above. The frequency and support ranges need a model-specific U. [R551](../R551/NOTES.md) obtains a sharper phase-sensitive bound for one ensemble. The PSD lift is a positive-square hypothesis, so zero signal or a vanishing coefficient stays eligible whenever feasible. The accepted clock calibration here has no time-dependent gain uncertainty.
+
+For phase $s=\omega t$ the normalized density in physical proper time is $\omega^3t^2/(2hV_i)$ per unit time. The cosine branch assumes a local interval away from the origin. A regular origin removes it.

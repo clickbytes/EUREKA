@@ -87,3 +87,5 @@ Use the illustrative [R567](../R567/NOTES.md) clock $t_c=2/(3H_*)$ with $n=1200$
 | 40 yr | $1.2560\times10^{-10}$ | $4.6390\times10^{-33}$ | $6.0775\times10^{-14}$ |
 
 Use downward rounding if certifying a closed budget. The weight b depends on d. Each row of the duration table has its own designed pair. Fixed small A and a normalized signal within a common transfer are part of the proof. At zero A both levels and slopes can be affine, and the margin vanishes. The guaranteed tolerance is deliberately conservative. These spans and masses are conditional calculations with an extrapolated origin. They supply no evidence of achieved accuracy, amplitude tuning or signal detection.
+
+The comparison requires one common proper-time origin and a fixed known nonzero signed calibration across the rows. Independent epoch offsets can remove the obstruction. Subtracting a transferred line leaves a slope-dependent tilt for nonlinear exposure.

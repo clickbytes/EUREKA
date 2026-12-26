@@ -50,7 +50,7 @@ b+c v_j+\ln M(c)+\ln[1+a\,g_c(v_j)],\quad
 M(c)=\langle e^{c u_0}\rangle,\quad
 g_c(v)=\frac{\langle e^{c u_0}g(v+u_0)\rangle}{M(c)}.
 $$
-This is also the signed-transfer case after reducing by the common gain when the instrument law is $k\ln\langle e^{Y/k}\rangle$. The tilt and the moment constant include the true trial slope. At any finite c the tilted weights are positive and normalized. They preserve the BS2 bounds, whatever c is, and the gate-image nuisance is affine in the centers. Apply BS3 to that convolution and take divided differences of the **centers**. The resulting direction box is valid for any one constant c associated with a given comparison. No differentiation through a running slope is required.
+This calculation requires unit gain in the exponent on the log-fractional branch. A powered fractional response with another signed gain needs its own bound. The tilt and the moment constant include the true trial slope. At any finite c the tilted weights are positive and normalized. They preserve the BS2 bounds, whatever c is, and the gate-image nuisance is affine in the centers. Apply BS3 to that convolution and take divided differences of the **centers**. The resulting direction box is valid for any one constant c associated with a given comparison. No differentiation through a running slope is required.
 
 The cases differ when proper-time means and exponential levels are exchanged. The proof does not grant a simple projection of the log gate with arbitrary transfer normalization. [R573](../R573/NOTES.md) and [R578](../R578/NOTES.md) give the limitations if the shapes vary.
 
