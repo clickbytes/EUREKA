@@ -33,3 +33,5 @@ For $x/d=(-2,-\sqrt2,0,\sqrt2,2)$ the ideal quartic $x^4-4d^2x^2+2d^4$ in [R570]
 ## BV5 · Boundary checks
 
 Restricting the line can reduce the optimum. For unit alternating levels plus $10t_i$ at times 0 through 4 the free optimum is one, while a horizontal reference fails already at the first two levels. With a fixed zero and a row at time zero with negative value the positive-first pattern fails even with free slope. A restricted rival baseline alone leaves the free auxiliary shape test valid. Coincident times can require a two-row certificate. Overlapping supports can preserve the algebraic margin but destroy the inference of five ordered point signs. This diagnostic needs an ordered acquisition and a known affine image. Its reported value alone contains no mass fit or likelihood.
+
+[Evaluate five calibrated rows from exact text](LEVELS.md) · [Independent arithmetic control](levels-review.md)

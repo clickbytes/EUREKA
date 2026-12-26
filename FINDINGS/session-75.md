@@ -39,6 +39,8 @@ The four-level interpolation uses the exact finite mean. Two barycentric curvatu
 
 ## Test an actual five-row record
 
+[Use the exact decision sheet with five rows](../experiments/R577/LEVELS.md) · [Inspect the worked example](../experiments/R577/levels-example.txt)
+
 Use a late proper-time support hull $[t_a,t_b]$ and a continuous band of proper angular frequencies $[w_-,W]$. Check $w_-t_a\ge4$ and $W(t_b-t_a)+\ln(t_b/t_a)\le\pi/2$. Obtain five log levels $Y_i$, indexed 0 to 4, with strictly separated positive supports. For arithmetic log levels use proper-time centroids $t_i$. For a log after ratio averaging use translations of the same acquisition profile. Let $e_i$ cover all rival level and reference errors relative to the reported data.
 
 For each of 012, 014, 034, 123, 234 set $\rho=(t_j-t_i)/(t_k-t_i)$ for the ordered triple ijk. Compute the following number for both choices of sign.

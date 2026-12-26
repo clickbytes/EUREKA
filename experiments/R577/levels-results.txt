@@ -1,0 +1,3 @@
+PASS BV3 unequal spacing, both active triples and independent reference lines
+PASS BV4 both signs, tiny exact contrast on top of a line, equality inconclusive
+PASS BV5 missing rows, negative budgets, time ties and invalid inputs
