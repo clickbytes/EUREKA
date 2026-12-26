@@ -1,0 +1,2 @@
+PASS BV1–BV4 five dual balances, affine invariance, quartic and closed tie
+PASS BV5 central error and horizontal-reference obstruction

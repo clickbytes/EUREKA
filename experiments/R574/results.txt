@@ -1,0 +1,5 @@
+PASS BS1 one fixed unit of frequency and dimensionless proper displacement
+PASS BS2 sufficient envelope 1,1,2,3 on the carrier and three derivatives
+PASS BS3 normalized square to fractional response cost <1/20 including original box
+PASS BS4 two translated positive inputs and analytic continuation at zero
+PASS BS5 response normalized across signed gain, zero limit and linear branch

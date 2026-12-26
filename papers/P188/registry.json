@@ -1,0 +1,72 @@
+{
+  "paper": "P188",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Positive dimensionless squared matter response, unit calibrated gain, free offset and drift in proper time.",
+    "A02": "Four ordered positive gates, regular origin, late broad band, short hull, weak positive mixture and translated profiles for log after scale averaging.",
+    "A03": "Common dimensionless strength cap n, calibrated terminal phase and very short ordered supports.",
+    "A04": "Five strictly ordered proper-time gates, shared affine image, late short phase bound and known error supports."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Finite N12 coordinates",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "f(S)=S or ln(1+S)",
+      "domain": "S>=0, same finite convention within each comparison",
+      "check": "R579"
+    },
+    {
+      "id": "F02",
+      "model": "Four-level interpolation",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A02"
+      ],
+      "expression": "a_fit <= 9 n / 8",
+      "domain": "n/m_min^2<=0.001, W t_c >= w_min t_c + 2 pi, w_min t_c >= 3000, abs(v)<=0.005",
+      "check": "R579"
+    },
+    {
+      "id": "F03",
+      "model": "Hard-cap exception",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A03"
+      ],
+      "expression": "X < 0.001 or Y < 0.99978",
+      "domain": "one mode, 0<n<=1e-7, 3000<=w t_c<=1200 pi+3 pi/4, abs(v)<=1e-5",
+      "check": "R579"
+    },
+    {
+      "id": "F04",
+      "model": "Five-level rejection",
+      "status": "CONDITIONAL",
+      "parents": [
+        "F01",
+        "A04"
+      ],
+      "expression": "m=max_sign min_ijk M_ijk > 0 excludes one mode",
+      "domain": "alternating triples, w t>=4, W span+ln(t_b/t_a)<=pi/2",
+      "check": "R579"
+    },
+    {
+      "id": "F05",
+      "model": "Affine reference",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01",
+        "A04"
+      ],
+      "expression": "T_i[L]=L(t_i)+ln mean_i exp(s(t-t_i))",
+      "domain": "unit log after averaging ratio, finite slope s, centroid t_i",
+      "check": "R579"
+    }
+  ]
+}

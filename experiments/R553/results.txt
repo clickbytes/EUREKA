@@ -1,0 +1,6 @@
+PASS ODE reduction: x=y/t gives y"+lambda^2/T^2 y=0
+PASS center signatures at lambda=1: target [1/2,1/2,1,3/4], sine [0,0,1,1/2], cosine [1,1,0,1/2]
+PASS pure-phase center obstruction at a fixed zero
+PASS log map monotone for k>0; signed response must be specified
+PASS AX1-AX4 common positive gate bracket and exact A/50 transfer
+PASS AX5 positive and negative responses, free constant and node control

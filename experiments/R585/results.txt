@@ -1,0 +1,5 @@
+PASS CD1 raw finite share derivative and dimensionless square conversion
+PASS CD2 second-order gap, running fractions, pure and dark limits
+PASS CD3 regular ODE, first node, strength obstruction and finite contrast cost
+PASS CD4 closed two-sided overlap, exact level scale and shifted gate factor
+PASS CD5 latent reparameterization, swapped shares and negative response

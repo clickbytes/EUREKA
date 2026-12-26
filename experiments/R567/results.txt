@@ -1,0 +1,10 @@
+PASS exact b and positive regular branch controls
+cubic coefficient q3 = -4*(42*beta**3*d**2 + 6*beta**3 - 27*beta**2*d**2 - 7*beta + 3)/(3*(-4*beta + 27*d**2 - 6))
+tc_years = 9671612265.08 N_per_year2 = 7.63309130105e-23
+omega endpoints per year = 3.54788814685e-7 2.43557726838e-6
+conditional A = N/[2 omega^2(1+9b)]
+phase support radius d/20 in x, d/40 in omega*(t-tc)
+span yr, omega/yr, beta, d, b, A, mass eV, closed budget, tolerated weight mismatch
+10 3.8987259612e-07 0.00013260149393 1.9493629806e-06 0.33321547576 6.2788517839e-11 8.1317592097e-30 5.8139111091e-29 5.9375250471e-14
+40 3.8987259612e-07 0.00013260149393 7.7974519224e-06 0.33321547584 6.2788517828e-11 8.1317592097e-30 3.7209031092e-27 9.5000400754e-13
+PASS BL1-BL5 signed budget, exact dilution, two masses, spans and mismatch

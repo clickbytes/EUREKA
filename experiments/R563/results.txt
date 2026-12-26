@@ -1,0 +1,11 @@
+PASS exact five-reading contrasts
+d0 row: 1, -1, 0, 0, 0
+d1 row: 15/16, -3/2, 9/16, 0, 0
+d2 row: 7/8, -7/4, 9/8, -1/4, 0
+d3 row: 105/128, -15/8, 405/256, -5/8, 25/256
+PASS strict five-reading point-gate separation witness
+three-atom moments: 13/12, 7/15, 79/300, 521/3000
+one-atom variance numerator: 27/400
+PASS exact three-atom contrast controls
+PASS BH3 identical first four and calibrated fifth difference 96/175
+PASS BH4-BH5 missing zero node, relative exposures and nonzero closed budgets

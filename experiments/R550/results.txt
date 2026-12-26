@@ -1,0 +1,11 @@
+R550 exact checks: PASS
+R550.1 weighted inverse row bounds and sharp ellipsoid witnesses PASS
+R550.2 normalized common additive bias cancellation PASS
+R550.3 R545 witness weighted radii and rank margin PASS
+R550.4 duplicated-gate singular obstruction PASS
+R550.5 scope: exact algebra only; no data, fit, or experimental claim
+weighted squared row norms: 65/9 73*pi**4/72 749*pi**4/256 80*pi**4/9
+rho: 1/(100*pi**2)
+weighted radii: sqrt(65)/(300*pi**2) sqrt(146)/1200 sqrt(749)/1600 sqrt(5)/75
+rank margin: 5/16
+PASS AU3 uncertain operator, shared offset and closed reading budget 49/1496

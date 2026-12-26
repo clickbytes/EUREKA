@@ -1,0 +1,41 @@
+\titleline{Decision sheet for a quadratic matter clock}
+Use strictly ordered normalized positive exposures, proper time $t>0$, free affine drift and a fixed calibrated response with unit gain. Let $G_i$ denote a gate mean and $p$ a line. Choose one acquisition and hold it fixed.
+\heading{F01 \quad Finite clock convention}
+\[
+\boxed{G_i[p+S]\,,\qquad G_i[p+\ln(1+S)]\,,\qquad \ln G_i[e^p(1+S)]}
+\]
+Here $S=\sum a_j(t_c/t)^2\sin^2(w_jt)/(2m_j^2)$, $a_j\ge0$, $m_j=w_j/W$, $w_j\in[w_-,W]$ and $n=\sum a_j$. Use common translated profiles for the last law. The oscillator is regular at the origin with $H=2/(3t)$.
+\heading{F02 \quad Four readings with strength reserve}
+\[
+ \boxed{n/m_-^2\le10^{-3}\quad\Longrightarrow\quad
+ \exists\ \text{one exact fit with } 0\le a\le9n/8 }
+\]
+Here $m_-=w_-/W$, $w_-t_c\ge3000$, $(W-w_-)t_c\ge2\pi$, $|W(t-t_c)|\le.005$ throughout. Each selected quartet receives its own fit.
+\heading{F03 \quad Four readings with a shared ceiling}
+For $U=Wt_c=1200\pi+3\pi/4$, $3000\le wt_c\le U$, $|W(t-t_c)|\le10^{-5}$ and $0<n\le10^{-7}$, take $(X,Y)=(2D_2,3D_3)Y_{\rm rows}/n$ as on page 2.
+\[
+ \boxed{\begin{aligned}
+ a\le n\text{ in one mode}&\implies X<.001\ \text{or}\ Y<.99978\\
+ (9n/10,n/10)\text{ at } (U,U-\pi+1/64)&\implies X>.003,\quad Y>.9998
+ \end{aligned}}
+\]
+\heading{F04 \quad Five readings with closed level errors}
+Use $s_i=\sigma(-1)^i$, $r=(t_j-t_i)/(t_k-t_i)$ and the triples 012, 014, 034, 123, 234. With calibrated levels $Y_i$ and absolute errors $e_i$, test
+\[
+ \boxed{\max_{\sigma=\pm1}\min_{ijk}
+ \{s_i[(1-r)Y_i+rY_k-Y_j]-(1-r)e_i-e_j-r e_k\}>0 .}
+\]
+This excludes one mode if $w_-t_a\ge4$ and $W(t_b-t_a)+\ln(t_b/t_a)\le\pi/2$ on the support hull. A tie is inconclusive. The shape proof permits arbitrary phase.
+\heading{F05 \quad Audit the image of the comparator}
+For a line $\ell=a+s t$ at the proper centroid $t_i$, the positive-scale branch gives
+\[
+ \boxed{\ln G_i[e^\ell]=a+s t_i+\ln G_i[e^{s(t-t_i)}].}
+\]
+\begin{tabular}{@{}p{.30\linewidth}p{.62\linewidth}@{}}
+\toprule
+Acquisition & Information needed for an affine comparison\\\midrule
+Arithmetic log & Centroids and ordered supports\\
+Log after ratio mean & Common translated profile or certified line-image corrections\\
+Variable unconstrained zero & No common reference supplied by the model\\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,7 @@
+PASS BO1 two regular phases and the static proper origin
+PASS BO2 lifted affine zero, fourth-degree cancellation and residual
+PASS BO3 whole-window arithmetic margin > A d^4/20 and phase ceiling
+PASS BO4 fractional convention, exposure mismatch in two boxes, coefficient radius
+BO5 span (yr), d, b, conditional A, per-reading error, ratio displacement 10 1.9489569479112e-6 0.2498958790592 1.2559604724385e-10 1.8121116584902e-35 3.7984331848113e-15
+BO5 span (yr), d, b, conditional A, per-reading error, ratio displacement 40 7.7958277916448e-6 0.24989587907345 1.2559604724027e-10 4.6390058456028e-33 6.0774930956981e-14
+PASS BO5 dimensionless levels, 10 and 40 proper years, fixed calibration

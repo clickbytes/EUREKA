@@ -1,0 +1,14 @@
+R557 exact controls and R513 illustrative scale conversions; complete stdout
+
+R513 illustrative cadence T_lo years: 1475804.0668877307
+R513 illustrative epochs 1T..4T years: 1475804.0668877307 2951608.1337754615 4427412.200663192 5903216.267550923
+R513 illustrative high phase at T_lo: 3.5944348378910242
+R513 alternative T with omega_hi*T=pi/2 years: 644937.997734402
+max full gate widths 2hT, h=1/1000, years: 2951.6081337754613 1289.8759954688041
+weighted finite-gate point witness at r=3/4: 8*sqrt(2)/9
+PASS BB1 alias and node; BB2 positive coefficient/mass scaling; BB3 regular solution; BB4 moments and distinct cases; BB5 finite-cadence obstruction
+PASS common positive density, free zero and free strength, finite alias separation
+
+Exit status: 0
+
+The check uses exact SymPy identities and exact rational controls. Printed years use R513's illustrative eV/hbar conversion and Julian-year seconds; they are conditional scale conversions, not observations. It performs no simulation or data analysis. The finite-gate point difference is positive (`8√2/9>0`); continuity implies a sufficiently narrow nonzero uniform gate has unequal integrated responses. Frequencies have units s^-1, T and gate widths have units years in the converted report, phases are dimensionless, and signs are positive for the displayed squared responses. The `h=1/1000` widths are full widths `2hT`. No instrument sensitivity, empirical mass range, or practical resolvability follows.

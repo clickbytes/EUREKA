@@ -1,0 +1,5 @@
+ENV Python 3.12.16 · SymPy 1.14.0
+PASS phase derivative from x'=Omega*z, z'=-Q*x/Omega-3H*z
+PASS 0<Q<=Omega^2 convex bound and |xz|/r^2<=1/2
+PASS static alternation over 3pi/4, ruling out pi as a safe cut
+PASS normalized matter angle, closed error tie and adjacent support

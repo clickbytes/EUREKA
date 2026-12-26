@@ -1,0 +1,8 @@
+PASS BM1 normalized cubic; b and c vanish from third derivative
+PASS BM2 signed divided difference: constants/linear terms cancel, cubic contrast is 1
+PASS BM2 symmetric vs evenly spaced contrast norms: 1/2 9/16
+PASS BM2 universal row-amplitude bound; no equioscillation asserted
+PASS BM3/BM5 scale: cubic contrast d^3; calibrated support width d/20 -> 1/20
+PASS BM4 exact control: symmetric four-reading contrast survives floating baseline and linear drift
+R568 complete: 5 frozen targets covered; symbolic controls only
+PASS corrected maximum gap 4 and equal-spacing optimum 32/9, edge controls

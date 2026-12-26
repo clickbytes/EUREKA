@@ -1,0 +1,27 @@
+# R580 · Independent signed-acquisition challenge
+
+E-537. Reviewed the working [notes](NOTES.md), [controls](check.py) and [transcript](results.txt) against the protocol at 0636fe3, EUREKA abc5336 and STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. Conditional mathematical pass on BY1–BY5. No required mathematical change found. The two finite calibrations are hypotheses motivated by [R546](../R546/NOTES.md). Each comparison fixes one law and a single known nonzero signed exponent.
+
+## Tilt, calibration and steep slopes
+
+Factor the common $e^{\gamma(b+cv)}$ out of each translated positive average. The remaining baseline integral is $\int e^{\gamma ch}dw$ and changes the intercept by its log divided by $\gamma$. This shift can depend strongly on c. A drift added inside the unpowered log scale is equivalent to an additive term in the calibrated input after division by this same gamma. An independently changing row calibration need not preserve affine contrasts.
+
+Under the probability measure proportional to $e^{\gamma c h+r f}$ the derivative of an expected quantity is its expected derivative plus r times its covariance with $f'$. Applied to $\operatorname{Var}(f')$, this gives $2\operatorname{Cov}(f',f'')+rE[(f'-Ef')^3]$. Together with the derivative of $E f''$ this gives exactly the BY2 coefficient three and the squared factor on skewness. All derivatives in this step translate a common shape **at one fixed c**. Compact support gives finite positive normalization at every finite slope, for both signs of $\gamma$. No uniform bound on the unnormalized exponential is needed over all slopes.
+
+Differentiation in c of the actual first-pair difference gives the difference of the expected absolute dimensionless row times. Both tilted measures stay positive. Whatever the sign of $\gamma c$, this derivative is at least the positive support gap. Integrating that lower bound in both directions gives the whole real range. At c equal to zero the difference is bounded on the compact strength and frequency rectangle, so the solutions for a given finite record stay bounded there. The matched slope and translated intercept are continuous even at zero strength. The divided response extends there by the log moment derivative at zero tilt. Very steep slopes or nearly touching supports can still compromise arithmetic precision.
+
+## Separate derivative ceilings
+
+Put $D=1+ag$. For the fractional branch $f''=g''/D-a(g')^2/D^2$ and $f'''=g'''/D-3ag'g''/D^2+2a^2(g')^3/D^3$. Thus the separate nonlinear losses are at most $3a/l^2$ and $4.5a/l^2+a^2/l^3$ in the two normalized coordinates. The direct branch spends neither loss. On the high turn the sharper carrier bounds from [R574](../R574/NOTES.md) allow $l=1$. The mixture uses [R576](../R576/NOTES.md) with $l=m_0$, keeping m in the third-derivative comparison direction. For a mixture the nonlinear map acts on the sum before averaging.
+
+With $\epsilon=10^{-3}$, $\delta=10^{-4}$, the complete first-coordinate cost is at most $.02+3\epsilon+\delta=.0231$. The second is bounded by $.02+4.5\epsilon+\epsilon^2+1.5\delta(2+\epsilon)+4\delta^2=.02480119$. This uses the covariance bound and $|f'-E f'|\le2/l$ at either sign. The estimates hold separately at all translated centers throughout the interpolation interval. Consequently the sum $.04790119$ is safe even if the two divided differences select different locations and the local tilts change. Positivity of the mixture preserves the fixed reference vector of norm at most one.
+
+## Count and limits
+
+The trial direction sweeps $4\pi$ on the chosen upper turn. The transverse faces have magnitude $.1$ before the error box and the radial face has projection $\sqrt{.99}-.05>.94$ after it. The [R575 rectangle](../R575/NOTES.md) therefore covers the disk. Its zero-strength normalized boundary matters for the transverse sign. The target needs at most $1.05n$ while the offered radius is $1.0575n$. The residual is affine in the gate centers and vanishes on the matched pair, hence on all four. Each quartet can use its own fitted rival. Exact reproduction of the ideal record keeps a reported error feasible only if that same perturbation is allowed for the rival.
+
+For five ordered supports the same signed transfer is increasing and carries any uniform additive margin through exactly. The [R570 pair](../R570/NOTES.md) therefore retains the signs about the **transferred** comparator, subject to the [R569](../R569/NOTES.md) common-origin band and prescribed error margins. In the illustrative [R576](../R576/check.py) band the additional signed-gain premise holds at either unit sign since $(9/8)N/w_-^2<10^{-4}$. The pair, band, translated profiles and strength slack must be available together to combine the four- and five-row results. No conclusion follows for a new hard cap, arbitrary response profiles or an arbitrary physical clock. The two-level negative calibration gives the harmonic mean $8/5$ before the final log, while positive unit sensitivity gives the arithmetic mean $5/2$. The calibrated limit at zero requires information beyond a constant raw scale.
+
+## Replay
+
+From the repository root, `.venv/bin/python -B experiments/R580/check.py` exited 0 with Python 3.12.16 and SymPy 1.14.0. All three printed lines match [results.txt](results.txt). The checker verifies two-atom differentiation, selected scalar ceilings, the signed example and the calibrated limit. The compact-integral extension, steep-drift inverse, coverage and crossing implications use the analytical arguments above.

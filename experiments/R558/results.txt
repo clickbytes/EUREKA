@@ -1,0 +1,5 @@
+PASS trig identities and d=(m0,m1,m2)
+PASS exact one-atom control: (Fraction(2, 1), Fraction(2, 3), Fraction(2, 9))
+PASS exact two-atom control: (Fraction(3, 1), Fraction(5, 4), Fraction(11, 16))
+PASS closed-support inequalities and endpoint/failure controls
+PASS visible support, missing node, two exact lifts, narrow band, signed witness

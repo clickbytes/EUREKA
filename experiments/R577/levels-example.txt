@@ -1,0 +1,3 @@
+orientation +1, margin 127/100, triple (0, 1, 4), zero 287/50, slope 189/100
+orientation -1, margin -311/120, triple (1, 2, 3), zero 271/40, slope 107/60
+STRICT ALTERNATION

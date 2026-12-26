@@ -1,0 +1,6 @@
+PASS BK1 calibrated derivative pair with matter envelope
+PASS BK2 nodes, circle comparison and 1.004 strength ceiling
+PASS BK3 exact third derivative and integral remainder factor
+PASS BK4 total span [yr], conditional error cap 10 1.552544924898559e-26 half 7.762724624492794e-27
+PASS BK4 total span [yr], conditional error cap 40 9.936287550173728e-25 half 4.968143775086864e-25
+PASS BK5 fixed mass derivative obstruction and dark branch

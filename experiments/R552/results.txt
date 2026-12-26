@@ -1,0 +1,7 @@
+PASS AW1 common offset eliminated by three contrasts; determinant=2
+PASS AW2 shared correlated error cancels; residual feasibility remains joint
+PASS AW3 determinant criterion retains X=0, W-axis, and zero branches
+PASS AW4 exact rank-deficient composition aliases rank-two and single-field coefficients
+PASS AW5 three-reading contrast rank<=2; static field gives rank 1
+PASS AW3-AW5 physical rank loss, positive alias, endpoint and zero branches
+PASS AW4 finite expanding lift, three independent rows, one measured duplicate and free-zero sign

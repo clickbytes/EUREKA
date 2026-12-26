@@ -1,0 +1,140 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P188 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array,fancyhdr,tikz}
+\pagestyle{fancy}\fancyhf{}\cfoot{\thepage}
+\lhead{\sffamily\bfseries\color{sea} EUREKA \quad / \quad P188}
+\rhead{\small\sffamily CLOCK ACQUISITION}
+\setlength{\headheight}{15pt}
+\newcommand{\panel}[1]{\par\medskip\noindent\colorbox{sea!7}{\parbox{0.965\linewidth}{\vspace{4pt}#1\vspace{4pt}}}\par}
+\newcommand{\D}{\mathcal D}
+\begin{document}
+\thispagestyle{plain}
+\banner{WORKING PAPER / 26 DEC 2026}
+\titleline{What a fifth clock exposure can reveal\\about a quadratic field}
+\panel{\textbf{Conditional result.} Give a regular matter oscillator an unknown frequency, clock zero and linear drift. On a short late window, one oscillator fits any four levels of a weak positive mixture if allowed a specified strength reserve. Five ordered readings can exclude every such oscillator. A strict strength ceiling can change the four-reading answer.}
+\heading{01 \quad The clock variable is part of the hypothesis}
+STO uses a differential log ratio in S2 and a quadratic shift in N12. Fix a positive scale ratio $R=v_{\rm matter}/\Lambda$ with other drivers held fixed. One possible extension takes $S=\ln(R/R_0)$. Another takes $S=R/R_0-1$. They agree to first order. For a clock calibrated in dimensionless log units with unit sensitivity, a proper-time line $p$ and a positive normalized exposure $G_i$, the following are three separate acquisitions.
+\[
+\begin{array}{cll}
+\text{L}& G_i[p+S] & \text{log shift, mean log}\\
+\text{F}& G_i[p+\ln(1+S)] & \text{fractional shift, mean log}\\
+\text{P}& \ln G_i[e^p(1+S)] & \text{fractional shift, mean ratio}
+\end{array}
+\]
+Keep the same law on both sides. A power inside the last mean would change the proof. A log shift averaged as an exponential also needs a separate estimate.
+\heading{02 \quad The field and the acquisition window}
+Use co-located proper time $t>0$, $H=2/(3t)$ and angular frequency $w$ in inverse time. The equation $u''+2u'/t+w^2u=0$ makes $tu$ harmonic. A bounded field at the extrapolated origin selects $\sin(wt)/t$. Set $W=w_+$, $v=W(t-t_c)$, $m=w/W$ and
+\[
+ g_w(v)=\frac{(t_c/t)^2}{2m^2}\sin^2(wt),\qquad S=\sum_j a_jg_{w_j},\qquad
+ a_j\ge0,\quad n=\sum_j a_j.
+\]
+The amplitudes include sensitivity. Interpreting $n$ as a density needs a separate normalization. Positive addition without cross terms, the matter history and free affine $p=b+cv$ are model inputs. A one-field fit can change both b and c. Each exposure uses a nonnegative normalized measure with compact support strictly before the next. In P use translates of one relative shape throughout.
+\heading{03 \quad What changes the answer?}
+The short-window result uses a broad continuous phase prior. With a fixed zero drift, widely separated epochs or a narrow band, other four-row tests exist. For example R551 allows a one percent frequency tolerance and finite widths, with a second phase divergent at the extrapolated origin. R554 removes that branch using four equally spaced proper epochs and a constant baseline. Neither design supplies the free-drift, short-window conclusion on page 2.
+\newpage
+\heading{04 \quad How one frequency fits four levels}
+Assume $w_-t_c\ge3000$, $(W-w_-)t_c\ge2\pi$, $|v|\le1/200$ on the whole hull and $0<n/(w_-/W)^2\le10^{-3}$. For each of $k=2,3$ form $D_kY$ by replacing the last column of the first $k+1$ monomial rows $(1,v,\ldots,v^k)$ by Y and dividing the new determinant by the original. Use gate averages of each monomial in L and F, and translation centers in P. Define $\D=(2D_2,3D_3)$. Its kernel consists exactly of the two affine columns. Multilinearity integrates the point divided difference with positive Vandermonde weights. Hence each coordinate lies between extrema of the second derivative or half the third derivative respectively, evaluated in v.
+
+\textbf{Match two rows first.} At each trial frequency and strength a, solve the first difference for c and then the first level for b. In P the slope derivative of each log integral is a tilted mean of v on its own support. The derivative of the difference exceeds or equals the positive gap between supports. This gives a unique continuous slope at every trial. The remaining shape takes the form $\ln(1+a\bar g)$ with a common average tilted by $e^{cv} $ in relative coordinates. The common log moment of the tilt enters the intercept.
+
+\textbf{Turn the frequency.} On $[W-2\pi/t_c,W]$ the fitted contrast divided by a extends continuously to zero strength. Call it V. For $0\le a\le10^{-3}$, R574 gives
+\[
+ \left\| V-(\cos 2wt_c,-\sin 2wt_c)\right\|_2<1/20 .
+\]
+Indeed each raw jet coordinate misses its target by less than $1/50$, by differentiating $g_w$ with $wt\ge2999$. For $\ln(1+a g)/a$ the additional costs are $3a$ and $9a/2+a^2$ since $|g|,|g'|,|g''|,|g'''|$ are bounded by $1,1,2,3$ on this turn. Positive tilt preserves the same bounds at each trial.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\fill[sea!7] (0,0) rectangle (5.4,1.65);
+\draw[sea,thick] (0,0) rectangle (5.4,1.65);
+\node at (2.7,1.29) {$V_\perp>0$};
+\node at (2.7,.35) {$V_\perp<0$};
+\node at (0.65,.83) {$U<0$};
+\node at (4.75,.83) {$U>0$};
+\fill[sea] (2.7,.825) circle (2pt);
+\node[anchor=west,text width=7.6cm] at (5.85,.82) {The trial rectangle varies strength horizontally and direction vertically. Opposing signs force a common zero by boundary winding.};
+\end{tikzpicture}
+\end{center}
+Let $\ell$ be the direction of the nonzero target $q=\D Y$. Choose sector edges $\sqrt{.99}\ell\pm.1\ell_\perp$ on the rotating circle. Vary a from zero to $a_0$. Then $U=a\ell\cdot V-\|q\|$ changes face signs if $\|q\|\le.94a_0$, while $V_\perp=\ell_\perp\cdot V$ changes signs on the angular faces. The boundary deforms to a centered rectangle without crossing zero. Its winding forces an interior fit. An affine residual zero on the first two rows vanishes everywhere. At $q=0$ take the dark field.
+
+For the full mixture retain the factor m on the second sine coordinate. Its unperturbed norm is at most one. R576 bounds the two extra fractional costs together by $7.5n/m_-^2+n^2/m_-^3$ where $m_-=w_-/W$. Thus $\|q\|\le1.05n<.94(9n/8)$. Choose $a_0=9n/8$ for each quartet separately.
+\newpage
+\heading{05 \quad What a shared ceiling can expose}
+A strength reserve is consequential. Let $U=Wt_c=1200\pi+3\pi/4$, $3000\le u=wt_c\le U$, $|v|\le10^{-5}$ and $0<n\le10^{-7}$. Write $(X,Y)=\D Y_{\rm rows}/n$, using one common cap even for a weak trial. For any one frequency of strength $a\le n$, both coordinates are within $22\times10^{-6}$ of $a/n$ times
+\[
+ \left(\cos2u-\frac{2\sin2u}{u}+\frac{3\sin^2u}{u^2},
+ -\frac uU\sin2u-\frac3U\cos2u+\frac{9\sin2u}{2Uu}-\frac{6\sin^2u}{Uu^2}\right).
+\]
+The same bound holds about a weighted mean for a mixture spending n. R576 bounds movement of the two derivative coordinates by 21 parts per million over the support and the nonlinear correction by one more. The numbers refer to the normalized contrasts.
+
+\textbf{Single trial.} For $u\ge U-\pi/2$ the cosine is nonpositive so $X<.001$. On the rest of the band $Y\ge.99978$ would force $-\sin2u>.9989$, hence $|\cos2u|<.05$. Substituting these into the second coordinate with $u/U\le1-\pi/(2U)$ yields $Y<.99978$, a contradiction.
+
+\textbf{Positive pair.} Spend $90\%$ at U and $10\%$ at $U-\pi+1/64$. The second cosine is $\sin(1/32)$ and the negative sine is $\cos(1/32)$. Inserting these in the same box gives $X>.003$ and $Y>.9998$. A simultaneous common fit is impossible under the same ceiling.
+\begin{center}
+\begin{tikzpicture}[x=1.5cm,y=1cm]
+\fill[sea!12] (0,0) rectangle (4.6,1.3);
+\fill[sea!12] (0,1.3) rectangle (1,3);
+\draw[->] (0,0) -- (5.4,0) node[right] {$X$};
+\draw[->] (0,0) -- (0,3.55) node[above] {$Y$};
+\draw[sea,thick] (1,3) -- (1,1.3) -- (4.6,1.3);
+\draw[dashed] (3,1.3) -- (3,2.4) -- (0,2.4);
+\fill[orange!75!black] (3,2.4) rectangle (4.6,3);
+\node[white] at (3.8,2.7) {\small pair};
+\node at (2.1,.65) {\small single mode};
+\node[below] at (1,0) {.001};
+\node[below] at (3,0) {.003};
+\node[left] at (0,1.3) {.99978};
+\node[left] at (0,2.4) {.99980};
+\node[anchor=west,text width=5.1cm] at (5.65,1.65) {Detail near the upper edge. Each region is an outer bound. The smaller vertical gap limits the conservative noise allowance.};
+\end{tikzpicture}
+\end{center}
+If d is the row of either contrast, independent closed error budgets $e_i^{(1)},e_i^{(2)}$ cost at most $\sum |d_i|(e_i^{(1)}+e_i^{(2)})/n$. Keeping this below .002 and .00002 respectively preserves separation. Near-coincident exposures can make those coefficients enormous. Equality at these conservative gap values retains the strict excess of the pair.
+\panel{\textbf{Decision.} A hard prior on a calibrated response can allow rejection already at four. Both bands and clock conventions must be checked before interpreting a failed fit. A zero mixture admits a dark fit.}
+\newpage
+\heading{06 \quad A five-level test on the reported numbers}
+Take five ordered levels $Y_i$ indexed from zero. Use times $t_i$ at centroids in L and F or common translation centers in P. Combine closed reading and reference errors in $e_i$. For each sign $\sigma=\pm1$ set $s_i=\sigma(-1)^i$. For a triple with like ends and opposite middle put $r=(t_j-t_i)/(t_k-t_i)$ and
+\[
+ M_{ijk}=\frac{s_i[(1-r)Y_i+rY_k-Y_j]-(1-r)e_i-e_j-r e_k}{2}.
+\]
+\panel{Take the smallest number from 012, 014, 034, 123 and 234. Repeat for the other orientation. If the larger answer is strictly positive, the reported levels alternate about one affine image even after the whole error allowance.}
+For each orientation the minimum is exactly $\max_{a,s}\min_i[s_i(Y_i-a-s t_i)-e_i]$. Each triple cancels both line coefficients with weights $((1-r)/2,1/2,r/2)$. Conversely the first triangle of gradients $-s_i(1,t_i)$ surrounds zero strictly, so the minimum tends to minus infinity at infinity. At its maximum a separating direction would improve all active rows unless zero were in their gradient hull. Eliminate redundant weights by affine dependence until at most three remain. Distinct times forbid two. Balance then requires the middle time to have the lone opposite sign and fixes the stated weights. A tie at zero loses the strict certificate.
+
+\heading{07 \quad Why a single oscillator fails}
+Require $wt_a\ge4$ for each rival and $W(t_b-t_a)+\ln(t_b/t_a)\le\pi/2$ on the entire hull. For a nonzero solution u the angle of $u'/W+i u$ has derivative at most $W+1/t$ and crosses the axes only forward by the equation of motion. Hence at most one node or turn occurs in the interior. Either response $f=u^2$ or $\ln(1+u^2)$ has connected positive and negative slope regions when present.
+
+At any inflection write $\xi=u'/u$, $P=f'$ and $R=u^2$ or $u^2/(1+u^2)$. Nodes and turns have nonzero curvature. Elsewhere $P=2R\xi$ and $(1-2R)\xi^2-2\xi/t-w^2=0$ for the log case, with coefficient one for the plain square. Thus $|\xi|\ge3w/4$. Differentiation gives
+\[
+ -f'''=(6/t^2+4w^2)P+8w^2R/t+
+ \begin{cases}0&\text{square},\\ P^3+6P^2/t&\text{logarithm}.\end{cases}
+\]
+For $P>0$ this is positive. For $P=-h<0$ the log case gives $f'''/h=(h-3/t)^2+4w^2-3/t^2-4w^2/(t|\xi|)>0$. The square gives the same sign directly. Every curvature zero in a given slope segment therefore crosses the same way. A horizontal level meets $f'$ at most twice in the interior. Four roots relative to a line would require three meetings by Rolle's theorem.
+
+Positive gates preserve order. Every strict sign relative to the actual transferred line supplies at least one point with that sign in the support. Five ordered points give four roots. This argument also handles either fixed sign of sensitivity. A dark field leaves just a line.
+\newpage
+\heading{08 \quad One pair, all its quartets and the fifth level}
+Set $wt_c=1200\pi$, $\lambda=2+1/2400$, $x=2w(t-t_c)$, $d=wL$, $\beta=1/(2wt_c)$. Take $512\beta^3\le d\le.01$. For a positive scale A form the two regular squares
+\[
+ S=A(t_c/t)^2[\sin^2(wt)+B\sin^2(\lambda wt)],\qquad
+ B=\frac{1/2-d^2/6}{\lambda^2/2-6\beta^2-\lambda^4 d^2/6}.
+\]
+The second sine is at an antinode when the first is zero. With $C=(B\lambda^4-1)/24$, subtract $A(B-2B\beta x-Cd^4)$. After multiplying the residual by $2(1+\beta x)^2/A$, its leading even part is $C(x^4-4d^2x^2+2d^4)$. The odd cubic costs $4B\beta^3|x|^3$. R570 bounds the entire residual on windows of radius $1/20$ about the five locations below in $x/d$.
+\begin{center}
+\begin{tikzpicture}[x=2.77cm,y=.48cm]
+\draw[->,gray] (-2.28,0) -- (2.38,0) node[right] {$x/d$};
+\draw[sea,thick,domain=-2.055:2.055,samples=170] plot (\x,{(\x*\x-2)*(\x*\x-2)-2});
+\foreach \x/\lab in {-2/{-2},-1.41421/{-\sqrt{2}},0/0,1.41421/{\sqrt{2}},2/2}{
+\fill[sea,opacity=.12] (\x-.05,-2.36) rectangle (\x+.05,2.7);
+\node at (\x,-2.87) {$\lab$};}
+\foreach \x in {-2,0,2}{\node[sea] at (\x,2.36) {$+$};}
+\foreach \x in {-1.41421,1.41421}{\node[sea] at (\x,-1.85) {$-$};}
+\end{tikzpicture}
+
+{\small The leading quartic after removing a line. Shading shows finite support allowances.}
+\end{center}
+For $0<A\le .001$ with $A\beta^2<d^2/500$ the signed margins exceed $Ad^4/20$ in L and $Ad^4/25$ in the fractional branches using the tangent to the transformed line at the center. Each side may spend $Ad^4/100$. Enforce both the full-band phase bound on page 4 and the four-row hypotheses on page 2 with $n=2A(w/W)^2(1+B\lambda^2)$. For $2L=10$ or 40 years, $t_c=2/(3H_*)$ with $H_*=67.4/(977.8\times10^9)$ per year and R513 endpoints, $Wt_c\simeq23556$, $w_-t_c\simeq3431$ and $n/m_-^2<10^{-9}$ at $A\simeq1.256\times10^{-10}$. Each span has its own B. Every quartet can then fit separately while the five levels exclude even an unrestricted single strength.
+\heading{09 \quad The exposure can imitate the pattern}
+For P a pure line $a+s t$ acquires $\ln[\sinh(sh)/(sh)]$ on a uniform half-width h. Alternating two widths alternates about the midpoint of the two offsets for any nonzero s. The centroid-only test would falsely reject a dark field. Use the actual transfer or a translated shape. In the illustrative ten-year setup the per-side allowance is $1.81\times10^{-35}$ for unit gain. At zero baseline drift it buys only about 88 ns of relative comparator displacement. This is a designed example with no measured resolving power.
+\heading{10 \quad Sources and open input}
+STO, docs/theory.md at \texttt{27f8d86}, S2 and N12. EUREKA R546, R551, R554, R564, R569--578 at \texttt{2bfead8}. R579 joins the domains using Python 3.12 and SymPy 1.14. Run \texttt{.venv/bin/python -B experiments/R579/check.py}. Exact controls test selected algebra. The next physical input is an acquisition specification with a calibrated sign, time profile, strength prior and joint uncertainty.
+\finalpage
+\end{document}

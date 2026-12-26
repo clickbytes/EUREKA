@@ -1,0 +1,7 @@
+PASS CC1 two-denominator derivatives and formal limit at equal fractions
+PASS CC2 strict transferred margin with original BO4 premises and BO5 perturbation
+PASS CC3 either orientation, two closed level allowances and one image allowance
+CC4 10 proper years. Raw log bound rounded down 9.06e-36
+CC4 40 proper years. Raw log bound rounded down 2.3195e-33
+PASS CC4 exact full-band phase, fitted-strength and proper-time witness bounds
+PASS CC5 equal shares cancel and a signed denominator can vanish

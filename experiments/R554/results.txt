@@ -1,0 +1,5 @@
+PASS AY1 dynamics and finite origin
+PASS AY2 four raw square responses and three offset-free moments
+PASS AY3 positive mixture, nodes, endpoints and reconstruction
+PASS AY4 regular expanding pair, coefficient ratio and determinant 1/1024
+PASS AY5 positive phase alias, identical mass and wrong time origin

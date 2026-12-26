@@ -1,0 +1,5 @@
+PASS BU1-BU2 sufficient 9/8 budget slack in a common calibrated band
+PASS BU3 envelope at 40 years including the two outer half widths
+PASS BU4 derivative box and exact nonlinear deviation <22 ppm
+PASS BU4 disjoint high band wedge and bounded positive pair
+PASS BU5 exact terminal phases, common scale and switch geometry

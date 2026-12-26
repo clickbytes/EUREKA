@@ -1,0 +1,5 @@
+PASS BJ1 both regular matter modes and the common phase
+PASS BJ2 exact derivative matching, free zero and surviving cubic term
+PASS BJ3 cubic signs on full intervals, both middle edges
+PASS BJ4 interval margins for all supported weights and the competing rotation
+PASS BJ5 fractional response, two closed budgets, nonempty timing interval

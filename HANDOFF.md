@@ -1,4 +1,6 @@
-# Current checkpoint · 2026-12-25
+# Current checkpoint · 2026-12-26
+
+[Session 75 · Four readings fit, the fifth excludes one field](FINDINGS/session-75.md) · [P188](papers/P188/paper.pdf) · [Two finite N12 laws](experiments/R586/NOTES.md) · [Measured margin](experiments/R577/NOTES.md)
 
 [Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Results](reconstruction/README.md) · [Session 28](FINDINGS/session-28.md) · [Session 27](FINDINGS/session-27.md) · [Session 26](FINDINGS/session-26.md) · [Session 25](FINDINGS/session-25.md) · [Session 24](FINDINGS/session-24.md)
 
@@ -2032,3 +2034,28 @@ git diff --check 1e06094
 Open issues include the actual calibration and averaging convention for N12, the absence of matched signed source detections, the physical meaning of a quadratic shift outside first order, the role of changing nuclear sensitivities and the conditioning of rank tests with unknown frequency. The owner retains all prior decisions on STO text and correspondence.
 
 **Next action.** Freeze an interval-wide version of R545 before executing it. Next graph, with R540 and R546 as controls, is (1) specify known expansion and a bounded frequency interval with a free clock zero → (2) bound the variation of the four normalized gate rows over that interval → (3) propagate coefficient and reading errors into the rank determinant, including loss of invertibility → (4) exhibit a nonzero interval with uniform exclusion or an exact obstruction → (5) compare the log and fractional conventions, keeping exposure ordering explicit. Avoid a point-frequency scan. If the branch is complete, read the newest handoff before selecting another batch.
+
+## Session 75 · 26 December 2026 · ordered clock exposures and finite S2
+
+[Report](FINDINGS/session-75.md) · [P188](papers/P188/paper.pdf) · [Finite two-law comparison](experiments/R586/NOTES.md) · [Replay](experiments/R579/VERIFICATION.md) · [Source and study commits](experiments/R579/history.txt)
+
+The owner assigned a two-hour STO block at 09:05:29 UTC on research/R549-four-gates from 93cf91af597d1b0db880c2ef7c65a7caaad2b828. The frozen STO input is 27f8d868ed16cc121bd908dd641cb5859611d6a4, docs/theory.md 68 and 159. E-506–543 cover R549–586. The first six groups tested the previous interval proposal, a conditional regular origin, a full frequency range, short late timing, affine drift and the amplitude prior. R579 supplies P188. R580–586 challenge the finite composition and acquisition assumptions with the two finite N12 laws. The 38 studies contain five linked analytical targets each. Throughput over the allocated two hours is 95 planned targets per assigned hour including synthesis, challenges and controls. The 10× benchmark requires comparable target costs. An AI challenge is internal. The source and owner acceptance remain separate.
+
+Four finite readings exclude the specified freely phased pair's rival on a declared narrow band. The regular-origin all-positive-frequency certificate requires the R559 shaped acquisition, common epoch and fitted constant. The adjacent local affine question instead admits four-row exact interpolation with a declared response reserve. Five signed windows can rule out every single mode under both finite material choices with proper-time and readout assumptions. The example is far below demonstrated resolution and uses a designed ratio and phase. A four-gate hard-cap example is separate. The first regular all-frequency witness requires its precise common square-weighted profile and a free constant alone. The narrow-band free-phase pair has a divergent branch at zero proper time. Unknown line images in unequal apertures can mimic a fifth-level signature. The integrated check initially failed R201 due to a missing E-536 evidence entry. The ledger was corrected and the check preserved. [Run details, corrections and verbatim outputs](experiments/R579/VERIFICATION.md).
+
+~~~sh
+. .venv/bin/activate
+python tools/check.py --analytical --pins
+python tools/atlas_coverage.py
+python tools/research.py board > /tmp/board75
+cmp /tmp/board75 docs/NEXT-FIVE.md
+python experiments/B02/check.py
+python experiments/R201/check.py
+git diff --check 93cf91a
+~~~
+
+[Exact report evaluation](experiments/R577/LEVELS.md) at e2906d2 consumes five text triples with deterministic closed budgets. Optional arithmetic controls are in experiments/R577/levels-test.py. The independent lines matched exactly.
+
+**Next action.** Freeze R587 before testing a time-varying expansion on the actual R586 acquisition hull. Next graph, with R564 and R586 as controls, is (1) specify a proper-time bound on H and its derivative → (2) derive the modified signed curvature rate and a uniform event count → (3) bound the common phase and pair-weight cost at the true origin → (4) propagate calibrated timing and correlated drift through five signed comparisons → (5) exhibit a nonzero tolerated expansion interval or an exact alias for both response orders. The shared acquisition profile, clock composition, extrapolated matter origin, transfer to transitions and free strength reserve still require author review. No upstream text change or laboratory measurement was authorized or performed.
+
+The full write and read-only replays passed R586, all 413 distinct selected R-series check IDs and gitlinks. Both first attempts, the uncommitted-prior gate in B02, the missing temporary link targets and the revised replays are preserved. The first six study groups and finite-law branch remain conditional. R579 contains the linked proof snapshot, archived direct stdout, build and test commands. The arithmetic replay in R577 remains independent of the model fit.

@@ -1,0 +1,13 @@
+PASS BG1 regular matter-era mode solves x''+2x'/t+w^2 x=0
+PASS BG3 exact positive two-mode witness at j=1: difference A/12
+PASS BG3 node and positive-response branches
+PASS BG2/BG5 positive centered interval and dimensionless curvature bound
+PASS BG2/BG5 arbitrarily small positive two-active response obstruction
+CONDITIONAL m=7.4e-30 eV omega=1.12425791e-14 s^-1 p10=3.54788815e-06 p40=1.41915526e-05
+CONDITIONAL m=5.08e-29 eV omega=7.71787864e-14 s^-1 p10=2.43557727e-05 p40=9.74230907e-05
+PASS BG4 conditional R513 scales; no age or baseline inferred
+Initial R562 controls complete: 6 PASS; no simulations, scans, or external data
+PASS withdrawn unit residual bound contradicted by 27/20
+BG4 conditional span, exact-form upper cap and half cap 10 1.9093855615271637e-21 9.546927807635819e-22
+BG4 conditional span, exact-form upper cap and half cap 40 3.055016907922463e-20 1.5275084539612315e-20
+PASS BG2-BG5 proper-time envelope, gain signs and derivative selection

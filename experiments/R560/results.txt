@@ -1,0 +1,5 @@
+PASS BE1 algebraic pair, original-reading signs and absolute budgets [33/512, 15/256, 27/512, 735/16384]
+PASS BE2 shaped average and square-root range at fixed nonzero duration
+PASS BE3 strict signs across all phase lobes with the two error boxes
+PASS BE4 log exposure and bound-free envelope V<8A, final discrepancy <A/10000
+PASS BE5 complete-period mass, disjoint supports, illustrative mass ratio

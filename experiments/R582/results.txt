@@ -1,0 +1,4 @@
+PASS CA1 finite two-mass gradient and evolving fractions
+PASS CA2 direct second derivative and curvature bracket
+PASS CA3 both inverse-velocity branches, small negative interval
+PASS CA4–CA5 phase derivative, one dark share and equal-share cancellation

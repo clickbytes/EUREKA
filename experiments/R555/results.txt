@@ -1,0 +1,6 @@
+PASS frozen raw contrasts and exact rational coefficient control
+PASS direct sin^2 double-angle identities for j=1..4
+PASS preserved two-mass point claim: y/A = (1/3, 5/24, 1/9, 5/96) and raw determinant = A**2/1024
+PASS one-mass continuous analytic phase: z'(1) = pi/4 > 0, hence weighted variance and determinant are strictly positive
+PASS two-point exposure r=1±1/3: moments = (117/512, 279/2048, 765/8192) determinant = 729/262144
+PASS unequal-profile exact negative control: determinant = -121*sqrt(2)/5184 - 61/3456 - sqrt(2*sqrt(2) + 4)/288 + 23*sqrt(sqrt(2) + 2)/1296

@@ -1,0 +1,3 @@
+PASS BQ1-BQ2 ordered point contrasts and finite uniform boxes with unequal absolute widths
+PASS BQ3-BQ4 continuous-box coordinate ceilings at fixed upper normalization
+PASS BQ5 phase return and loss of rank at a repeated profile
