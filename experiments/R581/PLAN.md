@@ -1,0 +1,7 @@
+# R581 · What finite two-mass record follows from fixed coefficients?
+
+E-538 · Session 75 · 2026-12-26. Analytical protocol against EUREKA da20c7f, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4 docs/theory.md 68 and 159. R546, R569–578, the signed R580 draft and the possible inverse-velocity inflection argument were known before freezing this branch. S2 is used at finite ratios by specifying constant mass coefficients. N12 supplies a motivation for two possible coordinates. No new empirical premise.
+
+BZ1 define the common proper ratio and reference fractions → BZ2 derive the finite log contrast, response gain and normalized derivative → BZ3 invert a resolved point and price closed error amplification → BZ4 confront averaging, ordering and nonconstant shares → BZ5 expose equal fractions and the unknown coupling-scale alias.
+
+Proper time on the conditional regular matter solution, positive ratio of two masses with fixed reference shares in [0,1], shared reference epoch, compact ordered nonnegative gates unless challenging acquisition, free log offset and linear baseline per rival. Treat log mean and log after averaging ratio separately. Use the R579 band and scope whenever invoking its fit. Work dimensionlessly after converting frequencies, keep the full phase interval and dark branch. Stop with these five targets and an independent AI audit. Preserve abandoned controls and scope. No simulations, observations or precedent claim. Replay .venv/bin/python -B experiments/R581/check.py with Python 3.12.16 and SymPy 1.14.0.
