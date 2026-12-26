@@ -8,6 +8,15 @@ def require(condition, label):
         raise AssertionError(label)
 
 
+def determinant_range(ix, iz, iw):
+    """Bounds on XW-Z² over an independent coefficient box."""
+    products = [x*w for x in ix for w in iw]
+    squares = [z**2 for z in iz]
+    if iz[0] <= 0 <= iz[1]:
+        squares.append(0)
+    return min(products)-max(squares), max(products)-min(squares)
+
+
 def main():
     t, T = sp.symbols("t T", positive=True, real=True)
     s = t / T
@@ -55,6 +64,14 @@ def main():
     det_lower = sp.Rational(7, 8) * sp.Rational(3, 8) - sp.Rational(1, 8) ** 2
     require(det_lower == sp.Rational(5, 16) and det_lower > 0,
             "AP3/AP4 robust rank-two rejection certificate")
+
+    require(determinant_range((-1, 2), (-2, 1), (-3, 5)) == (-10, 10),
+            "AP3 mixed signs and cross term spanning zero")
+    require(determinant_range((1, 2), (-3, -2), (2, 3)) == (-7, 2),
+            "AP3 negative interval away from zero")
+    intervals = [(v-r, v+r) for v, r in zip(theta0[1:], radii)]
+    require(determinant_range(*intervals)[0] >= det_lower,
+            "AP3 exact radii yield at least the conservative margin")
 
     # AP5 exact rank deficiency for duplicated normalized gates.
     Cdup = C.copy()
