@@ -1,0 +1,7 @@
+PASS B1 two positive local proton slopes, conditional methanol conversion
+PASS B2 isotope excess, archived one-Hz discrepancy, finite-size control
+PASS B3 angular length product and coupling alias
+PASS B4 central density and count 2320.07094199575 6.022140719638247e+23
+PASS B4 central density and count 2320.0709758828125 6.022140801332087e+23
+PASS B5 acoustic transit, material null and common-density ambiguity 8439.36922240348
+PASS common prior rank, matched stellar elimination and singular loss
