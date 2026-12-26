@@ -1,0 +1,5 @@
+PASS C1 surface flux, NIST calibration and volume conversion
+PASS C2 relative transport, boost cost and second-moment difference
+PASS C3 isotropic work budget, pure dilation projection and shear sign
+PASS C4 two real characteristics, different thermal branches and acoustic ppm
+PASS C5 shared state with opposite Mach classes, nominal endpoints and material elimination
