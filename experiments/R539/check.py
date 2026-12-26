@@ -49,12 +49,17 @@ def main():
     require(diffs[1] + diffs[3] == 2 * sp.Rational(1, 2) * diffs[2],
             "AJ3 fifth-reading recurrence")
 
-    # AJ2/AJ3 zero branches: a constant difference sequence propagates as zero;
-    # the alternating four-reading branch has unconstrained c until q3 arrives.
+    # Integrate the differences explicitly and test both distinct patterns.
     c = sp.symbols("c", real=True)
     q0, q1, q2, q3 = sp.symbols("q0 q1 q2 q3", real=True)
-    require(sp.solve([q2 + q0, q1 + q3], [q0, q3]) == {q0: -q2, q3: -q1},
-            "zero-central-difference consistency equations")
+    a0, b0 = sp.symbols("a0 b0", real=True)
+    require([a0, a0+q0, a0+q0+0, a0+q0+0-q0] == [a0, a0+q0, a0+q0, a0],
+            "central zero gives a palindrome")
+    require(sp.cancel(((b0-a0)+(b0-a0))/(2*(a0-b0))) == -1,
+            "nonconstant alternating data imply c=-1")
+    require([sp.cos(sp.pi/2+n*sp.pi) for n in range(5)] == [0]*5,
+            "alternating cadence can hide a nonzero amplitude")
+    require((2*c*q2-q1).subs({q1: 0, q2: 0}) == 0, "zero differences propagate")
     require(sp.solve(q1 + q3 - 2 * c * q2, c)[0] == (q1 + q3) / (2 * q2),
             "AJ3 fifth-reading inversion, q2 nonzero")
 

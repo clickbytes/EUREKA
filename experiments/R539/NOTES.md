@@ -1,6 +1,6 @@
 # R539 · Can four equal finite gates identify an unknown oscillator frequency?
 
-E-496 · 2026-12-26 · execution of the frozen plan [PLAN.md](PLAN.md) at `8a9276f`. This is a conditional calculation for the undamped harmonic model. No experiment availability, data, or frequency estimate is claimed.
+E-496 · 2026-12-26 · execution of the frozen plan [PLAN.md](PLAN.md) at `8a9276f`. This is a conditional calculation for the undamped harmonic model. The mistaken alternating label in the first execution is withdrawn in [the run log](RUN-001.md). No experiment availability, data, or frequency estimate is claimed.
 
 ## Model, units, and gate average
 
@@ -32,7 +32,7 @@ with duplicate endpoint branches removed. The gate width adds no independent fre
 
 If $q_1=0$, the four-reading model requires $q_0+q_2=0$.
 
-- If $q_0\ne0$, then $q_2=-q_0$ and the readings alternate between two values: $(a,b,a,b)$. The first four readings do not determine $c$.
+- If $q_0\ne0$, then $q_2=-q_0$ and the readings form a palindrome $(a,b,b,a)$ with $a\ne b$. Every $-1<c<1$ with nonzero gate transfer admits this pattern by the dimension argument of [R540](../R540/NOTES.md). Neither endpoint is admissible.
 - If $q_0=0$, consistency gives $q_2=0$, so all four readings are equal. The recurrence and the sinusoidal form imply every later reading is equal as well. This includes $V=0$ and $\sin z=0$; no finite number of equally spaced readings recovers frequency from a constant record.
 - If $q_1=0$ but $q_0+q_2\ne0$, the exact four-reading record is inconsistent with this model.
 
@@ -42,9 +42,11 @@ These are exact statements. A nearly zero denominator is an ill-conditioned inve
 
 Add the fifth reading and its difference $q_3=\bar y_4-\bar y_3$. The second recurrence equation is
 $$q_1+q_3=2c q_2.$$
-For an alternating four-reading branch $q_1=0$, $q_2=-q_0\ne0$, it gives the unique cosine value from the five readings:
+For a nonconstant palindromic four-reading branch $q_1=0$, $q_2=-q_0\ne0$, it gives the unique cosine value from the five readings:
 $$c=\frac{q_3}{2q_2},\qquad |c|\le1.$$
-Thus the fifth reading rescues frequency aliases for this branch, though it still does not select one alias. For generic data, the two recurrence equations must agree on one $c$: where their denominators are nonzero, $(q_0+q_2)/(2q_1)=(q_1+q_3)/(2q_2)$. If $q_1=0$ and $q_2\ne0$, the second equation is the usable one. If $q_1\ne0$ and $q_2=0$, the first is usable and the second requires $q_3=-q_1$. If $q_1=q_2=0$, consistency forces $q_0=q_3=0$; all five readings are constant and $c$ remains unrestricted. Any violated available recurrence rejects the exact harmonic branch.
+The fifth reading fixes the cosine for this branch. Aliases remain. For generic data, the two recurrence equations must agree on one $c$: where their denominators are nonzero, $(q_0+q_2)/(2q_1)=(q_1+q_3)/(2q_2)$. If $q_1=0$ and $q_2\ne0$, the second equation is the usable one. If $q_1\ne0$ and $q_2=0$, the first is usable and the second requires $q_3=-q_1$. If $q_1=q_2=0$, consistency forces $q_0=q_3=0$; all five readings are constant and $c$ remains unrestricted. Any violated available recurrence rejects the exact harmonic branch.
+
+At $c=1$ the sequence must be constant. At $c=-1$ it must repeat two parity levels, $(a,b,a,b,\ldots)$. If the levels differ, $q_1=a-b$ is nonzero and the four-reading formula returns $-1$. The recurrence alone admits false positives at both endpoints. A constant sequence can also arise with nonzero transfer at $c=-1$ and $\cos x=0$. Gate zeros always require constant readings. With unrestricted amplitude including zero, a constant sequence cannot exclude any candidate.
 
 The five readings do not recover $x$ in every branch, and the unknown $y_*$ remains mixed into $A$. In particular, a constant sequence has no phase or frequency information. This is not remedied by assuming a phase that the measurements do not supply.
 
