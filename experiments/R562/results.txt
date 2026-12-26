@@ -1,0 +1,29 @@
+R562 execution record · 2026-12-26
+Execution source commit: f8aee60aead5e69567b57982bde467b45ae1ccef
+Plan: experiments/R562/PLAN.md at that commit
+Command: .venv/bin/python -B experiments/R562/check.py
+Environment recorded by committed protocol: Python 3.12.16, SymPy 1.14.0
+No simulation, numerical scan, new data, or network access.
+
+Attempt 1 (failed control; retained):
+Traceback (most recent call last):
+  File "experiments/R562/check.py", line 30, in <module>
+    assert s.simplify((t0 - L) > 0) == (t0 > L)
+AssertionError
+PASS BG1 regular matter-era mode solves x''+2x'/t+w^2 x=0
+PASS BG3 exact positive two-mode witness at j=1: difference A/12
+PASS BG3 node and positive-response branches
+Failure reason: the checker compared SymPy relational objects instead of checking the stated conditional premise t0>L. The mathematical interval condition is recorded as an assumption in NOTES.md; the invalid assertion was replaced by a formal derivative identity. No physical result was inferred from the failed control.
+
+Attempt 2 (complete output, exit 0):
+PASS BG1 regular matter-era mode solves x''+2x'/t+w^2 x=0
+PASS BG3 exact positive two-mode witness at j=1: difference A/12
+PASS BG3 node and positive-response branches
+PASS BG2/BG5 positive centered interval and dimensionless curvature bound
+PASS BG2/BG5 arbitrarily small positive two-active response obstruction
+CONDITIONAL m=7.4e-30 eV omega=1.12425791e-14 s^-1 p10=3.54788815e-06 p40=1.41915526e-05
+CONDITIONAL m=5.08e-29 eV omega=7.71787864e-14 s^-1 p10=2.43557727e-05 p40=9.74230907e-05
+PASS BG4 conditional R513 scales; no age or baseline inferred
+R562 checks complete: 6 PASS; no simulations, scans, or external data
+
+Interpretation: exact identities and illustrative unit conversions passed. The result is a conditional obstruction to a uniform positive-precision separation because the declared two-active response has no lower strength bound. It is not a classification of all freely fitted finite-record one-mode alternatives and is not an observational conclusion.
