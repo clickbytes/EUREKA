@@ -60,7 +60,7 @@ Extend cell calibration to uncertain networks.
 
 Which time weight minimizes worst-case pressure error?
 
-Compare clamped weights at fixed duration. Keep lab time distinct from mass-weighted proper time (R178) and specify whether energy is fixed on each segment (R179).
+Compare clamped weights at fixed duration. Keep lab time distinct from mass-weighted proper time (R178) and specify whether energy is fixed on each segment (R179). R515 and R523 distinguish a reading gate from a fitted slope kernel. Track support and the dual norm of the actual pressure functional before transferring any error budget.
 
 ### [P095/F05](../papers/P095/registry.json) · 0.810
 
@@ -72,4 +72,4 @@ Test rank across velocities. Separate frame changes, path sampling (R175), movin
 
 Which correlated drift patterns collapse the R156 separation margin?
 
-Project one shared error vector through all readings.
+Project one shared error vector through all readings. R514 and R520 separate free per-epoch drift from one shared fitted slope. Rebuild the raw offset and drift constraints for R156 before projecting channels. A sufficient projection test need not be sharp.
