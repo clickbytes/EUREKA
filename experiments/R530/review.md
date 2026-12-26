@@ -15,3 +15,5 @@ Reviewed the five kernel claims and R518 window application in `NOTES.md`, and s
 ## Corrections / issues
 
 No mandatory correction found. One wording precision: the AB2 extremizer realizes the supremum for a Lipschitz rate; if “rate” is required to be differentiable everywhere, a smooth approximation can approach the same value, so the exact maximum need not be attained in that narrower class. R530 already phrases the premise and construction in the Lipschitz class. Neither R518 nor the cited papers provide the actual weights or a value of $\Lambda_\alpha$, so no numerical correction to a published drift follows.
+
+**Coordinator correction after review.** The review confirmed the day counts but missed two year-conversion errors. The [run log](RUN-001.md) records the correction and new checks.

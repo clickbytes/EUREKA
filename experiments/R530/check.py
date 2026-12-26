@@ -104,6 +104,11 @@ require(max(abs(55479 - 59081), abs(58830 - 57527)) == 3602,
 require(max(abs(55479 - 59900), abs(58830 - 57527)) == 4421,
         "AB5 extended support diameter")
 
+year = sp.Rational(1461, 4)
+require(day_w1_lange/year == sp.Rational(4598, 1461), "AB5 first Julian-year conversion")
+require(day_w1_filz/year == sp.Rational(6236, 1461), "AB5 second Julian-year conversion")
+require(round(4421/year, 3) == round(sp.Rational(12104,1000), 3), "AB5 rounded support")
+
 print("PASS AB1 positive discrete regression kernel and normalization identities")
 print("PASS AB2 Lipschitz dual bound and exact extremizing derivative construction")
 print("PASS AB3 same-interval secant/OLS W1=T/16 and translated-kernel distance")
