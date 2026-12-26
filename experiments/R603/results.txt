@@ -1,0 +1,8 @@
+PASS D6-01 level determinant and interpolation remainder
+relative half span 0.02 gap 3.15597874285935e-15 nearest line 1.577989371429675e-15
+relative half span 0.01 gap 7.889946856446958e-16 nearest line 3.944973428223479e-16
+relative half span 1.72e-21 gap 2.3341618779420987e-53 nearest line 1.1670809389710494e-53
+PASS P188 curved levels on one coordinate and independent tangent test
+PASS D6-03 held pole and adverse second derivative
+PASS D2-05 signed neutral force minors
+PASS D5-01 signed threshold, inverse centimetre conversion and recoil curvature 1.4493060971141876e-08
