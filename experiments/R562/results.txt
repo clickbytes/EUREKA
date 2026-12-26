@@ -7,6 +7,7 @@ CONDITIONAL m=7.4e-30 eV omega=1.12425791e-14 s^-1 p10=3.54788815e-06 p40=1.4191
 CONDITIONAL m=5.08e-29 eV omega=7.71787864e-14 s^-1 p10=2.43557727e-05 p40=9.74230907e-05
 PASS BG4 conditional R513 scales; no age or baseline inferred
 Initial R562 controls complete: 6 PASS; no simulations, scans, or external data
-BG4 conditional span, exact-form upper cap and half cap 10 9.546927807635819e-22 4.773463903817909e-22
-BG4 conditional span, exact-form upper cap and half cap 40 1.5275084539612315e-20 7.637542269806158e-21
+PASS withdrawn unit residual bound contradicted by 27/20
+BG4 conditional span, exact-form upper cap and half cap 10 1.9093855615271637e-21 9.546927807635819e-22
+BG4 conditional span, exact-form upper cap and half cap 40 3.055016907922463e-20 1.5275084539612315e-20
 PASS BG2-BG5 proper-time envelope, gain signs and derivative selection

@@ -63,17 +63,23 @@ def fit(c1,c2,v1,v2):
     residual=[c1,c2]
     residual[j]-=fitted
     assert residual[0]*v1+residual[1]*v2==0
-    assert 0<fitted<=c1+c2 and sum(map(abs,residual))<=c1+c2
+    assert 0<fitted<=c1+c2 and sum(map(abs,residual))<=2*(c1+c2)
     return j,fitted
 for vv in ((0,0),(1,0),(1,-1),(-1,2),(-2,-3),(1,-7),(12,-1)):
     fit(F(1),F(2),F(vv[0]),F(vv[1]))
+# First review caught the wrong factor for the light, fast-slope component.
+j,Bfit=fit(F(1,10),F(9,10),F(1),F(1,2))
+assert j==0 and Bfit==F(11,20)
+loss=abs(F(1,10)-Bfit)+F(9,10)
+assert loss==F(27,20)>1
+print("PASS withdrawn unit residual bound contradicted by",loss)
 H0=F("67.4")/F("977.8e9")
 age=2/(3*H0)
 N=6*H0**2*F(".315")*F(".0085")
 low=F("7.4e-30")*31557600/F("6.582119569e-16")
-for half,cap in [(5,F("9.55e-22")),(20,F("1.53e-20"))]:
+for half,cap in [(5,F("1.91e-21")),(20,F("3.06e-20"))]:
     lo=age-half
-    bound=N*half**2/2*(age/lo)**2*(1+2/(low*lo)+3/(low*lo)**2)
+    bound=N*half**2*(age/lo)**2*(1+2/(low*lo)+3/(low*lo)**2)
     assert 0<bound<cap
     print("BG4 conditional span, exact-form upper cap and half cap",2*half,float(bound),float(bound/2))
 print("PASS BG2-BG5 proper-time envelope, gain signs and derivative selection")

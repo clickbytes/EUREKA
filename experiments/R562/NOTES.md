@@ -32,11 +32,13 @@ Here $U_i=C_i/t_*^2$ is the present envelope coefficient, $C_i$ has time-squared
 
 For $0<L<t_*$ set $t_-=t_*-L$. Consider a nonempty pair with $B_i=2\omega_i^2 U_i\ge0$ and $N=B_1+B_2$. The units of N are inverse time squared. Let $f_i=q_{\omega_i}/(2\omega_i^2)$, with units of time squared. We may choose a regular one-mode record at **one of the original masses** and a new constant zero whose central value and first derivative agree exactly. Its coefficient in the f basis is at most N.
 
-Indeed write $v_i=f_i'(t_*)$ and $D=B_1 v_1+B_2 v_2$. If D vanishes the constant record matching the center suffices. If D and the largest $|v_i|$ share sign choose that i. Otherwise pick an index with the sign of D, which exists by nonnegative strength. For $D\ne0$ take $B=D/v_i>0$ and absorb the center difference by the zero. Since $|D|$ is at most the sum of the same-sign contributions, $B\le N$. For this two-mode choice the sum of absolute residual weights satisfies
+Indeed write $v_i=f_i'(t_*)$ and $D=B_1 v_1+B_2 v_2$. If D vanishes the constant record matching the center suffices. If D and the largest $|v_i|$ share sign choose that i. Otherwise pick an index with the sign of D, which exists by nonnegative strength. For $D\ne0$ take $B=D/v_i>0$ and absorb the center difference by the zero. Since $|D|$ is at most the sum of the same-sign contributions, $B\le N$. The sum of absolute residual weights is bounded by
 
-$$|B_i-B|+B_j=B_j(1+|v_j/v_i|)\le N\qquad(j\ne i).$$
+$$|B_i-B|+B_j=B_j(1+|v_j/v_i|)\le 2N\qquad(j\ne i).$$
 
-If the ratio is at most one this is immediate. Otherwise the signs must oppose, and the chosen sign of D implies $B_j|v_j|<B_i|v_i|$. At a tie either nonzero matching sign works. Never divide by zero. The same-weight one-component or identical-frequency cases can match fully. The initial comparison to a preselected first mass in 5ce0c87 only disproved a particular choice of offset and amplitude. It did not furnish this uniform approximation.
+For $|v_j|\le |v_i|$ use $2B_j\le2N$. Otherwise the signs must oppose, and the chosen sign of D implies $B_j|v_j|<B_i|v_i|$, giving at most N in that branch. At a tie either nonzero matching sign works. Never divide by zero. A one-component or identical-frequency record can be matched fully. There is also a continuous-band alternative when all frequencies between the two are allowed. Since $v(\omega)$ is continuous, $D/N$ is attained between $v_1,v_2$ whenever N is positive. One competitor of strength N therefore matches the center slope, with the same conservative $2N$ residual bound. At zero N take the constant field.
+
+**Withdrawn bound.** The previous claim $|B_i-B|+B_j\le N$ in cc4ced7 is invalid for this construction. The [first review](review.md) uses coefficients $(1/10,9/10)$ and slopes $(1,1/2)$, giving $B=11/20$ and residual norm $27/20$ for the selected first mode. The error concerns the triangle bound. Doubling the retained envelope supplies a valid constructive result. The initial comparison to a preselected first mass in 5ce0c87 only disproved a particular choice of offset and amplitude.
 
 For the specified model,
 
@@ -46,7 +48,7 @@ $$
 
 Use $\omega_i\ge\omega_->0$, $|\sin|,|\cos|\le1$ and the residual weight bound. Taylor's integral remainder proves that the continuous sup distance to this candidate on the whole proper-time interval is bounded by
 
-$$\boxed{\mathcal E_2=\frac{N L^2}{2}\left(\frac{t_*}{t_-}\right)^2\!
+$$\boxed{\mathcal E_2=N L^2\left(\frac{t_*}{t_-}\right)^2\!
   \left(1+\frac{2}{\omega_- t_-}+\frac3{(\omega_- t_-)^2}\right).}$$
 
 This also holds for every matched normalized nonnegative exposure supported on the interval. Any number of such readings can share a midpoint vector within closed deterministic errors $\epsilon\ge\mathcal E_2/2$ per hypothesis. The bound is an upper comparison. It gives no guarantee of separation below that tolerance. If both oscillators have zero response, the zero field is compatible. A truly static regular $\omega=0$ branch adds a constant and can be dropped, with the normalization considered separately.
@@ -57,8 +59,8 @@ Use the illustrative proper-time normalization in [R513](../R513/check.py) and [
 
 | Total span | L in years | Maximum distance bound for the constructed competitor | Half of the bound, rounded upward |
 |---|---:|---:|---:|
-| 10 years | 5 | $9.55\times10^{-22}$ | $4.78\times10^{-22}$ |
-| 40 years | 20 | $1.53\times10^{-20}$ | $7.65\times10^{-21}$ |
+| 10 years | 5 | $1.91\times10^{-21}$ | $9.55\times10^{-22}$ |
+| 40 years | 20 | $3.06\times10^{-20}$ | $1.53\times10^{-20}$ |
 
 These are deterministic differences of calibrated dimensionless log responses. A drift limit per year cannot replace a single-reading error. The endpoint assumptions are illustrative. No joint absolute calibration at the given level is asserted. The bound scales with the total kinetic normalization, regardless of how it is divided between the two regular modes. It does not impose a pin on the fitted frequency beyond including the two generating frequencies among its allowed choices.
 
@@ -68,4 +70,4 @@ The bound is constructive at each true known proper-time epoch. Allowing the com
 
 The envelope limit $\omega_-\downarrow0$ is loose. The static branch was handled before that division. The assumed square clock, phase coherence, proper-time origin and expanding background are additional premises of the readout extension, see [R546](../R546/NOTES.md). No local record was fitted here.
 
-[Plan](PLAN.md) · [Check](check.py) · [Run](RUN-001.md) · [Review](review.md)
+[Plan](PLAN.md) · [Check](check.py) · [Run](RUN-001.md) · [First rejection](review.md) · [Second review](review-2.md)
