@@ -1,6 +1,6 @@
 # R588 · Which part of a stellar law does the reader measure?
 
-E-544 · [Plan](PLAN.md) · [Run record](RUN-001.md) · [Replay](check.py) · [Output](results.txt) · [A1–3 audit](review-A.md) · [A4–5 audit](review-B.md) · [Transfer](TRANSFER.md)
+E-544 · [Plan](PLAN.md) · [Run record](RUN-001.md) · [Replay](check.py) · [Output](results.txt) · [A1–3 audit](review-A.md) · [A4–5 audit](review-B.md) · [Final dispositions](review-final.md) · [Transfer](TRANSFER.md)
 
 The best **independent intermediate test** is the timing measurement of a particular neutron star. Its likelihood does not require the stellar maximum used as a rival ceiling. The mass rebuts a specified low support curve at the observed spin. It leaves the cold static maximum and its response to a change in material scales open. All five historical D7 measurement flags stay missing.
 
