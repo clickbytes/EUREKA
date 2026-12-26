@@ -1,0 +1,3 @@
+PASS BY1–BY2 full tilt derivatives for two positive atoms at signed r
+PASS BY3–BY4 signed jet envelope, face signs and reserve 4790119/100000000
+PASS BY5 arithmetic counterexample and continuous calibrated limit
