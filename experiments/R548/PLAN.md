@@ -1,0 +1,7 @@
+# R548 · What is lost by exponentiating a time-averaged log clock?
+
+E-505 · 26 December 2026 · Session 74. Supplemental transfer check prompted by the notation in STO docs/theory.md at 27f8d868ed16cc121bd908dd641cb5859611d6a4, lines 68, 152, 154, 159. EUREKA through aab75cd. The distinction between log and fractional response is known before execution. No attribution of a unique finite convention to the author. All work conditional on the specified readout and common background.
+
+AS1 compare the mean of exp(Y/k) to exp of the mean for a normalized nonnegative exposure → AS2 derive a sharp bound given lower and upper log values and the mean → AS3 optimize the absolute Jensen gap over unknown mean → AS4 show a same-mean non-identifiability example and conditional regularity control → AS5 evaluate at fractional scale range 0 to one percent and specify the calibration factor and exposure limits. No simulation.
+
+Dimensionless scale ratio relative to a fixed reference, calibrated log clock ratio, fixed other drivers and proper time. Preserve sign, units, unknown offsets, positive domain and scope of an exact versus first-order response. Reject universal claims with an exact counterexample. Analytical only, no simulations or new data. Stop after these five linked targets and an independent AI review. Run python -B experiments/R548/check.py with Python 3.12.16 and SymPy 1.14.0. Preserve attempts in the run log.

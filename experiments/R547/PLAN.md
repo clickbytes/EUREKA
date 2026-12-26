@@ -1,0 +1,7 @@
+# R547 · Can a fractional quadratic clock be tested without its calibration zero?
+
+E-504 · 26 December 2026 · Session 74. Supplemental transfer check prompted by the notation in STO docs/theory.md at 27f8d868ed16cc121bd908dd641cb5859611d6a4, lines 68, 152, 154, 159. EUREKA through aab75cd. The distinction between log and fractional response is known before execution. No attribution of a unique finite convention to the author. All work conditional on the specified readout and common background.
+
+AR1 start with Y=Y0+k ln(1+C x²/2) for C>0 and nonzero k, same proper-time dynamics as R535 → AR2 derive an exactly transformed squared record and characterize the roles of the offset and amplitude → AR3 distinguish the admissible positive baseline from a free additive zero in the R538 rank and R543 concealment conditions → AR4 propagate deterministic per-reading errors and handle the field zero → AR5 give a positive and negative algebraic witness, including offset scaling. No conversion of gated averages to point readings.
+
+Dimensionless scale ratio relative to a fixed reference, calibrated log clock ratio, fixed other drivers and proper time. Preserve sign, units, unknown offsets, positive domain and scope of an exact versus first-order response. Reject universal claims with an exact counterexample. Analytical only, no simulations or new data. Stop after these five linked targets and an independent AI review. Run python -B experiments/R547/check.py with Python 3.12.16 and SymPy 1.14.0. Preserve attempts in the run log.
