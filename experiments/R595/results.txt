@@ -1,0 +1,13 @@
+CERT row 0 -1.271820096 0.450413907
+CERT row 50 -1.622482771 0.929456597
+CERT row 60 -1.676353698 0.997544203
+CERT row 61 -1.681540851 1.004313103
+CERT ink 0 -1.269006753 0.452151191
+CERT ink 50 -1.623534240 0.934907388
+CERT ink 60 -1.677369659 1.002880541
+CERT ink 61 -1.682553309 1.009637870
+PASS 100 affine conditions, 1e-11 rational brackets and signed reader gate
+PASS signed third through fifth responses, exact fifth level and all five error budgets
+PASS solar slope transfer, held reader scale, spherical charge and range derivative
+PASS common gate, both five-level witnesses and one-percent leakage price
+PASS five dossiers, eleven scopes and local references
