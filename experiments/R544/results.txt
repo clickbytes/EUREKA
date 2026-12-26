@@ -1,0 +1,14 @@
+R544 analytical result
+
+Under the constant underdamped model x''+3H x'+Qx=0, with H>=0 and Q>9H^2/4, the squared two-component solution is
+z=e^(-3Ht)[K+C cos(2 Omega t)+S sin(2 Omega t)], Omega^2=Q-9H^2/4,
+where K=(|a|^2+|b|^2)/2, C=(|a|^2-|b|^2)/2, S=a·b and rho^2=C^2+S^2. The exact Gram identity K^2-rho^2=|a wedge b|^2 gives 0<=rho<=K.
+
+A one-field solution matching the harmonic and sharing H,Q leaves only (K-rho)e^(-3Ht). Its best free constant offset on [0,T] gives the exact sup error for that matched-harmonic competitor:
+E_match=(K-rho)(1-e^(-3HT))/2.
+This is an upper bound on distance to the full one-field class. No global sharpness claim is made. Nonnegative normalized gate averages preserve this bound; independent closed per-reading errors epsilon>=E_match/2 permit overlapping reading intervals by taking their midpoint.
+
+Zero/control cases: H=0 makes the residual constant and exactly removable by offset, including a linearly independent two-mode example a=(2,0), b=(0,1), whose signal 5/2+(3/2)cos(2 Omega t) equals (sqrt(3)cos(Omega t))^2+1. If rho=K, the damped target itself is one-field. For small HT, E_match=(3/2)(K-rho)HT+O((HT)^2). Critical/overdamped cases are outside scope.
+
+Check: .venv/bin/python -B experiments/R544/check.py
+PASS all five AO controls (see RUN-001.md).

@@ -1,0 +1,21 @@
+R545 analytical run results
+==========================
+
+Frozen plan: experiments/R545/PLAN.md, parent-supplied commit 54b3900.
+Plan SHA-256: dd1963bf8916722493406a50c82d38a9c3e82220fc3455bda7f3ae5ea40a67d3
+Execution checkout: 0b9d2352b1715dce39af0c7520cc9ae7e52f2a45
+Branch: research/R514-clock-channels
+Environment: Python 3.12.16; SymPy 1.14.0
+Command: .venv/bin/python -B experiments/R545/check.py
+
+Final result (exit 0):
+R545 exact checks: PASS
+AP1 expanding oscillator basis and normalized-gate response form PASS
+AP2 exact inverse and deterministic coefficient error radii PASS
+AP3 interval determinant rejection inequality PASS
+AP4 rank-two expanding witness with epsilon=3/(64 pi^2) PASS
+AP5 duplicated-gate singular control PASS
+Scope: algebraic controls only; no data, fit, or experimental claim
+
+Failed controls: none. No amendments were required after the first checker run.
+No numerical search, simulation, or external data were used. The four exact controls use point-evaluation gates; finite smooth gates are only addressed by the stated continuity argument.
