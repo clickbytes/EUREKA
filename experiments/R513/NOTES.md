@@ -28,7 +28,7 @@ $$L\ge\max\left(\frac{|s|+|t|}{4},\frac{|s|}{2}+\frac{|t|}{6}\right).$$
 
 The first bound uses $q_1,q_2$ with absolute coefficient sum 4. The second uses $2q_1+q_2,q_1+2q_2$ with absolute coefficient sum 6. Set $m=\min(a/2,b/4)$, $c=|\cos\psi|$ and $d=|\sin\psi|$. The bound is at least $m\max(c/2+d,c+2d/3)\ge m$. Square the first expression for $d\ge3c/2$ and the second otherwise, using $c^2+d^2=1$.
 
-The lower bound is attained. For t = 0 choose residuals $(s,-s,-s,s)/2$. For s = 0 choose $(-t,t,-t,t)/4$. Subtracting these residuals leaves zero second differences, hence a line. The better of the two phases gives m, including the alias cases. Dividing by two for the two error budgets gives the exact threshold
+The lower bound is attained. For t = 0 choose residuals $(s,-s,-s,s)/2$. For s = 0 choose $(t,-t,t,-t)/4$. Subtracting these residuals leaves zero second differences, hence a line. The better of the two phases gives m, including the alias cases. Dividing by two for the two error budgets gives the exact threshold
 
 $$\epsilon < \epsilon_4=\frac U4\sin^2 z\min(2|\cos z|,|\sin z|).$$
 

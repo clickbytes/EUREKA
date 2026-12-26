@@ -25,6 +25,9 @@ for j, val in enumerate(D*readings(p)):
     assert s.trigsimp(val+2*U*s.sin(z)**2*s.cos(p+(2*j-1)*z)) == 0
 assert s.trigsimp((s.cos(p-z)**2+s.cos(p+z)**2)/2 -
                   s.sin(z)**2 - s.cos(2*z)*s.cos(p)**2) == 0
+S, t0 = s.symbols("S t0", real=True)
+assert D*s.Matrix([S,-S,-S,S])/2 == s.Matrix([S,S])
+assert D*s.Matrix([t0,-t0,t0,-t0])/4 == s.Matrix([t0,-t0])
 residual = U*s.sin(z)**3/2*s.Matrix([-1,1,-1,1])
 assert all(s.trigsimp(v) == 0 for v in D*(readings(s.pi/2)-residual))
 assert s.trigsimp((D*readings(s.pi/2+z))[0]) == 0
