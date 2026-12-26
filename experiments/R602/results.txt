@@ -1,0 +1,5 @@
+PASS D2-05 simultaneous transport and converse
+PASS P188 native support, positive branch, pole and exact half-level witness
+PASS D1-01 pre-aggregation and average-product bias
+PASS D6-01 independent ion-to-material offsets
+PASS D2-02 nominal elemental two-site acceleration cost and log excursion 2.450677488E-38 1.668836317E-24
