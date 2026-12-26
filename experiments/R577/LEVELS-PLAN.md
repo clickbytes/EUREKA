@@ -1,0 +1,3 @@
+# R577 · Reproducible evaluation of BV1–BV5
+
+Implementation addendum only, 26 December 2026 after the proof at 93cf91a..81f218d. Use the fixed R577 expression as printed in P188. The ordered proper centroids, calibrated dimensionless levels, error supports and affine comparator law are inputs. Replay the two orientations, reconstruct the optimizing line for each and report closed ties. Challenge the procedure with a large zero, tiny exact rational level, irregular spacing, baseline tilt and signs. Demonstrate the R578 acquisition alias separately in the user-facing instructions. Exact arithmetic from text. No fitting of fields, clock synthesis, observations, simulation or file writes by the evaluator. Stop after the controls and a second reading of the implementation.
