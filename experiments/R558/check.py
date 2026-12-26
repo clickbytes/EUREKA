@@ -3,8 +3,8 @@
 import sympy as s
 
 z, p, r = s.symbols('z p r', real=True)
-y = [None] + [z*(3-4*z)**2/9, z*(1-z), z, z*(1-z)*(1-2*z)**2]
-# y[j] uses the dimensionless response sin^2(jp)/j^2, ordered j=1..4.
+
+# Y[j] uses the dimensionless response sin^2(jp)/j^2, ordered j=1..4.
 # Direct trigonometric identities are checked independently below.
 assert s.trigsimp(s.sin(2*p)**2/4 - (s.sin(p)**2*(1-s.sin(p)**2))) == 0
 assert s.trigsimp(s.sin(3*p) - s.sin(p)*(3-4*s.sin(p)**2)) == 0
@@ -36,3 +36,35 @@ print('PASS trig identities and d=(m0,m1,m2)')
 print('PASS exact one-atom control:', one)
 print('PASS exact two-atom control:', two)
 print('PASS closed-support inequalities and endpoint/failure controls')
+
+def reconstruct(a,b,c,lo=F(0),hi=F(1)):
+    """Finite positive lift. Empty list is the dark record; None is infeasible."""
+    if a==0:
+        return [] if b==c==0 else None
+    if a<0 or b<=0:
+        return None
+    m=b/a
+    var=c/a-m*m
+    if not lo<=m<=hi or var<0 or var>(m-lo)*(hi-m):
+        return None
+    if var==0:
+        return [(m,a)]
+    x=m-var/(hi-m)
+    if x<=0:
+        return None
+    return [(x,a*(hi-m)/(hi-x)), (hi,a*(m-x)/(hi-x))]
+
+assert reconstruct(F(0),F(0),F(0))==[]
+assert reconstruct(F(1),F(0),F(0)) is None
+assert reconstruct(F(1),F(1,2),F(1,2)) is None
+assert feasible(F(1),F(1,2),F(1,2))
+assert reconstruct(*two)==[(F(9,28),F(49,19)), (F(1),F(8,19))]
+assert moments(reconstruct(*two))==two
+assert reconstruct(*one)==[(F(1,3),F(2))]
+assert reconstruct(F(1),F(1),F(1))==[(F(1),F(1))]
+assert moments(reconstruct(*two, F(1,4), F(3,4)))==two
+assert reconstruct(*two,F(1,3),F(1,2)) is None
+assert reconstruct(*one,F(1,3),F(1,3))==[(F(1,3),F(2))]
+assert reconstruct(F(1),F(0),F(0),F(0),F(0)) is None
+assert reconstruct(*moments([(F(1,4),F(1)),(F(3,4),-F(1,2))])) is None
+print('PASS visible support, missing node, two exact lifts, narrow band, signed witness')

@@ -7,6 +7,7 @@ R513 alternative T with omega_hi*T=pi/2 years: 644937.997734402
 max full gate widths 2hT, h=1/1000, years: 2951.6081337754613 1289.8759954688041
 weighted finite-gate point witness at r=3/4: 8*sqrt(2)/9
 PASS BB1 alias and node; BB2 positive coefficient/mass scaling; BB3 regular solution; BB4 moments and distinct cases; BB5 finite-cadence obstruction
+PASS common positive density, free zero and free strength, finite alias separation
 
 Exit status: 0
 

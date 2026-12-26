@@ -1,9 +1,5 @@
-R558 analytical result (conditional)
-
-d0=m0=sum A_i z_i^2; d1=m1=sum A_i z_i^3; d2=m2=sum A_i z_i^4, z_i=sin^2(p_i).
-
-Closed [0,1] moment compatibility: (a,b,c)=(d0,d1,d2) is zero, or a>0, 0<=b<=a, b^2<=ac, 0<=c<=b. For finite amplitudes and actual support z in (0,1], further require b>0 and exclude c=b<a. This leaves b=a=c as the allowed atom at z=1. The equality b^2=ac is a one-node reconstruction at z=b/a. Strict interior feasible triples have a two-node reconstruction with positive nodes. The missing endpoint z=0 is invisible at finite amplitude and is not reconstructible as a nonzero contribution.
-
-Exposure conclusion: a common positive exposure law preserves this moment cone by pointwise trigonometric identities and positive push-forward weighting A/r^2. A fixed frequency band/exposure law can restrict achievable nodes and thus narrow the converse. Signed response, uncertain sign/calibration, or nonadditive interference voids the positivity theorem.
-
-Exact check: PASS; one-node and two-node rational examples PASS; endpoint and infeasible controls PASS. See RUN-001.md for complete commands, outputs and failures.
+PASS trig identities and d=(m0,m1,m2)
+PASS exact one-atom control: (Fraction(2, 1), Fraction(2, 3), Fraction(2, 9))
+PASS exact two-atom control: (Fraction(3, 1), Fraction(5, 4), Fraction(11, 16))
+PASS closed-support inequalities and endpoint/failure controls
+PASS visible support, missing node, two exact lifts, narrow band, signed witness

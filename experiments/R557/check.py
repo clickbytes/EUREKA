@@ -69,3 +69,14 @@ print('weighted finite-gate point witness at r=3/4:', weighted_delta)
 # all frequencies then produce the same dark record, including the dark group.
 assert s.simplify(0*s.sin(om*t)**2-0*s.sin(7*om*t)**2) == 0
 print('PASS BB1 alias and node; BB2 positive coefficient/mass scaling; BB3 regular solution; BB4 moments and distinct cases; BB5 finite-cadence obstruction')
+P=s.pi
+r=s.symbols("r", real=True)
+h=s.Rational(1,4)
+def col(phase):
+    return s.Matrix([s.simplify((1-s.cos(2*j*phase)*s.sin(2*j*phase*h)/(2*j*phase*h))/
+                                (2*j**2*(1+h**2/3))) for j in range(1,5)])
+u1,u2=col(P/4),col(3*P/4)
+assert u1[0]==u2[0] and u1[2]==u2[2] and u1[0]!=u1[2]
+assert s.simplify(u1[1]-u2[1])>0
+assert s.simplify(s.diff(s.sin(r)-r*s.cos(r),r)-r*s.sin(r))==0
+print("PASS common positive density, free zero and free strength, finite alias separation")

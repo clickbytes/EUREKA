@@ -22,12 +22,12 @@ D1=s.Rational(3,2)*D0-s.Rational(9,16)*(vals[0]-vals[2])
 D2=(vals[0]-vals[3])/4-s.Rational(5,4)*D0+2*D1
 assert (D0,D1,D2)==(A/s.Integer(8), A/s.Integer(16), 5*A/s.Integer(128))
 
-# Single mass, uniform continuous exposure, analytic nonconstant phase p(r).
+# Single mass, uniform continuous exposure, constant frequency p=pi/4.
 r=s.symbols('r', positive=True)
 h=s.Rational(1,3)
-phase=s.pi*r/4+(r-1)*r/4
+phase=s.pi*r/4
 z=s.sin(phase)**2
-assert s.simplify(s.diff(z,r).subs(r,1)-(s.pi+1)/4) == 0
+assert s.simplify(s.diff(z,r).subs(r,1)-s.pi/4) == 0
 # A nonconstant analytic z on an interval has strictly positive variance
 # under the positive density proportional to r^-2 z^2 (zeros are null).
 

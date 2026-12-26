@@ -23,11 +23,11 @@ The pointwise full range across the entire gate support is at most `2h M_j`; any
 
 `d_i = A ∫ r⁻² z(r)^(2+i) dw(r)`.
 
-Let `dμ = r⁻² z² dw / d0` when d0>0. Then `d1/d0=Eμ[z]`, `d2/d0=Eμ[z²]`, and
+For d0 positive, normalize the measure to dμ = A r⁻² z² dw / d0. The coefficient A is part of the numerator. The ratios d1/d0 and d2/d0 are the mean and mean square of z under μ. Therefore
 
-`d0 d2 − d1² = d0² Varμ(z) ≥ 0`.
+$$d_0d_2-d_1^2=d_0^2\\operatorname{Var}_{\\mu}(z)\\ge0.$$
 
-Thus any nonconstant phase across positive-width support with positive density on an interval and nonzero z on a set of positive measure gives a strictly positive raw Hankel determinant for a **single mass**. An explicit continuous example is `h=1/3`, uniform `w` on `[2/3,4/3]`, and the analytic phase `θ(r)=πr/4+(r−1)r/4` (equivalently p(r)=θ(r)/r). It is nonconstant because `d sin²θ/dr` at r=1 is `(π+1)/4>0`. The induced measure is positive there, so the determinant is strictly positive. This corrects the missing one-mass premise: the prior AZ4 used two masses and could not establish this control.
+An explicit continuous control has h = 1/3 and a uniform density on [2/3,4/3]. Fix the **same mass** p = π/4 throughout the gate. Here $z(r)=\\sin^2(\\pi r/4)$, so $z'(1)=\\pi/4>0$. The normalized weight is positive in a neighborhood of r = 1. Hence z has strictly positive variance. A single physical mode violates the zero-variance point identity even in the absence of reading errors. If d0 is zero, all weighted terms vanish and normalization is undefined.
 
 For the requested exact positive two-point exposure, take p=π/4, h=1/3 and equal exposure masses at r=1±h. The phases are π/6 and π/3, so z=1/4 and 3/4. The raw moments are `(d0,d1,d2)/A=(117/512,279/2048,765/8192)` and the exact determinant is `729 A²/262144>0`.
 
