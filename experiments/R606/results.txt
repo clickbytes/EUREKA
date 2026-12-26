@@ -1,0 +1,12 @@
+D6-01 allowed half-spread, W, second divided difference 0.1 2.6855847640897217 -5.15580984058623
+D6-01 allowed half-spread, W, second divided difference 0.01 0.25641261566685786 0.21958306355159996
+P188 held floor, transfer, design half-width, strict E threshold 2.418352667248396e-11 1.633125853206387e-12 1e-11 1.1275200409638786e-11
+D6-01 allowed half-spread, W, second divided difference 0.0 0.0 0.5016366597358253
+D6-01 negative branch entirely below 2 1.9449990198745437 -1.3968815950041031
+P188 held independent ratio corner 2.01 2.0000199661947247 1.99 1.2176215892804446e-11
+D5-01 midpoint aperture and gap half width at T=2 per H sum 0.02 7.889946857148375e-16
+D5-01 midpoint aperture and gap half width at T=2 per H sum 1.72e-21 5.835404694855247e-54
+D2-02 one exact dark endpoint
+D5-03 endpoint alias multiplicative electronic gain 1.0003997330490617
+D5-03 endpoint alias multiplicative electronic gain 1.000399715634402
+P188 post-review below-two aperture floor and exact box price 1.076573193918339e-11 1.1674470195402166e-11
