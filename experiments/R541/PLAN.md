@@ -1,0 +1,7 @@
+# R541 · What precision would separate two frequencies at unknown phase?
+
+E-498 · 26 December 2026 · Session 74, block 1. This analytical follow-up uses R511–513 at 1e06094, R535–536 as of 09e5eed and the R539 development draft under 8a9276f. The four-reading outer interval and alias issue are known. No independent confirmation, new data or simulation. Source STO at 27f8d868ed16cc121bd908dd641cb5859611d6a4 stays read-only.
+
+AL1 compare five symmetric gated readings at fixed true amplitude with a second prescribed frequency at free amplitude and offset → AL2 derive the two even and odd residual directions → AL3 obtain the sharp worst-phase discrimination threshold using the image of the reading error cube → AL4 test equality, aliases, gate zeros and short spacing → AL5 compare both R513 mass endpoints at ten-year spacing and explain the scale gap.
+
+Adopt calibrated dimensionless log readings of one homogeneous undamped oscillator in common proper time, fixed other drivers, common equal gates unless explicitly varied and deterministic per-reading errors. No assumption of an initial phase or detection. Include signs, zero branches, units and exact positive and negative controls. Reject universal claims defeated by one witness. Stop after the five named targets and an independent AI review. Python 3.12.16 and SymPy 1.14.0, python -B experiments/R541/check.py. Keep failed attempts and scope in the run log.
