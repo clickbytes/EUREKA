@@ -1,3 +1,5 @@
+**WITHDRAWN** · The free-offset error in this initial review invalidates its distance and example. See [R520](NOTES.md) for the correction. Retained for audit.
+
 # Independent analytic review · R520 plan
 
 I derived the fixed-phase distance in the raw two-channel record, quotienting only by the allowed independent offsets and common affine slope. This is an analytic review of the frozen question; no code or numerical phase search was used.
