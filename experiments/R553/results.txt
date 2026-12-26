@@ -1,0 +1,4 @@
+PASS ODE reduction: x=y/t gives y"+lambda^2/T^2 y=0
+PASS center signatures at lambda=1: target [1/2,1/2,1,3/4], sine [0,0,1,1/2], cosine [1,1,0,1/2]
+PASS amplitude-free center obstruction; arbitrary B>0 cannot fit exact centers
+PASS log map monotone for k>0; signed response must be specified

@@ -1,0 +1,21 @@
+R549 analytical run results
+==========================
+
+Frozen plan: experiments/R549/PLAN.md at fe588473b2f971c7ce58a85d24097c40fbf66efc.
+Plan SHA-256: recorded in RUN-001.md.
+Execution checkout: fe588473b2f971c7ce58a85d24097c40fbf66efc.
+Branch: research/R549-four-gates.
+Environment: Python 3.12.16; SymPy 1.14.0.
+Command: .venv/bin/python -B experiments/R549/check.py
+
+Final result (exit 0):
+R549 exact controls: PASS
+AT1 expanding oscillator basis: PASS
+AT2 R545 reference matrix, signs, determinant: PASS
+AT3 normalized arbitrary-profile row bound: PASS (direct derivative suprema)
+AT4 centered-profile second-order bound: PASS (first moment zero)
+AT5 point limit and duplicated-gate singular control: PASS
+Scope: exact symbolic identities; bounds are conditional on stated support and moment hypotheses
+
+Failed controls: none. First checker invocation passed; no corrections were required.
+No numerical search, simulation, or network research was used.
