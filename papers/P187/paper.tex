@@ -1,0 +1,152 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P187 / REVISION 1}
+\input{../style.tex}
+\usepackage{booktabs,array,fancyhdr,tikz}
+\pagestyle{fancy}\fancyhf{}\cfoot{\thepage}
+\lhead{\sffamily\bfseries\color{sea}EUREKA \quad / \quad P187}
+\rhead{\small\sffamily CLOCKS AND FREE FALL}
+\setlength{\headheight}{15pt}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\grad}{\nabla}
+\newcommand{\tagid}[1]{{\sffamily\bfseries\color{sea}#1}}
+\newcommand{\key}[1]{\par\medskip\noindent\colorbox{sea!7}{\parbox{0.965\linewidth}{\vspace{3pt}#1\vspace{3pt}}}\par}
+\begin{document}
+\thispagestyle{plain}
+\banner{WORKING PAPER / 26 DEC 2026}
+\titleline{When do clocks and free fall\\[2pt] force a quadratic coupling?}
+
+\key{\textbf{The question.} A proposed extension of the Special Theory of Objectivity (STO) couples a log mass ratio quadratically to a scalar field. What relation between ideal measurements would require this functional form?}
+
+For one canonical field, an exact straight line relating a normalized force contrast to a calibrated clock reading forces a nonconstant coupling to be quadratic if the slope is nonzero and the coupling has two continuous derivatives. A nearly straight line can fail this inference even when the coupling is smooth. We derive both statements and isolate the extra assumptions needed to recover a potential.
+
+\heading{1\quad From measurable ratios to a gradient}
+\tagid{A01} Write $u=\ln(v/\Lambda_{\rm QCD})$, with $v$ the Higgs scale and $\Lambda_{\rm QCD}$ the strong scale. Use dimensionless canonical field coordinates $x=\phi/M$, with $M$ the reduced Planck mass, and $g=\grad u$. Fix the other independent drivers, including the fine-structure constant and Yukawa couplings. A calibrated log frequency ratio reads $Y=Y_0+k u$ over the interval of interest, with known $k\ne0$ and constant $Y_0$.
+
+\tagid{A02} Take a leading weak-field model with unscreened, long-range exchange and a common background at the clock and two source experiments [1]. For source $i$ let $f_i$ be a known composition weight and $h+f_i g$ the source charge vector. The test bodies have charge difference $d_i g$ with known signed $d_i\ne0$. All these quantities are dimensionless. Assume the same quasistatic background and instantaneous proper-time sampling. Then the signed Eötvös parameter is
+\[
+ \eta_i=2d_i\,g\cdot(h+f_i g),\qquad F_i=\eta_i/(2d_i).
+\]
+Subtracting cancels the otherwise unrestricted common vector $h$,
+\begin{equation}
+ \boxed{P=\frac{F_1-F_2}{f_1-f_2}=\norm{\grad u}^2},\qquad f_1\ne f_2. \tag{F01}
+\end{equation}
+
+Reversing the ordered test pair reverses both $d_i$ and $\eta_i$. Different source transfer operators or incompatible time averages can spoil the subtraction [1]. The sign $P\ge0$ tests the adopted force model after calibration. Separate upper limits cannot be substituted for signed readings.
+
+\clearpage
+\heading{2\quad One field on the visited interval}
+\tagid{A03} Suppose the true values satisfy $P=a u+b$ throughout a connected open interval of field positions. An observed slope $m$ of $P$ against $Y$ gives $a=mk$. Constant zero points change the intercept. With a single field, $P=(u')^2$ where the prime denotes a derivative in $x$, not time.
+
+Assume $u\in C^2$, nonconstant, and $a\ne0$. Differentiation yields
+\[
+                 u'(2u''-a)=0.
+\]
+On the open set where $u'\ne0$, $u''=a/2$. This equality extends to its closure by continuity. Any open plateau would have zero second derivative. A boundary between the plateau and that closure would then require two different curvatures at one point. Connectedness excludes a plateau unless the function is constant. Thus the nonzero-derivative set is dense, and $u''=a/2$ throughout. Integration and the original equation give
+\begin{equation}
+ \boxed{u(x)=\frac a4(x-x_0)^2-\frac ba}. \tag{F02}
+\end{equation}
+The vertex need not be visited. The upward quadratic $u=u_*+Cx^2/2$ requires $a=2C>0$ after translation. Negative $a$ gives a downward parabola. The constant $-b/a$ is a separate branch. At $a=0$, a negative $b$ is impossible, zero gives a constant, and positive $b$ gives an affine function with slope $\pm\sqrt b$.
+
+\heading{Where the inference breaks}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small\sffamily]
+\foreach \shift/\lab in {0/Exact quadratic,5.25/Plateau join,10.5/Smooth near-plateau}{
+\begin{scope}[xshift=\shift cm]
+\draw[ink!45,->] (-1.9,0)--(2.05,0) node[right] {$x$};
+\draw[ink!45,->] (0,-.12)--(0,2.1) node[above] {$w$};
+\node[anchor=north] at (0,-.25) {\lab};
+\end{scope}}
+\draw[sea,very thick,domain=-1.75:1.75,samples=60] plot (\x,{0.6*\x*\x});
+\begin{scope}[xshift=5.25cm]
+\draw[sea,very thick](-1.75,0)--(0,0);
+\draw[sea,very thick,domain=0:1.75,samples=35] plot (\x,{0.6*\x*\x});
+\end{scope}
+\begin{scope}[xshift=10.5cm]
+\draw[sea,very thick,domain=-1.75:1.75,samples=60] plot (\x,{0.15*(\x+sqrt(\x*\x+0.36))^2});
+\end{scope}
+\end{tikzpicture}
+\end{center}
+{\small\textbf{Figure 1.} Common vertically rescaled axes for $x^2$, $\max(0,x)^2$, and the smooth family on page 4 with $\varepsilon=0.6$. The first two solve $(w')^2=4w$ exactly. The second has a jump in curvature. The third is smooth but solves the equation only approximately.}
+
+Even known field positions at finitely many samples cannot establish the exact line between them. Adding $\lambda\prod_j(x-x_j)^2$ preserves values and gradients at all sampled positions while changing the coupling elsewhere. Use fourth powers for a single point. This witness changes the coupling at fixed positions without imposing a new dynamical history.
+
+\clearpage
+\heading{3\quad What changes with several fields?}
+On the annulus $0<r_1<r=\sqrt{x_1^2+x_2^2}<r_2$, choose $R>0$ and set $u=a(r-R)^2/4-b/a$. The exact line holds because $\norm{\grad r}=1$. Yet on the positive first axis the transverse second derivative is $a(1-R/x_1)/2$, which varies. The canonical Cartesian coupling is not a quadratic polynomial.
+
+\tagid{A04} Strengthen the premise to $u\in C^2(\mathbb R^n)$ with the same equation everywhere in finite-dimensional Euclidean field space. For $a\ne0$ the complete family is
+\begin{equation}
+ \boxed{u=\frac a4\norm{\Pi(x-p)}^2-\frac ba,\qquad
+ \Pi^T=\Pi=\Pi^2}. \tag{F03}
+\end{equation}
+Here $\Pi$ projects orthogonally onto some subspace. The rank may be zero. Every nonzero eigenvalue of the Hessian is $a/2$.
+
+\heading{Proof by normal rays}
+Set $w=4(au+b)/a^2$. Then $w\ge0$ and $\norm{\grad w}^2=4w$. The case $w\equiv0$ is immediate. Otherwise let $Z=\{w=0\}$ and $r=\sqrt w$. On its positive set, $\norm{\grad r}=1$. Globally r is 1-Lipschitz because $\sqrt{w+\delta}$ has gradient norm at most one for every $\delta>0$ and converges to r.
+
+At an exterior point $x$, set $n=\grad r(x)$. The differentiated unit-gradient equation gives $(\grad^2r)\grad r=0$. Along the gradient flow velocity is constant, so the ray $x+tn$ has value $r(x)+t$. The flow continues for $t>-r(x)$ since a finite endpoint with positive value permits local continuation. Thus $p=x-r(x)n$ lies in Z. The Lipschitz bound shows $r(x)$ is the distance to Z.
+
+For $t>0$ the ray $p+tn$ still has distance t. For every $z\in Z$,
+\[
+      t^2\le\norm{p+tn-z}^2=t^2+\norm{z-p}^2-2t n\cdot(z-p).
+\]
+Sending t to infinity gives $n\cdot(z-p)\le0$. This half-space contains Z but excludes x. Intersect over exterior points to see that Z is convex.
+
+In its affine hull L, Z contains a full relative simplex. Segments from an interior point show that its relative interior is dense in Z. All second derivatives along L vanish there and by continuity on Z. If $x\in L\setminus Z$, its ray direction lies along L, but $w(p+tn)=t^2$ gives second derivative two at p. This contradiction proves $Z=L$. Squared distance to L gives F03. Substitution proves the converse.
+
+\clearpage
+\heading{4\quad How accurate must the line be?}
+\tagid{A05} Consider the one-field normalized equation $(w')^2=4w$. A uniform residual bounded by $\delta$ on a branch with $4w\ge m^2>\delta$ fixes the sign $\sigma$ of $w'$. Rationalizing the square root gives
+\[
+ \left|(\sqrt w)'-\sigma\right|\le
+ R=\frac{\delta/m^2}{1+\sqrt{1-\delta/m^2}}.
+\]
+Over field distance L the square root deviates from its anchored unit-slope line by at most $RL$. This bound deteriorates as the response approaches zero.
+
+\heading{A smooth counterexample without a positive margin}
+On $[-1,1]$ set $h=(x+\sqrt{x^2+\varepsilon^2})/2$, $w_\varepsilon=h^2$ for $\varepsilon>0$. Then $0<h'<1$ and $h(h-x)=\varepsilon^2/4$. Direct differentiation gives
+\[
+ 0\le4w_\varepsilon-(w_\varepsilon')^2
+   =\varepsilon^2 h'(1+h')\le 2\varepsilon^2.
+\]
+The limiting function is $w_0=\max(0,x)^2$. For nonnegative x use $(h-x)(h+x)\le2h(h-x)$ and for negative x use $h\le\varepsilon/2$. Hence $\norm{w_\varepsilon-w_0}_\infty\le\varepsilon^2/2$.
+
+Take the third difference with weights $(-1,3,-3,1)$ at $(-1,-1/2,0,1/2)$. It annihilates every polynomial of degree at most two and evaluates to $1/4$ on $w_0$. The absolute weights sum to eight. For every quadratic q,
+\begin{equation}
+ \boxed{\norm{w_\varepsilon-q}_\infty\ge\frac1{32}-\frac{\varepsilon^2}{2}}. \tag{F04}
+\end{equation}
+The squared-gradient residual tends to zero while the best possible global value error remains bounded away from zero. Even away from this degeneracy, $x^2+n^{-3}\sin(n^2 x)$ on $[1,2]$ has residual tending uniformly to zero but curvature oscillations of amplitude n.
+
+\key{\textbf{Experimental implication.} A calibrated clock can sample u, but the proof needs a uniform premise in the field coordinate. A finite list of noisy values supplies neither a lower gradient margin nor a bound on interpolation error. An empirical comparison would have to state those assumptions separately.}
+
+The straight-line hypothesis concerns a coupling. Recovering a law of motion needs additional dynamics, a kinetic normalization and measurements on the same branch.
+
+\clearpage
+\heading{5\quad From a coupling to a potential}
+\tagid{A06} Take one homogeneous field on a regular branch with $P>0$, calibrated absolute force contrast, known expansion rate H and a source-free equation
+\[
+ \ddot x+3H\dot x=-W_x,\qquad W(x)=V(Mx)/M^2.
+\]
+Dots refer to cosmological proper time, and the local record must sample this field. In natural units W has dimensions of inverse time squared. Let $D=\dot Y/k$ and $B=\ddot Y/k+3HD$. Then $D=u'\dot x$, $P_u=2u''$ and $B=u''\dot x^2-u'W_x$. Therefore
+\begin{equation}
+ \boxed{\frac{\dot x^2}{2}=\frac{D^2}{2P},\qquad
+ W_u=-\frac B P+\frac{D^2P_u}{2P^2}}. \tag{F05}
+\end{equation}
+
+Two visits to the same u on one invertible branch must give the same $W_u$. For $u=Cx^2/2$ and $W=m^2x^2/2+W_0$ this derivative is $m^2/C$. A free force J on the right replaces $W_x$ by $W_x-J$ in the inference. A changing matter contribution must be modeled. At $P=0$ the inversion is singular, and in several fields the kinetic expression is only a lower bound. No potential zero follows with H prescribed.
+
+\heading{Verification and open questions}
+The algebraic controls in R534 use Python 3.12.16 and SymPy 1.14.0. They check chosen identities, projectors, counterexamples and signs. The global and uniform arguments require review of the proofs. No data fit or simulation was performed. At the illustrative R511 field node the ten-year changes in signed acceleration ratios in R517 are of order $10^{-24}$ to $10^{-23}$. The cited historical scales are far larger and refer to different observing windows. A joint record remains missing.
+
+\heading{References and scope}
+\small
+[1] EUREKA, R448, R454, R492, R511, R517, R525--R528 and R533, archived at \texttt{43accb6}. Working hypotheses and local calculations. The response assumptions are additional to STO. No human peer review or claim of priority.
+
+[2] Q.-M. Wang, \emph{Isoparametric functions on Riemannian manifolds I}, Math. Ann. 277 (1987), 639--646, Definition 1 and Theorems A--B. Smooth transnormal setting.
+
+[3] L. A. Caffarelli and M. G. Crandall, \emph{Distance functions and almost global solutions of eikonal equations}, author PDF, Lemma 2.2. The global exceptional-set condition is not assumed here.
+
+[4] K. K. Brustad, \emph{Segre's theorem}, Asian J. Math. 25 (2021), 321--340, pp. 322--323. The regular problem there adds a Laplacian equation. For source limitations see R528.
+\normalsize
+\finalpage
+\end{document}
