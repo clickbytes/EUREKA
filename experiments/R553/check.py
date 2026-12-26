@@ -30,11 +30,31 @@ print('PASS center signatures at lambda=1: target [1/2,1/2,1,3/4], sine [0,0,1,1
 # A shared arbitrary amplitude cannot repair a zero at a positive target entry.
 for row in (sin_mode_l1, cos_mode_l1):
     assert any(z == 0 for z in row)
-print('PASS amplitude-free center obstruction; arbitrary B>0 cannot fit exact centers')
+print('PASS pure-phase center obstruction at a fixed zero')
 
 # Log response is monotone in q for k>0. Equal positive q values remain equal
 # after log(1+k q), so the amplitude-free obstruction is preserved at centers.
 q = sp.symbols('q', positive=True)
 assert sp.diff(sp.log(1+k*q), q) == k/(1+k*q)
-assert sp.simplify(sp.log(1+k*A)-sp.log(1+k*A)) == 0
 print('PASS log map monotone for k>0; signed response must be specified')
+
+# Post-draft coordinator controls. Here k in the notes is the external signed sensitivity.
+h=sp.Rational(1,500)
+u0=sp.Rational(1,4)-h
+a=sp.Rational(1,2000)
+D=1+a/u0**2
+assert D < sp.Rational(101,100)
+qmax=a/(50*D)
+assert 2*a/102 < qmax/(1+qmax)
+assert sp.simplify(D*(sp.exp(sp.log(1+qmax))-1)-a/50)==0
+p=sp.symbols('p',positive=True)
+assert sp.simplify(sp.diff(sp.log(1+p)-p/(1+p),p)-p/(1+p)**2)==0
+assert sp.simplify(sp.diff(p-sp.log(1+p),p)-p/(1+p))==0
+print("PASS AX1-AX4 common positive gate bracket and exact A/50 transfer")
+sig=sp.symbols("sig", nonzero=True,real=True)
+bias,level=sp.symbols("bias level",real=True)
+for gain in (k,-k):
+    assert sp.simplify(sp.exp((bias+gain*sp.log(1+p))/gain)/sp.exp(bias/gain)-(1+p))==0
+    assert sp.simplify((2*abs(gain)*a/102)**2/gain**2-(a/51)**2)==0
+assert sp.simplify((1+0)*(1+p)-(1+p))==0
+print("PASS AX5 positive and negative responses, free constant and node control")

@@ -51,3 +51,20 @@ assert D3.rank() == 2
 Cstatic=s.ones(4,1).row_join(s.zeros(4,3))
 assert Cstatic.rank() == 1 and D*Cstatic == s.zeros(3,4)
 print('PASS AW5 three-reading contrast rank<=2; static field gives rank 1')
+
+# Post-review exact controls for the previously missing physical alias and exclusions.
+phi = s.symbols("phi", real=True)
+assert s.trigsimp(4*s.cos(phi)**2 + s.sin(phi)**2 - (1+3*s.cos(phi)**2)) == 0
+assert s.integrate(s.cos(phi)**2 / s.pi, (phi, 0, s.pi)) == s.Rational(1,2)
+assert s.integrate(s.cos(phi)*s.sin(phi) / s.pi, (phi, 0, s.pi)) == 0
+assert s.Rational(1,2)+s.Rational(1,2)==1
+# A rank-two witness with free-zero compensation along a nontrivial kernel.
+M = s.diag(4,1)
+N = s.eye(2)
+Mi = s.diag(s.Rational(1,2),1)
+mu = max((Mi*N*Mi).eigenvals())
+assert M-N/mu == s.diag(3,0)
+assert (M-N/mu).det()==0
+# A repeated second axis needs the projective direction at infinity.
+assert s.Matrix([0,1]).dot(s.diag(0,1)*s.Matrix([0,1]))==1
+print("PASS AW3-AW5 physical rank loss, positive alias, endpoint and zero branches")

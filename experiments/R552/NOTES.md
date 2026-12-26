@@ -38,3 +38,31 @@ From repository root, at frozen commit `fe588473b2f971c7ce58a85d24097c40fbf66efc
 ```
 
 Expected environment: Python 3.12.16, SymPy 1.14.0. Full output and failed initial controls are in [RUN-001](RUN-001.md). Exact controls cover algebraic identities and witnesses only, not arbitrary TeX or physical realizability.
+
+## Coordinator revision · completing AW3–AW5 after independent challenge
+
+The preceding abstract example and its limitations are preserved above. This argument supplies physical gate examples and an exact decision for a specified response with a free zero. Its development record is ab55abe. Use arbitrary signed basis coefficients and arbitrary common real offset. Dependence on a fixed common frequency and profile family is understood at every step.
+
+### Eliminate the amplitude, including the projective endpoint
+
+Write $K_i=\left(\begin{smallmatrix}F_i&G_i\\G_i&J_i\end{smallmatrix}\right)$. For a unit real direction n modulo sign, put $d_i=n^TK_i n$. A candidate response is $b+r d_i$ for $r\ge0$. For fixed n the offsets allowed by independent closed error boxes are the four intervals $[Y_i-\epsilon_i-rd_i,Y_i+\epsilon_i-rd_i]$. Pairwise intersection of real closed intervals is equivalent to common intersection, using the largest lower and smallest upper endpoints. Thus the exact test at fixed direction is
+
+$$Y_i-Y_j-\epsilon_i-\epsilon_j\le r(d_i-d_j)\le Y_i-Y_j+\epsilon_i+\epsilon_j,\qquad i<j.$$
+
+Each zero coefficient needs an interval containing zero. For positive coefficients divide the two endpoints by that coefficient and for negative coefficients reverse them. Include $r\ge0$. A tie between largest lower and smallest upper bound is feasible. A common shift of all inputs changes only b. For a joint error set E in AW2, the exact version is $DY-rDd\in DE$ for the **same** error vector. With a convex joint polytope one can project the linear inequalities in the error variables at fixed direction. Replacing the projected set by independent contrasts can lose information.
+
+Take projective coordinates $(1,t)$ plus $(0,1)$, absorbing the squared norm into r. The six direction differences are then real quadratics in t. Between their zeros the signs are fixed. Every lower-upper comparison after sign-aware multiplication reduces to a polynomial inequality of degree at most two, since the observed difference margins are constants. Include finite roots, identically zero differences, unbounded intervals and the omitted $(0,1)$ branch explicitly. This gives a finite exact procedure for algebraic rows at fixed frequency. The zero field enters at $r=0$ without a phase choice.
+
+### A universal alias at a singular design
+
+Suppose a positive mixture, with lift $M\succeq0$, produces the four predicted readings for a given response. If $\operatorname{rank}C<4$, there is a nonzero pair $(d,N)$ with $d+\operatorname{tr}(K_iN)=0$ for every i. Here N is real symmetric and nonzero because the first column is one. If M has rank at most one, the record already has a single square. Otherwise $M\succ0$. Choose the sign of the kernel pair so that $M^{-1/2}NM^{-1/2}$ has maximum eigenvalue $\mu>0$. Then
+
+$$M'=M-N/\mu=M^{1/2}\left(I-M^{-1/2}NM^{-1/2}/\mu\right)M^{1/2}$$
+
+is positive semidefinite with rank at most one. Replacing the zero by $b-d/\mu$ preserves each reading. All four predictions agree with the original ones, so the same joint error vector works. This proves that a singular design cannot distinguish any positive mixture from one square plus a free zero at the same dynamics. It can still reject readings outside the entire positive mixture model. The same proof applies with at most three readings after a free zero. The result uses one coefficient plane shared by all modes. An independently fixed clock zero or a bound on the field amplitudes changes the feasible set.
+
+### Finite positive examples
+
+For $H=0$, $Q=\omega^2>0$, take the basis $(\cos\omega t,\sin\omega t)$. Any four normalized gates give $F_i+J_i=1$. The sum $4\cos^2(\omega t)+\sin^2(\omega t)=1+3\cos^2(\omega t)$ hides one independent quadrature by a zero shift for every gate. For a distinct rejection control take four equal rectangular exposures of duration $\pi/\omega$ at distinct positive centers separated by $2\pi/\omega$. The double-angle harmonic integrates to zero. All four means coincide in every admissible state. The vector $(0,0,0,1)$ with error radius strictly below $1/2$ violates that constraint. Equality allows the constant $1/2$. Multiply the readings and radius by a common small positive number if needed.
+
+A concrete expanding example uses the [R545](../R545/NOTES.md) basis. Any four normalized finite gates including a duplicated one have a nontrivial kernel, so the construction above applies. To see the effect of frequency uncertainty, if even one frequency in a band permits a positive mixture at a singular design within the budgets, a single field is feasible there. To exclude every frequency one needs a valid rejection argument at each admissible frequency, including singular points. This explains the value of the uniform margin in [R551](../R551/NOTES.md).
