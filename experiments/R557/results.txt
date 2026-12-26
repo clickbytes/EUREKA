@@ -1,0 +1,7 @@
+R557 exact symbolic controls; complete stdout
+
+PASS BB1 alias and node; BB2 positive coefficient/mass scaling; BB3 regular solution; BB4 moments and distinct cases; BB5 finite-cadence obstruction
+
+Exit status: 0
+
+The check uses exact SymPy identities and exact rational controls. It performs no numerical scan, simulation, or data analysis.
