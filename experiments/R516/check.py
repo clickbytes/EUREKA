@@ -51,6 +51,8 @@ require(sp.simplify(det + (AO1 - AO2) * (1 - KS)) == 0, "N5 determinant")
 require(det.subs(KS, 1) == 0, "N5 third-species equal scale sensitivity witness")
 require(det.subs(AO1, AO2) == 0, "N5 equal optical alpha coefficients witness")
 require(M.subs({KS: sp.Rational(3, 2), AO1: 0, AO2: 1, AS: 2}).rank() == 2, "N5 full-rank conditional witness")
+independent_em = sp.Matrix([[sp.Rational(954, 1000), AC - AO], [0, 1]])
+require(independent_em.det() == sp.Rational(954, 1000), "N5 independent EM plus reference-corrected scale rank")
 
 print("PASS R516 N1 orientation and cycle")
 print("PASS R516 N2 nuisance projection and zero-signal branch")

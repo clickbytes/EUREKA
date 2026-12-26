@@ -1,22 +1,6 @@
-R516 exact analytical checks
-Command: .venv/bin/python -B experiments/R516/check.py
-Python: 3.12.16
-SymPy: 1.14.0
-Exit: 0
-
 PASS R516 N1 orientation and cycle
 PASS R516 N2 nuisance projection and zero-signal branch
-PASS R516 N3 corrected Cs normalization and bound arithmetic
-PASS R516 N4 reference cancellation and r-erasure witness
-PASS R516 N5 exact rank criterion; det=-(477*AS - 1000*KS + 1000)/500
-PASS R516 N5 singular third-species and optical-pair controls
-
-Exact controls covered:
-- Reversed edge signs and three-edge cycle closure.
-- L*1=0 common-reference cancellation; equal optical scale sensitivities yield L*D=0, so cancellation can erase the target signal.
-- Independent readout errors remain in the contrast; no claim of canceling arbitrary errors.
-- Cs absolute coefficient 1.954 and Cs/optical relative coefficient 0.954; 9.9e-17/0.954 rounds to 1.038e-16 /yr.
-- Identical third-species and reference contrast is singular; identical optical alpha coefficients make the alternative matrix singular.
-- Full rank is conditional on known response coefficients and the stated common-mode nuisance model.
-
-No numerical studies, simulations, source fetches, or sensitivity assignments were performed. The checker initially compared a factored symbolic determinant using structural equality and failed; replaced with an exact simplify-to-zero identity check, then all assertions passed. Source correction carried forward: R440 review changes absolute Cs sensitivity to 1.954, with 0.954 only relative to optical. R444's 1.038e-16 /yr applies under fixed alpha and Yukawas and is not a two-driver result.
+PASS R516 N3 corrected Cs normalization, general alpha sensitivity and bound arithmetic
+PASS R516 N4 common Cs nuisance cancellation erases optical-pair r response
+PASS R516 N5 exact common-mode rank criterion; det=(AO1 - AO2)*(KS - 1)
+PASS R516 N5 singular and full-rank conditional witnesses

@@ -58,3 +58,14 @@ n = s.Function("n")
 assert s.simplify(s.Integral(n(u), (u, -d1 / 2, d1 / 2)) -
                   s.Integral(n(u), (u, -d1 / 2, d1 / 2))) == 0
 print("PASS M1-M5 exact gate, threshold branches, projection, mismatch and matched-kernel controls")
+
+# Post-review test of distinct coefficients, different nuisance averages and zero branches.
+n1, n2 = s.symbols('n1 n2', real=True)
+res = s.expand(b2*(x1.subs(N,n1))-b1*(x2.subs(N,n2))-P)
+assert s.expand(res - b1*b2*(n1-n2)) == 0
+assert res.subs({b1:2,b2:3,n1:2,n2:3}) == -6
+assert res.subs(b1,0) == res.subs(b2,0) == res.subs(n1,n2) == 0
+def cubic(width):
+    return s.integrate((t0+u)**3/width, (u,-width/2,width/2))
+assert s.simplify(cubic(d1)-cubic(d2)-t0*(d1**2-d2**2)/4) == 0
+print('PASS R515 signed projection and cubic mismatch')
