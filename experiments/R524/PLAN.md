@@ -1,0 +1,9 @@
+# R524 · Which combinations of two varying ratios can free fall constrain?
+
+E-481 · EUREKA session 74, block 1 · 2026-12-26. Analytical protocol. Earlier R448, R449, R454, R478, R485, R489, R492, R511, R513 at 1e060948b66f07f6e305c41966ecb193a7a7cb31 and R517 at 0dba8a5 known at design. No blind or novelty claim.
+
+Scope. Dimensionless log ratios and signed differential accelerations, common local proper time, reduced Planck units, canonical scalar coordinates, leading weak-field force, known test composition responses. State the spatial, source, field and time assumptions for any kinetic or clock implication. Use only archived scales and identities. No new measurements or simulations. Do not equate historical observations from different windows, infer a long-range approximation without stating it or promote a model extension to STO evidence.
+
+V1 use two log drivers with charge gradients G, arbitrary universal h and known composition vectors to form a matrix of signed source differences → V2 express the observable as test and source projections of a positive semidefinite Gram matrix → V3 give a necessary and sufficient boundedness criterion for a chosen clock direction with a complete Cartesian product of tests and sources and bounded errors about zero → V4 show why generic rank of the material contrasts alone need not suffice with missing source/test pairs, with a counterexample → V5 derive a valid projected bound and check saturation, null and sign branches. No assumption of multiple independent physical material contrasts without measurements.
+
+Python 3.12.16 and SymPy 1.14.0, python -B experiments/R524/check.py. Stop at these five questions. Explicitly retain failure witnesses and dimensions. Fail any unconditional conclusion admitting an exact counterexample. Independent review before publication.
