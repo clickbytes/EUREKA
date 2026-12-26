@@ -56,3 +56,9 @@ For instance center four intended gates on a node p = π of a single regular fie
 The boundary at one common fractional duration, the reference density and the signed boxes are mathematical apparatus assumptions. Directly averaging the log of a fractional square adds a further nonlinearity. The R560 BE4 proof uses a common profile in the first two **log** ratios. Extending the density uncertainty to that order of averaging remains a separate question.
 
 [Plan](PLAN.md) · [Initial and final run](RUN-001.md) · [Final symbolic controls](results.txt) · [Review](review.md)
+
+### Response to the [cross-study challenge](review-2.md)
+
+For a competing positive strength the BF2–3 uniform radius is $c_* d_0^*$ per **original row**, $c_*=1/500$. It costs $2c_*d_0^*$ in the primary difference, $3c_*d_0^*$ in d1, $4c_*d_0^*$ in d2 and $4c_*d_0^*,7c_*d_0^*$ for the two decision signs after retaining the shared raw weights. The coordinator used the same first **and** second rows to bound $d_0^*$ in BF4 and then the original four levels to bound both signs. The comparator can therefore spend its entire budget jointly. In A units even the looser final cap $1/10000$ leaves
+$$3/2048-4/10000>1/2000,qquad 21/16384-7/10000>1/2000.$$
+The error boxes are closed. The strict positive gaps reject the hypothesis even at the boundary. Trigonometric coverage uses the unweighted phase integral with strictly positive lower average on every nonempty support, and subtracts a constant separately within each normalized gate in BF2. Such a proof does not transfer independent slope fits or variations of the sampling origin. The all-phase quantifier applies to the competing field with the regular origin. The producing pair is the fixed example.

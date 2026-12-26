@@ -1,6 +1,6 @@
 # R572 · Finite gates and affine nuisance parameters
 
-Reference: R566 at `c6f0d9b` (in particular its regular single-square family and late-band premise). This note proves a conditional finite-record result for five readings, and records the algebraic gate mechanism. It does not infer that the oscillator law or its prior is physically realized.
+E-529 · [Protocol](PLAN.md) · [Run record](RUN-001.md) · [First challenge](review.md) · [Post-review replay](review-2.md) · [Gate comparator](../R573/NOTES.md)
 
 ## Five frozen targets
 
@@ -16,23 +16,48 @@ No inverse-matrix or small-gap estimate is involved. Supports must be ordered an
 
 **T2 (affine elimination and rank).** For readings $y_i=b+c\,G_i[t]+A G_i[f_\omega]$, both $D_2$ and $D_3$ annihilate the affine terms exactly: constants have zero divided differences for $k\ge1$, and the $k$th divided difference of $t$ is zero for $k\ge2$. The remaining contrast is $A D_k(f_\omega)$. This is independent of the actual gate centroids; no equal-width or point-sampling approximation is used. The four-row affine design has rank two because distinct ordered gate means give distinct first-column coordinates. Its quotient has dimension two. Four readings therefore give two contrasts, while three give one; affine nuisance fitting itself is identifiable with at least two distinct centroids. A record with zero contrast vector is dark for this test and cannot identify positive amplitude or frequency.
 
-**T3 (full turn of the response direction).** For $f_\omega(t)=(t_*/t)^2\sin^2(\omega t)/(2\omega^2)$ put $z=\omega t_*$. Direct differentiation gives, with $q=t_*/t$,
-\[
-f''=q^2\{\cos(2\omega t)-2\sin(2\omega t)/(\omega t)+3\sin^2(\omega t)/(\omega^2t^2)\},
-\]
-\[
-f'''/(2\omega)=q^2\{-\sin(2\omega t)-3\cos(2\omega t)/(\omega t)+9\sin(2\omega t)/(2(\omega t)^2)-6\sin^2(\omega t)/(\omega^3t^3)\}.
-\]
-Choose the one-turn subinterval $J=[\omega_+-2\pi/t_*,\omega_+]$ inside the prior, so $t_*(\omega_+-\omega_-)=2\pi$. For $|t-t_*|\le L$, set $z_- =t_*\omega_-\ge3000$ and $2\omega_+L\le.01$. Since $|\omega t-z|\le.005$, $q^2\le(1-L/t_*)^{-2}$, and the displayed correction terms are bounded by their absolute coefficients at $\omega t\ge z_-(1-L/t_*)$. Triangle inequalities (using $L/t_*\le .005/(3000- .005)<1.67\times10^{-6}$) bound the Euclidean deviation of $(f'', f'''/(2\omega))$ from $(\cos(2\omega t_*),-\sin(2\omega t_*))$ by less than .01, hence below .1. T1 implies the same bound for $(2D_2,6D_3/(2\omega))$, as each component is a positive average of its derivative over the gate hull. Here the hull must lie in $[t_*-L,t_*+L]$.
+## BQ3 · Apply the same two functionals to each trial
 
-Take a continuous frequency interval $J=[\omega_-,\omega_+]$ with $t_*(\omega_+-\omega_-)\ge2\pi$. The ideal phase $2\omega t_*$ runs through at least $4\pi$, so its unit vector makes at least two complete turns. A continuous perturbation at distance below .1 never reaches zero and has a continuous lifted argument; its argument differs from the ideal one by less than $\arcsin(.1)$, so it too winds and attains every direction. This is the finite-gate directional coverage statement.
+Use the full proper-time support hull $|t-t_*|\le L<t_*$, four ordered known normalized nonnegative gates, arithmetic exposures of the log quadratic, a free linear calibration trend and one regular mode with $A\ge0$. Fix this **same** map for all trials,
 
-**T4 (every four-reading vector).** Let $r=(r_1,\ldots,r_4)$ be arbitrary real readings. Select any real affine baseline $b+cG_i[t]$ (for example fit the first two readings exactly); the residual $v$ is arbitrary in the two-dimensional quotient. Apply the fixed invertible contrast map $v\mapsto(2D_2(v),6D_3(v)/(2\omega_+))$ and call the result $w$. If $w\ne0$, T3 supplies $\omega\in J$ whose gate response direction is parallel to $w$. Set $A=|w|/|u(\omega)|>0$, where $u(\omega)$ is that nonzero response vector; absorb any scale convention in the chosen contrast normalization. Then $w=A u(\omega)$ and the difference between $r$ and the four gate readings of $A f_\omega$ is in the nullspace of the two contrasts, exactly the affine subspace. Unique $b,c$ exist because the affine design has rank two. This reconstructs the arbitrary record exactly, not within a tolerance. If $w=0$, choose any $\omega\in J$ and $A=0$; if amplitude is required strictly positive, the dark record is the explicit exception and is represented only by the zero-amplitude closure. Equality cases in the derivative bounds or at the interval endpoints do not alter existence.
+$$\mathcal D(y)=\bigl(2D_2(y),\ 6D_3(y)/(2\omega_+)\bigr).$$
 
-This conclusion requires a broad continuous frequency prior containing the full turn and a free nonnegative amplitude with no upper cap. A discrete/narrow prior need not cover directions; a fixed amplitude or bounded amplitude need not match the contrast magnitude. It is an algebraic compatibility theorem, not evidence that every record is physically generated by this oscillator.
+Here $D_2$ uses the first three rows and $D_3$ uses all four. Their units are reading per time squared and reading per time cubed. Both components of $\mathcal D$ are in reading per time squared. The kernel consists of the exposure means of affine functions because the two determinant rows annihilate 1 and t, the first row is nonzero and the second one alone has a nonzero fourth entry. Indeed that entry is a ratio of two strictly positive integrated Vandermondes. The first two affine columns are independent as their time centroids differ.
 
-**T5 (minimality and limitations).** With three readings, quotienting two affine nuisance parameters leaves one scalar contrast; with two or fewer there is no nontrivial affine-invariant contrast. Four strictly ordered gates give a two-coordinate quotient and, under T1–T4, every non-dark vector is compatible. This establishes a sufficient four-reading finite gate result, not a universal statistical minimum: noise, per-reading errors, restricted priors, extra nuisance terms, gate constraints or an amplitude cap change the question. Near-coincident supports preserve exact rank while potentially making numerical recovery ill-conditioned; this proof makes no uniform inverse-stability claim. Positive width is fully included through the normalized integrals.
+Assume $u_-=\omega_-t_*\ge3000$, $u_+-u_-\ge2\pi$, $2\omega_+ L\le 1/100$ and a continuous allowed frequency interval. These are sufficient common assumptions. Put $f_\omega=(t_*/t)^2\sin^2(\omega t)/(2\omega^2)$ and $u=\omega t$ with $R=t_*/t$. From [R571](../R571/NOTES.md) at 24a7705,
 
-## Scope and inputs
+$$
+f_\omega''(t)=R^2[\cos2u-2\sin2u/u+3\sin^2u/u^2],
+$$
+$$
+f_\omega'''(t)/(2\omega_+)=R^2\frac{\omega}{\omega_+}
+[-\sin2u-3\cos2u/u+9\sin2u/(2u^2)-6\sin^2 u/u^3].
+$$
 
-All times are proper times in one co-sited frame, $t>0$; $\omega>0$ has inverse-time units; $f$ has time-squared units under the written normalization, so $A$ carries the compensating reading units. Readings are dimensionless only after that amplitude convention is supplied. The baseline coefficients have units of reading and reading/time. The response is the stipulated square law, not a derived matter law. R566@`c6f0d9b` is the pinned development input. R572 plan at `5000de5` fixes the five targets. No simulations, outside data, or upstream scripts are used.
+The first draft at 0bf0967 described an input as both endpoints of the prior and the chosen subinterval, and lacked a full proof of direction coverage. The reference clock normalization is held fixed across the candidate band here. See [the first audit](review.md).
+
+## BQ4 · Exact uniform estimate and positive reconstruction
+
+Restrict the trial interval to the upper $2\pi/t_*$ of the admitted band. Across the hull, $\omega t\ge 2999$, $|2\omega t-2\omega t_*|\le1/100$ and $L/t_*\le1/600000$. Define $\alpha=1/600000$. Then $R^2\le(1-\alpha)^{-2}$, $|R^2-1|\le(1-\alpha)^{-2}-1=:D$, and $|1-\omega/\omega_+|\le 2\pi/3000$. The deviations of the two derivative coordinates from the **same fixed-epoch** pair $(\cos(2\omega t_*),-\sin(2\omega t_*))$ are bounded by
+
+$$
+E_2=D+1/100+(1-\alpha)^{-2}(2/2999+3/2999^2),
+$$
+$$
+E_3=D+1/100+2\pi/3000+
+ (1-\alpha)^{-2}(3/2999+9/(2\cdot2999^2)+6/2999^3).
+$$
+
+Each is below $1/50$. These coordinatewise uniform bounds hold regardless of separation between the ordered intervals, or how the weight is distributed over each. The two determinant averages in T1 can select different proper times, and both coordinates still satisfy these bounds. Consequently the vector $v=\mathcal D(G[f_\omega])$ lies at distance at most $E_2+E_3<1/25$ from the rotating unit vector. The notation $G[f_\omega]$ means the four ideal exposure means. Equivalently write $D_k(f_\omega)$ for the ratio with the means of that function.
+
+The exact regular response v depends continuously on trial frequency by bounded integration on a compact support in positive time. Its dot product with the comparator is positive. Lift the argument continuously by the principal relative angle in $(-\pi/2,\pi/2)$ from the rotating unit direction, exactly as in [R571](../R571/NOTES.md). The reference makes two full turns over this selected subinterval. The magnitude of the net change in argument of v is greater than $4\pi-\pi=3\pi$. Thus **every direction in the contrast plane occurs**. Response vectors stay in an annulus bounded away from zero. The radial freedom comes from the gain multiplying the regular square.
+
+For arbitrary finite $Y\in\mathbb R^4$ let $w=\mathcal D(Y)$. If w is zero, fit an affine record with zero signal. Otherwise choose a response v pointing along w. Set $A=\|w\|/\|v\|>0$. Then $\mathcal D(Y-A G[f_\omega])=0$, so the remaining two constants are found by fitting the first two centroid equations. All four ideal readings match. The lift is bounded by $A\le25\|w\|/24$. A hard cap may exclude this competitor. When all readings come from the positive mixture with total budget N in the same band, the same coordinate ceiling argument for the whole band **with the factor $\omega/\omega_+$ retained in its reference vector** gives $\|w\|\le(1+1/25)N$. Thus $A\le (26/24)N$ suffices for this second compatibility statement. For near-colliding ordered gates the proof remains exact, but perturbations of the data can yield very large estimated curvatures.
+
+## BQ5 · A sample-count boundary
+
+Taking subsets and inserting additional disjoint rows in the same window proves the same statement for fewer levels whenever a four-row ordered extension exists. Alternatively with three ordered means the second contrast spans one quotient coordinate and takes both signs by the first coordinate in BQ4. Two or one means can be fitted by an affine line alone. Under positive Q with $\omega_-t\ge4$ over the whole hull and $\omega_+(t_b-t_a)+\ln(t_b/t_a)\le\pi/2$, [R569](../R569/NOTES.md) gives impossible five-row patterns. These premises hold on the late narrow geometry used here. In particular at the late illustrative parameters of [R570](../R570/NOTES.md) the two hypotheses supply a nonempty conditional comparison when the allowed comparison band covers the two generating frequencies and meets the stated prior. For an explicit five-vector impossible in the one-mode family, use $(1,0,1,0,1)$ against the constant level one half. Four rows alone cannot reject an unconstrained regular-mode amplitude with the stated freedom and exposure order. This establishes exact minimality in **this particular comparison**. It leaves the shortest duration under specified precision unresolved.
+
+Overlapping or signed gates can invalidate the denominator and the positive range proof. An affine trend fitted to centroid values presupposes a known physical transfer. The nonlinear log-of-average readout of [R573](../R573/NOTES.md) generally violates superposition. An externally calibrated slope, bounded energy-response weights, a known mass or a sufficiently narrow prior change the competing set. A discrete prior of two distinct frequencies supplies at most two rays of the two-dimensional quotient, irrespective of total strength. With a fixed sign or zero of the reading sensitivity use the calibrated branch or the dark model explicitly. Every proper epoch, normalized finite measure and gain here is part of an ideal protocol. A record matched by the comparison class alone does not identify a physical mass or oscillator amplitude.
+
+[Check](check.py) · [Revised output](results.txt) · STO 27f8d868ed16cc121bd908dd641cb5859611d6a4 with EUREKA through 6507683. The homogeneous response uses regular scaling from R554. No source lab changes.

@@ -68,3 +68,24 @@ assert (M-N/mu).det()==0
 # A repeated second axis needs the projective direction at infinity.
 assert s.Matrix([0,1]).dot(s.diag(0,1)*s.Matrix([0,1]))==1
 print("PASS AW3-AW5 physical rank loss, positive alias, endpoint and zero branches")
+
+# Continuum matter gate, repeated profile. Dimensions use s=omega*t.
+q=s.symbols('q',positive=True)
+width=s.pi/16
+centers=[s.pi,s.pi/2,s.pi/4,s.pi]
+gain=s.sin(2*width)/(2*width)
+rows=s.Matrix([[v**2+width**2/3,1,gain*s.cos(2*v),gain*s.sin(2*v)] for v in centers])
+kk=5*s.pi**2/8+width**2/3
+cc=3*s.pi**2/(8*gain)
+ee=-9*s.pi**2/(16*gain)
+assert rows.rank()==3
+assert (rows*s.Matrix([-1,kk,cc,ee])).applyfunc(s.simplify)==s.zeros(4,1)
+E=s.sqrt(cc**2+ee**2)
+mu=kk+E
+one=s.eye(2)-s.Matrix([[kk+cc,ee],[ee,kk-cc]])/mu
+assert s.simplify(one.det())==0 and s.simplify(one.trace()-2*E/mu)==0
+for v in centers[:3]:
+    assert s.simplify(s.integrate(q**2,(q,v-width,v+width))/(2*width)-v**2-width**2/3)==0
+    assert s.simplify(s.integrate(s.cos(2*q),(q,v-width,v+width))/(2*width)-gain*s.cos(2*v))==0
+    assert s.simplify(s.integrate(s.sin(2*q),(q,v-width,v+width))/(2*width)-gain*s.sin(2*v))==0
+print("PASS AW4 finite expanding lift, three independent rows, one measured duplicate and free-zero sign")

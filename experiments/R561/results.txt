@@ -5,3 +5,4 @@ development interval integral F(pi/3)-F(-pi/4) = -9*sqrt(3)/128 - 5/48 + 7*pi/96
 R559 supplies the full interval proof. Initial mismatch branch left open at 5ce0c87.
 PASS BF2-BF4 uniform independent relative density envelope, closed signed budget
 PASS BF5 dark-node quadratic branch. Timing existence uses the continuity proof.
+PASS BF4 complete two-row budget on the original gate vector with strict margins

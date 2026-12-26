@@ -51,3 +51,12 @@ for index in range(1,5):
     assert response.subs(tau,s.Rational(1,16))>0
     assert s.simplify(response.diff(tau,2).subs(tau,0))==2*s.pi**2
 print("PASS BF5 dark-node quadratic branch. Timing existence uses the continuity proof.")
+Prow=(F(-7,8),F(2),F(-9,8),F(0))
+Qrow=(F(11,16),F(-40,16),F(45,16),F(-1))
+assert tuple(sum(map(abs,x)) for x in (Prow,Qrow))==(4,7)
+assert all(sum(x)==0 for x in (Prow,Qrow))
+assert F(3,2048)-4*F(1,10000)>F(1,2000)
+assert F(21,16384)-7*F(1,10000)>F(1,2000)
+h = s.symbols("h", positive=True)
+assert s.simplify(s.integrate(r**2,(r,1-h,1+h))-2*h*(1+h**2/3))==0
+print("PASS BF4 complete two-row budget on the original gate vector with strict margins")
