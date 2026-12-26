@@ -19,9 +19,23 @@ Consequently, for every `p∈[p₋,p₊]`, `r∈[1−h,1+h]`, and j=1,…,4,
 `|g'| ≤ M_j := p₊/[j(1−h)²] + 2/[j²(1−h)³]`.
 The pointwise full range across the entire gate support is at most `2h M_j`; any normalized continuous exposure differs from its center value `g_{j,p}(1)` by at most `h M_j`. These are hard bounds from the mean-value theorem, uniform in the continuous frequency band and not a scan. For a finite nonnegative mixture with total weight `S=ΣA_i`, the corresponding bounds are multiplied by `S`. In the induced `ν` representation, the common factor `Z` must also be retained; `Z≤(1−h)⁻²`. These conservative bounds establish continuity and control exposure width, but alone do not prove a uniform exclusion margin against every one-mode competitor. That stronger margin is unresolved here.
 
-**AZ4 — exact point-rule false positive.** At the frozen phases `p₁=π/6`, `p₂=π/3` and weights `A`, `A/9`, direct substitution gives `(y₁,y₂,y₃,y₄)/A=(1/3,5/24,1/9,5/96)`. Therefore raw contrasts are `(d0,d1,d2)=A(1/8,1/16,5/128)`. This is an exact two-frequency record that can be mistaken for a point-rule variance pattern if the rule uses only these summaries without a proved one-mode separation theorem. It does not by itself establish equality to a particular admissible single-frequency record: exact aliasing with a specified one-mode family remains unproved. It is a counterexample to treating the selected point summaries as sufficient evidence of a unique spectral variance. No normalization by `d0` was made.
+**AZ4 — finite-width one-mass correction and exact witnesses.** For one fixed mass with phase parameter p and common exposure density w, put z(r)=sin²(pr). Directly from the gated law, for i=0,1,2,
 
-**AZ5 — boundary of the result.** Equal relative exposure profiles are essential to the single induced measure `ν` and common `Z`; unequal gate profiles instead have four different measures/scales, and the moment reduction above no longer applies. If a candidate mode has a node, its zero is retained by `sin²` and no division by a mode value is valid. An unknown origin changes `r` and the phase jointly; the stated support about `r=1` then does not identify it. The free additive `b` is removed only because it is common. These cases are obstructions to transferring AZ2–AZ3, not evidence that a different model is excluded.
+`d_i = A ∫ r⁻² z(r)^(2+i) dw(r)`.
+
+Let `dμ = r⁻² z² dw / d0` when d0>0. Then `d1/d0=Eμ[z]`, `d2/d0=Eμ[z²]`, and
+
+`d0 d2 − d1² = d0² Varμ(z) ≥ 0`.
+
+Thus any nonconstant phase across positive-width support with positive density on an interval and nonzero z on a set of positive measure gives a strictly positive raw Hankel determinant for a **single mass**. An explicit continuous example is `h=1/3`, uniform `w` on `[2/3,4/3]`, and the analytic phase `θ(r)=πr/4+(r−1)r/4` (equivalently p(r)=θ(r)/r). It is nonconstant because `d sin²θ/dr` at r=1 is `(π+1)/4>0`. The induced measure is positive there, so the determinant is strictly positive. This corrects the missing one-mass premise: the prior AZ4 used two masses and could not establish this control.
+
+For the requested exact positive two-point exposure, take p=π/4, h=1/3 and equal exposure masses at r=1±h. The phases are π/6 and π/3, so z=1/4 and 3/4. The raw moments are `(d0,d1,d2)/A=(117/512,279/2048,765/8192)` and the exact determinant is `729 A²/262144>0`.
+
+The upper bound follows from `|d(sin²(pr))/dr|=|p sin(2pr)|≤p`: on an interval of radius h the z-range is at most 2ph, and any probability variance is at most one quarter of its squared range. Hence `Varμ(z)≤(ph)²`, and `0≤d0d2−d1²≤d0²(ph)²`. This is a one-frequency finite-width bound, not a frequency scan.
+
+The old two-mass claim is retained as a failed one-mass control: phases π/6, π/3 and coefficients A,A/9 give `y/A=(1/3,5/24,1/9,5/96)` and determinant `A²/1024`; it proves a positive mixture can have positive determinant, but says nothing by itself about one mass. The unequal-profile control in `check.py` gives an exact negative determinant, demonstrating that the common-profile premise is necessary for the moment representation. No normalization by d0 is used in the raw reported determinant.
+
+**AZ5 — boundary of the result.** Equal relative exposure profiles are essential to the common measure and variance identity. Unequal gate profiles instead have four different measures/scales, and the moment reduction no longer applies. Nodes are retained by the sine square; no division by a mode value is valid. An unknown origin changes r and phase jointly; the stated support about r=1 then does not identify it. The free additive b is removed only because it is common. These cases are obstructions to transferring AZ2–AZ4, not evidence that a different model is excluded.
 
 ## Limitations and interpretation
 

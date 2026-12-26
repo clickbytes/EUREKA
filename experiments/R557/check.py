@@ -45,4 +45,27 @@ for n in range(1,9):
 # Exact rational controls for regular branches and exposure averaging symmetry.
 assert s.integrate(s.sin(s.pi*s.symbols('r'))**2, (s.symbols('r'),0,1)) == s.Rational(1,2)
 assert s.Rational(7,4)-s.Rational(3,2) == s.Rational(1,4)
+# BB2/3: R513 illustrative conversion, with low-mass cadence fixed by p_lo=pi/6.
+# SI seconds and Julian years; these are conversions of conditional inputs.
+from math import pi
+hb_ev_s = 6.582119569e-16
+sec_per_year = 31557600
+mlo_ev, mhi_ev = 7.4e-30, 5.08e-29
+T_lo_s = pi*hb_ev_s/(6*mlo_ev)
+T_alt_s = pi*hb_ev_s/(2*mhi_ev)  # alternative p_hi=pi/2
+print('R513 illustrative cadence T_lo years:', T_lo_s/sec_per_year)
+print('R513 illustrative epochs 1T..4T years:', *(k*T_lo_s/sec_per_year for k in range(1,5)))
+print('R513 illustrative high phase at T_lo:', (mhi_ev/mlo_ev)*pi/6)
+print('R513 alternative T with omega_hi*T=pi/2 years:', T_alt_s/sec_per_year)
+print('max full gate widths 2hT, h=1/1000, years:', 2*T_lo_s/1000/sec_per_year, 2*T_alt_s/1000/sec_per_year)
+assert s.Rational(1,1000)*2 == s.Rational(1,500)
+# The planned weighted integrand differs at r=3/4. By continuity, uniform
+# positive-width gates around that point have a nonzero integrated difference.
+r0 = s.Rational(3,4)
+weighted_delta = s.simplify((s.sin(5*s.pi*r0/6)**2-s.sin(s.pi*r0/6)**2)/r0**2)
+assert weighted_delta != 0
+print('weighted finite-gate point witness at r=3/4:', weighted_delta)
+# Three pairwise irrational spacings do not restore exact uniqueness if A=0:
+# all frequencies then produce the same dark record, including the dark group.
+assert s.simplify(0*s.sin(om*t)**2-0*s.sin(7*om*t)**2) == 0
 print('PASS BB1 alias and node; BB2 positive coefficient/mass scaling; BB3 regular solution; BB4 moments and distinct cases; BB5 finite-cadence obstruction')

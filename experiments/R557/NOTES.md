@@ -19,14 +19,14 @@ so `p` and `pi-p` produce exactly the same entire record with the same `A` and `
 
 ## BB2 · Conditional mass pair and coefficient controls
 
-Under the R513 conversion `omega=m/hbar` and its illustrative proper-time interval `T=10 years`, the two mass inputs remain
+Under the R513 conversion `omega=m/hbar`, choose the low-endpoint cadence by `omega_low T=pi/6`. R513's constants are `hbar=6.582119569 × 10^-16 eV s` and one Julian year `31557600 s`. The conditional inputs are
 
 | conditional input | mass | phase input |
 |---|---:|---:|
-| low endpoint | `7.4 × 10^-30 eV` | `p_lo=(7.4 × 10^-30 eV) T/hbar` |
-| high endpoint | `5.08 × 10^-29 eV` | `p_hi=(5.08 × 10^-29 eV) T/hbar` |
+| low endpoint | `7.4 × 10^-30 eV` | `p_lo=pi/6` |
+| high endpoint | `5.08 × 10^-29 eV` | `p_hi=(254/37)(pi/6)=127pi/111 ≈ 3.594434837891` |
 
-These are input labels, not inferred masses. The exact scaling is `p_hi/p_lo=m_hi/m_lo=254/37`; `hbar` and the year-to-second conversion are the R513 conventions. No mass band is measured here. For the planned reference pair, the first-cadence contributions are `A sin²(pi/6)=A/4` and `(A/9) sin²(pi/3)=A/12`, both positive and distinct. The `A/9` coefficient is retained as specified; it does not make the pair identical at this cadence. Any claimed matching record must satisfy all rows, not just a selected ratio.
+These are input labels, not inferred masses. The exact scaling is `p_hi/p_lo=m_hi/m_lo=254/37`; `hbar` and the year-to-second conversion are the R513 conventions. The corresponding conditional cadence is `T=1,475,804.066888 years`; epochs `1T,2T,3T,4T` are `1,475,804.066888`, `2,951,608.133775`, `4,427,412.200663`, and `5,903,216.267551 years`. No mass band is measured here. The ratio is not an alias-free choice: the high phase exceeds `pi` and integer sampling retains `p` versus `pi-p` whenever both are admissible. For the requested alternative `omega_high T=pi/2`, `T=644,937.997734 years`. At the original low-anchored cadence, the first-cadence contributions are `A sin²(pi/6)=A/4` and `(A/9) sin²(127pi/111) ≈ 0.0211 A`; both are positive and distinct. The `A/9` coefficient is retained as specified. Any claimed matching record must satisfy all rows, not just a selected ratio.
 
 ## BB3 · Regular solution and exposure boundary
 
@@ -36,7 +36,7 @@ For the matter-era boundary `H=2/(3t)`, the scalar equation is `x''+3Hx'+omega²
 x' =K\left(\frac{\omega\cos\omega t}{t}-\frac{\sin\omega t}{t^2}\right),\quad
 x''=K\left(-\frac{\omega^2\sin\omega t}{t}-\frac{2\omega\cos\omega t}{t^2}+\frac{2\sin\omega t}{t^3}\right),
 \]
-and the `2x'/t` terms cancel the last two terms of `x''`, leaving `x''+2x'/t+omega²x=0`. This is the branch regular at the origin: `x(t)->K omega` as `t->0+`. Its squared response, with the specified calibrated positive response absorbed into `A`, has cadence shape `sin²(jp)/j²` after factoring the common `T^-2` scale into `A` (and choosing the dimensionless record convention). For an exposure half-width `hT`, the proper-time gate is `[jT-hT,jT+hT]`; the planned integrand is `sin²(j p r)/(jr)²` for common dimensionless `r` support `[1-h,1+h]`. This record derivation does not assert a real clock implements the response law.
+and the `2x'/t` terms cancel the last two terms of `x''`, leaving `x''+2x'/t+omega²x=0`. This is the branch regular at the origin: `x(t)->K omega` as `t->0+`. Its squared response, with the specified calibrated positive response absorbed into `A`, has cadence shape `sin²(jp)/j²` after factoring the common `T^-2` scale into `A` (and choosing the dimensionless record convention). For an exposure half-width `hT`, the proper-time gate is `[jT-hT,jT+hT]`; at `h=1/1000` the full duration is `2hT=0.002T`, or `2,951.608134 years` at the low-anchored cadence. At the alternative high-anchored cadence it is `1,289.875995 years`. The planned integrand is `sin²(j p r)/(jr)²` for common dimensionless `r` support `[1-h,1+h]`. This record derivation does not assert a real clock implements the response law.
 
 ## BB4 · Four-reading moments and separate zero/positive cases
 
@@ -52,7 +52,11 @@ They are linear combinations of readings, so identical records have identical tr
 
 For every integer cadence `j`, the direct identity in BB1 persists. Therefore adding any finite number of exact integer cadences cannot distinguish `p` from `pi-p` when both are admissible and all other record assumptions are shared. This is an exact obstruction, not a claim that arbitrary noninteger timing or an external prior cannot break the alias.
 
-A common finite-gate distribution in `r` also preserves this particular symmetry pointwise: `sin²(j(π-p)r)` does not generally equal `sin²(jpr)` for noninteger `r`. Thus the point-sample alias proof does **not** extend to a gate with nonzero width. The gate can break the alias depending on the distribution and allowed frequencies; no uniform separation or detectability bound is established here. For the planned `h` gate, the exact checker only verifies the interval-width identity, not a finite-gate alias. A full gate comparison remains an explicit limitation.
+A common finite-gate distribution in `r` does not generally preserve this symmetry pointwise. For the planned weighted response `sin²(pr)/r²`, at `j=1`, `r=3/4`, `p=pi/6` versus `pi-p=5pi/6`, the exact difference is positive. Both responses are positive. Continuity therefore gives a uniform gate of sufficiently small, nonzero width around `r=3/4` whose integrated responses differ. This is a finite-exposure counterexample to alias persistence, not a claim for every gate or frequency and not a detectability bound. The checker verifies the exact point witness; continuity supplies the positive-width conclusion.
+
+For two full integer-cadence groups with one shared frequency, pairwise irrational `T1/T2` still permits a common alias by using opposite branches. Choose positive integers `n1,n2` with `n2/T2>n1/T1`, and set `omega'=(pi/2)(n1/T1+n2/T2)`, `omega=(pi/2)(n2/T2-n1/T1)`. Then `(omega'-omega)T1=n1 pi` and `(omega'+omega)T2=n2 pi`; consequently `sin²(j omega'T_i)=sin²(j omega T_i)` for every integer `j` in both groups. If the dimensionful response is `C sin²(j omega T_i)/(jT_i)²`, the common factor `A_i=C/T_i²` is identical between the two hypotheses within each group and preserves this equality. This proves a common alias for any positive incommensurate pair after choosing the integers as above, including the requested inverse-square cadence scaling.
+
+For three pairwise irrational spacings and a positive shared amplitude, exact equality across all three full integer groups forces one of the two alias branches to occur at least twice. Those two spacings then force the corresponding integer shifts to vanish, since a nonzero equality `n_i/T_i=n_k/T_k` would make their ratio rational. The remaining branch equation then gives `omega'=omega` (for positive frequencies). So three groups do give uniqueness in the positive-amplitude, shared-frequency, full-cadence idealization. But if the dark group `A=0` is admitted, every frequency gives the same zero record at all three spacings: exact uniqueness fails. For finite subsets of the cadence groups, the positive-amplitude uniqueness proof does not apply. This states the boundary of the result rather than treating irrational spacing alone as sufficient.
 
 ## Scope and limitations
 

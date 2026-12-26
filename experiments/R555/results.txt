@@ -1,12 +1,9 @@
-R555 complete result · E-512
+R555 corrected result · E-512 (worker correction)
 
-Protocol: experiments/R555/PLAN.md at d8c99aa411f282c1d148d13883b245bd46550c8c.
-Source context: SPECIAL-THEORY-OF-OBJECTIVITY 27f8d868ed16cc121bd908dd641cb5859611d6a4, docs/theory.md lines 68, 152, 154, 159. Development pins and conditions are detailed in NOTES.md.
+AZ1 PASS. The three frozen raw contrasts remain exact linear contrasts and annihilate the common additive zero.
+AZ2 PASS conditionally. For a common normalized exposure law, the gate identity induces the shared positive measure proportional to r^-2 dw.
+AZ3 CORRECTED. For one mass, d_i=A∫r^-2 sin^(4+2i)(pr)dw. Therefore d0 d2−d1²=d0² Var(z), z=sin²(pr), under the positive weights r^-2 z². For phase variation bounded by |dz/dr|≤p on [1−h,1+h], Var(z)≤(ph)².
+AZ4 PASS for the requested one-mass continuous control: uniform density on [2/3,4/3] and analytic nonconstant phase θ(r)=πr/4+(r−1)r/4 yield a strictly positive determinant. Exact two-point control p=π/4, r=1±1/3 yields moments (117/512,279/2048,765/8192)A and determinant 729 A²/262144. The earlier two-mass result remains logged as an invalid control for the one-mass claim; its own determinant is A²/1024.
+AZ5 NEGATIVE CONTROL. Unequal gate profiles give the exact negative determinant printed by check.py. Hence the common-profile premise cannot be dropped.
 
-AZ1 PASS. Raw d0,d1,d2 are the frozen linear contrasts. Their exact rational coefficients were checked before any normalization. The common additive zero cancels.
-AZ2 PASS conditionally. Direct double-angle identity yields the exposure-weighted moment measure dν=r^-2dw/Z, Z=∫r^-2dw>0. Equal relative profiles give the same ν and Z across j.
-AZ3 BOUNDED, NOT EXCLUSION. For p in [p-,p+] and support r∈[1-h,1+h], the derivative bound is M_j=p+/[j(1-h)^2]+2/[j²(1-h)^3]. Full pointwise range is ≤2hM_j; continuous normalized exposure differs from center by ≤hM_j. Multiply by ΣA_i for a mixture; induced-measure form retains Z≤(1-h)^-2. No complete uniform competitor-separation proof was obtained.
-AZ4 PASS as a summary non-uniqueness witness. The exact two-mode phases π/6, π/3 and coefficients A,A/9 give y/A=(1/3,5/24,1/9,5/96) and raw d=(A/8,A/16,5A/128). This does not certify an exact alias to a specified one-mode record.
-AZ5 PASS as scope diagnosis. Unequal profiles, nodes and unknown origin invalidate the common-measure reduction or its phase interpretation. No division at nodes and no removal of d0 by normalization occurred.
-
-Overall: conditional exact identities and a continuous exposure width bound established; full uniform false-positive exclusion unresolved. No data or simulation.
+No empirical, novelty, or physical acceptance claim. Source model and gate density remain conditional premises.
