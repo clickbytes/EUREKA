@@ -1,0 +1,6 @@
+PASS D2-02 determinant, midpoint and exposure costs
+PASS P188 all pairs survive, exact shared half-width 1/3
+PASS D2-05 shared charge determinant and nominal singularity 0.8600717111726546 0.8600717111727332
+PASS D6-01 common gain endpoints
+Gold replacement Be relative slope -0.9684325909593036
+Gold replacement Ti relative slope -0.03156740904069638
