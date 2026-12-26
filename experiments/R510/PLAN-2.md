@@ -1,0 +1,5 @@
+# R510 · Second iteration · E-466
+
+2026-12-26 · EUREKA. Follow the [first plan](PLAN.md) and its pins, physical boundaries, exclusions, units, controls and reproducibility conditions. Exploratory after E-465. The high endpoint sets differ, but the box and ellipse also have different Gaussian coverage. Does the disagreement survive matching coverage?
+
+Freeze before calculation. At x = 0.96 only, independent unit Gaussian pulls as a sensitivity model. G1 derive nominal box coverage → G2 widen box to 95 percent → G3 shrink ellipse to original box coverage → G4 enumerate all 256 pairs for both comparisons → G5 derive coverage interval where two representative histories exchange acceptance (KSW0, PDG, q171, NACRE II, c0 C=.92 versus c27 C=.68). Include equality. Fail the shape-only explanation at a tested level if sets agree there. No adjustment of errors, interpolation or physical posterior. Verify 0 and infinite radius limits, inverse agreement to 1e-12, no rounded pulls. Stop after these cases. Python experiments/R510/coverage.py and separate review.
