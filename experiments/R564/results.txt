@@ -1,34 +1,5 @@
-R564 exact replay transcript
-===========================
-
-Source / plan commit: fa5de0413608d4588228b06740c3a5d8e4b70ccc
-Branch observed: research/R549-four-gates
-Command (the only replay command): .venv/bin/python -B experiments/R564/check.py
-Final environment: Python 3.12.16; SymPy 1.14.0
-
-Preserved failed attempts, in order:
-1. Exit 1 at check.py line 6. The initial symbolic equality compared two structurally
-   different but mathematically identical unevaluated expressions. Corrected by
-   removing this redundant identity and retaining the explicit formula controls.
-2. Exit 1 at line 14. Equality comparison mixed exact Rational with Python / 4,
-   which introduced a floating expression and did not canonicalize as intended.
-   Replaced with simplify(lhs-rhs)==0 using Rational throughout.
-3. Exit 1 at line 14. Direct == remained too strict for an expanded polynomial.
-   Replaced by simplify(lhs-rhs)==0. This passed that control.
-4. Exit 1 at line 35. SymPy could not decide a symbolic relational truth value for
-   the strict positive-gap test. Replaced with the exact identity gap=A*delta,
-   where A,delta are declared positive.
-
-Final full output:
 ENV Python 3.12.16 · SymPy 1.14.0
 PASS phase derivative from x'=Omega*z, z'=-Q*x/Omega-3H*z
 PASS 0<Q<=Omega^2 convex bound and |xz|/r^2<=1/2
-PASS sharp upper equality and opposite-sign tightening
-PASS turning point Q/Omega and zero crossing Omega
-PASS closed-box equality is not exclusion; strict gap is
-PASS normalized nonnegative averaging stays in pointwise convex hull
-
-Final exit code: 0. No simulation, numerical integration, scan, network access,
-global checker, source-lab script or other replay was run. See NOTES.md for the
-analytical scope and the gate-shape obstruction. This checker verifies exact
-algebraic controls only; it does not certify the physical premises.
+PASS static alternation over 3pi/4, ruling out pi as a safe cut
+PASS normalized matter angle, closed error tie and adjacent support
