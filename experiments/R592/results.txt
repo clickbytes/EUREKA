@@ -1,0 +1,5 @@
+PASS solar slope alias, paired curvature, variance, nonlinear rival and small excursion
+PASS clock triangle, invisible moment exchange and matched norm
+PASS six paired rows, covariance and passive relaxation delay
+PASS one-sided rotation margins, strict boundary and electron fraction floor
+PASS eleven levels and local file destinations for each target
