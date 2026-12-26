@@ -1,0 +1,5 @@
+PASS BN1 square evolution and logarithmic curvature in matter time
+PASS BN2 log-square evolution before inflection simplification
+PASS BN3 signs of both inflection branches and axis-speed budget
+PASS BN4 pointwise ordered levels and transfer signs. Exposure lift uses the proof.
+PASS BN5 nonconstant log-average bias and zero branch assumptions
