@@ -1,0 +1,3 @@
+# ATX-01 · Author decision pending
+
+At S2, please consider declaring the material shares, reference mass unit and what is held fixed across a comparison. The Eddington response requires an opacity and a radiation geometry. D7-05 needs the pressure law and rotation prescription for a calibrated mass ceiling. A candidate minimum extension would specify a dimensionless pressure curve and the local derivative of each shape parameter with composition. The cost is a function and its calibration, or an explicitly bounded parameter family. An independent heavy rotating member may reject a prior family. The standard GR reader with the same family gives the same answer. Retain the single-scale limit as an optional control. No author decision or change to STO is implied.
