@@ -1,0 +1,4 @@
+PASS BT1 affine kernel and curvature coordinates
+PASS BT2 full two-level tilt is inside the support
+PASS BT3-BT4 undisplaced dark extension and opposite strict rectangle faces
+PASS BT5 distinct centroids and rank loss. Winding is by the proof.

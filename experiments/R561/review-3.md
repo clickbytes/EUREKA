@@ -32,7 +32,7 @@ For example, $\pi>157/50$ and $\sqrt3<26/15$ give a strictly positive lower boun
 
 ## Phase and detector qualification
 
-The R559 implication does **not** survive an arbitrary contestant phase parameter. An exact counterexample is $p=\pi/2$, $\phi=\pi/4$ in $y_j=\sin^2(jp+\phi)/j^2$: the four readings are $(1/2,1/8,1/18,1/32)$. Direct substitution gives $d_0-2d_1=1/4>0$ (so $2d_1\le d_0$), but $4d_2-3d_1=5/32>0$, contradicting R559's asserted nonpositive conclusion. The phase-zero premise is mandatory; BF4's one-mode exclusion cannot quantify over arbitrary phase. A phase-sensitive theory needs a new signed implication or a phase measurement/control.
+R559's derivation is for the phase-zero regular profile, so it cannot be cited as a proof for a free contestant phase. For the checkable family $p=\pi/2$, $s=\sin^2\phi$, the four readings are $(s,(1-s)/4,s/9,(1-s)/16)$. Direct calculation gives $d_0-2d_1=(1-3s)/2$ and $4d_2-3d_1=(27s-11)/16$. Whenever the antecedent is true ($s\le1/3$), the conclusion is also nonpositive. This family therefore corroborates the implication but does not settle arbitrary $p,\phi$. No general-phase proof or valid counterexample is supplied by the R561 checker or the reviewed derivation; the arbitrary-phase extension remains unresolved and must not be included in the certified BF4 scope.
 
 Fixed time density does not imply fixed phase. Even with the same normalized density in relative time $r$, the phase coordinate is $x=pr+\phi$; changing $p$ or $\phi$ changes its interval and induced phase measure. R559 cancels the $r^{-2}$ envelope for its specified zero-phase regular model and obtains uniform phase weighting only after the change of variables, not from density constancy alone. Disjoint or independently shifted profiles likewise fall outside that proof; BF5 gives the relevant timing obstruction.
 
@@ -51,4 +51,4 @@ PASS BF5 dark-node quadratic branch. Timing existence uses the continuity proof.
 PASS BF4 complete two-row budget on the original gate vector with strict margins
 ```
 
-The exact script checks local identities and rational fragments, not the full phase-interval theorem, physical premises, arbitrary phase, or detector calibration. Mandatory disposition: retain the zero-phase/common-kernel scope on R559–R561 claims; arbitrary contestant phase refutes the signed implication as shown above. No other mandatory arithmetic or closed-budget defect found in the stated restricted scope.
+The exact script checks local identities and rational fragments, not the full phase-interval theorem, physical premises, arbitrary phase, or detector calibration. Mandatory disposition: retain the zero-phase/common-kernel scope on R559–R561 claims. The arbitrary-phase signed implication remains unresolved beyond the exact tested family above. No other mandatory arithmetic or closed-budget defect found in the stated restricted scope.
