@@ -1,0 +1,7 @@
+PASS AL1-AL2 even and odd residuals
+PASS AL3-AL4 all 32 cube corners, positive-cosine sharp case
+PASS AL3 general control c=0, d=-1/2, squared inverse-image radius 4
+true mass eV, alternative eV, R513 constant, ratio, point threshold, ten-year gate threshold
+7.4e-30 5.08e-29 9.5413641262722e-22 5.8061615294841e-10 5.5398701328762e-31 5.5398701328645e-31
+5.08e-29 7.4e-30 9.5413641244256e-22 5.806161526113e-10 5.5398701285874e-31 5.5398701280397e-31
+PASS AL5
