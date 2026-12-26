@@ -1,0 +1,5 @@
+PASS P188 primal and dual supports, prospective midpoint
+D2-05 simultaneous determinant touch, rounded held direction 0.2541833601585346 0.4022101566625703
+PASS D5-03 equal reference removed
+PASS D6-01 derivative remainder C*h/2
+PASS D2-02 optimal linear aperture and five-site geometry
