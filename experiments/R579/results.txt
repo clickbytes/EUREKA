@@ -1,0 +1,5 @@
+PASS BX1 first-order agreement and second-order distinction
+PASS BX2 slack and a joint short window at W L <= 1/1000
+PASS BX3 limiting contrast gap and closed two-sided tie
+PASS BX4 barycentric cancellation, inflection sign and two budgets
+PASS BX5 uniform gate second cumulant

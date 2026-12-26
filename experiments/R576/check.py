@@ -15,6 +15,8 @@ lo=F('7.4e-30')*31557600/F('6.582119569e-16')
 hi=F('5.08e-29')*31557600/F('6.582119569e-16')
 assert lo*tc>3000 and (hi-lo)*tc>F(44,7)
 assert 2*hi*F(41,40)*20<F(1,100)
+assert N/lo**2 < F(1,1000)
+assert 41*hi+41/(tc-21) < 1
 assert F(9,8)*N/hi**2 < F(1,1000)
 print("PASS BU3 envelope at 40 years including the two outer half widths")
 # BU4 center competition with 90 percent of the square at the high endpoint.

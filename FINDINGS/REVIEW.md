@@ -564,3 +564,4 @@ The following statements are narrower than their evidence entries. These specifi
 | E-533 | CONDITIONAL | [R576](../experiments/R576/NOTES.md) · [plan](../experiments/R576/PLAN.md) | [Strength prior](../experiments/R576/review.md) · sufficient slack, common calibrated response and a separate hard-cap example |
 | E-534 | CONDITIONAL | [R577](../experiments/R577/RUN-001.md) · [plan](../experiments/R577/PLAN.md) | [Dual proof](../experiments/R577/review.md) · strict times, shared reference before errors |
 | E-535 | CONDITIONAL | [R578](../experiments/R578/RUN-001.md) · [plan](../experiments/R578/PLAN.md) | [Aperture audit](../experiments/R578/review.md) · calibrated reference only, illustrative timing |
+| E-536 | CONDITIONAL | [R579](../experiments/R579/RUN-001.md) · [protocol](../experiments/R579/PLAN.md) | [Joint hypotheses](../experiments/R579/review.md) · [P188](../papers/P188/paper.pdf) · prescribed transfer, no data |
