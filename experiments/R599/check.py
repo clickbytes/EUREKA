@@ -122,3 +122,8 @@ slopes = [minor(base[0], [gold[i]-nominal[idx][i] for i in range(2)])*sign/origi
           for idx,sign in [(5,1),(0,-1)]]
 assert sum(slopes) == -1
 assert all(-1 < value < 0 for value in slopes)
+size = (Fraction(40,642000)+Fraction(15,688000))*Fraction(53,10)**2
+assert Fraction('.00235') < size < Fraction('.00237')
+minimum = Fraction(16-13,10**18)/Fraction('.0024')
+assert minimum == Fraction(125,10**17)
+print("PASS D5-03 printed mean-square sensitivity proxy and illustrative threshold", float(size), float(minimum))

@@ -4,3 +4,4 @@ PASS D2-05 shared charge determinant and nominal singularity 0.8600717111726546 
 PASS D6-01 common gain endpoints
 Gold replacement Be relative slope -0.9684325909593036
 Gold replacement Ti relative slope -0.03156740904069638
+PASS D5-03 printed mean-square sensitivity proxy and illustrative threshold 0.0023625830888212708 1.25e-15
