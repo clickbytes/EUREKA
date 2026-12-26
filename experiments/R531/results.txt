@@ -1,0 +1,10 @@
+PASS AC1 exact derivative-curvature ellipse and sharp scales
+PASS AC2 first/second moments and symmetric top-hat transfer
+PASS AC3 exact equal-window phase-free difference
+PASS AC5 exact smooth alpha-curvature mimic
+N, N5, N/N5 7.6330913010498e-23 1.04e-16 7.339510866394e-7
+m, omega, U, center bias, center/N5, pair bias, pair/N5
+7.4e-30 3.54788814684931e-7 3.03200995176192e-10 2.25677951256634e-28 2.16998030054e-12 7.63309130101777e-22 7.33951086636e-6
+m, omega, U, center bias, center/N5, pair bias, pair/N5
+5.08e-29 2.43557726837764e-6 6.43378638471399e-12 1.54924863831138e-27 1.48966215222e-11 7.63309129954048e-22 7.33951086494e-6
+PASS AC4 high-precision decade bias scales
