@@ -8,7 +8,7 @@ For a single clock trajectory with strictly future proper increments and no miss
 
 For a sharper price suppose the likelihood multiplier on a given positive exposure $P_0$ is $h\in[a,b]$ with $0<a\le b$ and $m=\int h\,dP_0$. With $dP=h\,dP_0/m$ the full signed norm in L8 and the mean cost obey
 
-$$\tfrac12\|P-P_0\|_{\\mathrm{TV}}=\frac{\mathbb E|h-m|}{2m}\le\frac{(b-m)(m-a)}{m(b-a)}\le\frac{\sqrt b-\sqrt a}{\sqrt b+\sqrt a}.$$
+$$\tfrac12\|P-P_0\|_{\mathrm{TV}}=\frac{\mathbb E|h-m|}{2m}\le\frac{(b-m)(m-a)}{m(b-a)}\le\frac{\sqrt b-\sqrt a}{\sqrt b+\sqrt a}.$$
 
 At a=b both sides are interpreted as zero. For the first bound majorize the absolute deviation on its support by the secant joining a and b. The second follows by minimizing $m+ab/m$. The price is sharp at a two-point multiplier with mean $\sqrt{ab}$ when Y takes its two extrema on the two endpoint sets. Multiply by $\\operatorname{osc}Y$ to bound the actual mean error, in dimensionless level units. With $a=1-\eta,b=1+\eta$ the factor is $\eta/(1+\sqrt{1-\eta^2})$. It tends to $\eta/2$ at small allowance and to one as a approaches zero. The dossier's $\eta/[2(1-\eta)]$ conservative number passes. Covariance differentiation also passes by the quotient rule with both normalizations positive. The product of reference frequency and lapse must be priced together if neither is held.
 
