@@ -1,0 +1,6 @@
+PASS D5-04 optical sign reversal, calendar slope and quoted uncertainty
+PASS D2-05 acceleration error convention and zero derivative at nonzero contrast
+PASS D6-04 decay conversion with the same rest calibration
+PASS D1-03 conditional ring boost and signed offset
+PASS P188 linear reference, exact rival, unequal supports and both reader zeros
+PASS D scope five sets of eleven labels
