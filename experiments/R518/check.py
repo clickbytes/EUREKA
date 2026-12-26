@@ -16,6 +16,7 @@ var = x*x+y*y-2*x*y*rho
 assert s.expand(var.subs(rho, 1)-(x-y)**2) == 0
 assert s.expand(var.subs(rho,-1)-(x+y)**2) == 0
 for K in [F(954,1000), F(909,1000), F(893,1000)]:
+    assert (F(".18")-1)/K == -F(".82")/K
     print('K, fixed-alpha absolute two-error benchmark', float(K), float(99/K))
     for label,mean,sd in [('2021', F(1), F(11,10)), ('2023', F(18,100), F(25,100))]:
         print(label,'maximum additive envelope per |A|', float((mean+2*sd)/K))

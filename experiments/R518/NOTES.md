@@ -34,6 +34,8 @@ Lange's Cs comparison spans MJD 55479–58830, the optical series 57527–59081.
 | 0.909 | 108.91 | 3.5204 | 0.7481 |
 | 0.893 | 110.86 | 3.5834 | 0.7615 |
 
+For fixed L and K, changing the alpha estimate moves the inferred central r by $A(0.18-1.0)/K=-0.82A/K$ in the table units. This is a counterfactual common-rate substitution across different windows. [R519](../R519/NOTES.md) evaluates a signed partial-response scenario.
+
 The last two K values use R444's illustrative proton sensitivities 0.093 and 0.109 while holding the nuclear correction fixed. The allowance shrinks under the newer estimate if the rates are common. The inference requires the energy-scale convention, a specified A, and the common-rate assumption. It gives no limit on arbitrary oscillatory signals or curvature.
 
 Reproduce with `python -B experiments/R518/check.py`.
