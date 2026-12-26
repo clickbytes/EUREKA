@@ -1,0 +1,3 @@
+PASS CB1 finite varying material derivative and three kernel orders
+PASS CB2–CB3 normalized composition chain, full tilt ceiling 26968081/640000000
+PASS CB4–CB5 angular face, strength face and weak-signal nesting

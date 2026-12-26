@@ -281,7 +281,8 @@ if analytical:
                   "R559", "R560", "R561", "R562", "R563",
                   "R564", "R565", "R566", "R567", "R568",
                   "R569", "R570", "R571", "R572", "R573",
-                  "R574", "R575", "R576", "R577", "R578"):
+                  "R574", "R575", "R576", "R577", "R578",
+                  "R580", "R581", "R582", "R583", "R584", "R585", "R586"):
         subprocess.run([sys.executable, ROOT/"experiments"/study/"check.py"], check=True, cwd=ROOT)
         print("PASS", study)
 verify(path, atlas)

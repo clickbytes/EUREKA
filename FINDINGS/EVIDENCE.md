@@ -606,3 +606,11 @@ Working-paper results under explicit assumptions. All examples are development c
 - E-533 · [R576](../experiments/R576/NOTES.md). Under the weak-response and wide-band bounds, a 9/8 strength allowance suffices for four-row mixture fits. A specific pair defeats every one-mode fit under an equal hard cap. [Run](../experiments/R576/RUN-001.md).
 - E-534 · [R577](../experiments/R577/NOTES.md). Five signed barycentric contrasts compute the best robust common-line margin at distinct epochs. [Run](../experiments/R577/RUN-001.md).
 - E-535 · [R578](../experiments/R578/NOTES.md). Unequal finite exposures can make pure drift pass a centroid-only test. [Run](../experiments/R578/RUN-001.md).
+- E-536 · [R579](../experiments/R579/NOTES.md). [P188](../papers/P188/paper.pdf) joins the strength-budget and alternating tests under the full instrument and band conditions. [Run](../experiments/R579/RUN-001.md).
+- E-537 · [R580](../experiments/R580/NOTES.md). A signed powered average retains the four-row interpolation under a small exponent budget. [Run](../experiments/R580/RUN-001.md).
+- E-538 · [R581](../experiments/R581/NOTES.md). Finite fixed material coefficients yield a projective ratio with changing shares and a branch-specific point inverse. [Run](../experiments/R581/RUN-001.md).
+- E-539 · [R582](../experiments/R582/NOTES.md). The single fractional square cannot sustain five strict alternating levels even with evolving composition sensitivity. [Run](../experiments/R582/RUN-001.md).
+- E-540 · [R583](../experiments/R583/NOTES.md). Exact four-row fitting survives a prescribed weak finite mass ratio with either acquisition order. [Run](../experiments/R583/RUN-001.md).
+- E-541 · [R584](../experiments/R584/NOTES.md). A regular pair retains the strict signs with calibrated composition dilution on whole proper-time gates. [Run](../experiments/R584/RUN-001.md).
+- E-542 · [R585](../experiments/R585/NOTES.md). Ideal law identifiability on an interval and finite-error ambiguity coexist. [Run](../experiments/R585/RUN-001.md).
+- E-543 · [R586](../experiments/R586/NOTES.md). A signed inflection argument tests the union of the two finite N12 responses on one timing hull. [Run](../experiments/R586/RUN-001.md).

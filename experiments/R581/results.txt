@@ -1,0 +1,5 @@
+PASS BZ1 reference shares and running S2 response
+PASS BZ2 normalized jet, lower envelope and diagonal continuation
+PASS BZ3 signed inverse, finite secant and log amplification
+PASS BZ4 two gate orders, ratio of means, drift tilt and varying-share alias
+PASS BZ5 full-phase scaling, dark controls and uncalibrated-share alias

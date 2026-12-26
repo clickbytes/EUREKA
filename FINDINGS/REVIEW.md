@@ -565,3 +565,10 @@ The following statements are narrower than their evidence entries. These specifi
 | E-534 | CONDITIONAL | [R577](../experiments/R577/RUN-001.md) · [plan](../experiments/R577/PLAN.md) | [Dual proof](../experiments/R577/review.md) · strict times, shared reference before errors |
 | E-535 | CONDITIONAL | [R578](../experiments/R578/RUN-001.md) · [plan](../experiments/R578/PLAN.md) | [Aperture audit](../experiments/R578/review.md) · calibrated reference only, illustrative timing |
 | E-536 | CONDITIONAL | [R579](../experiments/R579/RUN-001.md) · [protocol](../experiments/R579/PLAN.md) | [Joint hypotheses](../experiments/R579/review.md) · [P188](../papers/P188/paper.pdf) · prescribed transfer, no data |
+| E-537 | CONDITIONAL | [R580](../experiments/R580/RUN-001.md) · [protocol](../experiments/R580/PLAN.md) | [Challenge](../experiments/R580/review.md) · constant signed acquisition at low strength |
+| E-538 | CONDITIONAL | [R581](../experiments/R581/RUN-001.md) · [protocol](../experiments/R581/PLAN.md) | [Challenge](../experiments/R581/review.md) · known fractions and common reference |
+| E-539 | CONDITIONAL | [R582](../experiments/R582/RUN-001.md) · [protocol](../experiments/R582/PLAN.md) | [Challenge](../experiments/R582/review.md) · late matter clock, any square strength |
+| E-540 | CONDITIONAL | [R583](../experiments/R583/RUN-001.md) · [protocol](../experiments/R583/PLAN.md) | [Challenge](../experiments/R583/review.md) · translated ratio gates, stated strength reserve |
+| E-541 | CONDITIONAL | [R584](../experiments/R584/RUN-001.md) · [protocol](../experiments/R584/PLAN.md) | [Challenge](../experiments/R584/review.md) · conditional response and comparator timing |
+| E-542 | CONDITIONAL | [R585](../experiments/R585/RUN-001.md) · [protocol](../experiments/R585/PLAN.md) | [Challenge](../experiments/R585/review.md) · compact positive phase priors for finite separation |
+| E-543 | CONDITIONAL | [R586](../experiments/R586/RUN-001.md) · [protocol](../experiments/R586/PLAN.md) | [Challenge](../experiments/R586/review.md) · two finite scale laws, ordered proper supports |

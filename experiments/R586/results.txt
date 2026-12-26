@@ -1,0 +1,3 @@
+PASS CE1 normalized exact scale derivative and composition flow
+PASS CE2–CE3 exact root remainder and inverse-phase cubic
+PASS CE4–CE5 finite pair tangent and log-driver contrast reserve 6763329971472448483/163784710220566720000
