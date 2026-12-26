@@ -26,7 +26,7 @@ m0,m1,m2,m3=mom
 det=s.factor(m0*m2-m1**2)
 assert det > 0
 # 2-node quadrature exists; witness noncompression to a single node via variance.
-print('PASS strict positive finite point-gate separation witness')
+print('PASS strict five-reading point-gate separation witness')
 print('three-atom moments:', ', '.join(map(str,mom)))
 print('one-atom variance numerator:', det)
-print('PASS two-atom compression obstruction checked by positive 2x2 moment rank')
+print('PASS exact three-atom contrast controls')

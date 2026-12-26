@@ -62,6 +62,6 @@ For a finite exposure distribution \(\rho(r)\), the response becomes \(\int \sin
 
 ## BH5 · Error and interpretation limits
 
-For exact readings, the signed row for d3 has L1 norm \(105/128+15/8+405/256+5/8+25/256=8\). Independent absolute reading errors bounded by e therefore change d3 by at most 8e; the same coefficient-sum rule applies to each listed row. This is a conservative rowwise bound, not a sharp joint moment-feasibility test. A common zero cancels exactly. Correlated errors, unknown gain, a temporal-origin shift, cross terms, changing calibration, or a non-log response require another model.
+For exact readings, the signed row for d3 has L1 norm \(105/128+15/8+405/256+5/8+25/256=5\). Independent absolute reading errors bounded by e therefore change d3 by at most 5e; the same coefficient-sum rule applies to each listed row. This is a conservative rowwise bound, not a sharp joint moment-feasibility test. A common zero cancels exactly. Correlated errors, unknown gain, a temporal-origin shift, cross terms, changing calibration, or a non-log response require another model.
 
 The physical transfer is conditional on the bounded regular solution, matter-era background, common proper-time origin, fixed positive square sensitivity, incoherent positive mode sum, and point epochs. STO's cited differential relation does not by itself establish these extra clock and multi-field premises. No data, empirical identification, novelty, or scientific acceptance is claimed.
