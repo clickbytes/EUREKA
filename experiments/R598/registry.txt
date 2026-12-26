@@ -1,0 +1,21 @@
+.venv/bin/python -B tools/translation.py
+PASS translation cards
+.venv/bin/python -B tools/atlas_coverage.py
+PASS atlas coverage
+.venv/bin/python -B experiments/B02/check.py
+PASS declared ancestry and premise differences
+PASS dimensions, guarded equivalence, limits, numerical checks and witnesses
+PASS scoring, validation and generated board
+PASS five frozen advisory packets
+P001/D01 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 9
+P001/F03 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 13
+P022/F04 anchor found 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 proofs/D1-068.md 13
+P018/F03 anchor found 27f8d868ed16cc121bd908dd641cb5859611d6a4 docs/moving-calorimeter.md 11
+.venv/bin/python -B experiments/R201/check.py
+R201/F01 compact image controls and failure of exactness PASS
+R201/F01 scalar contact and vector obstruction in sup norm PASS
+PASS F02 rank 3 vs 6, scalar and vector inversion, unknown E0 ambiguity, zero speed
+PASS F03 speed derivative, repeated magnitude, dwell alias, plateau including contact
+R201 F04: stationary cancellation, rest anchor and free-baseline witness PASS
+R201 F05: duration contacts, continuous moment correction and bias limits PASS
+PASS findings review index: 554 unique evidence IDs and local links

@@ -34,3 +34,6 @@
 [submodule "related/research-boilerplate"]
 	path = related/research-boilerplate
 	url = https://github.com/clickbytes/research-boilerplate.git
+[submodule "related/STO-Atlas"]
+	path = related/STO-Atlas
+	url = https://github.com/clickbytes/STO-Atlas.git

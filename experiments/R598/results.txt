@@ -1,0 +1,7 @@
+P188 exponential Schwarzian, mixed kernel and positive slope bound PASS
+D5-04 power, lower bound, relative budget, absolute budget 4 0.00010942389203918152 4.559308047549656e-06 1.851088858565642e-17
+D5-04 power, lower bound, relative budget, absolute budget 3 0.00012480606152256163 1.560075768525758e-05 6.333801255923051e-17
+D6-01 H1, low and high, adverse low 0.4743643736056496 0.47900316152132905 0.52103952186832 0.4700718897678472
+D2-02 rounded anomaly, printed error, hypothetical price 0.13761467889908263 0.23853211009174313 2.673245945660434e-29
+D5-03 optical slope, observed J upper inverse, lower finite -6.949143675011475 0.06510133841367233 0.09497697759140494
+PASS R598 five dossiers. No experimental or owner decision.

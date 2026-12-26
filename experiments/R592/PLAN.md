@@ -1,0 +1,11 @@
+# R592 · Independent calibrations · Session 77
+
+Freeze before new source extraction. Owner STO-Atlas 0.1, EUREKA 9667142aa93c1524c7148935291e2d0747f1ec55 (R588–591 and their stated measurements), Atlas 88c0eda, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4 docs/theory.md S2. Retrospective analytical challenge, no fitted simulations or author promotion. Hold gauge couplings and local clocks fixed unless explicitly relaxed. State time, location, covariance, singular branches and units. Treat missing data as a scoped obstruction.
+
+1. D7-05. Does a measured spin and mass bound the rotating maximum from above? Try a distinct calibrated envelope versus freely shaped stable sequences. Reject a model whose cap falls below a conservative independently inferred mass in its own spin bin. Forbid fitting that cap to the same pulsar.
+2. D7-01. Can helium surface and core information identify electron fraction separately from pressure? Compare equal charge fractions with different compositions and possible neutron excess. Test an independently measured composition against dynamical mass. Exclude using a mass-radius prior as independent composition.
+3. D9-02. Can a static directional measurement predict the timed solid speed? Compare elastic and relaxing laws with identical static data. Seek an independent matched modulus, forbid inversion of the test echo. Reject on a speed residual outside transfer errors.
+4. D5-04. Can an independent transition determine signed gain? Compare rescaled field and nuisance drift with fixed calibration. Require independent input and matched epochs, prohibit calibration on the searched residual. Reject by incompatible signed responses.
+5. P188. Can two independently specified source profiles force distinct matched clock and acceleration outputs? Compare universal scalar and finite range rival, including common calibration uncertainty, zero, sign, nuisance projection and a failing design. Forbid estimating the prediction from the held observation. Test using existing supports only.
+
+For each keep L0–L10, exact witness or derivation, a primary source with locator and access limits and an explicit decision. Independent challenge follows execution. Stop at an identifiable test or an exact unresolved degree of freedom per target. Retain the separate R587 N12 allocation. No D review changes.

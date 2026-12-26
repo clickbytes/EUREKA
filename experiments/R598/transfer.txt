@@ -1,0 +1,6 @@
+N1 elemental Ti-Pt, envelope, slope, surface -0.002833236164777056 6.991812087098393e-15 2.467783015768673e-12 1.7175769789749964e-21
+Grid amplitude <, design floor factor > 8.587884894874982e-22 11644310703288.223
+Unit gain one cm scale, 2.6e-19 printed cost factor 2.6898834871878536e-30 96658461691.14847
+Conditional transfer arithmetic only. No fitted clock sensitivity.
+Alloy proxy difference, price, inverse grid, nominal finite grid -0.002850780334121117 2.4525958746849354e-12 8.535033643903574e-22 1.2292560602989423e-21
+Necessary unit log-gain cost for guaranteed two-box separation < 2.1469712237187454e-22

@@ -1,0 +1,6 @@
+PASS 15 anchor hulls, spurious triple-window agreement and one common reader
+PASS degree-five sign witness, six-radius Vandermonde, copied means and signed-row null
+PASS identical timing centroids, masked ratio, signed positive coincidence and edge cost
+PASS four molecular levels, two differences, common tie and material threshold
+PASS signed gate identities, adjacent cross ratios, 256-corner box and tight support cost
+PASS 55 scopes and dossier destinations

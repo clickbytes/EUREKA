@@ -1,5 +1,7 @@
 # Current checkpoint · 2026-12-26
 
+[Session 77 · A unique range and the terrestrial sensitivity limit](FINDINGS/session-77.md)
+
 [Session 76 · STO-Atlas, twenty measurement paths and the matched scalar rival](FINDINGS/session-76.md)
 
 [Session 75 · Four readings fit, the fifth excludes one field](FINDINGS/session-75.md) · [P188](papers/P188/paper.pdf) · [Two finite N12 laws](experiments/R586/NOTES.md) · [Measured margin](experiments/R577/NOTES.md)
@@ -2065,3 +2067,9 @@ The full write and read-only replays passed R586, all 413 distinct selected R-se
 ## Session 76 · parallel Atlas track
 
 E-544 through E-547, R588–591, source and protocol pins, review limits and exact rerun commands in [verification](experiments/R588/VERIFICATION.md) and [session report](FINDINGS/session-76.md). Twenty targets in four batches, five per batch. No timed speedup established. Historical measurement gaps remain 17. See [next graph](experiments/R588/TRANSFER.md). Next Atlas action: obtain an independently calibrated rotating maximum at the pulsar spin before testing an upper envelope. R587 stays reserved for N12.
+
+## Session 77 · Reader and source viability
+
+[Session report](FINDINGS/session-77.md) · [Verification, commands and full transcripts](experiments/R598/VERIFICATION.md) · [Next five decisions](experiments/R598/TRANSFER.md). Source STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. EUREKA 9667142 through 6f16220, Atlas 41c166a through 542fd30, parent pin 41dd0c6. E-548 through E-554, R592–598. Seven completed analytical groups of five, 35 questions in about 140 minutes from the 12:30 UTC start through pin verification including the extended audit and overlap with regression. About 15 scoped questions per elapsed hour. No controlled speedup comparison. The historical 17 open fields remain.
+
+Next graph for Atlas only. Independent nuclear and electronic response vectors → separately held molecular gain and reference → shared signed acquisition and covariance → falsifiable null with a nonzero excitation budget → independent prediction outside the matched scalar direction or report the obstruction. **One next action** is to freeze the matrix of the KRb/Cs gain, Yb optical control and two actual material contrasts with independent charge uncertainties before fitting any gradient. A signed response alone gives no radial excitation. R587/N12 keeps its separate owner priority. No STO edits or new manuscripts.
