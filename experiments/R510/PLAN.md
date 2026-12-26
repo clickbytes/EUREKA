@@ -12,3 +12,5 @@ Five linked targets, F1 → F2 → F3 → F4, F2 → F5.
 5. For the resolved PDG rescue identified in R509 review at the high endpoint, invert the hypothetical bivariate Gaussian ellipse at 95 percent for correlation. Compare zero correlation. No covariance estimate or model rejection.
 
 Stop after these cases. Python 3.12 stdlib, python experiments/R510/check.py. Verify endpoints within 0.00051 pull of rounded tables. Investigate discrepancies, retain failures. Independent challenge before publication. Report conditional only, no interpolation error bound or confidence claim for a selected model.
+
+2026-12-26 amendment after F1–F5 inspection. The count is 4 histories × 2 rates × 2 countings × 2 helium responses × 4 inputs = 128 per sample, 256 total. The expanded box exposed two c27 endpoints inside the zero-correlation ellipse but outside the nominal box. Exploratory extension of F5: enumerate both high-endpoint sets across all 256 pairs for a complete comparison, report all differences. No confidence statement after selection.
