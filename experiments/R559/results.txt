@@ -1,0 +1,5 @@
+PASS BD1 positive exposure normalization and absorption of r^-2
+PASS BD2 primitive of the signed regular-mode contrast
+PASS BD3 reflection, signed period, and full negative lobe plus shoulder -9*sqrt(3)/128 - 5/48 + 7*pi/96
+PASS BD4 zero branch and end signs
+PASS BD5 same-frequency two-lobe gate at unbounded phase violates connected-law implication
