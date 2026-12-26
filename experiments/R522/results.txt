@@ -1,0 +1,7 @@
+PASS T1 shared-vector algebra
+PASS T2 exact fixed-g cancellation criterion and non-collinear branch
+PASS T3 common-h positive-diagonal zero-record witness
+PASS T4 proportional coercive bound identity
+PASS T5 operator-norm quadratic bound root and E=0 branch
+
+Exit status: 0. No failed controls. The exact counterexample is P1=I, P2=diag(1,2), f1=0, f2=1, g=t(1,1), h=3t(1,-1), with both readings identically zero for every real t.

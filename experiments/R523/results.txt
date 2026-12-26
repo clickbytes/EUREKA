@@ -1,0 +1,15 @@
+R523 exact analytical checks
+Command: .venv/bin/python -B experiments/R523/check.py
+Python: 3.12.16
+SymPy: 1.14.0
+Exit: 0
+
+PASS R523 U1 exact common-gate cancellation and source contrast
+PASS R523 U2 weighted Cauchy finite exact witness
+PASS R523 U3 normalized kernels, optimal uniform factor 3/2, equality location, and support-hole witness
+PASS R523 U4 exact invisible witness for distinct source gates
+PASS R523 U5 secant and continuous OLS kernels; cubic witness secant=T^2, OLS=9T^2/10
+
+Controls establish exact pointwise source-charge cancellation with a shared gate; the signed two-source difference is proportional to the gate mean of g^2. The U2 weighted Cauchy remainder is a nonnegative exact square. U3 checks normalized uniform and triangular kernels, the sharp 3/2 transfer constant, its midpoint maximum, and a normalized support-hole witness with nonzero clock kernel where the source gate is zero. U4 uses disjoint normalized gates and an unrestricted piecewise common charge to make both source means vanish with g=1. U5 verifies both derivative-kernel identities and the smooth cubic counterexample.
+
+No numerical studies, simulations, empirical inputs, or historical data were used. A first checker run failed because SymPy retained an equivalent factored form in the transfer-ratio assertion; the assertion now simplifies the exact difference to zero. The rerun passed.
