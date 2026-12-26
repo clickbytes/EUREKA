@@ -1,0 +1,7 @@
+# R529 · Does a third clock test the two-driver reduction?
+
+E-486 · 2026-12-26 · EUREKA session 74, block 1. Analytical protocol. Prior inputs: R511 and R513 at 1e06094, R517–519, R523, R525–527 as present at 0489dc0. Stored primary source pins and access limits in R518/R519. Development information from these studies known beforehand. Conditional, no blindness or novelty claim.
+
+AA1 map the R519 Guéna Rb/Cs row and Lange E3/Cs, E3/E2 into one constant-rate basis → AA2 derive a left-null consistency test independent of the two rates → AA3 evaluate the central residual and sharp standard-error range under every positive semidefinite correlation matrix with the reported marginals → AA4 repeat with Filzinger and the R519 alternative K values → AA5 identify what would be required to test the reduced model with synchronous records and how shared Cs drift enters. Historical slopes are known design inputs with different windows. No discovery, effective p-value or invented coefficients.
+
+Use dimensionless log ratios, co-located proper time and explicit epoch and field assumptions. No new observations, simulations, numerical search or promotion of a hypothetical response. State zero branches, units, signs and limitations. Fail any unconditional inversion defeated by an exact witness. Stop after these five linked targets and independent review. Python 3.12.16 with SymPy 1.14.0, python -B experiments/R529/check.py.

@@ -1,0 +1,7 @@
+# R533 · What joint measurement would recover a scalar potential?
+
+E-490 · 2026-12-26 · EUREKA session 74, block 1. Analytical protocol. Prior inputs: R511 and R513 at 1e06094, R517–519, R523, R525–527 as present at 0489dc0. Stored primary source pins and access limits in R518/R519. Development information from these studies known beforehand. Conditional, no blindness or novelty claim.
+
+AE1 combine the R525 measured squared gradient with a common clock drift to infer a one-field kinetic term away from zeros → AE2 use the source-free homogeneous canonical equation with known expansion H to recover the derivative of the potential with respect to the clock variable → AE3 construct an explicit two-visit consistency test for the same u on a single-valued branch → AE4 test an additive potential ambiguity, zero branches and the effect of independent force sources or hidden velocity → AE5 check the simple quadratic N12 coupling and a constant mass against the reconstructed expressions plus an exact false witness. No reconstruction from nonexistent measurements.
+
+Use dimensionless log ratios, co-located proper time and explicit epoch and field assumptions. No new observations, simulations, numerical search or promotion of a hypothetical response. State zero branches, units, signs and limitations. Fail any unconditional inversion defeated by an exact witness. Stop after these five linked targets and independent review. Python 3.12.16 with SymPy 1.14.0, python -B experiments/R533/check.py.

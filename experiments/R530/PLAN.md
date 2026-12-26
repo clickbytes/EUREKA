@@ -1,0 +1,7 @@
+# R530 · How does slope mismatch depend on clock curvature?
+
+E-487 · 2026-12-26 · EUREKA session 74, block 1. Analytical protocol. Prior inputs: R511 and R513 at 1e06094, R517–519, R523, R525–527 as present at 0489dc0. Stored primary source pins and access limits in R518/R519. Development information from these studies known beforehand. Conditional, no blindness or novelty claim.
+
+AB1 derive the kernel on instantaneous rates induced by a fit with intercept and arbitrary positive discrete weights on distinct dates → AB2 express the exact worst-case mismatch between two normalized kernels for an independently Lipschitz rate on a common interval → AB3 evaluate exact same-interval uniform time secant versus continuous uniform linear regression and translated-identical kernels → AB4 give a bound for distinct intervals known only by support and identify unbounded cases → AB5 apply to the R518 time windows using a symbolic alpha-curvature budget, state what is missing for actual regression weights.
+
+Use dimensionless log ratios, co-located proper time and explicit epoch and field assumptions. No new observations, simulations, numerical search or promotion of a hypothetical response. State zero branches, units, signs and limitations. Fail any unconditional inversion defeated by an exact witness. Stop after these five linked targets and independent review. Python 3.12.16 with SymPy 1.14.0, python -B experiments/R530/check.py.
