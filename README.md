@@ -1,5 +1,7 @@
 # EUREKA
 
+[Session 73 · When a clock goes quiet](FINDINGS/session-73.md) · [Four-reading criterion](experiments/R512/NOTES.md) · [Clock precision](experiments/R513/NOTES.md)
+
 [Objective records, physical symmetry and clocks · E-320–375](experiments/ORR/README.md) · [Research report](experiments/ORR/report.pdf) · [Derivations](experiments/ORR/registry.md)
 
 [Extreme relativistic thermodynamics · E-309–319](experiments/ET/README.md) · [Research report](experiments/ET/report.pdf)
