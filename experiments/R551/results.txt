@@ -1,0 +1,6 @@
+PASS AV1-AV2 all four rational row ceilings, both frequency roles
+PASS AV3 contrast rows and amplitude control 9808/5277
+PASS AV4 strict determinant lower margin 1383/10000
+PASS AV5 one-field and offset controls
+AV5 m [eV], center span [yr] lower/upper, full support width [yr] upper 7.4e-30 15495929 15495979 35420
+AV5 m [eV], center span [yr] lower/upper, full support width [yr] upper 5.08e-29 2257281 2257289 5160
