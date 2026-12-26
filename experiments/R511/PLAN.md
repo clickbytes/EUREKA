@@ -1,0 +1,9 @@
+# R511 · Does clock curvature close the zero-phase gap?
+
+E-468 · EUREKA · 2026-12-26. Analytical research note. Motivated by the open quadratic-field branch in the handoff, especially R496 review point 3. Known inputs and candidate algebra inspected before freezing. No blind or novelty claim.
+
+Use EUREKA 3951ac19d2d22c899bab311dbb90b50f525e0a7d R492/joint.py model and N5 scale, R496/review.md equation, R486/quadratic_medium.py constants, R490/NOTES.md illustrative share. No upstream change. Homogeneous source-free scalar in cosmological proper time, constant positive quadratic coupling, instantaneous positive squared frequency, reduced Planck units. Log scale ratio inferred with known nonzero sensitivity and constant unknown offset. No new observations. Do not equate standard cosmological density with local effective energy unless explicitly assumed.
+
+I1 differentiate twice using damped field equation → I2 eliminate field phase with a norm of derivatives → I3 reconstruct the field displacement squared and classify zero, turning and singular branches → I4 compare node curvature with the archival drift scale at C=1, share 0.0085, 10 years → I5 check a finite three-reading counterpart for a constant-frequency undamped oscillator, including alias and small-baseline limits. Compare both N12 mass endpoints. No simulations. Test whether a nonzero solution can hide in both exact derivatives and whether finite samples share the conclusion. Failure if an identity fails symbolically or an unqualified exclusion survives a counterexample.
+
+Use SymPy, exact substitutions, zero and nonzero witnesses and a separate reviewer. Stop after these five targets. Reproduce with python -B experiments/R511/check.py. Classify as conditional, with no present measurement claim and no absolute offset as input.
