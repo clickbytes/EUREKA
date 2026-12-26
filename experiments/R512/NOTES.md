@@ -24,7 +24,7 @@ $$Y_j=Y_*+r^j(A+B\cos j\theta+D\sin j\theta),\quad A\ge0,\quad A^2=B^2+D^2.$$
 
 Here $A=(X+W)/2$, $B=(X-W)/2$, $D=Z$ for the damped cosine and sine basis. The determinant for columns in order offset, A, B, D is
 
-$$2r^3(r-1)[(r-1)^2+2r(1-\cos\theta)](1-\cos\theta)\sin\theta.$$
+$$2r^3(r-1)[(r-1)^2+2r(1-\cos\theta)]\,(1-\cos\theta)\sin\theta.$$
 
 This follows by replacing the last two columns by complex powers with bases $r e^{\pm i\theta}$ and using the Vandermonde product, or by [direct expansion](check.py).
 
@@ -38,7 +38,7 @@ This follows by replacing the last two columns by complex powers with bases $r e
 
 The leading determinant as T approaches zero is
 
-$$-3H[(3H)^2+(2\nu)^2](2\nu)^3 T^6.$$
+$$-3H[(3H)^2+(2\nu)^2]\,(2\nu)^3 T^6.$$
 
 For constant H at the R511 reference value and four readings ten years apart (30 years total), the determinants at the two free mass endpoints are approximately −3.72 × 10⁻³⁵ and −5.67 × 10⁻³¹. The columns approach dependence rapidly. These dimensionless numbers depend on the basis. They are neither condition numbers nor detection thresholds. Evaluate small differences with expm1 and half angles. A real test would intersect the error region of the calibrated readings with the constrained predictions, including finite exposure and clock drift.
 
