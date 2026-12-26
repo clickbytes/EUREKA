@@ -1961,3 +1961,30 @@ Open: erratum of arXiv:2403.09325 not opened; code of arXiv:2402.08626 not seen.
 Added after session 72: E-464 (R509, not reviewed). A draft question to the authors of arXiv:2402.08626 is in correspondence/, not sent.
 
 STO pull request 127 (STO-CORR-07, head eddc4b41) is open and not merged.
+
+## 2026-12-26 · Session 73 · R510 to R513
+
+[Summary](FINDINGS/session-73.md) · [plans, revisions, checks and failures](experiments/R510/RUN-001.md). E-465–467 invert R509 and compare coverage and covariance. E-468–470 derive the quadratic clock norm, a four-reading consistency test and worst-phase precision thresholds. Inputs are archived in EUREKA 3951ac19d2d22c899bab311dbb90b50f525e0a7d. No sibling lab changes, publication to STO or external correspondence. No claim of novelty or experimental confirmation. The R509 review supersedes the earlier "not reviewed" note.
+
+Reproduce from the root with Python 3.12.16 and SymPy 1.14.0.
+
+~~~sh
+. .venv/bin/activate
+python tools/check.py --analytical --pins
+python tools/research.py board > docs/NEXT-FIVE.md
+python experiments/B02/check.py
+python -B experiments/R509/check.py
+python -B experiments/R510/check.py
+python -B experiments/R510/coverage.py
+python -B experiments/R510/bounds.py
+python -B experiments/R511/check.py
+python -B experiments/R512/check.py
+python -B experiments/R513/check.py
+git diff --check 3951ac1
+~~~
+
+Throughput was six reviewed analytical groups of five linked targets each in about 12 minutes through targeted verification and corrections, excluding the remaining integrated replay and Git publication. These are small dependent derivations. No 10× benchmark was measured. Two independent AI workers contributed reviews. No human physics review.
+
+Open questions include the physical helium error floor, the relation between the density endpoint and a specific field history, and whether a shared clock drift can be removed without also removing the signal. The STO decision and correspondence from session 72 remain with the owner.
+
+**Next action.** Freeze an analytical two-channel test before looking at clock data. The next graph is (1) specify two clock sensitivities and the shared drift direction → (2) eliminate that direction → (3) handle parallel and uncertain response vectors → (4) propagate bounded errors through the projection → (5) compare the projected three-reading threshold with R513's four-reading result, including finite exposures.
