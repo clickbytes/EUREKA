@@ -1,5 +1,16 @@
 # EUREKA
 
+[STO-Atlas](https://github.com/clickbytes/STO-Atlas) · [Reader decisions](https://github.com/clickbytes/STO-Atlas/blob/41c166a/generated/decisions.md) · [Scientific evidence](FINDINGS/session-76.md)
+
+For a local catalogue use a full EUREKA history and run these two commands from the repository root.
+
+~~~sh
+git submodule update --init -- related/STO-Atlas
+python3 -B related/STO-Atlas/checks/replay.py .
+~~~
+
+The catalogue is an optional output. Its own manifest refers to earlier evidence. The analytical source pins describe the laboratory inputs. A checkout without the catalogue can still run the laboratory checks.
+
 [Session 76 · STO-Atlas, twenty measurement paths and the matched scalar rival](FINDINGS/session-76.md)
 
 [Session 75 · Four readings fit, the fifth excludes one field](FINDINGS/session-75.md) · [P188](papers/P188/paper.pdf) · [Two finite N12 laws](experiments/R586/NOTES.md) · [Measured margin](experiments/R577/NOTES.md)
