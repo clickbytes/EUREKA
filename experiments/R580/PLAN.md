@@ -1,0 +1,7 @@
+# R580 · Does finite signed clock sensitivity survive the short-window interpolation?
+
+E-537 · Session 75 · 2026-12-26. Analytical follow-up after the R579 synthesis, EUREKA abc5336, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4 S2 and N12. The R574 unit gain limitation, translated exposure tilt and candidate cumulant approach are already known. Source instructions and truth of clock response stay separate.
+
+BY1 normalize a measured log of a positive mean with a fixed nonzero signed exponent sensitivity for both finite N12 laws → BY2 derive the tilted derivatives through third order with the slope fixed during spatial differentiation → BY3 enclose the trial jet over the R575 high turn at small calibrated strength and finite signed gain → BY4 test a broad positive mixture against the same fit reserve using the proper low-frequency scale → BY5 challenge the zero-gain limit, scaled response, variable shape, five-window transfer and sign reversal. Check a concrete negative-sensitivity counterexample to naive log averaging.
+
+Work in the R576 ordered compact translated acquisition, common proper time, dimensionless square and response strengths, free line and mass. Target a sufficient regime only. No powered-response claim beyond the derivative box. Conditional branch, no new data or simulation. Preserve failed controls. Replay .venv/bin/python -B experiments/R580/check.py and request independent review. This is a separate finite-calibration extension to P188.
