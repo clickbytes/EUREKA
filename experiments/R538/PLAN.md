@@ -1,0 +1,7 @@
+# R538 · Can a linear clock equation certify a single field?
+
+E-495 · 2026-12-26 · Session 74, block 1. Analytical protocol under R511–513, R515 and R531 as present at EUREKA e22584e. The earlier conditional oscillator model and controls are known. No new data, no blind claim and no simulation. Keep the STO input read-only at 27f8d868ed16cc121bd908dd641cb5859611d6a4.
+
+AI1 form the state moment matrix for z=y−y0 proportional to a square with field equation x″+3Hx′+Qx=0 → AI2 derive the determinant transport law for solutions of the induced linear third-order equation → AI3 determine necessary and sufficient single-field conditions at one epoch, including zeros → AI4 construct a rank-two false positive at a fixed offset → AI5 test when an unknown offset can hide this witness for a constant oscillator versus expansion.
+
+Use calibrated dimensionless log ratios, one common proper time, a homogeneous field, fixed other drivers and smooth coefficients where differentiated. State any extra regularity, positivity and calibration. Allow exact symbolic controls and closed-form examples only. Record units, offsets, singular cases and forbidden substitutions. Reject a universal claim on one exact counterexample. No claim about experimental availability. Stop after these five linked targets and an independent AI review. Python 3.12.16 with SymPy 1.14.0, python -B experiments/R538/check.py. Preserve failed controls and amendments in the run log.

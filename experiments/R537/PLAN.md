@@ -1,0 +1,7 @@
+# R537 · When are weak clock tests implementable with finite exposures?
+
+E-494 · 2026-12-26 · Session 74, block 1. Analytical protocol under R511–513, R515 and R531 as present at EUREKA e22584e. The earlier conditional oscillator model and controls are known. No new data, no blind claim and no simulation. Keep the STO input read-only at 27f8d868ed16cc121bd908dd641cb5859611d6a4.
+
+AH1 define normalized exposure kernels and a desired signed weight → AH2 prove the exact representability criterion for arbitrary continuous records and finitely many averages → AH3 give a compact polynomial example from the undamped oscillator weak equation with test function t³(1−t)³ on [0,1] → AH4 bound the replacement by piecewise constant gates under a known Lipschitz bound and check signs, units and scale → AH5 construct a missing-support witness and distinguish dynamical priors.
+
+Use calibrated dimensionless log ratios, one common proper time, a homogeneous field, fixed other drivers and smooth coefficients where differentiated. State any extra regularity, positivity and calibration. Allow exact symbolic controls and closed-form examples only. Record units, offsets, singular cases and forbidden substitutions. Reject a universal claim on one exact counterexample. No claim about experimental availability. Stop after these five linked targets and an independent AI review. Python 3.12.16 with SymPy 1.14.0, python -B experiments/R537/check.py. Preserve failed controls and amendments in the run log.

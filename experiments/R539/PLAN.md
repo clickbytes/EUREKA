@@ -1,0 +1,7 @@
+# R539 · Can four equal finite gates identify an unknown oscillator frequency?
+
+E-496 · 2026-12-26 · Session 74, block 1. Analytical protocol under R511–513, R515 and R531 as present at EUREKA e22584e. The earlier conditional oscillator model and controls are known. No new data, no blind claim and no simulation. Keep the STO input read-only at 27f8d868ed16cc121bd908dd641cb5859611d6a4.
+
+AJ1 derive exact equally spaced top-hat averages of the undamped R511 signal with unknown positive frequency and unknown offset → AJ2 invert the three differences and classify vanishing central difference → AJ3 derive a fifth-reading rescue with complete constant and alternating branches → AJ4 analyze aliases and zero window transfer under nonnegative unknown amplitude → AJ5 propagate bounded reading errors into an outer frequency set and check an exact example.
+
+Use calibrated dimensionless log ratios, one common proper time, a homogeneous field, fixed other drivers and smooth coefficients where differentiated. State any extra regularity, positivity and calibration. Allow exact symbolic controls and closed-form examples only. Record units, offsets, singular cases and forbidden substitutions. Reject a universal claim on one exact counterexample. No claim about experimental availability. Stop after these five linked targets and an independent AI review. Python 3.12.16 with SymPy 1.14.0, python -B experiments/R539/check.py. Preserve failed controls and amendments in the run log.

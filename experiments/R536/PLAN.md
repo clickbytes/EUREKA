@@ -1,0 +1,7 @@
+# R536 · Can one infer bare and medium terms from a clock record?
+
+E-493 · 2026-12-26 · Session 74, block 1. Analytical protocol under R511–513, R515 and R531 as present at EUREKA e22584e. The earlier conditional oscillator model and controls are known. No new data, no blind claim and no simulation. Keep the STO input read-only at 27f8d868ed16cc121bd908dd641cb5859611d6a4.
+
+AG1 specialize the R535 operator to Q=m²+κ a⁻³ → AG2 derive a lifted linear system for the two coefficients and their products with the offset → AG3 establish the exact compatibility condition and rank failures → AG4 construct a full-rank analytical positive control with expansion and verify offset recovery → AG5 construct a degenerate case and test whether the recovered parameters guarantee a single field.
+
+Use calibrated dimensionless log ratios, one common proper time, a homogeneous field, fixed other drivers and smooth coefficients where differentiated. State any extra regularity, positivity and calibration. Allow exact symbolic controls and closed-form examples only. Record units, offsets, singular cases and forbidden substitutions. Reject a universal claim on one exact counterexample. No claim about experimental availability. Stop after these five linked targets and an independent AI review. Python 3.12.16 with SymPy 1.14.0, python -B experiments/R536/check.py. Preserve failed controls and amendments in the run log.

@@ -1,0 +1,7 @@
+# R535 · Can weighted clock averages test a time-dependent oscillator?
+
+E-492 · 2026-12-26 · Session 74, block 1. Analytical protocol under R511–513, R515 and R531 as present at EUREKA e22584e. The earlier conditional oscillator model and controls are known. No new data, no blind claim and no simulation. Keep the STO input read-only at 27f8d868ed16cc121bd908dd641cb5859611d6a4.
+
+AF1 derive the third-order linear equation for a squared damped oscillator → AF2 construct its formal adjoint with zero boundary terms → AF3 eliminate the unknown clock offset between gates, including the zero coefficient branch → AF4 propagate bounded errors and distinguish finite from complete tests → AF5 exhibit an exact polynomial weighted comparison, a failure and an invisible perturbation.
+
+Use calibrated dimensionless log ratios, one common proper time, a homogeneous field, fixed other drivers and smooth coefficients where differentiated. State any extra regularity, positivity and calibration. Allow exact symbolic controls and closed-form examples only. Record units, offsets, singular cases and forbidden substitutions. Reject a universal claim on one exact counterexample. No claim about experimental availability. Stop after these five linked targets and an independent AI review. Python 3.12.16 with SymPy 1.14.0, python -B experiments/R535/check.py. Preserve failed controls and amendments in the run log.
