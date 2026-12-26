@@ -1,5 +1,7 @@
 # Current checkpoint · 2026-12-26
 
+[Session 76 · STO-Atlas, twenty measurement paths and the matched scalar rival](FINDINGS/session-76.md)
+
 [Session 75 · Four readings fit, the fifth excludes one field](FINDINGS/session-75.md) · [P188](papers/P188/paper.pdf) · [Two finite N12 laws](experiments/R586/NOTES.md) · [Measured margin](experiments/R577/NOTES.md)
 
 [Fundamental reconstruction program](docs/FUNDAMENTAL-RECONSTRUCTION.md) · main direction · [Results](reconstruction/README.md) · [Session 28](FINDINGS/session-28.md) · [Session 27](FINDINGS/session-27.md) · [Session 26](FINDINGS/session-26.md) · [Session 25](FINDINGS/session-25.md) · [Session 24](FINDINGS/session-24.md)
@@ -2059,3 +2061,7 @@ git diff --check 93cf91a
 **Next action.** Freeze R587 before testing a time-varying expansion on the actual R586 acquisition hull. Next graph, with R564 and R586 as controls, is (1) specify a proper-time bound on H and its derivative → (2) derive the modified signed curvature rate and a uniform event count → (3) bound the common phase and pair-weight cost at the true origin → (4) propagate calibrated timing and correlated drift through five signed comparisons → (5) exhibit a nonzero tolerated expansion interval or an exact alias for both response orders. The shared acquisition profile, clock composition, extrapolated matter origin, transfer to transitions and free strength reserve still require author review. No upstream text change or laboratory measurement was authorized or performed.
 
 The full write and read-only replays passed R586, all 413 distinct selected R-series check IDs and gitlinks. Both first attempts, the uncommitted-prior gate in B02, the missing temporary link targets and the revised replays are preserved. The first six study groups and finite-law branch remain conditional. R579 contains the linked proof snapshot, archived direct stdout, build and test commands. The arithmetic replay in R577 remains independent of the model fit.
+
+## Session 76 · parallel Atlas track
+
+E-544 through E-547, R588–591, source and protocol pins, review limits and exact rerun commands in [verification](experiments/R588/VERIFICATION.md) and [session report](FINDINGS/session-76.md). Twenty targets in four batches, five per batch. No timed speedup established. Historical measurement gaps remain 17. See [next graph](experiments/R588/TRANSFER.md). Next Atlas action: obtain an independently calibrated rotating maximum at the pulsar spin before testing an upper envelope. R587 stays reserved for N12.

@@ -1,0 +1,106 @@
+2026-12-26 4b0c3eb8189919d17ad906390b91bd4c73599a72 27f8d868ed16cc121bd908dd641cb5859611d6a4 251dc6dd9db20afed5e04c5f841c20843d1a44aa 3.12.16 1.14.0
+.venv/bin/python -B tools/translation.py
+PASS translation cards
+exit 0
+.venv/bin/python -B tools/atlas_coverage.py
+PASS atlas coverage
+exit 0
+.venv/bin/python -B experiments/B02/check.py
+PASS declared ancestry and premise differences
+PASS dimensions, guarded equivalence, limits, numerical checks and witnesses
+PASS scoring, validation and generated board
+PASS five frozen advisory packets
+P001/D01 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 9
+P001/F03 anchor found 04680c8c23ed664c83dd51f4ec4219f6e90e0322 docs/dispersion-control.md 13
+P022/F04 anchor found 4ba43553c20a2d39442dbd0c2bd95a4c49a85fd1 proofs/D1-068.md 13
+P018/F03 anchor found 27f8d868ed16cc121bd908dd641cb5859611d6a4 docs/moving-calorimeter.md 11
+exit 0
+.venv/bin/python -B experiments/R201/check.py
+R201/F01 compact image controls and failure of exactness PASS
+R201/F01 scalar contact and vector obstruction in sup norm PASS
+PASS F02 rank 3 vs 6, scalar and vector inversion, unknown E0 ambiguity, zero speed
+PASS F03 speed derivative, repeated magnitude, dwell alias, plateau including contact
+R201 F04: stationary cancellation, rest anchor and free-baseline witness PASS
+R201 F05: duration contacts, continuous moment correction and bias limits PASS
+PASS findings review index: 547 unique evidence IDs and local links
+exit 0
+.venv/bin/python -B experiments/R588/check.py
+PASS historical scope fixed, L0 to L10 in all five notes
+PASS D7-01 binary mass, ideal ceiling and composition-dependent fraction 1.0177733416323351 1.4352927233407018 0.7091050662219108
+PASS D7-02 instantaneous power and constant-history illustration 3.826969391606628e+26
+PASS D7-03 finite phase integral, initial rate error and template scale
+PASS D7-04 conditional power, two input cost and opacity-conditioned proxy 3.72500537897907e+38 0.1075917917549912 1.4900975440161617
+PASS D7-05 range in microseconds, orbital function and central mass, support alias 1.2461492097532407 0.002973387044922227 2.0775340744678905
+exit 0
+.venv/bin/python -B experiments/R589/check.py
+PASS B1 two positive local proton slopes, conditional methanol conversion
+PASS B2 isotope excess, archived one-Hz discrepancy, finite-size control
+PASS B3 angular length product and coupling alias
+PASS B4 central density and count 2320.07094199575 6.022140719638247e+23
+PASS B4 central density and count 2320.0709758828125 6.022140801332087e+23
+PASS B5 acoustic transit, material null and common-density ambiguity 8439.36922240348
+PASS common prior rank, matched stellar elimination and singular loss
+exit 0
+.venv/bin/python -B experiments/R590/check.py
+PASS C1 surface flux, NIST calibration and volume conversion
+PASS C2 relative transport, boost cost and second-moment difference
+PASS C3 isotropic work budget, pure dilation projection and shear sign
+PASS C4 two real characteristics, different thermal branches and acoustic ppm
+PASS C5 shared state with opposite Mach classes, nominal endpoints and material elimination
+exit 0
+.venv/bin/python -B experiments/R591/check.py
+PASS D5-04 optical sign reversal, calendar slope and quoted uncertainty
+PASS D2-05 acceleration error convention and zero derivative at nonzero contrast
+PASS D6-04 decay conversion with the same rest calibration
+PASS D1-03 conditional ring boost and signed offset
+PASS P188 linear reference, exact rival, unequal supports and both reader zeros
+PASS D scope five sets of eleven labels
+exit 0
+PASS regenerated board equals docs/NEXT-FIVE.md
+protocol input 588 add9dcd0b9a29e632bb93800d0729419eb10f308
+a1afaff19acf34b59fa1aa727a8f22633b3fdffbeacff057d93704718ddd36b6 experiments/R588/D7-01.md
+99d41189c87f3af883935682f4fb8e119d21c86059353dbdf73c48f7fb4a1598 experiments/R588/D7-02.md
+49f26dcab6f8b793ee68935997f752e15317e82c14aa47143419444eb0f6a4f8 experiments/R588/D7-03.md
+4cd6785b785251fc173acb1bab2aa96069a592c9c4fc08c637b819878d693528 experiments/R588/D7-04.md
+b5dd59b8ab161fa8a6b73f9b2ceef6e3ad383f0d0769366b04208b297b3cb217 experiments/R588/D7-05.md
+8637d613bc87057dc32bf7655ab35603c006dc42ea95c098edbdc188a0ddc6ce experiments/R588/NOTES.md
+16df59e2b40192cd6ce2a951528d39ffb6d7182a3a9ef031110abf8fca6ceedd experiments/R588/PLAN.md
+96fa2fbbc97c95035bfbdfecbde8f3864fe8e0bcc1b478de215b1a1bdd9ade80 experiments/R588/PRIMARY.md
+3aac2b3f7a0b0831aecece4af52a03586baceda12c394dbe554fcbcb5d856c65 experiments/R588/RUN-001.md
+5324a14653a59a1c0103c64f0cdcee37e07bb83a28f7c426bb5a38b82b45164d experiments/R588/TRANSFER.md
+2ba7fedbc98834f9be6f77346c97657b985abf8368c6125fb12b062eec9c86c9 experiments/R588/review-A.md
+1f1f0f7b896d9a15333f6ce0b8c7d735f16d8cf053f3e9bd44ed24795ff50a72 experiments/R588/review-B.md
+b2a9a196305c5485918dfc7049085279145bfed6d1d3bfbfe70c5ac4e9cd01d8 experiments/R588/review-final.md
+protocol input 589 1a0557ab561d033ce0b17e18b856b005cb5f25b1
+33a78e95f5a339b8ae11d7b8d5601e74e36e811faf56dd4c46bceba0346aa1c9 experiments/R589/D5-01.md
+abb19b3a935183af197d2592e86617cb0180ce80734289adb6aa2683b4164b08 experiments/R589/D5-02.md
+1ea055eb857658a717c4d4904f9fea74c2838990aad0c104891684992ec8f0e9 experiments/R589/D6-01.md
+d59b460745c02c77b6e95bb4877950d08cf1e5ad1b9dbf2ce13670a951ad9c52 experiments/R589/D9-01.md
+c1561d2fbdc215270365054dbaf4aec70b7b694847744655505d0a21e2811a79 experiments/R589/D9-02.md
+b08de1e89333b15ff31f521afb0220f714dd271e5bc62bdb041e1e666b9145dc experiments/R589/NOTES.md
+0118904668a84b44b4467563746fbb13bfee8002055c3b198c10726deeffc936 experiments/R589/PLAN.md
+91174fabb917d5aa883b216d9925784eea1c7cfc1f617b5f5dcc146667f6515b experiments/R589/RUN-001.md
+2f18fa1e2dcd99be9628e3124df0259caab9f7043c48da69af1dc9809167f6f8 experiments/R589/review-A.md
+637ae2715d6dd83d65d36ec7fe2fe2dadb160943599945a501d3d7a72f26682b experiments/R589/review-B.md
+protocol input 590 9dc83a1a1f8235dcc575391deaa98a6460b483a9
+73d0c934fd41e765644b2b33ac9377102ca8219c0fb1c3d5a8d58f483b015550 experiments/R590/C1.md
+397c4f4525b3ae157add716594619e9ed289b521e337d7b47c2319e2b02f0dfe experiments/R590/C2.md
+30d9bd30db6c6c5040764473c97ec813fbafe66dd18eff8003318fe7d8e3df45 experiments/R590/C3.md
+a027db87cf617b3a808da85011706878dc0d9bda80bafacb965f4bc9bfc8421b experiments/R590/C4.md
+bcf2a94ac4e39c6aca82733f3701327eecd228f028c1edd1225d3e05024e9903 experiments/R590/C5.md
+623c73253fc719dcee7cfb2fdedbca21b9a6d753fa35900d5f157b97085ada52 experiments/R590/NOTES.md
+020bcf9e1f6ca01ac8127436b70f8fd1e93f09d59e5d8a56fe23f3d312f6339c experiments/R590/PLAN.md
+92b5ca84f4a4c85fcfdf82d8f92d04ce91c12833612cc105a65b521b3b608b8a experiments/R590/RUN-001.md
+bbb1a59dc8089c9461220e5cd2c4b939a7cba61bfb8900ff68cf1c3969af0a50 experiments/R590/review.md
+protocol input 591 f72ef967bd2bb8aae483ff772a7887bdf34447b0
+1a1b02ac7acc41565e471404a768e5d5dbed6573c2135c6801666b89bd709f5e experiments/R591/D1-03.md
+8a7056b4622f7eae8055f67085cc46b133e666c7cca161d4868b8ec17ac69146 experiments/R591/D2-05.md
+b4462686170e8d831ebd19242daab7403ad89ed1e93f4e94bf79c684a5aa0e0c experiments/R591/D5-04.md
+bd8143789f77230c5d1e3e0a1c8d13599ac852cae7d8ff1b18b8039510303961 experiments/R591/D6-04.md
+6ecdbde9c4c64a18d478a86901869812096ea0e77f1c91d96ef1c9f9e59638ab experiments/R591/NOTES.md
+fe104f46eed690facdf6770979392764814708506a12fc48ee9d2314acbfe7b4 experiments/R591/P188.md
+526635be97cc7cec5c893a0dd1cc47b4ae2404c03075fa542a7d1ce57f93a714 experiments/R591/PLAN.md
+372d773414b60b3626e13651570b5d07b565905c6b3297e3ab4ce57ca4aa0ec4 experiments/R591/RUN-001.md
+c8a4e6ec59bbb4dea9abe59b59b35bffdc8ad7a89bb795d73f95884b1134606c experiments/R591/review-A.md
+a7268681dc97b92a8a63af2f9a63a4cf1db12f9ab5517e26fead11c5e9b3eaea experiments/R591/review-B.md
+PASS four replays byte-identical to their separate transcripts
