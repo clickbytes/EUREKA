@@ -493,3 +493,9 @@ The following statements are narrower than their evidence entries. These specifi
 | E-462 | CONDITIONAL | [R507](../experiments/R507/NOTES.md) · [plan](../experiments/R507/PLAN.md) | [R508](../experiments/R508/review-network.md): second network agrees at c = 0; no physicist |
 | E-463 | CONDITIONAL | [R508](../experiments/R508/search.md) · [plan](../experiments/R508/PLAN.md) | It is itself a review; no physicist |
 | E-464 | CONDITIONAL | [R509](../experiments/R509/NOTES.md) · [plan](../experiments/R509/PLAN.md) | [review](../experiments/R509/review.md): no required change; no physicist |
+| E-465 | CONDITIONAL | [R510](../experiments/R510/NOTES.md) · [plan](../experiments/R510/PLAN.md) | [Inversion and roots](../experiments/R510/review.md) · interpolant only |
+| E-466 | CONDITIONAL | [R510](../experiments/R510/NOTES.md) · [plan](../experiments/R510/PLAN-2.md) | [Matched coverage](../experiments/R510/review.md) · independent Gaussian sensitivity |
+| E-467 | CONDITIONAL | [R510](../experiments/R510/NOTES.md) · [plan](../experiments/R510/PLAN-3.md) | [Covariance bounds](../experiments/R510/review.md) · outer envelope |
+| E-468 | CONDITIONAL | [R511](../experiments/R511/NOTES.md) · [plan](../experiments/R511/PLAN.md) | [Clock norm](../experiments/R511/review.md) · homogeneous field |
+| E-469 | CONDITIONAL | [R512](../experiments/R512/NOTES.md) · [plan](../experiments/R512/PLAN.md) | [Sampling and singularities](../experiments/R512/review.md) · exact readings |
+| E-470 | CONDITIONAL | [R513](../experiments/R513/NOTES.md) · [plan](../experiments/R513/PLAN.md) | [Precision](../experiments/R513/review.md) · harmonic limit, fixed amplitude |

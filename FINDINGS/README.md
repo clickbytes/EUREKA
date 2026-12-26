@@ -1,5 +1,7 @@
 # Research findings
 
+[Session 73 · When a clock goes quiet](session-73.md) · E-465–470 · [Clock precision](../experiments/R513/NOTES.md) · [Primordial yields](../experiments/R510/NOTES.md)
+
 [Objective records, physical symmetry and clocks · E-320–375](../experiments/ORR/README.md) · [Research report](../experiments/ORR/report.pdf) · [Derivations](../experiments/ORR/registry.md)
 
 [Extreme relativistic thermodynamics · E-309–319](../experiments/ET/README.md) · [Research report](../experiments/ET/report.pdf)

@@ -1,0 +1,4 @@
+PASS K1-K3 and K5
+7.4e-30 constant and affine thresholds 9.54136412627222e-22 3.3851692688303425e-27
+5.08e-29 constant and affine thresholds 9.541364124425593e-22 2.323872956846731e-26
+PASS R513

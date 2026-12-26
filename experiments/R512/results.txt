@@ -1,0 +1,7 @@
+data [5, 5, 5, 5] coefficients [5, 0, 0, 0] compatible True
+data [13, 19/2, 11/2, 41/8] coefficients [5, 5, 3, 4] compatible True
+data [6, 11/2, 21/4, 41/8] coefficients [5, 1, 0, 0] compatible False
+data [3, 9/2, 3, 31/8] coefficients [5, -5, 3, 4] compatible False
+mass, det, leading 7.4e-30 -3.719894601077512e-35 -3.7198946357557365e-35
+mass, det, leading 5.08e-29 -5.671404864994539e-31 -5.671404922256003e-31
+PASS R512
