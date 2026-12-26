@@ -41,3 +41,5 @@ Adding frequency variation gives a valid bound relative to $C_0$ by adding $\del
 As $h,\delta\to0$, the bounds vanish and the rows tend to $C_0$. Exact point gates reproduce R545. Repeating any gate row makes the four-row matrix singular; then inverse-based coefficient bounds are unavailable, and a separate feasible-set analysis is required. The compact-rectangle suprema are finite for $s>0$ and $\lambda$ in the stated interval. These bounds concern response rows only; gate calibration errors or shared reading systematics need their own joint error set. Small-response interpretation still requires the positive-square calibrated log model and the same field to explain all readings. No claim of empirical identification or scientific acceptance follows.
 
 Reproduce: `.venv/bin/python -B experiments/R549/check.py`. Source pins and full run trace are in [RUN-001.md](RUN-001.md).
+
+[Challenge 1](review.md) · [Challenge 2](review-2.md) · [Full replay](results.txt)

@@ -61,3 +61,5 @@ For $A=1/2000$ one has $A/(1/4-h)^2<1/100$ and the simpler per-hypothesis allowa
 ### AX5 · Transfer scope
 
 A clock can specify a calibrated gain, a proper-time profile and an averaging convention. The positive-response assumption must be supplied as part of the hypothesis. If a single field is required to be regular all the way to the matter-era origin, the cosine branch is forbidden even in the candidate family. R551 already allows all such competitors. Its two-component witness also needs a second independent solution on a **positive-time interval**, so a universal regular-origin condition on both components removes that generating mechanism. No observed pair of independent fields is inferred. The very long intervals in R551 remain material under either convention.
+
+[Challenge 1](review.md) · [Challenge 2](review-2.md) · [Full replay](results.txt)

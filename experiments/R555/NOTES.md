@@ -50,3 +50,5 @@ Run from the repository root with the expected Python 3.12.16 and SymPy 1.14.0:
 ```
 
 Full command output, initial failed control, and independent arithmetic replay are in [RUN-001](RUN-001.md). Source code is [check.py](check.py).
+
+[Challenge 1](review.md) · [Challenge 2](review-2.md) · [Challenge 3](review-3.md) · [Full replay](results.txt)
