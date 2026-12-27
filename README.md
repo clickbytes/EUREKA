@@ -1,5 +1,7 @@
 # EUREKA
 
+[Session 79 · A view from the top, and one correction of attribution](FINDINGS/session-79.md) · [decision 30](docs/roadmaps/DECISIONS.md)
+
 [Session 78 · Finite composition tests depend on what stays fixed](FINDINGS/session-78.md) · [P189](papers/P189/paper.pdf)
 
 [Session 77 · A unique range and the terrestrial sensitivity limit](FINDINGS/session-77.md)

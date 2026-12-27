@@ -345,3 +345,17 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Outcome:** [Session 78](../../FINDINGS/session-78.md).
 **Lesson:** check that a numerical example contains the real particle before quoting it.
 **Next:** the one-page state of STO. Reversible; the owner can reopen the material line.
+
+## 30 · 2026-12-27 · Top-down review: one outward result before any new line
+
+**Chosen:** turn the nucleosynthesis studies [R491](../../experiments/R491/NOTES.md) to [R510](../../experiments/R510/NOTES.md) into one short result that an outsider can check: how large a frozen shift of the Higgs value the first minutes allow, and how much of the Hubble tension such a shift could carry. Blind re-derivation first, then a hostile review, then a new prior-art search. No new network run.
+**Why:** it is the only result in the workspace that stands whether or not STO is right. It decides STO's last large-shift case (N12, STO pull request 127). It loses value with time: the lattice input is of November 2026 (arXiv:2611.07864), and a fit with a heavier electron and free curvature appeared in December 2026 (arXiv:2612.25042; abstract opened by two workers, its numbers by one).
+**Ranked below it.**
+2. A card of dated kill conditions for STO's optional global closure: closed space, weakening dark energy that never crosses w = −1, residual Λ below 0.42 % (STO H8). A negative Λ with a thawing axion and a collapse is in print for flat space (arXiv:2506.24011, opened by one worker). A test of sequestering against DESI was not found in a short search.
+3. Check whether the free-fall exclusion of a linear field (STO N4, marked "ours") is already printed in arXiv:2502.04432 or arXiv:2611.38373. The answer is in the [handoff](../../HANDOFF.md).
+4. One dated score sheet of the sealed numbers in the sibling labs, read-only. They are inputs here, not evidence.
+5. Housekeeping: the unpushed STO-Atlas work, STO pull request 127, stale STO worktrees.
+6. This lab's own method benchmark (H1, graph-assisted against direct derivation) was never run: run it once or retire it.
+**Odds (coordinator's estimate, not a measurement):** the result survives an independent re-derivation, about 1 in 2; it is still unpublished when finished, about 3 in 5 and falling; both, about 1 in 3.
+**Lesson:** 549 studies and 563 evidence rows have had no outside reader. More volume adds little. One statement that a stranger can check adds more.
+**Next:** a plan commit for the re-derivation, after the owner's go. It replaces the "one-page state of STO" of entry 29, which becomes the first page of that plan. Reversible. Nothing is sent to anyone and STO is not edited.
