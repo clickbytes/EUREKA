@@ -1,0 +1,97 @@
+{
+  "paper": "P189",
+  "revision": 1,
+  "state": "working-paper",
+  "assumptions": {
+    "A01": "Finite material hypothesis M_nj = a_n Lambda_j + b_n v_j with a_n,b_n >= 0 and positive mass scales Lambda_j,v_j, for prepared states n held at one definition across registered epochs or places j. Constant coefficients for each corrected whole atom in both occupations are an open author decision.",
+    "A02": "Leading isolated point Coulomb spectrum of neutral hydrogen and deuterium in 1S and 2S at held beta=alpha^2/2>0, x=m_e/m_p>0, d=m_d/m_p>1, with d free to differ at each label. Spin, motion, charge radii, line profiles and radiative terms need independent corrections or error supports.",
+    "A03": "Three ordered p labels, latent point thresholds in a held interval [m,M] with 1<m<M, independent simultaneous rectangular half-widths eps_p,eps_T,eps_F on p,T,F in registered coordinates, and corrected T free to extend by eps_T beyond the interval.",
+    "A04": "Threshold on a line T=c0+c1 p with no bound on the nuclear derivative and an otherwise unregistered nuclear excursion.",
+    "A05": "Held constant T>1, symmetric acquisition x=x_*(1 plus or minus h) with a third gate at the pivot, and a variable alpha with no independent electronic control.",
+    "A06": "One changing positive x with d>1 and beta held fixed, and level readers in proton units.",
+    "A07": "Inertial comparison through one measured kinetic difference K>0 with an unknown, unregistered momentum kick."
+  },
+  "equations": [
+    {
+      "id": "F01",
+      "model": "Finite material plane",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A01"
+      ],
+      "expression": "rank M <= 2; some middle column j and outer i,k admit one pair u,v>=0 with abs(Y_nj - u Y_ni - v Y_nk) <= S_nj + u S_ni + v S_nk for every row n",
+      "domain": "three independently released positive level boxes, centers Y and simultaneous radii S; a fourth site must lie in the same plane",
+      "check": "R607"
+    },
+    {
+      "id": "F02",
+      "model": "Point Coulomb four-label obstruction",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02"
+      ],
+      "expression": "z=x/(1+x), p=z(1-z), T=(d+x)/(1+x), F=z^2(1-1/T), rank(1,T,p,F) >= 3",
+      "domain": "0<z_1<z_2<z_3<z_4<1/2, sum z_i <= 1, any d>1 at each label",
+      "check": "R607"
+    },
+    {
+      "id": "F03",
+      "model": "Three corrected apertures",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02",
+        "A03"
+      ],
+      "expression": "w=(D1-2 eps_p)/D, T_3=m, T_1=min(M,max(m,(M-wm-2 eps_T)/(1-w))), T_2=min(M,(1-w)T_1+wT_3+2 eps_T), F_i=z_i^2(1-1/T_i), eps_*=max(0,(1-w)F_1+w F_3-F_2)/2",
+      "domain": "D1=p_2-p_1, D=p_3-p_1, 2 eps_p<min(D1,D-D1), max(z_1/z_2,z_2/z_3)<m/M, (f_3-f_1)(1-1/m)>f_2(M-m)/m^2, f_i=z_i^2",
+      "check": "R607"
+    },
+    {
+      "id": "F04",
+      "model": "One scalar reader",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02",
+        "A06"
+      ],
+      "expression": "1, x, x/(1+x), d x/(d+x) are linearly independent",
+      "domain": "d>1 and beta fixed, an interval of x or four distinct positive x labels",
+      "check": "R607"
+    },
+    {
+      "id": "F05",
+      "model": "Unbounded nuclear derivative",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02",
+        "A04"
+      ],
+      "expression": "(T s^3/2) d^2F/dp^2 = T-1+2 s q - s q^2, s=1-2z, q=z s c1/T; an intermediate slope gives an exact plane",
+      "domain": "z<1/4, pivot T=1.985, curvature negative at slope q=-1 and positive at c1=0, three sufficiently close labels inside the aperture",
+      "check": "R607"
+    },
+    {
+      "id": "F06",
+      "model": "Electromagnetic drift escape",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A02",
+        "A05"
+      ],
+      "expression": "beta(x) p(x) = kappa/(1-(x-x_*)/x'_*), x'_*=p_* (dx/dp)_*, kappa=beta_* p_*, keeps G and F on one common line",
+      "domain": "T>1 constant, F=G x(1-1/T)/beta_* in fixed electronic units, first derivative of alpha zero at the pivot",
+      "check": "R607"
+    },
+    {
+      "id": "F07",
+      "model": "Unregistered momentum kick",
+      "status": "CONDITIONAL",
+      "parents": [
+        "A07"
+      ],
+      "expression": "P=sqrt(2 mu K + K^2/c^2) reproduces the measured kinetic difference for any positive mass mu",
+      "domain": "K>0, exact relativistic recoil, kick not independently registered",
+      "check": "R607"
+    }
+  ]
+}

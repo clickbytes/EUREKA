@@ -1,0 +1,5 @@
+D2-05 sharp signed widths 17860/45681 9749/24634
+P188 equal loading and reversed loading 0.016616144605366565 0.3844167508701022
+D2-01 exterior shell and exact sign change
+D1-01 orientation and second harmonic mixing
+D6-01 common chemistry sharp collapse in 0.5672696864 0.5672696866 over 1024 extremal polynomials

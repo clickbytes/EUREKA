@@ -1,0 +1,253 @@
+
+== Level chart, row maps and orientation (paper 2, 4, 5; P188; D6-01 L1)
+PASS (4) determinant +4/3
+PASS (4) inverse M1=U-C, M2=U-C/4
+PASS negative control rejected: row map with swapped levels keeps +4/3
+PASS D6-01 (U_H,U_D,C_H,C_D) determinant -16/9 from (H1,H2,D1,D2)
+PASS D6-01 final (1,p,T,F) transform determinant +16/(9 beta^2)
+PASS negative control rejected: final transform determinant is -16/(9 beta^2)
+PASS review-gain (H,D,H*,D*) to (U_H,U_D,C_H,C_D) determinant +16/9
+PASS review-gain primitive (M,D,a,b) map determinant 1
+PASS (5) T=(d+x)/(1+x)
+PASS (5) G=beta z(1-z)
+PASS (5) F=z^2(1-1/T)
+PASS negative control rejected: (5) with F=(G-Q)/beta
+PASS negative control rejected: (5) with D reduced mass built on a different nucleus (d=1)
+PASS D6-01 L1 M_H1/U_H=1-beta p
+PASS D6-01 L1 M_D1/U_H=T-beta(p+F)
+PASS D5-03 L2 q=g d/T and q-g=g x(1-1/T)
+PASS D5-03 L2 levels 1-g,1-g/4,T-q,T-q/4
+PASS D5-01 L1 / D6-01 L8 differential gap D-H = 3 beta F U_H/4
+PASS P188/review-gain U_H=M+4a/3
+
+== Normalized columns, cone and support (paper 3; P188 L6-L7)
+PASS normalized middle column lies in the segment with one weight
+PASS unnormalized weights u=H_j(1-w)/H_i, v=H_j w/H_k
+PASS (3) residual range is exactly centre +- (S_j+u S_i+v S_k)
+PASS negative control rejected: (3) with support S_j-u S_i-v S_k
+
+== Four labels (paper 6, 7; D6-01)
+PASS f''(p)=2/(1-2z)^3
+PASS f'''(p)=12/(1-2z)^5
+PASS (6) is T times the plane residual
+PASS (6) at D=-1 is a cubic with leading term -b
+PASS (7) S=(1+2D)/(1+D)
+PASS (7) aC=b(1+D) prod z
+PASS negative control rejected: (7) with aC=-b(1+D) prod z
+PASS (7) D=(S-1)/(2-S) and 1+D=1/(2-S)
+PASS four-label rank>=3 on 285 exact samples with sum z<=1 (sample only)
+PASS D6-01 L5 S<1: J=(1-S)/(2-S), Q(0)=-prod z/(2-S), Q(p4)=(s-p4)f4>0
+PASS negative control rejected: Q(0)=+prod z/(2-S), S<1
+PASS D6-01 L5 S<1: Q convex or linear and Q'(p4)>0
+PASS D6-01 L5 S=1: J=(1-S)/(2-S), Q(0)=-prod z/(2-S), Q(p4)=(s-p4)f4>0
+PASS negative control rejected: Q(0)=+prod z/(2-S), S=1
+PASS D6-01 L5 S=1: Q convex or linear and Q'(p4)>0
+PASS D6-01 L5 S>1: J=(1-S)/(2-S), Q(0)=-prod z/(2-S), Q(p4)=(s-p4)f4>0
+PASS negative control rejected: Q(0)=+prod z/(2-S), S>1
+PASS review-sheet witness p=(9,16,21,24)/100, s=3/10, J=0, Q affine and positive on labels
+PASS [1234](Q/(t-p))=Q(t)/prod(t-p_i)
+PASS Leibniz [1234](pf)=p4 f[1234]+f[123]
+PASS k^3 Q(t)=k^3 Q(p4)+k^2 T4 Q'(p4)+k J T4^2
+PASS D6-01 L3-L5: point v_i, A and B identities on exact samples
+PASS D6-01 L3 native determinant identity, row order (1,4,i)
+PASS D6-01 L6: branch statistic >= min((m-1)f[1234]/2, k0^3 Q(p4)/M^4)>0 (samples only)
+PASS negative control rejected: v_i with +f/(T Tbar) correction
+PASS negative control rejected: minor with labels 1 and 4 exchanged keeps its sign
+PASS D6-01 L6 exact error price attained, statistic A
+PASS D6-01 L6 exact error price attained, statistic B
+PASS D6-01 L7: Q(s)=f[123] prod_{1..3}(s-p_i)>0, J<0, a root r>s
+PASS D6-01 L7: Q(p)/(r-p) is the affine -(J(p+r)+K) when Q(r)=0
+PASS D6-01 L7: T_i>1 and F_i affine in p (60 digits for the surd root)
+PASS D6-01 L8: held d, T=1+(d-1)(1-z) and dF/dz numerator z[2+2e-(3+4e)z+2ez^2]
+PASS D6-01 L8: released d, T=1/(1-F/z^2) returns F
+
+== Three labels: weight, contact, boundary and error support (paper 8-10; D5-01; review-sheet)
+PASS weight range [(H-2A)/B,(H+2A)/B] on all corner/centre errors
+PASS (8) ratio condition
+PASS (8) envelope condition
+PASS review-sheet H: printed 1.086977942940414e-5, computed 0.00001086977942940414192
+PASS review-sheet J: printed 1.086930593982715e-5, computed 0.00001086930593982715432
+PASS review-sheet w*: printed .500001690263775, computed 0.500001690263774658
+PASS review-sheet z1/z2: printed .98001066969, computed 0.98001066968612
+PASS review-sheet z2/z3: printed .98040283070, computed 0.98040283070223
+PASS review-sheet m/M: printed .98997493734, computed 0.98997493734336
+PASS review-sheet envelope: printed 1.01775307792e-8, computed 1.0177530779213e-8
+PASS T=(1.995, center unsaturated, 1.975)
+PASS review-sheet T2: printed 1.9850199661947245, computed 1.9850199661947245068
+PASS review-sheet unpriced contrast: printed 2.334894039080433e-11, computed 2.334894039080432998e-11
+PASS review-sheet contact: printed 1.1674470195402164988e-11, computed 1.1674470195402164987689e-11
+PASS paper (10) panel contact: printed 1.16745e-11, computed 1.16744702e-11
+PASS final-equations F03 contact: printed 1.16745e-11, computed 1.16744702e-11
+PASS D5-01 L6 contact: printed 1.16744701954e-11, computed 1.16744701954022e-11
+PASS unsaturated dR/dT1<0 and dR/dT3>0 over the whole box
+PASS z1/z3<m/M (constant-center descent)
+PASS no lower residual on an exact 5x13x13 lattice (corroboration only)
+PASS negative control rejected: contact built on the largest weight (H+2A)/B
+PASS negative control rejected: T3 at M instead of m is as adverse
+PASS negative control rejected: centre correction with -2C is as adverse
+PASS explicit signed print at E* is exactly rank two
+PASS print below E* is not on the line
+PASS negative control rejected: F errors with reversed signs reach the line
+PASS contact below-nominal: constant T at nominal weight has positive residual
+PASS review-sheet clipped T2: printed 1.9850149662116272, computed 1.9850149662116271446
+PASS review-sheet clipped half-width: printed 1.16837133195119e-11, computed 1.16837133195119153e-11
+PASS clipped print is exactly rank two with corrected T inside [m,M]
+PASS clipped contact minimal on an exact lattice (corroboration only)
+PASS D5-01 L9 factorisation of f[123]
+INFO ideal T=1.99 A=C=0: chord contrast 5.896902208371929384e-11 half-width 2.948451104185964692e-11
+PASS review-sheet 'ideal F cost' 2% chart, read as half-width F[]HJ/2 (the rule stated there): printed 2.948451104185965e-11, computed 2.948451104185964692e-11
+PASS D5-01 L9 about 38 orders in squared price (log10 ratio -38.13)
+PASS paper p.6: three-point price scales as aperture squared
+PASS review-sheet breakup margin: printed .0050026688453, computed 0.005002668845315904
+PASS review-sheet breakup margin: printed .0149881928651, computed 0.01498819286508229
+PASS review-sheet breakup margin: printed .0250138888889, computed 0.02501388888888889
+PASS 2+x-d=(2-T)(1+x) and margins >= .005
+PASS review-sheet 1+n-d=.005-.995x>0 at T=1.995
+PASS beta/2 electronic stress below .005
+
+== Unbounded nuclear derivative (paper 11; D5-01 L7)
+PASS (11) T s^3 F''/2 = T-1+2sw-s w^2
+PASS negative control rejected: (11) with -2sw
+PASS w=-1 curvature T-1-3s<0 and b=0 curvature T-1>0 for all z<1/4
+PASS close labels (x width 1e-4): both lines inside aperture, opposite curvature signs
+
+== Electromagnetic drift and gain (paper 12; D5-03; review-gain)
+PASS (12) F affine in G (rank two)
+PASS (12) beta(x*)=beta* and beta'(x*)=0
+PASS negative control rejected: (12) with 1+(x-x*)/x' keeps beta'(x*)=0
+PASS D5-03 tangent form equals (12)
+PASS review-gain tangent denominator 2+2/x*+(1-1/x*^2)x, pole 2x*/(1-x*)
+PASS D5-03 a''(x*)=1/(x*^2(1+x*)^2)
+PASS D5-03 L3 alias g=GT, q=Gd
+PASS D5-03 L3 q=bd+ad/T, q''=2ad/T^3
+PASS T'(x)=(1-d)/(1+x)^2
+PASS R_d=(d+x)(1+x)/x and dR/dx=1-d/x^2
+PASS D5-03 L4 da/dln x
+PASS negative control rejected: alpha increases with a heavier electron
+PASS D5-03 L5 d=T0+(T0-1)x gives T=T0 and (q/g-1)/(1-1/T0)=x
+PASS D5-03 L5 T0=1.99 keeps d<2+x at design
+PASS D5-03 L6 Rbar-R0=(x0-x-)(x+-x0)/(x- x0 x+)
+PASS D5-03 L6 Rbar/R0=1+w^2/((1-w^2)(1+x*)^2)
+PASS D5-03 L6 E_d=w/2[1-x/(d+x)-x/(1+x)]+O(w^3)
+PASS D5-03 sensitivity k: printed -6.949143675, computed -6.9491436750115
+PASS review-gain sensitivity k: printed -6.949143675011475, computed -6.9491436750114744936
+PASS negative control rejected: the two level shifts enter k with the same sign
+PASS D5-03 table E_d wide: printed .00999316743, computed 0.0099931674251801
+PASS D5-03 table E_d w_E: printed 8.59297704e-22, computed 8.59297704371e-22
+PASS review-gain table E_d wide: printed 0.0099931674251801, computed 0.0099931674251800992144
+PASS review-gain table E_d w_E: printed 8.59297704371e-22, computed 8.59297704370977e-22
+PASS D5-03 table E_T wide: printed .0000999111618, computed 9.991116178188856e-5
+PASS D5-03 table E_T w_E: printed 7.38794993e-43, computed 7.38794993257e-43
+PASS review-gain table E_T wide: printed 0.0000999111617819, computed 0.000099911161781888558871
+PASS review-gain table E_T w_E: printed 7.38794993257e-43, computed 7.38794993256917e-43
+PASS D5-03 table |k|E_d/2 wide: printed .0347219781, computed 0.03472197810301
+PASS D5-03 table |k|E_d/2 w_E: printed 2.98569160e-21, computed 2.98569160364e-21
+PASS review-gain table |k|E_d/2 wide: printed 0.0347219781030, computed 0.034721978103010494
+PASS review-gain table |k|E_d/2 w_E: printed 2.98569160364e-21, computed 2.98569160364073e-21
+PASS D5-03 table |k|E_T/2 wide: printed .000347148509, computed 0.00034714850897983
+PASS D5-03 table |k|E_T/2 w_E: printed 2.56699628e-42, computed 2.56699627726e-42
+PASS review-gain table |k|E_T/2 wide: printed 0.000347148508980, computed 0.0003471485089798295192
+PASS review-gain table |k|E_T/2 w_E: printed 2.56699627726e-42, computed 2.56699627726072e-42
+PASS review-gain nonlinear gain: slope k at pivot, o* on listed labels
+
+== One scalar reader (paper p.6, F04; D5-03 L9)
+PASS cleared combination is a cubic at most
+PASS value at -1 is c2(1-d) and at -d is c3 d^2(d-1), forcing c2=c3=0
+PASS remaining c0+c1 x vanishes identically only for c0=c1=0
+PASS rank four at four exact labels for d=2, 3/2; singular at d=1
+
+== Inertial reader and unregistered kick (paper p.6; D2-02; review-motion)
+PASS kick P=sqrt(2MD+D^2/c^2) gives exact difference D
+PASS negative control rejected: kick with -D^2/c^2
+PASS M=(P^2-d^2/c^2)/(2d) inverts the recoil energy
+PASS dM/dd=-(P^2/d^2+c^-2)/2, dM/dP=P/d
+PASS D2-02 L3 ratio v (1=H*, 2=D*)
+PASS second momentum difference leading term P^2/(2 M Gamma0^3)
+
+== D2-02 optical chart and printed engineering numbers
+PASS (H,H*,D,D*)/H*=(1-A,1,v-A-C,v)
+PASS D-H ground = v-1-C
+PASS ground chart (t,z,r)=(A,A+C,v-A-C)/(1-A)
+PASS native rows are an invertible image of (1,v,A,C)
+PASS D2-02 v: printed 1.9984640082067, computed 1.9984640082067122
+PASS review-motion v: printed 1.9984640082067122044, computed 1.9984640082067122043942
+PASS D2-02 A: printed 1.0863856936e-8, computed 1.0863856936096e-8
+PASS review-motion A: printed 1.08638569360956e-8, computed 1.08638569360955961e-8
+PASS D2-02 C: printed 2.9559630661e-12, computed 2.9559630660899e-12
+PASS review-motion C: printed 2.95596306609e-12, computed 2.95596306608986e-12
+PASS D2-02 A/C about 3675: printed 3675, computed 3675.2343
+PASS review-motion A/C: printed 3675.23432912, computed 3675.23432911707
+PASS A/C=a/j and C>0
+PASS D2-02 15 Hz in C: printed 6.60802e-23, computed 6.60802092e-23
+PASS review-motion 15 Hz in C: printed 6.6080209183e-23, computed 6.6080209182964e-23
+PASS D2-02 1e-14 on H (Hz): printed 24.66, computed 24.660614
+PASS review-motion a*1e-14: printed 24.66061413187, computed 24.66061413187035
+PASS D2-02 1e-14 on j (Hz): printed 0.00671, computed 0.00670994335
+PASS review-motion j*1e-14: printed .00670994334606, computed 0.00670994334606
+PASS D2-02 j/2 (Hz): printed 335497167303, computed 335497167303.0
+PASS D2-02 survival: printed .996643645, computed 0.996643645194
+PASS review-motion survival: printed .99664364519, computed 0.99664364519385
+PASS D2-02 phase H: printed 1801.90556043, computed 1801.90556042794
+PASS review-motion phase H: printed 1801.90556042794, computed 1801.90556042793567
+PASS D2-02 phase H*: printed 1801.90554085, computed 1801.90554085229
+PASS review-motion phase H*: printed 1801.90554085229, computed 1801.90554085229145
+PASS D2-02 phase D: printed 901.64523517, computed 901.64523516599
+PASS review-motion phase D: printed 901.64523516599, computed 901.64523516598676
+PASS D2-02 phase D*: printed 901.64523026, computed 901.64523026322
+PASS review-motion phase D*: printed 901.64523026322, computed 901.64523026321642
+PASS D2-02 H phase difference: printed -1.95756e-5, computed -1.957564422e-5
+PASS D2-02 D phase difference: printed -4.90277e-6, computed -4.902770343e-6
+PASS D2-02 relativistic fraction: printed 1.54e-18, computed 1.5407013e-18
+PASS review-motion relativistic fraction: printed 1.54070133717e-18, computed 1.54070133716672e-18
+
+== Spin loading (P188 L5; D2-02 L4; review-gain, review-motion)
+INFO hyperfine intervals are taken from experiments/R605/D5-03.md, not re-derived
+PASS H spin correction: printed 310712229.4, computed 310712229.3667
+PASS D spin correction: printed 95486632.8, computed 95486632.8407
+PASS D-H spin term: printed -215225596.5, computed -215225596.52594
+PASS negative control rejected: D-H spin term positive
+PASS nuclear spin 1/2: upper F sits 1/4 of the interval above centroid
+PASS nuclear spin 1: upper F sits 1/3 of the interval above centroid
+PASS P188 db=dH^a+dD^j-dH^j with b=a+j
+PASS D2-02 L6 dA=da/m-A dln m, dC=dj/m-C dln m (u=0)
+
+== Force and transport aliases (D2-02 L7-L9; review-motion)
+PASS D2-02 L7 A=1-1/a, v=rb/a, C=(b-1)r/a-A
+PASS v/v0=e^(W+V-U)
+PASS negative control rejected: v/v0=e^(W+U-V)
+PASS review-motion anchor equation J(a0 e^U-1)=r0 b0 e^(V+W)-r0 e^W
+PASS review-motion example J=z: anchor matrix nonsingular
+PASS review-motion J=1/z constant-D* example singular
+PASS review-motion J=1/z moving-D example nonsingular
+PASS D2-02 L8 route labels x*(1,1.01,1.02) at T=1.99 are rank three
+PASS D2-02 L8 endpoints identical, turn derivative zero, middle contrast sigma
+PASS D2-02 L9 determinant w e^w (e^w-1)^2
+PASS negative control rejected: D2-02 L9 determinant with opposite orientation
+PASS D2-02 L9 four shifted levels have rank three
+PASS D2-02 L9 unshifted levels have rank two
+PASS F->F+k a leaves acceleration unchanged
+PASS negative control rejected: F->F-k a leaves acceleration unchanged
+PASS rejected trial shifts acceleration by -2k a/(M+k) at F=0
+
+== Native marginal and gain counterexamples (review-gain)
+PASS gap rows force u=v=1/2
+PASS mass rows then require 2 M2=3 M2: no positive solution
+PASS independent-marginal fake print has rank two
+PASS gap-only gain raises rank from two to three
+
+== Revision 1 corrections after review (measured deuteron aperture, S>1 necessity)
+PASS (8) holds on [1.99,1.999]
+INFO half-width contact [1.99,1.999] 2.1673404e-11
+PASS positive contact on [1.99,1.999]
+PASS paper contact [1.99,1.999]: printed 2.167e-11, computed 2.1673404e-11
+PASS (8) holds on [1.998,1.999]
+INFO half-width contact [1.998,1.999] 2.8068599e-11
+PASS positive contact on [1.998,1.999]
+PASS paper contact [1.998,1.999]: printed 2.807e-11, computed 2.8068599e-11
+PASS measured deuteron ratio lies in [1.998,1.999] and outside [1.975,1.995]
+INFO p at x=1/1836 0.00054406948 A/p 1.8380005e-7
+INFO sum z=1.5 alias d_i ['6.95671', '5.27661', '3.97835', '3.16608'] r 0.27509085
+PASS paper: alias d_i lie between 3.16 and 6.96
+PASS sum z=1.5 counterexample: every d_i>1 and F affine in p, so rank (1,T,p,F) is two
+
+SUMMARY passed=219 failed=0

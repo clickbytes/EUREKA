@@ -1,5 +1,7 @@
 # EUREKA
 
+[Session 78 · Finite composition tests depend on what stays fixed](FINDINGS/session-78.md) · [P189](papers/P189/paper.pdf)
+
 [Session 77 · A unique range and the terrestrial sensitivity limit](FINDINGS/session-77.md)
 
 [STO-Atlas](https://github.com/clickbytes/STO-Atlas) · [55 reader questions](https://github.com/clickbytes/STO-Atlas/blob/542fd306ce64fb00f13c92e71190e4ee8c5cacc4/generated/history.md) · [Terrestrial decision](experiments/R598/TRANSFER.md)

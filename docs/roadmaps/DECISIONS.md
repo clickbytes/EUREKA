@@ -337,3 +337,11 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Outcome:** [Session 72](../../FINDINGS/session-72.md).
 **Lesson:** a new input can flip a sign assumed everywhere; recompute every response that depends on it, not only the headline one.
 **Next:** the owner decides on the STO note and on whether to tell the authors.
+
+## 29 · 2026-12-27 · Close session 78 and leave the material-level line
+
+**Chosen:** finish and publish the interrupted session, then stop extending the atomic-level test and write one page on the state of STO.
+**Why:** P189 is a conditional statement about a premise STO has not adopted, and no measurement or terrestrial drive performs it.
+**Outcome:** [Session 78](../../FINDINGS/session-78.md).
+**Lesson:** check that a numerical example contains the real particle before quoting it.
+**Next:** the one-page state of STO. Reversible; the owner can reopen the material line.

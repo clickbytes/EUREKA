@@ -1,5 +1,7 @@
 # Current checkpoint · 2026-12-26
 
+[Session 78 · Finite composition tests](FINDINGS/session-78.md) · [P189](papers/P189/paper.pdf) · last section below
+
 [Session 77 · A unique range and the terrestrial sensitivity limit](FINDINGS/session-77.md)
 
 [Session 76 · STO-Atlas, twenty measurement paths and the matched scalar rival](FINDINGS/session-76.md)
@@ -2073,3 +2075,20 @@ E-544 through E-547, R588–591, source and protocol pins, review limits and exa
 [Session report](FINDINGS/session-77.md) · [Verification, commands and full transcripts](experiments/R598/VERIFICATION.md) · [Next five decisions](experiments/R598/TRANSFER.md). Source STO 27f8d868ed16cc121bd908dd641cb5859611d6a4. EUREKA 9667142 through 6f16220, Atlas 41c166a through 542fd30, parent pin 41dd0c6. E-548 through E-554, R592–598. Seven completed analytical groups of five, 35 questions in about 140 minutes from the 12:30 UTC start through pin verification including the extended audit and overlap with regression. About 15 scoped questions per elapsed hour. No controlled speedup comparison. The historical 17 open fields remain.
 
 Next graph for Atlas only. Independent nuclear and electronic response vectors → separately held molecular gain and reference → shared signed acquisition and covariance → falsifiable null with a nonzero excitation budget → independent prediction outside the matched scalar direction or report the obstruction. **One next action** is to freeze the matrix of the KRb/Cs gain, Yb optical control and two actual material contrasts with independent charge uncertainties before fitting any gradient. A signed response alone gives no radial excitation. R587/N12 keeps its separate owner priority. No STO edits or new manuscripts.
+
+## Session 78 · Composition tests and P189 · closed 27 December 2026
+
+[Report](FINDINGS/session-78.md) · [P189](papers/P189/paper.pdf) · [R607 notes and corrections](experiments/R607/NOTES.md). E-555 to E-563, R599 to R607. STO input 27f8d868ed16cc121bd908dd641cb5859611d6a4. R599 to R606 were committed on 26 December (8660679). The session then stopped before R607 had a replay, register or report. It was completed on 27 December: draft preserved at e8339ba, then corrections. Five AI workers and one further AI reviewer. No human physics review.
+
+~~~sh
+for n in 599 600 601 602 603 604 605 606 607; do .venv/bin/python -B experiments/R$n/check.py; done
+export PATH="$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:$PATH"
+sh tools/render.sh P189
+.venv/bin/python tools/atlas_coverage.py --write
+.venv/bin/python tools/check.py --analytical --write
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Open: whether STO assigns constant coefficients to excited whole atoms (author's decision); no terrestrial drive or measurement for the test; unit and parent annotations missing in P189; full text of Parthey 2010 not opened. The local STO-Atlas submodule holds two unpushed commits on research/shared-composition and eight untracked files. They were left untouched and the parent pin is unchanged. STO pull request 127 is still open.
+
+**Next action.** Write a one-page account of the state of STO (excluded, open, what would make it predict something) before opening another measurement design.

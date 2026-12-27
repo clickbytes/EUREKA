@@ -1,0 +1,5 @@
+D5-01 positive inverse and D6-01 reader orientation PASS
+D6-01 quartic coefficients and variable coupling rival PASS
+D2-05 calibrated positive recoil transfer PASS
+D5-03 independent centroid and arithmetic gap PASS 95486632.84073333
+P188 equal ratio cost 2/3 and common corrected middle PASS

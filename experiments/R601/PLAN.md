@@ -1,0 +1,11 @@
+# R601 · Can the historical material comparison test one common charge under shared systematics?
+
+Session 78, E-557. EUREKA 44717d0, STO 27f8d868ed16cc121bd908dd641cb5859611d6a4 S2–S3 and N1. Retrospective. The four Wagner Table 3 centers and released errors, R600 analytical prices and common-direction argument were inspected. Freeze this specific material question before pricing additional acquisition models. Use the same signed projections and dimensionless reference charges. No new sample generation or numerical fit.
+
+1. D2-05. Replace marginal rectangles by an explicit shared instrument support for the four Earth and Sun entries. Inspect whether primary systematics allow a signed common price. Derive a sharp residual interval in the held response model and exhibit an alias without it.
+2. D6-01. Use the Be, Ti and Al material dictionary and shared film. Can one-composition alignment survive a joint deterministic uncertainty on the nominal strong and electromagnetic derivatives? Find a sharp per-reader response-ratio certificate for all coating corners and test whether a published charge table can hold the signs.
+3. D1-01. Determine exactly what the rotating balance measures under a common vector offset and an azimuth-dependent gain. Recover the response from observable quadratures or a transfer obstruction. Seek one documented reversal and a rival synchronized in phase.
+4. D2-01. Remove a shared point Earth. Work out the directional cost of a finite spherical laboratory source and a displaced exterior monopole with ordinary horizontal acceleration. Can Earth and Sun projections be pooled if the radial kernels change?
+5. P188. For a common unknown material ratio across two sources, derive a closed rejection rule with a shared signed nuisance and arbitrary relative widths, including poles and zero columns. Establish when a second source sharpens the exclusion. Construct joint failure after both individual acquisitions pass.
+
+Exclude signs selected from the desired response and calibration through the test signal. Cite original experimental reports by precise location. Keep exact witnesses and falsifiers, both unit conventions, exposure masks, missing inputs, L0 to L10 and internal review. Stop at a sharp conditional bound or an explicit transfer gap on each item. R587/N12 scheduling independent.
