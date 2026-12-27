@@ -27,7 +27,7 @@ Each roadmap is one iteration. It has one question, gates with stop rules, and a
 | 21 | Does free fall toward the Sun bound N4, and what does annihilation do to the quadratic field? | [R468](../../experiments/R468/PLAN.md) to [R472](../../experiments/R472/PLAN.md) | finished: the linear scenario is excluded by about 10⁵; the quadratic one loses some agreement at nucleosynthesis |
 | 22 | Can STO's own text rescue the linear scenario, and what can be cited? | [R473](../../experiments/R473/PLAN.md) to [R477](../../experiments/R477/PLAN.md) | finished: no rescue; one published bound found; notes prepared for the owner |
 | 23 | Do the last two unreviewed notes hold? | [R478](../../experiments/R478/PLAN.md), [R479](../../experiments/R479/PLAN.md) | finished: one holds; one claim withdrawn |
-| 24 | How much of the Hubble tension can a frozen shift of the Higgs value carry, and what would end the global closure? | [R609](../../experiments/R609/PLAN.md) to [R615](../../experiments/R615/PLAN.md) | planned on 2026-12-27 |
+| 24 | How much of the Hubble tension can a frozen shift of the Higgs value carry, and what would end the global closure? | [R609](../../experiments/R609/PLAN.md) to [R615](../../experiments/R615/PLAN.md) | planned on 2026-12-27; finished the same day: a ceiling of 1.70 km/s/Mpc in one stated case and none in the others; one dated, conditional test of the closure; benchmark retired |
 
 Why each one was chosen: [decision log](DECISIONS.md).
 

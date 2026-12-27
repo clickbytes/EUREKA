@@ -181,5 +181,31 @@ check("negative control: a local value equal to the baseline would make every sh
 check("negative control: with the CMB-alone slope the LBT top would read 44 %, not 34 %", abs(100 * frac(1.00, S_CMB) - 43.9) < 0.3, f"{100 * frac(1.00, S_CMB):.1f} %")
 check("negative control: holding omega_m fixed instead of Omega_m gives slope 1 - gamma, not 1.5", abs((1 - GAMMA) - 0.75) < 0.02, f"{1 - GAMMA:.3f}")
 
+# Added after the referee report on P190 (review-paper.md).
+# Upper edges per neutron-proton input, LBT helium, central response, moving baryon density, in per cent
+# (referee's re-analysis of R509/results.json; the row 1.71 is the "any input" row of R509, 2.49 the "all inputs" row).
+PER_INPUT = {1.71: (0.70, 0.68, 1.00, 0.97), 1.87: (0.59, 0.57, 0.79, 0.77),
+             2.05: (0.50, 0.49, 0.64, 0.62), 2.49: (0.37, 0.36, 0.43, 0.42)}
+check("every LBT ceiling is set by the lowest neutron-proton input, 1.71 MeV",
+      all(max(PER_INPUT, key=lambda q: PER_INPUT[q][i]) == 1.71 for i in range(4)) and max(PER_INPUT[1.71]) == ceil_lbt,
+      f"largest entry {max(PER_INPUT[1.71]):.2f} % at 1.71 MeV")
+check("ceiling if the input were 2.05 MeV", abs(dH(max(PER_INPUT[2.05]), S_TOP) - 1.09) < 0.01,
+      f"{max(PER_INPUT[2.05]):.2f} % -> {dH(max(PER_INPUT[2.05]), S_TOP):.2f} km/s/Mpc; at 2.49 MeV {max(PER_INPUT[2.49]):.2f} % -> {dH(max(PER_INPUT[2.49]), S_TOP):.2f}")
+need_low = 100 * (pow(H0_LOCAL / H0_BASE, 1 / 1.50) - 1)  # the slope as quoted, 1.50
+check("shift needed for the whole gap at the derived slope 1.50", abs(need_low - 4.83) < 0.02, f"{need_low:.2f} %")
+left = H0_LOCAL - H0_BASE - dH(ceil_lbt, S_TOP)
+se_free = [left / sqrt(H0_LOCAL_ERR**2 + e**2) for e in (0.69, 0.86)]
+check("distance left to SH0ES with the H0 error of fits that leave the electron mass free (0.69 to 0.86)",
+      abs(se_free[0] - 2.99) < 0.03 and abs(se_free[1] - 2.71) < 0.03, f"{left:.2f} km/s/Mpc = {se_free[0]:.2f} to {se_free[1]:.2f} standard errors")
+check("gap with the baseline that includes supernovae (68.39)", abs((H0_LOCAL - 68.39) - 4.78) < 1e-9,
+      f"{H0_LOCAL - 68.39:.2f} km/s/Mpc; rise at 1.00 % and the largest slope {68.39 * ((1 + ceil_lbt / 100) ** S_TOP - 1):.2f}")
+
+# The slopes have their own script; run it so that this file is the single entry point.
+import subprocess
+from pathlib import Path
+_r = subprocess.run([sys.executable, "-B", str(Path(__file__).with_name("slopes_check.py"))], capture_output=True, text=True)
+_last = _r.stdout.strip().splitlines()[-1] if _r.stdout.strip() else "no output"
+check("slopes_check.py passes (control slope against the published 3.23, published rows)", _r.returncode == 0 and _last == "PASS R611 slopes", _last)
+
 print("PASS R611" if ok else "FAIL R611")
 sys.exit(0 if ok else 1)

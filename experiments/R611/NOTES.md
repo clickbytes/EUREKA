@@ -64,3 +64,13 @@ The first version of this note is in commit e68dea3. The [review](review.md) req
 5. With H0DN the shares fall by 6 %, not by a tenth.
 
 Also added from the review: the dependence on the local value (verdict 6), the definition of "frozen", the EMPRESS limit, the cut on small shifts, and the size of correlated effects at recombination.
+
+## After the review of the paper (2026-12-27)
+
+Added by the coordinator. A second referee read [P190](../../papers/P190/paper.pdf) and required six changes ([report](review-paper.md)). All were made in the paper before it was committed. Three of them change what this note says above.
+
+1. **The ceiling has a third condition: the neutron-proton input.** The four inputs are 1.71, 1.87, 2.05 and 2.49 MeV for the quark-mass part of the neutron-proton mass difference. Every "any input" entry with LBT helium is set by the lowest, 1.71 MeV, which is the value 1.87 less its error 0.16. Per input, the upper edges in per cent (Weinberg PRIMAT, Weinberg NACRE II, KSW PRIMAT, KSW NACRE II) are 0.70, 0.68, 1.00, 0.97 at 1.71; 0.59, 0.57, 0.79, 0.77 at 1.87; 0.50, 0.49, 0.64, 0.62 at 2.05; 0.37, 0.36, 0.43, 0.42 at 2.49 (the referee's re-analysis of R509/results.json). At 2.05 MeV the ceiling would be 0.64 % and 1.09 km/s/Mpc. An input below 1.71 MeV was not run and would allow more. So the headline reads: **with LBT helium, the central lattice response and an input not below 1.71 MeV**, at most 1.00 % and, at slopes up to 2.48, at most 1.70 km/s/Mpc.
+2. **The whole gap needs 2.90 to 4.83 %** at the three slopes carried (2.48, 1.83, 1.50), and 2.65 % at the largest slope ever published, 2.71. "2.65 to 3.94 %" left out the lowest slope. A scan that settles it should reach 5 %.
+3. **Curved fits.** The eight fits with free curvature give 1.48 to 2.07 against the flat baseline; 1.40 is one of them with a curved baseline. The slope 1.50 assumes flat space and is not a lower bound.
+
+Also added: only the KSW counting loses its ceiling within one response error (Weinberg keeps 0.76 and 0.74 %), and with PDG helium Weinberg with PRIMAT keeps 0.93 %. With the error on H0 of fits that leave the electron mass free (0.69 to 0.86) the distance left to the local value is 3.0 to 2.7 standard errors, against 3.7 with unchanged errors. The scan used the first lattice conversion (R506); R609 and R610 check it and do not enter the table. check.py gained five checks for these statements and now also runs slopes_check.py ([RUN-001.md](RUN-001.md), third run).

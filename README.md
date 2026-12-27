@@ -1,5 +1,7 @@
 # EUREKA
 
+[Session 80 · A ceiling from the first minutes, and what could end the global closure](FINDINGS/session-80.md) · [P190](papers/P190/paper.pdf) · [state of STO in Polish](docs/STAN-STO-PL.md)
+
 [Session 79 · A view from the top, and one correction of attribution](FINDINGS/session-79.md) · [decision 30](docs/roadmaps/DECISIONS.md)
 
 [Session 78 · Finite composition tests depend on what stays fixed](FINDINGS/session-78.md) · [P189](papers/P189/paper.pdf)

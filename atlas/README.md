@@ -2216,6 +2216,24 @@ graph TD
     P189_A02 --> P189_F06
     P189_A05 --> P189_F06
     P189_A07 --> P189_F07
+    P190_A01 --> P190_F01
+    P190_A02 --> P190_F01
+    P190_A05 --> P190_F01
+    P190_A05 --> P190_F02
+    P190_A06 --> P190_F02
+    P190_A05 --> P190_F03
+    P190_A06 --> P190_F03
+    P190_A03 --> P190_F04
+    P190_A01 --> P190_F05
+    P190_A04 --> P190_F05
+    P190_F01 --> P190_F06
+    P190_F03 --> P190_F06
+    P190_A03 --> P190_F06
+    P190_A04 --> P190_F06
+    P190_A05 --> P190_F06
+    P190_F01 --> P190_F07
+    P190_A03 --> P190_F07
+    P190_A04 --> P190_F07
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4923,3 +4941,22 @@ graph TD
 | F05 | Unbounded nuclear derivative | CONDITIONAL | (T s^3/2) d^2F/dp^2 = T-1+2 s q - s q^2, s=1-2z, q=z s c1/T; an intermediate slope gives an exact plane | z<1/4, pivot T=1.985, curvature negative at slope q=-1 and positive at c1=0, three sufficiently close labels inside the aperture | R607 |
 | F06 | Electromagnetic drift escape | CONDITIONAL | beta(x) p(x) = kappa/(1-(x-x_*)/x'_*), x'_*=p_* (dx/dp)_*, kappa=beta_* p_*, keeps G and F on one common line | T>1 constant, F=G x(1-1/T)/beta_* in fixed electronic units, first derivative of alpha zero at the pivot | R607 |
 | F07 | Unregistered momentum kick | CONDITIONAL | P=sqrt(2 mu K + K^2/c^2) reproduces the measured kinetic difference for any positive mass mu | K>0, exact relativistic recoil, kick not independently registered | R607 |
+
+## [P190](../papers/P190/paper.pdf) · revision 0
+
+- **A01** A shift d = delta v / v of the Higgs value with the strong scale, the fine-structure constant and the Yukawa couplings fixed: m_e and the light quark masses scale as v, the Fermi constant as v^-2. Holding the strong scale fixed is a choice; fixing the strong coupling at high energy instead is not covered.
+- **A02** The shift is frozen: present at nucleosynthesis and not larger at recombination, f <= 1. For a field with a quadratic coupling this needs a positive coupling; the frozen value is the one after electron-positron annihilation.
+- **A03** The lattice response of arXiv:2611.07864v2, table II, at the physical point, in its two power countings (Weinberg, KSW), not averaged; m_q proportional to the pion mass squared at leading order. The lattice response holds the strange-quark mass fixed.
+- **A04** The nucleosynthesis scan of dossiers R507 and R509: two rate sets (PRIMAT, NACRE II), four values of the quark-mass part of the neutron-proton mass difference (1.71, 1.87, 2.05, 2.49 MeV), helium 0.2458 +- 0.0013 (LBT) or 0.245 +- 0.003 (PDG), D/H = (2.513 +- 0.028)e-5, each observable within 1.96 combined errors separately, constant shifts up to +-1.20 per cent computed at five values and interpolated, baryon density following the electron mass.
+- **A05** At recombination only the electron mass matters, and the Hubble constant inferred from the microwave background with galaxy distances follows it with a slope read from published fits or derived by scaling.
+- **A06** Flat LambdaCDM for the derived slopes; round Planck-like densities omega_m = 0.1424, omega_b = 0.02237, omega_r = 4.18e-5, drag redshift 1059.9.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Chain from the allowed shift to the Hubble constant | CONDITIONAL | Delta H0 = H_b ((1 + f d_max)^s - 1), f <= 1 | H_b = 68.17 km/s/Mpc (DESI DR2 with the microwave background, flat LambdaCDM); d_max in the range of the scan, &#124;d&#124; <= 0.012; s = 1.50, 1.83, 2.48 (2.71 quoted); f is the shift at recombination divided by the shift left after the first minutes; km/s/Mpc | R611 |
+| F02 | Slope along the microwave-background direction | CONDITIONAL | d ln h / d ln m_e = 3.18 with omega_b and omega_m proportional to m_e and the distance to last scattering proportional to 1/m_e | flat LambdaCDM, microwave background alone; published value 3.23 (arXiv:2007.03381, Eq. 8); not allowed by galaxy distances; dimensionless | R611 |
+| F03 | Slope with the galaxy distance scale fixed | CONDITIONAL | d ln r_d = -(1 - g) d ln m_e - g d ln omega_m, g = -d ln G / d ln y = 0.249, G(y) = integral_0^1 dx / sqrt(3 (1 + R_d x)(1 + y x)), y = omega_m a_d / omega_r; with Omega_m and h r_d fixed d ln h / d ln m_e = (1 - g)/(1 - 2 g) = 1.50 | y = 3.21, R_d = 3 omega_b a_d / (4 omega_gamma) unchanged when omega_b is proportional to m_e; dimensionless; flat space assumed, so 1.50 is not a lower bound (published curved fits: 1.48 to 2.07, and 1.40 with a curved baseline) | R611 |
+| F04 | Lattice two-nucleon response, second derivation | CONDITIONAL | K_D = d ln B_D / d ln m_q = -1.74 +- 0.30 (Weinberg), -0.77 +- 0.58 (KSW); K_as = d ln &#124;a_s&#124; / d ln m_q = -3.24 +- 0.50, -7.06 +- 1.25 | physical pion mass, fixed strong scale and strange-quark mass; first conversion (R506): -1.72, -0.76, -3.20, -6.96; dimensionless | R609 |
+| F05 | Helium response to a shift of v | CONDITIONAL | d ln Y_p / d ln v = A + B K_D with (A, B) = (-1.76, 0.70) from the network, (-1.67, 0.60) from a freeze-out estimate, (-1.80, 0.68) from a published sensitivity table | neutron-proton input 2.05 MeV, small shifts, baryon-to-photon ratio and gravity fixed; for deuterium only sign and order of magnitude agree; dimensionless | R610 |
+| F06 | Ceiling where one exists | CONDITIONAL | d_max = 1.00 per cent implies Delta H0 <= 1.70 (s = 2.48), 1.25 (s = 1.83), 1.03 (s = 1.50) km/s/Mpc | LBT helium 0.2458 +- 0.0013, central lattice response, neutron-proton input not below 1.71 MeV (the entry is set by 1.71; at 2.05 MeV d_max = 0.64 per cent and the rise is 1.09), largest entry over two power countings and two rate sets; slopes up to 2.48; per-observable cuts, not a joint likelihood | R611 |
+| F07 | Obstruction to a general bound | CONDITIONAL | no ceiling below 1.20 per cent for KSW within one response error, nor for three of four central entries with the PDG helium average; the whole gap needs d = (73.17/68.17)^(1/s) - 1 = 2.90 to 4.83 per cent for s from 2.48 to 1.50 (2.65 at 2.71), which was never run | edge of the scan 1.20 per cent; local value 73.17 +- 0.86 km/s/Mpc; 1.70 km/s/Mpc is 34 per cent of that gap, 32 per cent of the gap to 73.50 and 77 per cent of the gap to 70.39 | R611 |

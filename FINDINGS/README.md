@@ -1,5 +1,7 @@
 # Research findings
 
+[Session 80 · A ceiling from the first minutes, and what could end the global closure](session-80.md) · E-565–571 · [P190](../papers/P190/paper.pdf) · [Ceiling](../experiments/R611/NOTES.md) · [Closure card](../experiments/R612/CARD.md) · [Sibling score sheet](../experiments/R614/NOTES.md)
+
 [Session 79 · A view from the top, and one correction of attribution](session-79.md) · E-564 · [Printed exclusion of a linear field](../experiments/R608/NOTES.md)
 
 [Session 78 · Finite composition tests depend on what stays fixed](session-78.md) · E-555–563 · [P189](../papers/P189/paper.pdf) · [Bound-state scope](../experiments/R603/NOTES.md) · [Three-state budget](../experiments/R606/NOTES.md)
