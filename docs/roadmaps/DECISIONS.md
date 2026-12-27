@@ -369,3 +369,15 @@ R434 found, inside one model, that the drift cannot exceed 2.0 × 10⁻¹⁶ √
 **Odds (coordinator's estimate):** some case allows 2.9 % or more, about 1 in 4. The linear helium response alone would stop near 1.3 % with the PDG average; deuterium and the non-linear response decide the rest.
 **Lesson:** the first version of the headline was wrong in five places and the paper in six more, all found by referees who were told to attack them. A result of this lab should not reach the owner before that step.
 **Owner's decisions, unchanged:** STO pull request 127; the four text notes for STO in the session report; any outside reader; removal of the old worktrees listed in the handoff. Reversible. Nothing is sent to anyone and STO is not edited.
+
+## 32 · 2026-12-27 · The owner's four decisions after session 80
+
+**Asked and answered.** The coordinator first listed four decisions without a recommendation. The owner sent the list back. Asked again with one recommendation each, the owner answered: merge STO pull request 127; yes to the text corrections in STO; no physicist for now, but the README may speak of it; yes to removing the old working copies.
+**Done.**
+1. STO pull request 127 merged (STO `main` 2bc1e7a2); local tests pass.
+2. The corrections went in as STO pull request 128 (STO-CORR-08 to 10), with a [separate review](../../FINDINGS/session-80-sto-notes-review.md) and local tests before the merge (STO `main` 5220b139).
+3. A section "If you are a physicist" opens the [README](../../README.md). It names one document, [P190](../../papers/P190/paper.pdf), its known gap and how to answer. Nothing is sent to anyone.
+4. Thirteen old working copies of STO and of the coordinator repository were removed with `git worktree remove` after a live check that every commit is inside a branch on GitHub. 39 GB were freed. All branches remain.
+**Corrections to the coordinator's own report.** "About 54 GB" was an addition error; the copies held about 40 GB. "Two hold one uncommitted file each" was wrong: one held an empty lock file of 21 December, the other a nested working copy that was itself clean.
+**Lesson.** A list of decisions without a recommendation is a bare menu, which entry 1 of this log already ruled out. The review of the STO notes again found faults in a first draft (six), so the rule of entry 31 holds for text handed to STO too.
+**Next, unchanged from entry 31:** the plan commit for roadmap 25, the scan to 5 %. When its result is in, the README section and P190 are updated, and the question of an outside reader goes back to the owner. Each further merge to STO `main` still needs the owner's yes.

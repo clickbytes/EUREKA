@@ -1,5 +1,19 @@
 # EUREKA
 
+## If you are a physicist
+
+No physicist has read any result in this repository. Every review so far is by AI referees, and they have been wrong before: the first version of the result below had five faults and its paper six more, all found only when a second referee was told to attack it. Nothing has been sent to anyone. This section is the only invitation.
+
+If you have twenty minutes, one document is worth them: **[P190](papers/P190/paper.pdf)**, six pages. It asks how much of the Hubble tension a shift of the Higgs value can carry if the shift was already there in the first minutes, given helium and deuterium. The answer is at most 1.70 km/s/Mpc, and only under three stated conditions.
+
+- **Its known gap.** The nucleosynthesis scan stops at a shift of 1.20 %. The whole tension would need 2.9 to 4.8 %. A scan to 5 % is the next planned step ([decision 31](docs/roadmaps/DECISIONS.md)), so the paper will change.
+- **What would help most.** Is the chain from the allowed shift to the Hubble constant sound without a fit? Is this use of the lattice result of arXiv:2611.07864 already in print? Is the tuned free-fall case of [R613](experiments/R613/NOTES.md) printed somewhere we did not look?
+- **How to answer.** Open an issue in this repository. A one-line "this is wrong because" is welcome.
+
+The theory under audit is in [another repository](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY). It fixes no number by itself, and it says so. A [one-page state of it](docs/STAN-STO-PL.md) exists in Polish.
+
+## Latest sessions
+
 [Session 80 · A ceiling from the first minutes, and what could end the global closure](FINDINGS/session-80.md) · [P190](papers/P190/paper.pdf) · [state of STO in Polish](docs/STAN-STO-PL.md)
 
 [Session 79 · A view from the top, and one correction of attribution](FINDINGS/session-79.md) · [decision 30](docs/roadmaps/DECISIONS.md)

@@ -2140,3 +2140,25 @@ Old worktrees beside the labs, listed and not removed (owner's decision; two hol
 Open: whether any case allows a shift of 2.9 % or more (not scanned); a neutron-proton input below 1.71 MeV (not run); the EMPRESS helium value (not evaluated); a fit of a frozen shift to the microwave background (no Boltzmann code here); no published fit of the closure's own universe. For the author of STO: the four notes at the top of the session report, and pull request 127. An outside reader is still the owner's decision.
 
 **Next action.** A plan commit for roadmap 25: replay the network of R507 and R509 up to +5 % for the cases that reach the edge at 1.20 %, with one neutron-proton input below 1.71 MeV, fail conditions written first and a second worker to review the run.
+
+## Session 80, the owner's decisions · 27 December 2026, evening
+
+[Decision 32](docs/roadmaps/DECISIONS.md) · [addendum to the report](FINDINGS/session-80.md) · [review of the STO notes](FINDINGS/session-80-sto-notes-review.md). Branch docs/session-80-decisions from b79467b. No evidence ID changes. No new physics.
+
+~~~sh
+gh pr merge 127 --repo clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY --merge --match-head-commit eddc4b41c4e7fb2d145ba3dc5c8072c469170201
+gh pr merge 128 --repo clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY --merge --match-head-commit 5f47d01f88ca05d4babbedf424e285ce28c26334
+../RESEARCH-INFRA/workstation/sto-ci.sh main      # PASS at 2bc1e7a2 and at 5220b139, 234 passed, 2 skipped
+git -C ../SPECIAL-THEORY-OF-OBJECTIVITY worktree remove <path>      # twelve top-level copies and one nested
+git -C ../clickbytes worktree remove ../clickbytes-NEXT96-plan
+~~~
+
+STO `main` is now 5220b139b6959369a3b0ad56db21306278891631. It contains STO-CORR-07 (pull request 127) and STO-CORR-08 to 10 (pull request 128). The STO work was done in a fresh clone outside the labs; the local STO clone was not touched and its `origin/main` is still stale. This lab's pins and every "STO read at" line of session 80 still name 7933ea2d, the revision that was read.
+
+Corrections to the section above: the old working copies held about 40 GB, not 54 (39 GB were freed). Neither of the two marked "dirty" held unsaved work: one had an empty lock file of 21 December (`campaign.scheduler.lock`, not held by any process), the other a nested working copy that was itself clean. Before removal each HEAD was checked against the live branch list of GitHub, not only the local copy of it. Git refused nothing; no force was used. Removed: STO-MGREL05-history, STO-MGREL05-worktree, STO-NEXT96-analysis (with the nested STO-NEXT-N), STO-next-decision-G, STO-next-decision-G-modes, STO-NEXT-E3, STO-next-geometry-E4E5, STO-NEXT-M, STO-NEXT-MP, STO-NEXT-N-full, STO-NEXT-N-supplement, STO-r3-tranche-routing, clickbytes-NEXT96-plan. Local and remote branches remain.
+
+The README opens with "If you are a physicist". It is a standing invitation and the only one: nothing was sent. Keep it current when the headline of P190 changes.
+
+Open, unchanged: the scan to 5 %; an outside reader, which goes back to the owner after that scan.
+
+**Next action.** The plan commit for roadmap 25, as written at the end of the section above.
