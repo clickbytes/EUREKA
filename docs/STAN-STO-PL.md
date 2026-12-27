@@ -41,8 +41,13 @@ Na 11 mierzonych wielkości, licząc łagodniej: 5 leży w granicach 1 odchyleni
 - Ustalenie przez autora, do czego pole się sprzęga (liczba c w STO jest zostawiona otwarta).
 - Dopasowanie do danych Wszechświata z hipotezy opcjonalnej. Wymaga programu, którego w EUREKA nie uruchamiamy.
 
-## Decyzje, które należą tylko do właściciela
+## Decyzje właściciela z 27 grudnia 2026
 
-- scalenie prośby 127 w STO (jej podstawa została w tej sesji wyprowadzona drugi raz i się zgadza),
-- cztery poprawki w tekście STO wypisane na początku raportu sesji,
-- czy pokazać cokolwiek fizykowi.
+- Prośba 127 w STO została scalona. Jej podstawa była w tej sesji wyprowadzona drugi raz i się zgadza.
+- Trzy poprawki tekstu STO zostały scalone (prośba 128): błąd przepisania liczby w `docs/decision-o5.md`, uczciwe przypisanie autorstwa przy wierszu N4 i notka przy wierszu N12 o tym, ile taka zmiana może dać w sporze o tempo rozszerzania. Osobny recenzent AI znalazł w pierwszej wersji tych poprawek sześć usterek; naprawiono je przed scaleniem.
+- Fizykowi na razie niczego nie pokazujemy. Na początku pliku [README](../README.md) jest stałe zaproszenie dla fizyka: jedna praca do przeczytania (P190), jej znana luka i sposób odpowiedzi. Nic nie zostało wysłane.
+- Stare kopie robocze STO zostały usunięte (39 GB). Wszystkie gałęzie zostały na GitHubie.
+
+## Co dalej
+
+Powtórzyć obliczenie pierwszych minut dla zmian do 5 %. Potem praca P190 dostanie jasny wniosek i pytanie o czytelnika z zewnątrz wraca do właściciela. Każde kolejne scalenie do głównej gałęzi STO nadal wymaga osobnego „tak”.

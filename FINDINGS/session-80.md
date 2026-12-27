@@ -62,3 +62,12 @@ The local STO-Atlas work was pushed without changing its content: `research/shar
 - No scan beyond 1.20 %.
 - No evaluation of the EMPRESS helium value.
 - Nothing was sent to anyone. STO pull request 127 is still open.
+
+## After the owner's decisions (27 December 2026, evening)
+
+The owner answered four questions. Details and commands are in the [handoff](../HANDOFF.md) and in [decision 32](../docs/roadmaps/DECISIONS.md).
+
+1. **STO pull request 127 is merged** (STO `main` 2bc1e7a2). Its head had passed STO's local tests on 25 December; `main` passed them again after the merge.
+2. **The notes for STO are merged as STO-CORR-08 to 10** (pull request 128, STO `main` 5220b139): the misquoted error in `decision-o5.md`, the attribution at N4, and a note at N12 on the Hubble constant, marked as a result transferred from this lab. A [separate referee](session-80-sto-notes-review.md) required six changes to the first draft, among them twelve links that did not resolve and a missing slope condition; all were made before the merge. The printed value 7.3 (+3.0/−3.4) was read a second time, from the text layer of the source PDF.
+3. **No physicist is contacted for now.** The [README](../README.md) carries a standing invitation with the one document worth reading and its known gap. Nothing was sent.
+4. **The old working copies are removed.** Two statements in this session's handoff were wrong: they held about 40 GB, not 54, and neither held unsaved work (one empty lock file; one nested copy, itself clean).
