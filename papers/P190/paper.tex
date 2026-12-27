@@ -1,0 +1,147 @@
+\documentclass[11pt]{article}
+\newcommand{\paperid}{P190 / REVISION 0}
+\input{../style.tex}
+\usepackage{booktabs,array,fancyhdr,url}
+\pagestyle{fancy}\fancyhf{}\cfoot{\thepage}
+\lhead{\sffamily\bfseries\color{sea} EUREKA \quad / \quad P190}
+\rhead{\small\sffamily A CEILING FROM THE FIRST MINUTES}
+\setlength{\headheight}{15pt}
+\newcommand{\panel}[1]{\par\medskip\noindent\colorbox{sea!7}{\parbox{0.965\linewidth}{\vspace{4pt}#1\vspace{4pt}}}\par}
+\newcommand{\kms}{\,\mathrm{km\,s^{-1}\,Mpc^{-1}}}
+\begin{document}
+\thispagestyle{plain}
+\banner{WORKING PAPER / 27 DEC 2026}
+\titleline{How much of the Hubble tension can a frozen shift of the Higgs value carry?}
+\textsf{A ceiling from helium and deuterium, with the conditions under which it exists}
+
+\heading{Abstract}
+Fits to the microwave background and galaxy distances move toward the local value of the Hubble constant if the electron was heavier at recombination. One way to make it heavier is a larger Higgs value $v$, with the strong scale, the fine-structure constant and the Yukawa couplings unchanged. If that shift was already present in the first minutes, helium and deuterium limit it. We combine an earlier nucleosynthesis scan that uses the 2026 lattice result for the deuteron with the slope of the inferred Hubble constant against the electron mass. With the 2026 helium value, the central lattice response and a neutron-proton input not below $1.71$ MeV, the shift is at most $1.00\,\%$. With the largest slope published for a fit with DESI data the Hubble constant then rises by at most $1.70\kms$, from $68.17$ to $69.87$. Within one error of the lattice response one of its two power countings (KSW) has no limit inside the scan, and with the older helium average three of the four cases have none. No shift inside the scan reaches the SH0ES value $73.17$. No fit and no new network run was made, and no physicist has reviewed this note.
+
+\heading{What would distinguish the answers?}
+A shift of $v$ moves the electron mass and the quark masses together. The quark masses change the neutron-proton mass difference and the binding of the deuteron, so the first minutes see the shift more sharply than recombination does. The question is whether the shift that the first minutes allow is large enough to matter for the Hubble constant. We call a shift \emph{frozen} if it was already there in the first minutes and did not grow afterwards. Three numbers decide the question: the allowed shift $d_{\max}$; the factor $f$, the shift at recombination divided by the shift left after the first minutes; and the slope $s=d\ln H_0/d\ln m_e$.
+
+\panel{\textbf{Decision for the author of STO.} In the STO list, row N12, the one case left with a large early shift is a field whose effect on $v$ grows with the square of the field. Is that shift meant to be frozen from the first minutes to recombination, with a positive coupling? If so, this note bounds what it can do for the Hubble constant in one stated case and shows where no bound exists.}
+
+\heading{Words and symbols}
+$H_0$ is today's expansion rate. The \emph{local} value is $73.17\pm0.86\kms$ [5]; the value inferred in the standard model from the microwave background with DESI galaxy distances is $H_b=68.17\pm0.28$ [3]. Their difference, $5.00\pm0.90$, is the \emph{gap}. $d=\delta v/v$ is the shift, dimensionless and quoted in per cent. $\omega_m=\Omega_m h^2$ and $\omega_b$ are the physical densities of matter and baryons, $h=H_0/(100\kms)$, $a$ the scale factor, $r_d$ the sound horizon at the drag epoch $a_d$. $Y_p$ is the helium mass fraction and D/H the deuterium abundance. $K_D=d\ln B_D/d\ln m_q$ and $K_{as}=d\ln|a_s|/d\ln m_q$ are the responses of the deuteron binding energy and of the singlet scattering length to the light quark mass.
+
+\heading{Evidence and assumptions}
+\begin{description}\setlength{\itemsep}{0pt}
+\item[A01] A shift of $v$ with the strong scale, $\alpha$ and the Yukawa couplings fixed: $m_e\propto v$, $m_q\propto v$, $G_F\propto v^{-2}$ [1]. Holding the strong scale fixed is a choice: if the strong coupling is fixed at high energy instead, a shift of $v$ also moves the strong scale through the heavy-quark thresholds, and that case is not covered.
+\item[A02] The shift is frozen: present at nucleosynthesis and not larger at recombination, $f\le1$. For a field with a quadratic, positive coupling this holds because its oscillation only loses amplitude as the Universe expands (Section 5); for other models it is an assumption.
+\item[A03] The lattice response of [2], table II, in two ways of organising the nuclear-force calculation (the Weinberg and KSW power countings). They give different answers and are not averaged. The lattice response holds the strange-quark mass fixed, while a shift of $v$ moves it.
+\item[A04] The nucleosynthesis scan of dossiers R507 and R509: two published sets of reaction rates (PRIMAT, NACRE II); four values of the quark-mass part of the neutron-proton mass difference, the \emph{neutron-proton input} ($1.71$, $1.87$, $2.05$ and $2.49$ MeV); helium $0.2458\pm0.0013$ (LBT, [10]) or $0.245\pm0.003$ (PDG); deuterium $\mathrm{D/H}=(2.513\pm0.028)\times10^{-5}$; each observable within $1.96$ combined errors; shifts up to $\pm1.20\,\%$, computed at five values and interpolated.
+\item[A05] At recombination only the electron mass matters, and the inferred $H_0$ follows it with a slope read from published fits.
+\item[A06] Flat space for the slopes of Section 1.
+\end{description}
+All inputs are published results or earlier dossiers of this project. The combination is conditional on A01 to A06.
+
+\heading{1 \quad The slope of the Hubble constant against the electron mass}
+Atomic energies scale with $m_e$, so recombination and the drag epoch move as $a_*,a_d\propto1/m_e$. The microwave background is unchanged if $\omega_b\propto m_e$ and $\omega_m\propto m_e$ and if the distance to last scattering shrinks like the sound horizon [4]. In flat space $h$ is the one quantity left to arrange that, and computing the distance numerically gives
+\[
+ \left.\frac{d\ln h}{d\ln m_e}\right|_{\text{background alone}}=3.18,\tag{1}
+\]
+against the published $3.23$ [4]. Galaxy distances do not allow that direction. They fix $\Omega_m$ and the product $h\,r_d$. Write $a=a_dx$. With $a^2H=100\kms\sqrt{\omega_ma+\omega_r}$ and the sound speed $c_s=c/\sqrt{3(1+R_dx)}$, $R_d=3\omega_ba_d/4\omega_\gamma$,
+\[
+ r_d=\frac{c}{100\kms}\,\frac{a_d}{\sqrt{\omega_r}}\,G(y),\qquad
+ G(y)=\int_0^1\frac{dx}{\sqrt{3(1+R_dx)(1+yx)}},\qquad y=\frac{\omega_ma_d}{\omega_r}.\tag{2}
+\]
+$R_d$ is unchanged when $\omega_b\propto m_e$. With $\gamma=-d\ln G/d\ln y$,
+\[
+ d\ln r_d=-(1-\gamma)\,d\ln m_e-\gamma\,d\ln\omega_m,\qquad\gamma=0.249\ \text{at}\ y=3.21.\tag{3}
+\]
+If $\omega_m\propto m_e$ this gives $r_d\propto1/m_e$. If instead $\Omega_m$ and $h\,r_d$ are fixed, then $\omega_m\propto h^2$ and
+\[
+ \left.\frac{d\ln h}{d\ln m_e}\right|_{\Omega_m,\ h r_d\ \text{fixed}}=\frac{1-\gamma}{1-2\gamma}=1.50.\tag{4}
+\]
+The two directions (1) and (4) cannot both hold in flat space, which is why the fits end between them. Thirteen published flat fits give ratios $\ln(H_0/H_b)/\ln(1+d)$ from $1.53$ to $2.71$ with median $1.83$; those with DESI data stop at $2.48$, and at $1.98$ if the baseline must come from the same paper [5--8,11,12]. Eight fits with free curvature give $1.48$ to $2.07$ against the flat baseline; the one with a curved baseline of its own gives $1.40$. Flat space is assumed in (4), so $1.50$ is not a lower bound on the slope. One source prints $\Delta h=1.5\,\Delta m_e$ for a fit with free curvature [4, Eq.~12]. We carry three slopes: $1.50$, $1.83$ and $2.48$.
+
+\heading{2 \quad What the first minutes allow}
+The lattice calculation [2] gives the pion-mass derivatives of the binding momentum and of the inverse singlet scattering length. With $m_q\propto M_\pi^2$ they convert to
+\[
+ K_D=-1.74\pm0.30,\ -0.77\pm0.58;\qquad K_{as}=-3.24\pm0.50,\ -7.06\pm1.25\tag{5}
+\]
+(Weinberg, KSW). A first conversion (R506) had $-1.72$, $-0.76$, $-3.20$, $-6.96$. The second was made by a worker told not to look at the first; the largest difference is $0.08$ of an error. Heavier quarks bind the deuteron less in both countings.
+
+Helium responds as
+\[
+ \frac{d\ln Y_p}{d\ln v}=A+B\,K_D,\qquad
+ (A,B)=\begin{cases}(-1.76,\ 0.70)&\text{network (R507)}\\(-1.67,\ 0.60)&\text{estimate without a network}\\(-1.80,\ 0.68)&\text{published table [9]}\end{cases}\tag{6}
+\]
+taking $2.05$ MeV for the neutron-proton input. The estimate uses weak freeze-out, neutron decay and a deuterium bottleneck; the table is a published set of sensitivities. The largest terms are the neutron-proton mass difference ($-4.9$) and the Fermi constant ($+2.9$). For deuterium only the signs and the order of magnitude agree between table and network, because the network also moves the $n+p$ rate with $B_D$ and $a_s$.
+
+The scan was run with the first conversion (R506); Eqs.~(5) and (6) check it and do not enter Table 1. The scan gives, for a constant shift and helium and deuterium each within $1.96$ errors, the upper edges of Table 1. The neutron-proton input is one unknown number, so each entry is the largest shift that any of the four inputs allows. All LBT entries are set by the lowest, $1.71$ MeV (the value $1.87$ less its error $0.16$). At $2.05$ MeV they would be $0.49$ to $0.64$ per cent, and a value below $1.71$ MeV would raise them.
+
+\begin{center}\small\begin{tabular}{@{}llcc@{}}\toprule
+Power counting, rates & Helium & Central response & Within one response error\\\midrule
+Weinberg, PRIMAT / NACRE II & LBT & $0.70$ / $0.68$ & $0.76$ / $0.74$\\
+KSW, PRIMAT / NACRE II & LBT & $1.00$ / $0.97$ & no ceiling / no ceiling\\
+Weinberg, PRIMAT / NACRE II & PDG & $0.93$ / no ceiling & not tabulated here\\
+KSW, PRIMAT / NACRE II & PDG & no ceiling / no ceiling & not tabulated here\\\bottomrule
+\end{tabular}\end{center}
+{\small Table 1. Largest allowed constant shift of $v$ in per cent (R509, baryon density following the electron mass; last column R507 at fixed density). ``No ceiling'' means that the largest shift tried, $1.20\,\%$, still passes. Letting the density follow the electron mass moves helium-limited edges by at most $0.03$ and widens deuterium-limited ones.}
+
+\heading{3 \quad The ceiling}
+\[
+ \Delta H_0=H_b\left[(1+f\,d_{\max})^{s}-1\right].\tag{7}
+\]
+\begin{center}\small\begin{tabular}{@{}lccc@{}}\toprule
+Shift at recombination & $s=1.50$ & $s=1.83$ & $s=2.48$\\\midrule
+$0.68\,\%$ (smallest LBT ceiling) & $0.70$ & $0.85$ & $1.16$\\
+$1.00\,\%$ (largest LBT ceiling) & $1.03$ & $1.25$ & $1.70$\\
+$1.20\,\%$ (edge of the scan, not a ceiling) & $1.23$ & $1.50$ & $2.05$\\\bottomrule
+\end{tabular}\end{center}
+{\small Table 2. Rise of the inferred Hubble constant in $\mathrm{km\,s^{-1}\,Mpc^{-1}}$.}
+
+\panel{\textbf{Result.} With LBT helium, the central lattice response and a neutron-proton input not below $1.71$ MeV, $d_{\max}=1.00\,\%$. At the largest published slope with DESI data, $2.48$, $\Delta H_0\le1.70\kms$, which is $34\,\%$ of the gap to the local value of [5]; at the median slope it is $25\,\%$ and at the derived slope $21\,\%$. With an input of $2.05$ MeV the same line reads $0.64\,\%$ and $1.09\kms$.}
+
+After the largest rise the local value is $3.30\kms$ away. That is $3.7$ standard errors if the errors do not change ($5.5$ before), and $3.0$ to $2.7$ with the error on $H_0$ of fits that leave the electron mass free, $0.7$ to $0.9$. This shows the size of the effect and is not a fit.
+
+The whole gap would need
+\[
+ d_{\rm need}=\left(\frac{73.17}{68.17}\right)^{1/s}-1=2.90\,\%\ (s=2.48),\quad 3.94\,\%\ (s=1.83),\quad 4.83\,\%\ (s=1.50),\tag{8}
+\]
+and $2.65\,\%$ at the largest slope ever published, $2.71$. All are more than twice the edge of the scan. No run exists there. This is a statement about the scan and not an exclusion.
+
+\heading{4 \quad Where no ceiling exists, and what else moves the number}
+\textbf{The lattice error.} Within one error of the response the KSW counting reaches the edge of the scan even with LBT helium (Table 1). \textbf{The helium value.} With the PDG average three of the four central entries reach the edge. A lower value, such as that of EMPRESS, was not evaluated and would allow more. \textbf{The local value.} $1.70\kms$ is $34\,\%$ of the gap to $73.17$, $32\,\%$ of the gap to $73.50\pm0.81$ and $77\,\%$ of the gap to $70.39\pm1.94$, values quoted in [5,11]. The rise in $\mathrm{km\,s^{-1}\,Mpc^{-1}}$ does not depend on that choice. \textbf{The slope.} With the slope (1) the entry $1.70$ would read $2.19$; galaxy distances exclude that direction in flat space. With the largest published slope of all, $2.71$ from before DESI, it reads $1.86$.
+
+\textbf{What the fits ask for.} Flat fits with DESI DR2 prefer $d=0.56$ to $1.74\,\%$ with errors of $0.5$ to $0.7$ and reach $H_0=69.1$ to $70.5$ [8,11,12]. A heavier electron alone does not reach the local value in those fits either. The ceiling of $1.00\,\%$ lies inside what they prefer. With free curvature the published ratios do not exceed $2.07$, so a given shift raises $H_0$ by no more than at $2.48$; those fits prefer shifts of $0.1$ to $2.5\,\%$ with errors of $0.7$ to $1.9$ [5--7,11,12], part of it above the ceiling. When dark energy is allowed to change in time, one published fit prefers almost no shift, $0.08\pm0.72\,\%$ [12]. \textbf{The baseline.} With supernovae included the baseline is $68.39$ [12]; the gap is then $4.78$ and the rise changes by $0.01$.
+
+\heading{5 \quad The quadratic field}
+For a field $\phi$ with $\delta v/v\propto\phi^2$ and a positive coupling, the amplitude does not grow once matter and the bare mass are positive and slowly falling; the ratio of the shift at recombination to the frozen one was $0.58$ to $0.96$ in the cases run (R509) and stayed below one in a referee's wider runs. During nucleosynthesis the shift is larger than its later frozen value. With LBT helium a frozen $1\,\%$ fails at the central response; with the PDG average one threshold case passes. With LBT helium the frozen shift is therefore below $1\,\%$, and since $f\le1$ the rise is below $1.70\kms$ at slopes up to $2.48$. At a frozen $0.5\,\%$, which fits for some inputs, it is $0.30$ to $0.81$.
+
+\heading{Counterexamples to a stronger claim}
+``A frozen shift of $v$ cannot carry more than a third of the gap'' is false as a general statement: the KSW counting within one response error, and the PDG helium average, are premises of the scan under which no ceiling was found, and a neutron-proton input below $1.71$ MeV was not run. ``It cannot carry the whole gap'' is not shown either, because no shift above $1.20\,\%$ was run. A first version of this result gave a range of 5 to 34 per cent; a referee showed that its lower end paired an intersection over inputs with a slope that no fit supports, and it was withdrawn (R611).
+
+\heading{Open questions and checks not performed}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item A scan to $+5\,\%$ for the cases without a ceiling, and a neutron-proton input below $1.71$ MeV. It needs a network run and was not made.
+\item A fit of a frozen shift of $v$ to the microwave background and galaxy distances. The shift also moves the helium fraction at recombination and the proton mass (by roughly $0.05$ to $0.1$ per cent for each per cent of $v$, from the nucleon sigma terms); a referee's estimate of the largest such effect is $0.1$ to $0.2\kms$, not computed here.
+\item The cuts are per observable, not a joint likelihood, and the $95\,\%$ edge of the shift paired with the largest slope is not a $95\,\%$ limit on $H_0$.
+\item One lattice analysis, one lattice spacing for its new ensembles, no discretisation error in its quoted errors.
+\item Rows with a shift below $0.5\,\%$ were left out of the slopes; that cut was chosen after the plan.
+\item Whether this use of the lattice result is in print was searched twice, on 25 and 27 December 2026, and not found. A search shows presence, not absence. No novelty is claimed.
+\item The coordinator had stated a rough guess of this result before the plan was frozen. The study was not blind.
+\end{itemize}
+
+\heading{Reproduction}
+\texttt{experiments/R611/check.py} recomputes (3), (4), (7), (8), Tables 1 and 2 and the negative controls, and runs \texttt{slopes\_check.py} for (1) and the published rows; \texttt{R609/check.py} recomputes (5) from table II of [2]; \texttt{R610/check.py} recomputes (6). CPython 3.12, standard library. The scan behind Table 1 is that of dossiers R507 and R509 and was not rerun. Referee reports: \texttt{R609/review.md}, \texttt{R610/review.md}, \texttt{R611/review.md}, and on this paper \texttt{R611/review-paper.md}.
+
+\heading{References}
+\small
+{}[1] STO, \texttt{docs/theory.md}, rows O6, N4, N12, revision \texttt{7933ea2d}.\\
+{}[2] Baryon Scattering Collaboration, Quark-mass dependence of two-nucleon scattering, arXiv 2611.07864v2, table II.\\
+{}[3] DESI Collaboration, DR2 results II, arXiv 2503.14738, table V.\\
+{}[4] T. Sekiguchi and T. Takahashi, Phys. Rev. D 103, 083507 (2021), arXiv 2007.03381, Eqs. 6--12.\\
+{}[5] ACT Collaboration, DR6 constraints on extended models, arXiv 2503.14454, Sec. 2.4 and Eqs. 19, 20.\\
+{}[6] SPT-3G Collaboration, D1 results, arXiv 2506.20707, tables VI and VIII.\\
+{}[7] N. Sch\"oneberg and L. Vacher, arXiv 2407.16845, table 1; L. Hart and J. Chluba, arXiv 1912.03986, table 1.\\
+{}[8] Y. Toda and O. Seto, arXiv 2508.09025, table II; T. L. Smith et al., arXiv 2510.21931, table III.\\
+{}[9] T. Dent, S. Stern and C. Wetterich, Phys. Rev. D 76, 063513 (2007), arXiv 0705.0696, tables 1 and 4.\\
+{}[10] Helium from the Large Binocular Telescope, arXiv 2601.22238 and 2601.22239, as read in dossier R500; earlier bounds on a shift of $v$: A.-K. Burns et al., arXiv 2402.08626, not reopened here.\\
+{}[11] H. Cheng, E. Di Valentino, L. A. Anchordoqui and J. Chluba, arXiv 2612.25042, tables 2, 4 and 6.\\
+{}[12] arXiv 2607.13283, Sec.~II and tables XI to XIV (opened for these tables only).
+\normalsize
+\finalpage
+\end{document}

@@ -1,6 +1,8 @@
 # Current checkpoint · 2026-12-26
 
-[Session 79 · View from the top](FINDINGS/session-79.md) · [decision 30](docs/roadmaps/DECISIONS.md) · last section below
+[Session 80 · A ceiling from the first minutes](FINDINGS/session-80.md) · [P190](papers/P190/paper.pdf) · [decision 31](docs/roadmaps/DECISIONS.md) · last section below
+
+[Session 79 · View from the top](FINDINGS/session-79.md) · [decision 30](docs/roadmaps/DECISIONS.md)
 
 [Session 78 · Finite composition tests](FINDINGS/session-78.md) · [P189](papers/P189/paper.pdf) · last section below
 
@@ -2110,3 +2112,31 @@ Changed: E-564 (attribution of the free-fall exclusion of a linear field), decis
 Open: how much of the Hubble tension a frozen half per cent can carry; whether the tuned free-fall case is printed anywhere; the owner's decisions on STO pull request 127, on any letter and on an outside reader. The local STO-Atlas submodule still holds two unpushed commits on research/shared-composition and eight untracked files.
 
 **Next action.** After the owner's go: a plan commit for the blind re-derivation of the nucleosynthesis ceiling (R491 to R510), with its fail conditions written before any number is read.
+
+## Session 80 · A ceiling from the first minutes · 27 December 2026
+
+[Report](FINDINGS/session-80.md) · [P190](papers/P190/paper.pdf) · [decision 31](docs/roadmaps/DECISIONS.md) · [state of STO in Polish](docs/STAN-STO-PL.md). E-565 to E-571, R609 to R615, P190, roadmap 24. STO read at `main` 7933ea2d3689ed4ea2311544d3cbfa8a55bedb9b. Branch research/R609-ceiling from a4a5b98. Plans f71b2b4; worker results and first referee reports as returned e68dea3; corrections ce545d6; paper and registers in the commit that follows. One coordinator, six AI workers and five AI referees. No fit, no new network run, nothing sent to anyone, STO not edited.
+
+~~~sh
+for n in 609 610 611 612 614 615; do .venv/bin/python -B experiments/R$n/check.py; done
+export PATH="$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:$PATH"
+sh tools/render.sh P190
+.venv/bin/python tools/atlas_coverage.py --write
+.venv/bin/python tools/check.py --analytical --write
+.venv/bin/python -B experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Changed: E-565 (lattice conversion derived a second time), E-566 (helium slope without a network), E-567 and P190 (ceiling of 1.70 km/s/Mpc under three stated conditions; none otherwise), E-568 (dated tests of the global closure), E-569 (attribution of the free-fall step), E-570 (score sheet of sibling numbers), E-571 (method benchmark retired, not performed). A dated note was appended to R608 (E-564). `tools/check.py` now runs R609 to R612, R614 and R615; P190 is on the shelf "Fields and sources". HYPOTHESIS.md carries a dated status note under H1. Unchanged: every number of earlier sessions.
+
+Withdrawn in this session, with reasons in the notes: "every case has a ceiling" and "5 to 34 % of the gap" (R611); slope 1.0 for a fixed distance scale, now 1.50 (R611); converted curvature 3.4 +1.8/−1.6, now 3.3 +1.35/−1.5 (R612); "a class containing the closure's field" (R612); floor 1.5e-5, now 1e-4 (R612); figure limit 4e-11, now 1.4e-11 (R613); SEED E8 as −4.15 standard errors (R614); "2.65 to 3.94 %" for the whole gap, now 2.90 to 4.83 % (P190 review).
+
+Throughput: seven studies and one paper in one session of about five hours of wall time, with eleven worker and referee runs. Every first version that carried a headline number needed a correction after review. No 10× benchmark was measured; H1 is retired as not performed (R615).
+
+STO-Atlas submodule: the two local commits on research/shared-composition were pushed, and the eight untracked files (campaigns and reviews L to O) were saved unchanged on the remote branch preserve/unregistered-L-O-2026-12-27 (edca1b10). They remain untracked in the working tree, so the parent still shows the submodule as modified. The pin 542fd30 is unchanged.
+
+Old worktrees beside the labs, listed and not removed (owner's decision; two hold one uncommitted file each): STO-MGREL05-history, STO-MGREL05-worktree (dirty), STO-NEXT96-analysis (dirty), STO-next-decision-G, STO-next-decision-G-modes, STO-NEXT-E3, STO-next-geometry-E4E5, STO-NEXT-M, STO-NEXT-MP, STO-NEXT-N-full, STO-NEXT-N-supplement, STO-r3-tranche-routing, clickbytes-NEXT96-plan. About 54 GB together. Every HEAD is contained in a remote branch.
+
+Open: whether any case allows a shift of 2.9 % or more (not scanned); a neutron-proton input below 1.71 MeV (not run); the EMPRESS helium value (not evaluated); a fit of a frozen shift to the microwave background (no Boltzmann code here); no published fit of the closure's own universe. For the author of STO: the four notes at the top of the session report, and pull request 127. An outside reader is still the owner's decision.
+
+**Next action.** A plan commit for roadmap 25: replay the network of R507 and R509 up to +5 % for the cases that reach the edge at 1.20 %, with one neutron-proton input below 1.71 MeV, fail conditions written first and a second worker to review the run.
