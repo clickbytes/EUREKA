@@ -1,5 +1,7 @@
 # Research findings
 
+[Session 79 · A view from the top, and one correction of attribution](session-79.md) · E-564 · [Printed exclusion of a linear field](../experiments/R608/NOTES.md)
+
 [Session 78 · Finite composition tests depend on what stays fixed](session-78.md) · E-555–563 · [P189](../papers/P189/paper.pdf) · [Bound-state scope](../experiments/R603/NOTES.md) · [Three-state budget](../experiments/R606/NOTES.md)
 
 [Session 77 · A unique range and the terrestrial sensitivity limit](session-77.md)

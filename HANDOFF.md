@@ -1,5 +1,7 @@
 # Current checkpoint · 2026-12-26
 
+[Session 79 · View from the top](FINDINGS/session-79.md) · [decision 30](docs/roadmaps/DECISIONS.md) · last section below
+
 [Session 78 · Finite composition tests](FINDINGS/session-78.md) · [P189](papers/P189/paper.pdf) · last section below
 
 [Session 77 · A unique range and the terrestrial sensitivity limit](FINDINGS/session-77.md)
@@ -2092,3 +2094,19 @@ sh tools/render.sh P189
 Open: whether STO assigns constant coefficients to excited whole atoms (author's decision); no terrestrial drive or measurement for the test; unit and parent annotations missing in P189; full text of Parthey 2010 not opened. The local STO-Atlas submodule holds two unpushed commits on research/shared-composition and eight untracked files. They were left untouched and the parent pin is unchanged. STO pull request 127 is still open.
 
 **Next action.** Write a one-page account of the state of STO (excluded, open, what would make it predict something) before opening another measurement design.
+
+## Session 79 · View from the top · 27 December 2026
+
+[Report](FINDINGS/session-79.md) · [decision 30](docs/roadmaps/DECISIONS.md) · [R608](experiments/R608/NOTES.md). E-564, R608. STO read at `main` 7933ea2d3689ed4ea2311544d3cbfa8a55bedb9b through the GitHub API; the local STO clone still has `origin/main` at 27f8d868. One coordinator and four AI workers. No calculation, no new check script. No human physics review.
+
+~~~sh
+git diff --check
+.venv/bin/python -B experiments/B02/check.py
+.venv/bin/python tools/check.py --analytical --pins
+~~~
+
+Changed: E-564 (attribution of the free-fall exclusion of a linear field), decision 30. Unchanged: every number of earlier sessions.
+
+Open: how much of the Hubble tension a frozen half per cent can carry; whether the tuned free-fall case is printed anywhere; the owner's decisions on STO pull request 127, on any letter and on an outside reader. The local STO-Atlas submodule still holds two unpushed commits on research/shared-composition and eight untracked files.
+
+**Next action.** After the owner's go: a plan commit for the blind re-derivation of the nucleosynthesis ceiling (R491 to R510), with its fail conditions written before any number is read.
