@@ -2205,6 +2205,17 @@ graph TD
     P188_A04 --> P188_F04
     P188_A01 --> P188_F05
     P188_A04 --> P188_F05
+    P189_A01 --> P189_F01
+    P189_A02 --> P189_F02
+    P189_A02 --> P189_F03
+    P189_A03 --> P189_F03
+    P189_A02 --> P189_F04
+    P189_A06 --> P189_F04
+    P189_A02 --> P189_F05
+    P189_A04 --> P189_F05
+    P189_A02 --> P189_F06
+    P189_A05 --> P189_F06
+    P189_A07 --> P189_F07
 ```
 
 ## [P001](../papers/P001/paper.pdf) · revision 2
@@ -4892,3 +4903,23 @@ graph TD
 | F03 | Hard-cap exception | CONDITIONAL | X < 0.001 or Y < 0.99978 | one mode, 0<n<=1e-7, 3000<=w t_c<=1200 pi+3 pi/4, abs(v)<=1e-5 | R579 |
 | F04 | Five-level rejection | CONDITIONAL | m=max_sign min_ijk M_ijk > 0 excludes one mode | alternating triples, w t>=4, W span+ln(t_b/t_a)<=pi/2 | R579 |
 | F05 | Affine reference | CONDITIONAL | T_i[L]=L(t_i)+ln mean_i exp(s(t-t_i)) | unit log after averaging ratio, finite slope s, centroid t_i | R579 |
+
+## [P189](../papers/P189/paper.pdf) · revision 1
+
+- **A01** Finite material hypothesis M_nj = a_n Lambda_j + b_n v_j with a_n,b_n >= 0 and positive mass scales Lambda_j,v_j, for prepared states n held at one definition across registered epochs or places j. Constant coefficients for each corrected whole atom in both occupations are an open author decision.
+- **A02** Leading isolated point Coulomb spectrum of neutral hydrogen and deuterium in 1S and 2S at held beta=alpha^2/2>0, x=m_e/m_p>0, d=m_d/m_p>1, with d free to differ at each label. Spin, motion, charge radii, line profiles and radiative terms need independent corrections or error supports.
+- **A03** Three ordered p labels, latent point thresholds in a held interval [m,M] with 1<m<M, independent simultaneous rectangular half-widths eps_p,eps_T,eps_F on p,T,F in registered coordinates, and corrected T free to extend by eps_T beyond the interval.
+- **A04** Threshold on a line T=c0+c1 p with no bound on the nuclear derivative and an otherwise unregistered nuclear excursion.
+- **A05** Held constant T>1, symmetric acquisition x=x_*(1 plus or minus h) with a third gate at the pivot, and a variable alpha with no independent electronic control.
+- **A06** One changing positive x with d>1 and beta held fixed, and level readers in proton units.
+- **A07** Inertial comparison through one measured kinetic difference K>0 with an unknown, unregistered momentum kick.
+
+| ID | Model | Status | Expression | Domain | Check |
+|---|---|---|---|---|---|
+| F01 | Finite material plane | CONDITIONAL | rank M <= 2; some middle column j and outer i,k admit one pair u,v>=0 with abs(Y_nj - u Y_ni - v Y_nk) <= S_nj + u S_ni + v S_nk for every row n | three independently released positive level boxes, centers Y and simultaneous radii S; a fourth site must lie in the same plane | R607 |
+| F02 | Point Coulomb four-label obstruction | CONDITIONAL | z=x/(1+x), p=z(1-z), T=(d+x)/(1+x), F=z^2(1-1/T), rank(1,T,p,F) >= 3 | 0<z_1<z_2<z_3<z_4<1/2, sum z_i <= 1, any d>1 at each label | R607 |
+| F03 | Three corrected apertures | CONDITIONAL | w=(D1-2 eps_p)/D, T_3=m, T_1=min(M,max(m,(M-wm-2 eps_T)/(1-w))), T_2=min(M,(1-w)T_1+wT_3+2 eps_T), F_i=z_i^2(1-1/T_i), eps_*=max(0,(1-w)F_1+w F_3-F_2)/2 | D1=p_2-p_1, D=p_3-p_1, 2 eps_p<min(D1,D-D1), max(z_1/z_2,z_2/z_3)<m/M, (f_3-f_1)(1-1/m)>f_2(M-m)/m^2, f_i=z_i^2 | R607 |
+| F04 | One scalar reader | CONDITIONAL | 1, x, x/(1+x), d x/(d+x) are linearly independent | d>1 and beta fixed, an interval of x or four distinct positive x labels | R607 |
+| F05 | Unbounded nuclear derivative | CONDITIONAL | (T s^3/2) d^2F/dp^2 = T-1+2 s q - s q^2, s=1-2z, q=z s c1/T; an intermediate slope gives an exact plane | z<1/4, pivot T=1.985, curvature negative at slope q=-1 and positive at c1=0, three sufficiently close labels inside the aperture | R607 |
+| F06 | Electromagnetic drift escape | CONDITIONAL | beta(x) p(x) = kappa/(1-(x-x_*)/x'_*), x'_*=p_* (dx/dp)_*, kappa=beta_* p_*, keeps G and F on one common line | T>1 constant, F=G x(1-1/T)/beta_* in fixed electronic units, first derivative of alpha zero at the pivot | R607 |
+| F07 | Unregistered momentum kick | CONDITIONAL | P=sqrt(2 mu K + K^2/c^2) reproduces the measured kinetic difference for any positive mass mu | K>0, exact relativistic recoil, kick not independently registered | R607 |

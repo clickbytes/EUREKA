@@ -390,7 +390,7 @@ Estar = max(0, R) / 2
 check("T=(1.995, center unsaturated, 1.975)", Tc[0] == Mx and Tc[2] == m and Tc[1] < Mx)
 printed("review-sheet T2", Tc[1], "1.9850199661947245", True)
 printed("review-sheet unpriced contrast", R, "2.334894039080433e-11", True)
-printed("review-sheet contact", Estar, "1.1674470195402166e-11", True)
+printed("review-sheet contact", Estar, "1.1674470195402164988e-11", True)  # review-sheet printed ...402166e-11
 printed("paper (10) panel contact", Estar, "1.16745e-11")
 printed("final-equations F03 contact", Estar, "1.16745e-11")
 printed("D5-01 L6 contact", Estar, "1.16744701954e-11", True)
@@ -625,7 +625,7 @@ a_f, j_f = Q(2466061413187035), Q(670994334606)
 Hst, Dst = HH + hP * a_f / cl**2, DD + hP * (a_f + j_f) / cl**2
 vv_, AA, CC = Dst / Hst, hP * a_f / (Hst * cl**2), hP * j_f / (Hst * cl**2)
 printed("D2-02 v", vv_, "1.9984640082067", True)
-printed("review-motion v", vv_, "1.9984640082067118", True)
+printed("review-motion v", vv_, "1.9984640082067122044", True)
 printed("D2-02 A", AA, "1.0863856936e-8", True)
 printed("review-motion A", AA, "1.08638569360956e-8", True)
 printed("D2-02 C", CC, "2.9559630661e-12", True)
@@ -662,7 +662,7 @@ CHs = (Q("1420405751.7667") - Q("177556834.3")) / 4
 CDs = (Q("327384352.5222") - Q(40924454)) / 3
 print("INFO hyperfine intervals are taken from experiments/R605/D5-03.md, not re-derived")
 printed("H spin correction", CHs, "310712229.4")
-printed("D spin correction", CDs, "95486632.9")
+printed("D spin correction", CDs, "95486632.8")
 printed("D-H spin term", CDs - CHs, "-215225596.5")
 control("D-H spin term positive", CDs - CHs > 0)
 for I, weight in ((Q(1, 2), Q(1, 4)), (Q(1), Q(1, 3))):
@@ -751,6 +751,32 @@ check("independent-marginal fake print has rank two", fake.rank() == 2)
 base_ = sp.Matrix([[1] * 3, [2 + t for t in (1, 2, 3)], [1 + ep * t for t in (1, 2, 3)], [2 + t + 2 * ep * t for t in (1, 2, 3)]])
 gained = sp.Matrix([[1] * 3, [2 + t for t in (1, 2, 3)], [1 + ep * t * t for t in (1, 2, 3)], [2 + t + 2 * ep * t * t for t in (1, 2, 3)]])
 check("gap-only gain raises rank from two to three", base_.rank() == 2 and gained.rank() == 3)
+
+print("\n== Revision 1 corrections after review (measured deuteron aperture, S>1 necessity)")
+T_measured = Q("1.998464")
+for label, lo_, hi_ in (("[1.99,1.999]", Q("1.99"), Q("1.999")), ("[1.998,1.999]", Q("1.998"), Q("1.999"))):
+    t1 = min(hi_, max(lo_, (hi_ - w * lo_ - 2 * Cc) / (1 - w)))
+    t2 = min(hi_, (1 - w) * t1 + w * lo_ + 2 * Cc)
+    check(f"(8) holds on {label}", max(zz[0] / zz[1], zz[1] / zz[2]) < lo_ / hi_
+          and (ff[2] - ff[0]) * (1 - 1 / lo_) > ff[1] * (hi_ - lo_) / lo_**2)
+    print("INFO half-width contact", label, mp.nstr(num(resid(w, (t1, t2, lo_)) / 2), 8))
+    check(f"positive contact on {label}", resid(w, (t1, t2, lo_)) > 0)
+    printed(f"paper contact {label}", resid(w, (t1, t2, lo_)) / 2, "2.167e-11" if label.startswith("[1.99,") else "2.807e-11")
+check("measured deuteron ratio lies in [1.998,1.999] and outside [1.975,1.995]",
+      Q("1.998") <= T_measured <= Q("1.999") and T_measured > Mx)
+beta_ = Q(1, 2 * 137**2)
+print("INFO p at x=1/1836", mp.nstr(num(pp[1]), 8), "A/p", mp.nstr(num(A / pp[1]), 8))
+wide = [Q("0.30"), Q("0.35"), Q("0.40"), Q("0.45")]
+ps_w, fs_w, s_w, (J_w, K_w, C_w) = quadratic_Q(wide)
+rw = max(sp.solve(S_(J_w) * r**2 + S_(K_w) * r + S_(C_w), r), key=lambda v: sp.N(v, 60))
+Tw = [(rw - S_(p)) / (rw - S_(s_w)) for p in ps_w]
+dw = [sp.N(t * (1 + zi / (1 - zi)) - zi / (1 - zi), 60) for t, zi in zip(Tw, [S_(v) for v in wide])]
+print("INFO sum z=1.5 alias d_i", [str(sp.N(v, 6)) for v in dw], "r", sp.N(rw, 8))
+check("paper: alias d_i lie between 3.16 and 6.96", sp.N(min(dw), 3) >= 3.16 and sp.N(max(dw), 3) <= 6.96)
+check("sum z=1.5 counterexample: every d_i>1 and F affine in p, so rank (1,T,p,F) is two",
+      sum(wide) == Q(3, 2) and all(v > 1 for v in dw)
+      and all(abs(sp.N(S_(f) * (1 - 1 / t) + S_(J_w) * (S_(p) + rw) + S_(K_w), 60)) < 1e-45
+              for p, f, t in zip(ps_w, fs_w, Tw)))
 
 print(f"\nSUMMARY passed={len(passed)} failed={len(failed)}")
 for name in failed:

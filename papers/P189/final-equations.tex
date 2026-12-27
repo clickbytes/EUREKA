@@ -1,36 +1,35 @@
+\thispagestyle{plain}
 \titleline{Decision sheet for two neutral isotope pairs}
-Use positive corrected rest levels, the same state definition and an independently priced common motion history. All ratios below are dimensionless.
+\footnotesize
+Positive corrected rest levels, the same state definition, one motion history. $x=m_e/m_p$, $d=m_d/m_p>1$, $\beta=\alpha^2/2$ fixed, $z=x/(1+x)$, $p=z(1-z)$, $T=(d+x)/(1+x)$, $F=z^2(1-1/T)$.
 
 \heading{F01 \quad Held finite material coefficients}
 \[
- \boxed{M_{ij}=a_i\Lambda_j+b_i v_j\quad\Longrightarrow\quad
- \operatorname{rank} M\le2}
+ \boxed{M_{nj}=a_n\Lambda_j+b_n v_j,\ a_n,b_n\ge0\ \Longrightarrow\ \operatorname{rank}M\le2}
 \]
-Three native level boxes pass the plane gate when one choice of middle column and one common pair of nonnegative weights satisfy (3) on every row.
+Three positive level boxes (centres $Y$, radii $S$) pass iff some middle column $j$, outer $i,k$ and one pair $u,v\ge0$ satisfy on every row $n$: $|Y_{nj}-uY_{ni}-vY_{nk}|\le S_{nj}+uS_{ni}+vS_{nk}$. (F01)
 
-\heading{F02 \quad Point Coulomb rival with finite nuclear mass}
+\heading{F02 \quad Point Coulomb, any $d_i>1$ at each label}
 \[
- \boxed{z=\frac{x}{1+x},\quad p=z(1-z),\quad
- T=\frac{d+x}{1+x},\quad F=z^2(1-1/T)}
-\]
-Hold positive constant $\beta=\alpha^2/2$, $d>1$ and four distinct $0<z<1/2$. Allow any nuclear ratio at each point.
-\[
- \boxed{\sum_{i=1}^{4}z_i\le1\quad\Longrightarrow\quad
- \operatorname{rank}(1,T,p,F)\ge3}
+ \boxed{0<z_1<z_2<z_3<z_4<\tfrac12,\ \textstyle\sum z_i\le1\ \Longrightarrow\ \operatorname{rank}(1,T,p,F)\ge3}
 \]
 
-\heading{F03 \quad Three corrected apertures}
-Use conditions (8) and the extremal thresholds (9) with recomputed central value. At the registered lower chemistry design the first common error print occurs at
+\heading{F03 \quad Three labels, $T_i\in[m,M]$, half-widths $\varepsilon_p,\varepsilon_T,\varepsilon_F$}
+$\Delta_1=p_2-p_1$, $\Delta=p_3-p_1$, $2\varepsilon_p<\min(\Delta_1,\Delta-\Delta_1)$, $\max(z_1/z_2,z_2/z_3)<m/M$, $(z_3^2-z_1^2)(1-1/m)>z_2^2(M-m)/m^2$.
 \[
- \boxed{E_* = \tfrac12[(1-w)F_1+wF_3-F_2]_+
-             \simeq 1.16745\times10^{-11}}
+ \boxed{\begin{array}{c}w=(\Delta_1-2\varepsilon_p)/\Delta,\ T_3=m,\ T_1=\min\{M,\max\{m,(M-wm-2\varepsilon_T)/(1-w)\}\},\\
+ T_2=\min\{M,(1-w)T_1+wT_3+2\varepsilon_T\},\ F_i=z_i^2(1-1/T_i),\\
+ \varepsilon_F<\varepsilon_*=\tfrac12[(1-w)F_1+wF_3-F_2]_+\ \Longrightarrow\ \text{no common line}\end{array}}
 \]
-This margin uses A and C from page 4 in addition to the F allowance. A zero lower bound on the actual excitation permits arbitrarily weak responses.
+$x_i=(.98,1,1.02)/1836$, $\varepsilon_p=10^{-10}$, $\varepsilon_T=10^{-5}$: $[1.998,1.999]$ (contains the real deuteron) $\varepsilon_*=2.807\times10^{-11}$; hypothetical $[1.975,1.995]$ $\varepsilon_*=1.167\times10^{-11}$.
 
-\heading{F04 \quad A scalar reader with a curved response}
-\[
- \boxed{\big(1,x,x/(1+x),d x/(d+x)\big),\qquad d>1\text{ fixed}}
-\]
-One variable can produce four independent functions. A scalar with matching matter functions reproduces the observed levels on the entire registered support.
+\heading{F04--F07 \quad Escapes and rivals}
+\begin{center}\begin{tabular}{@{}p{0.27\linewidth}p{0.30\linewidth}p{0.37\linewidth}@{}}\toprule
+Model & Premise released & Conclusion\\\midrule
+F04 one scalar reader & (F01) coefficients & $1,x,\frac{x}{1+x},\frac{dx}{d+x}$ independent; matches the point-model levels\\
+F05 free nuclear slope & bound on $dT/dp$ & three close labels admit an exact plane\\
+F06 drifting $\alpha$ & fixed $\beta$ & $\beta p=\kappa/(1-(x-x_*)/x'_*)$ keeps one line; $x'_*=p_*(dx/dp)_*$, $\kappa=\beta_*p_*$\\
+F07 unknown kick & registered momentum & $P=\sqrt{2\mu K+K^2/c^2}$ fits any $\mu>0$\\\bottomrule
+\end{tabular}\end{center}
 
-\panel{\textbf{Release condition.} Hold the finite occupation assignment, native calibration and independent excursions. Exclude the declared plane only if every simultaneous admissible print has rank above two.}
+\panel{\textbf{Status: conditional, unreviewed outside the project, no measurement performs the test.} Hold the occupation assignment, calibration, excursions and $\beta$; exclude the plane only if every admissible print has rank above two.}

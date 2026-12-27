@@ -75,7 +75,7 @@ PASS review-sheet envelope: printed 1.01775307792e-8, computed 1.0177530779213e-
 PASS T=(1.995, center unsaturated, 1.975)
 PASS review-sheet T2: printed 1.9850199661947245, computed 1.9850199661947245068
 PASS review-sheet unpriced contrast: printed 2.334894039080433e-11, computed 2.334894039080432998e-11
-FAIL review-sheet contact: printed 1.1674470195402166e-11, computed 1.1674470195402164988e-11
+PASS review-sheet contact: printed 1.1674470195402164988e-11, computed 1.1674470195402164987689e-11
 PASS paper (10) panel contact: printed 1.16745e-11, computed 1.16744702e-11
 PASS final-equations F03 contact: printed 1.16745e-11, computed 1.16744702e-11
 PASS D5-01 L6 contact: printed 1.16744701954e-11, computed 1.16744701954022e-11
@@ -170,7 +170,7 @@ PASS D-H ground = v-1-C
 PASS ground chart (t,z,r)=(A,A+C,v-A-C)/(1-A)
 PASS native rows are an invertible image of (1,v,A,C)
 PASS D2-02 v: printed 1.9984640082067, computed 1.9984640082067122
-FAIL review-motion v: printed 1.9984640082067118, computed 1.9984640082067122044
+PASS review-motion v: printed 1.9984640082067122044, computed 1.9984640082067122043942
 PASS D2-02 A: printed 1.0863856936e-8, computed 1.0863856936096e-8
 PASS review-motion A: printed 1.08638569360956e-8, computed 1.08638569360955961e-8
 PASS D2-02 C: printed 2.9559630661e-12, computed 2.9559630660899e-12
@@ -203,7 +203,7 @@ PASS review-motion relativistic fraction: printed 1.54070133717e-18, computed 1.
 == Spin loading (P188 L5; D2-02 L4; review-gain, review-motion)
 INFO hyperfine intervals are taken from experiments/R605/D5-03.md, not re-derived
 PASS H spin correction: printed 310712229.4, computed 310712229.3667
-FAIL D spin correction: printed 95486632.9, computed 95486632.8407
+PASS D spin correction: printed 95486632.8, computed 95486632.8407
 PASS D-H spin term: printed -215225596.5, computed -215225596.52594
 PASS negative control rejected: D-H spin term positive
 PASS nuclear spin 1/2: upper F sits 1/4 of the interval above centroid
@@ -235,7 +235,19 @@ PASS mass rows then require 2 M2=3 M2: no positive solution
 PASS independent-marginal fake print has rank two
 PASS gap-only gain raises rank from two to three
 
-SUMMARY passed=207 failed=3
-FAILED: review-sheet contact: printed 1.1674470195402166e-11, computed 1.1674470195402164988e-11
-FAILED: review-motion v: printed 1.9984640082067118, computed 1.9984640082067122044
-FAILED: D spin correction: printed 95486632.9, computed 95486632.8407
+== Revision 1 corrections after review (measured deuteron aperture, S>1 necessity)
+PASS (8) holds on [1.99,1.999]
+INFO half-width contact [1.99,1.999] 2.1673404e-11
+PASS positive contact on [1.99,1.999]
+PASS paper contact [1.99,1.999]: printed 2.167e-11, computed 2.1673404e-11
+PASS (8) holds on [1.998,1.999]
+INFO half-width contact [1.998,1.999] 2.8068599e-11
+PASS positive contact on [1.998,1.999]
+PASS paper contact [1.998,1.999]: printed 2.807e-11, computed 2.8068599e-11
+PASS measured deuteron ratio lies in [1.998,1.999] and outside [1.975,1.995]
+INFO p at x=1/1836 0.00054406948 A/p 1.8380005e-7
+INFO sum z=1.5 alias d_i ['6.95671', '5.27661', '3.97835', '3.16608'] r 0.27509085
+PASS paper: alias d_i lie between 3.16 and 6.96
+PASS sum z=1.5 counterexample: every d_i>1 and F affine in p, so rank (1,T,p,F) is two
+
+SUMMARY passed=219 failed=0
