@@ -93,3 +93,14 @@ PDFs from arxiv.org converted to text. Read means the passages and tables found 
 - Baselines marked † come from other papers, whose likelihood choices may differ.
 - Cheng et al. free the neutrino mass sum in both the baseline and the extended fits.
 - All of this is for a constant shift. It says nothing about a rolling field, and no nucleosynthesis bound is used here.
+
+## After review (2026-12-27)
+
+Added by the coordinator. [Review](review.md). This section is in force where it differs from the text above.
+
+- **Slope (ii) is 1.50, not 1.** Step 8 holds Ω_m and h·r_d fixed. Then ω_m = Ω_m h² moves with h, and r_d must be solved together with h: d ln r_d = −(1 − γ) d ln m_e − γ d ln ω_m with γ = 0.249, so d ln h / d ln m_e = (1 − γ)/(1 − 2γ) = 1.50 ([check.py](check.py); the referee's own quadrature gave 1.50, and 1.30 with ω_b held fixed). The value 1 needs ω_m ∝ m_e, which contradicts a fixed Ω_m. Verdict 5's "all between (ii) and (i)" then fails for two curved rows (1.40 and 1.48).
+- The referee recomputed slope (i) as 3.183 and re-opened eleven rows of the table; all matched.
+- Rows with a shift below 0.5 % were left out of the slopes. That cut is not in the plan; fail condition 2 was judged with it.
+- Including the one row with a baseline of the same curved model, the largest ratio between slopes is 2.71/1.40 = 1.94, not 1.84. It is still below the plan's factor of three.
+- The largest slope with DESI data, 2.48, uses a baseline from another paper. Without such rows the largest is 1.98.
+- The "width" column goes down to 0.89 for curved fits, not 1.3.

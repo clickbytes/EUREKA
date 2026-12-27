@@ -82,3 +82,13 @@ Listed in [RUN-001](RUN-001.md).
 - Whether the −44° direction (Z and N charges, Earth) corresponds to any choice of dilaton couplings in N4 was not checked. Dilaton charges include binding-energy terms that the Z, N form does not.
 - The reading of Fig. 6 assumes its combined curve includes both attractors, as its caption says.
 - No number of N4 was recomputed.
+
+## After review (2026-12-27)
+
+Added by the coordinator. [Review](review.md): one required change. This section is in force where it differs from the text above.
+
+- **The limit read from figure 6 of Wagner et al. at the angle of zero Earth charge is about 1.4 × 10⁻¹¹, not 4 × 10⁻¹¹.** The first value was the Eöt-Wash curve alone. The same panel has a lower curve from the Moscow experiment, which uses the Sun as source; the excluded region starts there. Both values are read by eye from the figure.
+- Claims 1 and 2 hold. Claim 2 holds as "not found in the papers listed". The referee made three more searches and opened four more papers; the tuned dilaton case was not found printed.
+- **The Damour and Donoghue approximation cannot describe the tuned case.** Footnote 16 replaces both source charges by the composition-independent coupling. A zero of the Earth's charge needs that coupling to be as small as the composition terms that were dropped. This is a limit of the approximation, not a physical statement.
+- **Reading for STO N4, corrected wording.** The idea that a second source of different composition removes a blind direction is printed for charges built from proton and neutron number (Wagner et al. 2012, secs. 1 and 4.1; Adelberger et al. 2009, secs. 2.2.3 and 2.4, with the Sun named). Its application to dilaton-type couplings, and the numbers of N4, **were not found in the papers listed**. Damour and Donoghue use Earth-source and Sun-source data together on dilaton couplings and should be cited for that. Neither priority for the idea nor novelty of the application is established here.
+- The step from proton and neutron charges to dilaton couplings is close in logic and not in content. For dilatons the zero is a cancellation between a composition-independent coupling and small composition terms, and the surviving signal toward the Sun is set by the small difference between the Sun's and the Earth's charges.

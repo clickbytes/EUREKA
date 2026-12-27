@@ -38,7 +38,7 @@ ROWS = [
     ("DESI+CMB+Union3",     "w0wa",  0.6, 1.3, 1.3, 0.3273, 0.46, 0.28),
     ("DESI+CMB+DESY5",      "w0wa",  0.8, 1.3, 1.3, 0.3193, 0.62, 0.25),
     ("DESI1.5+CMB",         "w0wa",  0.1, 1.5, 1.7, None,   0.06, 0.45),
-    ("thawing field (conv)", "thaw", 3.4, 1.8, 1.6, None,   2.12, None),
+    ("thawing field (conv)", "thaw", 3.29, 1.35, 1.53, None,  2.15, None),   # corrected after review: was 3.4 +1.8/-1.6
     ("P-ACT-LB",            "me",   -3.1, 3.7, 3.7, None,  -0.84, 1.43),
     ("P-ACT-LBS",           "me",    0.8, 3.2, 3.6, None,   0.22, 0.87),
     ("SPT-3G+DESI",         "me",    0.4, 3.1, 3.1, None,   0.13, 0.79),
@@ -71,9 +71,16 @@ check("K1 only constant-Lambda fit reaches 3 SE", round(best, 2) == 3.00, f"max 
 # Thawing conversion: Omega_K0 = (Omega_Ki/Omega_ri) Omega_r0 (1+z_i)^2; z_i=1100 is assumed.
 h = 0.6785
 or0 = 4.18e-5 / h**2
-for x, exp in ((7.3, 3.3), (3.0, 1.35), (3.4, 1.53)):
+for x, exp in ((7.3, 3.29), (3.0, 1.35), (3.4, 1.53)):
     v = x * 1e-6 / 0.2440 * or0 * 1101**2 * 1000
-    check("thawing conversion", abs(v - exp) < 0.1, f"1e6*Omega_Ki={x} -> 1e3*Omega_K0={v:.2f}")
+    check("thawing conversion", abs(v - exp) < 0.01, f"1e6*Omega_Ki={x} -> 1e3*Omega_K0={v:.2f}")
+# Review M1: the input text's upper error +3.9 is not what the source prints (+3.0); it converts to 1.76, the old "+1.8".
+v39 = 3.9e-6 / 0.2440 * or0 * 1101**2 * 1000
+check("misquoted upper error +3.9 would convert to 1.76 (source prints +3.0 -> 1.35)", abs(v39 - 1.76) < 0.01, f"{v39:.2f}")
+# The conversion depends on the assumed initial redshift through Omega_m0 (review): centre 3.09 / 3.30 / 3.51.
+for om0, zi1, exp in ((0.30, 1066, 3.09), (0.31, 1102, 3.30), (0.32, 1137, 3.51)):
+    v = 7.3e-6 / 0.2440 * or0 * zi1**2 * 1000
+    check(f"conversion at 1+z_i={zi1} (Omega_m0={om0})", abs(v - exp) < 0.03, f"{v:.2f}; the ratio to its error does not move")
 
 # K2: chi^2 penalty of thawing (never below -1) against w0wa, flat space, DESI table III.
 thaw, cpl = (-2.9, -6.9, -13.2), (-10.7, -17.4, -21.0)
@@ -82,15 +89,18 @@ check("K2 thawing penalty (flat)", pen == [7.8, 10.5, 7.8], f"delta chi2 {pen}; 
 
 # K1 future data: DESI 2016 forecast errors (1e-3) against today's central values.
 for sig in (1.1, 0.9, 0.7):
-    a, b = 3.4 / sig, 1.1 / sig
-    check(f"forecast sigma={sig}", a >= 3 > b,
-          f"need 1e3*Omega_K>={3 * sig:.1f}; thawing centre gives {a:.1f} SE, w0wa centre {b:.1f} SE")
+    a, b = 3.29 / sig, 1.1 / sig
+    reaches = a >= 3
+    check(f"forecast sigma={sig}", (reaches == (sig < 1.1)) and b < 3,
+          f"need 1e3*Omega_K>={3 * sig:.1f}; thawing-proxy centre gives {a:.2f} SE ({'reaches' if reaches else 'just below'} 3), w0wa centre {b:.1f} SE")
 
 # Cosmic-variance floor.
-floor = 1.5e-5
+# Corrected after review: 1.5e-5 is the one-sigma cosmic-variance noise; the source adopts about 1e-4 as the floor.
+noise, floor = 1.5e-5, 1.0e-4
 fb = 100 * USTAR * floor / 0.69
-check("floor: H8 value at |Omega_K|=1.5e-5", abs(fb - 0.0020) < 0.0002, f"{fb:.4f} %")
-check("floor below best forecast", floor * 10 < 0.7e-3, f"ratio {0.7e-3 / floor:.0f}")
+check("floor: H8 value at |Omega_K|=1e-4", abs(fb - 0.0136) < 0.0005, f"{fb:.4f} %")
+check("floor is about seven times the one-sigma noise", 6 < floor / noise < 7, f"{floor / noise:.1f}")
+check("floor below best forecast", floor < 0.7e-3, f"best forecast error is {0.7e-3 / floor:.0f} times the floor")
 
 # Negative control: the text's central error instead of its 2-sigma limit must not return u*.
 bad = 0.0042 * OL / 0.0019

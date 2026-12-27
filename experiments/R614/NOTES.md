@@ -131,3 +131,16 @@ No date for a deciding measurement of the top mass, n_s or δ was found by text 
 - E11's measured ratio has no quoted error; it lies inside the range.
 - Several rows are retrospective: E3 (post hoc), OPERA (the lab says retrospective), D3-008 (registered, not sealed, same as general relativity), E11 and E9 (recorded after the measurement).
 - A pull says nothing about how a prediction was derived, and correlations between data sets are ignored.
+
+## After review (2026-12-27)
+
+Added by the coordinator. [Review](review.md): one required change. This section is in force where it differs from the text above. check.py is unchanged; its histogram "furthest" still codes the E8 row as a ratio and is superseded by the count below.
+
+- **SEED E8 is not a number of standard errors.** The value −4.15 divides 108 degrees by a local one-sigma error. The measured profile is not Gaussian. The row reads: window edge at 320 degrees, 108 degrees from the best fit; outside 1 sigma and inside 3 sigma, as SEED itself says; the other window, 5 to 40 degrees, is outside 3 sigma. A ratio of 4.15 does not apply.
+- **Counts over 11 measured quantities.** By the first-sealed row: 5 within 1 standard error, 3 between 1 and 2, 3 between 2 and 3, none beyond 3. By the furthest row: 4, 3, 1, **2 beyond 3**, and one (the phase of E8) between 1 and 3 and not resolved. The plan fixed neither convention; both were chosen after the pulls were seen. The second is the harsher.
+- **What "beyond 3" contains.** SEED E2 (the strong coupling, −4.44) is the same test as E1 with the prediction error left out; with the full budget it is E1. The E10 critical top mass (+4.03, +4.44 with the 2026 listing) has no prediction error and is the same condition as E1. The one row beyond 3 that stands by itself is AVED's spectral index against the combination with DESI DR2 (+3.30).
+- **SEED E1.** 2.12, the lab's own number, is the fairer one for the Monte Carlo mass: it adds 0.5 GeV because a Monte Carlo mass is not the pole mass that is predicted. 2.85 leaves that out. Against the pole mass from the cross-section no such term is needed (1.68).
+- **Current listing (Particle Data Group 2026, opened by the referee):** direct top mass 172.60 ± 0.27 GeV, pole mass from the cross-section 172.1 ± 0.6 GeV, strong coupling 0.1180 ± 0.0009. With these E1 reads 2.96 against the direct value without the 0.5 GeV term and 1.47 against the pole mass.
+- The grouping uses two rules, not one: rows are merged when they share a measurement, and the top-mass group is merged because its rows share a premise. Correlations between groups are ignored.
+- The NuFIT 6.1 values rest on one download made with certificate checking off. They are unverified. No pull uses them.
+- SEED says of its own E10 spectral index that the reading to believe is that of E9; the row's word "consistent" should be read with that.

@@ -35,3 +35,7 @@ Quotations are kept short. The sentences around them were not copied.
 ## Next question
 
 Does any paper on lunar laser ranging or on torsion balances with the Sun as source already state the tuned case? One search, with the result recorded whether or not it finds one.
+
+## After R613 (2026-12-27)
+
+Added by the coordinator. [R613](../R613/NOTES.md) and its [review](../R613/review.md) narrow point 4 above. The idea behind the tuned case, that a second source of different composition removes a blind direction, is printed for charges built from proton and neutron number (Wagner et al. 2012, arXiv:1207.2442; Adelberger et al. 2009). For dilaton-type couplings the tuned case and its numbers were not found in the papers listed. So the reading for STO N4 is: cite arXiv:2502.04432 for the untuned exclusion, cite Wagner et al. and Adelberger et al. for the idea of a second source, and keep "ours" only for the application to dilaton couplings with the Sun's composition, with the words "not found in the papers listed".
