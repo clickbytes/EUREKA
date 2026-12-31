@@ -293,3 +293,7 @@ Can a transition respond differently to the two equal-energy, equal-momentum sta
 - [E-047–E-050 · Calibration, phase, speed limits and density bounds](session-03.md#study-index)
 
 - E-309 · [R354 fixed momentum and recoil](../experiments/R354/RUN-001.md) · conditional endpoint balance only. Temperature and constitutive response remain open.
+
+## 31 December 2026 · MIDDLEGROUND III, E-572
+
+[R616 · How far can timing alone move the clock and free-fall test?](../experiments/R616/NOTES.md) · [Force samples on both sides of each clock gate](../experiments/R616/BRACKETING.md) · [Verification](../experiments/R616/RUN-001.md). A timing budget conditional on a bound on source curvature. Roadmap 25 remains open.

@@ -1,0 +1,15 @@
+# R616b · Can force readings on either side of the clock remove the leading error?
+
+**31 December 2026, analytical extension.** Preserve [the first protocol](PLAN.md) and its independent conclusion. Design inputs include the point result $J=2ab-b^2/2$ for a common delay $b$ through $2a$, the unbounded slope error of a single displaced gate, and an internal reviewer's suggestion that a common symmetric unimodal exposure convolves the triangular kernel. This is a follow-up to 44d0c32a92f6cf2b566d1d9d728de23159573539 on EUREKA b4cdeb2. Save the second plan commit before calculations. No empirical fitting, simulations, change to O6, claim of precedence or new manuscript.
+
+## Five targets
+
+1. Under the R616 assumptions replace the acceleration reading at each clock gate by the mean at known times on both sides, offsets $-b,+b$. Test whether the worst timing term becomes quadratic in small b. Give a sharp result at least through $b=a/2$ and a conservative bound thereafter. Compare delays $0,a/10,a/2,a,2a$ with the one-sided design.
+2. Allow different known left and right offsets at each gate. Derive and check weights that reproduce affine functions. Seek a sharp small-offset bound and a globally valid conservative one. Check zero-length branches, missing sides, and dimensionful rescaling.
+3. Deliberately mis-time one channel with gate-dependent error. Which aggregate moment must be constrained? Include the independent affine accelerometer drift in the test. Show one nonconstant timing pattern that still cancels it. Give the cost of bounded drift and temporal slope if that moment fails. Preserve the unbounded branch.
+4. Replace each ideal point with a translated, normalized, positive average of the same linear reader. Check if a common rectangular profile can change a sharp budget. For a common delay compare normalized half-widths $0,1/4,1$ at $b/a=1/2$. Show the effect on bracketing at least in the non-overlapping regime. Treat mismatched widths and averaging before the logarithm as separate assumptions.
+5. Check whether chronology and noise costs can spoil the proposed mitigation. Give at least one signed or positive readout counterexample, exclude any inference of distinguishability from a charge-matched rival, and identify an actual instrument requirement.
+
+## Controls and decision
+
+Keep only deterministic bounds and exact standard-library rational tests with independently evaluated example histories, including zero and sign branches. No material response or timing calibration borrowed from a fitted field. Report when a bound is conservative. If leakage stays linear with ideal bracketing, reject this proposed mitigation. If quadratic only with calibrated timing, report a conditional acquisition requirement. If no bounded cost without extra inputs, identify the missing inputs. Stop after these decisions and independent challenge within the same campaign. Run `python3 -B experiments/R616/bracket.py` at repository root and retain any failed attempt in RUN-001.md.
