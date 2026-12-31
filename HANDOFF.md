@@ -2162,3 +2162,20 @@ The README opens with "If you are a physicist". It is a standing invitation and 
 Open, unchanged: the scan to 5 %; an outside reader, which goes back to the owner after that scan.
 
 **Next action.** The plan commit for roadmap 25, as written at the end of the section above.
+
+## 31 December 2026 · MIDDLEGROUND III side study · R616 / E-572
+
+[First plan](experiments/R616/PLAN.md) · [follow-up plan](experiments/R616/EXTENSION.md) · [clock timing](experiments/R616/NOTES.md) · [bracketing](experiments/R616/BRACKETING.md) · [replay and pins](experiments/R616/RUN-001.md) · [internal challenge](experiments/R616/REVIEW.md).
+
+A common force delay costs a term linear at small offsets. Known times on either side of each clock gate admit affine interpolation and a quadratic bound. A single mistimed gate can defeat curvature control. Two linked five-question analytical checks were completed. No benchmark or throughput claim. The matching scalar remains an exact rival. No change to P188, P190, the external law atlas, source pins or queue decisions.
+
+Run from repository root with Python 3.12:
+
+~~~sh
+python3 -B experiments/R616/check.py
+python3 -B experiments/R616/bracket.py
+python3 -B experiments/B02/check.py
+python3 -B tools/check.py --analytical --pins
+~~~
+
+The first two are independent of the legacy registry runner. Next in this comparison, obtain actual time tags → test the mismatch moments → price any missing drift bound → compute the exposure kernel → test the signed residual with joint errors. The separately agreed roadmap 25 scan remains the programme's main next action.
